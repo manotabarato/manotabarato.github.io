@@ -1,0 +1,48 @@
+# Configurações do bot "Mano, Tá Barato"
+# Pode editar à vontade pelo próprio GitHub (ícone de lápis). Vale na próxima rodada.
+
+amazon_tag: manotabarato-20
+
+# Canais públicos do Telegram de onde vêm as ofertas (o nome depois de t.me/)
+canais:
+  - achadosdotb          # Achados do Tecnoblog
+  - canaltechofertas     # Baita Compra Tech
+
+filtro:
+  desconto_minimo: 20          # em %
+  aceitar_sem_desconto: false  # true = posta mesmo sem "de/por" no texto
+  preco_maximo: 8000           # em R$
+  horas_sem_repetir: 48        # não repete o mesmo produto nesse prazo
+  # se tiver alguma palavra daqui no texto, a oferta é descartada
+  palavras_bloqueadas:
+    - fralda
+    - bebê
+    - bebe
+    - infantil
+    - maquiagem
+    - batom
+    - sutiã
+    - calcinha
+    - vestido
+    - absorvente
+  # deixe vazio para aceitar todo o resto
+  palavras_obrigatorias: []
+
+publicacao:
+  modo: rascunho        # rascunho (você aprova no Buffer) ou automatico (posta direto)
+  posts_por_rodada: 1   # o bot roda a cada 30 min
+  hora_inicio: 8        # horário de Brasília
+  hora_fim: 23
+
+post:
+  usar_foto: true
+  aberturas:
+    - Mano, tá barato
+    - Corre, mano
+    - Olha isso, mano
+    - Achei pra você
+    - Preço de quebrada
+    - Tá dado, mano
+  emojis: ["🔥", "⚡", "💸", "👊", "🚨"]
+  hashtags: ["#ofertas", "#promoção", "#achadinhos", "#amazon", "#desconto"]
+  quantidade_hashtags: 2
