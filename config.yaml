@@ -14,7 +14,6 @@ canais:
   - ninjaofertas
   - ofertasrelampago
   - ofertasdodia
-  - cupomorg
 
 filtro:
   desconto_minimo: 20          # em %, vale quando o canal informa o desconto
@@ -33,12 +32,16 @@ filtro:
     - calcinha
     - vestido
     - absorvente
+    - torne-se prime
+    - teste grátis
+    - assinatura
+    - natura
   # deixe vazio para aceitar todo o resto
   palavras_obrigatorias: []
 
 publicacao:
   modo: rascunho        # rascunho (você aprova no Buffer) ou automatico (posta direto)
-  posts_por_rodada: 1   # o bot roda a cada 30 min
+  posts_por_rodada: 1   # o bot roda a cada 10 min
   hora_inicio: 8        # horário de Brasília
   hora_fim: 23
 
