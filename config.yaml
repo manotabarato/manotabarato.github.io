@@ -5,12 +5,20 @@ amazon_tag: manotabarato-20
 
 # Canais públicos do Telegram de onde vêm as ofertas (o nome depois de t.me/)
 canais:
-  - achadosdotb          # Achados do Tecnoblog
-  - canaltechofertas     # Baita Compra Tech
+  - cuponomia
+  - promocoesamazon
+  - pechinchou
+  - achadosdotb
+  - nerdofertas
+  - achadinhos
+  - ninjaofertas
+  - ofertasrelampago
+  - ofertasdodia
+  - cupomorg
 
 filtro:
-  desconto_minimo: 20          # em %
-  aceitar_sem_desconto: false  # true = posta mesmo sem "de/por" no texto
+  desconto_minimo: 20          # em %, vale quando o canal informa o desconto
+  aceitar_sem_desconto: true   # muitos canais só mostram o preço final; true = posta mesmo assim
   preco_maximo: 8000           # em R$
   horas_sem_repetir: 48        # não repete o mesmo produto nesse prazo
   # se tiver alguma palavra daqui no texto, a oferta é descartada
