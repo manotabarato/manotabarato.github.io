@@ -109,9 +109,25 @@ def numero(preco_txt):
 
 
 def extrair_dados(texto):
-    linhas = [RE_EMOJI.sub("", l).strip(" -•*:|") for l in texto.splitlines()]
+    linhas = [RE_EMOJI.sub("", l).strip(" -•*:|⁠") for l in texto.splitlines()]
     linhas = [l for l in linhas if l and not l.lower().startswith("http")]
-    nome = linhas[0] if linhas else ""
+    nome = ""
+    # canais como o Pechinchou marcam o nome do produto com "•"
+    for bruta in texto.splitlines():
+        if bruta.strip().startswith("•"):
+            candidato = RE_EMOJI.sub("", bruta).strip(" -•*:|⁠")
+            if len(candidato) >= 8:
+                nome = candidato
+                break
+    for l in ([] if nome else linhas[:8]):
+        letras = [c for c in l if c.isalpha()]
+        so_maiusculas = letras and sum(c.isupper() for c in letras) / len(letras) > 0.8
+        ruim = any(p in l.lower() for p in ("r$", "%", "http", "cupom", "frete", "achado", "aproveite"))
+        if len(letras) >= 8 and not so_maiusculas and not ruim:
+            nome = l
+            break
+    if not nome and linhas:
+        nome = linhas[0]
 
     precos = [numero(p) for p in RE_PRECO.findall(texto)]
     preco_de = preco_por = None
@@ -122,12 +138,17 @@ def extrair_dados(texto):
     elif precos:
         preco_por = precos[0]
 
+    # o desconto é sempre calculado pelos preços que vão no post, para nunca
+    # mostrar um "% OFF" que não bate com o "de/por"
     desconto = None
-    pct = RE_PORCENTO.search(texto)
-    if pct:
-        desconto = int(pct.group(1))
-    elif preco_de and preco_por:
+    if preco_de and preco_por:
         desconto = round((1 - preco_por / preco_de) * 100)
+    elif not preco_de:
+        pct = RE_PORCENTO.search(texto)
+        if pct:
+            desconto = int(pct.group(1))
+    if desconto is not None and desconto <= 0:
+        desconto = None
 
     cupom = None
     achado = RE_CUPOM.search(texto)
@@ -181,13 +202,26 @@ def resolver_link(url):
     try:
         r = requests.get(url, headers=NAVEGADOR, timeout=15, allow_redirects=True)
         caminho = [h.url for h in r.history] + [r.url]
-    except requests.RequestException:
+        if "location" in {k.lower() for k in r.headers}:
+            caminho.append(r.headers.get("Location", ""))
+        corpo = r.text[:200000].replace("\\/", "/") if "html" in r.headers.get("Content-Type", "") else ""
+    except requests.RequestException as e:
+        log(f"    link {url}: erro ao abrir ({e})")
         return None
     for etapa in caminho:
         if dominio(etapa).endswith("amazon.com.br"):
             asin = achar_asin(etapa)
             if asin:
                 return asin
+    # encurtadores que redirecionam por JavaScript ou meta refresh:
+    # procura o link da Amazon dentro da própria página
+    achado = re.search(r"https?://(?:www\.)?amazon\.com\.br/[^\s\"'<>]*", corpo)
+    if achado and achar_asin(achado.group(0)):
+        return achar_asin(achado.group(0))
+    curto = re.search(r"https?://(?:amzn\.to|a\.co)/[^\s\"'<>]+", corpo)
+    if curto and curto.group(0) != url:
+        return resolver_link(curto.group(0))
+    log(f"    link {url}: terminou em {r.url} (status {r.status_code})")
     return None
 
 
@@ -198,7 +232,9 @@ def link_afiliado(asin):
 def asin_da_mensagem(msg):
     for url in msg["links"][:4]:
         d = dominio(url)
-        if d.startswith("t.me") or d.endswith("telegram.org"):
+        ignorar = ("t.me", "telegram.org", "instagram.com", "shopee.com.br",
+                   "aliexpress.com", "mercadolivre.com", "magazineluiza", "whatsapp.com")
+        if any(i in d for i in ignorar):
             continue
         asin = resolver_link(url)
         if asin:
