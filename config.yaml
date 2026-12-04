@@ -42,7 +42,7 @@ filtro:
 
 publicacao:
   modo: rascunho        # rascunho (você aprova no Buffer) ou automatico (posta direto)
-  posts_por_rodada: 2   # o bot roda a cada 30 min
+  posts_por_rodada: 2   # o bot roda a cada 20 min
   hora_inicio: 8        # horário de Brasília
   hora_fim: 23
 
