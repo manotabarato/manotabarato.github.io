@@ -3,7 +3,7 @@ Bot "Mano, Tá Barato"
 Garimpa ofertas da Amazon em canais públicos do Telegram, troca o link pela
 nossa tag de afiliado e envia o post para o Buffer publicar no X.
 
-Roda a cada 30 minutos pelo GitHub Actions (ver .github/workflows/bot.yml).
+Roda a cada 20 minutos, acionado pelo cron-job.org (ver .github/workflows/bot.yml).
 Configurações ficam em config.yaml. A memória fica em historico.json.
 """
 
@@ -140,13 +140,11 @@ def extrair_dados(texto):
 
     # o desconto é sempre calculado pelos preços que vão no post, para nunca
     # mostrar um "% OFF" que não bate com o "de/por"
+    # sem preço "de", não mostramos % (o canal costuma escrever "até 49% OFF"
+    # da campanha, e não do produto)
     desconto = None
     if preco_de and preco_por:
         desconto = round((1 - preco_por / preco_de) * 100)
-    elif not preco_de:
-        pct = RE_PORCENTO.search(texto)
-        if pct:
-            desconto = int(pct.group(1))
     if desconto is not None and desconto <= 0:
         desconto = None
 
@@ -176,6 +174,14 @@ def passa_no_filtro(dados, texto):
             return False, "sem desconto informado"
     elif dados["desconto"] < f["desconto_minimo"]:
         return False, f"desconto {dados['desconto']}% abaixo do mínimo"
+    elif dados["desconto"] > f.get("desconto_maximo", 80):
+        return False, f"desconto {dados['desconto']}% bom demais, provável erro de leitura"
+    if len(dados["nome"]) < 15 or len(dados["nome"].split()) < 3:
+        return False, f"nome curto demais ({dados['nome']!r})"
+    genericos = ("custo-benefício", "custo benefício", "imperdível", "corre", "olha isso",
+                 "promoção", "oferta", "achado", "preço baixo", "menor preço")
+    if any(dados["nome"].lower().startswith(g) for g in genericos):
+        return False, f"nome parece chamada, não produto ({dados['nome']!r})"
     if dados["preco_por"] > f.get("preco_maximo", 10**9):
         return False, "preço acima do máximo"
     return True, "ok"
