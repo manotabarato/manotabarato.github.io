@@ -129,7 +129,11 @@ def extrair_dados(texto):
     if not nome and linhas:
         nome = linhas[0]
 
-    precos = [numero(p) for p in RE_PRECO.findall(texto)]
+    # tira parcelas ("10x de R$ 19,90") e valores de cupom ("R$ 20 OFF"),
+    # que não são o preço do produto
+    so_precos = re.sub(r"\d{1,2}\s?x\s?(?:de\s)?R\$\s?[\d.,]+", " ", texto, flags=re.IGNORECASE)
+    so_precos = re.sub(r"R\$\s?[\d.,]+\s?(?:OFF|de desconto|de cashback)", " ", so_precos, flags=re.IGNORECASE)
+    precos = [numero(p) for p in RE_PRECO.findall(so_precos)]
     preco_de = preco_por = None
     if len(precos) >= 2:
         preco_de, preco_por = max(precos[:3]), min(precos[:3])
