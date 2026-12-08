@@ -4,10 +4,11 @@ Garimpa ofertas da Amazon em canais públicos do Telegram, troca o link pela
 nossa tag de afiliado e envia o post para o Buffer publicar no X.
 
 Roda a cada 20 minutos, acionado pelo cron-job.org (ver .github/workflows/bot.yml).
-Versão 7.
+Versão 9 (Amazon + Shopee + frase por IA + leitura de preço linha a linha).
 Configurações ficam em config.yaml. A memória fica em historico.json.
 """
 
+import hashlib
 import json
 import os
 import random
@@ -29,6 +30,13 @@ ARQ_HISTORICO = PASTA / "historico.json"
 
 BUFFER_URL = "https://api.buffer.com"
 BUFFER_KEY = os.environ.get("BUFFER_API_KEY", "").strip()
+
+SHOPEE_URL = "https://open-api.affiliate.shopee.com.br/graphql"
+SHOPEE_APP_ID = os.environ.get("SHOPEE_APP_ID", "").strip()
+SHOPEE_SECRET = os.environ.get("SHOPEE_SECRET", "").strip()
+
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
 NAVEGADOR = {
     "User-Agent": (
@@ -84,6 +92,11 @@ def ler_canal(canal):
         caixa_texto = bloco.select_one("div.tgme_widget_message_text")
         if not caixa_texto:
             continue
+        # preço riscado (<s>) é o preço "de": marca para não confundir
+        for riscado in caixa_texto.select("s, del, strike"):
+            conteudo = riscado.get_text(" ", strip=True)
+            if "R$" in conteudo and not conteudo.lower().startswith("de"):
+                riscado.string = "De " + conteudo
         texto = caixa_texto.get_text("\n", strip=True)
         links = [a["href"] for a in caixa_texto.select("a[href]") if a["href"].startswith("http")]
         links += re.findall(r"https?://\S+", texto)
@@ -109,6 +122,60 @@ def numero(preco_txt):
     return float(preco_txt.replace(".", "").replace(",", "."))
 
 
+# linhas com estas palavras falam de preço, mas não são o preço do produto
+# ("Custa quase R$30", "saindo a R$20 cada", "saiu de R$179 para R$190", "10x de R$19")
+RUIDO_PRECO = ("cada", "quase", "saindo", "partir de", "até r$", "menos de", "mais de",
+               "acima de", "abaixo de", "já foi", "histórico", "historico", "menor preço",
+               "média", "frete", "compre", "leve ", "unidade", "cashback", " off",
+               "economize", "economia", "parcela", "sem juros", "x de r$", "x r$",
+               "saiu de", "subiu", "caiu", "custava", "custa", "por mês", "/mês",
+               "assinatura", "prime", "desconto de", "de desconto", "cupom de r$")
+RE_PARCELA = re.compile(r"\d{1,2}\s?x\s?(?:de\s)?R\$", re.IGNORECASE)
+RE_DE_POR = re.compile(r"\bde:?\s*R\$\s?([\d.,]+)[^\n]*?\b(?:por|→|->|para):?\s*R\$\s?([\d.,]+)",
+                       re.IGNORECASE)
+
+
+def ler_precos(texto):
+    """Acha o preço "de" e o preço "por" olhando linha por linha.
+    Só aceita como "de" um preço riscado ou escrito "De R$"; o "por" é o primeiro
+    preço "limpo" (linha de preço, sem conversa em volta). Na dúvida, fica sem o "de"."""
+    brutas = texto.splitlines()
+    # no Pechinchou a manchete vem antes da linha "•" e costuma ter preço de conversa
+    inicio = 0
+    for i, b in enumerate(brutas):
+        if b.strip().startswith("•"):
+            inicio = i + 1
+            break
+    preco_de = preco_por = None
+    for bruta in brutas[inicio:]:
+        linha = RE_EMOJI.sub("", bruta).strip(" -•*:|\u2060")
+        baixo = linha.lower()
+        if "R$" not in linha or RE_PARCELA.search(linha):
+            continue
+        junto = RE_DE_POR.search(linha)
+        if junto and not any(r in baixo for r in RUIDO_PRECO):
+            return numero(junto.group(1)), numero(junto.group(2))
+        valores = [numero(v) for v in RE_PRECO.findall(linha)]
+        if not valores:
+            continue
+        if re.match(r"^(de|era|antes)\b", baixo):
+            resto = re.sub(r"^(de|era|antes)\b", "", baixo)
+            if preco_de is None and not any(r in resto for r in RUIDO_PRECO):
+                preco_de = valores[0]
+                if len(valores) >= 2 and preco_por is None:
+                    preco_por = valores[1]
+            continue
+        if any(r in baixo for r in RUIDO_PRECO):
+            continue
+        if preco_por is None:
+            preco_por = valores[0]
+    if preco_de is not None and preco_por is not None and preco_de <= preco_por:
+        preco_de = None
+    if preco_por is None:
+        preco_de = None
+    return preco_de, preco_por
+
+
 def extrair_dados(texto):
     linhas = [RE_EMOJI.sub("", l).strip(" -•*:|\u2060") for l in texto.splitlines()]
     linhas = [l for l in linhas if l and not l.lower().startswith("http")]
@@ -130,18 +197,7 @@ def extrair_dados(texto):
     if not nome and linhas:
         nome = linhas[0]
 
-    # tira parcelas ("10x de R$ 19,90") e valores de cupom ("R$ 20 OFF"),
-    # que não são o preço do produto
-    so_precos = re.sub(r"\d{1,2}\s?x\s?(?:de\s)?R\$\s?[\d.,]+", " ", texto, flags=re.IGNORECASE)
-    so_precos = re.sub(r"R\$\s?[\d.,]+\s?(?:OFF|de desconto|de cashback)", " ", so_precos, flags=re.IGNORECASE)
-    precos = [numero(p) for p in RE_PRECO.findall(so_precos)]
-    preco_de = preco_por = None
-    if len(precos) >= 2:
-        preco_de, preco_por = max(precos[:3]), min(precos[:3])
-        if preco_de == preco_por:
-            preco_de = None
-    elif precos:
-        preco_por = precos[0]
+    preco_de, preco_por = ler_precos(texto)
 
     # o desconto é sempre calculado pelos preços que vão no post, para nunca
     # mostrar um "% OFF" que não bate com o "de/por"
@@ -184,6 +240,8 @@ def passa_no_filtro(dados, texto):
         return False, "fora do nicho"
     if not dados["preco_por"]:
         return False, "sem preço"
+    if re.search(r"(comprando|na compra de|compre|leve)\s+\d+\s*(unidades|un\b|itens|peças)?", minusculo):
+        return False, "preço só vale comprando várias unidades"
     if dados["desconto"] is None:
         if not f.get("aceitar_sem_desconto", False):
             return False, "sem desconto informado"
@@ -196,9 +254,14 @@ def passa_no_filtro(dados, texto):
     genericos = ("custo-benefício", "custo benefício", "imperdível", "corre", "olha isso",
                  "promoção", "oferta", "achado", "preço baixo", "menor preço",
                  "bateria de", "resposta tátil", "ideal para", "perfeito para", "conforto",
-                 "design", "tecnologia", "qualidade", "som ", "tela ")
+                 "design", "tecnologia", "qualidade", "som ", "tela ", "preço", "desconto",
+                 "economia", "barato", "super ", "mega ", "kit com tudo",
+                 "inclui", "modos de", "modo ", "com ", "para ", "pra ", "remove",
+                 "garante", "possui", "conta com", "acompanha", "compatível", "funciona")
     if any(dados["nome"].lower().startswith(g) for g in genericos):
         return False, f"nome parece chamada, não produto ({dados['nome']!r})"
+    if any(t in dados["nome"].lower() for t in ("a partir de", "a partir do", "até ")):
+        return False, f"nome é chamada de campanha ({dados['nome']!r})"
     letras = [c for c in dados["nome"] if c.isalpha()]
     if letras and sum(c.isupper() for c in letras) / len(letras) > 0.7:
         return False, f"nome todo em maiúsculas, costuma ser chamada ({dados['nome']!r})"
@@ -255,17 +318,110 @@ def link_afiliado(asin):
     return f"https://www.amazon.com.br/dp/{asin}?tag={CONFIG['amazon_tag']}"
 
 
-def asin_da_mensagem(msg):
+# ---- Shopee
+
+RE_SHOPEE_ITEM = [
+    re.compile(r"shopee\.com\.br/product/(\d+)/(\d+)"),
+    re.compile(r"-i\.(\d+)\.(\d+)"),
+    re.compile(r"shopee\.com\.br/[^/?#]+/(\d+)/(\d+)"),
+]
+
+
+def shopee_ligada():
+    return CONFIG.get("lojas", {}).get("shopee", False) and SHOPEE_APP_ID and SHOPEE_SECRET
+
+
+def achar_item_shopee(url):
+    from urllib.parse import unquote
+    url = unquote(unquote(url))
+    for regex in RE_SHOPEE_ITEM:
+        achado = regex.search(url)
+        if achado:
+            return achado.group(1), achado.group(2)
+    return None
+
+
+def resolver_shopee(url):
+    """Segue o link curto da Shopee até o produto e devolve (loja, item)."""
+    item = achar_item_shopee(url)
+    if item:
+        return item
+    try:
+        r = requests.get(url, headers=NAVEGADOR, timeout=15, allow_redirects=True)
+    except requests.RequestException as e:
+        log(f"    link {url}: erro ao abrir ({e})")
+        return None
+    for etapa in [h.url for h in r.history] + [r.url, r.headers.get("Location", "")]:
+        item = achar_item_shopee(etapa or "")
+        if item:
+            return item
+    corpo = r.text[:200000] if "html" in r.headers.get("Content-Type", "") else ""
+    item = achar_item_shopee(corpo)
+    if item:
+        return item
+    log(f"    link {url}: não achei o produto da Shopee (terminou em {r.url}, status {r.status_code})")
+    return None
+
+
+def shopee_api(query):
+    corpo = json.dumps({"query": query}, separators=(",", ":"))
+    ts = str(int(time.time()))
+    assinatura = hashlib.sha256((SHOPEE_APP_ID + ts + corpo + SHOPEE_SECRET).encode()).hexdigest()
+    r = requests.post(
+        SHOPEE_URL,
+        data=corpo,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"SHA256 Credential={SHOPEE_APP_ID}, Timestamp={ts}, Signature={assinatura}",
+        },
+        timeout=20,
+    )
+    r.raise_for_status()
+    resposta = r.json()
+    if resposta.get("errors"):
+        raise RuntimeError(f"Shopee respondeu com erro: {resposta['errors']}")
+    return resposta["data"]
+
+
+def link_shopee(loja, item):
+    produto = f"https://shopee.com.br/product/{loja}/{item}"
+    query = (
+        'mutation { generateShortLink(input: { originUrl: %s, subIds: ["manotabarato"] }) '
+        "{ shortLink } }" % json.dumps(produto)
+    )
+    return shopee_api(query)["generateShortLink"]["shortLink"]
+
+
+# ---- escolhe a loja de cada mensagem
+
+def produto_da_mensagem(msg):
+    """Devolve (chave, loja, dado) da primeira oferta que dá para converter:
+    ("amazon:ASIN", "amazon", ASIN) ou ("shopee:ITEM", "shopee", (loja, item))."""
+    ignorar = ("t.me", "telegram.org", "instagram.com", "aliexpress.com",
+               "mercadolivre.com", "meli.la", "magazineluiza", "whatsapp.com")
     for url in msg["links"][:4]:
         d = dominio(url)
-        ignorar = ("t.me", "telegram.org", "instagram.com", "shopee.com.br",
-                   "aliexpress.com", "mercadolivre.com", "magazineluiza", "whatsapp.com")
         if any(i in d for i in ignorar):
+            continue
+        if "shopee" in d or d.startswith("shope.ee"):
+            if not shopee_ligada():
+                continue
+            item = resolver_shopee(url)
+            if item:
+                return f"shopee:{item[1]}", "shopee", item
+            continue
+        if not CONFIG.get("lojas", {}).get("amazon", True):
             continue
         asin = resolver_link(url)
         if asin:
-            return asin
+            return f"amazon:{asin}", "amazon", asin
     return None
+
+
+def link_final(loja, dado):
+    if loja == "amazon":
+        return link_afiliado(dado)
+    return link_shopee(*dado)
 
 
 # ---------------------------------------------------------------- etapa 4: criação do post
@@ -313,25 +469,81 @@ COPIES = [
     (("perfume", "barbeador", "oneblade", "aparador", "barba", "desodorante"),
      ["Pra ficar no trato gastando pouco.",
       "Cheiroso e no grau, pagando menos."]),
-    (("air fryer", "fritadeira", "cafeteira", "liquidificador", "micro-ondas", "geladeira", "panela"),
+    (("air fryer", "fritadeira", "cafeteira", "liquidificador", "micro-ondas", "geladeira", "panela",
+      "chaleira", "sanduicheira", "mixer", "batedeira", "processador de alimentos", "grill"),
      ["Facilita a vida na cozinha pagando pouco.",
       "Cozinha equipada sem gastar muito."]),
 ]
 
 
-def escolher_copy(dados):
-    """Frase curta sobre o produto: primeiro a do próprio canal (linha com ✨),
-    senão uma frase pronta pelo tipo de produto."""
+PROMPT_IA = """Você escreve para o perfil "Mano, Tá Barato" no X, que posta ofertas para homens.
+Escreva UMA frase curta (no máximo 95 caracteres) sobre o produto abaixo, destacando o principal
+benefício ou para que ele serve no dia a dia. Tom: parceiro de quebrada, direto, linguagem simples
+do Brasil (pode usar "mano", "brabo", "no grau", mas sem exagerar).
+Regras: não fale de preço, desconto nem frete; não use emoji, hashtag nem aspas; não invente
+números ou especificações que não estejam no texto; responda só com a frase.
+
+Produto: {nome}
+Texto original da oferta (para contexto):
+{texto}"""
+
+
+def frase_ia(dados, texto_original):
+    """Frase de benefício escrita pelo Gemini. Sem chave ou com erro, devolve None."""
+    if not GEMINI_KEY or not CONFIG["post"].get("frase_com_ia", True):
+        return None
+    contexto = RE_EMOJI.sub("", texto_original)
+    contexto = re.sub(r"https?://\S+", "", contexto)[:600]
+    corpo = {
+        "contents": [{"parts": [{"text": PROMPT_IA.format(nome=dados["nome"], texto=contexto)}]}],
+        "generationConfig": {"temperature": 0.9, "maxOutputTokens": 200,
+                             "thinkingConfig": {"thinkingBudget": 0}},
+    }
+    for modelo in CONFIG["post"].get("modelos_ia", ["gemini-flash-latest", "gemini-flash-lite-latest"]):
+        try:
+            r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=30,
+                              headers={"x-goog-api-key": GEMINI_KEY})
+            if r.status_code == 400 and "thinking" in r.text.lower():
+                corpo["generationConfig"].pop("thinkingConfig", None)
+                r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=30,
+                                  headers={"x-goog-api-key": GEMINI_KEY})
+            if r.status_code != 200:
+                log(f"  IA ({modelo}) respondeu {r.status_code}: {r.text[:150]}")
+                continue
+            partes = r.json()["candidates"][0]["content"]["parts"]
+            frase = " ".join(pt.get("text", "") for pt in partes).strip()
+        except Exception as e:
+            log(f"  IA ({modelo}) falhou: {e}")
+            continue
+        frase = RE_EMOJI.sub("", frase).replace("#", "").strip().strip('"\'“”').strip()
+        frase = frase.split("\n")[0].strip()
+        if not frase or "R$" in frase or "%" in frase or len(frase) > 120:
+            log(f"  IA devolveu frase fora do padrão: {frase!r}")
+            return None
+        if frase[-1] not in ".!?":
+            frase += "."
+        return frase
+    return None
+
+
+def escolher_copy(dados, texto_original=""):
+    """Frase sobre o produto, em ordem de preferência:
+    1) escrita pela IA (Gemini), 2) a do próprio canal (linha com ✨),
+    3) uma frase pronta pelo tipo de produto."""
+    frase = frase_ia(dados, texto_original)
+    if frase:
+        return frase
     if dados.get("descricao"):
         return dados["descricao"]
-    nome = f" {dados['nome'].lower()} "
+    nome = dados["nome"].lower()
     for palavras, frases in COPIES:
-        if any(p in nome for p in palavras):
+        # palavra inteira: "game" não pode casar com "desligamento"
+        if any(re.search(r"(?<!\w)" + re.escape(p.strip()) + r"(?!\w)", nome) for p in palavras):
             return random.choice(frases)
     return None
 
 
-def montar_post(dados, link):
+def montar_post(dados, link, texto_original=""):
     p = CONFIG["post"]
     abertura = random.choice(p["aberturas"])
     emoji = random.choice(p["emojis"])
@@ -346,7 +558,7 @@ def montar_post(dados, link):
     if dados["desconto"]:
         linha_preco += f" ({dados['desconto']}% OFF)"
 
-    copy = escolher_copy(dados) if p.get("usar_copy", True) else None
+    copy = escolher_copy(dados, texto_original) if p.get("usar_copy", True) else None
 
     fim = []
     if dados["cupom"]:
@@ -366,6 +578,12 @@ def montar_post(dados, link):
         return len(texto) - len(link) + 23
 
     nome = dados["nome"]
+    # nome muito comprido (título de anúncio) fica cansativo: corta em ~80 caracteres
+    if len(nome) > 80:
+        nome = nome[:80].rsplit(" ", 1)[0].rstrip(" ,-") + "…"
+    # a frase do produto é prioridade: primeiro encurta o nome, só depois tira a frase
+    while copy and tamanho(montar(nome, copy)) > 280 and len(nome) > 45:
+        nome = nome[: len(nome) - 5].rsplit(" ", 1)[0].rstrip(" ,-…") + "…"
     if copy and tamanho(montar(nome, copy)) > 280:
         copy = None
     while tamanho(montar(nome, copy)) > 280 and len(nome) > 20:
@@ -471,22 +689,28 @@ def rodada(teste=False):
             if not ok:
                 log(f"  #{msg['id']} descartada: {motivo}")
                 continue
-            asin = asin_da_mensagem(msg)
-            if not asin:
-                log(f"  #{msg['id']} descartada: não é da Amazon")
+            produto = produto_da_mensagem(msg)
+            if not produto:
+                log(f"  #{msg['id']} descartada: não é de uma loja que convertemos")
                 continue
-            if historico["postados"].get(asin, "") > janela:
-                log(f"  #{msg['id']} descartada: {asin} já postado")
+            chave, loja, dado = produto
+            if historico["postados"].get(chave, "") > janela:
+                log(f"  #{msg['id']} descartada: {chave} já postado")
                 continue
-            candidatas.append((dados, asin, msg))
+            candidatas.append((dados, chave, loja, dado, msg))
 
     candidatas.sort(key=lambda c: c[0]["desconto"] or 0, reverse=True)
     escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"]]
     log(f"{len(candidatas)} oferta(s) aprovada(s), enviando {len(escolhidas)}")
 
     canal_x = None if teste else achar_canal_x(historico)
-    for dados, asin, msg in escolhidas:
-        texto = montar_post(dados, link_afiliado(asin))
+    for dados, chave, loja, dado, msg in escolhidas:
+        try:
+            link = link_final(loja, dado)
+        except Exception as e:
+            log(f"  Falha ao gerar o link de {chave}: {e}")
+            continue
+        texto = montar_post(dados, link, msg["texto"])
         if teste:
             print("-" * 40)
             print(texto)
@@ -494,11 +718,11 @@ def rodada(teste=False):
             continue
         try:
             post_id = enviar_buffer(canal_x, texto, msg["foto"])
-            historico["postados"][asin] = agora.isoformat()
-            log(f"  Enviado ao Buffer: {asin} (post {post_id})")
+            historico["postados"][chave] = agora.isoformat()
+            log(f"  Enviado ao Buffer: {chave} (post {post_id})")
             time.sleep(3)
         except Exception as e:
-            log(f"  Falha ao enviar {asin}: {e}")
+            log(f"  Falha ao enviar {chave}: {e}")
 
     if not teste:
         salvar_historico(historico)
