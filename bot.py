@@ -4,6 +4,7 @@ Garimpa ofertas da Amazon em canais públicos do Telegram, troca o link pela
 nossa tag de afiliado e envia o post para o Buffer publicar no X.
 
 Roda a cada 20 minutos, acionado pelo cron-job.org (ver .github/workflows/bot.yml).
+Versão 7.
 Configurações ficam em config.yaml. A memória fica em historico.json.
 """
 
@@ -43,7 +44,7 @@ RE_PRECO = re.compile(r"R\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d{2})?|\d+(?:,\d{2})?)")
 RE_PORCENTO = re.compile(r"(\d{1,2})\s?%\s?(?:OFF|off|de desconto)")
 RE_CUPOM = re.compile(r"cupo[mn]s?\s*[:\-]?\s*([A-Z0-9]{4,20})", re.IGNORECASE)
 RE_EMOJI = re.compile(
-    "[\U0001F000-\U0001FAFF\U00002600-\U000027BF\U0001F1E6-\U0001F1FF‍️]+"
+    "[\U0001F000-\U0001FAFF\U00002600-\U000027BF\U0001F1E6-\U0001F1FF\u200d\ufe0f]+"
 )
 
 
@@ -109,13 +110,13 @@ def numero(preco_txt):
 
 
 def extrair_dados(texto):
-    linhas = [RE_EMOJI.sub("", l).strip(" -•*:|⁠") for l in texto.splitlines()]
+    linhas = [RE_EMOJI.sub("", l).strip(" -•*:|\u2060") for l in texto.splitlines()]
     linhas = [l for l in linhas if l and not l.lower().startswith("http")]
     nome = ""
     # canais como o Pechinchou marcam o nome do produto com "•"
     for bruta in texto.splitlines():
         if bruta.strip().startswith("•"):
-            candidato = RE_EMOJI.sub("", bruta).strip(" -•*:|⁠")
+            candidato = RE_EMOJI.sub("", bruta).strip(" -•*:|\u2060")
             if len(candidato) >= 8:
                 nome = candidato
                 break
@@ -159,8 +160,18 @@ def extrair_dados(texto):
         if any(ch.isdigit() for ch in codigo) or codigo.isupper():
             cupom = codigo
 
+    # frase de destaque do próprio canal (ex.: Achados do TB usa "✨ ...")
+    descricao = None
+    for bruta in texto.splitlines():
+        b = bruta.strip()
+        if b.startswith("✨"):
+            limpa = RE_EMOJI.sub("", b).strip(" -•*:|")
+            if 15 <= len(limpa) <= 90 and "R$" not in limpa:
+                descricao = limpa.rstrip(".") + "."
+                break
+
     return {"nome": nome, "preco_de": preco_de, "preco_por": preco_por,
-            "desconto": desconto, "cupom": cupom}
+            "desconto": desconto, "cupom": cupom, "descricao": descricao}
 
 
 def passa_no_filtro(dados, texto):
@@ -183,9 +194,14 @@ def passa_no_filtro(dados, texto):
     if len(dados["nome"]) < 15 or len(dados["nome"].split()) < 3:
         return False, f"nome curto demais ({dados['nome']!r})"
     genericos = ("custo-benefício", "custo benefício", "imperdível", "corre", "olha isso",
-                 "promoção", "oferta", "achado", "preço baixo", "menor preço")
+                 "promoção", "oferta", "achado", "preço baixo", "menor preço",
+                 "bateria de", "resposta tátil", "ideal para", "perfeito para", "conforto",
+                 "design", "tecnologia", "qualidade", "som ", "tela ")
     if any(dados["nome"].lower().startswith(g) for g in genericos):
         return False, f"nome parece chamada, não produto ({dados['nome']!r})"
+    letras = [c for c in dados["nome"] if c.isalpha()]
+    if letras and sum(c.isupper() for c in letras) / len(letras) > 0.7:
+        return False, f"nome todo em maiúsculas, costuma ser chamada ({dados['nome']!r})"
     if dados["preco_por"] > f.get("preco_maximo", 10**9):
         return False, "preço acima do máximo"
     return True, "ok"
@@ -259,6 +275,62 @@ def brl(valor):
     return inteiro[:-3] if inteiro.endswith(",00") else inteiro
 
 
+# frase curta por tipo de produto, no tom "Mano, tá barato"
+COPIES = [
+    (("smart tv", " tv ", "televisão", "televisor"),
+     ["Ideal pra maratonar série no quarto sem gastar muito.",
+      "Tela nova pra ver o jogo com a rapaziada."]),
+    (("fone", "headphone", "earbud", "caixa de som", "soundbar", "jbl", "airpods"),
+     ["Som brabo pra treino, busão e rolê.",
+      "Pra curtir o som no talo sem pagar caro."]),
+    (("ps5", "playstation", "xbox", "nintendo", "switch", "jogo ", "game"),
+     ["Pra jogar a noite toda sem pesar no bolso.",
+      "O game que faltava, por um preço honesto."]),
+    (("teclado", "mouse", "headset", "monitor", "gamer", "cadeira gamer", "webcam"),
+     ["Pra deixar o setup no padrão sem quebrar a conta.",
+      "Upgrade no setup com preço de quebrada."]),
+    (("smartphone", "celular", "iphone", "galaxy", "xiaomi", "redmi", "motorola", "moto g"),
+     ["Celular novo sem pagar preço de loja.",
+      "Hora de aposentar o celular de tela trincada."]),
+    (("notebook", "ssd", "memória ram", "processador", "placa de vídeo", "rtx", "ryzen", "tablet", "ipad"),
+     ["Pra trabalhar, estudar ou jogar sem travar.",
+      "Upgrade de respeito com desconto de verdade."]),
+    (("tênis", "tenis", "camisa", "camiseta", "bermuda", "boné", "jaqueta", "moletom", "relógio", "mochila"),
+     ["Pra andar no estilo gastando pouco.",
+      "Visual na régua sem estourar o cartão."]),
+    (("whisky", "gin", "vodka", "cerveja", "vinho", "licor", "cachaça", "energético"),
+     ["Pro fim de semana com a rapaziada. Beba com moderação.",
+      "Abastece o rolê pagando menos. Beba com moderação."]),
+    (("furadeira", "parafusadeira", "ferramenta", "jogo de chaves", "bosch", "makita", "dewalt", "black+decker"),
+     ["Ferramenta boa pra resolver os corre de casa.",
+      "Pra parar de pedir emprestado pro vizinho."]),
+    (("pneu", "automotivo", "carro", "moto", "capacete", "aspirador automotivo"),
+     ["Pra deixar a nave no grau.",
+      "Cuidado com a máquina gastando pouco."]),
+    (("whey", "creatina", "suplemento", "pré-treino", "pre treino", "proteína"),
+     ["Pra manter o shape sem gastar o salário.",
+      "Treino em dia, bolso também."]),
+    (("perfume", "barbeador", "oneblade", "aparador", "barba", "desodorante"),
+     ["Pra ficar no trato gastando pouco.",
+      "Cheiroso e no grau, pagando menos."]),
+    (("air fryer", "fritadeira", "cafeteira", "liquidificador", "micro-ondas", "geladeira", "panela"),
+     ["Facilita a vida na cozinha pagando pouco.",
+      "Cozinha equipada sem gastar muito."]),
+]
+
+
+def escolher_copy(dados):
+    """Frase curta sobre o produto: primeiro a do próprio canal (linha com ✨),
+    senão uma frase pronta pelo tipo de produto."""
+    if dados.get("descricao"):
+        return dados["descricao"]
+    nome = f" {dados['nome'].lower()} "
+    for palavras, frases in COPIES:
+        if any(p in nome for p in palavras):
+            return random.choice(frases)
+    return None
+
+
 def montar_post(dados, link):
     p = CONFIG["post"]
     abertura = random.choice(p["aberturas"])
@@ -268,28 +340,37 @@ def montar_post(dados, link):
     hashtags = ["#publi"] + hashtags[: p.get("quantidade_hashtags", 2)]
 
     if dados["preco_de"]:
-        linha_preco = f"De R$ {brl(dados['preco_de'])} → R$ {brl(dados['preco_por'])}"
+        linha_preco = f"💰 De R$ {brl(dados['preco_de'])} por R$ {brl(dados['preco_por'])}"
     else:
-        linha_preco = f"Por R$ {brl(dados['preco_por'])}"
+        linha_preco = f"💰 Por R$ {brl(dados['preco_por'])}"
     if dados["desconto"]:
         linha_preco += f" ({dados['desconto']}% OFF)"
 
-    partes_fim = []
+    copy = escolher_copy(dados) if p.get("usar_copy", True) else None
+
+    fim = []
     if dados["cupom"]:
-        partes_fim.append(f"🎟 Cupom: {dados['cupom']}")
-    partes_fim.append(f"👉 {link}")
-    partes_fim.append(" ".join(hashtags))
+        fim.append(f"🎟 Cupom: {dados['cupom']}")
+    fim.append(f"👉 {link}")
+    fim.append(" ".join(hashtags))
+
+    def montar(nome, copy):
+        linhas = [f"{abertura} {emoji}", "", nome]
+        if copy:
+            linhas += ["", f"🔥 {copy}"]
+        linhas += ["", linha_preco, ""] + fim
+        return "\n".join(linhas)
 
     # o X conta qualquer link como 23 caracteres
-    def tamanho(nome):
-        texto = "\n".join([f"{abertura} {emoji}", "", nome, linha_preco, ""] + partes_fim)
+    def tamanho(texto):
         return len(texto) - len(link) + 23
 
     nome = dados["nome"]
-    while tamanho(nome) > 280 and len(nome) > 20:
+    if copy and tamanho(montar(nome, copy)) > 280:
+        copy = None
+    while tamanho(montar(nome, copy)) > 280 and len(nome) > 20:
         nome = nome[: len(nome) - 5].rstrip() + "…"
-
-    return "\n".join([f"{abertura} {emoji}", "", nome, linha_preco, ""] + partes_fim)
+    return montar(nome, copy)
 
 
 # ---------------------------------------------------------------- etapa 5: Buffer
