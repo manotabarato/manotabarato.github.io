@@ -1,7 +1,7 @@
 name: Bot Mano Ta Barato
 
 on:
-  workflow_dispatch:
+  workflow_dispatch:          # botão "Run workflow" para rodar na hora
 
 permissions:
   contents: write
@@ -27,6 +27,9 @@ jobs:
       - name: Rodar o bot
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFERAPIKEY }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python bot.py
 
       - name: Salvar o histórico
