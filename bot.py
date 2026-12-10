@@ -793,6 +793,7 @@ def montar_post(dados, link, texto_original="", loja="amazon"):
 ULTIMO_POST = {}
 
 NOME_LOJA = {"amazon": "Amazon", "mercadolivre": "Mercado Livre", "shopee": "Shopee"}
+COMPRAR_NA = {"amazon": "na Amazon", "mercadolivre": "no Mercado Livre", "shopee": "na Shopee"}
 
 
 def montar_post_telegram(dados, link, loja):
@@ -819,7 +820,7 @@ def montar_post_telegram(dados, link, loja):
         linhas.append(f"🎟 Cupom: <code>{e(dados['cupom'])}</code>")
     linhas += ["", f"🛍 {NOME_LOJA.get(loja, loja)} · preço visto agora, pode mudar a qualquer momento"]
     linhas.append("#publi")
-    botao = {"inline_keyboard": [[{"text": f"🛒 Comprar na {NOME_LOJA.get(loja, loja)}", "url": link}]]}
+    botao = {"inline_keyboard": [[{"text": f"🛒 Comprar {COMPRAR_NA.get(loja, loja)}", "url": link}]]}
     return "\n".join(linhas), botao
 
 
