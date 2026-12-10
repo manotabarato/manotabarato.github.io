@@ -117,6 +117,11 @@ post:
   hashtags: ["#ofertas", "#promoção", "#achadinhos", "#amazon", "#desconto"]
   quantidade_hashtags: 2
 
+# canal do Telegram: cada oferta que sai no X também vai pro canal (precisa do segredo TELEGRAM_TOKEN)
+telegram:
+  ligado: true
+  canal: "@manotabarato"
+
 # conferência na hora de postar: o bot abre o produto de novo e usa o preço de agora
 conferencia:
   folga: 0.10            # aceita até 10% acima do preço anunciado no canal

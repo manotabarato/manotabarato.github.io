@@ -38,6 +38,8 @@ SHOPEE_APP_ID = os.environ.get("SHOPEE_APP_ID", "").strip()
 SHOPEE_SECRET = os.environ.get("SHOPEE_SECRET", "").strip()
 
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
 NAVEGADOR = {
@@ -74,6 +76,7 @@ def salvar_historico(h):
     # guarda só os produtos dos últimos 7 dias para o arquivo não crescer
     limite = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
     h["postados"] = {k: v for k, v in h.get("postados", {}).items() if v > limite}
+    h["telegram_postados"] = {k: v for k, v in h.get("telegram_postados", {}).items() if v > limite}
     ARQ_HISTORICO.write_text(json.dumps(h, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
@@ -753,6 +756,7 @@ def montar_post(dados, link, texto_original="", loja="amazon"):
         linha_preco += f" ({dados['desconto']}% OFF)"
 
     copy = escolher_copy(dados, texto_original) if p.get("usar_copy", True) else None
+    ULTIMO_POST.update(abertura=abertura, emoji=emoji, copy=copy)
 
     fim = []
     if dados["cupom"]:
@@ -783,6 +787,64 @@ def montar_post(dados, link, texto_original="", loja="amazon"):
     while tamanho(montar(nome, copy)) > 280 and len(nome) > 20:
         nome = nome[: len(nome) - 5].rstrip() + "…"
     return montar(nome, copy)
+
+
+# a abertura e a frase escolhidas para o X são reaproveitadas no Telegram
+ULTIMO_POST = {}
+
+NOME_LOJA = {"amazon": "Amazon", "mercadolivre": "Mercado Livre", "shopee": "Shopee"}
+
+
+def montar_post_telegram(dados, link, loja):
+    """Legenda (HTML) e botão do post no canal do Telegram."""
+    e = html.escape
+    abertura = ULTIMO_POST.get("abertura", "Mano, tá barato")
+    emoji = ULTIMO_POST.get("emoji", "🔥")
+    copy = ULTIMO_POST.get("copy")
+    nome = dados["nome"]
+    if len(nome) > 140:
+        nome = nome[:140].rsplit(" ", 1)[0].rstrip(" ,-") + "…"
+
+    linhas = [f"<b>{e(abertura)} {emoji}</b>", "", e(nome)]
+    if copy:
+        linhas += ["", f"🔥 {e(copy)}"]
+    linhas.append("")
+    if dados["preco_de"]:
+        linhas.append(f"❌ <s>R$ {brl(dados['preco_de'])}</s>")
+    preco = f"✅ <b>R$ {brl(dados['preco_por'])}</b>"
+    if dados["desconto"]:
+        preco += f"  ({dados['desconto']}% OFF)"
+    linhas.append(preco)
+    if dados["cupom"]:
+        linhas.append(f"🎟 Cupom: <code>{e(dados['cupom'])}</code>")
+    linhas += ["", f"🛍 {NOME_LOJA.get(loja, loja)} · preço visto agora, pode mudar a qualquer momento"]
+    linhas.append("#publi")
+    botao = {"inline_keyboard": [[{"text": f"🛒 Comprar na {NOME_LOJA.get(loja, loja)}", "url": link}]]}
+    return "\n".join(linhas), botao
+
+
+def telegram(metodo, dados):
+    r = requests.post(f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/{metodo}", json=dados, timeout=30)
+    resposta = r.json()
+    if not resposta.get("ok"):
+        raise RuntimeError(f"Telegram recusou: {resposta.get('description')}")
+    return resposta["result"]
+
+
+def telegram_ligado():
+    return bool(TELEGRAM_TOKEN and CONFIG.get("telegram", {}).get("ligado"))
+
+
+def enviar_telegram(legenda, botao, foto):
+    canal = CONFIG["telegram"]["canal"]
+    base = {"chat_id": canal, "parse_mode": "HTML", "reply_markup": botao}
+    if foto:
+        try:
+            return telegram("sendPhoto", {**base, "photo": foto, "caption": legenda})["message_id"]
+        except Exception as e:  # foto expirada ou recusada: vai só o texto
+            log(f"  Telegram não aceitou a foto ({e}); enviando só o texto")
+    return telegram("sendMessage", {**base, "text": legenda,
+                                    "link_preview_options": {"is_disabled": True}})["message_id"]
 
 
 # ---------------------------------------------------------------- etapa 5: Buffer
@@ -1432,12 +1494,24 @@ def rodada(teste=False):
             log(f"  Falha ao gerar o link de {chave}: {e}")
             continue
         texto = montar_post(dados, link, msg["texto"], loja)
+        legenda_tg, botao_tg = montar_post_telegram(dados, link, loja)
         if teste:
             print("-" * 40)
             print(texto)
             print(f"[foto: {msg['foto']}]")
+            print("--- telegram ---")
+            print(legenda_tg)
+            print(f"[botão: {botao_tg['inline_keyboard'][0][0]['text']} -> {link}]")
             postadas.add(chave)
             continue
+        # canal do Telegram: independente do X (se o Buffer falhar, o canal recebe igual)
+        if telegram_ligado() and historico.setdefault("telegram_postados", {}).get(chave, "") <= janela:
+            try:
+                mid = enviar_telegram(legenda_tg, botao_tg, msg["foto"])
+                historico["telegram_postados"][chave] = agora.isoformat()
+                log(f"  Enviado ao Telegram: {chave} (mensagem {mid})")
+            except Exception as e:
+                log(f"  Falha ao enviar {chave} ao Telegram: {e}")
         try:
             post_id = enviar_buffer(canal_x, texto, msg["foto"])
             historico["postados"][chave] = agora.isoformat()
