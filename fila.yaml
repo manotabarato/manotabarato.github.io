@@ -1,3 +1,277 @@
 # Fila de posts de engajamento (memes, perguntas). Só entra aqui o que foi aprovado.
-# Cada item: id, texto e, se tiver, imagem (arquivo em fila/imagens/).
-[]
+# O bot posta na ordem, 1 por horário de pico (config engajamento). Imagens em fila/imagens/.
+- id: 207
+  tipo: humor
+  texto: '"Frete grátis acima de R$ 79"
+
+
+    Eu com R$ 62 no carrinho, caçando qualquer coisa de R$ 17 que eu nem preciso:'
+  imagem: 207.jpg
+- id: 231
+  tipo: dezembro
+  texto: 'Faltam 2 semanas pro Natal e tem gente que ainda não comprou nada.
+
+
+    Calma que a gente posta oferta todo dia. Só não vai deixar pro dia 24, que aí nem milagre de Natal resolve o frete.'
+- id: 201
+  tipo: humor
+  texto: 'Black Friday: comprei 6 coisas que eu não precisava porque tava 40% off.
+
+    Dezembro: tô precisando de 6 coisas e não tenho mais um real.
+
+
+    Planejamento financeiro nível mano.'
+- id: 203
+  tipo: isso_ou_aquilo
+  texto: 'Caiu o 13º. Você:
+
+
+    A) paga as contas
+
+    B) troca de celular
+
+    C) faz um churrasco que a quebrada vai lembrar até 2030
+
+
+    Responde aí, sem mentir.'
+- id: 202
+  tipo: humor
+  texto: Todo mês o mesmo plano infalível.
+  imagem: 202.jpg
+- id: 204
+  tipo: vida_de_mano
+  texto: 'Todo mano tem na gaveta:
+
+    3 carregadores quebrados
+
+    1 que só funciona torto
+
+    e um cabo que ninguém sabe de onde veio
+
+
+    Fala que não é verdade.'
+- id: 205
+  tipo: futebol
+  texto: 'Flamengo campeão brasileiro e o torcedor rival já tá procurando camisa de outro time na promoção.
+
+
+    Calma, mano. Pelo menos a camisa da temporada que vem vai ter desconto até março.'
+- id: 211
+  tipo: futebol
+  texto: 'Torcedor esperando o time anunciar um reforço com menos de 30 anos e que não esteja voltando de lesão:'
+  imagem: 211.jpg
+- id: 206
+  tipo: pergunta
+  texto: 'Qual foi a pior compra que você já fez achando que tava barato?
+
+
+    Eu começo: comprei um fone de R$ 19 que durou o tempo exato do frete.'
+- id: 208
+  tipo: dezembro
+  texto: 'Amigo secreto com limite de R$ 50 e sempre tem um que aparece com uma caneca escrito "melhor pai do mundo".
+
+
+    Mano, você nem tem filho.'
+- id: 214
+  tipo: dezembro
+  texto: 'Papai Noel chegando no Natal brasileiro de roupa de lã, barba e gorro, com 38 graus:'
+  imagem: 214.jpg
+- id: 209
+  tipo: isso_ou_aquilo
+  texto: 'R$ 2.000 na mão. Só pode escolher um:
+
+
+    PS5 parcelado
+
+    ou
+
+    PC gamer usado à vista
+
+
+    Briga nos comentários, que hoje é dia.'
+- id: 210
+  tipo: vida_de_mano
+  texto: 'Ninguém:
+
+    Absolutamente ninguém:
+
+    Eu às 2h da manhã: comparando 7 airfryers que eu não vou comprar'
+- id: 217
+  tipo: vida_de_mano
+  texto: E o vendedor ainda jura que o da loja é "original".
+  imagem: 217.jpg
+- id: 212
+  tipo: pergunta
+  texto: 'Qual produto você quer que a gente fique de olho no preço?
+
+
+    Manda aí que, quando cair, a gente posta. Sério.'
+- id: 213
+  tipo: humor
+  texto: 'Eu: vou só dar uma olhadinha na Amazon.
+
+    Também eu, 40 minutos depois: carrinho com um suporte de celular pro chuveiro, uma lanterna tática e um kit de 200 parafusos.'
+- id: 221
+  tipo: humor
+  texto: Aqui a gente já sabe qual botão aperta.
+  imagem: 221.jpg
+- id: 215
+  tipo: isso_ou_aquilo
+  texto: 'Fone com fio ou bluetooth?
+
+
+    Fio: nunca acaba a bateria.
+
+    Bluetooth: nunca enrola no bolso.
+
+
+    Escolhe um lado e defende.'
+- id: 216
+  tipo: humor
+  texto: 'A melhor notificação do celular não é mensagem da crush.
+
+
+    É "seu pedido saiu para entrega".'
+- id: 224
+  tipo: dezembro
+  texto: 'Réveillon: roupa branca de R$ 120, cueca amarela da sorte, pulei as 7 ondas.
+
+
+    O ano que vem:'
+  imagem: 224.jpg
+- id: 218
+  tipo: futebol
+  texto: 'Tem 3 tipos de torcedor em dezembro:
+
+
+    1. o que tá comemorando
+
+    2. o que tá contratando
+
+    3. o que tá rezando pra janeiro chegar logo
+
+
+    Qual é o seu?'
+- id: 219
+  tipo: pergunta
+  texto: 'Qual a compra mais útil que você já fez abaixo de R$ 50?
+
+
+    Vale tudo. Quero ver o que é bom de verdade.'
+- id: 227
+  tipo: futebol
+  texto: 'Torcedor esperto não compra a camisa nova de R$ 399,90 no lançamento.
+
+
+    Espera 6 meses e pega por R$ 179,90.'
+  imagem: 227.jpg
+- id: 220
+  tipo: dezembro
+  texto: 'Ceia de Natal:
+
+    o peru: R$ 90
+
+    o tender: R$ 70
+
+    a farofa: R$ 12
+
+
+    E todo mundo vai comer a farofa e falar que o peru tava seco.'
+- id: 222
+  tipo: isso_ou_aquilo
+  texto: 'Presente pra você mesmo no fim do ano:
+
+
+    A) tênis novo
+
+    B) perfume importado
+
+    C) whey e creatina pro "ano que vem eu começo"'
+- id: 230
+  tipo: humor
+  texto: Retrospectiva financeira de 2026.
+  imagem: 230.jpg
+- id: 223
+  tipo: vida_de_mano
+  texto: 'Comprei uma cafeteira pra economizar com café da padaria.
+
+
+    Agora gasto com cápsula, filtro, leite e um moedor que eu nem sabia que existia.
+
+
+    Economia é uma ilusão, mano.'
+- id: 225
+  tipo: pergunta
+  texto: 'Você confia mais em:
+
+
+    produto com 3 mil avaliações e nota 4,2
+
+    ou
+
+    produto com 12 avaliações e nota 5,0
+
+
+    Fala aí o porquê.'
+- id: 226
+  tipo: humor
+  texto: '"De R$ 999 por R$ 331"
+
+
+    Mano, ninguém nunca pagou R$ 999 nisso. Esse "de" é mais fake que perfil de cripto no direct.
+
+
+    Fica esperto e olha o histórico de preço antes de comprar.'
+- id: 228
+  tipo: vida_de_mano
+  texto: 'Quando chega a caixa da encomenda, todo mano vira técnico de desmontagem.
+
+
+    Abre com a chave do carro, guarda o plástico bolha pra estourar depois e joga fora o manual sem ler.'
+- id: 229
+  tipo: isso_ou_aquilo
+  texto: 'Churrasco de fim de ano. Você é o quê?
+
+
+    A) o que fica na churrasqueira
+
+    B) o que só leva o gelo
+
+    C) o que chega quando a carne já acabou
+
+
+    Sem mentir.'
+- id: 232
+  tipo: pergunta
+  texto: 'Você tem R$ 100 pra montar o kit perfeito de fim de semana.
+
+
+    O que entra no carrinho?'
+- id: 233
+  tipo: vida_de_mano
+  texto: 'Meu pai tem o mesmo liquidificador há 20 anos.
+
+    Eu já troquei o meu 3 vezes.
+
+
+    O liquidificador do meu pai? Funcionando até hoje.'
+- id: 234
+  tipo: humor
+  texto: Comprar na promoção é o único esporte em que eu gasto dinheiro e saio sentindo que ganhei.
+- id: 235
+  tipo: futebol
+  texto: 'Fim de temporada e o mano já tá montando o time do Cartola de 2027 na cabeça.
+
+
+    Mano, o campeonato nem começou e você já tá perdendo pra mim.'
+- id: 236
+  tipo: isso_ou_aquilo
+  texto: 'Ar-condicionado ou ventilador potente pra esse calor?
+
+
+    Ar: geladinho, conta de luz assustadora.
+
+    Ventilador: barulho de helicóptero, conta tranquila.
+
+
+    Qual time?'

@@ -86,7 +86,7 @@ publicacao:
 # Posts de engajamento (memes, perguntas) da fila.yaml. Nos horários abaixo, 1 post da
 # fila sai no lugar de uma oferta. Só ligar depois de aprovar o lote.
 engajamento:
-  ligado: false
+  ligado: true
   horarios: [8, 12, 18, 21]   # horário de Brasília
 
 # Categorias que combinam com o público do perfil: ganham pontos na nota da oferta.
