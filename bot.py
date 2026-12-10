@@ -99,6 +99,8 @@ def ler_canal(canal):
             if "R$" in conteudo and not conteudo.lower().startswith("de"):
                 riscado.string = "De " + conteudo
         texto = caixa_texto.get_text("\n", strip=True)
+        # alguns canais escondem caracteres invisíveis no meio das palavras
+        texto = re.sub("[⁠​­﻿]", "", texto)
         links = [a["href"] for a in caixa_texto.select("a[href]") if a["href"].startswith("http")]
         links += re.findall(r"https?://\S+", texto)
         foto = None
@@ -192,6 +194,8 @@ def extrair_dados(texto):
         letras = [c for c in l if c.isalpha()]
         so_maiusculas = letras and sum(c.isupper() for c in letras) / len(letras) > 0.8
         ruim = any(p in l.lower() for p in ("r$", "%", "http", "cupom", "frete", "achado", "aproveite"))
+        # chamada antes do nome (ex.: "5 Bocas com Tampo de Vidro!")
+        ruim = ruim or (l.endswith("!") and len(l) < 70 and len(linhas) > 1)
         if len(letras) >= 8 and not so_maiusculas and not ruim:
             nome = l
             break
@@ -305,9 +309,15 @@ def resolver_link(url):
                 return asin
     # encurtadores que redirecionam por JavaScript ou meta refresh:
     # procura o link da Amazon dentro da própria página
-    achado = re.search(r"https?://(?:www\.)?amazon\.com\.br/[^\s\"'<>]*", corpo)
-    if achado and achar_asin(achado.group(0)):
-        return achar_asin(achado.group(0))
+    # só confia se a página tiver um único produto da Amazon (página com vários
+    # produtos já fez o bot postar produto errado, caso do Pechinchou)
+    asins = {achar_asin(a) for a in re.findall(r"https?://(?:www\.)?amazon\.com\.br/[^\s\"'<>]*", corpo)}
+    asins.discard(None)
+    if len(asins) == 1:
+        return asins.pop()
+    if len(asins) > 1:
+        log(f"    link {url}: página com {len(asins)} produtos da Amazon, não dá para saber qual")
+        return None
     curto = re.search(r"https?://(?:amzn\.to|a\.co)/[^\s\"'<>]+", corpo)
     if curto and curto.group(0) != url:
         return resolver_link(curto.group(0))
@@ -486,6 +496,25 @@ def resolver_ml(url, nome):
     return card.group(1), card.group(2)
 
 
+def resolver_ml_na_pagina(url, nome):
+    """Sites intermediários (ex.: tempromo.app.br) mostram o produto numa página própria:
+    aceita se a página tiver um único produto do Mercado Livre e o nome bater."""
+    from urllib.parse import unquote
+    try:
+        r = requests.get(url, headers=NAVEGADOR, timeout=15, allow_redirects=True)
+    except requests.RequestException:
+        return None
+    corpo = unquote(r.text.replace("\\/", "/"))
+    achados = {m.group(2): m.group(1) for m in RE_ML_PRODUTO.finditer(corpo)}
+    if len(achados) != 1:
+        return None
+    mlb, slug = next(iter(achados.items()))
+    if not nomes_batem(slug.replace("-", " "), nome):
+        log(f"    link {url}: produto do Mercado Livre ('{slug[:50]}') não bate com a oferta")
+        return None
+    return slug, mlb
+
+
 def link_ml(slug, mlb):
     ml = CONFIG["ml_afiliado"]
     return (f"https://www.mercadolivre.com.br/{slug}/p/{mlb}"
@@ -522,6 +551,10 @@ def produto_da_mensagem(msg, nome=""):
         asin = resolver_link(url)
         if asin:
             return f"amazon:{asin}", "amazon", asin
+        if ml_ligado():
+            item = resolver_ml_na_pagina(url, nome)
+            if item:
+                return f"ml:{item[1]}", "mercadolivre", item
     return None
 
 

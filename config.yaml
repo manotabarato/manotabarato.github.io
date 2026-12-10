@@ -25,6 +25,9 @@ canais:
   - ofertasdodia
   - tudonapromo
   - promodeal
+  - grupotempromo       # entrou em 10/12 (indicação do usuário)
+  - grupodepromocoes1   # entrou em 10/12 (indicação do usuário)
+  - lobaopromo          # entrou em 10/12: "Lobão das promoções" (o convite privado é o mesmo canal)
 
 filtro:
   desconto_minimo: 20          # em %, vale quando tem "de/por"
