@@ -840,7 +840,21 @@ def enviar_telegram(legenda, botao, foto):
     base = {"chat_id": canal, "parse_mode": "HTML", "reply_markup": botao}
     if foto:
         try:
-            return telegram("sendPhoto", {**base, "photo": foto, "caption": legenda})["message_id"]
+            # o Telegram não consegue baixar a foto pelo link do canal de origem:
+            # o bot baixa e envia o arquivo
+            img = requests.get(foto, headers=NAVEGADOR, timeout=30)
+            img.raise_for_status()
+            r = requests.post(
+                f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendPhoto",
+                data={"chat_id": canal, "parse_mode": "HTML", "caption": legenda,
+                      "reply_markup": json.dumps(botao, ensure_ascii=False)},
+                files={"photo": ("oferta.jpg", img.content)},
+                timeout=60,
+            )
+            resposta = r.json()
+            if not resposta.get("ok"):
+                raise RuntimeError(resposta.get("description"))
+            return resposta["result"]["message_id"]
         except Exception as e:  # foto expirada ou recusada: vai só o texto
             log(f"  Telegram não aceitou a foto ({e}); enviando só o texto")
     return telegram("sendMessage", {**base, "text": legenda,
