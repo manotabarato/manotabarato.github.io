@@ -890,15 +890,27 @@ def valor_brl(texto):
     return numero(achado.group(1)) if achado else None
 
 
+# por que a última conferência falhou: "bloqueada" (não deu pra abrir a página; a oferta
+# fica guardada para tentar depois) ou "reprovada" (preço subiu, sumiu ou mudou de produto)
+ULTIMA_CONFERENCIA = {"motivo": None}
+
+
+def bloqueada(msg):
+    log(msg)
+    ULTIMA_CONFERENCIA["motivo"] = "bloqueada"
+    return None
+
+
 def conferir_amazon(asin):
     try:
         r = requests.get(f"https://www.amazon.com.br/dp/{asin}", headers=NAVEGADOR, timeout=20)
     except requests.RequestException as e:
-        log(f"    conferência {asin}: erro ao abrir ({e})")
-        return None
+        return bloqueada(f"    conferência {asin}: erro ao abrir ({e})")
     t = r.text
-    if r.status_code != 200 or "validateCaptcha" in t:
-        log(f"    conferência {asin}: Amazon não abriu a página (status {r.status_code})")
+    if r.status_code >= 500 or r.status_code == 503 or "validateCaptcha" in t:
+        return bloqueada(f"    conferência {asin}: Amazon não abriu a página (status {r.status_code})")
+    if r.status_code != 200:
+        log(f"    conferência {asin}: página não existe mais (status {r.status_code})")
         return None
     # preço da caixa de compra (o JSON aparece mais de uma vez na página)
     preco = re.search(r'"desktop_buybox_group_1":\[\{"displayPrice":"[^"]*","priceAmount":([\d.]+)', t)
@@ -926,11 +938,12 @@ def conferir_ml(texto_msg, id_esperado):
         try:
             r = requests.get(url, headers=NAVEGADOR, timeout=20, allow_redirects=True)
         except requests.RequestException as e:
-            log(f"    conferência ML: erro ao abrir {url} ({e})")
-            continue
+            return bloqueada(f"    conferência ML: erro ao abrir {url} ({e})")
         corpo = unquote(r.text.replace("\\u002F", "/"))
         inicio = corpo.find('"polycards":[')
         if inicio < 0:
+            if "account-verification" in r.url or "suspicious" in corpo[:3000]:
+                return bloqueada("    conferência ML: Mercado Livre pediu verificação")
             continue
         trecho = corpo[inicio:inicio + 30000]
         primeira = re.search(r'"url":"([^"]+)"', trecho)
@@ -953,11 +966,13 @@ def conferir_ml(texto_msg, id_esperado):
 def oferta_confirmada(c):
     """Dados conferidos agora (preço, preço De, desconto, nome da página) ou None."""
     dados, chave, loja, dado, msg = c[:5]
+    ULTIMA_CONFERENCIA["motivo"] = "reprovada"
     if loja == "amazon":
         conf = conferir_amazon(dado)
     elif loja == "mercadolivre":
         conf = conferir_ml(msg.get("texto"), dado[1])
     else:
+        ULTIMA_CONFERENCIA["motivo"] = "bloqueada"
         return None  # Shopee: ainda sem como conferir
     if not conf:
         return None
@@ -1407,8 +1422,9 @@ def rodada(teste=False):
             # confere produto e preço agora; se não bater, tenta a próxima da lista
             conf = oferta_confirmada((dados, chave, loja, dado, msg))
             if not conf:
-                postadas.add(chave)  # preço mudou ou não confirmou: sai da reserva
-                continue
+                if ULTIMA_CONFERENCIA["motivo"] == "reprovada":
+                    postadas.add(chave)  # preço subiu ou mudou: sai da reserva
+                continue  # não deu pra abrir a página: fica guardada e tenta depois
             dados = dados_conferidos(dados, conf)
         try:
             link = link_final(loja, dado)
