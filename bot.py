@@ -1482,17 +1482,18 @@ def rodada(teste=False):
     elif thread_saiu:
         escolhidas = []
     elif teste or hora_de_postar(historico, agora):
-        escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"] + 3]
+        escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"] + 6]
     else:
         escolhidas = []
         log("Ainda não deu o intervalo desde o último post: só guardando na reserva.")
     log(f"{novas_aprovadas} oferta(s) nova(s) aprovada(s), {len(candidatas) - novas_aprovadas} "
         f"na reserva, enviando {len(escolhidas)}")
 
-    postadas = set()
+    postadas = set()  # saem da reserva (postadas ou reprovadas na conferência)
+    enviadas = 0      # só as que foram postadas de fato contam pro limite da rodada
     limite = CONFIG["publicacao"]["posts_por_rodada"]
     for dados, chave, loja, dado, msg, _ in escolhidas:
-        if len(postadas) >= limite:
+        if enviadas >= limite:
             break
         if loja in ("amazon", "mercadolivre"):
             # confere produto e preço agora; se não bater, tenta a próxima da lista
@@ -1517,6 +1518,7 @@ def rodada(teste=False):
             print(legenda_tg)
             print(f"[botão: {botao_tg['inline_keyboard'][0][0]['text']} -> {link}]")
             postadas.add(chave)
+            enviadas += 1
             continue
         # canal do Telegram: independente do X (se o Buffer falhar, o canal recebe igual)
         if telegram_ligado() and historico.setdefault("telegram_postados", {}).get(chave, "") <= janela:
@@ -1536,6 +1538,7 @@ def rodada(teste=False):
             if canal_msg in historico.get("placar", {}):
                 historico["placar"][canal_msg]["postadas"] += 1
             postadas.add(chave)
+            enviadas += 1
             log(f"  Enviado ao Buffer: {chave} (post {post_id})")
             time.sleep(3)
         except Exception as e:
