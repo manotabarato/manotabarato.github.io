@@ -782,6 +782,48 @@ def hora_de_postar(historico, agora):
     return passou >= intervalo - 3
 
 
+# ---- nota de 0 a 100 para escolher a melhor oferta
+
+def sem_acento(texto):
+    texto = unicodedata.normalize("NFKD", texto.lower())
+    return "".join(c for c in texto if not unicodedata.combining(c))
+
+
+def categoria(dados):
+    """Primeira categoria do perfil cujas palavras aparecem no nome do produto."""
+    nome = " " + re.sub(r"[^a-z0-9]+", " ", sem_acento(dados["nome"])) + " "
+    for cat, termos in CONFIG.get("perfil", {}).items():
+        for t in termos:
+            if " " + re.sub(r"[^a-z0-9]+", " ", sem_acento(t)).strip() + " " in nome:
+                return cat
+    return None
+
+
+def nota(dados, loja, quando, agora, recentes):
+    """Desconto (até 40) + combina com o perfil (25) + preço de impulso (até 15)
+    + novidade (até 10) + cupom (5) + variedade (até 15, perde se repetir loja/categoria)."""
+    pontos = 0.0
+    desconto = dados.get("desconto") or 0
+    pontos += min(desconto, 60) / 60 * 40 if desconto else 12
+    cat = categoria(dados)
+    if cat:
+        pontos += 25
+    preco = dados.get("preco_por") or 0
+    pontos += 15 if preco <= 300 else 10 if preco <= 1000 else 5 if preco <= 3000 else 0
+    horas = CONFIG["publicacao"].get("reserva_horas", 6)
+    idade = (agora - datetime.fromisoformat(quando)).total_seconds() / 3600
+    pontos += max(0.0, 1 - idade / horas) * 10
+    if dados.get("cupom"):
+        pontos += 5
+    variedade = 15
+    if recentes and recentes[-1].get("loja") == loja:
+        variedade -= 7
+    if cat and any(r.get("categoria") == cat for r in recentes[-2:]):
+        variedade -= 8
+    pontos += variedade
+    return round(min(pontos, 100), 1), cat
+
+
 def guardar_reserva(historico, candidatas, agora):
     """As ofertas aprovadas que não foram postadas ficam guardadas para as próximas
     rodadas, até vencer (preço de oferta muda rápido)."""
@@ -825,6 +867,10 @@ def rodada(teste=False):
         if mensagens:
             historico["ultimo_id"][canal] = mensagens[-1]["id"]
         log(f"Canal {canal}: {len(novas)} mensagem(ns) nova(s)")
+        if not teste:
+            placar = historico.setdefault("placar", {}).setdefault(
+                canal, {"desde": agora.date().isoformat(), "lidas": 0, "aprovadas": 0, "postadas": 0})
+            placar["lidas"] += len(novas)
 
         for msg in novas:
             dados = extrair_dados(msg["texto"])
@@ -841,6 +887,8 @@ def rodada(teste=False):
                 log(f"  #{msg['id']} descartada: {chave} já postado")
                 continue
             candidatas.append((dados, chave, loja, dado, msg, agora.isoformat()))
+            if not teste:
+                historico["placar"][canal]["aprovadas"] += 1
 
     novas_aprovadas = len(candidatas)
     for r in historico.get("reserva", []):
@@ -848,7 +896,11 @@ def rodada(teste=False):
             continue
         candidatas.append((r["dados"], r["chave"], r["loja"], r["dado"], r["msg"], r["quando"]))
 
-    candidatas.sort(key=lambda c: c[0]["desconto"] or 0, reverse=True)
+    recentes = historico.get("recentes", [])
+    notas = {c[1]: nota(c[0], c[2], c[5], agora, recentes) for c in candidatas}
+    candidatas.sort(key=lambda c: notas[c[1]][0], reverse=True)
+    for c in candidatas[:5]:
+        log(f"  nota {notas[c[1]][0]:>5} | {c[2]:<12} | {notas[c[1]][1] or '-':<12} | {c[0]['nome'][:50]}")
     if teste or hora_de_postar(historico, agora):
         escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"]]
     else:
@@ -875,6 +927,11 @@ def rodada(teste=False):
             post_id = enviar_buffer(canal_x, texto, msg["foto"])
             historico["postados"][chave] = agora.isoformat()
             historico["ultimo_post"] = agora.isoformat()
+            historico["recentes"] = (historico.get("recentes", []) + [
+                {"loja": loja, "categoria": notas[chave][1]}])[-3:]
+            canal_msg = msg.get("canal")
+            if canal_msg in historico.get("placar", {}):
+                historico["placar"][canal_msg]["postadas"] += 1
             postadas.add(chave)
             log(f"  Enviado ao Buffer: {chave} (post {post_id})")
             time.sleep(3)
@@ -887,7 +944,17 @@ def rodada(teste=False):
         salvar_historico(historico)
 
 
+def mostrar_placar():
+    placar = carregar_historico().get("placar", {})
+    print(f"{'canal':<20} {'desde':<11} {'lidas':>6} {'aprovadas':>9} {'postadas':>8}")
+    for canal, p in sorted(placar.items(), key=lambda x: -x[1]["postadas"]):
+        print(f"{canal:<20} {p['desde']:<11} {p['lidas']:>6} {p['aprovadas']:>9} {p['postadas']:>8}")
+
+
 if __name__ == "__main__":
+    if "--placar" in sys.argv:
+        mostrar_placar()
+        sys.exit()
     modo_teste = "--teste" in sys.argv
     if not modo_teste and not BUFFER_KEY:
         sys.exit("Falta o segredo BUFFER_API_KEY.")

@@ -80,6 +80,18 @@ publicacao:
   hora_inicio: 6        # horário de Brasília
   hora_fim: 2           # pode passar da meia-noite: das 6h às 2h
 
+# Categorias que combinam com o público do perfil: ganham pontos na nota da oferta.
+# Pode acrescentar ou tirar palavras à vontade.
+perfil:
+  gamer: [gamer, rtx, placa de vídeo, mouse, teclado, headset, ps5, playstation, xbox, nintendo, switch, controle, monitor, cadeira gamer]
+  academia: [whey, creatina, suplemento, pré-treino, pre treino, academia, halter, anilha, barra, hipercalórico, coqueteleira]
+  barbearia: [barbeador, aparador, máquina de cortar, maquina de cortar, kemei, barba, pós-barba]
+  ferramentas: [furadeira, parafusadeira, martelete, chave de impacto, ferramenta, ferramentas, serra, esmerilhadeira, lavadora de alta pressão]
+  eletronicos: [fone, caixa de som, jbl, smartwatch, relógio inteligente, celular, smartphone, carregador, power bank, smart tv, tv, notebook, tablet]
+  estilo: [tênis, tenis, perfume, relógio, boné, camiseta, bermuda, mochila, carteira, óculos]
+  churrasco: [churrasqueira, faca, espeto, cerveja, whisky, cooler, carvão, tábua]
+  carro_moto: [carro, moto, automotivo, pneu, capacete, aspirador automotivo, som automotivo]
+
 post:
   usar_foto: true
   usar_copy: true       # frase curta sobre o produto
