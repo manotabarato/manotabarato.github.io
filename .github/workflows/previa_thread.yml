@@ -1,0 +1,24 @@
+name: Previa de thread (rascunho no Buffer)
+
+on:
+  workflow_dispatch:
+    inputs:
+      thread:
+        description: "id da thread no threads.yaml (ex.: t01)"
+        required: true
+
+jobs:
+  previa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Montar e mandar como rascunho
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFERAPIKEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          THREAD_ID: ${{ inputs.thread }}
+        run: python ferramentas/previa_thread.py "$THREAD_ID"

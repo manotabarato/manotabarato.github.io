@@ -1052,6 +1052,9 @@ def encaixa(vaga, c, frescor):
         return False
     if vaga.get("palavras") and not any(palavra_no_nome(p, nome) for p in vaga["palavras"]):
         return False
+    # "palavras2": tem que ter também uma destas (ex.: perfume E feminino)
+    if vaga.get("palavras2") and not any(palavra_no_nome(p, nome) for p in vaga["palavras2"]):
+        return False
     if any(palavra_no_nome(p, nome) for p in vaga.get("evitar", [])):
         return False
     preco = dados.get("preco_por") or 0
@@ -1122,7 +1125,8 @@ def montar_thread(item, candidatas, agora):
     precos = [conf["preco"] for _, _, conf in escolhidos]
     hora = datetime.now(ZoneInfo("America/Sao_Paulo"))
     campos = {"qtd": len(escolhidos), "menor": brl(min(precos)), "maior": brl(max(precos)),
-              "hora": f"{hora.hour}h{hora.minute:02d}"}
+              "hora": f"{hora.hour}h{hora.minute:02d}",
+              "dias_natal": (datetime(hora.year, 12, 25, tzinfo=hora.tzinfo).date() - hora.date()).days}
     posts = [(item["abertura"].strip().format(**campos), None)]
     for (vaga, c, conf), (nome, frase) in zip(escolhidos, textos):
         if conf.get("preco_de"):

@@ -3,25 +3,26 @@
 #
 # Campos de cada thread:
 #   abertura / fechamento / pergunta: textos fixos. Podem usar {qtd} (nº de produtos),
-#     {menor} e {maior} (preços conferidos) e {hora} (hora da conferência).
+#     {menor} e {maior} (preços conferidos), {hora} (hora da conferência) e {dias_natal}.
 #   minimo: quantas vagas precisam fechar pra thread sair (senão tenta na próxima vez).
 #   vagas: cada uma com
 #     angulo: o que esse produto representa na thread (a IA escreve a frase a partir dele)
 #     emoji, palavras (alguma tem que estar no nome), evitar, categorias, preco_min, preco_max
 #     frase: frase reserva, se a IA não responder
 
-- id: t00
+# ------------------------------------------------------------------ t01
+- id: t01
   titulo: Presente de Natal pro mano até R$ 250
   abertura: |
-    Faltam 2 semanas pro Natal e você ainda não sabe o que dar pro seu irmão, primo ou parceiro? 🎁
+    Faltam {dias_natal} dias pro Natal e você ainda não sabe o que dar pro seu irmão, primo ou parceiro? 🎁
 
     Separei {qtd} presentes que homem usa de verdade, e o mais barato sai por R$ {menor} 🧵👇
   minimo: 4
   vagas:
     - angulo: presente pro mano gamer, upgrade no setup
       emoji: 🎮
-      palavras: [mouse, teclado, headset, controle, "playstation 5", ps5]
-      evitar: [pressao, medidor]
+      palavras: [mouse, teclado, headset, controle]
+      evitar: [pressao, medidor, roku, "controle remoto", "por voz", tv, streaming]
       preco_max: 250
       frase: Upgrade no setup que ele nunca compra pra si mesmo.
     - angulo: som pra academia, busão e rolê
@@ -29,25 +30,26 @@
       palavras: [fone, "caixa de som", headphone, earbuds]
       preco_max: 250
       frase: Pra treino, busão e pra fingir que não ouviu a mãe chamando.
-    - angulo: perfume pra ficar cheiroso na ceia e no réveillon
+    - angulo: perfume pra chegar cheiroso na ceia
       emoji: 🧴
       palavras: [perfume, colonia]
+      evitar: [feminino, femme, woman, lady]
       preco_max: 250
       frase: Chega na ceia cheiroso e ainda passa o ano novo no grau.
     - angulo: barba e cabelo no trato
       emoji: 🪒
-      palavras: [barbeador, aparador, oneblade, maquina de cortar, "maquina de acabamento"]
+      palavras: [barbeador, aparador, oneblade, "maquina de cortar", "maquina de acabamento"]
       preco_max: 250
       frase: Barba no trato o ano inteiro, sem gastar com barbeiro toda semana.
     - angulo: roupa ou acessório que todo homem usa
       emoji: 👟
-      palavras: [tenis, camiseta, cueca, meias, bone, relogio, mochila]
-      evitar: [feminino, fitness]
+      palavras: [tenis, camiseta, cueca, cuecas, meias, bone, relogio, mochila, carteira]
+      evitar: [feminino, fitness, top]
       preco_max: 250
       frase: Presente que ele usa no dia seguinte e lembra de você.
-    - angulo: copo ou acessório pro churrasco da família
+    - angulo: acessório pro churrasco da família
       emoji: 🍺
-      palavras: [stanley, "copo termico", cerveja, churrasco, "garrafa termica"]
+      palavras: [stanley, "copo termico", churrasco, "garrafa termica", cooler, faca]
       preco_max: 250
       frase: Pro churrasco de fim de ano ficar no padrão.
   fechamento: |
@@ -59,3 +61,595 @@
     Preços conferidos às {hora}, podem mudar. #publi
   pergunta: |
     Qual foi o melhor presente que você já ganhou de Natal? Conta aí 👇
+
+# ------------------------------------------------------------------ t02
+- id: t02
+  titulo: Amigo secreto até R$ 100
+  abertura: |
+    Tirou alguém do trampo no amigo secreto e o limite é R$ 100? 🎁
+
+    {qtd} presentes que ninguém vai achar mixaria, e o mais barato custa R$ {menor} 🧵👇
+  minimo: 4
+  vagas:
+    - angulo: fone ou caixinha de som, presente que agrada qualquer um
+      emoji: 🎧
+      palavras: [fone, "caixa de som", earbuds]
+      preco_max: 100
+      frase: Todo mundo usa, ninguém reclama. Acerto garantido.
+    - angulo: copo ou garrafa térmica, presente útil que vai pro trampo todo dia
+      emoji: 🥤
+      palavras: [stanley, "copo termico", "garrafa termica", garrafa, caneca]
+      preco_max: 100
+      frase: Água gelada o dia todo e a pessoa lembra de você em cada gole.
+    - angulo: perfume ou kit de cuidado, presente que parece mais caro do que foi
+      emoji: 🧴
+      palavras: [perfume, colonia, desodorante, "kit barba", "pos barba"]
+      preco_max: 100
+      frase: Parece presente de R$ 200 e ninguém precisa saber.
+    - angulo: acessório de celular ou tech barato
+      emoji: 🔋
+      palavras: ["power bank", carregador, "mouse sem fio", suporte, cabo]
+      preco_max: 100
+      frase: Presente que salva a pessoa quando a bateria tá nos 3%.
+    - angulo: meia, cueca ou camiseta, o clássico que todo mundo usa
+      emoji: 🧦
+      palavras: [meias, cueca, cuecas, camiseta, bone]
+      evitar: [feminino, fitness, top]
+      preco_max: 100
+      frase: Clássico do amigo secreto, mas de marca boa ninguém zoa.
+    - angulo: cerveja ou bebida pra levar pra festa
+      emoji: 🍺
+      palavras: [cerveja, whisky, gin, vodka, vinho, energetico]
+      evitar: [copo, stanley, caneca, taca, cooler]
+      preco_max: 100
+      frase: Presente que já chega gelado na confraternização. Beba com moderação.
+  fechamento: |
+    Pronto, amigo secreto resolvido sem passar vergonha e sem estourar o limite 💸
+
+    Salva a thread e manda no grupo da firma 😂
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual foi o pior presente que você já ganhou no amigo secreto? Conta aí 👇
+
+# ------------------------------------------------------------------ t03
+- id: t03
+  titulo: Setup gamer sem vender o rim
+  abertura: |
+    Mano, dá pra montar um setup no padrão sem vender o rim 🎮
+
+    {qtd} upgrades que eu achei em promoção hoje, a partir de R$ {menor} 🧵👇
+  minimo: 4
+  vagas:
+    - angulo: mouse, o upgrade mais barato e que mais muda a jogatina
+      emoji: 🖱️
+      palavras: [mouse]
+      preco_max: 300
+      frase: Mira mais precisa e adeus desculpa de que o mouse travou.
+    - angulo: teclado mecânico, barulhinho que todo gamer ama
+      emoji: ⌨️
+      palavras: [teclado]
+      preco_max: 400
+      frase: Aquele clique gostoso que deixa até o trabalho mais divertido.
+    - angulo: headset, ouvir o passo do inimigo antes dele te ver
+      emoji: 🎧
+      palavras: [headset, "fone gamer", headphone]
+      preco_max: 450
+      frase: Escuta o passo do inimigo antes dele te achar.
+    - angulo: monitor com taxa alta, o upgrade que mais muda o jogo
+      emoji: 🖥️
+      palavras: [monitor]
+      evitar: [pressao, cardiaco, bebe]
+      preco_max: 1200
+      frase: Depois de jogar em 144Hz, não tem volta.
+    - angulo: jogo ou controle pra fechar o setup
+      emoji: 🕹️
+      palavras: [ps5, "playstation 5", controle, dualsense, xbox, nintendo]
+      evitar: [tv, "controle remoto", roku, "por voz", streaming]
+      preco_max: 450
+      frase: Pra fechar o setup com chave de ouro.
+  fechamento: |
+    Setup no padrão e a conta no azul 🔥
+
+    Salva a thread pra quando o 13º cair.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual é a peça que mais falta no seu setup hoje? 👇
+
+# ------------------------------------------------------------------ t04
+- id: t04
+  titulo: Kit do mano da academia
+  abertura: |
+    Janeiro chega e a academia lota de gente prometendo que agora vai 💪
+
+    Se você é o mano que vai de verdade, {qtd} coisas em promoção pra começar o ano no shape 🧵👇
+  minimo: 4
+  vagas:
+    - angulo: whey, proteína pra recuperar depois do treino
+      emoji: 🥛
+      palavras: [whey, proteina]
+      preco_max: 250
+      frase: Recupera depois do treino sem gastar o salário.
+    - angulo: creatina, o suplemento mais estudado e barato
+      emoji: ⚡
+      palavras: [creatina]
+      preco_max: 200
+      frase: O suplemento que mais tem estudo e cabe no bolso.
+    - angulo: fone pra treinar sem fio embolando
+      emoji: 🎧
+      palavras: [fone, earbuds, headphone]
+      preco_max: 250
+      frase: Sem fio embolando no supino e sem ouvir o papo do vizinho de aparelho.
+    - angulo: tênis, meia ou roupa de treino
+      emoji: 👟
+      palavras: [tenis, meias, camiseta, bermuda, regata]
+      evitar: [feminino, top, legging]
+      preco_max: 350
+      frase: Roupa de treino nova é motivação que vem de fábrica.
+    - angulo: garrafa, coqueteleira ou pré-treino
+      emoji: 🥤
+      palavras: [coqueteleira, garrafa, "pre treino", "pre-treino", stanley]
+      preco_max: 200
+      frase: Hidratação em dia e o shake pronto no vestiário.
+  fechamento: |
+    Agora não tem desculpa: a academia tá paga e o kit tá completo 😤
+
+    Salva a thread e marca o parça que só vai segunda-feira.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Sinceramente: você treina quantos dias por semana? 👇
+
+# ------------------------------------------------------------------ t05
+- id: t05
+  titulo: Presente pra namorada até R$ 150
+  abertura: |
+    Mano, faltam {dias_natal} dias pro Natal e o presente da sua mina ainda tá no "depois eu vejo"? 👀
+
+    Calma. {qtd} presentes até R$ 150 que fazem você parecer que planejou tudo 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: perfume feminino, presente que ela lembra toda vez que usar
+      emoji: 🌸
+      palavras: [perfume, colonia, "body splash"]
+      palavras2: [feminino, feminina, femme, woman, lady, "pour elle", her]
+      preco_max: 150
+      frase: Toda vez que ela passar, vai lembrar de você.
+    - angulo: copo Stanley ou garrafa, febre entre as minas
+      emoji: 🥤
+      palavras: [stanley, "copo termico", garrafa]
+      preco_max: 150
+      frase: O copo que virou febre. Se ela já tem, vai querer de outra cor.
+    - angulo: fone ou caixinha de som pra ela ouvir os áudios que você manda
+      emoji: 🎧
+      palavras: [fone, "caixa de som", earbuds]
+      preco_max: 150
+      frase: Pra ela ouvir aquele áudio de 5 minutos que você mandou.
+    - angulo: smartwatch ou relógio, presente que parece caro
+      emoji: ⌚
+      palavras: [smartwatch, relogio, "smart band", "galaxy fit"]
+      preco_max: 150
+      frase: Presente que parece bem mais caro do que foi.
+    - angulo: algo pra casa dela ficar mais bonita ou aconchegante
+      emoji: ✨
+      palavras: [luminaria, abajur, difusor, "manta", cobertor, organizador]
+      preco_max: 150
+      frase: Detalhe que deixa a casa dela mais bonita e lembra de você.
+  fechamento: |
+    Pronto: salvou o Natal e o namoro 😂
+
+    Salva a thread e manda pro parça que sempre esquece.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Mina que tá lendo: qual desses você queria ganhar? 👇
+    (Mano, mostra a resposta dela pra ele 👀)
+
+# ------------------------------------------------------------------ t06
+- id: t06
+  titulo: Kit do churrasco de fim de ano
+  abertura: |
+    Fim de ano sem churrasco com a família não é fim de ano 🔥
+
+    {qtd} coisas em promoção pra você ser o mano que comanda a churrasqueira 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: cerveja pra gelar antes do primeiro espeto
+      emoji: 🍺
+      palavras: [cerveja, heineken, corona, budweiser, spaten, brahma, amstel]
+      evitar: [copo, stanley, caneca, taca, cooler]
+      preco_max: 150
+      frase: Gelada antes de acender o carvão. Beba com moderação.
+    - angulo: copo ou cooler pra cerveja não esquentar
+      emoji: 🧊
+      palavras: [stanley, "copo termico", cooler, "caixa termica", "bolsa termica"]
+      preco_max: 300
+      frase: Cerveja quente no churrasco é crime.
+    - angulo: faca, espeto ou kit de churrasco
+      emoji: 🔪
+      palavras: [faca, espeto, churrasco, tabua, churrasqueira, tramontina]
+      preco_max: 300
+      frase: Corte bonito e o tio para de falar que a carne tá dura.
+    - angulo: caixa de som pra animar a resenha
+      emoji: 🔊
+      palavras: ["caixa de som", soundbar]
+      evitar: [fone]
+      preco_max: 400
+      frase: Quem controla a caixa de som controla a festa.
+    - angulo: whisky ou destilado pro fim de noite
+      emoji: 🥃
+      palavras: [whisky, gin, vodka, cachaca, licor]
+      preco_max: 250
+      frase: Pro fim de noite com a rapaziada. Beba com moderação.
+  fechamento: |
+    Pronto: churrasco no padrão e a família inteira te elogiando 😎
+
+    Salva a thread e manda no grupo da família.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    No churrasco da sua família, quem comanda a churrasqueira? 👇
+
+# ------------------------------------------------------------------ t07
+- id: t07
+  titulo: Presente pro pai que diz que não precisa de nada
+  abertura: |
+    Todo pai responde a mesma coisa: "não precisa me dar nada não" 🙄
+
+    Precisa sim. {qtd} presentes que ele vai fingir que não queria e usar todo dia 🧵👇
+  minimo: 4
+  vagas:
+    - angulo: ferramenta pro pai que resolve tudo em casa
+      emoji: 🔧
+      palavras: [furadeira, parafusadeira, ferramenta, ferramentas, "jogo de chaves", maleta, chave]
+      preco_max: 400
+      frase: Pra ele parar de pedir emprestado pro vizinho.
+    - angulo: barbeador ou aparador pro pai ficar no trato
+      emoji: 🪒
+      palavras: [barbeador, aparador, oneblade]
+      preco_max: 300
+      frase: Barba feita sem cortar o queixo toda manhã.
+    - angulo: perfume clássico de pai
+      emoji: 🧴
+      palavras: [perfume, colonia]
+      evitar: [feminino, femme, woman, lady]
+      preco_max: 300
+      frase: O cheiro de pai arrumado pra missa do galo.
+    - angulo: relógio ou smartwatch pro pai moderno
+      emoji: ⌚
+      palavras: [relogio, smartwatch, "galaxy fit", "smart band"]
+      preco_max: 400
+      frase: Pro pai que quer saber os passos que deu no dia.
+    - angulo: algo pro carro do pai
+      emoji: 🚗
+      palavras: [automotivo, carro, aspirador, compressor, "som automotivo"]
+      preco_max: 300
+      frase: O carro do pai é o filho preferido dele. Cuida dele.
+    - angulo: algo pra cozinha ou churrasco do pai
+      emoji: 🍖
+      palavras: [faca, churrasco, "air fryer", cafeteira, stanley]
+      preco_max: 400
+      frase: Pro pai que é o rei da churrasqueira no domingo.
+  fechamento: |
+    Pronto: o "não precisa" do seu pai virou "nossa, não precisava" 😂
+
+    Salva a thread e manda pros irmãos racharem o presente.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual foi o presente que mais deixou seu pai feliz? 👇
+
+# ------------------------------------------------------------------ t08
+- id: t08
+  titulo: Perfume pra virada até R$ 250
+  abertura: |
+    Ano novo, cheiro novo 🍾
+
+    {qtd} perfumes masculinos em promoção pra você chegar na virada e todo mundo perguntar qual é 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: perfume mais barato da lista, custo-benefício
+      emoji: 🧴
+      palavras: [perfume, colonia]
+      evitar: [feminino, femme, woman, lady, "pour elle"]
+      preco_max: 120
+      frase: Cheiro bom gastando pouco. O custo-benefício da lista.
+    - angulo: perfume árabe, febre do momento e que fixa o dia todo
+      emoji: 🕌
+      palavras: [arabe, lattafa, "maison alhambra", armaf, "al wataniah", afnan]
+      evitar: [feminino, femme, woman, lady]
+      preco_max: 250
+      frase: Perfume árabe que fixa do Natal até o Réveillon.
+    - angulo: perfume importado de marca famosa
+      emoji: ✨
+      palavras: [perfume]
+      evitar: [feminino, femme, woman, lady, arabe]
+      preco_min: 120
+      preco_max: 250
+      frase: Importado de respeito com preço de nacional.
+    - angulo: perfume pra usar à noite, na balada da virada
+      emoji: 🌙
+      palavras: [perfume, colonia, parfum]
+      evitar: [feminino, femme, woman, lady]
+      preco_max: 250
+      frase: Pra noite da virada e pra quem chegar perto.
+  fechamento: |
+    Agora é só escolher o seu e chegar na virada no grau 🎆
+
+    Salva a thread e manda pro parça que só usa desodorante.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual é o perfume que você mais recebe elogio? 👇
+
+# ------------------------------------------------------------------ t09
+- id: t09
+  titulo: Fone pra treino e busão
+  abertura: |
+    Fone é igual guarda-chuva: você só lembra que precisa quando o velho quebra 🎧
+
+    {qtd} fones e caixas de som em promoção hoje, a partir de R$ {menor} 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: fone mais barato da lista, pra usar sem dó
+      emoji: 💸
+      palavras: [fone, earbuds]
+      evitar: [gamer, headset]
+      preco_max: 120
+      frase: Pra usar sem dó no busão e na academia.
+    - angulo: fone de marca boa, JBL, Samsung, Xiaomi ou Anker
+      emoji: 🎧
+      palavras: [fone, earbuds, headphone, buds]
+      palavras2: [jbl, samsung, xiaomi, redmi, soundcore, anker, sony, philips, edifier, qcy, lenovo, haylou]
+      evitar: [gamer, headset]
+      preco_max: 450
+      frase: Fone de marca boa sem pagar preço de loja.
+    - angulo: fone com cancelamento de ruído ou bateria longa
+      emoji: 🔇
+      palavras: [fone, headphone, earbuds]
+      evitar: [gamer, headset]
+      preco_min: 120
+      preco_max: 500
+      frase: Bateria pra semana inteira e silêncio no meio do caos.
+    - angulo: caixa de som pra resenha
+      emoji: 🔊
+      palavras: ["caixa de som", soundbar, speaker]
+      preco_max: 400
+      frase: Quem controla a caixa de som controla a resenha.
+  fechamento: |
+    Pronto, agora é só escolher e parar de ouvir música no viva-voz no busão 😂
+
+    Salva a thread e manda pro parça que ouve áudio sem fone.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Você é time fone de ouvido ou time headphone? 👇
+
+# ------------------------------------------------------------------ t10
+- id: t10
+  titulo: Tech que parece caro mas não é
+  abertura: |
+    Tem coisa que parece que custou uma fortuna, mas tá saindo baratinho hoje 👀
+
+    {qtd} achados de tecnologia pra você parecer rico gastando pouco 🧵👇
+  minimo: 4
+  vagas:
+    - angulo: smartwatch ou relógio inteligente
+      emoji: ⌚
+      palavras: [smartwatch, "relogio inteligente", "galaxy fit", "smart band", "mi band"]
+      preco_max: 500
+      frase: Relógio que conta passo, sono e ainda mostra a notificação.
+    - angulo: power bank, salva-vidas do celular
+      emoji: 🔋
+      palavras: ["power bank", carregador]
+      preco_max: 200
+      frase: Nunca mais ficar com 3% de bateria no rolê.
+    - angulo: fone ou caixa de som
+      emoji: 🎧
+      palavras: [fone, "caixa de som", earbuds]
+      preco_max: 300
+      frase: Som de respeito sem pagar preço de respeito.
+    - angulo: tablet, streaming ou tela
+      emoji: 📱
+      palavras: [tablet, roku, "fire tv", chromecast, "tv box", "smart tv"]
+      preco_max: 1500
+      frase: Transforma qualquer TV velha em smart sem trocar a TV.
+    - angulo: lâmpada ou tomada inteligente, casa automatizada
+      emoji: 💡
+      palavras: [inteligente, smart, alexa, echo]
+      evitar: [tv, smartphone, smartwatch, celular]
+      preco_max: 400
+      frase: Apaga a luz falando com a Alexa sem sair da cama.
+  fechamento: |
+    Pronto: casa e bolso de rico, conta de pobre 😎
+
+    Salva a thread e manda pro parça que acha que tech é só pra quem tem grana.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual foi a melhor coisa de tecnologia que você já comprou barato? 👇
+
+# ------------------------------------------------------------------ t11
+- id: t11
+  titulo: Ferramentas pro mano que resolve tudo em casa
+  abertura: |
+    Todo bairro tem aquele mano que resolve tudo e não chama ninguém 🔧
+
+    Se esse mano é você, {qtd} ferramentas em promoção hoje 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: parafusadeira ou furadeira, a ferramenta mais usada
+      emoji: 🪛
+      palavras: [parafusadeira, furadeira, "chave de impacto", martelete]
+      preco_max: 600
+      frase: Monta móvel, pendura prateleira e ainda empresta pro vizinho.
+    - angulo: jogo de chaves ou maleta completa
+      emoji: 🧰
+      palavras: [maleta, "jogo de chaves", "kit ferramentas", ferramentas, soquete, catraca]
+      preco_max: 400
+      frase: Uma maleta pra resolver qualquer aperto da casa.
+    - angulo: lavadora de alta pressão ou ferramenta pesada
+      emoji: 💦
+      palavras: [lavadora, "alta pressao", esmerilhadeira, serra, compressor]
+      preco_max: 800
+      frase: Calçada e carro limpos no sábado de manhã.
+    - angulo: trena, nível ou ferramenta de mão
+      emoji: 📏
+      palavras: [trena, nivel, alicate, martelo, chave, "fita isolante", multimetro]
+      evitar: [chaveiro, "chave de impacto"]
+      preco_max: 200
+      frase: Ferramenta pequena que resolve problema grande.
+  fechamento: |
+    Pronto, agora só falta o vizinho vir pedir emprestado 😂
+
+    Salva a thread e manda pro mano que é o faz-tudo da família.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual foi o maior conserto que você já fez em casa sozinho? 👇
+
+# ------------------------------------------------------------------ t12
+- id: t12
+  titulo: Look de réveillon sem gastar muito
+  abertura: |
+    Réveillon tem regra: roupa nova e cheiro bom 🎆
+
+    {qtd} achados pra montar o look da virada gastando pouco 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: tênis pra virada
+      emoji: 👟
+      palavras: [tenis, sapatenis]
+      evitar: [feminino, infantil]
+      preco_max: 400
+      frase: Tênis novo pra pisar em 2027 com o pé direito.
+    - angulo: camiseta ou camisa
+      emoji: 👕
+      palavras: [camiseta, camisa, polo]
+      evitar: [feminino, time]
+      preco_max: 200
+      frase: Branca de preferência, que é tradição.
+    - angulo: bermuda, boné ou acessório
+      emoji: 🧢
+      palavras: [bermuda, bone, oculos, carteira, cinto]
+      evitar: [feminino]
+      preco_max: 200
+      frase: O detalhe que fecha o look.
+    - angulo: relógio pra completar o visual
+      emoji: ⌚
+      palavras: [relogio, smartwatch]
+      evitar: [feminino]
+      preco_max: 400
+      frase: Relógio no pulso pra contar os segundos da virada.
+    - angulo: perfume pra fechar o look
+      emoji: 🧴
+      palavras: [perfume, colonia]
+      evitar: [feminino, femme, woman, lady]
+      preco_max: 250
+      frase: Look completo só com cheiro bom.
+  fechamento: |
+    Pronto: look da virada montado e sobrou grana pro espumante 🍾
+
+    Salva a thread e manda pro parça que vai de chinelo.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Réveillon: você é do time roupa branca ou não liga pra isso? 👇
+
+# ------------------------------------------------------------------ t13
+- id: t13
+  titulo: Jogos e acessórios de videogame em promoção
+  abertura: |
+    Férias chegando e o videogame chamando 🎮
+
+    {qtd} jogos e acessórios em promoção hoje pra maratonar o fim de ano 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: jogo de PS5 lançamento ou recente
+      emoji: 🎮
+      palavras: ["playstation 5", ps5]
+      evitar: [controle, console, headset, "base de carregamento", teclado, mouse, monitor]
+      preco_max: 400
+      frase: Lançamento com preço de jogo antigo.
+    - angulo: outro jogo pra maratonar
+      emoji: 🕹️
+      palavras: ["playstation 5", ps5, "playstation 4", ps4, xbox, "nintendo switch"]
+      evitar: [controle, console, headset, "base de carregamento", teclado, mouse, monitor]
+      preco_max: 400
+      frase: Pra fechar as férias zerando mais um.
+    - angulo: controle ou base de carregamento
+      emoji: 🔌
+      palavras: [controle, dualsense, "base de carregamento", carregador]
+      evitar: [tv, "controle remoto", roku, "por voz", streaming]
+      preco_max: 500
+      frase: Controle extra pra jogar com o parça sem brigar.
+    - angulo: headset pra jogar online
+      emoji: 🎧
+      palavras: [headset, "fone gamer"]
+      preco_max: 450
+      frase: Pra ouvir o time e escutar o inimigo chegando.
+  fechamento: |
+    Pronto: férias garantidas e a namorada reclamando que você não sai do sofá 😂
+
+    Salva a thread e manda pro parça do online.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual jogo você vai zerar nessas férias? 👇
+
+# ------------------------------------------------------------------ t14
+- id: t14
+  titulo: Cozinha do mano solteiro
+  abertura: |
+    Mano que mora sozinho sabe: ou equipa a cozinha ou vive de miojo 🍜
+
+    {qtd} achados pra cozinha em promoção hoje, a partir de R$ {menor} 🧵👇
+  minimo: 3
+  vagas:
+    - angulo: air fryer, a melhor amiga de quem mora sozinho
+      emoji: 🍟
+      palavras: ["air fryer", fritadeira]
+      preco_max: 600
+      frase: Batata frita sem óleo e sem lavar panela. Melhor investimento.
+    - angulo: cafeteira pra acordar pro trampo
+      emoji: ☕
+      palavras: [cafeteira, "dolce gusto", nespresso, "moka", "chaleira"]
+      preco_max: 500
+      frase: Café passado em 2 minutos antes de sair pro corre.
+    - angulo: sanduicheira, grill ou panela elétrica
+      emoji: 🥪
+      palavras: [sanduicheira, grill, "panela eletrica", "panela de pressao", "panela"]
+      preco_max: 400
+      frase: Janta pronta em 5 minutos depois do trampo.
+    - angulo: liquidificador ou mixer pro shake e pra vitamina
+      emoji: 🥤
+      palavras: [liquidificador, mixer, "processador de alimentos", batedeira]
+      preco_max: 400
+      frase: Shake pós-treino e vitamina de manhã sem esforço.
+    - angulo: utensílio que facilita a vida
+      emoji: 🍳
+      palavras: [faca, "jogo de panelas", frigideira, tramontina, "pote", marmita]
+      preco_max: 300
+      frase: Cozinha equipada e a mãe para de se preocupar.
+  fechamento: |
+    Pronto: agora o miojo vira só plano B 😂
+
+    Salva a thread e manda pro parça que mora sozinho.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual é o prato que você mais faz quando tá sozinho? 👇
