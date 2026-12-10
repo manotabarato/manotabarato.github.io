@@ -659,7 +659,7 @@ def frase_ia(dados, texto_original):
             log(f"  IA ({modelo}) falhou: {e}")
             continue
         frase = RE_EMOJI.sub("", frase).replace("#", "").strip().strip('"\'“”').strip()
-        frase = frase.split("\n")[0].strip()
+        frase = re.sub(r"\s+", " ", frase.split("\n")[0]).strip()
         if not frase or "R$" in frase or "%" in frase or len(frase) > 120:
             log(f"  IA devolveu frase fora do padrão: {frase!r}")
             return None
