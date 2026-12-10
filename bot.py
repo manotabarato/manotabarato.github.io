@@ -645,7 +645,8 @@ def frase_ia(dados, texto_original):
         try:
             r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=30,
                               headers={"x-goog-api-key": GEMINI_KEY})
-            if r.status_code == 400 and "thinking" in r.text.lower():
+            if r.status_code == 400 and "thinkingConfig" in corpo["generationConfig"]:
+                # modelos sem "pensamento" recusam o thinkingConfig com um 400 genérico
                 corpo["generationConfig"].pop("thinkingConfig", None)
                 r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=30,
                                   headers={"x-goog-api-key": GEMINI_KEY})
