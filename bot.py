@@ -765,7 +765,37 @@ def enviar_buffer(canal_id, texto, foto):
 def dentro_do_horario():
     h = CONFIG["publicacao"]
     agora = datetime.now(ZoneInfo("America/Sao_Paulo")).hour
-    return h["hora_inicio"] <= agora < h["hora_fim"]
+    inicio, fim = h["hora_inicio"], h["hora_fim"]
+    if inicio < fim:
+        return inicio <= agora < fim
+    # horário que passa da meia-noite (ex.: das 6h às 2h)
+    return agora >= inicio or agora < fim
+
+
+def hora_de_postar(historico, agora):
+    """Respeita o intervalo mínimo entre posts (o cron pode atrasar uns minutos)."""
+    intervalo = CONFIG["publicacao"].get("intervalo_minutos", 0)
+    ultimo = historico.get("ultimo_post")
+    if not intervalo or not ultimo:
+        return True
+    passou = (agora - datetime.fromisoformat(ultimo)).total_seconds() / 60
+    return passou >= intervalo - 3
+
+
+def guardar_reserva(historico, candidatas, agora):
+    """As ofertas aprovadas que não foram postadas ficam guardadas para as próximas
+    rodadas, até vencer (preço de oferta muda rápido)."""
+    horas = CONFIG["publicacao"].get("reserva_horas", 6)
+    limite = (agora - timedelta(hours=horas)).isoformat()
+    reserva, vistas = [], set()
+    for dados, chave, loja, dado, msg, quando in candidatas:
+        if quando < limite or chave in vistas:
+            continue
+        vistas.add(chave)
+        reserva.append({"dados": dados, "chave": chave, "loja": loja, "dado": dado,
+                        "msg": {k: msg[k] for k in ("id", "canal", "texto", "foto")},
+                        "quando": quando})
+    historico["reserva"] = reserva[: CONFIG["publicacao"].get("reserva_maxima", 40)]
 
 
 def rodada(teste=False):
@@ -810,14 +840,26 @@ def rodada(teste=False):
             if historico["postados"].get(chave, "") > janela:
                 log(f"  #{msg['id']} descartada: {chave} já postado")
                 continue
-            candidatas.append((dados, chave, loja, dado, msg))
+            candidatas.append((dados, chave, loja, dado, msg, agora.isoformat()))
+
+    novas_aprovadas = len(candidatas)
+    for r in historico.get("reserva", []):
+        if historico["postados"].get(r["chave"], "") > janela:
+            continue
+        candidatas.append((r["dados"], r["chave"], r["loja"], r["dado"], r["msg"], r["quando"]))
 
     candidatas.sort(key=lambda c: c[0]["desconto"] or 0, reverse=True)
-    escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"]]
-    log(f"{len(candidatas)} oferta(s) aprovada(s), enviando {len(escolhidas)}")
+    if teste or hora_de_postar(historico, agora):
+        escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"]]
+    else:
+        escolhidas = []
+        log("Ainda não deu o intervalo desde o último post: só guardando na reserva.")
+    log(f"{novas_aprovadas} oferta(s) nova(s) aprovada(s), {len(candidatas) - novas_aprovadas} "
+        f"na reserva, enviando {len(escolhidas)}")
 
     canal_x = None if teste else achar_canal_x(historico)
-    for dados, chave, loja, dado, msg in escolhidas:
+    postadas = set()
+    for dados, chave, loja, dado, msg, _ in escolhidas:
         try:
             link = link_final(loja, dado)
         except Exception as e:
@@ -832,12 +874,16 @@ def rodada(teste=False):
         try:
             post_id = enviar_buffer(canal_x, texto, msg["foto"])
             historico["postados"][chave] = agora.isoformat()
+            historico["ultimo_post"] = agora.isoformat()
+            postadas.add(chave)
             log(f"  Enviado ao Buffer: {chave} (post {post_id})")
             time.sleep(3)
         except Exception as e:
             log(f"  Falha ao enviar {chave}: {e}")
 
     if not teste:
+        guardar_reserva(historico, [c for c in candidatas if c[1] not in postadas], agora)
+        log(f"Reserva: {len(historico['reserva'])} oferta(s) guardada(s)")
         salvar_historico(historico)
 
 

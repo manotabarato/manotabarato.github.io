@@ -71,9 +71,14 @@ filtro:
 
 publicacao:
   modo: automatico      # rascunho (você aprova no Buffer) ou automatico (posta direto)
-  posts_por_rodada: 1   # o bot roda a cada 20 min, das 8h às 22h40 (cerca de 45 por dia)
-  hora_inicio: 8        # horário de Brasília
-  hora_fim: 23
+  posts_por_rodada: 1
+  # o cron-job.org chama o bot a cada 15 min; o bot garimpa em toda rodada,
+  # mas só posta quando passou o intervalo abaixo (45 min = uns 27 posts por dia)
+  intervalo_minutos: 45
+  reserva_horas: 6      # oferta aprovada e não postada fica guardada esse tempo
+  reserva_maxima: 40
+  hora_inicio: 6        # horário de Brasília
+  hora_fim: 2           # pode passar da meia-noite: das 6h às 2h
 
 post:
   usar_foto: true
