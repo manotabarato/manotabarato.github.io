@@ -51,7 +51,7 @@ DOMINIOS_AMAZON = ("amazon.com.br", "amzn.to", "amzn.com", "a.co")
 RE_ASIN = re.compile(r"/(?:dp|gp/product|gp/aw/d|exec/obidos/ASIN)/([A-Z0-9]{10})")
 RE_PRECO = re.compile(r"R\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d{2})?|\d+(?:,\d{2})?)")
 RE_PORCENTO = re.compile(r"(\d{1,2})\s?%\s?(?:OFF|off|de desconto)")
-RE_CUPOM = re.compile(r"cupo[mn]s?\s*[:\-]?\s*([A-Z0-9]{4,20})", re.IGNORECASE)
+RE_CUPOM = re.compile(r"(?:cupo[mn]s?|c[óo]digo)\s*[:\-]?\s*([A-Z0-9]{4,20})", re.IGNORECASE)
 RE_EMOJI = re.compile(
     "[\U0001F000-\U0001FAFF\U00002600-\U000027BF\U0001F1E6-\U0001F1FF\u200d\ufe0f]+"
 )
@@ -433,7 +433,21 @@ def link_shopee(loja, item):
 
 # ---- Mercado Livre (sem API: link do produto + parâmetros de afiliado)
 
-RE_ML_PRODUTO = re.compile(r"mercadolivre\.com\.br/([^/?#\s\"']+)/p/(MLB\d+)")
+# produto de catálogo (/p/MLB123) ou anúncio de vendedor (/up/MLBU123)
+RE_ML_PRODUTO = re.compile(r"mercadolivre\.com\.br/([^/?#\s\"']+)/u?p/(MLBU?\d+)")
+# anúncio avulso: produto.mercadolivre.com.br/MLB-4176446999-relogio-luxo-..._JM
+RE_ML_ANUNCIO = re.compile(r"produto\.mercadolivre\.com\.br/(MLB-\d+)-([a-z0-9-]+?)-?_JM")
+
+
+def ml_do_link(texto):
+    """(slug, id) do produto num link do Mercado Livre, em qualquer dos 3 formatos."""
+    achado = RE_ML_PRODUTO.search(texto)
+    if achado:
+        return achado.group(1), achado.group(2)
+    achado = RE_ML_ANUNCIO.search(texto)
+    if achado:
+        return achado.group(2), achado.group(1)
+    return None
 
 
 def ml_ligado():
@@ -452,6 +466,15 @@ def numeros(texto):
     return set(re.findall(r"[a-z0-9]*\d[a-z0-9]*", texto))
 
 
+GENERICAS = {
+    "com", "para", "sem", "por", "das", "dos", "kit", "cor", "cores", "sabor", "original", "premium",
+    "novo", "nova", "unidade", "unidades", "pote", "refil", "pacote", "caixa", "tamanho",
+    "whey", "protein", "proteina", "concentrado", "isolado", "creatina", "monohidratada", "suplemento",
+    "baunilha", "chocolate", "morango", "branco", "branca", "preto", "preta", "azul", "rosa", "cinza",
+    "vermelho", "verde", "masculino", "feminino", "unissex", "adulto", "infantil",
+}
+
+
 def nomes_batem(pagina, oferta):
     """Confere se a página é do mesmo produto da oferta: metade das palavras em comum
     e todos os números da oferta (tamanho, quantidade, modelo) presentes na página."""
@@ -461,7 +484,15 @@ def nomes_batem(pagina, oferta):
         return False
     if not numeros(oferta) <= numeros(pagina):
         return False
-    return len(pa & pb) / min(len(pa), len(pb)) >= 0.5
+    if len(pa & pb) / min(len(pa), len(pb)) < 0.5:
+        return False
+    # marca/modelo: as palavras que distinguem o produto (tira tipo, sabor, cor e números)
+    # "Whey Fort Vitafor" x "Whey Bold": batem whey/baunilha/900g, mas fort/vitafor não
+    pa_d = {w for w in pa - GENERICAS if not any(c.isdigit() for c in w)}
+    pb_d = {w for w in pb - GENERICAS if not any(c.isdigit() for c in w)}
+    if not pb_d:
+        return True
+    return len(pa_d & pb_d) / len(pb_d) >= 0.5
 
 
 def resolver_ml(url, nome):
@@ -469,31 +500,35 @@ def resolver_ml(url, nome):
     afiliado; ali o produto em destaque é o 1º card, e só aceitamos se o nome bater
     com o da oferta (página de lista/cupom mostra produto aleatório)."""
     from urllib.parse import unquote
-    achado = RE_ML_PRODUTO.search(unquote(url))
+    achado = ml_do_link(unquote(url))
     if achado:
-        return achado.group(1), achado.group(2)
+        return achado
     try:
         r = requests.get(url, headers=NAVEGADOR, timeout=20, allow_redirects=True)
     except requests.RequestException as e:
         log(f"    link {url}: erro ao abrir ({e})")
         return None
-    achado = RE_ML_PRODUTO.search(unquote(r.url))
+    achado = ml_do_link(unquote(r.url))
     if achado:
-        return achado.group(1), achado.group(2)
+        return achado
     if "/social/" not in r.url:
         log(f"    link {url}: Mercado Livre sem produto (terminou em {r.url[:120]})")
         return None
     corpo = r.text.replace("\\u002F", "/")
-    card = re.search(r'"polycards":\[\{.*?"url":"(?:https?://)?www\.mercadolivre\.com\.br/([^/"]+)/p/(MLB\d+)', corpo)
+    # só o 1º card: a 1ª "url" depois de "polycards" (antes, um card com link /up/
+    # fazia a busca pular para o próximo card, que era outro produto)
+    inicio = corpo.find('"polycards":[')
+    primeira = re.search(r'"url":"([^"]+)"', corpo[inicio:]) if inicio >= 0 else None
+    card = ml_do_link(primeira.group(1).replace("\\u002F", "/")) if primeira else None
     if not card:
         log(f"    link {url}: página do Mercado Livre sem produto em destaque")
         return None
     # compara com o produto que vai no link (o título da página pode ser de outro card)
-    titulo = card.group(1).replace("-", " ")
+    titulo = card[0].replace("-", " ")
     if not nomes_batem(titulo, nome):
         log(f"    link {url}: produto da página ('{titulo[:60]}') não bate com a oferta")
         return None
-    return card.group(1), card.group(2)
+    return card
 
 
 def resolver_ml_na_pagina(url, nome):
@@ -517,8 +552,11 @@ def resolver_ml_na_pagina(url, nome):
 
 def link_ml(slug, mlb):
     ml = CONFIG["ml_afiliado"]
-    return (f"https://www.mercadolivre.com.br/{slug}/p/{mlb}"
-            f"?matt_word={ml.get('matt_word', '')}&matt_tool={ml['matt_tool']}")
+    afiliado = f"?matt_word={ml.get('matt_word', '')}&matt_tool={ml['matt_tool']}"
+    if mlb.startswith("MLB-"):  # anúncio avulso
+        return f"https://produto.mercadolivre.com.br/{mlb}-{slug}-_JM{afiliado}"
+    tipo = "up" if mlb.startswith("MLBU") else "p"
+    return f"https://www.mercadolivre.com.br/{slug}/{tipo}/{mlb}{afiliado}"
 
 
 # ---- escolhe a loja de cada mensagem
@@ -967,6 +1005,9 @@ def rodada(teste=False):
     novas_aprovadas = len(candidatas)
     for r in historico.get("reserva", []):
         if historico["postados"].get(r["chave"], "") > janela:
+            continue
+        # ML guardado antes da correção de 10/12 (link podia ser de outro produto da página)
+        if r["loja"] == "mercadolivre" and r["quando"] < "2026-12-10T16:50":
             continue
         candidatas.append((r["dados"], r["chave"], r["loja"], r["dado"], r["msg"], r["quando"]))
 
