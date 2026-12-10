@@ -4,7 +4,7 @@ Garimpa ofertas da Amazon em canais públicos do Telegram, troca o link pela
 nossa tag de afiliado e envia o post para o Buffer publicar no X.
 
 Roda a cada 20 minutos, acionado pelo cron-job.org (ver .github/workflows/bot.yml).
-Versão 10 (Amazon + Shopee com ou sem API + frase por IA + leitura de preço linha a linha).
+Versão 11 (Amazon + Shopee com ou sem API + Mercado Livre + frase por IA + leitura de preço linha a linha).
 Configurações ficam em config.yaml. A memória fica em historico.json.
 """
 
@@ -13,6 +13,7 @@ import json
 import os
 import random
 import re
+import unicodedata
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -420,16 +421,94 @@ def link_shopee(loja, item):
         return link_shopee_sem_api(produto)
 
 
+# ---- Mercado Livre (sem API: link do produto + parâmetros de afiliado)
+
+RE_ML_PRODUTO = re.compile(r"mercadolivre\.com\.br/([^/?#\s\"']+)/p/(MLB\d+)")
+
+
+def ml_ligado():
+    return CONFIG.get("lojas", {}).get("mercadolivre", False) and bool(
+        str(CONFIG.get("ml_afiliado", {}).get("matt_tool") or "").strip())
+
+
+def palavras(texto):
+    texto = unicodedata.normalize("NFKD", texto.lower())
+    texto = "".join(c for c in texto if not unicodedata.combining(c))
+    return {w for w in re.findall(r"[a-z0-9]+", texto) if len(w) >= 3}
+
+
+def numeros(texto):
+    texto = unicodedata.normalize("NFKD", texto.lower())
+    return set(re.findall(r"[a-z0-9]*\d[a-z0-9]*", texto))
+
+
+def nomes_batem(pagina, oferta):
+    """Confere se a página é do mesmo produto da oferta: metade das palavras em comum
+    e todos os números da oferta (tamanho, quantidade, modelo) presentes na página."""
+    oferta = re.sub(r"\([^)]*\)", " ", oferta)  # "(2 cores)" e afins não contam
+    pa, pb = palavras(pagina), palavras(oferta)
+    if not pa or not pb:
+        return False
+    if not numeros(oferta) <= numeros(pagina):
+        return False
+    return len(pa & pb) / min(len(pa), len(pb)) >= 0.5
+
+
+def resolver_ml(url, nome):
+    """Devolve (slug, MLB) do produto. Links meli.la caem na página "social" de outro
+    afiliado; ali o produto em destaque é o 1º card, e só aceitamos se o nome bater
+    com o da oferta (página de lista/cupom mostra produto aleatório)."""
+    from urllib.parse import unquote
+    achado = RE_ML_PRODUTO.search(unquote(url))
+    if achado:
+        return achado.group(1), achado.group(2)
+    try:
+        r = requests.get(url, headers=NAVEGADOR, timeout=20, allow_redirects=True)
+    except requests.RequestException as e:
+        log(f"    link {url}: erro ao abrir ({e})")
+        return None
+    achado = RE_ML_PRODUTO.search(unquote(r.url))
+    if achado:
+        return achado.group(1), achado.group(2)
+    if "/social/" not in r.url:
+        log(f"    link {url}: Mercado Livre sem produto (terminou em {r.url[:120]})")
+        return None
+    corpo = r.text.replace("\\u002F", "/")
+    card = re.search(r'"polycards":\[\{.*?"url":"(?:https?://)?www\.mercadolivre\.com\.br/([^/"]+)/p/(MLB\d+)', corpo)
+    if not card:
+        log(f"    link {url}: página do Mercado Livre sem produto em destaque")
+        return None
+    # compara com o produto que vai no link (o título da página pode ser de outro card)
+    titulo = card.group(1).replace("-", " ")
+    if not nomes_batem(titulo, nome):
+        log(f"    link {url}: produto da página ('{titulo[:60]}') não bate com a oferta")
+        return None
+    return card.group(1), card.group(2)
+
+
+def link_ml(slug, mlb):
+    ml = CONFIG["ml_afiliado"]
+    return (f"https://www.mercadolivre.com.br/{slug}/p/{mlb}"
+            f"?matt_word={ml.get('matt_word', '')}&matt_tool={ml['matt_tool']}")
+
+
 # ---- escolhe a loja de cada mensagem
 
-def produto_da_mensagem(msg):
+def produto_da_mensagem(msg, nome=""):
     """Devolve (chave, loja, dado) da primeira oferta que dá para converter:
     ("amazon:ASIN", "amazon", ASIN) ou ("shopee:ITEM", "shopee", (loja, item))."""
     ignorar = ("t.me", "telegram.org", "instagram.com", "aliexpress.com",
-               "mercadolivre.com", "meli.la", "magazineluiza", "whatsapp.com")
+               "magazineluiza", "whatsapp.com")
     for url in msg["links"][:4]:
         d = dominio(url)
         if any(i in d for i in ignorar):
+            continue
+        if "mercadolivre.com" in d or d == "meli.la":
+            if not ml_ligado():
+                continue
+            item = resolver_ml(url, nome)
+            if item:
+                return f"ml:{item[1]}", "mercadolivre", item
             continue
         if "shopee" in d or d.startswith("shope.ee"):
             if not shopee_ligada():
@@ -449,6 +528,8 @@ def produto_da_mensagem(msg):
 def link_final(loja, dado):
     if loja == "amazon":
         return link_afiliado(dado)
+    if loja == "mercadolivre":
+        return link_ml(*dado)
     return link_shopee(*dado)
 
 
@@ -578,6 +659,8 @@ def montar_post(dados, link, texto_original="", loja="amazon"):
     hashtags = [h for h in p["hashtags"] if loja == "amazon" or h.lower() != "#amazon"]
     if loja == "shopee":
         hashtags.append("#shopee")
+    elif loja == "mercadolivre":
+        hashtags.append("#mercadolivre")
     random.shuffle(hashtags)
     hashtags = ["#publi"] + hashtags[: p.get("quantidade_hashtags", 2)]
 
@@ -719,7 +802,7 @@ def rodada(teste=False):
             if not ok:
                 log(f"  #{msg['id']} descartada: {motivo}")
                 continue
-            produto = produto_da_mensagem(msg)
+            produto = produto_da_mensagem(msg, dados.get("nome") or "")
             if not produto:
                 log(f"  #{msg['id']} descartada: não é de uma loja que convertemos")
                 continue

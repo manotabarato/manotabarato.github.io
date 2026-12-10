@@ -3,10 +3,14 @@
 
 amazon_tag: manotabarato-20
 shopee_afiliado_id: "18365211432"   # usado enquanto a Open API da Shopee não sai
+ml_afiliado:                        # do link gerado no portal de afiliados do Mercado Livre
+  matt_word: manotabarato
+  matt_tool: "61327151"
 
 # Lojas que o bot converte (true = liga, false = desliga)
 lojas:
   amazon: true
+  mercadolivre: true
   shopee: true     # com os segredos SHOPEE_APP_ID e SHOPEE_SECRET usa a API; sem eles, o shopee_afiliado_id
 
 # Canais públicos do Telegram de onde vêm as ofertas (o nome depois de t.me/)
