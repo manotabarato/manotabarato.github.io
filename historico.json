@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 14446,
+    "achadosdotb": 14450,
     "canaltechofertas": 14559,
     "cuponomia": 13050,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 159222,
+    "nerdofertas": 159224,
     "achadinhos": 58483,
     "ninjaofertas": 46358,
     "ofertasrelampago": 61907,
-    "ofertasdodia": 499452,
+    "ofertasdodia": 499461,
     "cupomorg": 612,
-    "tudonapromo": 113795,
-    "promodeal": 69748,
+    "tudonapromo": 113797,
+    "promodeal": 69757,
     "grupotempromo": 238904,
-    "grupodepromocoes1": 200142,
-    "lobaopromo": 223431
+    "grupodepromocoes1": 200148,
+    "lobaopromo": 223441
   },
   "postados": {
     "B0GKQPFCXS": "2026-12-03T22:38:04.481491+00:00",
@@ -458,7 +458,8 @@
     "amazon:B0CPXZHF8F": "2026-12-10T10:00:31.680792+00:00",
     "ml:MLB44701480": "2026-12-10T12:00:27.901864+00:00",
     "amazon:B076N2S8FV": "2026-12-10T13:00:29.400416+00:00",
-    "ml:MLB1019713876": "2026-12-10T14:00:42.939555+00:00"
+    "ml:MLB1019713876": "2026-12-10T14:00:42.939555+00:00",
+    "ml:MLB48808857": "2026-12-10T16:00:29.619488+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -476,14 +477,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 71,
+      "lidas": 75,
       "aprovadas": 14,
       "postadas": 1
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 54,
-      "aprovadas": 18,
+      "lidas": 56,
+      "aprovadas": 19,
       "postadas": 0
     },
     "achadinhos": {
@@ -506,21 +507,21 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 88,
-      "aprovadas": 49,
+      "lidas": 90,
+      "aprovadas": 50,
       "postadas": 3
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 103,
+      "lidas": 105,
       "aprovadas": 24,
       "postadas": 0
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 203,
-      "aprovadas": 79,
-      "postadas": 0
+      "lidas": 212,
+      "aprovadas": 84,
+      "postadas": 1
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -530,23 +531,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 239,
-      "aprovadas": 79,
+      "lidas": 245,
+      "aprovadas": 82,
       "postadas": 0
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 204,
-      "aprovadas": 86,
+      "lidas": 214,
+      "aprovadas": 90,
       "postadas": 1
     }
   },
-  "ultimo_post": "2026-12-10T15:00:27.415141+00:00",
+  "ultimo_post": "2026-12-10T16:00:29.619488+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "carro_moto"
-    },
     {
       "loja": "amazon",
       "categoria": "ferramentas"
@@ -554,38 +551,19 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Whey Fort 3w 900g Vitafor Baunilha",
-        "preco_de": 373.0,
-        "preco_por": 159.0,
-        "desconto": 57,
-        "cupom": "2OMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB48808857",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-bold-baunilha-900g-3w-whey-concentrado-iso-hidro-sabor-milkshake-de-baunilha",
-        "MLB48808857"
-      ],
-      "msg": {
-        "id": 200135,
-        "canal": "grupodepromocoes1",
-        "texto": "WHEY DA VITAFOR NO PREÇÃO, o cupom está esgotando\nWhey Fort 3w 900g Vitafor Baunilha\n❌\nDe R$ 373\n🔥\nPor R$ 159\n🏷\nUse o Cupom:\n2OMELI\n🎟️\nLoja Oficial do ML:\nhttps://meli.la/1QCwbyo\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/UGeyFBlsGHUB8eXRvF_G_JDluQPvReBV-h3IcHFdjBjPFqDO3tHTZdbkU4yGsTfU58I1ZhT9XUbbWyyDRPF1KN3LfnTrEW2nbQYMhOrdkH48Y7kC488CsDkHpHKWMM4hjhkPNVFx58ELPAhkStT6RZmJltseKrHZq8w73uJtO8sslEw4gISVXRgBc9Gl9X0Rfj2Ihq9uK2rkPECTBteA53WZ5xjECFjTLtqXOtr_NgjVieW4ftUVfTVYDf3qY3vfA3oYfqfBX_Dtq6PX8TQ4sIewTF5B9JeGEgMey9u0tbc5e7oJGk5LSHq0RxUUavw4HeMvIddVlkFiWpylHZ145A.jpg"
-      },
-      "quando": "2026-12-10T15:40:30.024614+00:00"
-    },
-    {
-      "dados": {
         "nome": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
-        "preco_de": 99.8,
-        "preco_por": 31.94,
-        "desconto": 68,
+        "preco_de": null,
+        "preco_por": 39.0,
+        "desconto": null,
         "cupom": "MELISUPERCLUB",
         "descricao": null
       },
@@ -596,12 +574,12 @@
         "MLB26796581"
       ],
       "msg": {
-        "id": 223345,
-        "canal": "lobaopromo",
-        "texto": "A PURA DA DARK LAB\n💪\nCreatina Dark Lab Premium Pure em pó Sem sabor x 500g\n💵\nDe R$ 99,80 por R$ 31,94 (-68%) no pix\n🎟️\nCupom:\nMELISUPERCLUB\n👉\nhttps://meli.la/2tTBfrC",
-        "foto": "https://cdn1.telesco.pe/file/enKKcqe3vD9Vv-1bypWB67va7CCNsrY0PNLoXmVAUrjxHe5Qc7QLNSwFg0H1ndZcphzBeemazAMDT-aBfyscZqwaYD9OXY4KGfyJMPBQ98buUWdkz5wfWpi0f7Vs730H6ScUMinDYAiOOaHkVKsWc_GchIxn6pUAQ-IHFGkcexPvTkBoLylhFgwkNHanApGdEeu6NvYb1BJ0g9YJgsv8xA_Nl8cuVdV-q_9b_6UrFuJPPceQUaTA37JUzqQRqvpSYGtmNl9Dhe0EkAEYm_ue2ZrEfqnGSRtTtQJoVqCQB7ToSomEzqo0V8qowT_Kd996Nz80OUc_HYrxBUUSQ2uxsw.jpg"
+        "id": 200146,
+        "canal": "grupodepromocoes1",
+        "texto": "🏋️\nCreatina Dark Lab Premium Pure em pó Sem sabor x 500g\n💰\nR$ 39,00\n🤑\nUse o cupom\nMELISUPERCLUB\n🏋️\nCompre aqui:\nhttps://meli.la/32gTW9S\n⏰\nVimos às 12:46. O cupom pode ter limite de uso e o preço pode variar na sua conta\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/bU_eMcSHcsg9WObtw689xiyQAgm899MebeH7sy5HyfprIWKX9Fzk8O5aPfu-U2D9I6m3aUipaMaBKOi6KK8_tSmg0GQ50mu5XF3Kl1IW9LgUVgok4IdvJGUbtAMI1QSZbG6SQwrCGg2_ixUGkjDd1D6k5feOXrZ-u7OR011W_Gcls2-wTXHj42YF0j_TeqR8sXeKhhSUmc4YAiFhowDhjjofkSXtEIJoxqGYHkkoOhn9cHgT_mLSEgPKQq5orRak0vE2gPo8OgHEedSY08RsRVXakhom7rhmGy4FUtmAfzoA4RFyTSdt7LVcPGkE7AKmQeOV36QRjn4eunAATC1vOA.jpg"
       },
-      "quando": "2026-12-10T13:20:20.727104+00:00"
+      "quando": "2026-12-10T16:00:29.619488+00:00"
     },
     {
       "dados": {
@@ -915,6 +893,29 @@
     },
     {
       "dados": {
+        "nome": "Perfume feminino Floratta Red Blossom Colônia 75ml - O Boticário",
+        "preco_de": 174.0,
+        "preco_por": 102.0,
+        "desconto": 41,
+        "cupom": "2OMELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB45729099",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-feminino-floratta-red-blossom-colonia-75ml-o-boticario",
+        "MLB45729099"
+      ],
+      "msg": {
+        "id": 200147,
+        "canal": "grupodepromocoes1",
+        "texto": "MENOR PREÇO NO FLORATTA APAIXONADO\nPerfume feminino Floratta Red Blossom Colônia 75ml - O Boticário\nDe R$174 Por R$102 no pix\n💥\nUse o cupom:\n2OMELI\n⚠️\nLoja oficial o Boticário no ML\nhttps://meli.la/2rjtLkT\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/tCkx8FLCaUKf9NZBkkcrLaLGtStQQGGeJOt3lO5WZiiE840_PSY6LZl6uzWvTvZSxq6NDCUbEOFBZWJVeauIYycek1z9LxFJicdmXNuX1hCZsFSbk_T1Kl4vm0P6aQyLmUb2T01NbisMTrC_9nYFX1eZcxLByc1LeQ4zZSaUVqqKeV34E6f3dOT8x325DIrkLuboRiSpFL7ETjI7ztvvRTr6kf-_bF6g-Fpi-e0DVP5tBWN_csUxuz1zOJSVQcBsKYkxznGmDr8pNeLQvqTnhgqQz5JGj9_Nw8NgJfCV3W5uEJ27rSmJntHHkGQWrhWoUpac9ykTUiHlAG2rRjl90w.jpg"
+      },
+      "quando": "2026-12-10T16:00:29.619488+00:00"
+    },
+    {
+      "dados": {
         "nome": "Esteira Elétrica Ergométrica Dobravel e Inclinação com Controle 100kg",
         "preco_de": 1599.0,
         "preco_por": 608.0,
@@ -1007,11 +1008,11 @@
     },
     {
       "dados": {
-        "nome": "Perfume Rabanne Lady Million EDP 80ml",
-        "preco_de": 868.0,
+        "nome": "Perfume Paco Rabanne Lady Million EDP 80ml",
+        "preco_de": null,
         "preco_por": 479.0,
-        "desconto": 45,
-        "cupom": "2OMELI",
+        "desconto": null,
+        "cupom": null,
         "descricao": null
       },
       "chave": "ml:MLB6093371",
@@ -1021,12 +1022,12 @@
         "MLB6093371"
       ],
       "msg": {
-        "id": 200134,
-        "canal": "grupodepromocoes1",
-        "texto": "PREÇÃO NO LADY MILLION DE 80ML, o cupom vai esgotar rápido\nPerfume Rabanne Lady Million EDP 80ml\n❌\nDe R$ 868\n🔥\nPor R$ 479 em 10x\n🏷\nUse o Cupom:\n2OMELI\n🎟️\nLoja Oficial Rabanne no ML:\nhttps://meli.la/1JrkEWm\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/TIsFQ4ieabE7R3h4LBrFrjLXbAAcxb1NuZdgtwmDs_QAlZiRpvozu9RtCSdygj12Yj8avLPv9QKP3ADNbDu_cGiB4-nqMFCedHdhlo_snlVoq3kDeO-Kww2pZawUqSenUGnsrv05FN_2FrCjfQ127NgcqspIdeBB0LMIUrxO-xwrPjMu2rJwY7ZqRmsL4b-iwF2mDYK0rFTD5nN4M_SqLaVCpyXabkxcof_vBuCD2ZoNgE_L7ygwllA7yP6YEotB2TliMk3nzN45ENc66y3hEVZMZ1X0u2xsX5i0_4wNHKUbFv9WXwtZu8EI-75129Y_vItbG-PKabRGveuqW7nxsg.jpg"
+        "id": 69754,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Paco Rabanne Lady Million EDP 80ml\nR$ 479,00\nhttps://meli.la/2rexJPf\nUse o código: 2OMELI\nSEDUÇÃO QUE DEIXA MARCA\nO Natal está logo ali! Economize com cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/MuhsuoXgnKrNQi4yRajvKO0HdIg5WSOhcyWnLQi0eVpxaXHKyvr7kIjdk_IOBe0JRVGADSWnB74GSpqQcsS7v1nPoVqg1A1ABMooZgMGLqoC7f4GPXLPMIgRtWXkjQfcT8-xCRO-ZukeGJcfvZfcKxLt-odmO7Pat-goztpT7lpqQlx2RFtiZeYGwbyYuh-zTPPDKk572_3xbaxiXK9QFFQc4hmRJw-_92BkPsZZU0qSFLELPpJEOMZBHNtv6L61MZGYlNCQTsBssoCnjrfOJ7WuKmN8bx1GUu87jrD6mfNz15gDyP6h7d7fbxI5cT_F5Hl8-W3u8A0csPdKW4zO4A.jpg"
       },
-      "quando": "2026-12-10T15:40:30.024614+00:00"
+      "quando": "2026-12-10T16:00:29.619488+00:00"
     },
     {
       "dados": {
@@ -1165,26 +1166,6 @@
     },
     {
       "dados": {
-        "nome": "Stanley - Copo Térmico de Cerveja Isolado, 473 ml, Copo Empilhável Stay Chill, para Bebidas Quentes ou Frias, Matte Black",
-        "preco_de": null,
-        "preco_por": 68.4,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B079Y8XFNN",
-      "loja": "amazon",
-      "dado": "B079Y8XFNN",
-      "msg": {
-        "id": 200139,
-        "canal": "grupodepromocoes1",
-        "texto": "🥤\nStanley - Copo Térmico de Cerveja Isolado, 473 ml, Copo Empilhável Stay Chill, para Bebidas Quentes ou Frias, Matte Black\n💰\nR$ 68,40 à vista\n🎟\nCupom de 15% no anúncio\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🥤\nCompre aqui:\nhttps://cacadordelinks.com.br/p/5rotf0my\n⏰\nNa nossa conferência às 12:32 estava esse preço. Pode variar por conta, região ou cupom\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/YC-8rAV69o_G54q5Qnq3Jihau5oYYu_jOL61lbwyJRplGSNQNyxXLiSIAUkXkqxzj6pH_wUJ3oFAtycgjmszZ3pP4Cp_-LOwZeunS9kBabUD5rz9YeLrXpYEvNyVbCdxXoFp2zSdbC9RG1Ewr8STPGaqOBS9G0I4Ls_iZetVUu-xQoHZe7Jg0fWEcOB_kkVeRhIt5BjY_goxeWmPQWMbeNxubNb6BS0-r2ry0jGjpZMrBH8H-dDIeZ_fcesGjw9SlAL96W0SIyvupIQzNAOHJ-wZdyBPz6FF4bhUfYNpb_zh_mzaodmt61uqqTocAdFtRBKOK4x0SePviJfMiSp9WA.jpg"
-      },
-      "quando": "2026-12-10T15:40:30.024614+00:00"
-    },
-    {
-      "dados": {
         "nome": "Perfume Arabe Special Oud Unissex 100 ML Com NF",
         "preco_de": 185.0,
         "preco_por": 119.0,
@@ -1274,6 +1255,26 @@
     },
     {
       "dados": {
+        "nome": "Marvel's Wolverine - PlayStation 5",
+        "preco_de": null,
+        "preco_por": 248.61,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GWCCBDRR",
+      "loja": "amazon",
+      "dado": "B0GWCCBDRR",
+      "msg": {
+        "id": 69753,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMarvel's Wolverine - PlayStation 5\nR$ 248,61\nhttps://link.amazon/B02wIJUCx\nO WOLVERINE PARA JOGAR NO CONSOLE DA SALA\nO Natal está logo ali! Economize com cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/dewNntDXYSRoGLB7r1nwsHECev5VDxdTlkc_qXLq4d0UWL_0l_V5dBX9XqjWMUupRb4EVmtX4AJSE0MObQpjlmhT3IJNlCdTHMYh6oqb6TeWSI6vW5H2D82KNu7PFVOvOiafv6JmmnF_hRv1j_qYQcFJdCJPSk1Lvbkb8hjp6jDD4ELYbFiSjuIQh7CGHjKiDyGhmGoBVfiSNabqUIztwO3mNscF_dbxcHgbkxXDMUMc452We6bJLZr8wrfxdq-Ob_UKvVSN9Hvh4VOeAquRiF9lcI3997g6uwgAo5PRRb9SofEi-m7r-HLPZZ9cIS9fXw5Ovj6qVo1rjVc5ye-xdg.jpg"
+      },
+      "quando": "2026-12-10T16:00:29.619488+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mouse sem fio Redragon King Ultra M999 preto",
         "preco_de": 208.0,
         "preco_por": 161.0,
@@ -1294,6 +1295,26 @@
         "foto": "https://cdn1.telesco.pe/file/TvWLnXONoFrpM0Kn4Ytun-R0fXho5uApmJEziFmVlURViqsDQgh4mhFJMfqVZlv0IobltDy2NRJbf53yiOsN1Nz5tpvXsKxIhRymHJztC7Xop_JA16fOtN1koaAb3xeWP6IyOxsRXLE9hscoHuDqCvbvwlf8f8OVf0zIVMBilTMbvTqlyqIwFbhJDdG9o7W0kYBvFOilFHbVhehJKIIXTtEbZh2YubGBzujiLysNmjAbgeENAb_JebYhcCuS_9dZlQJmiLSGmnX1ie_u7YeFRKia05iG52uAzXB-JznGSsCX0vjm-PA1eGw6TJ8DlvZ9of3JNOovEv5hX3WMklLugw.jpg"
       },
       "quando": "2026-12-10T15:00:27.415141+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Stanley - Copo Térmico de Cerveja Isolado, 473 ml, Copo Empilhável Stay Chill, para Bebidas Quentes ou Frias, Matte Black",
+        "preco_de": null,
+        "preco_por": 68.4,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B079Y8XFNN",
+      "loja": "amazon",
+      "dado": "B079Y8XFNN",
+      "msg": {
+        "id": 200139,
+        "canal": "grupodepromocoes1",
+        "texto": "🥤\nStanley - Copo Térmico de Cerveja Isolado, 473 ml, Copo Empilhável Stay Chill, para Bebidas Quentes ou Frias, Matte Black\n💰\nR$ 68,40 à vista\n🎟\nCupom de 15% no anúncio\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🥤\nCompre aqui:\nhttps://cacadordelinks.com.br/p/5rotf0my\n⏰\nNa nossa conferência às 12:32 estava esse preço. Pode variar por conta, região ou cupom\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/YC-8rAV69o_G54q5Qnq3Jihau5oYYu_jOL61lbwyJRplGSNQNyxXLiSIAUkXkqxzj6pH_wUJ3oFAtycgjmszZ3pP4Cp_-LOwZeunS9kBabUD5rz9YeLrXpYEvNyVbCdxXoFp2zSdbC9RG1Ewr8STPGaqOBS9G0I4Ls_iZetVUu-xQoHZe7Jg0fWEcOB_kkVeRhIt5BjY_goxeWmPQWMbeNxubNb6BS0-r2ry0jGjpZMrBH8H-dDIeZ_fcesGjw9SlAL96W0SIyvupIQzNAOHJ-wZdyBPz6FF4bhUfYNpb_zh_mzaodmt61uqqTocAdFtRBKOK4x0SePviJfMiSp9WA.jpg"
+      },
+      "quando": "2026-12-10T15:40:30.024614+00:00"
     },
     {
       "dados": {
@@ -1386,11 +1407,11 @@
     },
     {
       "dados": {
-        "nome": "Base de Carregamento PlayStation DualSense para 2 Controles Branco",
+        "nome": "Base de Carregamento PlayStation DualSense para 2 Controles – Branco",
         "preco_de": null,
         "preco_por": 135.0,
         "desconto": null,
-        "cupom": "2OMELI",
+        "cupom": null,
         "descricao": null
       },
       "chave": "ml:MLB41255137",
@@ -1400,12 +1421,12 @@
         "MLB41255137"
       ],
       "msg": {
-        "id": 159222,
-        "canal": "nerdofertas",
-        "texto": "➡️\nBase de Carregamento PlayStation DualSense para 2 Controles Branco\n✅\nR$ 135\n😱\n😱\n🏷\nCupom:\n2OMELI\n🛒\nhttps://meli.la/1qdUXpC\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/ua44T8Kn77R3opJrDsOi0dfTmZaCxZ1H5woxAJTqfRTlHuWJenOct0FAZHuFfk29OCcIWpzupze4DYYSuBX334sVzNYQHrFl-Gw2r2yUAHfk9ozUe8HdFJSaXfLcWqFH-gAeFnngCop3sODYtmSZ5SORWoHJSHxoKCGvi9PHbSTqkbI7AcUoX416jtOiC5w_1DqdtQEmL5eYpqKxdrg0RdxNQ9qC8WhaJmbEArnIcyg3OqodLjMO0yXUBQomlMx9m5OcLEa0GLLQ3O8IhyjNO7LR80HhAdK7cAONtRj1do-Kxz9nUHQ9jPhISgJoE4ToprEttf-T2AkG751noQit2g.jpg"
+        "id": 69750,
+        "canal": "promodeal",
+        "texto": "🎮\nBase de Carregamento PlayStation DualSense para 2 Controles – Branco\n💵\nPor apenas\nR$ 135\nno PIX\n🎟️\nUse o código:\n2OMELI\n👉\nCompre aqui:\nhttps://meli.la/146WrhQ\n📺\nAinda não é assinante?\nTeste a Amazon Prime por 30 dias grátis e aproveite frete rápido e muito mais:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\nO Natal está logo ali! Economize com cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/SG-C6VWhOF5a2aEU8ydcpzV3hwiKzDyn129KgquYxfj_-pvqjrKF7L9NPwE0EAwZ42pkgN9wYo8Bk8nRJHl82m6YRU7Gtq7gkR_7iXv9jSrz7II99GdhbT3ArH8_vS80hDn_9cRSPeiG6KUWu_mGTddlG-PTR3y1L71VlNm27VXEwug7Yd9MQvzEbnkKFonPyrpT3oVxV009MVx4BX7GLvMWMSYoHsODfSpy0hVoInVGUhYt2ulfrFe_P5zo7pU1Cs0ZM-jUdeJJXtdNOSa2-YH5utOBU1M_5X2dmwtTIPR-jPmAlPrslfMa7j5bxw04PrcTOqTxO_8iEqa7oo2-6w.jpg"
       },
-      "quando": "2026-12-10T15:40:30.024614+00:00"
+      "quando": "2026-12-10T16:00:29.619488+00:00"
     },
     {
       "dados": {
@@ -1426,29 +1447,6 @@
         "foto": "https://cdn1.telesco.pe/file/vpCACKkYiWc_8t_X5cUayEiNNQ4zEnD7XzItSP9g2jhGMhYNjqwsHEd2VgEbg0bCoLSuGOtJN5xisa5hBzayY6ejfSWmhtqQXzagiJUMaWSZnU7uxO6GJRSdd6gDXbVgjIKU7-HWPml1xsroaRHLtoHuP_u-oax7CcbkxA9bxddJ-zhTtXyT6L6yzsAR8DHUGfOlVWZRAR7JFIXDx6LOEhNcVy1AWeWk4tLeWytKLpHJbtnv2wXYiSuECQvzH-fNuq5Qyi3XpMvKHF00OmXwxwL_BQR6BkK9EKOnfFJvY5EpDcBWgslURaXn-4WS8YWwv7BW7aCZZWyjDc2HY1TYcA.jpg"
       },
       "quando": "2026-12-10T14:20:23.399875+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Flyer Runner Mesh Feminino Puma",
-        "preco_de": null,
-        "preco_por": 159.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB65637350",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-flyer-runner-mesh-feminino-puma",
-        "MLB65637350"
-      ],
-      "msg": {
-        "id": 69743,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nTênis Flyer Runner Mesh Feminino Puma\nR$ 159,99\nhttps://meli.la/22hrRCf\nUse o código: 2OMELI\nCONFORTO PARA CAMINHAR O DIA TODO\nO Natal está logo ali! Economize com cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/jGtQCyXL2qQ-waEbj0mWVHiQ-gS2FEnn0UwuHAMyHUhcCOM5AgwrD6NbI3t00-3SZDei0i2yEDOLjQI5jEUAhJwl8mVKxJzBJS4xrC6OT12sJIINJTWLXvcBQEPuCZMju4q8ks7EIMhuIgmAmam-l4btwF-wfjQEi-qPgjUlKYkTL-YSq5DvvoIz4okM-y9HZfHRlD0Z7ze5eVTHe7-aPctKYSfmoYz6fiZFIXnr0wXMAPGc3xtFS9BgIfPYQsYQUfd3SWek_mixBprHG8_he-kNzuLhnm5gULzubLmBegryny2BuCuUIhdpmxYi33gfgb5gjxnn2Ks_pDLzW1lHGA.jpg"
-      },
-      "quando": "2026-12-10T15:40:30.024614+00:00"
     }
   ],
   "fila_postados": [
