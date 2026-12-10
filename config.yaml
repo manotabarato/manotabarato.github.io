@@ -2,11 +2,12 @@
 # Pode editar à vontade pelo próprio GitHub (ícone de lápis). Vale na próxima rodada.
 
 amazon_tag: manotabarato-20
+shopee_afiliado_id: "18365211432"   # usado enquanto a Open API da Shopee não sai
 
 # Lojas que o bot converte (true = liga, false = desliga)
 lojas:
   amazon: true
-  shopee: true     # precisa dos segredos SHOPEE_APP_ID e SHOPEE_SECRET no GitHub
+  shopee: true     # com os segredos SHOPEE_APP_ID e SHOPEE_SECRET usa a API; sem eles, o shopee_afiliado_id
 
 # Canais públicos do Telegram de onde vêm as ofertas (o nome depois de t.me/)
 canais:

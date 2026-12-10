@@ -4,7 +4,7 @@ Garimpa ofertas da Amazon em canais públicos do Telegram, troca o link pela
 nossa tag de afiliado e envia o post para o Buffer publicar no X.
 
 Roda a cada 20 minutos, acionado pelo cron-job.org (ver .github/workflows/bot.yml).
-Versão 9 (Amazon + Shopee + frase por IA + leitura de preço linha a linha).
+Versão 10 (Amazon + Shopee com ou sem API + frase por IA + leitura de preço linha a linha).
 Configurações ficam em config.yaml. A memória fica em historico.json.
 """
 
@@ -327,8 +327,19 @@ RE_SHOPEE_ITEM = [
 ]
 
 
+def shopee_api_ligada():
+    return bool(SHOPEE_APP_ID and SHOPEE_SECRET)
+
+
+def shopee_id_afiliado():
+    return str(CONFIG.get("shopee_afiliado_id") or "").strip()
+
+
 def shopee_ligada():
-    return CONFIG.get("lojas", {}).get("shopee", False) and SHOPEE_APP_ID and SHOPEE_SECRET
+    """Liga com a Open API (segredos) ou, sem ela, só com o ID de afiliado do config."""
+    if not CONFIG.get("lojas", {}).get("shopee", False):
+        return False
+    return shopee_api_ligada() or bool(shopee_id_afiliado())
 
 
 def achar_item_shopee(url):
@@ -383,13 +394,30 @@ def shopee_api(query):
     return resposta["data"]
 
 
+def link_shopee_sem_api(produto):
+    """Link de afiliado montado à mão (formato "an_redir" do portal de afiliados)."""
+    from urllib.parse import quote
+    return (
+        "https://s.shopee.com.br/an_redir?origin_link=" + quote(produto, safe="")
+        + f"&affiliate_id={shopee_id_afiliado()}&sub_id=manotabarato"
+    )
+
+
 def link_shopee(loja, item):
     produto = f"https://shopee.com.br/product/{loja}/{item}"
+    if not shopee_api_ligada():
+        return link_shopee_sem_api(produto)
     query = (
         'mutation { generateShortLink(input: { originUrl: %s, subIds: ["manotabarato"] }) '
         "{ shortLink } }" % json.dumps(produto)
     )
-    return shopee_api(query)["generateShortLink"]["shortLink"]
+    try:
+        return shopee_api(query)["generateShortLink"]["shortLink"]
+    except Exception as e:
+        if not shopee_id_afiliado():
+            raise
+        log(f"    API da Shopee falhou ({e}); usando o link montado com o ID de afiliado")
+        return link_shopee_sem_api(produto)
 
 
 # ---- escolhe a loja de cada mensagem
@@ -543,11 +571,13 @@ def escolher_copy(dados, texto_original=""):
     return None
 
 
-def montar_post(dados, link, texto_original=""):
+def montar_post(dados, link, texto_original="", loja="amazon"):
     p = CONFIG["post"]
     abertura = random.choice(p["aberturas"])
     emoji = random.choice(p["emojis"])
-    hashtags = p["hashtags"][:]
+    hashtags = [h for h in p["hashtags"] if loja == "amazon" or h.lower() != "#amazon"]
+    if loja == "shopee":
+        hashtags.append("#shopee")
     random.shuffle(hashtags)
     hashtags = ["#publi"] + hashtags[: p.get("quantidade_hashtags", 2)]
 
@@ -710,7 +740,7 @@ def rodada(teste=False):
         except Exception as e:
             log(f"  Falha ao gerar o link de {chave}: {e}")
             continue
-        texto = montar_post(dados, link, msg["texto"])
+        texto = montar_post(dados, link, msg["texto"], loja)
         if teste:
             print("-" * 40)
             print(texto)
