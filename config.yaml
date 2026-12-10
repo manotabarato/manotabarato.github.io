@@ -124,6 +124,6 @@ conferencia:
 
 # threads (arquivo threads.yaml): vagas preenchidas com ofertas conferidas na hora
 threads:
-  ligado: false
+  ligado: true
   horarios: [10, 20]
   frescor_horas: 6       # só ofertas vistas nos canais nas últimas 6 horas
