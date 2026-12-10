@@ -83,6 +83,12 @@ publicacao:
   hora_inicio: 6        # horário de Brasília
   hora_fim: 2           # pode passar da meia-noite: das 6h às 2h
 
+# Posts de engajamento (memes, perguntas) da fila.yaml. Nos horários abaixo, 1 post da
+# fila sai no lugar de uma oferta. Só ligar depois de aprovar o lote.
+engajamento:
+  ligado: false
+  horarios: [8, 12, 18, 21]   # horário de Brasília
+
 # Categorias que combinam com o público do perfil: ganham pontos na nota da oferta.
 # Pode acrescentar ou tirar palavras à vontade.
 perfil:

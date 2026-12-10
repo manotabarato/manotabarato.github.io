@@ -793,6 +793,46 @@ def enviar_buffer(canal_id, texto, foto):
     return resultado["post"]["id"]
 
 
+# ---------------------------------------------------------------- fila de engajamento
+
+ARQ_FILA = Path(__file__).with_name("fila.yaml")
+URL_IMAGENS = "https://raw.githubusercontent.com/matheusrochalab/manotabaratobot/main/fila/imagens/"
+
+
+def carregar_fila():
+    if not ARQ_FILA.exists():
+        return []
+    return yaml.safe_load(ARQ_FILA.read_text(encoding="utf-8")) or []
+
+
+def vez_do_engajamento(historico):
+    """Nos horários de pico do config, 1 post da fila por horário (no lugar de uma oferta)."""
+    e = CONFIG.get("engajamento", {})
+    if not e.get("ligado"):
+        return None
+    agora = datetime.now(ZoneInfo("America/Sao_Paulo"))
+    if agora.hour not in e.get("horarios", []):
+        return None
+    marca = f"{agora.date().isoformat()}-{agora.hour}"
+    if historico.get("engajamento_ultimo") == marca:
+        return None
+    feitos = set(historico.get("fila_postados", []))
+    for item in carregar_fila():
+        if str(item["id"]) not in feitos:
+            return item, marca
+    log("Fila de engajamento vazia: hora de um lote novo.")
+    return None
+
+
+def postar_engajamento(historico, canal_x, item, marca, agora):
+    foto = URL_IMAGENS + item["imagem"] if item.get("imagem") else None
+    post_id = enviar_buffer(canal_x, item["texto"].strip(), foto)
+    historico.setdefault("fila_postados", []).append(str(item["id"]))
+    historico["engajamento_ultimo"] = marca
+    historico["ultimo_post"] = agora.isoformat()
+    log(f"  Engajamento #{item['id']} enviado ao Buffer (post {post_id})")
+
+
 # ---------------------------------------------------------------- rodada
 
 def dentro_do_horario():
@@ -934,7 +974,16 @@ def rodada(teste=False):
     candidatas.sort(key=lambda c: notas[c[1]][0], reverse=True)
     for c in candidatas[:5]:
         log(f"  nota {notas[c[1]][0]:>5} | {c[2]:<12} | {notas[c[1]][1] or '-':<12} | {c[0]['nome'][:50]}")
-    if teste or hora_de_postar(historico, agora):
+    canal_x = None if teste else achar_canal_x(historico)
+    engajamento = None if teste else vez_do_engajamento(historico)
+    if engajamento:
+        # horário de pico: sai 1 post da fila no lugar da oferta desta rodada
+        escolhidas = []
+        try:
+            postar_engajamento(historico, canal_x, *engajamento, agora)
+        except Exception as e:
+            log(f"  Falha ao enviar o engajamento #{engajamento[0]['id']}: {e}")
+    elif teste or hora_de_postar(historico, agora):
         escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"]]
     else:
         escolhidas = []
@@ -942,7 +991,6 @@ def rodada(teste=False):
     log(f"{novas_aprovadas} oferta(s) nova(s) aprovada(s), {len(candidatas) - novas_aprovadas} "
         f"na reserva, enviando {len(escolhidas)}")
 
-    canal_x = None if teste else achar_canal_x(historico)
     postadas = set()
     for dados, chave, loja, dado, msg, _ in escolhidas:
         try:
