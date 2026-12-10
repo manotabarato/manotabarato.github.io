@@ -9,6 +9,7 @@ Configurações ficam em config.yaml. A memória fica em historico.json.
 """
 
 import hashlib
+import html
 import json
 import os
 import random
@@ -668,34 +669,42 @@ Texto original da oferta (para contexto):
 {texto}"""
 
 
-def frase_ia(dados, texto_original):
-    """Frase de benefício escrita pelo Gemini. Sem chave ou com erro, devolve None."""
-    if not GEMINI_KEY or not CONFIG["post"].get("frase_com_ia", True):
+def chamar_ia(prompt, max_tokens=200, temperatura=0.9, json_puro=False):
+    """Texto devolvido pelo Gemini (tenta os modelos do config em ordem). Sem chave ou erro: None."""
+    if not GEMINI_KEY:
         return None
-    contexto = RE_EMOJI.sub("", texto_original)
-    contexto = re.sub(r"https?://\S+", "", contexto)[:600]
-    corpo = {
-        "contents": [{"parts": [{"text": PROMPT_IA.format(nome=dados["nome"], texto=contexto)}]}],
-        "generationConfig": {"temperature": 0.9, "maxOutputTokens": 200,
-                             "thinkingConfig": {"thinkingBudget": 0}},
-    }
+    config = {"temperature": temperatura, "maxOutputTokens": max_tokens,
+              "thinkingConfig": {"thinkingBudget": 0}}
+    if json_puro:
+        config["responseMimeType"] = "application/json"
+    corpo = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": config}
     for modelo in CONFIG["post"].get("modelos_ia", ["gemini-flash-latest", "gemini-flash-lite-latest"]):
         try:
-            r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=30,
+            r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=40,
                               headers={"x-goog-api-key": GEMINI_KEY})
             if r.status_code == 400 and "thinkingConfig" in corpo["generationConfig"]:
                 # modelos sem "pensamento" recusam o thinkingConfig com um 400 genérico
                 corpo["generationConfig"].pop("thinkingConfig", None)
-                r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=30,
+                r = requests.post(GEMINI_URL.format(modelo), json=corpo, timeout=40,
                                   headers={"x-goog-api-key": GEMINI_KEY})
             if r.status_code != 200:
                 log(f"  IA ({modelo}) respondeu {r.status_code}: {r.text[:150]}")
                 continue
             partes = r.json()["candidates"][0]["content"]["parts"]
-            frase = " ".join(pt.get("text", "") for pt in partes).strip()
+            return " ".join(pt.get("text", "") for pt in partes).strip()
         except Exception as e:
             log(f"  IA ({modelo}) falhou: {e}")
-            continue
+    return None
+
+
+def frase_ia(dados, texto_original):
+    """Frase de benefício escrita pelo Gemini. Sem chave ou com erro, devolve None."""
+    if not CONFIG["post"].get("frase_com_ia", True):
+        return None
+    contexto = RE_EMOJI.sub("", texto_original)
+    contexto = re.sub(r"https?://\S+", "", contexto)[:600]
+    frase = chamar_ia(PROMPT_IA.format(nome=dados["nome"], texto=contexto))
+    if frase is not None:
         frase = RE_EMOJI.sub("", frase).replace("#", "").strip().strip('"\'“”').strip()
         frase = re.sub(r"\s+", " ", frase.split("\n")[0]).strip()
         if not frase or "R$" in frase or "%" in frase or len(frase) > 120:
@@ -872,6 +881,348 @@ def postar_engajamento(historico, canal_x, item, marca, agora):
     log(f"  Engajamento #{item['id']} enviado ao Buffer (post {post_id})")
 
 
+# ---------------------------------------------------------------- conferência na hora de postar
+# Antes de postar, abre o produto de novo e usa o preço que está valendo AGORA.
+# Se não der para confirmar, ou o preço subiu demais, a oferta não sai.
+
+def valor_brl(texto):
+    achado = re.search(r"(\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?|\d+(?:,\d{1,2})?)", texto or "")
+    return numero(achado.group(1)) if achado else None
+
+
+def conferir_amazon(asin):
+    try:
+        r = requests.get(f"https://www.amazon.com.br/dp/{asin}", headers=NAVEGADOR, timeout=20)
+    except requests.RequestException as e:
+        log(f"    conferência {asin}: erro ao abrir ({e})")
+        return None
+    t = r.text
+    if r.status_code != 200 or "validateCaptcha" in t:
+        log(f"    conferência {asin}: Amazon não abriu a página (status {r.status_code})")
+        return None
+    # preço da caixa de compra (o JSON aparece mais de uma vez na página)
+    preco = re.search(r'"desktop_buybox_group_1":\[\{"displayPrice":"[^"]*","priceAmount":([\d.]+)', t)
+    if not preco:
+        log(f"    conferência {asin}: sem preço na página (indisponível?)")
+        return None
+    preco = float(preco.group(1))
+    riscado = re.search(r'data-a-strike="true"[^>]*>\s*<span class="a-offscreen">([^<]+)<', t)
+    preco_de = valor_brl(riscado.group(1)) if riscado else None
+    titulo = re.search(r'id="productTitle"[^>]*>\s*([^<]+)<', t)
+    foto = re.search(r'"hiRes":"(https://[^"]+)"', t) or re.search(r'data-old-hires="(https://[^"]+)"', t)
+    return {"nome": html.unescape(titulo.group(1)).strip() if titulo else None,
+            "preco": preco, "preco_de": preco_de if preco_de and preco_de > preco else None,
+            "foto": foto.group(1) if foto else None}
+
+
+def conferir_ml(texto_msg, id_esperado):
+    """O Mercado Livre bloqueia a página do produto para robôs, mas a página do link do
+    canal (meli.la) mostra o produto em destaque com o preço atual: confere por ela."""
+    from urllib.parse import unquote
+    for url in re.findall(r"https?://\S+", texto_msg or "")[:4]:
+        d = dominio(url)
+        if not ("mercadolivre.com" in d or d == "meli.la"):
+            continue
+        try:
+            r = requests.get(url, headers=NAVEGADOR, timeout=20, allow_redirects=True)
+        except requests.RequestException as e:
+            log(f"    conferência ML: erro ao abrir {url} ({e})")
+            continue
+        corpo = unquote(r.text.replace("\\u002F", "/"))
+        inicio = corpo.find('"polycards":[')
+        if inicio < 0:
+            continue
+        trecho = corpo[inicio:inicio + 30000]
+        primeira = re.search(r'"url":"([^"]+)"', trecho)
+        card = ml_do_link(primeira.group(1)) if primeira else None
+        if not card or card[1] != id_esperado:
+            log(f"    conferência ML: o link do canal agora mostra outro produto ({card and card[1]})")
+            return None
+        atual = re.search(r'"current_price":\{"value":([\d.]+)', trecho)
+        if not atual:
+            return None
+        antes = re.search(r'"previous_price":\{"value":([\d.]+)', trecho[:atual.start()])
+        titulo = re.search(r'"title":\{"text":"([^"]+)"', trecho)
+        preco = float(atual.group(1))
+        preco_de = float(antes.group(1)) if antes else None
+        return {"nome": titulo.group(1) if titulo else None, "preco": preco,
+                "preco_de": preco_de if preco_de and preco_de > preco else None, "foto": None}
+    return None
+
+
+def oferta_confirmada(c):
+    """Dados conferidos agora (preço, preço De, desconto, nome da página) ou None."""
+    dados, chave, loja, dado, msg = c[:5]
+    if loja == "amazon":
+        conf = conferir_amazon(dado)
+    elif loja == "mercadolivre":
+        conf = conferir_ml(msg.get("texto"), dado[1])
+    else:
+        return None  # Shopee: ainda sem como conferir
+    if not conf:
+        return None
+    anunciado = dados.get("preco_por")
+    regra = CONFIG.get("conferencia", {})
+    # com cupom o canal anuncia o preço final; a página mostra o preço antes do cupom
+    folga = regra.get("folga_com_cupom", 0.35) if dados.get("cupom") else regra.get("folga", 0.10)
+    if anunciado and conf["preco"] > anunciado * (1 + folga):
+        log(f"    conferência {chave}: preço subiu de R$ {brl(anunciado)} para R$ {brl(conf['preco'])}")
+        return None
+    conf["cupom"] = dados.get("cupom")
+    conf["desconto"] = (round(100 * (1 - conf["preco"] / conf["preco_de"]))
+                        if conf.get("preco_de") else None)
+    log(f"    conferido {chave}: R$ {brl(conf['preco'])}"
+        + (f" (anunciado R$ {brl(anunciado)})" if anunciado else ""))
+    return conf
+
+
+def dados_conferidos(dados, conf):
+    """Dados do post avulso com o preço que está valendo agora."""
+    novo = dict(dados)
+    novo["preco_por"] = conf["preco"]
+    novo["preco_de"] = conf.get("preco_de")
+    novo["desconto"] = conf.get("desconto") if conf.get("desconto", 0) and conf["desconto"] > 0 else None
+    return novo
+
+
+# ---------------------------------------------------------------- threads
+
+ARQ_THREADS = Path(__file__).with_name("threads.yaml")
+
+PROMPT_THREAD = """Você escreve para o perfil "Mano, Tá Barato" no X, que posta ofertas para homens.
+Esta é uma thread com o tema: {titulo}
+Para cada produto abaixo, escreva:
+- "nome": nome curto e claro do produto (no máximo 55 caracteres), com marca e o que é;
+  nada de inventar; tire códigos, cores repetidas e palavras de anúncio.
+- "frase": 1 ou 2 frases (no máximo 130 caracteres no total) dizendo por que vale a pena,
+  ligada ao tema e ao ângulo do produto. Tom: parceiro de quebrada, bem-humorado, direto,
+  português do Brasil ("mano", "brabo", "no grau" com moderação). Pode zoar de leve.
+Regras: escreva com acentuação correta (não, família, médio); prefira "pra" a "para";
+não fale de preço, desconto, frete nem cupom; sem emoji, hashtag ou aspas; não invente
+especificações que não estejam no nome. Responda SÓ um JSON: uma lista na mesma ordem,
+cada item {{"nome": "...", "frase": "..."}}.
+
+Produtos:
+{produtos}"""
+
+
+def carregar_threads():
+    if not ARQ_THREADS.exists():
+        return []
+    return yaml.safe_load(ARQ_THREADS.read_text(encoding="utf-8")) or []
+
+
+def vez_da_thread(historico):
+    """Nos horários de thread do config, devolve as threads ainda não postadas, em ordem."""
+    t = CONFIG.get("threads", {})
+    if not t.get("ligado"):
+        return None
+    agora = datetime.now(ZoneInfo("America/Sao_Paulo"))
+    if agora.hour not in t.get("horarios", []):
+        return None
+    marca = f"{agora.date().isoformat()}-{agora.hour}"
+    if historico.get("thread_ultimo") == marca:
+        return None
+    feitas = set(historico.get("threads_postadas", []))
+    falhas = historico.get("thread_falhas", {}).get(marca, [])
+    pendentes = [i for i in carregar_threads() if str(i["id"]) not in feitas]
+    if not pendentes:
+        log("Fila de threads vazia: hora de um lote novo.")
+        return None
+    # cada rodada da hora tenta uma thread diferente (a que falhou espera a próxima vez)
+    for item in pendentes:
+        if str(item["id"]) not in falhas:
+            return item, marca
+    return None
+
+
+def palavra_no_nome(palavra, nome):
+    p = re.sub(r"[^a-z0-9]+", " ", sem_acento(palavra)).strip()
+    return re.search(r"(?<![a-z0-9])" + re.escape(p) + r"(?![a-z0-9])", nome) is not None
+
+
+def encaixa(vaga, c, frescor):
+    dados, _, loja = c[0], c[1], c[2]
+    if loja not in vaga.get("lojas", ["amazon", "mercadolivre"]):
+        return False
+    if c[5] < frescor:
+        return False
+    nome = re.sub(r"[^a-z0-9]+", " ", sem_acento(dados["nome"]))
+    if vaga.get("categorias") and categoria(dados) not in vaga["categorias"]:
+        return False
+    if vaga.get("palavras") and not any(palavra_no_nome(p, nome) for p in vaga["palavras"]):
+        return False
+    if any(palavra_no_nome(p, nome) for p in vaga.get("evitar", [])):
+        return False
+    preco = dados.get("preco_por") or 0
+    return vaga.get("preco_min", 0) <= preco <= vaga.get("preco_max", 10 ** 9)
+
+
+def nome_curto(nome, limite=55):
+    nome = re.sub(r"\s+", " ", nome or "").strip()
+    if len(nome) <= limite:
+        return nome
+    return nome[:limite].rsplit(" ", 1)[0].rstrip(" ,-–(") + "…"
+
+
+def textos_da_thread(item, escolhidos):
+    """Nome curto e frase de cada produto: IA, ou o nome da página + a frase da vaga."""
+    lista = "\n".join(f"{n}. {conf['nome'] or c[0]['nome']} | ângulo: {vaga.get('angulo', item['titulo'])}"
+                      for n, (vaga, c, conf) in enumerate(escolhidos, 1))
+    resposta = chamar_ia(PROMPT_THREAD.format(titulo=item["titulo"], produtos=lista),
+                         max_tokens=1500, temperatura=0.8, json_puro=True)
+    itens = []
+    try:
+        itens = json.loads(re.sub(r"^```(?:json)?|```$", "", (resposta or "").strip()))
+    except ValueError:
+        log(f"  IA devolveu JSON inválido na thread: {(resposta or '')[:120]!r}")
+    saida = []
+    for n, (vaga, c, conf) in enumerate(escolhidos):
+        ia = itens[n] if isinstance(itens, list) and n < len(itens) and isinstance(itens[n], dict) else {}
+        nome = RE_EMOJI.sub("", str(ia.get("nome", ""))).strip()
+        frase = RE_EMOJI.sub("", str(ia.get("frase", ""))).replace("#", "").strip().strip('"“”')
+        if not nome or len(nome) > 70:
+            nome = nome_curto(conf["nome"] or c[0]["nome"])
+        if not frase or len(frase) > 160 or "R$" in frase or "%" in frase:
+            frase = vaga.get("frase", "")
+        saida.append((nome, frase))
+    return saida
+
+
+def tamanho_x(texto):
+    """O X conta todo link como 23 caracteres."""
+    return len(re.sub(r"https?://\S+", "x" * 23, texto))
+
+
+def montar_thread(item, candidatas, agora):
+    """Preenche as vagas com ofertas conferidas agora. Devolve (posts, chaves) ou None."""
+    frescor = (agora - timedelta(hours=CONFIG.get("threads", {}).get("frescor_horas", 6))).isoformat()
+    usados, escolhidos = set(), []
+    for vaga in item["vagas"]:
+        tentativas = 0
+        for c in candidatas:
+            if c[1] in usados or not encaixa(vaga, c, frescor):
+                continue
+            if tentativas >= 4:
+                break
+            tentativas += 1
+            conf = oferta_confirmada(c)
+            if conf:
+                escolhidos.append((vaga, c, conf))
+                usados.add(c[1])
+                break
+        if not any(e[0] is vaga for e in escolhidos):
+            log(f"  thread {item['id']}: nenhuma oferta conferida para a vaga '{vaga.get('angulo', '?')}'")
+    minimo = item.get("minimo", len(item["vagas"]))
+    if len(escolhidos) < minimo:
+        log(f"  thread {item['id']}: só {len(escolhidos)} de {minimo} vagas preenchidas, fica para depois")
+        return None
+
+    textos = textos_da_thread(item, escolhidos)
+    precos = [conf["preco"] for _, _, conf in escolhidos]
+    hora = datetime.now(ZoneInfo("America/Sao_Paulo"))
+    campos = {"qtd": len(escolhidos), "menor": brl(min(precos)), "maior": brl(max(precos)),
+              "hora": f"{hora.hour}h{hora.minute:02d}"}
+    posts = [(item["abertura"].strip().format(**campos), None)]
+    for (vaga, c, conf), (nome, frase) in zip(escolhidos, textos):
+        if conf.get("preco_de"):
+            linha = f"💰 De R$ {brl(conf['preco_de'])} por R$ {brl(conf['preco'])}"
+        else:
+            linha = f"💰 R$ {brl(conf['preco'])}"
+        linhas = [f"{vaga.get('emoji', '🔥')} {nome}", ""]
+        if frase:
+            linhas += [frase, ""]
+        linhas.append(linha)
+        if conf.get("cupom"):
+            linhas.append(f"🎟 Cupom: {conf['cupom']}")
+        linhas.append(f"👉 {link_final(c[2], c[3])}")
+        texto = "\n".join(linhas)
+        if tamanho_x(texto) > 280 and frase:
+            texto = texto.replace(frase + "\n\n", "")
+        foto = c[4].get("foto") or conf.get("foto")
+        if c[2] == "amazon" and conf.get("foto"):
+            foto = conf["foto"]  # foto oficial da página, a mesma do link
+        posts.append((texto, foto))
+    for chave in ("fechamento", "pergunta"):
+        if item.get(chave):
+            posts.append((item[chave].strip().format(**campos), None))
+    for texto, _ in posts:
+        if tamanho_x(texto) > 280:
+            log(f"  thread {item['id']}: post passou de 280 caracteres, ajustar o texto:\n{texto}")
+            return None
+    return posts, [c[1] for _, c, _ in escolhidos]
+
+
+def gql(valor):
+    """Converte dict/list/str/bool em literal GraphQL (chaves sem aspas)."""
+    if isinstance(valor, Enum_):
+        return valor.nome
+    if isinstance(valor, dict):
+        return "{ " + ", ".join(f"{k}: {gql(v)}" for k, v in valor.items()) + " }"
+    if isinstance(valor, (list, tuple)):
+        return "[" + ", ".join(gql(v) for v in valor) + "]"
+    if isinstance(valor, bool):
+        return "true" if valor else "false"
+    return json.dumps(valor, ensure_ascii=False)
+
+
+class Enum_:
+    def __init__(self, nome):
+        self.nome = nome
+
+
+def enviar_thread(canal_id, posts, rascunho=False):
+    itens = []
+    for texto, foto in posts:
+        it = {"text": texto}
+        if foto:
+            it["assets"] = [{"image": {"url": foto}}]
+        itens.append(it)
+    entrada = {
+        "channelId": canal_id,
+        "text": posts[0][0],
+        "schedulingType": Enum_("automatic"),
+        "mode": Enum_("addToQueue" if rascunho else "shareNow"),
+        "metadata": {"twitter": {"thread": itens}},
+    }
+    if rascunho:
+        entrada["saveToDraft"] = True
+    mutacao = ("mutation { createPost(input: " + gql(entrada) + ") { "
+               "... on PostActionSuccess { post { id } } ... on MutationError { message } } }")
+    resultado = buffer(mutacao)["createPost"]
+    if resultado.get("message"):
+        raise RuntimeError(f"Buffer recusou a thread: {resultado['message']}")
+    return resultado["post"]["id"]
+
+
+def postar_thread(historico, canal_x, item, marca, candidatas, agora, teste=False):
+    """Tenta montar e postar a thread. True se saiu (ou, no teste, se montou)."""
+    log(f"Hora de thread: '{item['titulo']}' ({item['id']})")
+    montada = montar_thread(item, candidatas, agora)
+    if not montada:
+        if not teste:
+            falhas = historico.setdefault("thread_falhas", {})
+            for k in list(falhas):
+                if k != marca:
+                    del falhas[k]
+            falhas.setdefault(marca, []).append(str(item["id"]))
+        return False
+    posts, chaves = montada
+    if teste:
+        for n, (texto, foto) in enumerate(posts, 1):
+            print(f"--- {n}/{len(posts)}" + (f"  [foto: {foto[:70]}]" if foto else ""))
+            print(texto)
+        return True
+    post_id = enviar_thread(canal_x, posts)
+    historico.setdefault("threads_postadas", []).append(str(item["id"]))
+    historico["thread_ultimo"] = marca
+    historico["ultimo_post"] = agora.isoformat()
+    for chave in chaves:
+        historico["postados"][chave] = agora.isoformat()
+    log(f"  Thread {item['id']} enviada ao Buffer ({len(posts)} posts, post {post_id})")
+    return True
+
+
 # ---------------------------------------------------------------- rodada
 
 def dentro_do_horario():
@@ -1018,6 +1369,14 @@ def rodada(teste=False):
         log(f"  nota {notas[c[1]][0]:>5} | {c[2]:<12} | {notas[c[1]][1] or '-':<12} | {c[0]['nome'][:50]}")
     canal_x = None if teste else achar_canal_x(historico)
     engajamento = None if teste else vez_do_engajamento(historico)
+    thread = None if (teste or engajamento) else vez_da_thread(historico)
+    thread_saiu = False
+    if thread:
+        # horário de thread: as vagas são preenchidas com ofertas conferidas agora
+        try:
+            thread_saiu = postar_thread(historico, canal_x, *thread, candidatas, agora)
+        except Exception as e:
+            log(f"  Falha ao enviar a thread {thread[0]['id']}: {e}")
     if engajamento:
         # horário de pico: sai 1 post da fila no lugar da oferta desta rodada
         escolhidas = []
@@ -1025,8 +1384,10 @@ def rodada(teste=False):
             postar_engajamento(historico, canal_x, *engajamento, agora)
         except Exception as e:
             log(f"  Falha ao enviar o engajamento #{engajamento[0]['id']}: {e}")
+    elif thread_saiu:
+        escolhidas = []
     elif teste or hora_de_postar(historico, agora):
-        escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"]]
+        escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"] + 3]
     else:
         escolhidas = []
         log("Ainda não deu o intervalo desde o último post: só guardando na reserva.")
@@ -1034,7 +1395,17 @@ def rodada(teste=False):
         f"na reserva, enviando {len(escolhidas)}")
 
     postadas = set()
+    limite = CONFIG["publicacao"]["posts_por_rodada"]
     for dados, chave, loja, dado, msg, _ in escolhidas:
+        if len(postadas) >= limite:
+            break
+        if loja in ("amazon", "mercadolivre"):
+            # confere produto e preço agora; se não bater, tenta a próxima da lista
+            conf = oferta_confirmada((dados, chave, loja, dado, msg))
+            if not conf:
+                postadas.add(chave)  # preço mudou ou não confirmou: sai da reserva
+                continue
+            dados = dados_conferidos(dados, conf)
         try:
             link = link_final(loja, dado)
         except Exception as e:
@@ -1045,6 +1416,7 @@ def rodada(teste=False):
             print("-" * 40)
             print(texto)
             print(f"[foto: {msg['foto']}]")
+            postadas.add(chave)
             continue
         try:
             post_id = enviar_buffer(canal_x, texto, msg["foto"])
@@ -1062,6 +1434,7 @@ def rodada(teste=False):
             log(f"  Falha ao enviar {chave}: {e}")
 
     if not teste:
+        postadas |= {k for k, v in historico["postados"].items() if v == agora.isoformat()}
         guardar_reserva(historico, [c for c in candidatas if c[1] not in postadas], agora)
         log(f"Reserva: {len(historico['reserva'])} oferta(s) guardada(s)")
         salvar_historico(historico)
@@ -1077,6 +1450,19 @@ def mostrar_placar():
 if __name__ == "__main__":
     if "--placar" in sys.argv:
         mostrar_placar()
+        sys.exit()
+    if "--thread" in sys.argv:
+        # prévia: monta a thread com as ofertas da reserva, conferidas agora, sem postar
+        alvo = sys.argv[sys.argv.index("--thread") + 1]
+        h = carregar_historico()
+        h.setdefault("postados", {})
+        agora_ = datetime.now(timezone.utc)
+        cands = [(r["dados"], r["chave"], r["loja"], r["dado"], r["msg"], r["quando"])
+                 for r in h.get("reserva", [])]
+        recentes_ = h.get("recentes", [])
+        cands.sort(key=lambda c: nota(c[0], c[2], c[5], agora_, recentes_)[0], reverse=True)
+        item = next(i for i in carregar_threads() if str(i["id"]) == alvo)
+        postar_thread(h, None, item, "previa", cands, agora_, teste=True)
         sys.exit()
     modo_teste = "--teste" in sys.argv
     if not modo_teste and not BUFFER_KEY:

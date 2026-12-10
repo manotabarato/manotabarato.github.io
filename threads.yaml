@@ -1,0 +1,61 @@
+# Threads da fila. O texto é fixo (aprovado); os produtos entram nas VAGAS na hora de postar,
+# escolhidos entre as ofertas dos canais das últimas horas e CONFERIDOS na página (preço de agora).
+#
+# Campos de cada thread:
+#   abertura / fechamento / pergunta: textos fixos. Podem usar {qtd} (nº de produtos),
+#     {menor} e {maior} (preços conferidos) e {hora} (hora da conferência).
+#   minimo: quantas vagas precisam fechar pra thread sair (senão tenta na próxima vez).
+#   vagas: cada uma com
+#     angulo: o que esse produto representa na thread (a IA escreve a frase a partir dele)
+#     emoji, palavras (alguma tem que estar no nome), evitar, categorias, preco_min, preco_max
+#     frase: frase reserva, se a IA não responder
+
+- id: t00
+  titulo: Presente de Natal pro mano até R$ 250
+  abertura: |
+    Faltam 2 semanas pro Natal e você ainda não sabe o que dar pro seu irmão, primo ou parceiro? 🎁
+
+    Separei {qtd} presentes que homem usa de verdade, e o mais barato sai por R$ {menor} 🧵👇
+  minimo: 4
+  vagas:
+    - angulo: presente pro mano gamer, upgrade no setup
+      emoji: 🎮
+      palavras: [mouse, teclado, headset, controle, "playstation 5", ps5]
+      evitar: [pressao, medidor]
+      preco_max: 250
+      frase: Upgrade no setup que ele nunca compra pra si mesmo.
+    - angulo: som pra academia, busão e rolê
+      emoji: 🎧
+      palavras: [fone, "caixa de som", headphone, earbuds]
+      preco_max: 250
+      frase: Pra treino, busão e pra fingir que não ouviu a mãe chamando.
+    - angulo: perfume pra ficar cheiroso na ceia e no réveillon
+      emoji: 🧴
+      palavras: [perfume, colonia]
+      preco_max: 250
+      frase: Chega na ceia cheiroso e ainda passa o ano novo no grau.
+    - angulo: barba e cabelo no trato
+      emoji: 🪒
+      palavras: [barbeador, aparador, oneblade, maquina de cortar, "maquina de acabamento"]
+      preco_max: 250
+      frase: Barba no trato o ano inteiro, sem gastar com barbeiro toda semana.
+    - angulo: roupa ou acessório que todo homem usa
+      emoji: 👟
+      palavras: [tenis, camiseta, cueca, meias, bone, relogio, mochila]
+      evitar: [feminino, fitness]
+      preco_max: 250
+      frase: Presente que ele usa no dia seguinte e lembra de você.
+    - angulo: copo ou acessório pro churrasco da família
+      emoji: 🍺
+      palavras: [stanley, "copo termico", cerveja, churrasco, "garrafa termica"]
+      preco_max: 250
+      frase: Pro churrasco de fim de ano ficar no padrão.
+  fechamento: |
+    Pronto: presente resolvido e você ainda sai bem na foto 😎
+
+    Salva a thread e manda pro parça que sempre deixa pra última hora.
+    RT ajuda demais o perfil 🙏
+
+    Preços conferidos às {hora}, podem mudar. #publi
+  pergunta: |
+    Qual foi o melhor presente que você já ganhou de Natal? Conta aí 👇

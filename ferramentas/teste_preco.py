@@ -1,11 +1,18 @@
-"""Teste: o GitHub consegue ler preço na página da Amazon? (apagar depois)"""
-import re, sys, requests
+"""Teste temporário: monta a thread t00 com a reserva e manda ao Buffer como RASCUNHO."""
+import sys
 sys.path.insert(0, ".")
 import bot
-for asin in ["B076N2S8FV", "B0CPXZHF8F", "B0H5FJ88PT", "B09HXWRWB4", "B0DHLBLFXQ"]:
-    for tentativa in range(2):
-        r = requests.get(f"https://www.amazon.com.br/dp/{asin}", headers=bot.NAVEGADOR, timeout=20)
-        t = r.text
-        precos = re.findall(r'"priceAmount":([\d.]+)', t)[:2]
-        tit = re.search(r'id="productTitle"[^>]*>\s*([^<]{0,50})', t)
-        print(asin, r.status_code, len(t), "captcha" if "captcha" in t.lower() else "ok", precos, tit and tit.group(1).strip())
+from datetime import datetime, timezone
+h = bot.carregar_historico()
+h.setdefault("postados", {})
+agora = datetime.now(timezone.utc)
+cands = [(r["dados"], r["chave"], r["loja"], r["dado"], r["msg"], r["quando"]) for r in h.get("reserva", [])]
+cands.sort(key=lambda c: bot.nota(c[0], c[2], c[5], agora, h.get("recentes", []))[0], reverse=True)
+item = next(i for i in bot.carregar_threads() if i["id"] == "t00")
+montada = bot.montar_thread(item, cands, agora)
+posts, _ = montada
+for n, (t, f) in enumerate(posts, 1):
+    print(f"--- {n}", f or "")
+    print(t)
+canal = h.get("buffer_canal_x") or bot.achar_canal_x(h)
+print("RASCUNHO:", bot.enviar_thread(canal, posts, rascunho=True))

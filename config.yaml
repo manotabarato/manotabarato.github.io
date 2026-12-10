@@ -116,3 +116,14 @@ post:
   emojis: ["🔥", "⚡", "💸", "👊", "🚨"]
   hashtags: ["#ofertas", "#promoção", "#achadinhos", "#amazon", "#desconto"]
   quantidade_hashtags: 2
+
+# conferência na hora de postar: o bot abre o produto de novo e usa o preço de agora
+conferencia:
+  folga: 0.10            # aceita até 10% acima do preço anunciado no canal
+  folga_com_cupom: 0.35  # com cupom, a página mostra o preço antes do cupom
+
+# threads (arquivo threads.yaml): vagas preenchidas com ofertas conferidas na hora
+threads:
+  ligado: false
+  horarios: [10, 20]
+  frescor_horas: 6       # só ofertas vistas nos canais nas últimas 6 horas
