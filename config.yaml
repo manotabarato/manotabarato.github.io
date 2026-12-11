@@ -122,6 +122,16 @@ telegram:
   ligado: true
   canal: "@manotabarato"
 
+# site vitrine (GitHub Pages): ofertas aprovadas nas últimas 24 h, conferidas sem parar
+site:
+  ligado: true
+  lojas: [amazon, mercadolivre]   # Shopee fora até ter como conferir o preço
+  horas_validade: 24              # nenhuma oferta fica mais que isso
+  horas_sem_conferir: 3           # ainda não conferida: aparece só nas 3 h depois de vista
+  conferida_vale_horas: 8         # conferida: some se passar disso sem nova conferência
+  reconferir_horas: 3             # reconfere quem foi conferida há mais de 3 h
+  conferencias_por_rodada: 16     # a cada 15 min (Amazon no máximo metade)
+
 # conferência na hora de postar: o bot abre o produto de novo e usa o preço de agora
 conferencia:
   folga: 0.10            # aceita até 10% acima do preço anunciado no canal

@@ -1040,7 +1040,16 @@ def conferir_ml(texto_msg, id_esperado):
     return None
 
 
+CONFERENCIAS = {}  # chave -> (conf ou None, motivo) de cada conferência desta rodada
+
+
 def oferta_confirmada(c):
+    conf = _oferta_confirmada(c)
+    CONFERENCIAS[c[1]] = (conf, None if conf else ULTIMA_CONFERENCIA["motivo"])
+    return conf
+
+
+def _oferta_confirmada(c):
     """Dados conferidos agora (preço, preço De, desconto, nome da página) ou None."""
     dados, chave, loja, dado, msg = c[:5]
     ULTIMA_CONFERENCIA["motivo"] = "reprovada"
@@ -1399,6 +1408,172 @@ def guardar_reserva(historico, candidatas, agora):
     historico["reserva"] = reserva[: CONFIG["publicacao"].get("reserva_maxima", 40)]
 
 
+# ---------------------------------------------------------------- vitrine (site)
+# Estado e miniaturas ficam em site_cache/ (guardado pelo cache do GitHub Actions,
+# fora do histórico do git). O site gerado vai para _site/ e é publicado no Pages.
+
+PASTA_CACHE = PASTA / "site_cache"
+ARQ_VITRINE = PASTA_CACHE / "vitrine.json"
+PASTA_THUMBS = PASTA_CACHE / "thumbs"
+PASTA_MODELO = PASTA / "vitrine"
+PASTA_SAIDA = PASTA / "_site"
+NOME_CATEGORIA = {"gamer": "Gamer", "eletronicos": "Tech", "academia": "Academia", "estilo": "Estilo",
+                  "barbearia": "Estilo", "ferramentas": "Casa e carro", "churrasco": "Casa e carro",
+                  "carro_moto": "Casa e carro"}
+
+
+def cfg_site():
+    return CONFIG.get("site", {})
+
+
+def carregar_vitrine():
+    try:
+        return json.loads(ARQ_VITRINE.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def fazer_thumb(url, chave):
+    """Baixa a foto e guarda uma miniatura .webp (as fotos dos canais expiram)."""
+    if not url:
+        return None
+    from io import BytesIO
+    from PIL import Image
+    nome = hashlib.sha1(chave.encode()).hexdigest()[:16] + ".webp"
+    destino = PASTA_THUMBS / nome
+    if destino.exists():
+        return nome
+    try:
+        r = requests.get(url, headers=NAVEGADOR, timeout=20)
+        r.raise_for_status()
+        im = Image.open(BytesIO(r.content)).convert("RGB")
+        im.thumbnail((400, 400))
+        PASTA_THUMBS.mkdir(parents=True, exist_ok=True)
+        im.save(destino, "WEBP", quality=72)
+        return nome
+    except Exception as e:
+        log(f"    vitrine: sem foto para {chave} ({e})")
+        return None
+
+
+def visivel(e, agora):
+    s = cfg_site()
+    if e.get("reprovada_em"):
+        return False
+    if e["visto_em"] < (agora - timedelta(hours=s.get("horas_validade", 24))).isoformat():
+        return False
+    if e.get("conferido_em"):
+        return e["conferido_em"] > (agora - timedelta(hours=s.get("conferida_vale_horas", 8))).isoformat()
+    # ainda não conferida: só aparece logo depois de vista no canal
+    return e["visto_em"] > (agora - timedelta(hours=s.get("horas_sem_conferir", 3))).isoformat()
+
+
+def aplicar_conferencia(e, conf, motivo, agora):
+    if conf:
+        e["dados"] = dados_conferidos(e["dados"], conf)
+        e["conferido_em"] = agora.isoformat()
+        e.pop("reprovada_em", None)
+        if not e.get("thumb") and conf.get("foto"):
+            e["thumb"] = fazer_thumb(conf["foto"], e["chave"])
+    elif motivo == "reprovada":
+        e["reprovada_em"] = agora.isoformat()  # preço subiu, produto sumiu ou link mudou
+
+
+def atualizar_vitrine(candidatas, agora):
+    s = cfg_site()
+    v = carregar_vitrine()
+    lojas = s.get("lojas", ["amazon", "mercadolivre"])
+    novas = 0
+    for dados, chave, loja, dado, msg, quando in candidatas:
+        if loja not in lojas:
+            continue
+        e = v.get(chave)
+        if e and e.get("reprovada_em") and quando <= e["reprovada_em"]:
+            continue  # reprovada e o canal não mandou de novo depois disso
+        if not e or e.get("reprovada_em"):
+            try:
+                link = link_final(loja, dado)
+            except Exception as erro:
+                log(f"    vitrine: sem link para {chave} ({erro})")
+                continue
+            thumb = fazer_thumb(msg.get("foto"), chave)
+            if not thumb:
+                continue
+            e = {"chave": chave, "loja": loja, "dado": dado, "dados": dados, "texto": msg.get("texto", ""),
+                 "link": link, "thumb": thumb, "visto_em": quando}
+            v[chave] = e
+            novas += 1
+        elif quando > e["visto_em"]:
+            e["visto_em"] = quando  # o canal repetiu a oferta: continua fresca
+
+    # o que foi conferido nesta rodada (posts do X/Telegram)
+    for chave, (conf, motivo) in CONFERENCIAS.items():
+        if chave in v:
+            aplicar_conferencia(v[chave], conf, motivo, agora)
+
+    # conferência contínua: as que estão há mais tempo sem conferir
+    limite_conf = (agora - timedelta(hours=s.get("reconferir_horas", 3))).isoformat()
+    validade = (agora - timedelta(hours=s.get("horas_validade", 24))).isoformat()
+    fila = [e for e in v.values() if not e.get("reprovada_em") and e["chave"] not in CONFERENCIAS
+            and e["visto_em"] > validade and (e.get("conferido_em") or "") < limite_conf]
+    # nunca conferidas primeiro, depois as conferidas há mais tempo; a Amazon fica com no
+    # máximo metade da rodada para não ser bloqueada
+    fila.sort(key=lambda e: (e.get("conferido_em") is not None, e.get("conferido_em") or "", e["visto_em"]))
+    total = s.get("conferencias_por_rodada", 16)
+    amazon = [e for e in fila if e["loja"] == "amazon"][: total // 2]
+    outras = [e for e in fila if e["loja"] != "amazon"]
+    fila = sorted(amazon + outras[: total - len(amazon)],
+                  key=lambda e: (e.get("conferido_em") is not None, e.get("conferido_em") or ""))
+    conferidas = 0
+    for e in fila:
+        conf = oferta_confirmada((e["dados"], e["chave"], e["loja"], e["dado"], {"texto": e["texto"]}))
+        aplicar_conferencia(e, conf, CONFERENCIAS[e["chave"]][1], agora)
+        conferidas += 1
+        time.sleep(0.5)
+
+    # limpeza: vencidas saem, e as miniaturas que ninguém usa são apagadas
+    corte = (agora - timedelta(hours=s.get("horas_validade", 24) + 12)).isoformat()
+    v = {k: e for k, e in v.items() if e["visto_em"] > corte}
+    usadas = {e.get("thumb") for e in v.values()}
+    if PASTA_THUMBS.exists():
+        for f in PASTA_THUMBS.iterdir():
+            if f.name not in usadas:
+                f.unlink()
+    PASTA_CACHE.mkdir(exist_ok=True)
+    ARQ_VITRINE.write_text(json.dumps(v, ensure_ascii=False), encoding="utf-8")
+    log(f"Vitrine: {novas} nova(s), {conferidas} reconferida(s), "
+        f"{sum(visivel(e, agora) for e in v.values())} no ar de {len(v)} guardadas")
+
+
+def gerar_site(agora=None):
+    """Monta _site/ com a página, as miniaturas e ofertas.json (o que está valendo agora)."""
+    import shutil
+    agora = agora or datetime.now(timezone.utc)
+    PASTA_CACHE.mkdir(exist_ok=True)
+    v = carregar_vitrine()
+    if PASTA_SAIDA.exists():
+        shutil.rmtree(PASTA_SAIDA)
+    shutil.copytree(PASTA_MODELO, PASTA_SAIDA)
+    (PASTA_SAIDA / "thumbs").mkdir(exist_ok=True)
+    ofertas = []
+    for e in v.values():
+        if not visivel(e, agora) or not e.get("thumb") or not (PASTA_THUMBS / e["thumb"]).exists():
+            continue
+        shutil.copy2(PASTA_THUMBS / e["thumb"], PASTA_SAIDA / "thumbs" / e["thumb"])
+        d = e["dados"]
+        ofertas.append({
+            "nome": d["nome"], "de": d.get("preco_de"), "por": d["preco_por"], "off": d.get("desconto"),
+            "cupom": d.get("cupom"), "loja": e["loja"], "link": e["link"], "foto": "thumbs/" + e["thumb"],
+            "cat": NOME_CATEGORIA.get(categoria(d), "Outros"),
+            "nota": nota(d, e["loja"], e["visto_em"], agora, [])[0],
+            "visto": e["visto_em"], "conferido": e.get("conferido_em"),
+        })
+    ofertas.sort(key=lambda o: (o["conferido"] is not None, o["nota"]), reverse=True)
+    (PASTA_SAIDA / "ofertas.json").write_text(
+        json.dumps({"gerado": agora.isoformat(), "ofertas": ofertas}, ensure_ascii=False), encoding="utf-8")
+    log(f"Site: {len(ofertas)} oferta(s) publicadas")
+
+
 def rodada(teste=False):
     historico = carregar_historico()
     historico.setdefault("ultimo_id", {})
@@ -1547,6 +1722,11 @@ def rodada(teste=False):
 
     if not teste:
         postadas |= {k for k, v in historico["postados"].items() if v == agora.isoformat()}
+        if cfg_site().get("ligado"):
+            try:
+                atualizar_vitrine(candidatas, agora)
+            except Exception as e:  # a vitrine nunca derruba os posts
+                log(f"Vitrine: erro ({e})")
         guardar_reserva(historico, [c for c in candidatas if c[1] not in postadas], agora)
         log(f"Reserva: {len(historico['reserva'])} oferta(s) guardada(s)")
         salvar_historico(historico)
@@ -1580,3 +1760,5 @@ if __name__ == "__main__":
     if not modo_teste and not BUFFER_KEY:
         sys.exit("Falta o segredo BUFFER_API_KEY.")
     rodada(teste=modo_teste)
+    if not modo_teste and cfg_site().get("ligado"):
+        gerar_site()

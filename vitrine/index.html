@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mano, tá barato — ofertas de agora</title>
+<meta name="description" content="Ofertas garimpadas o dia todo, com preço conferido na hora. Amazon e Mercado Livre.">
+<meta property="og:title" content="Mano, tá barato — ofertas de agora">
+<meta property="og:description" content="Ofertas garimpadas o dia todo, com preço conferido na hora.">
+<meta property="og:image" content="https://matheusrochalab.github.io/manotabaratobot/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="icon" href="avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+/* VOICE: camelô digital, rápido e debochado, mas limpo; dá vontade de rolar.
+   IDEA: a vitrine de uma barraca de oferta, com o mano da marca no balcão.
+   PICTURE: o mano recortado no topo, com balão, e a grade de ofertas reais logo abaixo.
+   COLOUR and TYPE: preto da marca, amarelo #FFD400, vermelho do selo para o % OFF; Anton nos títulos e preços, Inter no resto.
+   LAYOUT: faixa fina do Telegram, topo com o mano, busca e filtros, destaque em carrossel, grade infinita (2 colunas no celular). */
+:root{color-scheme:dark;--bg:#0e0e0e;--card:#191919;--line:#2a2a2a;--ink:#f5f5f5;--mute:#a3a3a3;--y:#ffd400;--red:#e62832;--tg:#2aabee}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,14px)}
+.tg{display:flex;justify-content:center;align-items:center;gap:8px;background:var(--tg);color:#fff;text-decoration:none;font-weight:600;font-size:13.5px;padding:8px 12px;text-align:center}
+.tg svg{flex:none}
+.topo{position:relative;overflow:hidden;border-bottom:3px solid var(--y);background:radial-gradient(circle at 88% 100%,#ffd40033 0,#ffd40000 55%),var(--bg)}
+.topo .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;min-height:178px}
+.txt{padding:22px 0 20px;flex:1}
+.marca{font:400 clamp(34px,8vw,58px)/1 Anton,Impact,sans-serif;color:var(--y);margin:0}
+.lema{margin:6px 0 10px;font-weight:600;font-size:clamp(15px,3.6vw,19px)}
+.vivo{display:flex;align-items:center;gap:7px;color:var(--mute);font-size:13px}
+.vivo i{flex:none;width:8px;height:8px;border-radius:50%;background:#2fd15f;animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px #2fd15f00}0%{box-shadow:0 0 0 0 #2fd15f99}}
+.mano{position:relative;flex:none;width:clamp(150px,36vw,290px);align-self:flex-end}
+.mano img{display:block;width:100%;height:auto;margin-bottom:-4px}
+.balao{position:absolute;top:2px;left:-26px;background:#fff;color:#111;font:400 clamp(13px,3.2vw,18px)/1.05 Anton,Impact,sans-serif;padding:7px 10px;border-radius:12px;transform:rotate(-6deg);box-shadow:0 4px 0 var(--red)}
+.balao::after{content:"";position:absolute;right:16px;bottom:-9px;border:6px solid transparent;border-top-color:#fff;border-bottom:0}
+.busca{display:block;margin:14px 0 10px;position:relative}
+.busca input{width:100%;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px Inter,sans-serif;padding:0 14px 0 42px}
+.busca input:focus{outline:2px solid var(--y);outline-offset:1px}
+.busca svg{position:absolute;left:14px;top:14px;color:var(--mute)}
+.oculto{position:absolute;left:-9999px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.chips button{flex:none;height:38px;padding:0 15px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--y);color:#111;border-color:var(--y)}
+.chips button:focus-visible,.btn:focus-visible,.share:focus-visible,.cupom:focus-visible{outline:2px solid #fff;outline-offset:2px}
+h2{font:400 26px/1.1 Anton,Impact,sans-serif;margin:14px 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2 small{font:400 13px Inter,sans-serif;color:var(--mute)}
+.dado{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
+.dado .card{flex:0 0 min(64%,250px);scroll-snap-align:start;border-color:var(--y)}
+.dado .foto{aspect-ratio:5/4}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:700px){.grade{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}}
+@media(max-width:340px){.grade{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.foto{position:relative;background:#fff;aspect-ratio:1;overflow:hidden}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.off{position:absolute;top:8px;left:8px;background:var(--red);color:#fff;font:400 17px/1 Anton,Impact,sans-serif;padding:5px 8px;border-radius:8px;transform:rotate(-4deg)}
+.loja{position:absolute;bottom:8px;left:8px;background:#111d;color:#fff;font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:99px}
+.ok{position:absolute;top:8px;right:8px;background:#111;color:var(--y);font-size:11px;font-weight:800;padding:4px 8px;border-radius:99px;white-space:nowrap}
+.corpo{padding:10px 11px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nome{font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em;margin:0}
+.de{color:var(--mute);font-size:12.5px;text-decoration:line-through;white-space:nowrap}
+.por{font:400 25px/1 Anton,Impact,sans-serif;color:var(--y);white-space:nowrap}
+.cupom{align-self:flex-start;border:1px dashed var(--y);color:var(--y);background:none;border-radius:8px;font:600 12px Inter,sans-serif;padding:5px 8px;cursor:pointer;min-height:30px}
+.ha{color:var(--mute);font-size:12px;margin-top:auto}
+.acoes{display:flex;gap:8px}
+.btn{flex:1;display:flex;align-items:center;justify-content:center;height:44px;border-radius:11px;background:var(--y);color:#111;font-weight:800;text-decoration:none;font-size:14.5px}
+.share{flex:none;width:44px;height:44px;border-radius:11px;display:grid;place-items:center;background:#1f3a2a;color:#4be07c;text-decoration:none}
+.vazio{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--mute);padding:30px 10px 10px}
+.vazio img{width:150px;height:auto}
+#fim{height:1px}
+.mais{display:block;margin:16px auto 26px;color:var(--mute);font-size:13px;text-align:center}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;padding:18px 0 40px}
+footer p{margin:0 0 8px;max-width:70ch}
+footer .redes{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+footer .redes a{color:var(--ink);font-weight:600;font-size:14px;padding:6px 0}
+@media(prefers-reduced-motion:reduce){.vivo i{animation:none}}
+</style>
+</head>
+<body>
+<a class="tg" href="https://t.me/manotabarato"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 13 1.3 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg>No Telegram a oferta chega primeiro. Entra aí →</a>
+<section class="topo">
+<div class="wrap">
+<div class="txt">
+<h1 class="marca">mano, tá barato.</h1>
+<p class="lema">Achei barato, te aviso.</p>
+<div class="vivo"><i></i><span id="vivo">Carregando as ofertas…</span></div>
+</div>
+<div class="mano"><span class="balao">Corre que acaba!</span><img src="boneco.webp" width="514" height="520" alt="O mano da Mano, tá barato"></div>
+</div>
+</section>
+<main class="wrap">
+<label class="busca"><span class="oculto">Buscar ofertas</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="q" type="search" placeholder="Buscar: fone, whey, tênis…" autocomplete="off"></label>
+<nav class="chips" id="chips" aria-label="Categorias"></nav>
+<section id="sec-dado" hidden><h2>Tá dado <small>as melhores agora, preço conferido</small></h2><div class="dado" id="dado"></div></section>
+<h2 id="tit"><span id="tit-nome">Todas as ofertas</span> <small id="cont"></small></h2>
+<div class="grade" id="grade"></div>
+<div id="fim"></div>
+<span class="mais" id="mais"></span>
+</main>
+<footer><div class="wrap">
+<div class="redes"><a href="https://t.me/manotabarato">Canal no Telegram</a><a href="https://x.com/Manotabarato">X @Manotabarato</a></div>
+<p>Preço e disponibilidade são os vistos no horário indicado em cada oferta e podem mudar a qualquer momento. O bot confere os preços o dia todo e tira do ar o que subiu; nenhuma oferta fica mais de 24 horas.</p>
+<p>Ganho comissão nos links, sem custo extra pra você. #publi</p>
+</div></footer>
+<script>
+{
+const LOJAS = {amazon:"Amazon", mercadolivre:"Mercado Livre", shopee:"Shopee"};
+const CHIPS = ["Tudo","Tech","Gamer","Academia","Estilo","Casa e carro","Até R$ 50","Outros"];
+const LOTE = 24;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl = v => Number(v).toLocaleString("pt-BR",{minimumFractionDigits: v%1 ? 2 : 0, maximumFractionDigits:2});
+const hora = iso => new Date(iso).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
+const ha = iso => {const m = Math.max(1, Math.round((Date.now() - new Date(iso))/60000)); return m < 60 ? `há ${m} min` : `há ${Math.round(m/60)} h`;};
+const $ = id => document.getElementById(id);
+let ofertas = [], lista = [], mostradas = 0, gerado = null, carregadoEm = 0;
+let filtro = "Tudo", busca = "";
+try { filtro = localStorage.getItem("mtb-filtro") || "Tudo"; if (!CHIPS.includes(filtro)) filtro = "Tudo"; } catch(e) {}
+
+function card(o, destaque) {
+  const zap = "https://api.whatsapp.com/send?text=" + encodeURIComponent(`Olha isso, mano: ${o.nome} por R$ ${brl(o.por)}\n${o.link}`);
+  return `<article class="card">
+  <div class="foto"><img src="${esc(o.foto)}" alt="${esc(o.nome)}" loading="lazy" decoding="async">
+  ${o.off ? `<span class="off">-${esc(o.off)}%</span>` : ""}
+  <span class="loja">${esc(LOJAS[o.loja] || o.loja)}</span>
+  ${o.conferido ? `<span class="ok">✓ conferido ${esc(hora(o.conferido))}</span>` : ""}</div>
+  <div class="corpo">
+  <p class="nome">${esc(o.nome)}</p>
+  <div>${o.de ? `<div class="de">R$ ${brl(o.de)}</div>` : ""}<div class="por">R$ ${brl(o.por)}</div></div>
+  ${o.cupom ? `<button class="cupom" data-c="${esc(o.cupom)}" type="button">Cupom: ${esc(o.cupom)}</button>` : ""}
+  <div class="ha">${o.conferido ? "conferido " + ha(o.conferido) : "visto " + ha(o.visto)}</div>
+  <div class="acoes"><a class="btn" href="${esc(o.link)}" rel="noopener sponsored nofollow">Comprar</a>
+  <a class="share" href="${zap}" aria-label="Mandar pro grupo no WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a></div>
+  </div></article>`;
+}
+
+function passa(o) {
+  if (busca && !o.nome.toLowerCase().includes(busca)) return false;
+  if (filtro === "Tudo") return true;
+  if (filtro === "Até R$ 50") return o.por <= 50;
+  return o.cat === filtro;
+}
+
+function vazio(msg) {
+  return `<div class="vazio"><img src="boneco.webp" alt="" width="150" height="152"><p>${msg}</p></div>`;
+}
+
+function maisUm() {
+  const prox = lista.slice(mostradas, mostradas + LOTE);
+  if (!prox.length) return;
+  $("grade").insertAdjacentHTML("beforeend", prox.map(o => card(o, false)).join(""));
+  mostradas += prox.length;
+  $("mais").textContent = mostradas < lista.length ? "Rolando pra carregar mais…" :
+    (lista.length > 8 ? "Isso é tudo por agora. O garimpo não para: volta daqui a pouco." : "");
+}
+
+function render() {
+  $("chips").innerHTML = CHIPS.map(c => `<button type="button" aria-pressed="${c === filtro}" data-f="${c}">${c}</button>`).join("");
+  const top = ofertas.filter(o => o.conferido).sort((a,b) => b.nota - a.nota).slice(0, 6);
+  $("sec-dado").hidden = filtro !== "Tudo" || !!busca || top.length < 3;
+  $("dado").innerHTML = top.map(o => card(o, true)).join("");
+  lista = ofertas.filter(passa);
+  $("tit-nome").textContent = filtro === "Tudo" ? (busca ? "Resultado da busca" : "Todas as ofertas") : filtro;
+  $("cont").textContent = lista.length + (lista.length === 1 ? " oferta" : " ofertas");
+  $("grade").innerHTML = lista.length ? "" : vazio(busca ? "Não achei isso agora, mano. Tenta outra palavra ou volta daqui a pouco." :
+    "Nada nessa categoria agora, mano. Volta daqui a pouco que o garimpo não para.");
+  $("mais").textContent = "";
+  mostradas = 0;
+  maisUm();
+}
+
+function status() {
+  if (!gerado) return;
+  const m = Math.max(1, Math.round((Date.now() - gerado) / 60000));
+  $("vivo").textContent = `${ofertas.length} ofertas no ar · atualizado ${m < 60 ? "há " + m + " min" : "às " + hora(gerado)}`;
+}
+
+async function carregar() {
+  try {
+    const r = await fetch("ofertas.json?t=" + Date.now(), {cache: "no-store"});
+    const d = await r.json();
+    ofertas = d.ofertas || []; gerado = new Date(d.gerado); carregadoEm = Date.now();
+    status(); render();
+  } catch (e) {
+    $("vivo").textContent = "Não deu pra carregar agora";
+    $("grade").innerHTML = vazio("Deu ruim pra carregar as ofertas. Puxa a página pra baixo pra tentar de novo.");
+  }
+}
+
+$("chips").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filtro = b.dataset.f; try { localStorage.setItem("mtb-filtro", filtro); } catch(err) {}
+  render();
+});
+let t;
+$("q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { busca = e.target.value.trim().toLowerCase(); render(); }, 150); });
+document.addEventListener("click", e => {
+  const b = e.target.closest(".cupom"); if (!b) return;
+  const c = b.dataset.c;
+  Promise.resolve().then(() => navigator.clipboard.writeText(c)).then(
+    () => { b.textContent = "Copiado!"; setTimeout(() => b.textContent = "Cupom: " + c, 1500); }, () => {});
+});
+const obs = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) maisUm(); }, {rootMargin: "900px"});
+obs.observe($("fim"));
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && Date.now() - carregadoEm > 10 * 60000) carregar();
+});
+setInterval(status, 60000);
+carregar();
+}
+</script>
+</body>
+</html>

@@ -5,6 +5,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: bot
@@ -13,7 +15,10 @@ concurrency:
 jobs:
   rodada:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -23,6 +28,14 @@ jobs:
           cache: pip
 
       - run: pip install -r requirements.txt
+
+      # estado da vitrine e miniaturas (fora do git): volta o da última rodada
+      - name: Restaurar a vitrine
+        uses: actions/cache/restore@v4
+        with:
+          path: site_cache
+          key: vitrine-${{ github.run_id }}
+          restore-keys: vitrine-
 
       - name: Rodar o bot
         env:
@@ -42,3 +55,21 @@ jobs:
           git commit -m "historico: rodada $(date -u +%Y-%m-%dT%H:%M)"
           git pull --rebase -X theirs origin main
           git push origin HEAD:main
+
+      - name: Guardar a vitrine
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: site_cache
+          key: vitrine-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Empacotar o site
+        if: hashFiles('_site/index.html') != ''
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Publicar o site
+        id: deploy
+        if: hashFiles('_site/index.html') != ''
+        uses: actions/deploy-pages@v4
