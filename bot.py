@@ -239,10 +239,12 @@ def extrair_dados(texto):
             "desconto": desconto, "cupom": cupom, "descricao": descricao}
 
 
-def passa_no_filtro(dados, texto):
+def passa_no_filtro(dados, texto, liberadas=()):
+    """liberadas: palavras bloqueadas que o site aceita (o X e o Telegram continuam sem elas)."""
     f = CONFIG["filtro"]
     minusculo = texto.lower()
-    if any(p.lower() in minusculo for p in f.get("palavras_bloqueadas", [])):
+    livres = {p.lower() for p in liberadas}
+    if any(p.lower() in minusculo for p in f.get("palavras_bloqueadas", []) if p.lower() not in livres):
         return False, "palavra bloqueada"
     obrigatorias = f.get("palavras_obrigatorias") or []
     if obrigatorias and not any(p.lower() in minusculo for p in obrigatorias):
@@ -1418,8 +1420,8 @@ PASTA_THUMBS = PASTA_CACHE / "thumbs"
 PASTA_MODELO = PASTA / "vitrine"
 PASTA_SAIDA = PASTA / "_site"
 NOME_CATEGORIA = {"gamer": "Gamer", "eletronicos": "Tech", "academia": "Academia", "estilo": "Estilo",
-                  "barbearia": "Estilo", "ferramentas": "Casa e carro", "churrasco": "Casa e carro",
-                  "carro_moto": "Casa e carro"}
+                  "barbearia": "Estilo", "ferramentas": "Ferramentas e carro", "churrasco": "Casa e cozinha",
+                  "carro_moto": "Ferramentas e carro"}
 
 
 def cfg_site():
@@ -1562,6 +1564,16 @@ def atualizar_vitrine(candidatas, agora):
         f"{sum(visivel(e, agora) for e in v.values())} no ar de {len(v)} guardadas")
 
 
+def categoria_site(d):
+    """Aba do site: primeiro as categorias só do site (feminino, beleza, casa), depois as do perfil."""
+    nome = " " + re.sub(r"[^a-z0-9]+", " ", sem_acento(d["nome"])) + " "
+    for aba, termos in cfg_site().get("categorias", {}).items():
+        for t in termos:
+            if " " + re.sub(r"[^a-z0-9]+", " ", sem_acento(t)).strip() + " " in nome:
+                return aba
+    return NOME_CATEGORIA.get(categoria(d), "Outros")
+
+
 def gerar_site(agora=None):
     """Monta _site/ com a página, as miniaturas e ofertas.json (o que está valendo agora)."""
     import shutil
@@ -1581,7 +1593,7 @@ def gerar_site(agora=None):
         ofertas.append({
             "nome": d["nome"], "de": d.get("preco_de"), "por": d["preco_por"], "off": d.get("desconto"),
             "cupom": d.get("cupom"), "loja": e["loja"], "link": e["link"], "foto": "thumbs/" + e["thumb"],
-            "cat": NOME_CATEGORIA.get(categoria(d), "Outros"),
+            "cat": categoria_site(d),
             "nota": nota(d, e["loja"], e["visto_em"], agora, [])[0],
             "visto": e["visto_em"], "conferido": e.get("conferido_em"),
         })
@@ -1603,6 +1615,7 @@ def rodada(teste=False):
         return
 
     candidatas = []
+    so_site = []  # ofertas que só a vitrine aceita
     for canal in CONFIG["canais"]:
         try:
             mensagens = ler_canal(canal)
@@ -1626,6 +1639,14 @@ def rodada(teste=False):
         for msg in novas:
             dados = extrair_dados(msg["texto"])
             ok, motivo = passa_no_filtro(dados, msg["texto"])
+            if not ok and motivo == "palavra bloqueada" and cfg_site().get("ligado"):
+                # fora do nicho do X (feminino, beleza…), mas entra na vitrine do site
+                ok_site, _ = passa_no_filtro(dados, msg["texto"], cfg_site().get("palavras_liberadas", []))
+                produto = ok_site and produto_da_mensagem(msg, dados.get("nome") or "")
+                if produto:
+                    so_site.append((dados, produto[0], produto[1], produto[2], msg, agora.isoformat()))
+                    log(f"  #{msg['id']} só pro site: {produto[0]}")
+                    continue
             if not ok:
                 log(f"  #{msg['id']} descartada: {motivo}")
                 continue
@@ -1741,7 +1762,7 @@ def rodada(teste=False):
         postadas |= {k for k, v in historico["postados"].items() if v == agora.isoformat()}
         if cfg_site().get("ligado"):
             try:
-                atualizar_vitrine(candidatas, agora)
+                atualizar_vitrine(candidatas + so_site, agora)
             except Exception as e:  # a vitrine nunca derruba os posts
                 log(f"Vitrine: erro ({e})")
         guardar_reserva(historico, [c for c in candidatas if c[1] not in postadas], agora)

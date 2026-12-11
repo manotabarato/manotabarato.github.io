@@ -131,6 +131,21 @@ site:
   conferida_vale_horas: 8         # conferida: some se passar disso sem nova conferência
   reconferir_horas: 3             # reconfere quem foi conferida há mais de 3 h
   conferencias_por_rodada: 16     # a cada 15 min (Amazon no máximo metade)
+  # palavras bloqueadas no X/Telegram que o site aceita (público mais amplo)
+  palavras_liberadas: [maquiagem, batom, sutiã, calcinha, vestido, absorvente, shampoo, condicionador,
+                       capilar, cabelo, máscara de tratamento, creme de pentear, leave-in, hair,
+                       cosmetics, skin, siàge, eudora, natura]
+  # abas só do site (testadas na ordem, antes das categorias do perfil)
+  categorias:
+    Feminino: [feminino, feminina, mulher, vestido, sutiã, calcinha, bolsa, blusa, saia, legging, top fitness,
+               sandália, sandalia, rasteirinha, salto, brinco, colar, pulseira]
+    Beleza: [maquiagem, batom, base líquida, rímel, máscara de cílios, shampoo, condicionador, cabelo, capilar,
+             leave-in, creme, hidratante, protetor solar, sérum, serum, skin, skincare, perfume feminino,
+             secador, chapinha, prancha alisadora, escova secadora, esmalte, natura, eudora, boticário, siàge]
+    Casa e cozinha: [air fryer, airfryer, fritadeira, panela, frigideira, cafeteira, liquidificador, batedeira,
+                     micro-ondas, microondas, geladeira, fogão, cooktop, aspirador, robô aspirador, ventilador,
+                     climatizador, ar condicionado, cama, colchão, travesseiro, edredom, lençol, toalha,
+                     organizador, garrafa térmica, copo térmico, pote, jogo de facas, lâmpada, luminária, purificador]
 
 # conferência na hora de postar: o bot abre o produto de novo e usa o preço de agora
 conferencia:
