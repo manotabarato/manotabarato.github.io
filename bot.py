@@ -923,7 +923,7 @@ def enviar_buffer(canal_id, texto, foto):
 # ---------------------------------------------------------------- fila de engajamento
 
 ARQ_FILA = Path(__file__).with_name("fila.yaml")
-URL_IMAGENS = "https://raw.githubusercontent.com/matheusrochalab/manotabaratobot/main/fila/imagens/"
+URL_IMAGENS = "https://raw.githubusercontent.com/manotabarato/manotabarato.github.io/main/fila/imagens/"
 
 
 def carregar_fila():
