@@ -1433,20 +1433,34 @@ def carregar_vitrine():
         return {}
 
 
-def fazer_thumb(url, chave):
-    """Baixa a foto e guarda uma miniatura .webp (as fotos dos canais expiram)."""
+def thumb_boa(nome):
+    if not nome or not (PASTA_THUMBS / nome).exists():
+        return False
+    from PIL import Image
+    try:
+        with Image.open(PASTA_THUMBS / nome) as im:
+            return min(im.size) >= 80
+    except Exception:
+        return False
+
+
+def fazer_thumb(url, chave, trocar=False):
+    """Baixa a foto e guarda uma miniatura .webp (as fotos dos canais expiram).
+    Foto minúscula (o canal às vezes manda 1 pixel) é recusada."""
     if not url:
         return None
     from io import BytesIO
     from PIL import Image
     nome = hashlib.sha1(chave.encode()).hexdigest()[:16] + ".webp"
     destino = PASTA_THUMBS / nome
-    if destino.exists():
+    if destino.exists() and not trocar and thumb_boa(nome):
         return nome
     try:
         r = requests.get(url, headers=NAVEGADOR, timeout=20)
         r.raise_for_status()
         im = Image.open(BytesIO(r.content)).convert("RGB")
+        if min(im.size) < 80:
+            raise ValueError(f"foto minúscula ({im.size[0]}x{im.size[1]})")
         im.thumbnail((400, 400))
         PASTA_THUMBS.mkdir(parents=True, exist_ok=True)
         im.save(destino, "WEBP", quality=72)
@@ -1473,8 +1487,8 @@ def aplicar_conferencia(e, conf, motivo, agora):
         e["dados"] = dados_conferidos(e["dados"], conf)
         e["conferido_em"] = agora.isoformat()
         e.pop("reprovada_em", None)
-        if not e.get("thumb") and conf.get("foto"):
-            e["thumb"] = fazer_thumb(conf["foto"], e["chave"])
+        if conf.get("foto") and not thumb_boa(e.get("thumb")):
+            e["thumb"] = fazer_thumb(conf["foto"], e["chave"], trocar=True) or e.get("thumb")
     elif motivo == "reprovada":
         e["reprovada_em"] = agora.isoformat()  # preço subiu, produto sumiu ou link mudou
 
@@ -1497,7 +1511,10 @@ def atualizar_vitrine(candidatas, agora):
                 log(f"    vitrine: sem link para {chave} ({erro})")
                 continue
             thumb = fazer_thumb(msg.get("foto"), chave)
-            if not thumb:
+            if not thumb and loja == "amazon":
+                # sem foto boa no canal: a conferência pega a foto da página da Amazon
+                thumb = None
+            elif not thumb:
                 continue
             e = {"chave": chave, "loja": loja, "dado": dado, "dados": dados, "texto": msg.get("texto", ""),
                  "link": link, "thumb": thumb, "visto_em": quando}
@@ -1557,7 +1574,7 @@ def gerar_site(agora=None):
     (PASTA_SAIDA / "thumbs").mkdir(exist_ok=True)
     ofertas = []
     for e in v.values():
-        if not visivel(e, agora) or not e.get("thumb") or not (PASTA_THUMBS / e["thumb"]).exists():
+        if not visivel(e, agora) or not thumb_boa(e.get("thumb")):
             continue
         shutil.copy2(PASTA_THUMBS / e["thumb"], PASTA_SAIDA / "thumbs" / e["thumb"])
         d = e["dados"]
