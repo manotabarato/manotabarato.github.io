@@ -1,0 +1,47 @@
+name: Relogio
+
+# Dispara o bot na hora certa (minutos 0, 15, 30 e 45, horário de Brasília 0h, 1h e 6h–23h),
+# sem depender de site de fora. Cada relógio vive ~5h40 e, antes de acabar, chama o próximo.
+# O agendamento de hora em hora só serve pra religar a corrente se ela cair.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 * * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+# um relógio por vez; o seguinte fica na fila e começa assim que o atual termina
+concurrency:
+  group: relogio
+  cancel-in-progress: false
+
+jobs:
+  relogio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Disparar o bot a cada 15 minutos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          fim=$(( $(date +%s) + 340 * 60 ))
+          while :; do
+            prox=$(( ($(date +%s) / 900 + 1) * 900 ))
+            [ "$prox" -ge "$fim" ] && break
+            sleep $(( prox - $(date +%s) + 3 ))
+            hora=$(TZ=America/Sao_Paulo date -d "@$prox" +%-H)
+            if [ "$hora" -le 1 ] || [ "$hora" -ge 6 ]; then
+              gh workflow run bot.yml -R "$R" --ref main \
+                && echo "$(TZ=America/Sao_Paulo date +%H:%M:%S) bot disparado" \
+                || echo "$(TZ=America/Sao_Paulo date +%H:%M:%S) falha ao disparar"
+            fi
+          done
+
+      - name: Chamar o próximo relógio
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run relogio.yml -R "${{ github.repository }}" --ref main
