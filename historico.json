@@ -5,17 +5,17 @@
     "cuponomia": 13052,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 159476,
+    "nerdofertas": 159477,
     "achadinhos": 58483,
-    "ninjaofertas": 46452,
+    "ninjaofertas": 46454,
     "ofertasrelampago": 61929,
-    "ofertasdodia": 500234,
+    "ofertasdodia": 500245,
     "cupomorg": 612,
     "tudonapromo": 114094,
-    "promodeal": 70400,
+    "promodeal": 70404,
     "grupotempromo": 239201,
-    "grupodepromocoes1": 200736,
-    "lobaopromo": 224316
+    "grupodepromocoes1": 200740,
+    "lobaopromo": 224328
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -448,7 +448,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 233,
+      "lidas": 234,
       "aprovadas": 94,
       "postadas": 0
     },
@@ -460,7 +460,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 121,
+      "lidas": 123,
       "aprovadas": 41,
       "postadas": 0
     },
@@ -472,8 +472,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 377,
-      "aprovadas": 190,
+      "lidas": 380,
+      "aprovadas": 193,
       "postadas": 10
     },
     "tudonapromo": {
@@ -484,8 +484,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 664,
-      "aprovadas": 323,
+      "lidas": 668,
+      "aprovadas": 326,
       "postadas": 2
     },
     "grupotempromo": {
@@ -496,14 +496,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 620,
-      "aprovadas": 246,
+      "lidas": 624,
+      "aprovadas": 248,
       "postadas": 6
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 847,
-      "aprovadas": 399,
+      "lidas": 859,
+      "aprovadas": 405,
       "postadas": 14
     }
   },
@@ -523,6 +523,49 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Whey Protein Core 70% Proteína Concentrada 900g Chocolate",
+        "preco_de": 129.0,
+        "preco_por": 67.0,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H5FJ88PT",
+      "loja": "amazon",
+      "dado": "B0H5FJ88PT",
+      "msg": {
+        "id": 500245,
+        "canal": "ofertasdodia",
+        "texto": "💥\nWhey Protein Core 70% Proteína Concentrada 900g Chocolate\n❌\nDe: R$129,00\n✅\nPor: R$67,00\n[no pix]\n🔻\n48% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B09TsoWmM\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/vTxHbply2uic6fDGMBQvr_vO8p2uZmD2mDvkJuyr5d9y615L6HJwbmIhHisNJ-1b_NmLCOjXCh47oS5nYlO2wtcbBRthP4mEqU1x-SbQ-_IOoTK4dgp7-Q2oavrteMc1jErSqcPrl0rCbhzxZNu9HQZb-9swvPLsTclp8cZnpbOX-BLYChmqWlf9POHPhYxShfVlP1Z_EnD4HqoT6qpwxPKJHEGfkCxwB2recOKMMdQt6UEoqHwfVu6aLnORAY-ggjmdCAQK1hs909tHr0xFrZ6PcEZ-Qe4iC6YSa_D9nquuuz3sVK5M9YynIQIbnM2eNgungxnc_xKL2DAujR3UWA.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Hugo Boss The Scent EDT 100ml",
+        "preco_de": 799.0,
+        "preco_por": 394.99,
+        "desconto": 51,
+        "cupom": "FXMELIMAIS",
+        "descricao": null
+      },
+      "chave": "ml:MLBU1729285464",
+      "loja": "mercadolivre",
+      "dado": [
+        "hugo-boss-the-scent-eau-de-toilette-100ml-masculino",
+        "MLBU1729285464"
+      ],
+      "msg": {
+        "id": 224326,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE QUER CHEIRAR BEM SEM PAGAR O DOBRO\n🧴\nPerfume Hugo Boss The Scent EDT 100ml\n💵\nDe R$ 799 por R$ 394,99 (-51%) no Pix\n🎟️\nResgate o cupom:\nFXMELIMAIS\nLoja Oficial Bagatelle Perfumaria no ML\n👉\nhttps://meli.la/2XzX3kr",
+        "foto": "https://cdn1.telesco.pe/file/ZBYFKJv-do2DFBc7yMsLDmSUZibD97zLySUnn_bprhQMZ_cOQkMkXYGEoWMutsmYYi4umGf_bkRVZJY_NRO7131h-bVVmlSS4yhnrWiDfnQ3W7tpJJTmvqq0FTgNXyzcEBTGAAAUkHKwEp00cHXEO0PaxP_pX6awcU-SqEwXcblIlqVpc3Qaovkc9xwBxKUbvb2it5K92hWUcEcoB4_Fr_jjirt_HWtzscuHrwRPwWkXUR3OO3uqErxlpwm63o-6rfGwhm_7uAMzHicrBZmUfkBVdrEkwsWHxqSw8Wi3vNhH-bsXP4aDOjfQ5EMy-b3_Imw2sm8xqa7q3fapfanKBg.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
     {
       "dados": {
         "nome": "Perfume Feminino Lancôme La Vie Est Belle Vanille Nude Eau de Parfum 30ml",
@@ -545,6 +588,29 @@
         "foto": "https://cdn1.telesco.pe/file/IVWI0Xhhl7iusSzw9XwBGC-I-7xSWoW57OsbZ-3OQb3xC7M-lTgmfsJZKEDgunqJSJ1ZQCOLRFkanK9rbxUNSU0_Cac8mY_lkbwwLTJ1tRATMBCM-ZB3u96mRRF43bvuPgQ2QRfETtVi8hTzdIAv4WRQH8mAYuY3bDJU3SWQ1-6-xLswBO-Bf21OUT_AudhOJAVoIK3UvzQoOKxckSYM1Cz1UG5XslYzppjlOrNLgilQJ4YLNwq-FGJ0HnnmZ5D5hqdhI5uXXdeMdrLuzbHZpZNyG2tsY7eanwz0Fg9f56pgaJXXkRVp61i5lFqNbR3zT6mxXmgN0_s1WUM-ESNB1w.jpg"
       },
       "quando": "2026-12-11T21:10:17.630751+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Suporte Articulado Para Tv Lcd Led 3d 24 32 40 42 49 50 55",
+        "preco_de": 74.0,
+        "preco_por": 39.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU790564718",
+      "loja": "mercadolivre",
+      "dado": [
+        "suporte-articulado-para-tv-lcd-led-3d-24-32-40-42-49-50-55",
+        "MLBU790564718"
+      ],
+      "msg": {
+        "id": 224321,
+        "canal": "lobaopromo",
+        "texto": "PRA PENDURAR SUA TV\n📺\nSuporte Articulado Para Tv Lcd Led 3d 24 32 40 42 49 50 55\n💵\nDe R$ 74 por R$ 39 (-47%)\n👉\nhttps://meli.la/1jsQovW",
+        "foto": "https://cdn1.telesco.pe/file/jaPEAmy5mkN1qno0m8ZCGK8ez7FMgh5iCYFVDCEx6Jv1ZOkVEgDo9Hfde-oRCLvYf8ufa2ofqQw-96SbpzTVcNfAaO8EnfbbUrINQiGjfF0C2zwzt5Y6aCE8FsIyfKvnlblnPuYmNvVeca6M3j--zHIfP2fUs5viSR5J07HUIz8KFaKelJaMtOY5q_SRkdLTkGtLaXKMQFQEZ9U21u5OyIeKtSVh0OajTgR_AuE6wZcvyrOYk5xdlFef8v9KxamiQfIJvSaF_7VPYHucibnff5f2zk5RrUXCybjXG6Ig7i1sS-SMUvK5CMLZivUISFhX5-LCNHvA7E5Fex3yBpCQ4Q.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
     },
     {
       "dados": {
@@ -789,6 +855,29 @@
     },
     {
       "dados": {
+        "nome": "Saco de Lixo Lavanda 10L Perfumado Anti Odor Banheiro Pia",
+        "preco_de": 22.0,
+        "preco_por": 10.34,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58274103492",
+      "loja": "shopee",
+      "dado": [
+        "1609013182",
+        "58274103492"
+      ],
+      "msg": {
+        "id": 500242,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSaco de Lixo Lavanda 10L Perfumado Anti Odor Banheiro Pia\n❌\nDe: R$22,00\n✅\nPor: R$10,34\n🔻\n53% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6VQ8Hr3Cwj?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/GME85Ehnt3knTT3UkJ6CcDXmf06GMZh2-S23jQVKt8PFit3bCEI9J_z7yvOowv5fTrnPd1yebXisfp38O3aGLfKIhm8FtNEri4ciKdkvrQdxy-4tnArHu38n6l7gzpety8crP6lw9AD4SyOK-WTW0bBJg2UG5KX2_uK7U93QOTCYBOGmZ52F_9scJzEIE6qppdhNeUi5nOoIj4lEfE2uM97FmyDubA1OHro0gZcZ4QBANUvsowIN7rm_cQHUu2-H1l9mwPKt_16jC-tFkusoYk2zScqg5I-QjF6BRBhswKOTMZpHU1EI7wOwOBHhLAPn8Cs9cqrDaec8Vea3fbIJhQ.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Arabe Liquid Brun Masculino Eau De Parfum 100ml",
         "preco_de": 470.0,
         "preco_por": 245.0,
@@ -1010,29 +1099,6 @@
     },
     {
       "dados": {
-        "nome": "Relógio inteligente Samsung Galaxy Watch8 (bluetooth, 44 mm) preto grafite preto milanês preto preto",
-        "preco_de": null,
-        "preco_por": 917.0,
-        "desconto": null,
-        "cupom": "15OFFWATCH",
-        "descricao": null
-      },
-      "chave": "ml:MLB62892112",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-inteligente-samsung-galaxy-watch8-bluetooth-44-mm-preto-grafite-preto-milanes-preto-preto",
-        "MLB62892112"
-      ],
-      "msg": {
-        "id": 200733,
-        "canal": "grupodepromocoes1",
-        "texto": "⌚️\nRelógio inteligente Samsung Galaxy Watch8 (bluetooth, 44 mm) preto grafite preto milanês preto preto\n💰\nR$ 917 no pix\n🤑\nUse o cupom\n15OFFWATCH\n⌚️\nCompre aqui:\nhttps://meli.la/211xRGf\n⏰\nVimos esse preço às 18:11. Pode variar na sua conta, região ou se o cupom acabar\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/ZIzSKXO550d9WVpVNGUEeLMQ23m_17-P_y_n2zx-pTiXmf8YdXbX6Pca22eX2RurUoRNjw3ekk5IzDpvUjQU-nnGF57zn58LOXGSmLTXZu_x-2LNuxp4zMsEOBdrQnIQxtS3fP0jgluzMCSRN39kHDXpYmSD1orxSqj-RUQvYAomC1uigKdJ4k1yRaPxXF2aD6u_PwAOeCFmjpg_WlB_OgsY9FyeuMeyMxyNFCony7LUOI1nr15qUe1BO1ORpVupAm-J6J3o-iZ-5CN2aPVI7_S1jpgCLPoqqOOgAMxnhC0LknVsbqlmtqkVY2SUdRXdu5rs0q2eMgRQ6lbwy1ameg.jpg"
-      },
-      "quando": "2026-12-11T21:20:16.235312+00:00"
-    },
-    {
-      "dados": {
         "nome": "Fogão Cooktop 4 Bocas Bivolt Itatiaia Essencial Preto",
         "preco_de": 545.58,
         "preco_por": 259.16,
@@ -1240,6 +1306,52 @@
     },
     {
       "dados": {
+        "nome": "Controle Ps4 Sony Wireless Controller Cor Preto",
+        "preco_de": null,
+        "preco_por": 118.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB80077281",
+      "loja": "mercadolivre",
+      "dado": [
+        "controle-ps4-sony-wireless-controller-cor-preto",
+        "MLB80077281"
+      ],
+      "msg": {
+        "id": 70402,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nControle Ps4 Sony Wireless Controller Cor Preto\nR$ 118,00\nhttps://meli.la/2xuGGMW\nCONTROLE SONY NA COR PRETA PARA A PARTIDA DE HOJE\nO Natal tá chegando, mas pagar caro não tá nos planos! Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/uwPi8-axF3X6aFXQMaAiVqXA3NufaFbDb6xislWKqShYrprtd6TD8HhiSkprypDYKmXMuxYnMIwJ6T3KU9Jw-Jl336veYMawJ967H-u297Ee6zth8R2tpE-sHnDd32jafus_LRreS_rHVuHw1F0sFZRO95rHEKGtWRd7V-G8XREtP55o8FrEkICMK85aOFnRZwR82LNm8phBQ2fqKlnpttEH6MfdswUhdqia6C4ymvEKJE5URKK9Fu6hjX3cxw7u8OVM-mhrcZ3tR1fjl8gXjppFRk3ivBVlMKpq0Adf8ufYiXIz7T0NKZO_7e4kylDqvIdOfrkehDCAWXralcoy9g.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Top Lupo Loba Fitness Academia",
+        "preco_de": null,
+        "preco_por": 38.67,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5908228586",
+      "loja": "mercadolivre",
+      "dado": [
+        "top-lupo-loba-fitness-confortavel-otima-sustentaco-academia",
+        "MLB-5908228586"
+      ],
+      "msg": {
+        "id": 70404,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTop Lupo Loba Fitness Academia\nR$ 38,67\nhttps://meli.la/2A3bVNF\nSUSTENTAÇÃO PARA TREINAR SEM PREOCUPAÇÃO\nO Natal tá chegando, mas pagar caro não tá nos planos! Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Sza2UNBNWXTjJGdi38O8WlRG4jXiGCA0Ywp96bhjjqe6nMU0kOBbggltxADXCPTwIEKaBaCg1CCzRkUlrJ-xnvwNf_HMTt_Jnscu2xgS5mKmOUxZyKOrj0GnacSyuNnyy2AO_ACy3t_jRRS5S9OtW6zx7K5-EhCx4Lh1j6w_SVM7H5yiogdeyoE1d_VvGKc96DMhGEvzBJOVPaDzm-BEvqqJQkE6o0UAGLixzNfTSTFfYM5YeKCqdjFPQ5zMPM0Rfp4z_IQsMt9vFv9WOJxXg3N-hyo0NJbUKvU_r7ba3BWSNkbd5gjAs8Upz9E-O8OALZPhW76JUjXLDye7sRZN7g.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit com 10 Cuecas Boxer Mash Algodão",
         "preco_de": 299.0,
         "preco_por": 119.0,
@@ -1395,6 +1507,29 @@
     },
     {
       "dados": {
+        "nome": "Ar Condicionado Portátil HQ 10.000 BTU/h Frio Monofásico Branco HQ-AP10KJ",
+        "preco_de": 5034.0,
+        "preco_por": 2064.14,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58269542093",
+      "loja": "shopee",
+      "dado": [
+        "1388709282",
+        "58269542093"
+      ],
+      "msg": {
+        "id": 500238,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAr Condicionado Portátil HQ 10.000 BTU/h Frio Monofásico Branco HQ-AP10KJ\n❌\nDe: R$5.034,00\n✅\nPor: R$2.064,14\n🔻\n59% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/AUwH2pffiJ?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HLJV-SgS6-zAhgxOLbux-c01wBNB7dG_3d70xSphskHR61VrXsYWfo52fgELbOk8-4TLr0QPXuBAyavYENJ5qUrTHteecn4qRSscBQzph2PT0rUeONLg5XRHSA5E6pbtEBPTmUjwBJyQY2XAkKMFE2Yr92_dDW5ZaJqNF1w-wn-gW8oaK75MEOI7t_AGce-F4xWJSQaUgtaAcMLspQ_e5gJbGZbXjCyUOdbGRsnkQh1XEzAcqNuK1CVr4qc7XBaFIAuHbCxyYT4nCww0JbCxyGMxlKxMUvGYbl7_QTIm5t_ZwmRw-VnWIuJki9JNvUMV9hi1G-2W51yPUOH4CDv5Ng.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
         "nome": "Logitech G703 Lightspeed: Sensor HERO 25K, 35h Bateria",
         "preco_de": 499.9,
         "preco_por": 271.0,
@@ -1415,11 +1550,11 @@
     },
     {
       "dados": {
-        "nome": "Kit 3 Shorts 2 em 1 Duplo Bolso Academia Treino Corrida",
-        "preco_de": null,
-        "preco_por": 53.0,
-        "desconto": null,
-        "cupom": null,
+        "nome": "Kit 3 Shorts 2 Em 1 Com Bolso",
+        "preco_de": 102.0,
+        "preco_por": 53.29,
+        "desconto": 48,
+        "cupom": "PAGUEMENOS",
         "descricao": null
       },
       "chave": "ml:MLB-6216002052",
@@ -1429,12 +1564,12 @@
         "MLB-6216002052"
       ],
       "msg": {
-        "id": 70389,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit 3 Shorts 2 em 1 Duplo Bolso Academia Treino Corrida\nR$ 53,00\nhttps://meli.la/21zyZvk\nCORRA COM CONFORTO E BOLSO SEGURO\nO Natal tá chegando, mas pagar caro não tá nos planos! Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/ku-6lKlaCY1xOCxztdDoFFvBL9DdE-Vcdrhe0gHs_FvzyqqmJkasAhbwm8-Ho8NA0NJCD_O0bqVLxc70q_y6AG0sMk0XyUtG9DgdnIHPLL5fq4HsuvFsJZRoYCur9sVh-MzikjhC_0IzMcSUqyCdzl6mvxzIl9sQ0PAlf6RLcJAX2V21lk0mezZRh98XAicu3efp9L4H_J8RTbhr_H3NpVeNhLPCYov0npGEzNs8HL9P70eKRgCS7cXGtp4UDKbFRUzfH03zi3OPLPpbi7AZ1RPEuIrWt2tgQodo1imMDDCPYO-5wG7K0e1y2KEaex_yPt4NevWn4jgW3XXrAyzUiA.jpg"
+        "id": 224322,
+        "canal": "lobaopromo",
+        "texto": "TRÊS SHORTS PRA VOCÊ NÃO REPETIR NO FIM DE SEMANA\n🩳\nKit 3 Shorts 2 Em 1 Com Bolso\n💵\nDe R$ 102 por R$ 53,29 (-48%) à vista\n🎟️\nResgate os cupons:\nPAGUEMENOS\n+\nMEUDESCONTO\n+\nMEGADESCONTO\n↪️\nVárias cores disponíveis\n👉\nhttps://meli.la/31Catef",
+        "foto": "https://cdn1.telesco.pe/file/qTdH5IC_iFwYmzVh4DZgX-52nNDTTi1pzQq_NUW1my4OcA6AMACxPSL2PqnMMioVu1mcKhcQDNLUdWgsn3A30cu3eU6_YAgQvL9TE690v4nPxyn8Ew3vxtBj5_RK4W5PECdV_i-TYbygIhZafLIXaYpYB5qlVCgr40nhjE0HQ581oebq-ENV-RsNvVRDc471wumfr0BgTmNwJHCIAA2cl_aF1N4-r_1CSepFk3QBRLjCCGGZ9EMEX6i1YAmSZLnw8Ute8mxUPP0mlnV3qZQ8bL5Csho6AVp0mj6UQA6ZgF2kQEsDBlEmah9MlG2Y6omcn3ecpClB4Z6c5IIA1g461Q.jpg"
       },
-      "quando": "2026-12-11T20:50:18.975755+00:00"
+      "quando": "2026-12-11T21:30:20.876610+00:00"
     },
     {
       "dados": {
@@ -1504,6 +1639,72 @@
         "foto": "https://cdn1.telesco.pe/file/ZZmN0uVbDJIEWtO9TzZg4KlSMo-JXBPFT1tMi6zYfpohl6FDFdRxPSiEX2QCvfYytdEtqvvP9Ak1rteAnbLnqhDHg-l0IxQMIPs4xn4OdCy3_apvZJJN-GQTlT2Zha5vorO89afaLhwULeYjw_5RDVKHVTOM5p3A_XcAOcQUQ-t_VxDeM7S8YmMOokG1BAWwky19bLKhnKPMIKyQ6pAZVTCf6lJM8x6qwQs1hKdTm8gUmy7FDR5jpHZv4bZJI4gx2-G_Vx92suATBfbu4kAMO4a0KgocX2545iKLqlY-EJ5SP7MiBDjNYTf_uTkhUkGFI3SMypZxcSdDg8RVA1a8mg.jpg"
       },
       "quando": "2026-12-11T18:40:17.561977+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Brilhante Limpeza Total Lava Roupas Líquido 3L",
+        "preco_de": null,
+        "preco_por": 23.02,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07DTN9W36",
+      "loja": "amazon",
+      "dado": "B07DTN9W36",
+      "msg": {
+        "id": 70403,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBrilhante Limpeza Total Lava Roupas Líquido 3L\nR$ 23,02\nhttps://www.amazon.com.br/dp/B07DTN9W36?tag=bsc034-20\nROUPA BRANCA DE NOVO, SEM ESFORÇO\nO Natal tá chegando, mas pagar caro não tá nos planos! Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/foFTT3Gyl0OqS6nfbR1ThcPuFcz20EumVxW_9XGv0bPdSgVs430GJstY7rKJRhUGiMiVv9G7_nZLsr1VI2Qk-kDuk4_LWgHWTm4-h1ENA4HJ_uxlKjhvsW5VExaKKACR8fhGXG0w4jB-3KAensgyhqYjhSQT94PnYTZ0DYAt9R-X6bpQWuXuomxlloyhNqzUzpwy5LVecUztbcB-DaUVDNg5dq3WsGthTAj05Ie9MdkjJgvxHpUFXbCGWZyOp2IARTDd8-9gk8qUQ3JVNsheN2MkpE4ToC-kQOQ2yoJMPWMNHjzZV3ktXh5AQfexksjcxwiD0ka9O5HpySfTifcJrA.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Thrustmaster F1 Complemento de Volante",
+        "preco_de": 3052.0,
+        "preco_por": 756.0,
+        "desconto": 75,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB21784115",
+      "loja": "mercadolivre",
+      "dado": [
+        "thrustmaster-f1-complemento-de-volante-volante-de-corrida-de-precisao-com-licenca-oficial-da-ferrari-compativel-com-playstation-xbox-e-pc",
+        "MLB21784115"
+      ],
+      "msg": {
+        "id": 224318,
+        "canal": "lobaopromo",
+        "texto": "CURVA FECHADA NO GTA VI É COM VOLANTE E NÃO COM POLEGAR\n🎮\nThrustmaster F1 Complemento de Volante\n💵\nDe R$ 3.052 por R$ 756 (-75%)\n🎟️\nResgate o cupom no anúncio\n👉\nhttps://meli.la/1E4XmKS",
+        "foto": "https://cdn1.telesco.pe/file/uiQcHMO6PE7LtKfs_JQvGGEDu2vLwVjCkcY2N-rqjemsovLvMMZPOGT8BCg3iWhc36ehQuRKONTN0WIvp_GZ-HoUYBqWEJwlknIzS7AegJLnYLVeji7E7QjjJyBVv6KJxvA-ZKZwjY5gvmSbatefEJaZxcd12MytUHe9lmwixV2OsCxmFzIGH8mUnzqRAscM5Lxa6GZLx5AUeaYSs5HOj701Ce34ymsdLBuFE3vCz5i1tXMD66tPukd_GWQgKgJ1ADRASsCw2zOCULf8VOsDQsqBNayGjgme1NaXiCjgOpynADZr1yVaA9JFJflJVFvji0Gsuy_OMlTUYr9GtzrQCw.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Thrustmaster TSS Travão de Mão Progressivo",
+        "preco_de": 2949.0,
+        "preco_por": 978.0,
+        "desconto": 67,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB59323775",
+      "loja": "mercadolivre",
+      "dado": [
+        "thrustmaster-tss-travao-de-mao-travao-de-mao-progressivo-de-alta-precisao-e-alavanca-de-mudancas-sequencial",
+        "MLB59323775"
+      ],
+      "msg": {
+        "id": 224320,
+        "canal": "lobaopromo",
+        "texto": "AGORA SEU CARRO DE SIMULADOR TEM FREIO DE MÃO DE VERDADE\n🎮\nThrustmaster TSS Travão de Mão Progressivo\n💵\nDe R$ 2.949 por R$ 978 (-67%)\n🎟️\nResgate o cupom no anúncio\n👉\nhttps://meli.la/2bbJsYw",
+        "foto": "https://cdn1.telesco.pe/file/aPhxwyNi6DCKk88IRGv2BJ7kg7aN9Ghp9JfAWN6PcN4GWrIuIyulZq5ehDwUHWeGTmTlBiXnYP5Nh3MVFVQSsZPVgQu9DQwyiYdkUJxOvWFmChdIEmTUaqJwe9uFlHfEfJwPNMp69J-bMfQWCkt-YfDiYL6Yr4xPbOS2FHZqHa0JVKtvhaVc2_Fepn7d2dzaJmJ5DMZNSX3QoFr-HFtJ_75mUe2TlgWxiAUVocPXYNjdDKBnQzWpSa8iAYK13wM17dsfk_72HezGQUJr5652ZTwnJUVCiDEiptA2JJMc_DwhUH8-M4Pqm1vKD38hEkZxfvg7DHB070UJQF-GA4QfRw.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
     },
     {
       "dados": {
@@ -1590,6 +1791,29 @@
         "foto": "https://cdn1.telesco.pe/file/nUZEhuxtwe-BCPxEmVo4dMIzJk6YUEYDgwLz4vo_sxE4d8ohwAswSR5kgOfQDT3ItXxVPXcItrbhNsIOfU16ov29VG2zZAfLXfhZWKfcF9Wn97HMdXzS_Y600vrbRNo6f7-NTYG-f3MV87ENR8u6cjb--E3_UrFhPkYCX30d0OXX1Yi2uZutp2fMGas0-s_wkRN0V-tlE2pbpLUPCy51jLIrjjDyt-9YKkeb3_ZLrjrRtgdaM0z8cwFYr7ZnbzEDIxsf7tminRZdzJuViUx4rVkVc91EYgc0mElU_nWicDeDvgELsFISu07UkLgeP5G_eupRS53MsHunCgrzRGYVtA.jpg"
       },
       "quando": "2026-12-11T21:20:16.235312+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer Curvo AOC AGON QUAD 34\" Ultrawide WQHD 180Hz 0,5ms Base Ajustável U34G4C",
+        "preco_de": null,
+        "preco_por": 1397.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:55450760237",
+      "loja": "shopee",
+      "dado": [
+        "564780452",
+        "55450760237"
+      ],
+      "msg": {
+        "id": 200737,
+        "canal": "grupodepromocoes1",
+        "texto": "🖥️\nMonitor Gamer Curvo AOC AGON QUAD 34\" Ultrawide WQHD 180Hz 0,5ms Base Ajustável U34G4C\n💰\nR$ 1.397 no Pix\n🎟\nResgate o cupom aqui:\nhttps://s.shopee.com.br/1BObvvqnUT\n🖥️\nCompre aqui:\nhttps://s.shopee.com.br/5qARUVdQoO\n⏰\nConferimos às 18:20. O cupom e o preço podem variar de uma conta para outra\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/qsGnC-msfNgVNAjjItsvvd5tY5QWtjs5b9kcrtxVBWNcL30QkZPHuahSL0gXMRfvcITnL1yexZ-tfSjmE1XWs0rR_S_gZXubt8V-3RowGwkWP8yBdSytcJAZ_4DIrieHk714XD-ZTzaEl7BHs0r4vQTuxop_azVPyyssMzmyLT76HfklgnUS9yOhl4Heelc0XP9Fkw_m6xmoeh3mp1ycW7vQcaXkLInr0agJzRztN2WSlzrZdLsfD0pick1Yl_5dYgSOLJSl7VzzxnulJgY0NdchH4zJXMMmu0uqeT8gbFTmux8KeWJjKTIQCOILIPTeX-SYGtAdd6fkvnLm0ipBwA.jpg"
+      },
+      "quando": "2026-12-11T21:30:20.876610+00:00"
     },
     {
       "dados": {
@@ -2069,221 +2293,6 @@
         "foto": "https://cdn1.telesco.pe/file/ojEeD5i-ZdN15GwrQlJ75vRJjBfb8bX0y985KkmxyU60JU6TvqQcDW_hmlpQqPm2RzNuSn3LbEV6zQYsv9Qz7lyMWgjkxHsVmk-u72EMfwXIXGPw_tey_rHo6_vs5xjuDSFCz-IgTibgRQEXgzmlXBMuLv8BXZmEUnaWZ8flELWSWbN78mtBMVddm5n0l0GJRrH2XM9rYRAmkqfrD7EYY66c7BEswbN4M-jFtFzABQ5PQxmuqygjwlVayWANbfdT3x_e-plVEDHtvazq6I01C1oHI9X76i27CqmNc3puofNHitxp0S7PuocCZRYoafsl-xuZdbF9n11MwGD3zGC6Kw.jpg"
       },
       "quando": "2026-12-11T21:00:22.418223+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bolsa de praia feminina bolsa redonda de palha bolsa transversal de verão",
-        "preco_de": 40.31,
-        "preco_por": 25.8,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23998556832",
-      "loja": "shopee",
-      "dado": [
-        "1466235498",
-        "23998556832"
-      ],
-      "msg": {
-        "id": 500204,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBolsa de praia feminina bolsa redonda de palha bolsa transversal de verão\n❌\nDe: R$40,31\n✅\nPor: R$25,80\n🔻\n36% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9V3joJOg1l?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/h4eTBvWahoabuJIl27exFihj_1GyBmgY2JzAkRPtRq_IO7VOR4D1YwQwt6Bv502p-emqg1NlYDLsR6RSzd1dj-CkZA5TmlIm9nVMpA57EWNxfJozmTNmKe3286w82RS7mFYx_PjnPZ_w6C1neGlsBjOu4NwczEngnrven9vbXhTuWKegynRGvHP3meffccdmyFI-lcHLE6HVXyl2i0Ef-kFSoQgBqn2Bb4yWz6LZr2eQGzdkzfAHbIj2Yv3Bwrak1pJGOdmRZSJzxcbAAzlu49qCn8hT6-SXkAHT72XFrD64xp5v8vNzqsEH3mjlcVXz2hiZ2bvUojwe8f21HybK_A.jpg"
-      },
-      "quando": "2026-12-11T20:50:18.975755+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Power Bank Geonav 10.000mAh MagSafe USB-C PD",
-        "preco_de": null,
-        "preco_por": 147.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0C9QSV82F",
-      "loja": "amazon",
-      "dado": "B0C9QSV82F",
-      "msg": {
-        "id": 14667,
-        "canal": "achadosdotb",
-        "texto": "🔊\nPower Bank Geonav 10.000mAh MagSafe USB-C PD\n📉\n50% OFF\nR$ 147,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/pth\n✨\nCompatível com MagSafe para iPhone 12 ao 15\n✨\nCarregamento rápido via USB-C PD 20W e USB-A QC 18W\n✨\nTrês modos de carregamento e função pedestal\n✖️\nCompatibilidade magnética limitada a iPhones 12 ao 15\n✖️\nCapacidade de 10.000mAh é intermediária para power banks",
-        "foto": "https://cdn1.telesco.pe/file/jQv30wqbIgCSP4gfg_C25BPFdxUjsc7O-668G6wOT_EbPo5aQv3W3xg1SOnA5MUcCrJPZFujNZceH4T4bN8Au1UwB5-WqkEbB7XN_Qc2d6gaa0hzGTI9OPV0iTyTo5lV5lk4N9y8IGNiGcN1eaWYMUI2mdInJj1C4NQ38bpZtOidsvbI77-sLf5b2dh3CGfjg9LuNUsZ6AnOJcBsT28LQV71Kis31ysvPdDXXmpDX82agFr798Xm9bSQgxRe_n0OO5cO_okoFCAkX5MAsi-DxWr_z3zDcluaNHX90f03DapCAvTRQxIYNl-SJANEgemsI2yzgGuJKzZ8PU9UMOrJTQ.jpg"
-      },
-      "quando": "2026-12-11T17:50:18.560221+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Classic Journey Aramis",
-        "preco_de": null,
-        "preco_por": 111.99,
-        "desconto": null,
-        "cupom": "GAMESELLER11",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4154444711",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-classic-journey-casual-confortavel-original-aramis",
-        "MLB-4154444711"
-      ],
-      "msg": {
-        "id": 200680,
-        "canal": "grupodepromocoes1",
-        "texto": "Tênis Classic Journey Aramis\n🔥\nPor R$ 111,99\n🏷\nUse o cupom:\nGAMESELLER11\nDisponível no ML:\nhttps://meli.la/1ECXAcR\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/CT5Q4LjK0zufPNHcqoOzKVawU9AlZg7TAnEbOEaKp8beyaNTiG-sDUlxG1cRKOXHB1TLd8MFHckW-vJgcgjNY1SdG4rxGVo9qc2_yMOSs3s-N_38LugVegPEDQ_ACz7FEHkgnNNL7icJt2fc2tQzcoKy_M1fBMY40fledTHerQwGzczqKhYBoEqJqBiyhspVDOcNBibhqDf-DWfGaL-CPd3fZM9Ne5EUcHwCB5usbi4wh2tzHl56NRzKtgW1VS8oeiOwRlyzX5yR6Yv0cSAkbnc1YOOEuD0C6UPlb7NIiHk8NJBLMBVYj8P4CrjX1DToZvbmR-nUZ9lrda-GBPSCqg.jpg"
-      },
-      "quando": "2026-12-11T19:00:30.747828+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lixeira Sensor Inteligente Automática Preto De Proximidade 16 Litros",
-        "preco_de": 89.99,
-        "preco_por": 46.82,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB67633721",
-      "loja": "mercadolivre",
-      "dado": [
-        "lixeira-sensor-inteligente-automatica-preto-de-proximidade-16-litros-cozinha-banheiro-escritorio",
-        "MLB67633721"
-      ],
-      "msg": {
-        "id": 224278,
-        "canal": "lobaopromo",
-        "texto": "TÁ QUERENDO UMA DESSA QUE EU SEI\n🗑️\nLixeira Sensor Inteligente Automática Preto De Proximidade 16 Litros\n💵\nDe R$ 89,99 por R$ 46,82 (-48%) ou R$56,82 em outros meios\n👉\nhttps://meli.la/1SdZmJ1",
-        "foto": "https://cdn1.telesco.pe/file/CdFx_m71AtwrbDrHGOYJnqDNfom43THsHJkUpJHyLTZEJIpMu-MvXP4vZ50izulO1-18KLKbBLCX8keJIDwDYc66JFGim8efM2UuBOHDsuskxKu9g4JvDYbgtS5IpmFHqDOoQVoQ5uqBOi3pVjrOg9Vo5Y85XKmhjOrnCH8Im54R5uga0a-tgWCgUAzRWtsNKi446whQQEx7O9bTE4yw0WR1Hj0ojmNn0nAx0oGv9WBxiUAvc2v9knluIOtkVzRdvfEL1QvsmaMkz5x_GNHG5Rwx1bLiLj7XThEVlDyP6JzPEGAfWgN1lJUK9bJW0WE2jX0Q1cYT1SKEFZpjalIDEg.jpg"
-      },
-      "quando": "2026-12-11T20:10:18.634324+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Escorredor De Louça Inoxidável 2 Andares Drenagem Automática Bandeja",
-        "preco_de": 189.0,
-        "preco_por": 97.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB75732433",
-      "loja": "mercadolivre",
-      "dado": [
-        "escorredor-de-louca-inoxidavel-2-andares-drenagem-automatica-bandeja-grande-360o-organizador-pia-com-porta-talheres-tigelas-pratos-vyrox",
-        "MLB75732433"
-      ],
-      "msg": {
-        "id": 224252,
-        "canal": "lobaopromo",
-        "texto": "O SEU JA TA CAINDO AOS PEDAÇOS PO\n🍽️\nEscorredor De Louça Inoxidável 2 Andares Drenagem Automática Bandeja\n💵\nDe R$ 189 por R$ 97 (-49%)\n👉\nhttps://meli.la/21hB7bW",
-        "foto": "https://cdn1.telesco.pe/file/atwM0RifaRc3JUOorzCplwUKQAVfvZNqCgiuzvetsFkdSVnglrycNU0DGXv5NOyl-qBu2FK43APk6Fcffp34LQhK1BXMdYJ5piRq_RF5W5-0CGPufNcdQWdTJUjxUdUMfbys2y_I2sI4KmsgIIMQt0PT-_pA1dkvU5t67IbqzCvP-yqwNvyZHFvbe7ePVex2VATaVDw4WTs4vTgozOtE7nmAv7n11sRSGQbpRpQAAI_8nm80etW-0XATtJ2G1nd_K1tl8vrM_N4FeznoO70UeqJlqy33DERMk_FPon4FaNXh40Lo5eGJz7o3lyXZFUjWVRZbaAxpa2-0XfzcPqDqfA.jpg"
-      },
-      "quando": "2026-12-11T19:40:32.198916+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Secret Desodorante Antitranspirante em Gel Lavanda 45g",
-        "preco_de": 27.29,
-        "preco_por": 17.13,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07CN97914",
-      "loja": "amazon",
-      "dado": "B07CN97914",
-      "msg": {
-        "id": 224270,
-        "canal": "lobaopromo",
-        "texto": "PRA QUEM SUA E NÃO QUER DAR ALARME\n🧴\nSecret Desodorante Antitranspirante em Gel Lavanda 45g\n💵\nDe R$ 27,29 por R$ 17,13 (-37%)\n↩️\nSelecione \"programe e poupe\" (cancele quando quiser)\n👉\nhttps://amzlink.to/az0ACYBINukGh",
-        "foto": "https://cdn1.telesco.pe/file/GjYLqlAqotJJzSWBB_WdXiNUTwkmvaSKRHxcHY6bRerdO1xHDBJiQl8KKAcGLk3soy23EbmaavBYzKewe6mYARGFTOWQ2mBxuNGaNdAVEwCSwcHuJJIkoahUmpkdpFlR8DBdfWh1M7wA0ZQCQr7VxRmCLWom4wK8ErM0QhwfCBwnWZ5bDZkXpHEoB9fTM3wOIrTMMhkfyokWFdgt8_VyTChXG5b7NxiUqSGfYr2cUEX6B9EcsT0RXfWnH3ZPlK8nzeJqD849O_XhPQkhdB3Y-gtOnVuIagNn1DV5xs9MUwTgRfrm4ehAZaErGgOkWk9MhdCk9NkNq_GgLT-S1UQCOw.jpg"
-      },
-      "quando": "2026-12-11T20:10:18.634324+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone de Ouvido JBL Tune 530BT",
-        "preco_de": null,
-        "preco_por": 169.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GM1GYWR1",
-      "loja": "amazon",
-      "dado": "B0GM1GYWR1",
-      "msg": {
-        "id": 70304,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone de Ouvido JBL Tune 530BT\nR$ 169,00\nhttps://www.amazon.com.br/dp/B0GM1GYWR1?tag=bsc034-20\nMÚSICA SÓ PARA VOCÊ\nO Natal tá chegando, mas pagar caro não tá nos planos! Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/SU5ZUyk4jSDfCaEEAodOr8i_CyTouM0YI4wwSFAoZygXw44DO5Og1-8FMaxU773WOYvYtK7djOMEc56a1PznXsXOlnmr36tXN0lRQOhri7-9YXGC9jQ3Woo1cv5TLvnt1k4econ7sGG6u2m0L2nK5tmw3igPDxT-bgYHvj05KuAK0Jo31AbSVEZjSwvWIFuRBQdstBsReIRYus9ABrZkbzRnTrCR-dyD_9EwjzF1XB3veLUqalgARqYtu7WKZz8vq2vlR56Vk3py48JbVdkv2x3ssTw2jrfs5ICSpoQV5_sjJ8JwjtKl-nO2m0V7WfwT3fvrqjTPNqnfVVLn81YV_g.jpg"
-      },
-      "quando": "2026-12-11T17:30:22.460982+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mesa ajustável dobrável, mesa de notebook lateral com ajuste de altura (Preto-Básico)",
-        "preco_de": null,
-        "preco_por": 73.7,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CSSN9M6V",
-      "loja": "amazon",
-      "dado": "B0CSSN9M6V",
-      "msg": {
-        "id": 239130,
-        "canal": "grupotempromo",
-        "texto": "Mesa ajustável dobrável, mesa de notebook lateral com ajuste de altura (Preto-Básico)\n🔥\nR$ 73,70 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/ObwdgtLRkQ",
-        "foto": "https://cdn1.telesco.pe/file/HVVUho80RuGSUei_XcHbz2F0AQxrElRAr7VXIKD2l2eI2jkjzJKccqKTknlfSApfB2A8_XWsJfvhG1r03K39c7YwWljwDmXmbSiTpRSzXGl8Z_7JuWfRmahxnpq8jT5bdYeF6zN3W25OA2VvGnHQ3b93KU9MxTpyvrQ1iE4o7P9XzU8IkL7qe0NYsvGLaFgax9DOIN0zlIGze6le_0cBkp3S4ofFmt-lTWhyQ_xn7xhkje-RgVyWbzy9YlsdePGMiBj_pw-4gLqHVJ6FoB-PVIhnYWkf8ddONslnyBBhDVTU-HoBlousY-yOPU7Eh2pYXfJhrQHqRTfMKYyytv25Og.jpg"
-      },
-      "quando": "2026-12-11T17:30:22.460982+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartwatch Bettdow com GPS e Tela AMOLED",
-        "preco_de": null,
-        "preco_por": 322.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FQJVM2YD",
-      "loja": "amazon",
-      "dado": "B0FQJVM2YD",
-      "msg": {
-        "id": 14697,
-        "canal": "achadosdotb",
-        "texto": "💻\nSmartwatch Bettdow com GPS e Tela AMOLED\n📉\n19% OFF\nR$ 322,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/yyl\n✨\nTela HD AMOLED de 1,43 polegadas\n✨\nGPS integrado para atividades esportivas\n✨\nVem com duas pulseiras e protetor de tela\n✖️\nMarca menos conhecida, suporte pode ser limitado\n✖️\nBateria pode não durar para uso intenso com GPS",
-        "foto": "https://cdn1.telesco.pe/file/uAbTwyP4z4v43FKnsRwYVS3RujPbqJ6D6_oRSfr3yRvXmsCavpJRPbatqcCirlv0gJQy42Ktxvi5qsuss-kVpw9imudeHiKFYShhXHr8NONn6RWh197gvRi5G_z6KxwJevUz9f9nnMbSdWMTF3C55TypWfi6DXY7MqTD-cZQpKgxbsBX1VDoFYDKeIfeZFZpmyoV7bxtkCixBgdvYPB2zgSu5pg_MTtBPdK28-1d36gEEzeiHQK5WGfosNFJvj5nE_5q22Jhq2mJFB3OpyOqvyVTUzl2m2eo3nqqgSJQ_L77G8nb_TCru6iXprSe3HLVeI2VrvI2Wp0M_P7-Z3pe1Q.jpg"
-      },
-      "quando": "2026-12-11T20:10:18.634324+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Mascuilino O Boticário Zaad Eau De Parfum 95ml",
-        "preco_de": null,
-        "preco_por": 151.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5745765931",
-      "loja": "mercadolivre",
-      "dado": [
-        "zaad-eau-de-parfum-95ml-o-boticario",
-        "MLBU5745765931"
-      ],
-      "msg": {
-        "id": 500229,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Mascuilino O Boticário Zaad Eau De Parfum 95ml\n✅\nPor: R$151,00\n[no pix]\n🎟\nResgate o cupom no anuncio aqui:\nhttps://meli.la/2ozVLqy\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/g-TPHscgldBdrTbg2jS62u4kuUcWmyCpm98BIEfu0J8AjGWbeBm572IDVXyywuV1Y5A3xBn9ncUHLfvpn6g_dcc8XFZWcYe8IFtbdUO4Hb1t8bzg9FBxCqJAw72TKgQVopQ0EhqJ44wIUWMlcmsxyaIVoo-tNGv-qH4CUU9tSIiFPMp1xp4Yd_Q8QZW1ZYyX6BWBNqeY0KB5yp-yBcbbgnno5QZeWglAphHzT0wyAUKCds_z9bMc2JdDWx0UYqI_3bnZZMDdxwze8du769uS4ZjYr3jW9PfWcFrPkBm2ADgU5MZVDnwJvthyeNli0wQw-6r5TX-3K2n_SQ7epnLYfA.jpg"
-      },
-      "quando": "2026-12-11T21:10:17.630751+00:00"
     }
   ],
   "fila_postados": [
