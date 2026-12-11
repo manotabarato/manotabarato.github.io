@@ -1,25 +1,23 @@
 {
   "ultimo_id": {
-    "achadosdotb": 14553,
+    "achadosdotb": 14555,
     "canaltechofertas": 14559,
     "cuponomia": 13052,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 159270,
+    "nerdofertas": 159271,
     "achadinhos": 58483,
     "ninjaofertas": 46368,
     "ofertasrelampago": 61918,
-    "ofertasdodia": 499732,
+    "ofertasdodia": 499738,
     "cupomorg": 612,
     "tudonapromo": 113897,
-    "promodeal": 70033,
+    "promodeal": 70034,
     "grupotempromo": 239013,
-    "grupodepromocoes1": 200329,
-    "lobaopromo": 223728
+    "grupodepromocoes1": 200335,
+    "lobaopromo": 223736
   },
   "postados": {
-    "B0HD7RD8F1": "2026-12-04T01:22:30.266234+00:00",
-    "B0DWQK1Q8S": "2026-12-04T01:22:30.266234+00:00",
     "B0C5KJQH92": "2026-12-04T01:40:22.136118+00:00",
     "B07G4RK4C4": "2026-12-04T01:40:22.136118+00:00",
     "B0D41SDLTB": "2026-12-04T11:00:34.532309+00:00",
@@ -466,7 +464,8 @@
     "ml:MLBU4255037656": "2026-12-10T23:00:29.450996+00:00",
     "amazon:B079Y8XFNN": "2026-12-10T23:00:29.450996+00:00",
     "amazon:B0FNXB6DWY": "2026-12-10T23:45:18.953625+00:00",
-    "ml:MLB80706033": "2026-12-11T00:45:16.972420+00:00"
+    "ml:MLB80706033": "2026-12-11T00:45:16.972420+00:00",
+    "ml:MLBU4084422918": "2026-12-11T01:30:25.105391+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -484,13 +483,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 175,
+      "lidas": 177,
       "aprovadas": 44,
       "postadas": 1
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 100,
+      "lidas": 101,
       "aprovadas": 35,
       "postadas": 0
     },
@@ -514,8 +513,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 244,
-      "aprovadas": 125,
+      "lidas": 247,
+      "aprovadas": 127,
       "postadas": 8
     },
     "tudonapromo": {
@@ -526,7 +525,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 487,
+      "lidas": 488,
       "aprovadas": 225,
       "postadas": 1
     },
@@ -538,23 +537,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 426,
-      "aprovadas": 175,
+      "lidas": 432,
+      "aprovadas": 178,
       "postadas": 0
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 501,
-      "aprovadas": 247,
-      "postadas": 6
+      "lidas": 509,
+      "aprovadas": 252,
+      "postadas": 7
     }
   },
-  "ultimo_post": "2026-12-11T00:45:16.972420+00:00",
+  "ultimo_post": "2026-12-11T01:30:25.105391+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "carro_moto"
@@ -562,9 +557,36 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Creatina Monohidratada Power Extra Energy 300g 3VS Nutrition",
+        "preco_de": 78.99,
+        "preco_por": 17.84,
+        "desconto": 77,
+        "cupom": "ECONOMIZE",
+        "descricao": null
+      },
+      "chave": "ml:MLB37793769",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-monohidratada-power-extra-energy-300g-3vs-nutrition",
+        "MLB37793769"
+      ],
+      "msg": {
+        "id": 223732,
+        "canal": "lobaopromo",
+        "texto": "TOMA TODO DIA QUE O BRAÇO AGRADECE\n💪\nCreatina Monohidratada Power Extra Energy 300g 3VS Nutrition\n💵\nDe R$ 78,99 por R$ 17,84 (-77%)\n🎟️\nResgate os cupons:\nECONOMIZE\n+\nTOPACHADO\n+\nSUPERPROMO\n👉\nhttps://meli.la/2dHFoLh",
+        "foto": "https://cdn1.telesco.pe/file/R226ce0oRZ0MNXdEeD1_YluojOQ0-j7CctksfTCMk19wI1ZBs6vpgMZxBkUGzKE9olU8xy_dLMc0tW1LIHcnRM4E0VBWL4--mqiTtNfmOMEc8xmyQwiMVk7HdcKynGeMqDQfWbWII6WqKs2JVKAy-BzezpO8rHwbqkeW60Vyjjh-prsUvi22gt4lw-1xCiQNDGU_BdJ1sWHBoW7BVyeInA-VQZ5cDpzAjVPdiL9HVnU1VDHaRKIB7hj5EpCAOXLA2UQ566EgyyLrrRtKTlZa164zroXGcaRwEJqB4axc0a9KWSw0fEhwgGepJN2k0tPY-aBY53DfbeX48vRcGrC42A.jpg"
+      },
+      "quando": "2026-12-11T01:30:25.105391+00:00"
+    },
     {
       "dados": {
         "nome": "Controle Dualsense PS5 Midnight Black",
@@ -699,6 +721,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 6 Pares Meias Lupo Cano Médio Esportivas Academia",
+        "preco_de": 103.0,
+        "preco_por": 55.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-990629441",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-6-pares-meias-lupo-cano-medio-esportivas-academia",
+        "MLB-990629441"
+      ],
+      "msg": {
+        "id": 223725,
+        "canal": "lobaopromo",
+        "texto": "PRA PARA DE USAR TENIS SEM MEIA\n🧦\nKit 6 Pares Meias Lupo Cano Médio Esportivas Academia\n💵\nDe R$ 103 por R$ 55 (-47%)\n👉\nhttps://meli.la/1dLMWT7",
+        "foto": "https://cdn1.telesco.pe/file/pOSkr0EH_FRcHQWmSwNgP4HLxPkGa9afRCp4C9KnVEqPH_ZWZaP9oWdaT70a-EYy-PjIbmQe7St8_LlQvD5BifSzV9eSmp6D1dNS5f5AHMNpB2yKzfwIRqD69nhZMKaUUqYXWgFtThhcYVAFaOVCTG9HuI9IKnhsRVDJHksFpDvNjrvlEGHN8xEk9B36wEUkS1ccORGHzSihHbfoRoHUPe6vX3sPnuawLlLAZb1HcwrXEQp_FvCUxFTvfmW8W7ANUHZPAEo5bnKuvHby-3E3mDFllboHys4LXJAEdEvf_1_VzqsqfCErjoiJElFbSUcI4Lhh_y1z7YeehzV98XWtvQ.jpg"
+      },
+      "quando": "2026-12-11T01:15:20.368201+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume 212 VIP Men EDT 100ml",
         "preco_de": 699.0,
         "preco_por": 356.0,
@@ -759,29 +804,6 @@
         "foto": "https://cdn1.telesco.pe/file/H2Sg25ivtxPSIf-CLhMdsgHxBsY0SoSbI4dYFFasD481-ElyWMdIGiHHrY90An7_SotGVV2sP4qHujXrf4H4ennRlDLWN0s06SJAG04C0rAkYiCOeQq3YWh3JZzUb3xZ0ctdok6_kKEGGsTihfgyldRQ7pseMDXTm-JC0ZaYq6dawSs56fDQWwKxqYJkExNcZ4tH5AiXtgrvZ4e97w2b_NO8BFoEwSLrpLPAmRcYY8hEMY4UbfLRB8a4uE8J1dHMxprR23SFHyQFqxQ808siR7gcrES9domnL4QQT8p4ip143dAPIs-bTAbWmArYLUQ5u7l0xJAqLZPcbe6jI_5-aA.jpg"
       },
       "quando": "2026-12-11T00:15:20.959369+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 6 Pares Meias Lupo Cano Médio Esportivas Academia",
-        "preco_de": 103.0,
-        "preco_por": 55.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-990629441",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-pares-meias-lupo-cano-medio-esportivas-academia",
-        "MLB-990629441"
-      ],
-      "msg": {
-        "id": 223725,
-        "canal": "lobaopromo",
-        "texto": "PRA PARA DE USAR TENIS SEM MEIA\n🧦\nKit 6 Pares Meias Lupo Cano Médio Esportivas Academia\n💵\nDe R$ 103 por R$ 55 (-47%)\n👉\nhttps://meli.la/1dLMWT7",
-        "foto": "https://cdn1.telesco.pe/file/pOSkr0EH_FRcHQWmSwNgP4HLxPkGa9afRCp4C9KnVEqPH_ZWZaP9oWdaT70a-EYy-PjIbmQe7St8_LlQvD5BifSzV9eSmp6D1dNS5f5AHMNpB2yKzfwIRqD69nhZMKaUUqYXWgFtThhcYVAFaOVCTG9HuI9IKnhsRVDJHksFpDvNjrvlEGHN8xEk9B36wEUkS1ccORGHzSihHbfoRoHUPe6vX3sPnuawLlLAZb1HcwrXEQp_FvCUxFTvfmW8W7ANUHZPAEo5bnKuvHby-3E3mDFllboHys4LXJAEdEvf_1_VzqsqfCErjoiJElFbSUcI4Lhh_y1z7YeehzV98XWtvQ.jpg"
-      },
-      "quando": "2026-12-11T01:15:20.368201+00:00"
     },
     {
       "dados": {
@@ -937,6 +959,29 @@
     },
     {
       "dados": {
+        "nome": "Celular Samsung Galaxy A37 5G 128Gb 6Gb Ram Câmera Tripla 50Mp Branco",
+        "preco_de": null,
+        "preco_por": 118.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB68087692",
+      "loja": "mercadolivre",
+      "dado": [
+        "celular-samsung-galaxy-a37-5g-128gb-6gb-ram-camera-tripla-50mp-super-amoled-67-recursos-ai-branco",
+        "MLB68087692"
+      ],
+      "msg": {
+        "id": 200335,
+        "canal": "grupodepromocoes1",
+        "texto": "📱\nCelular Samsung Galaxy A37 5G 128Gb 6Gb Ram Câmera Tripla 50Mp Branco\n💰\nR$ 1185\ncompre aqui:\nhttps://meli.la/2r7tC8d\n🎟\nResgate cupom do anúncio\n⏰\nNa nossa conferência às 22:25 estava esse preço. Pode variar por conta, região ou cupom\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/dMRaSNakDrrLjRkBQEZlpppZIJwm3mjXVMgIH_p8PJvZUonB9x18Bj7hEj6_lrsbZnrG8mG1vl5Hdurqr74sbUGwdSgfORkyLtDW5XNtma9w9ojTdGCaRZeLtFnovumBQ5ipXwfRIPPUZl3wpBAJIscHjX5FqNFVjF9_1peTUeCXKcL-LJrYmpqE82-hpjxiCGZk4ohjnWeQqUWF_B0C1HgOr-P230GbtST8QtLqJQVyfLhQtoMsKOBRL1QwRA_RD_paB5l33e52PwO778SARrRjwYh40iivJhmXp7k3Y3azAPNPakSy8kPlYidVOhFuhGicQBa3XwZvg6xs7ISdQw.jpg"
+      },
+      "quando": "2026-12-11T01:30:25.105391+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Empire Intense Masculina Hinode 100ml",
         "preco_de": 199.9,
         "preco_por": 119.93,
@@ -1000,6 +1045,26 @@
         "foto": "https://cdn1.telesco.pe/file/JIDIRUjVwXHcAr0ugjoBqZPzDIqr4Dd33Ahe63igcjgF5dDGNJkQZqaXnafT2dKR1QmEzW5copzW4wJN1K-AMp0ePysQkwjCPa7xsZin3zmt0Xgfzi5BeEsinCZMyoBlFhdyQx7hJR73Dz9k2UvAhcQxKzv4x8JspM92APPquKNsnG2kva9fNhtDAfKrg9C3zwSp7gLsc4Joua0CKUpUAbUrDtq7vNo77wyYf3JGh7l1r3itXTAlyom3XUFrH6TMRS1iR_JaHLcKxAwbtFFSfqVnoIuGkXgzTt-0QInsaDqufj3gzS4knBMPk5jYNtQFETn4tD4cNsrFCLte6XyKiw.jpg"
       },
       "quando": "2026-12-10T22:00:29.172206+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mixer de Mão 200W Elgin 220v",
+        "preco_de": 119.0,
+        "preco_por": 52.9,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B091V73RF5",
+      "loja": "amazon",
+      "dado": "B091V73RF5",
+      "msg": {
+        "id": 223736,
+        "canal": "lobaopromo",
+        "texto": "SOPA SEM GRUMO NEM BRAÇO DOLORIDO\n🔌\nMixer de Mão 200W Elgin 220v\n💵\nDe R$ 119 por R$ 52,90 (-56%) à vista\n👉\nhttps://amzlink.to/az0XB8DSGtRo5",
+        "foto": "https://cdn1.telesco.pe/file/uP9Xg4cTv9jivrH1Zek2_Ums1d8B8mcVlIWy23J2uWexcqAxgDcTcJSLrkdztyJpjhj5haymHV87QZ_6-rgFdmd-4GkjCGw1HulXINFA3FNOgNKARN6Vs4DxYK7tJFene9Z6plQ-390D4h8rnfUHd8caX03rjNsnlC2MmDoDSVI4AkO74cniH3W4yMowDyXeh2uo_XWbURNdDszBgpcGR0E6HGfJaXyu79QcWFtximWfB-I53XkDXBSurv_cGOxGKNqCLHfhTcG7Hb-FjFDgkrTOHKog72-LDLhZxIq1KcQOQAq8uxzjS-16KRQK9hMKlHukmrJU5SQEaHLq02jSGQ.jpg"
+      },
+      "quando": "2026-12-11T01:30:25.105391+00:00"
     },
     {
       "dados": {
@@ -1172,6 +1237,29 @@
     },
     {
       "dados": {
+        "nome": "Camiseta Masculina Academia Dry Lupo Blusa Sport Fit",
+        "preco_de": 78.0,
+        "preco_por": 59.0,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5539429421",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-masculina-academia-dry-lupo-blusa-sport-fit",
+        "MLBU5539429421"
+      ],
+      "msg": {
+        "id": 499727,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamiseta Masculina Academia Dry Lupo Blusa Sport Fit\n❌\nDe: R$78,00\n✅\nPor: R$59,00\n🔻\n24% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2FLqXY6\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/AYf3ejyLlrgE_qc6bGcE_FdNYUZ5sDT07ahVEWQBu19f7inNqwjKNpyE8H7dBMWD0-XTbFdmTZ0ekzjfcHSDbAp3YVrhQVa9qUudv7_4WQrS5TLcVxILeCZWJUUM8P-eE4C0AxsenUyyNU1FHyj7UR-Zhb74K1AuCK2mrXblSWNtOnvaNIVeYTT7fbsUk15z4e5mwz1f-0k4BV5s3mN6U-fyF6EjICoCTcI9-21v31HA_CMJYJwYB_K6uENXcO_VzCuAVqAIj9HcRzUeFtEahFuxxiPYMwRC_onQ3tCRXtC1-cNSfAoJG0C3Lp5J6vzgqsjm7tisXpfkSus-w_2MUQ.jpg"
+      },
+      "quando": "2026-12-11T01:15:20.368201+00:00"
+    },
+    {
+      "dados": {
         "nome": "Samsung Galaxy Buds Core",
         "preco_de": 399.0,
         "preco_por": 185.0,
@@ -1192,24 +1280,24 @@
     },
     {
       "dados": {
-        "nome": "Camiseta Masculina Academia Dry Lupo Blusa Sport Fit",
-        "preco_de": 78.0,
-        "preco_por": 59.0,
-        "desconto": 24,
+        "nome": "Kit 10 Potes Herméticos Empilháveis Porta Mantimento Rebirth",
+        "preco_de": 199.0,
+        "preco_por": 76.0,
+        "desconto": 62,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU5539429421",
+      "chave": "ml:MLB67631120",
       "loja": "mercadolivre",
       "dado": [
-        "camiseta-masculina-academia-dry-lupo-blusa-sport-fit",
-        "MLBU5539429421"
+        "kit-10-pote-hermeticos-empilhaveis-porta-mantimento-rebirth",
+        "MLB67631120"
       ],
       "msg": {
-        "id": 499727,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Masculina Academia Dry Lupo Blusa Sport Fit\n❌\nDe: R$78,00\n✅\nPor: R$59,00\n🔻\n24% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2FLqXY6\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/AYf3ejyLlrgE_qc6bGcE_FdNYUZ5sDT07ahVEWQBu19f7inNqwjKNpyE8H7dBMWD0-XTbFdmTZ0ekzjfcHSDbAp3YVrhQVa9qUudv7_4WQrS5TLcVxILeCZWJUUM8P-eE4C0AxsenUyyNU1FHyj7UR-Zhb74K1AuCK2mrXblSWNtOnvaNIVeYTT7fbsUk15z4e5mwz1f-0k4BV5s3mN6U-fyF6EjICoCTcI9-21v31HA_CMJYJwYB_K6uENXcO_VzCuAVqAIj9HcRzUeFtEahFuxxiPYMwRC_onQ3tCRXtC1-cNSfAoJG0C3Lp5J6vzgqsjm7tisXpfkSus-w_2MUQ.jpg"
+        "id": 113896,
+        "canal": "tudonapromo",
+        "texto": "7 REAIS CADA POTE\nKit 10 Potes Herméticos Empilháveis Porta Mantimento Rebirth\n💵\nDe R$199 por R$76\n🛒\nhttps://meli.la/2pJXh4r",
+        "foto": "https://cdn1.telesco.pe/file/CjlS-EFdLPw3xcc6IwIoZm8mC0oUuhtVs2p2hnhvWSQGyI-iG18UG-PJzJmBUEF0w0RteuK_Ta5l2JjcGSEvW22xJaLsZh0itiIjN8EtClXRRCseM27USQmN6qMVuvExoF2_2EPwIiG0qJL-rIhrRGC4or7L2yTpQlky_8J5B7t6Zm6a5MKZ8Pqv7tCHnsQhBzYh0fDEN8IZs_sfS2t_zluZJZ9Bbaijf_ChnxI-AXme77yaQz4Rofs48d3gKoqBhkOUcv3wO8GQ5Abqk7inPRdOAq9kJgq4AhsBUDwsgP03EKFg9uEiSaYrkFyLGCrb6qV1PF_jV0K3_rRl4vfbLA.jpg"
       },
       "quando": "2026-12-11T01:15:20.368201+00:00"
     },
@@ -1255,10 +1343,10 @@
     },
     {
       "dados": {
-        "nome": "esse aqui aguenta a madrugada toda",
-        "preco_de": 499.9,
-        "preco_por": 295.88,
-        "desconto": 41,
+        "nome": "Controle sem fio PlayStation DualSense",
+        "preco_de": null,
+        "preco_por": 295.0,
+        "desconto": null,
         "cupom": "GAMEAWARDS20",
         "descricao": null
       },
@@ -1266,35 +1354,12 @@
       "loja": "amazon",
       "dado": "B0FY6X2XXY",
       "msg": {
-        "id": 223724,
-        "canal": "lobaopromo",
-        "texto": "GTA VI TÁ AÍ E TEU CONTROLE TÁ PEDINDO ARREGO\n🎮\nesse aqui aguenta a madrugada toda\nControle sem fio PlayStation DualSense – Branco\n💵\nDe R$ 499,90 por R$ 295,88 (-41%) no Pix ou 316,72 até 6x\n🎟️\nResgate o cupom:\nGAMEAWARDS20\n👉\nhttps://amzlink.to/az0xNk6vSievW",
-        "foto": "https://cdn1.telesco.pe/file/jUapiiH8dclUVTRAeT4vGBx4_RQZSWpeqZwMr_SwpX3LSqKdt16_8TMsQwfKRGnA3mhuUTaa3Mjs7-chCMtxHI0CPac4I0MAoxgYe1a9DzaI0HWBkEudYpnWLd43k83ig6OVtdOg887LSF5zWUrzm7dTpXKfHo_rQoZAoK9yKSp9JGbCTdpNAiBj9LpSwHA-FlvfgBLMHmUtIk6pNymkf7m3qwObHoPMvn2vpGX0ZgHsWKLEbobZW1nbTxeAKtH2T5ssW0yyOWx_yRBEjQ54mBmxAz9f6k3h_kJjk_dspL54H6St2dGLCg2kl0aEmxB0OeFaWmVyAfE8xaghyqZuOw.jpg"
+        "id": 200333,
+        "canal": "grupodepromocoes1",
+        "texto": "🎮\nControle sem fio PlayStation DualSense\n™\n– Branco\n💰\nR$ 295\n🤑\nUse o cupom\nGAMEAWARDS20\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🎮\nCompre aqui:\nhttps://cacadordelinks.com.br/p/xrj9yxko\n⏰\nPreço visto às 22:20 na nossa conta. Na sua, pode mudar conforme região ou cupom\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/UBjo5PDhcEqot-Ih7VK_JmJMh-Fet3BAp-2n8tp36UzlE4Z7otxXAJCvgQuVTnvmDAk7fsIgtoQWo_6_62H08uWC56SwRgfGIXIjE4IYVWFRbzzZTgTe1hS-72m2ZBbQ993v5v0YbVUnhpLajdngfATGUc3hOs6AXtfMayDqMoHg61O2n8ekMoP0Hhy1CUAubW-XO7_Gkk4YDAaaP01HRRf_V7TiVwvt2jZCK2VOOegREZpgp4md8UhRMMy5wf_xPXRa2Q1SynDMUTRQK0xrztJYBuaDNAYQoX4mSSK9-lhmDG3U9RR0CwjYpS8r9eyGO5CkRrS-u3r7v0CS4R_O0Q.jpg"
       },
-      "quando": "2026-12-11T01:15:20.368201+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 10 Potes Herméticos Empilháveis Porta Mantimento Rebirth",
-        "preco_de": 199.0,
-        "preco_por": 76.0,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB67631120",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-10-pote-hermeticos-empilhaveis-porta-mantimento-rebirth",
-        "MLB67631120"
-      ],
-      "msg": {
-        "id": 113896,
-        "canal": "tudonapromo",
-        "texto": "7 REAIS CADA POTE\nKit 10 Potes Herméticos Empilháveis Porta Mantimento Rebirth\n💵\nDe R$199 por R$76\n🛒\nhttps://meli.la/2pJXh4r",
-        "foto": "https://cdn1.telesco.pe/file/CjlS-EFdLPw3xcc6IwIoZm8mC0oUuhtVs2p2hnhvWSQGyI-iG18UG-PJzJmBUEF0w0RteuK_Ta5l2JjcGSEvW22xJaLsZh0itiIjN8EtClXRRCseM27USQmN6qMVuvExoF2_2EPwIiG0qJL-rIhrRGC4or7L2yTpQlky_8J5B7t6Zm6a5MKZ8Pqv7tCHnsQhBzYh0fDEN8IZs_sfS2t_zluZJZ9Bbaijf_ChnxI-AXme77yaQz4Rofs48d3gKoqBhkOUcv3wO8GQ5Abqk7inPRdOAq9kJgq4AhsBUDwsgP03EKFg9uEiSaYrkFyLGCrb6qV1PF_jV0K3_rRl4vfbLA.jpg"
-      },
-      "quando": "2026-12-11T01:15:20.368201+00:00"
+      "quando": "2026-12-11T01:30:25.105391+00:00"
     },
     {
       "dados": {
@@ -1772,6 +1837,29 @@
     },
     {
       "dados": {
+        "nome": "Meleira com Pegador Wolff Sun Garden Vidro Borossilicato",
+        "preco_de": 128.16,
+        "preco_por": 62.8,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:55405502195",
+      "loja": "shopee",
+      "dado": [
+        "869809385",
+        "55405502195"
+      ],
+      "msg": {
+        "id": 499591,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMeleira com Pegador Wolff Sun Garden Vidro Borossilicato\n❌\nDe: R$128,16\n✅\nPor: R$62,80\n🔻\n51% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/4Vf2GA0kmA?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/PTCNYURhNW_sbg_3sNRbJZCE653Nc6kE111hMY3sOu8kG0hS3_iBOoJ0pTbjxmdo-C5k5QYv0rOvFvy2MNwJ6RS2a1Gkeg9IGDL_JIB82exJhY6tx6N8xK4kMf-tZbUEKnhYjWDJ1YVIXSa4yZlfMDOEqBjuTbCIZplIDtcdW3QTf46riEBJTdxRjnDPmFeZtUnAvQpUf6dSU5guEMo7np9s2cd_lPQ3SbI1bFWGuHXotNjSFjhhgtXCAFQPbzbgb_mtL5DbIwWqRgemNf3StD6Xm7rIpw_mUtliOL3RuFSR5zoWF8MX48hzLLPhZ0NgoUbcAiX26g84tx_Js5gzfA.jpg"
+      },
+      "quando": "2026-12-10T20:53:27.284008+00:00"
+    },
+    {
+      "dados": {
         "nome": "Chuveiro Eletrônico Fame Intense Black 7800W Preto/Cromado Parede",
         "preco_de": 454.0,
         "preco_por": 258.0,
@@ -1815,29 +1903,6 @@
         "foto": "https://cdn4.telesco.pe/file/CDjTQZ2YYDj5b8xopAYVbSZboAPR03-3LoCNO7h4QPzlpuIKP1itCXAfzi3yeq5aKaozKk6xDudr7EYCX2FmhA6_srpZ8yfTLfgzXGkn_BlFZmtqaadzR8k7Op2shf1OGoNNpvvP0V3Zam35lV7_34xRhPTssSuZ9eTeiipfjv5_2LfPTAM2Pv7KLIEIvsg8JEYFrVWoNngfAw-CPWsZWM3m8lwK5yKL3U-JCGuFOClzZuURmsH4RKGQEQ8j88pcH3hBmDQWpz8ndXsii_Ut1w6GOamqoG0v3GNTL7swdYmzg1HMnf3u_2pUJQZidkay6ApCpwvfoZ8Pc2O2zW_c9A.jpg"
       },
       "quando": "2026-12-10T20:15:19.463196+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Meleira com Pegador Wolff Sun Garden Vidro Borossilicato",
-        "preco_de": 128.16,
-        "preco_por": 62.8,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:55405502195",
-      "loja": "shopee",
-      "dado": [
-        "869809385",
-        "55405502195"
-      ],
-      "msg": {
-        "id": 499591,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMeleira com Pegador Wolff Sun Garden Vidro Borossilicato\n❌\nDe: R$128,16\n✅\nPor: R$62,80\n🔻\n51% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/4Vf2GA0kmA?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/PTCNYURhNW_sbg_3sNRbJZCE653Nc6kE111hMY3sOu8kG0hS3_iBOoJ0pTbjxmdo-C5k5QYv0rOvFvy2MNwJ6RS2a1Gkeg9IGDL_JIB82exJhY6tx6N8xK4kMf-tZbUEKnhYjWDJ1YVIXSa4yZlfMDOEqBjuTbCIZplIDtcdW3QTf46riEBJTdxRjnDPmFeZtUnAvQpUf6dSU5guEMo7np9s2cd_lPQ3SbI1bFWGuHXotNjSFjhhgtXCAFQPbzbgb_mtL5DbIwWqRgemNf3StD6Xm7rIpw_mUtliOL3RuFSR5zoWF8MX48hzLLPhZ0NgoUbcAiX26g84tx_Js5gzfA.jpg"
-      },
-      "quando": "2026-12-10T20:53:27.284008+00:00"
     },
     {
       "dados": {
@@ -2157,6 +2222,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Cuecas Calvin Klein Masculino U2664",
+        "preco_de": 269.0,
+        "preco_por": 170.0,
+        "desconto": 37,
+        "cupom": "FASHIONDEZ",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4896138410",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-cuecas-calvin-klein-masculino-u2664",
+        "MLBU4896138410"
+      ],
+      "msg": {
+        "id": 223733,
+        "canal": "lobaopromo",
+        "texto": "CUECA CALVIN KLEIN É ELITE\n🩲\nKit 3 Cuecas Calvin Klein Masculino U2664\n💵\nDe R$ 269 por R$ 170 (-37%)\n🎟️\nCupom:\nFASHIONDEZ\nresgate 10% off\n👉\nhttps://meli.la/1VbakDL",
+        "foto": "https://cdn1.telesco.pe/file/e0DjEfnZlkq14kVur_-dT1kzmkD5iU37XTgbcIw77Egq2TMjb8r36lTjnrYRuw5hBkI7aTqqasT4NQEoE50Ky45VAp89g4pAU_EKxh8ViT8NLfuh8RgdSeYS6lwHtL_2yL7p1kZweP7DKt87kYSPcWetea-PpL0ub0eXkQvx6bWUft-sKa6pe-YxIq15WEZbZelPyDlGpyXbMCb64BS3aNQ6yknacL_kKGrvHPDtisQR_5pom7mntoDxpm96nO7Z3iZl5ifdxAEbfAHMrEhEa6oYkoxrf9vvcpq_e7eNoY_uwLK3OTvCQHQYvmSlceScJ1VOUHDgk8yXph5fGWnWSA.jpg"
+      },
+      "quando": "2026-12-11T01:30:25.105391+00:00"
+    },
+    {
+      "dados": {
         "nome": "Polo Masculina Reserva Regular New Basic",
         "preco_de": 199.0,
         "preco_por": 120.0,
@@ -2226,118 +2314,26 @@
     },
     {
       "dados": {
-        "nome": "Porta Temperos Com 9 Potes de Vidro",
-        "preco_de": 69.0,
-        "preco_por": 32.0,
-        "desconto": 54,
+        "nome": "Mesa de Cabeceira Moderna em Acrílico Cristal",
+        "preco_de": 443.0,
+        "preco_por": 250.0,
+        "desconto": 44,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-6047153978",
+      "chave": "ml:MLBU5456636433",
       "loja": "mercadolivre",
       "dado": [
-        "porta-temperos-giratorio-circular-preto-com-9-potes-de-vidro",
-        "MLB-6047153978"
+        "mesa-de-cabeceira-moderna-em-acrilico-cristal-compacta-retro",
+        "MLBU5456636433"
       ],
       "msg": {
-        "id": 499601,
+        "id": 499738,
         "canal": "ofertasdodia",
-        "texto": "💥\nPorta Temperos Com 9 Potes de Vidro\n❌\nDe: R$69,00\n✅\nPor: R$32,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1k17PgN\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dy0pFHMPxKBR0mUY7ZhItzST9ZlqbmTiZqHAcauNnFuyoenmx2krnFgYBBvpwQMyCZ-1gYUUbmaHydg4XUQxsy7rFOMmut-SHZBfrM7zf9VRg2kYBCoGPcjbxHHl42ylvOtfPOGtR2QaV9_-f6FBFuzSkgsYE5nozObXqV_gt7xKvIssTX66ytWcNzkgXq5TuC7nympfG9mU9W7h4rPizlpCFjgvODc5VY8WhhuY5galoz1xs6VTspS2gMXEuAliDlDnxD_ufqMknsJUlJW5FPUpKh3wKVmyMBetVOc2xEtHWvLi078hHuQdIRafRvtJ1W6L4_g25rW2ooh6b86HXQ.jpg"
+        "texto": "💥\nMesa de Cabeceira Moderna em Acrílico Cristal\n❗\n❌\nDe: R$443,00\n✅\nPor: R$250,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1qSchqL\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/fH8EPjJV7XfC4z5APiUmRDBTx2A4IybrVZ94k_QMpF4b-cHEW0EgvJjJi8gDTN9m-93mQdUc1XYVWEqCPQl0Ggq69HtBQqs4CWhS7ciktx1WFnHMCiHtQfGreDn4FPTQZiy9AFJxuIiGIZ_EazkjuVs-zNuSecsfGya501lEJr-i2-OquqVfaKqPMm4GEkaWaUPpxQH_rrfkMxXZ5EP6yENhVydDydAwtV-OZrJMxadKHUj7LQsK7NrqRJPWytfwf_vPaCOFhINvuvGFf1234A0JNHd6PyOA-mflHRSJ_xh2hcspPdcFg6-tyQC40KJ6jwWXhFbedgpda9evGUu63g.jpg"
       },
-      "quando": "2026-12-10T21:15:20.716851+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Regata De Linho Feminina Decote V Hering",
-        "preco_de": 159.99,
-        "preco_por": 79.9,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2801100614",
-      "loja": "mercadolivre",
-      "dado": [
-        "regata-de-linho-feminina-decote-v-hering",
-        "MLB-2801100614"
-      ],
-      "msg": {
-        "id": 200289,
-        "canal": "grupodepromocoes1",
-        "texto": "Regata De Linho Feminina Decote V Hering\n❌\nDe R$ 159,99\n🔥\nPor R$ 79,90\nDisponível no ML:\nhttps://meli.la/266EttT\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/S9po-N796dF0f0x3-kxHWuag6hkapTqhesKZaPkpW4rEDuObEy200pjjgPJOZjXB9BLr-nih2ATMZg9V5oq_CtTy0VDsOQSaqOs_l4DrwupVfpV6OXm8mLereLhdHMYsVv5q50cT3UOAt2iSfiYp7srIP4jNbVReyDKcGWlD-OSSn8hNNOIrXnQKkJwJfpv1b9p2bprUPVztyd1uiVNKVNdx58qQQ03oLFHXFtIekRrJP7DdggNXDucJwcHea9dfRdQrzPahezA6zKGRGOmBlME3QoNAQDxt6wyUd_ZgELKaozyS-0fALbZd6DLHaV0At0ZNwCGwEliuODJp4sVkJw.jpg"
-      },
-      "quando": "2026-12-10T22:45:26.413375+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Gamer Acer Nitro V15, I5 13420H, Rtx 4050 6Gb (75W), Tela 15\", Ips 165Hz, 8Gb Ddr5, 512Gb Ssd, Linux",
-        "preco_de": null,
-        "preco_por": 4875.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58263538220",
-      "loja": "shopee",
-      "dado": [
-        "1702485473",
-        "58263538220"
-      ],
-      "msg": {
-        "id": 159270,
-        "canal": "nerdofertas",
-        "texto": "➡️\nNotebook Gamer Acer Nitro V15, I5 13420H, Rtx 4050 6Gb (75W), Tela 15\", Ips 165Hz, 8Gb Ddr5, 512Gb Ssd, Linux\n✅\nR$ 4.875\n😱\n😱\n🏷\nDesconto na finalização\n🛒\nhttps://s.shopee.com.br/9zzz71kqoU\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/WD0Qbslra1aAqyGraRb_ZgOMQswcxfcv7z2NSnlZ-0Vfkv0kWtXVtjP-jK1bp1zmJnlaUuB-P1Asm8vbgzWDTH1VJ8cznNT14lScv-MJ6e1x4KwBLgpVO6QmcCHLdvqSIAdu4Bya3lWlb2DZfldfHt91f7Z9jKkJrb6vGAyDA3vja724P7A3cYWwYbL9VxxS-oKUG8jZNxu2zr1MADSEH2sNbVtmqYi0OMH_rmjlpRsXbPDIdGdBmYuY8Wcfsf7dURMCgWhP2Vh0kY0iX7IKdzRIJN19ulodqhotkY86LE1y2ghXj8TfIfwrqh_Gndl_Rz4gII3GZs8j3kr664vIYw.jpg"
-      },
-      "quando": "2026-12-11T01:15:20.368201+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Óleo Nutritivo 3 Em 1 Ox Nutre 120ml",
-        "preco_de": 42.01,
-        "preco_por": 27.99,
-        "desconto": 33,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:19499664683",
-      "loja": "shopee",
-      "dado": [
-        "290598330",
-        "19499664683"
-      ],
-      "msg": {
-        "id": 200328,
-        "canal": "grupodepromocoes1",
-        "texto": "Óleo Nutritivo 3 Em 1 Ox Nutre 120ml\n💰\nDe: R$ 42,01\n✅\nPor: R$ 27,99\n🔗\nhttps://s.shopee.com.br/50bJ98dfcp?lp=aff\n⚠️\nObs: As promoções estão sujeitas a alterações!\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/iSdW5mmPaBio4SJU5Grt7aQigRSTnNI_Xq0Lbit3q9ARUz7nadTfAYFS3BgMpp_oi9zbZJFK7uJKG2jvxoulCARRmHKU7ybeD0rBQm_2yEg_IS6p9dNrzFmXB_3psyJY7_XO0W4Y-Z9GvNpeAfmNTsT5J2i4BUM_jEa71ZOOcIjZqBUEP8g8GgLTAMgWZJi_TO7DUjZqX8KJxo7FSC347H5dFmjM-H3PpkHMeH8L3crFnbCHvZzBn1uH_WxBMkz4ykC2ZwTqdirAgSlwTT5iTJ1ZRlM_sbrkMTWYEzjB1amT8GTeDDMJacoXvTp-zZupijkCUGutacNv6f5BBYNadg.jpg"
-      },
-      "quando": "2026-12-11T01:15:20.368201+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Gamer Acer Nitro V16, Core 5 210H, Painel Ips, Rtx 5060 8Gb (75W), 16Gb Ram , 512Gb Ssd, W11",
-        "preco_de": null,
-        "preco_por": 6531.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58220258643",
-      "loja": "shopee",
-      "dado": [
-        "1702485473",
-        "58220258643"
-      ],
-      "msg": {
-        "id": 159267,
-        "canal": "nerdofertas",
-        "texto": "➡️\nNotebook Gamer Acer Nitro V16, Core 5 210H, Painel Ips, Rtx 5060 8Gb (75W), 16Gb Ram , 512Gb Ssd, W11\n✅\nR$ 6.531\n😱\n😱\n🏷\nDesconto na finalização\n🛒\nhttps://s.shopee.com.br/7AfFgpy9uy\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/RXYwQaECNDBRfPYUwgDHfT479fwcwL9QM2impFCEXlh89opPa09fqveb_L3lvIDaseUwZzeerlNvLt1SGv0ZgRwogUGHnRW8c6nvF0CCWzsu_dzjxz8_6VYsGmNoOXw2lNHwZybuE28kN5Pr6Jm7nST94pJnUb8cy_co67oe6ZSBK9ToAUc6I8A7Lw29Rvo5cJgmOat8jARa9sxmsSNXqUM1kWixpgwHpsV6UcCl_K-9Eg-SaEe1wz84qmoQsy8Tw7rjNHOLmEv-TRmIYD5sF6oGFLgfRyTyOJ6GDfGsQdrfvOMWJCyKlRt76RyjTql-6i7cStQY-fac5Dgf-5LNOA.jpg"
-      },
-      "quando": "2026-12-11T01:00:27.771097+00:00"
+      "quando": "2026-12-11T01:30:25.105391+00:00"
     }
   ],
   "fila_postados": [
@@ -2351,7 +2347,8 @@
     "ml:MLB73225147": "2026-12-10T21:45:18.524039+00:00",
     "ml:MLBU4164993544": "2026-12-10T22:50:03.120119+00:00",
     "amazon:B0FNXB6DWY": "2026-12-10T23:45:18.953625+00:00",
-    "ml:MLB80706033": "2026-12-11T00:45:16.972420+00:00"
+    "ml:MLB80706033": "2026-12-11T00:45:16.972420+00:00",
+    "ml:MLBU4084422918": "2026-12-11T01:30:25.105391+00:00"
   },
   "threads_postadas": [
     "t01"
