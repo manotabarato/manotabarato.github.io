@@ -75,9 +75,10 @@ filtro:
 publicacao:
   modo: automatico      # rascunho (você aprova no Buffer) ou automatico (posta direto)
   posts_por_rodada: 1
-  # o cron-job.org chama o bot a cada 15 min; o bot garimpa em toda rodada,
-  # mas só posta quando passou o intervalo abaixo (45 min = uns 27 posts por dia)
-  intervalo_minutos: 45
+  # o relógio (workflow Relogio) chama o bot a cada 10 min; o bot garimpa em toda rodada,
+  # mas só posta quando passou o intervalo abaixo (com 3 min de folga). 20 = ~60 posts/dia.
+  # Subindo aos poucos (11/12): 20 min -> 15 min -> 10 min.
+  intervalo_minutos: 20
   reserva_horas: 6      # oferta aprovada e não postada fica guardada esse tempo
   reserva_maxima: 80
   hora_inicio: 6        # horário de Brasília
