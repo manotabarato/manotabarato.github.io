@@ -773,9 +773,9 @@ def montar_post(dados, link, texto_original="", loja="amazon"):
         linhas += ["", linha_preco, ""] + fim
         return "\n".join(linhas)
 
-    # o X conta qualquer link como 23 caracteres
+    # como o X conta: link = 23, emoji = 2
     def tamanho(texto):
-        return len(texto) - len(link) + 23
+        return tamanho_x(texto)
 
     nome = dados["nome"]
     # nome muito comprido (título de anúncio) fica cansativo: corta em ~80 caracteres
@@ -1229,8 +1229,17 @@ def textos_da_thread(item, escolhidos):
 
 
 def tamanho_x(texto):
-    """O X conta todo link como 23 caracteres."""
-    return len(re.sub(r"https?://\S+", "x" * 23, texto))
+    """Tamanho como o X conta: link = 23; emoji e letras fora do latim = 2."""
+    texto = re.sub(r"https?://\S+", "x" * 23, texto)
+    total = 0
+    for ch in texto:
+        c = ord(ch)
+        if c in (0xFE0F, 0x200D) or 0x1F3FB <= c <= 0x1F3FF:
+            continue  # parte de um emoji já contado
+        leve = (c <= 0x10FF or 0x2000 <= c <= 0x200C or 0x2010 <= c <= 0x201F
+                or 0x2032 <= c <= 0x2037)
+        total += 1 if leve else 2
+    return total
 
 
 def montar_thread(item, candidatas, agora):
