@@ -821,9 +821,28 @@ def montar_post_telegram(dados, link, loja):
     if dados["cupom"]:
         linhas.append(f"🎟 Cupom: <code>{e(dados['cupom'])}</code>")
     linhas += ["", f"🛍 {NOME_LOJA.get(loja, loja)} · preço visto agora, pode mudar a qualquer momento"]
+    cs = cfg_chamada()
+    if cs:
+        linhas.append(e(random.choice(cs["frases_telegram"])))
     linhas.append("#publi")
     botao = {"inline_keyboard": [[{"text": f"🛒 Comprar {COMPRAR_NA.get(loja, loja)}", "url": link}]]}
+    if cs:
+        botao["inline_keyboard"].append([{"text": cs["botao_telegram"], "url": cs["url"]}])
     return "\n".join(linhas), botao
+
+
+def cfg_chamada():
+    """Bloco chamada_site do config, ou None se desligado."""
+    c = CONFIG.get("chamada_site") or {}
+    return c if c.get("ligado") else None
+
+
+def chamada_x():
+    """Resposta que vai logo abaixo da oferta no X, chamando pro site."""
+    cs = cfg_chamada()
+    if not cs:
+        return None
+    return f"{random.choice(cs['frases_x'])}\n👉 {cs['url']}"
 
 
 def telegram(metodo, dados):
@@ -895,6 +914,20 @@ def achar_canal_x(historico):
                 historico["buffer_canal_x"] = c["id"]
                 return c["id"]
     raise RuntimeError("Nenhum perfil do X conectado no Buffer.")
+
+
+def enviar_oferta_x(canal_id, texto, foto, chamada):
+    """Oferta no X; com chamada, vai como thread de 2 (a chamada responde a oferta)."""
+    if not chamada:
+        return enviar_buffer(canal_id, texto, foto)
+    if not CONFIG["post"].get("usar_foto", True):
+        foto = None
+    rascunho = CONFIG["publicacao"]["modo"] != "automatico"
+    try:
+        return enviar_thread(canal_id, [(texto, foto), (chamada, None)], rascunho=rascunho)
+    except Exception as e:  # a chamada nunca pode impedir a oferta de sair
+        log(f"  Thread com a chamada falhou ({e}); enviando só a oferta")
+        return enviar_buffer(canal_id, texto, foto)
 
 
 def enviar_buffer(canal_id, texto, foto):
@@ -1724,13 +1757,18 @@ def rodada(teste=False):
             continue
         texto = montar_post(dados, link, msg["texto"], loja)
         legenda_tg, botao_tg = montar_post_telegram(dados, link, loja)
+        chamada = chamada_x()
         if teste:
             print("-" * 40)
             print(texto)
             print(f"[foto: {msg['foto']}]")
+            if chamada:
+                print("--- resposta no X ---")
+                print(chamada)
             print("--- telegram ---")
             print(legenda_tg)
-            print(f"[botão: {botao_tg['inline_keyboard'][0][0]['text']} -> {link}]")
+            for linha_bt in botao_tg["inline_keyboard"]:
+                print(f"[botão: {linha_bt[0]['text']} -> {linha_bt[0]['url']}]")
             postadas.add(chave)
             enviadas += 1
             continue
@@ -1743,7 +1781,7 @@ def rodada(teste=False):
             except Exception as e:
                 log(f"  Falha ao enviar {chave} ao Telegram: {e}")
         try:
-            post_id = enviar_buffer(canal_x, texto, msg["foto"])
+            post_id = enviar_oferta_x(canal_x, texto, msg["foto"], chamada)
             historico["postados"][chave] = agora.isoformat()
             historico["ultimo_post"] = agora.isoformat()
             historico["recentes"] = (historico.get("recentes", []) + [

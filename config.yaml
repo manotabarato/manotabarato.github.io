@@ -122,6 +122,26 @@ telegram:
   ligado: true
   canal: "@manotabarato"
 
+# chamada pro site em toda oferta: no X vira resposta logo abaixo (thread de 2),
+# no Telegram uma linha antes do #publi + 2º botão. Frases revezam (nada de "100%").
+chamada_site:
+  ligado: true
+  url: "https://manotabarato.github.io/"
+  link_x: "manotabarato.github.io"
+  botao_telegram: "🔥 Ver mais ofertas no site"
+  frases_x:
+    - "Aqui no X sai só uma parte 👀\nNo site tem bem mais oferta, com preço conferido toda hora, e o cupom é só clicar pra copiar."
+    - "Perdeu alguma? 🔎\nNo site fica tudo junto, separado por categoria, e a página atualiza a cada 15 minutos."
+    - "Mano, o X não aguenta tanta oferta 😅\nO resto tá lá no site, atualizado direto."
+    - "Quer ver tudo que tá barato agora?\nNo site tem muito mais oferta que aqui, e o preço é conferido de novo várias vezes por dia."
+    - "Oferta boa some rápido ⏱\nNo site a gente confere o preço de novo e tira do ar o que acabou."
+    - "Antes de comprar, dá uma passada no site 🔥\nMais oferta, preço atualizado e cupom na mão."
+    - "Tem muito mais lá no site, mano: Amazon e Mercado Livre, separado por categoria e atualizado a cada 15 minutos."
+  frases_telegram:
+    - "🌐 No site tem muito mais oferta, com preço conferido toda hora"
+    - "🌐 Perdeu alguma? No site tá tudo junto e atualizado a cada 15 min"
+    - "🌐 Lá no site tem bem mais oferta que aqui, e o cupom é só copiar"
+
 # site vitrine (GitHub Pages): ofertas aprovadas nas últimas 24 h, conferidas sem parar
 site:
   ligado: true
