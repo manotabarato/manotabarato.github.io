@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 14873,
+    "achadosdotb": 14874,
     "canaltechofertas": 14559,
     "cuponomia": 13056,
     "promocoesamazon": 555,
@@ -11,11 +11,11 @@
     "ofertasrelampago": 61934,
     "ofertasdodia": 500955,
     "cupomorg": 612,
-    "tudonapromo": 114366,
-    "promodeal": 70719,
+    "tudonapromo": 114371,
+    "promodeal": 70726,
     "grupotempromo": 239402,
-    "grupodepromocoes1": 200952,
-    "lobaopromo": 225248
+    "grupodepromocoes1": 200957,
+    "lobaopromo": 225257
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -27,8 +27,6 @@
     "B0DJHH51X9": "2026-12-07T00:00:28.496083+00:00",
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
-    "B0F7T2Y46Y": "2026-12-05T17:20:21.267930+00:00",
-    "B0DVMQVVDY": "2026-12-05T17:20:21.267930+00:00",
     "B0C6NJWJ11": "2026-12-05T17:40:18.449109+00:00",
     "B0GKHPJGSB": "2026-12-05T17:40:18.449109+00:00",
     "B0GKJ9S2G1": "2026-12-05T18:00:27.654984+00:00",
@@ -419,7 +417,8 @@
     "ml:MLBU5201254860": "2026-12-12T16:00:20.749434+00:00",
     "ml:MLB-3919297417": "2026-12-12T16:20:19.613768+00:00",
     "amazon:B0BTYCRJSS": "2026-12-12T16:40:20.859970+00:00",
-    "ml:MLBU3427878714": "2026-12-12T17:00:14.467028+00:00"
+    "ml:MLBU3427878714": "2026-12-12T17:00:14.467028+00:00",
+    "ml:MLB-4842714153": "2026-12-12T17:20:16.530573+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -437,7 +436,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 456,
+      "lidas": 457,
       "aprovadas": 112,
       "postadas": 2
     },
@@ -473,14 +472,14 @@
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 579,
+      "lidas": 584,
       "aprovadas": 104,
       "postadas": 5
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 983,
-      "aprovadas": 516,
+      "lidas": 990,
+      "aprovadas": 518,
       "postadas": 3
     },
     "grupotempromo": {
@@ -491,23 +490,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 835,
-      "aprovadas": 348,
+      "lidas": 840,
+      "aprovadas": 351,
       "postadas": 12
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 1647,
-      "aprovadas": 799,
-      "postadas": 30
+      "lidas": 1656,
+      "aprovadas": 800,
+      "postadas": 31
     }
   },
-  "ultimo_post": "2026-12-12T17:00:14.467028+00:00",
+  "ultimo_post": "2026-12-12T17:20:16.530573+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "amazon",
       "categoria": "eletronicos"
@@ -515,55 +510,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Mouse Vertical Ergonomico Sem Fio 2400dpi Recarregavel",
-        "preco_de": 70.0,
-        "preco_por": 31.0,
-        "desconto": 56,
-        "cupom": "GANHEDESCONTO",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3152806871",
-      "loja": "mercadolivre",
-      "dado": [
-        "mouse-vertical-ergonomico-sem-fio-2400dpi-recarregavel",
-        "MLBU3152806871"
-      ],
-      "msg": {
-        "id": 225241,
-        "canal": "lobaopromo",
-        "texto": "ERGONOMIA UM MILHAO\n🖱️\nMouse Vertical Ergonomico Sem Fio 2400dpi Recarregavel\n💵\nDe R$ 70 por R$ 31 (-56%)\n🎟️\nCupom GANHEDESCONTO\n👉\nhttps://meli.la/2DRBgt6",
-        "foto": "https://cdn1.telesco.pe/file/ivHy9wpaiUT0gd8JuJXatiaTYh8Ehqonqeqshu1NjEvTxmpUnaf4SwgT3yUeHmrKAYZF4ZN2sUQUBdmvW3oj1gVRzeiWRWFbjuilUu-llMTak0p-ub7q5a2cbRET6wLjWXOU6pXQRPuqoBz0WGU7799c_iTZhXqSSca_T8WOZdM4Mjmh94QZvdTnWPKJrT32Ji8hAxty4ma1nwFdkj2hbHEoHFokD7VjuBxbeHSsE_x1gQ5FtD9KwOMoBvv_LeTmHjlCwnccFl5WTLXbduitKkJBonYjLfPDwKLKxB-QcO_1XR_XX-r6Zac5iz63waMroAudpmfC_6PRVGgjx-M09w.jpg"
-      },
-      "quando": "2026-12-12T17:10:19.598036+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila Viagem Executiva Grande para Notebook",
-        "preco_de": 159.0,
-        "preco_por": 67.0,
-        "desconto": 58,
-        "cupom": "MODA1212",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4842714153",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-viagem-executiva-grande-notebook-feminina-masculina",
-        "MLB-4842714153"
-      ],
-      "msg": {
-        "id": 225136,
-        "canal": "lobaopromo",
-        "texto": "O NOTE NÃO MERECE ANDAR DE SACOLINHA\n🎒\nMochila Viagem Executiva Grande para Notebook\n💵\nDe R$ 159 por R$ 67 (-58%)\n🎟️\nCUPOM MODA1212\n👉\nhttps://meli.la/1aDaJKs",
-        "foto": "https://cdn1.telesco.pe/file/ffCuKjAWPhwoETki7tg_DeIjsepZUU4o7cD4RKSLNAlUO-3uqyU7F8teHViHCctWsb5ENML5z-uru98sdyU_8oGLbqzUOdSzb3y6zEWPcee-a4fuiOldtffqqspkfdtSmqwKwGJLrIj-Kp2lilCOC3lNyqJpp0R7-ej7eM6Zgqdvxtqm3UVqVjRnu_XrEN5E35NF_pfT5xKFlnf_8r2Zo7ahNqbAfmW-OxDiNWZIMo7z_lX1a5P78MKrXY_kZeqDfX8DmmG5QS8QBt8LYGdKyoyLdMHaZmIMzfWSNwf70s1UhGkeVKSXV4uaPzycL4mrZntMNcRUR_sSEGequJSh2w.jpg"
-      },
-      "quando": "2026-12-12T15:50:16.682792+00:00"
-    },
     {
       "dados": {
         "nome": "Aparador de Pelos Philips Multigroom 8 Em 1",
@@ -1419,6 +1372,29 @@
     },
     {
       "dados": {
+        "nome": "tem câmera de ré",
+        "preco_de": 397.0,
+        "preco_por": 169.0,
+        "desconto": 57,
+        "cupom": "GAMESELLER11",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3835494832",
+      "loja": "mercadolivre",
+      "dado": [
+        "central-multimidia-mp5-universal-tela-7-p-touch-camera-re-kit-multimidia-1-din",
+        "MLBU3835494832"
+      ],
+      "msg": {
+        "id": 200957,
+        "canal": "grupodepromocoes1",
+        "texto": "MULTIMÍDIA PRO SEU CARANGO\ntem câmera de ré\nCentral Multimídia Universal Mp5 1 Din 7 Espelha Dvd+ Cam\nDe: R$ 397 Por: R$ 169 no pix\n💥\nUse o cupom:\nGAMESELLER11\n⚠️\nLoja oficial no ML:\nhttps://meli.la/2JUSKF7\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/O5abNg_1UlxqSwjlUJzrXQQ6DLLNoYZWHY3wMChpwxPMdjSVcvUgi4094xwK6ILvIfZQTSrXKvO_Ps5LYrWVO7nhRc8VCeCYNDq1WGGBhzkWiW-TIAHs2_9WUr7cbIEJrqra891zo4LB4vs6VwBRVSJ1KRfiPcw6GX7ff_2wlmLXi7gKLCo4Ldo2hzH5bRiM2qHk9znd61FETDyey9puvU-4Hwi9zsHV5KH30cQ4OaOrwkAuEmiwaVAj8HHjVMYnzK3UQdnv-zRx4NnWa6E4umsBoq_v6RG1DRXai1nHca02fMxWUs9PSlTYeahf1uLE_9OxhefyLqTwFPJNlIbHlA.jpg"
+      },
+      "quando": "2026-12-12T17:20:16.530573+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
         "preco_de": null,
         "preco_por": 486.0,
@@ -1485,26 +1461,6 @@
         "foto": "https://cdn1.telesco.pe/file/g5Rb5E38Wo-HvT_8tg8meVlbQKm8KxDp8dOJFygTodEJimr1zDrH1hiXZnCbEnSwFru0HHstbUEShsjdeLGD_pxJhfOU88vAyVSA9u-rk-fASUuS9K2MWcBLDfuhP58uCx-RQvHZ6EKgeBOBan19eIUcCA0dX0k_M7XB3EAVDI-mGIzmkRDpD_SOir4xwFf2sCmCYKvvhspJRQJ09AR7goopyYWeh2n56KfM7BkjkLjNWwqJ-kARZdiPARIjSGL5ijLe62TfwLeGYFVFDQLzcfjWV2cUPmS_tjrIshk-KYteeHji3cQKIW7SwCrGDmlELpuluoBiBNG8IW1YTvBYQw.jpg"
       },
       "quando": "2026-12-12T15:20:19.925270+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone de Ouvido Sem Fio TWS Philips",
-        "preco_de": null,
-        "preco_por": 96.81,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DVMZVMYQ",
-      "loja": "amazon",
-      "dado": "B0DVMZVMYQ",
-      "msg": {
-        "id": 70713,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone de Ouvido Sem Fio TWS Philips\nR$ 96,81\nhttps://www.amazon.com.br/dp/B0DVMZVMYQ?tag=bsc034-20\nSEU TREINO, SUA TRILHA SONORA\nAchadinhos 12.12, desconto e cupom esperando por você na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/OVB59iezDp7U2IhZ2dByIPWdBC3bGOux9PaWdMdOvSVfgzZKOlCv9UfAh7883NybBO_miLDZZm15GEK3OKnYUvIgNmKDEQllmgHZXf13GdihHVipN7QHvzOraQPF3BLLWzEfQBQkUSCq0lOZXG0-IUR5i_fwewwERez01dIs5Ev0B-O8rf76Eb_oH16hljjvvaLr03zsH_LTaPe0-brPl0CHUiGLEc7kc_YD2mvN2TxKDu1pQBArJ0eN2UJ6r0Zh3lD7WSihRy99WUVdIlWYcJ18sTDtlN9VQCHYNSDg6S70RgKTdPNZaMa69XD1K2_8tktyEBjrLwXlEGr2e3GKHQ.jpg"
-      },
-      "quando": "2026-12-12T17:10:19.598036+00:00"
     },
     {
       "dados": {
@@ -1692,6 +1648,29 @@
     },
     {
       "dados": {
+        "nome": "Lavadora de Alta Pressão WAP WL 1800 1400W",
+        "preco_de": null,
+        "preco_por": 215.0,
+        "desconto": null,
+        "cupom": "FERRAMENTAS",
+        "descricao": null
+      },
+      "chave": "ml:MLB53860589",
+      "loja": "mercadolivre",
+      "dado": [
+        "lavadora-de-alta-pressao-compacta-wap-wl-1800-1400w-1500psi-360lh-220v",
+        "MLB53860589"
+      ],
+      "msg": {
+        "id": 70724,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nLavadora de Alta Pressão WAP WL 1800 1400W\nR$ 215,00\nhttps://meli.la/22kmRqf\nUse o código: FERRAMENTAS\nLAVE O CARRO SEM SUAR A CAMISA\nAchadinhos 12.12, desconto e cupom esperando por você na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ONtulIoZ0RzjxO1em0LkRJQLfrt16ZpqxnVBesCU8856TbY9MmLUdK4arkq1EO3CnIyfsAXDRsznvnaPPzd16jStGEd6-cVSXG0LmpT6Tacoov4bUWTq97TjCCbQzMQyZQvv4y-W87zvQ1WGU3RuUM2FwXIWj9uAZLd1D6jK6uc5FDwaDq0iBTqXlB2ceO-GDiT4YKKxzYXiZaPg-M_hPCUzXC4sLcwNtcTsqHvzA0KacoSq-GBiEhy0LOS7eINgcqT2bKs63kWuqUBc9nWwMBXv_-Dni99xwirvD1lrMGR156Lni19M8GVfjVKJ-hG8AbvS5EKDnF2FNdP9Z-6noQ.jpg"
+      },
+      "quando": "2026-12-12T17:20:16.530573+00:00"
+    },
+    {
+      "dados": {
         "nome": "Convide os amigos pro grupo",
         "preco_de": 163.81,
         "preco_por": 69.96,
@@ -1715,6 +1694,26 @@
     },
     {
       "dados": {
+        "nome": "Gin Seco BEG Gold Edition, Copa do Mundo, 750ml",
+        "preco_de": 119.9,
+        "preco_por": 53.0,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H2JVZFX7",
+      "loja": "amazon",
+      "dado": "B0H2JVZFX7",
+      "msg": {
+        "id": 159857,
+        "canal": "nerdofertas",
+        "texto": "➡️\nGin Seco BEG Gold Edition, Copa do Mundo, 750ml\n✅\nDe\nDe R$ 119,90\npor\nR$ 53\n😱\n😱\n6x sem juros\n🏷\nCupom: Cupom do anuncio ( CURTENATAL + BEBIDAS15OFF )\n🛒\nhttps://amzn.to/4laHJQP\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/oE0oCzvQNGDP9MwYpaCsFcqGuw4LOzxdZF36W_vtqle-R_VnkLSfjOf4PDv-jKTJ4S0fd-fqbaM_Q0DmW_mFRbLI6zSZIKXPjjrFLuYjAb1bN74W1eY-oKHG-5of2eNAsa63a93a7sVfibdj5d_VUsMMyzZxqXoc-n7I4VZ54xSipIQVAztQ80EWvEOjqCcCsW4-CNvo_trEsHopMDsFvLBAb24cBGif_Djecjw2VIW-4GbepsuVVSW-KRA7K6tK-PYvpglRLTwbSLlaVo5rga01BOuKHXjtO2jGZC5S8gnm-DRzWEdNZNXrYm_tHMbm-9cSeGpE8lrZfoNTICTu9w.jpg"
+      },
+      "quando": "2026-12-12T15:40:20.607348+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo de Jantar 20 Peças Chá Pomerode Porcelana Schmidt",
         "preco_de": 596.18,
         "preco_por": 283.01,
@@ -1735,26 +1734,6 @@
         "foto": null
       },
       "quando": "2026-12-12T16:50:18.965984+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gin Seco BEG Gold Edition, Copa do Mundo, 750ml",
-        "preco_de": 119.9,
-        "preco_por": 53.0,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H2JVZFX7",
-      "loja": "amazon",
-      "dado": "B0H2JVZFX7",
-      "msg": {
-        "id": 159857,
-        "canal": "nerdofertas",
-        "texto": "➡️\nGin Seco BEG Gold Edition, Copa do Mundo, 750ml\n✅\nDe\nDe R$ 119,90\npor\nR$ 53\n😱\n😱\n6x sem juros\n🏷\nCupom: Cupom do anuncio ( CURTENATAL + BEBIDAS15OFF )\n🛒\nhttps://amzn.to/4laHJQP\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/oE0oCzvQNGDP9MwYpaCsFcqGuw4LOzxdZF36W_vtqle-R_VnkLSfjOf4PDv-jKTJ4S0fd-fqbaM_Q0DmW_mFRbLI6zSZIKXPjjrFLuYjAb1bN74W1eY-oKHG-5of2eNAsa63a93a7sVfibdj5d_VUsMMyzZxqXoc-n7I4VZ54xSipIQVAztQ80EWvEOjqCcCsW4-CNvo_trEsHopMDsFvLBAb24cBGif_Djecjw2VIW-4GbepsuVVSW-KRA7K6tK-PYvpglRLTwbSLlaVo5rga01BOuKHXjtO2jGZC5S8gnm-DRzWEdNZNXrYm_tHMbm-9cSeGpE8lrZfoNTICTu9w.jpg"
-      },
-      "quando": "2026-12-12T15:40:20.607348+00:00"
     },
     {
       "dados": {
@@ -2218,9 +2197,9 @@
     },
     {
       "dados": {
-        "nome": "Monitor LG 24” Full HD Gamer & Office",
+        "nome": "Monitor Lg Fhd Gamer & Office com telaIPS 24”, 1ms (Mbr), 144Hz nativo",
         "preco_de": null,
-        "preco_por": 402.0,
+        "preco_por": 419.0,
         "desconto": null,
         "cupom": "XQMELIMAIS",
         "descricao": null
@@ -2232,12 +2211,12 @@
         "MLB84721396"
       ],
       "msg": {
-        "id": 70717,
-        "canal": "promodeal",
-        "texto": "🔥\nMonitor LG 24” Full HD Gamer & Office\n🔥\nTela IPS de 24”, 144Hz nativo, tempo de resposta de 1ms (MBR), FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, Black Stabilizer e Dynamic Action Sync. Conexão HDMI. Modelo 24U411B, na cor preta.\n✅\nPOR R$ 402\n(exclusivo para assinantes MELI+, com saldo Mercado Pago)\n🎟\nUse o cupom:\nXQMELIMAIS\n👉\nCompre aqui:\nhttps://meli.la/1bhom8H\nQuer benefícios extras? A Amazon Prime oferece 30 dias grátis para testar:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime\nAchadinhos 12.12, desconto e cupom esperando por você na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/XGaYb2GCyiZGeIeoAHYT626fr-fKwnbYBCffKGfdcwh2UsfjK4gjmLc0y1DgEAg1uK5uYXMKBsvyApu_Qoz6EN6_rgAZaevTM4a7xBISBuapsftstsTgftJQ3MiBVC5fEC74Ej0SsDO8AfzQxHeeW41rq1ZZ2zKVdGgnKEjH6cV1woRQcl-n5rWE-EMNgs0eWr9kVyt0cAjIlvJZwcWarJZBtBXUasvWVRogzrfH0rrNr-W5diDauQYPtATnmVcq6dhBFFIuOK4kBpYC6QctCWji-nfBjQcVasv0R4JSa5cLZ4zlaXcWJptuOXNT-iX53sWD37kV4fvNDzD6jOAk5Q.jpg"
+        "id": 200955,
+        "canal": "grupodepromocoes1",
+        "texto": "🖥️\nMonitor Lg Fhd Gamer & Office com telaIPS 24”, 1ms (Mbr), 144Hz nativo\n💰\nR$ 419\n🤑\nUse o cupom\nXQMELIMAIS\n🖥️\nCompre aqui:\nhttps://meli.la/1XbkPxy\n⏰\nVimos esse preço às 14:11. Pode variar na sua conta, região ou se o cupom acabar\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/bLgVoFWFdOMsu-XJLqz7FmTh4szQBncUf-hPqTRLrvMiwIoEK-z5LBy1zmsOyn2F8PNWvSSV2ufkQ0MtkDjy6oLcQb4fVnW8ZIhgYQ2ULx0cseQCilDyW-E4odSQQKuUDVq3McrSbIa8o_aMgKSmNXkHUT3u0Prj2We2QBiniB3x8bytgb0wBfFAL3GIrbB1MAn_eg8j0YP9sCc-CXJGRMULF3Faap2YvtaxCjvJNPl3kFPHOBTUFmQAEtuLaLo83Uz-E4szfD9hY6ouDVfWivKMS4CYYP6qDDUTz-fm2ClowHgA3uPBGmFbHK6qQhmUUDdntNAtKFO2V8QmluJBkg.jpg"
       },
-      "quando": "2026-12-12T17:10:19.598036+00:00"
+      "quando": "2026-12-12T17:20:16.530573+00:00"
     },
     {
       "dados": {
@@ -2330,6 +2309,26 @@
         "foto": "https://cdn1.telesco.pe/file/L2kZV5XQ92EtWKys2VRSoQt7x7jS-VrwDhfts8HQMfYMX0peXJu6jVzb--A4NMllq2uEOkO2LUxlbbXX3AnjNcjjsxt0mmU-APyfruI4scPGSkcElHwKNTskQ3kdMT1LyEJVQ8oAfP-cdUuMPr8faDGPgi_2yMHLNXMmfG3fMOnL3giamxWD2NX9aChT6oyo9m1kuSzd1czhmwg6NxO7tmXGs6NQKAxTDG6eusJMYNIBfI7Is3eVYod4kn2ujvJHb9kigdJIGSaCFrY1jc51uq9w6hWy5XY98mEDHbUxciBvWmHWsp3YKfVJ_3GgC_MHZNbUlxhEr3al8FCskBFYjg.jpg"
       },
       "quando": "2026-12-12T16:40:20.859970+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone de Ouvido Sem Fio TWS Philips",
+        "preco_de": null,
+        "preco_por": 96.81,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DVMZVMYQ",
+      "loja": "amazon",
+      "dado": "B0DVMZVMYQ",
+      "msg": {
+        "id": 70713,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Sem Fio TWS Philips\nR$ 96,81\nhttps://www.amazon.com.br/dp/B0DVMZVMYQ?tag=bsc034-20\nSEU TREINO, SUA TRILHA SONORA\nAchadinhos 12.12, desconto e cupom esperando por você na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/OVB59iezDp7U2IhZ2dByIPWdBC3bGOux9PaWdMdOvSVfgzZKOlCv9UfAh7883NybBO_miLDZZm15GEK3OKnYUvIgNmKDEQllmgHZXf13GdihHVipN7QHvzOraQPF3BLLWzEfQBQkUSCq0lOZXG0-IUR5i_fwewwERez01dIs5Ev0B-O8rf76Eb_oH16hljjvvaLr03zsH_LTaPe0-brPl0CHUiGLEc7kc_YD2mvN2TxKDu1pQBArJ0eN2UJ6r0Zh3lD7WSihRy99WUVdIlWYcJ18sTDtlN9VQCHYNSDg6S70RgKTdPNZaMa69XD1K2_8tktyEBjrLwXlEGr2e3GKHQ.jpg"
+      },
+      "quando": "2026-12-12T17:10:19.598036+00:00"
     }
   ],
   "fila_postados": [
@@ -2409,7 +2408,8 @@
     "ml:MLBU5201254860": "2026-12-12T16:00:20.749434+00:00",
     "ml:MLB-3919297417": "2026-12-12T16:20:19.613768+00:00",
     "amazon:B0BTYCRJSS": "2026-12-12T16:40:20.859970+00:00",
-    "ml:MLBU3427878714": "2026-12-12T17:00:14.467028+00:00"
+    "ml:MLBU3427878714": "2026-12-12T17:00:14.467028+00:00",
+    "ml:MLB-4842714153": "2026-12-12T17:20:16.530573+00:00"
   },
   "threads_postadas": [
     "t01",
