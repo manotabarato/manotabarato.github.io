@@ -12,7 +12,7 @@
     "ofertasdodia": 500638,
     "cupomorg": 612,
     "tudonapromo": 114176,
-    "promodeal": 70502,
+    "promodeal": 70503,
     "grupotempromo": 239225,
     "grupodepromocoes1": 200803,
     "lobaopromo": 224724
@@ -427,7 +427,8 @@
     "ml:MLB23249699": "2026-12-12T04:10:15.649108+00:00",
     "shopee:28989018404": "2026-12-12T04:30:16.525235+00:00",
     "ml:MLB-5408593708": "2026-12-12T04:50:16.257965+00:00",
-    "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00"
+    "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00",
+    "shopee:53163487684": "2026-12-12T09:40:16.463928+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -487,7 +488,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 766,
+      "lidas": 767,
       "aprovadas": 389,
       "postadas": 2
     },
@@ -507,15 +508,11 @@
       "desde": "2026-12-10",
       "lidas": 1163,
       "aprovadas": 549,
-      "postadas": 22
+      "postadas": 23
     }
   },
-  "ultimo_post": "2026-12-12T09:20:20.994783+00:00",
+  "ultimo_post": "2026-12-12T09:40:16.463928+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "churrasco"
@@ -523,32 +520,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Smart TV Philco 43\" Full HD Roku TV",
-        "preco_de": 2585.0,
-        "preco_por": 1116.85,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:53163487684",
-      "loja": "shopee",
-      "dado": [
-        "1009975506",
-        "53163487684"
-      ],
-      "msg": {
-        "id": 224707,
-        "canal": "lobaopromo",
-        "texto": "CAIU PRA MENOS DA METADE DO PREÇO\n🖥️\nSmart TV Philco 43\" Full HD Roku TV\n💵\nDe R$ 2.585 por R$ 1.116,85 (-57%) no Pix\n🎟️\nResgate o cupom de R$ 100 OFF no anúncio\nhttps://s.shopee.com.br/1qeJABOoWE\nCompre aqui\n👉\nhttps://s.shopee.com.br/1CeyoViyX",
-        "foto": "https://cdn1.telesco.pe/file/QxyBGu8qlcVvqkxEG7-jSeL1NxRKKXcqBa8e6tCjwKVAaWTzlQYNsQutztNytlacPnESNGb57wN9yfOLWgSM-MYtV1O8xkZ598_IJE1-nDhHgPkM0zl7idH1AjFsARLTrpI6FBLZ_RQp0-C_5aGpqKNiCFXcsnCJYjcDSG88c551zUcOvDlMFyWn_p1BN39T6oPz63Xe0NJn6_jP7wjx8e4NcSjNB2_PuOcwNSxjijQzG4BlwNBv10Was-FM8FRNavusVMPv-6TwAFTuNrb1ZTqOE0i_UmsGdp49OZk16OLCvrsxdt5mI_bH0wEnUk4piMVnFsqp_ekR_PLV_W93oA.jpg"
-      },
-      "quando": "2026-12-12T04:00:25.725677+00:00"
-    },
     {
       "dados": {
         "nome": "Suplemento em pó Darkness Pré Treino Évora sabor Laranja x 300g",
@@ -763,29 +741,6 @@
     },
     {
       "dados": {
-        "nome": "Tinta Acrílica Coralar Desempenho Cobertura Coral",
-        "preco_de": 479.0,
-        "preco_por": 164.0,
-        "desconto": 66,
-        "cupom": "OQMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5897347282",
-      "loja": "mercadolivre",
-      "dado": [
-        "tinta-acrilico-coralar-desempenho-cobertura-coral-cores",
-        "MLB-5897347282"
-      ],
-      "msg": {
-        "id": 114149,
-        "canal": "tudonapromo",
-        "texto": "PRA DAR UMA RENOVADA NA PAREDE\nTinta Acrílica Coralar Desempenho Cobertura Coral\n💵\nDe R$479 por R$164\n🛒\nhttps://meli.la/2uCCU3H\n🏷️\nUse o cupom\nOQMELI",
-        "foto": "https://cdn1.telesco.pe/file/Dxj6lbjCNEKPW8HZSPOHflmDLxBRID9y_RIZ_3VbhHgbnAgoyvhiGFYQcZYL8_84wIkT-3c-7TwuWIrxcXH89PvVeuXaKWmBwWhEM1k6J7k7tixNGk8Vqi2h93K-pPEMK2zQWAFNcf04QOLz4ZuKtsFEpxY_Anp3rblUoBKcy-WpUU6ncB_By7chRWzPvW1zoLW_n2biKKMvMFpzBB6zHZnDNZUWwdIXA27jDCl84zD060RXxUd7GwTQa37tVfX28VqSASa7Dgc-cCOfAE3HR5_V9nwuTWLXg1ZgAcby2OvcZRCgvKCCdQXQeN-FBMmWTWjZUtf6SZOsQOgr6Tv6Fw.jpg"
-      },
-      "quando": "2026-12-12T03:30:20.452785+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador",
         "preco_de": null,
         "preco_por": 73.0,
@@ -892,49 +847,6 @@
         "foto": "https://cdn1.telesco.pe/file/JF0YGVuQLIwGfrl-XSmeB7phpjFSd89I8a8jb1JKkHzJ8T_rdcTgrVBfn-5YCoM9F7gUOq7DmAIPeDLJcwOGQQv6o3FjjcFYpA-obkL84aIdl8pp1pvis-GT-G0GW1YcSVrb3UvgBG1kpMRSrdtCBgaj17MreWDUaOQ1vf4fuRTNLqIjF--bYH9fpXq_6vZrJ9FgyORdFjmGBPSq-ipPI5R5MepV3dzDpr8JdCWxRVJv1ZivUgI9y-8K3l0aGQ0QqGWU4NLiQmPGwAtsShmwk9UKCiawHjQYE6aozrOUfys94Gg-A62t0uY9S3pat9SMpETHqvEYoMMnV8gw7X6UKg.jpg"
       },
       "quando": "2026-12-12T09:00:20.281251+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Boss Kit Coffret Hugo Man Edt 75 Ml + Desodorante 150 Ml",
-        "preco_de": 468.0,
-        "preco_por": 200.0,
-        "desconto": 57,
-        "cupom": "OQMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB37943065",
-      "loja": "mercadolivre",
-      "dado": [
-        "boss-kit-coffret-hugo-man-edt-75-ml-desodorante-150-ml",
-        "MLB37943065"
-      ],
-      "msg": {
-        "id": 200780,
-        "canal": "grupodepromocoes1",
-        "texto": "CORRE\n🆘\nPREÇÃO NO KIT DE CHEFÃO\nBoss Kit Coffret Hugo Man Edt 75 Ml + Desodorante 150 Ml\nDe: R$ 468 Por: R$ 200 no pix\n💥\nUse o cupom:\nOQMELI\n⚠️\nLoja Oficial no ML:\nhttps://meli.la/1XfVkwU\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/hr-cYKFQoyMviiaM8PM9VOGeM-g347siDqsuxoZ72qX535z7M4aTQFFwQqdOABFmv8SM4ge7JS78sgcHdXsrNsXmovXptulf3vV9zwDCbeX2uOE_JdTr3JFNQNi634uf7zP1HZ3g2A47vh8NqCIYGoILBvZvLgr9QBUhpZxZUpELAaD2tw9UYcHHXW9wgFTue45mMvwQ-ynTAWssQEXYDkgVRTuUWADO3OoR-4Et2Kn2saFvOFfV4BKzaeAM2rG48Ejz-reTNZ60-7hwD2WqusHYn-9WLGCRhk4hoUCNgffYNGQDi3m_i_s3BxfhDmG7IeSGfEYxbm7vP3l4474kdQ.jpg"
-      },
-      "quando": "2026-12-12T03:30:20.452785+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV LG HD 32\" AI Search HD LB650",
-        "preco_de": 1279.0,
-        "preco_por": 987.0,
-        "desconto": 23,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H5F85BZC",
-      "loja": "amazon",
-      "dado": "B0H5F85BZC",
-      "msg": {
-        "id": 114146,
-        "canal": "tudonapromo",
-        "texto": "TVZINHA DA LG NA PROMO\nSmart TV LG HD 32\" AI Search HD LB650\n💵\nDe R$1.279 por R$987 pix\n🛒\nhttps://link.tudonapromo.com/6AUhh1Ap",
-        "foto": "https://cdn1.telesco.pe/file/DC88eBmjUa9H8E2JLpAk-5zGq69XmIfWrW2PuLlB5YK4He3GOoCUxaXRL4p0OqNzsSg70W_WAetvEfbt8qIq4JqOLaVrqf_KaQLVhu5N15HtlP8eN_EFB_L5uh1mZo87-kFBg4KwFYYdOeviA2N9Rd7iUuEmLGxouhD-ot3WWNo6RqRP_wGd-IthDDQpJZfOIrO_AYXMvEqB2rRg1uBRstzfkQb92d2bfoDAzNdgzetg_e3oZfZ7kmwaDwb9DZBZyw291dsid__sGoBjP-gAIILXwSRGplYgNusAT3tsSB1K93SuwRDOv4bwoRIACkIqIBVPowhNKG5elctDvu0yKA.jpg"
-      },
-      "quando": "2026-12-12T03:30:20.452785+00:00"
     },
     {
       "dados": {
@@ -1334,29 +1246,6 @@
     },
     {
       "dados": {
-        "nome": "loja oficial Ralph Lauren no ML",
-        "preco_de": 468.0,
-        "preco_por": 294.0,
-        "desconto": 37,
-        "cupom": "OQMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLBU5258795130",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-sport-perfume-polo-sport-ralph-lauren-100ml-perfume-sport-edt-azzaro-100ml",
-        "MLBU5258795130"
-      ],
-      "msg": {
-        "id": 114151,
-        "canal": "tudonapromo",
-        "texto": "CORREEEE CAIU MUUUITO ESSE KIT\nloja oficial Ralph Lauren no ML\nKit Perfume Esportivo\n-Ralph Lauren Sport EDT 100ml\n-Azzaro Sport EDT 100ml\n💵\nDe R$468 por R$294 pix\n🛒\nhttps://meli.la/1eBiPhP\n🏷️\nUse o cupom\nOQMELI\n+ Selecione\nPIX",
-        "foto": "https://cdn1.telesco.pe/file/A6woyC3eEYb2NypGZ8O-DZHGyDL9uDhbI0UGwiLWf3hq9bgWyl0Gqy0ao502YmWDKu0-H1jOtgkIvlop8wk40oni_CwIZfhrlioWaOZqwRTSnpGJ6R8f0OysHWhRr3gmFNrJvX-yxfIl7etkbZAAKJW1dwwHIWO-WQLgjh5p3NsQP8tx3AjCMLDJuKbXvwHlo9pjt8li4YRLEwXglUQy1XxCOJMAHvPHX0kB0IvlM44Vsv0Xj7xNDHAigl0ppPyOKcii8oN6BQbu-y_FG031VUm-bYDHia0cl2y3QkuI5tWbNRJAolQ82Ah5du3Q1CIcRuro1eqQmr7V0naj-Q6nKg.jpg"
-      },
-      "quando": "2026-12-12T03:30:20.452785+00:00"
-    },
-    {
-      "dados": {
         "nome": "Caixa de Som Portátil JBL PartyBox Club 120 Preta",
         "preco_de": null,
         "preco_por": 1764.0,
@@ -1663,7 +1552,8 @@
     "shopee:28989018404": "2026-12-12T04:30:16.525235+00:00",
     "ml:MLB-5408593708": "2026-12-12T04:50:16.257965+00:00",
     "amazon:B08VBXJY7P": "2026-12-12T09:00:20.281251+00:00",
-    "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00"
+    "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00",
+    "shopee:53163487684": "2026-12-12T09:40:16.463928+00:00"
   },
   "threads_postadas": [
     "t01"
