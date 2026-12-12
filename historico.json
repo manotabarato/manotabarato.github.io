@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46473,
     "ofertasrelampago": 61929,
-    "ofertasdodia": 500500,
+    "ofertasdodia": 500510,
     "cupomorg": 612,
     "tudonapromo": 114127,
-    "promodeal": 70485,
+    "promodeal": 70486,
     "grupotempromo": 239225,
     "grupodepromocoes1": 200767,
-    "lobaopromo": 224497
+    "lobaopromo": 224503
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -419,7 +419,8 @@
     "ml:MLBU5035563621": "2026-12-12T01:20:19.594078+00:00",
     "ml:MLB38650498": "2026-12-12T01:50:19.272042+00:00",
     "amazon:B08SSC2GHR": "2026-12-12T02:10:18.508159+00:00",
-    "ml:MLB29164669": "2026-12-12T02:30:21.827271+00:00"
+    "ml:MLB29164669": "2026-12-12T02:30:21.827271+00:00",
+    "ml:MLB14523112": "2026-12-12T02:50:23.357860+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -467,8 +468,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 519,
-      "aprovadas": 254,
+      "lidas": 524,
+      "aprovadas": 256,
       "postadas": 16
     },
     "tudonapromo": {
@@ -479,8 +480,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 749,
-      "aprovadas": 378,
+      "lidas": 750,
+      "aprovadas": 379,
       "postadas": 2
     },
     "grupotempromo": {
@@ -497,17 +498,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 1028,
-      "aprovadas": 476,
-      "postadas": 19
+      "lidas": 1034,
+      "aprovadas": 477,
+      "postadas": 20
     }
   },
-  "ultimo_post": "2026-12-12T02:30:21.827271+00:00",
+  "ultimo_post": "2026-12-12T02:50:23.357860+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "amazon",
       "categoria": "gamer"
@@ -515,6 +512,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "barbearia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
@@ -560,29 +561,6 @@
     },
     {
       "dados": {
-        "nome": "Testo Essencial Para Mulheres",
-        "preco_de": 104.0,
-        "preco_por": 29.0,
-        "desconto": 72,
-        "cupom": "SUPERPROMO35",
-        "descricao": null
-      },
-      "chave": "ml:MLB70523626",
-      "loja": "mercadolivre",
-      "dado": [
-        "testo-essencial-para-mulheres-formula-exclusiva-com-feno-grego-boro-arginina-zma-biotina-vitaminas-b6-e-b12-60-capsulas",
-        "MLB70523626"
-      ],
-      "msg": {
-        "id": 224484,
-        "canal": "lobaopromo",
-        "texto": "TESTO PRA ELAS\n💊\nTesto Essencial Para Mulheres\n💵\nDe R$ 104 por R$ 29 (-72%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/26FMmMX",
-        "foto": "https://cdn1.telesco.pe/file/NcBjMOiadTIHpopbsjUBWpe2llqq5oDaZaZNBD_4oLuOlL6CbZA7bEQJN2Rd1jPLV9vgBtvJT5DCD-NJDVBkZSktHECGTOvgmwoow4fUeqiVVfvY_VEN_tr6pU4aPODd4pRp3QGMDJ-rrmtMh2t1sYcGoHLkNajCvxHGRxoC3WOOTYlVKiHEJEQIb1myHB_NVigj9-5wYmdmt-FYu0ifO0h33S0zi3MQWogFVa7gyA7U-DZ_OPcJWvXabH4szXDwPweE4wCnd8Z8_ok3QpVL1HUQrbBGvvMCpkeBAjpC8xXFya0dUuHL7gRmq2cHGeOweR2yBHITyB9vlrSGCv9etQ.jpg"
-      },
-      "quando": "2026-12-12T02:20:18.747397+00:00"
-    },
-    {
-      "dados": {
         "nome": "Boneco Funko Pop! Ghostface Pânico + Frete Grátis",
         "preco_de": 199.9,
         "preco_por": 70.4,
@@ -620,29 +598,6 @@
         "foto": "https://cdn1.telesco.pe/file/DPNcG-3wXOD3IMAaY0LaVj6P58mgZnkgVkZPTGB-hTVblnwguNpEp3rlAaYN3yM4eBPHayS9f2BuoQpbpIICd2bz72z0a3t9m0-stmClzSf4WJha3gjWFkopmZTUlcQgp3qsM76hPDjtxDvG9RQTp3MKiwgG4XZJbwKZmE9xsV4xVM-9UzrHGmHPplKGPQcoBoNsLHJG-zDzVgXO0BCMXih6ehh07n2NT5oh6OBlQJxNsxanlTM4oAN6lAlFHDLly4u-mXuOhJaR4WINRC8G27_VpEmPl__oSPZ6yLmAZqczl5FExvIWnqWUe9yhw5VE5Yv3d21ODJdBvW31Z6zVeQ.jpg"
       },
       "quando": "2026-12-11T23:00:18.654912+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Multiprocessador Philco 1700W 9 em 1 Preto",
-        "preco_de": 534.0,
-        "preco_por": 259.0,
-        "desconto": 51,
-        "cupom": "APROVEITAHJ",
-        "descricao": null
-      },
-      "chave": "ml:MLB14523112",
-      "loja": "mercadolivre",
-      "dado": [
-        "multiprocessador-philco-1700w-9-em-1-preto-pmp1600p",
-        "MLB14523112"
-      ],
-      "msg": {
-        "id": 224493,
-        "canal": "lobaopromo",
-        "texto": "ESSE AQUI É UM ADIANTO TÁ?\nMultiprocessador Philco 1700W 9 em 1 Preto\n💵\nDe R$ 534 por R$ 259 (-51%)\n🎟️\nCupom:\nAPROVEITAHJ\n👉\nhttps://meli.la/2zB7x8N",
-        "foto": "https://cdn1.telesco.pe/file/KMaBsaDEhdh1eesO2K8GzU0aeOxcDgoXv_NCOypLfNeRduvWosoys9yRRdois_boKVisRKKU0Wuux9BXWkpOO85JyyHDbpWRDTVUREAF0SVwkVw1r_PmgkDbwy5ERsOGM9UthR_YFjaDerr6HV76NgQmDVx9kqKeNsgzmi-nnhWQtsoy0CFpD4hy_BHj15-Cb-QYVHSXBv0x2PUFWMKfT4ICEGxcL87l_DkY0SMucy6SNDGVBphk7x4DMXOtwQOmlmVXNoonw0fY4wIj8Wbx2Mlh9vUEGl7kbVTKuynbzQfZHatcBVSysETllwdTiEKexWkImYBpdtUSARIu6jxiQg.jpg"
-      },
-      "quando": "2026-12-12T02:40:24.241524+00:00"
     },
     {
       "dados": {
@@ -706,26 +661,6 @@
         "foto": "https://cdn4.telesco.pe/file/OZi6UDjNXKLDKNoPINJptJr5qlDwsLqf4ziiqX7ny-18tAbTzemcMQ2cJuyZntxsnIaJ4nH4AvATf34QnehrJnttH1mK_y6foFmu4wiG1xbA_o6IIkD5kuYYoj8qJGaqNNa8MtKGAYkULzZ3ViaUiSrHVrC7xYoWHa3kQYurwAZXUXKlArjFFoRKhvOs5AoSWzauIDIrXUGc8HEA6RkSFf4r_mvvQb32itBcp50j0g2tyD4-AzUSXXSzAij3L9P3tlX6Yjzob7gq_vGra_cBtYsmTZHWQKd4qGK3ve6zsIFrWE28GHDh0qN_aVvBRTQDGLihwlIu0YCumdtTqXKaPg.jpg"
       },
       "quando": "2026-12-11T23:20:16.210789+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tábua Retangular Bamboo Mor 30x20cm",
-        "preco_de": 22.11,
-        "preco_por": 16.8,
-        "desconto": 24,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0778TXP77",
-      "loja": "amazon",
-      "dado": "B0778TXP77",
-      "msg": {
-        "id": 224298,
-        "canal": "lobaopromo",
-        "texto": "PARA DE CORTAR COISA DIRETO NA MESA\n🍲\nTábua Retangular Bamboo Mor 30x20cm\n💵\nDe R$ 22,11 por R$ 16,80 (-24%) à vista\n👉\nhttps://amzlink.to/az0mccZbn5Y7f",
-        "foto": "https://cdn1.telesco.pe/file/E-cQyChlCWuK7jmX4gkjVgwwv410RdDLdZ8NFuoE4x83PM2oEZqD6RfVHIQHDy_dEBkuWcLjozIHDUpKchBVnAFl9f_cMFXMCqg7miKDsgdCNcsrpm4HgBztD0lnnihfHolgEJUwaZwC8c3hLtNHRC8tmRBp5fJxH0JJ3g8x1AqCLmr27l_72yBhZtc3aTaQcWgcU9V9UIF8dDsh0KPNOWQIAvqgmkEy6CJ7y7ZAHlvlei2VVYObgRrzCvW73gc8MLUZwBlED3A5kIgdt338rsPa44wthnM3cI6Ue3eh-vaA6Ol0eYlbdZDWpHB4NJDI8Y7qn9mwML_rypa0uR7wtw.jpg"
-      },
-      "quando": "2026-12-11T20:50:18.975755+00:00"
     },
     {
       "dados": {
@@ -832,6 +767,29 @@
     },
     {
       "dados": {
+        "nome": "Creatina Hardcore Integralmédica 120 Cápsulas",
+        "preco_de": null,
+        "preco_por": 29.56,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19540092",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un",
+        "MLB19540092"
+      ],
+      "msg": {
+        "id": 500507,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCreatina Hardcore Integralmédica 120 Cápsulas\n✅\nPor: R$29,56\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/13AdVjV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/eiwlJggtS23qfJ4N3s3PC1cXnxfNxJrx3rD8q3MGwdxDr8OxPWqsZ9PZdyZltJ4h3STSQP3nd1qgMaAHwrV0QNIgxvA6NSEoVxtPSaL_1S54trzEV8nbbhatM7bqr7A1jzaN-X38C1AIp1owFxS88bGJPW2IR-9L7CO-y0B3eqnFWZyTiw9JB0JZcoiAV7hD8XJGqOmIMpFRZQ8fexb0OYu2G8Gajk3IZQu1yluo_zletpaToykGT2gUaw7By9X4nPqsJEF4gdq4WG8FMMl_EwxWmPucPbOrpfPW7uO9SWYDh4Hp8YgZUk9Fz1MryYS0Zl2wQxEsY2s78NKFSXa2Fw.jpg"
+      },
+      "quando": "2026-12-12T02:50:23.357860+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Fatal Black For Her - Perfume + Body Splash Wepink",
         "preco_de": null,
         "preco_por": 211.79,
@@ -872,26 +830,6 @@
         "foto": "https://cdn1.telesco.pe/file/t_ILeVnLiq75LInP9oLwNbZN0v0oVoUFuFAodj2mRGCpVCeHS7mT1H7Ac6SW63UXa9Y0ut6q1CDjUsfU75I-pf-9aaFsRfRRTI86fSZbJ8K-PmAsllJI1E0h39xZgAJ3awuhyXM0yUU1Lu67pzpFRY3HbcSNsJ6oGCB93gPqaGNR-wUOKNG7bx4hEcDMcBzHIVS-CsE6eBa8hZ_c_Ihsf6gXZfcVp8FHuu7JPB74H0D_6kfK0qblcqmNLqMQWz56x9zJLwn8I94iRrEs2KtR6XGH9IC04acRQN_7VZINFkcQYjAXxNACfB62tT86xOD3LDeNhGHmIX1uoKFhgcJMMg.jpg"
       },
       "quando": "2026-12-11T22:20:19.407345+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cereal Nescau Cookie 180g",
-        "preco_de": 22.0,
-        "preco_por": 9.0,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GSGRT678",
-      "loja": "amazon",
-      "dado": "B0GSGRT678",
-      "msg": {
-        "id": 114082,
-        "canal": "tudonapromo",
-        "texto": "NUNCA COMI ESSE, MAS JÁ VOU COMPRAR PRA EXPERIMENTAR\nCereal Nescau Cookie 180g\n💵\nDe R$22 por R$9\n🛒\nhttps://link.tudonapromo.com/myQA9LyS",
-        "foto": "https://cdn1.telesco.pe/file/tdbMuVIdYR_sdmunWUnodfijDQFTGH_COiEbFMLhTmtEBd8T78PNpwWO9qb53TQ-UL-g0Rch7jWFmS_sOlbGiXGQFlDaksY6DebX-3cSxLogKtohRa0KIyF3vmuNJhg9j07fnGtpeYUOY0bvHQntssOdb97VZYFxc4PYqPfDp7aisczEVyzA_Iu0p6X3a58bXxPgTxFT5a9dWrfyxJAbwFHrjZ_-pjRqQEZ79vUji5o-B9M5b3a_dT2gfkK6cw14JrG3i1xyqc4LeFytANJXAvqrHy2BCfHDHeuE6z8OCbB7UliTFfYSnqWUCc6GNfGfc4D9noFXr5tBZO_KKOFu6Q.jpg"
-      },
-      "quando": "2026-12-11T20:50:18.975755+00:00"
     },
     {
       "dados": {
@@ -1139,6 +1077,29 @@
     },
     {
       "dados": {
+        "nome": "Digimon Story Time Stranger Switch Midia Fisica",
+        "preco_de": null,
+        "preco_por": 269.97,
+        "desconto": null,
+        "cupom": "APROVEITAHJ",
+        "descricao": null
+      },
+      "chave": "ml:MLB72190485",
+      "loja": "mercadolivre",
+      "dado": [
+        "digimon-story-time-stranger-switch-midia-fisica",
+        "MLB72190485"
+      ],
+      "msg": {
+        "id": 70486,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nDigimon Story Time Stranger Switch Midia Fisica\nR$ 269,97\nhttps://meli.la/1A1Lqk7\nUse o código: APROVEITAHJ\nCOLECIONE O JOGO DIGIMON NA SUA ESTANTE DE CASA\nO Natal tá chegando, mas pagar caro não tá nos planos! Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/nKCMtUpKFAVYiO6GEQwzXNvY5kkMgDq8pE8Ssy4wBaxBoBQb_tGgSvVzqNx6mTfdOqFQP0m_nOtxkgeCE1ZRIpsppcKPf_le8riERGqmjpAXaByrQbliu80zm2mmYY4Wtj2zjrF3MwWxYS6oausoxZAP9QS552qPpEWQH4qMVbJDu-kUqBfMyyUfMhdlF-n73QFqNhSCm304fuxy5aqqKMrJRZHnL_xR6xVE-ToMLOgmShyH5NC-T1-99LzMdxFbAH4wB77eiDTZHohHA3esR3HtWb2XGjKD_epAUNOn3bYGNZo-r77RMfolTtU1dlwO5FqBkfPCH9pec8sqWcky5Q.jpg"
+      },
+      "quando": "2026-12-12T02:50:23.357860+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smart TV TCL 32 Polegadas QLED Full HD S5K WiFi Bluetooth Google TV",
         "preco_de": null,
         "preco_por": 989.1,
@@ -1156,26 +1117,6 @@
         "foto": "https://cdn4.telesco.pe/file/hkqtfYuzKEH_a4J7SuhxVJXADyo3rmk70NPUHKWUthqAwUvdgIXo1SblJIJhpCaF5ab6_MyX9YDWIvBhfsJ5KE70OKAx7DSyg2YSaC9ulC1gbuI4XCVGIYoFKsdvg7eCfrBqUtgVwLM_sqnld_wLjncU7fD0A-ApNp-yvsKe0KbidQLRKmOAhLWrpdxbmI9reN43k3JnvCXqE0Ky0MEh7Ljm8SsLqmKnF6QbTrznGP7WRMbb6lweBpzYdEEG5gJ45qnuu6OvjhsZxlezUdgD8_ps0v6rCezbTe7rjBKS2dyG1H4y8OXz3ugLHNMsQVzfPEEfI-a-Jwo6x1IEJxSSpw.jpg"
       },
       "quando": "2026-12-11T23:50:21.907254+00:00"
-    },
-    {
-      "dados": {
-        "nome": "XPPen Deco Fun L: Tablet Digitalizador 10x6 com 8192 Níveis",
-        "preco_de": null,
-        "preco_por": 269.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0924GLY3S",
-      "loja": "amazon",
-      "dado": "B0924GLY3S",
-      "msg": {
-        "id": 14708,
-        "canal": "achadosdotb",
-        "texto": "🔊\nXPPen Deco Fun L: Tablet Digitalizador 10x6 com 8192 Níveis\n📉\n16% OFF\nR$ 269,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/q31\n✨\n8192 níveis de pressão para traços mais precisos\n✨\nCompatível com Windows, Mac, Android, Chrome OS e Linux\n✨\nInclusão de softwares ArtRage Lite e ExplainEverything\n✖️\nÁrea de desenho pequena (10x6 polegadas) para trabalhos detalhados\n✖️\nCaneta passiva sem botões ou eraser (borracha)",
-        "foto": "https://cdn1.telesco.pe/file/JxkTd-44M9vW_KrgUQul5gZusSsLSk3nqvoKLNfzGKFVWFdrea3f5TG6wwejIy3orsA6ub98S8W_AoAYlMDKEWJElKNSzf_jFXoJjBwvrw3H3SCdMyWmejHn8aN5sxmYcxm5rUA-v6wlp11e4giqUtSGeZNOCnIwBBezaPNJSJVw8YMy0RFlddMlaX9zdUbat24mQvEDJNgeF6wIS_ynDynuVtGHoCgipalMlJegQIW7i6eDioKQ2VnGAED7-8E9mOIqkHS_rDydlD-fC9dUTCG_qxWlcSqlKsg5-XC0TmT-9UlCqQniyHmerC9xn0sMAQvMycXAnVmpCd4kYPTTtg.jpg"
-      },
-      "quando": "2026-12-11T20:50:18.975755+00:00"
     },
     {
       "dados": {
@@ -1282,6 +1223,26 @@
         "foto": "https://cdn1.telesco.pe/file/GME85Ehnt3knTT3UkJ6CcDXmf06GMZh2-S23jQVKt8PFit3bCEI9J_z7yvOowv5fTrnPd1yebXisfp38O3aGLfKIhm8FtNEri4ciKdkvrQdxy-4tnArHu38n6l7gzpety8crP6lw9AD4SyOK-WTW0bBJg2UG5KX2_uK7U93QOTCYBOGmZ52F_9scJzEIE6qppdhNeUi5nOoIj4lEfE2uM97FmyDubA1OHro0gZcZ4QBANUvsowIN7rm_cQHUu2-H1l9mwPKt_16jC-tFkusoYk2zScqg5I-QjF6BRBhswKOTMZpHU1EI7wOwOBHhLAPn8Cs9cqrDaec8Vea3fbIJhQ.jpg"
       },
       "quando": "2026-12-11T21:30:20.876610+00:00"
+    },
+    {
+      "dados": {
+        "nome": "e ainda diz que é cereal",
+        "preco_de": 16.0,
+        "preco_por": 9.81,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CTD3QXV6",
+      "loja": "amazon",
+      "dado": "B0CTD3QXV6",
+      "msg": {
+        "id": 224499,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE COME CHOCOLATE NO CAFÉ DA MANHÃ\n🍲\ne ainda diz que é cereal\nCereal Matinal Chocolate Kitkat Caixa 210g\n💵\nDe R$ 16 por R$ 9,81 (-39%)\n↪️\nSelecione \"Programe e Poupe\" e cancele quando quiser\n👉\nhttps://amzlink.to/az0NtdA11Kp0V",
+        "foto": "https://cdn1.telesco.pe/file/GScVRhxMQf_db2idNU8Uw85qHFBgkhr8V6bDlxM1zw41N46Wn_eg6BKw5EMiVQzRsa8AXhn6Hjm0OwRxVUNRI-aGVgWV5TbC78r9ECCRQzDM02pe4eFILyb5oG0P9DAm4V_KH5kBu4SZuaHdXqDXeTxraHR2UKwrNsVGQ2LeDQzokmg2SLEgZ390v-zbwlON5quqX75mrgpnHeIP5DWI9YTx8rq3EfihD4LumHaPIJ2VHeFJsi8OKaVsLgo6SaSmaP23wiCCDOoK93Tv6bIyuacsu2m5j3gfJiMrL_dhkoGwUiyWNoRN2UsgvY-5p8PU-QINCNx1tM4xHhWHvX7X2g.jpg"
+      },
+      "quando": "2026-12-12T02:50:23.357860+00:00"
     },
     {
       "dados": {
@@ -1420,10 +1381,10 @@
     },
     {
       "dados": {
-        "nome": "Escorredor De Louça Inoxidável 2 Andares Drenagem Automática",
-        "preco_de": 189.0,
+        "nome": "Escorredor de Louça Inoxidável 2 Andares",
+        "preco_de": null,
         "preco_por": 97.0,
-        "desconto": 49,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1434,12 +1395,12 @@
         "MLB75732433"
       ],
       "msg": {
-        "id": 224492,
-        "canal": "lobaopromo",
-        "texto": "PRA ESCORRER A LOUÇA TODA E NÃO DEIXAR NADA MOLHADO\n🍽️\nEscorredor De Louça Inoxidável 2 Andares Drenagem Automática\n💵\nDe R$ 189 por R$ 97 (-49%)\n👉\nhttps://meli.la/1wTorfG",
-        "foto": "https://cdn1.telesco.pe/file/dTjL7LYbhHf-qjTEFROPQh192sKFx0ZOcVj5YGw901zTkxZR2k31uYBlPi3OGZKIDtedFrNE5g98NIK8kP_bO0nRGA4zk_N5GCoPhOzs_e6v1mYyKcL8FRa01zzSk3RydivJ3K97VnGKwCHaIz6mntfai9ALz8sW_MEsZZD1w_Al58WvsUMst8CbbCGYyQKrPLcHnP7O2O3NbXm73Hx8VET1ND6sOFCJb9hRAOOqSYQtPnbOhfAcegf_v74fre3DkpqHlU2lteHLvNON5_htaaTnepxiHVNSd4ZduiM22K25H0uyTyP2NNpK4dleZxSBXWzX-kyJIIrP5QB_jRDUQw.jpg"
+        "id": 500505,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEscorredor de Louça Inoxidável 2 Andares\n✅\nPor: R$97,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1BW3Si5\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/mgM1y4eJGUNrZenV89594DaRH9aZht7SGBqz43UtaJWV2Qwul-IBDqNB_dDJCbEVefm98G8Kf7iaxVWEZ-Bl8OogLNotBGw9AASOsgbeJM41wZ9kkKPWGNCHJnxvLWO6SuOs6_j3NMyC1UQH46ZtbubjDFC-nrG9hPMpjkoEe9mPpXGAFwGnxH8xcquRRBGVnTvw9icbR2MSaREdCmp9J2vflKjxDCRPqEUW5CP-BwXuGGqaxMpbw8KjVeYOjGfoyJo46ngF4zuCqkyPMoETAfHKOL-geX4t5l8MWE6CmUGTt_xQS2o97aEvIcSW9q4fVitEeHhjMaSgXNUS_oDlFg.jpg"
       },
-      "quando": "2026-12-12T02:40:24.241524+00:00"
+      "quando": "2026-12-12T02:50:23.357860+00:00"
     },
     {
       "dados": {
@@ -2299,7 +2260,8 @@
     "ml:MLBU5035563621": "2026-12-12T01:20:19.594078+00:00",
     "ml:MLB38650498": "2026-12-12T01:50:19.272042+00:00",
     "amazon:B08SSC2GHR": "2026-12-12T02:10:18.508159+00:00",
-    "ml:MLB29164669": "2026-12-12T02:30:21.827271+00:00"
+    "ml:MLB29164669": "2026-12-12T02:30:21.827271+00:00",
+    "ml:MLB14523112": "2026-12-12T02:50:23.357860+00:00"
   },
   "threads_postadas": [
     "t01"
