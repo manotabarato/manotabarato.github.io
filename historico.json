@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 14911,
+    "achadosdotb": 14913,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 159997,
+    "nerdofertas": 159999,
     "achadinhos": 58483,
     "ninjaofertas": 46659,
     "ofertasrelampago": 61934,
-    "ofertasdodia": 501095,
+    "ofertasdodia": 501102,
     "cupomorg": 612,
-    "tudonapromo": 114408,
-    "promodeal": 70827,
+    "tudonapromo": 114410,
+    "promodeal": 70831,
     "grupotempromo": 239402,
-    "grupodepromocoes1": 201001,
-    "lobaopromo": 225460
+    "grupodepromocoes1": 201006,
+    "lobaopromo": 225474
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -27,8 +27,6 @@
     "B0DJHH51X9": "2026-12-07T00:00:28.496083+00:00",
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
-    "B0CHSHN67G": "2026-12-05T20:20:17.605830+00:00",
-    "B0H31QJ1TS": "2026-12-05T20:20:17.605830+00:00",
     "B07DRNS8G1": "2026-12-05T20:40:17.818420+00:00",
     "B0DSYJCY45": "2026-12-05T20:40:17.818420+00:00",
     "B0C7DNNYVL": "2026-12-05T21:00:28.566752+00:00",
@@ -410,7 +408,8 @@
     "ml:MLB-5324186464": "2026-12-12T19:00:19.944888+00:00",
     "ml:MLB28859007": "2026-12-12T19:20:19.006161+00:00",
     "shopee:22799669620": "2026-12-12T19:40:16.565782+00:00",
-    "ml:MLB-7069019464": "2026-12-12T20:00:22.245633+00:00"
+    "ml:MLB-7069019464": "2026-12-12T20:00:22.245633+00:00",
+    "shopee:8045496897": "2026-12-12T20:20:29.303779+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -428,14 +427,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 494,
+      "lidas": 496,
       "aprovadas": 120,
       "postadas": 2
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 677,
-      "aprovadas": 359,
+      "lidas": 679,
+      "aprovadas": 360,
       "postadas": 2
     },
     "achadinhos": {
@@ -458,20 +457,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 745,
-      "aprovadas": 376,
-      "postadas": 24
+      "lidas": 747,
+      "aprovadas": 377,
+      "postadas": 25
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 621,
+      "lidas": 623,
       "aprovadas": 108,
       "postadas": 5
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1091,
-      "aprovadas": 571,
+      "lidas": 1095,
+      "aprovadas": 575,
       "postadas": 5
     },
     "grupotempromo": {
@@ -482,23 +481,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 884,
-      "aprovadas": 364,
+      "lidas": 889,
+      "aprovadas": 365,
       "postadas": 12
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 1859,
-      "aprovadas": 907,
+      "lidas": 1873,
+      "aprovadas": 915,
       "postadas": 35
     }
   },
-  "ultimo_post": "2026-12-12T20:00:22.245633+00:00",
+  "ultimo_post": "2026-12-12T20:20:29.303779+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "ferramentas"
-    },
     {
       "loja": "shopee",
       "categoria": "gamer"
@@ -506,31 +501,35 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "ferramentas"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Esmerilhadeira Profissional Elétrica 720W 115mm (4.5”) 11.500 RPM – Pró Euro",
-        "preco_de": 192.81,
-        "preco_por": 85.41,
-        "desconto": 56,
-        "cupom": null,
+        "nome": "Kit Ferramenta Estojo Soquetes Chave Catraca Manual 46 Peças",
+        "preco_de": 69.0,
+        "preco_por": 34.0,
+        "desconto": 51,
+        "cupom": "PROMOFLASH18",
         "descricao": null
       },
-      "chave": "shopee:8045496897",
-      "loja": "shopee",
+      "chave": "ml:MLBU3819661558",
+      "loja": "mercadolivre",
       "dado": [
-        "421509827",
-        "8045496897"
+        "kit-ferramenta-estojo-soquetes-chave-catraca-manual-46-pecas",
+        "MLBU3819661558"
       ],
       "msg": {
-        "id": 501089,
-        "canal": "ofertasdodia",
-        "texto": "💥\nEsmerilhadeira Profissional Elétrica 720W 115mm (4.5”) 11.500 RPM – Pró Euro\n❌\nDe: R$192,81\n✅\nPor: R$85,41\n🔻\n56% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7KzGmgqJ1n?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
+        "id": 225469,
+        "canal": "lobaopromo",
+        "texto": "VAI DAR PRA DIVIDIR COM O SEU VIZINHO\n🔩\nKit Ferramenta Estojo Soquetes Chave Catraca Manual 46 Peças\n💵\nDe R$ 69 por R$ 34 (-51%)\n🎟️\nCupom PROMOFLASH18\n👉\nhttps://meli.la/2EqWZQV",
+        "foto": "https://cdn1.telesco.pe/file/qocALN_ANEKmlOqVN6oslDMMyJnjXYeVxy4jtc8PoSSHaHdM9pzRtLRgcnBqt6wFtPIEEvjkXgeVQo3BVRJeocYsosLHpzebF8BYZUka2HVhClJnHxP4AJ-J2gDCnKx4PZbFbtXJTUOwacEumkgF_pGA6yY0MJjpvEXhyvHRm_0hH_YE6Z1qvN3DfmSrKbE7PtyDHZLlH9lEmJe3pQOPLNvLIyFMfb-4iejq4EncLTKeSd7fdiE-tWPQGZoai2Uj0re-L8tCTUJOATKbz2K_PjWztMdit9FtTfsZG0-LhPOaMcZ_hZnOTXwdJlJyanlbVDdZDmdrbsprNk0PpfE4OQ.jpg"
       },
-      "quando": "2026-12-12T20:10:16.458656+00:00"
+      "quando": "2026-12-12T20:20:29.303779+00:00"
     },
     {
       "dados": {
@@ -873,26 +872,49 @@
     },
     {
       "dados": {
-        "nome": "Calça de Sarja Bolso Faca c/ Lycra",
-        "preco_de": 99.9,
-        "preco_por": 59.41,
-        "desconto": 41,
-        "cupom": "MODA1212",
+        "nome": "Whey Protein Vitafor Fort 3W Paçoca 900g",
+        "preco_de": null,
+        "preco_por": 166.24,
+        "desconto": null,
+        "cupom": "MELHORESOFERTAS",
         "descricao": null
       },
-      "chave": "ml:MLB-4388911224",
+      "chave": "ml:MLB25301031",
       "loja": "mercadolivre",
       "dado": [
-        "calca-masculina-sarja-premium-esporte-fino-bolso-faca-lycra",
-        "MLB-4388911224"
+        "suplemento-vitafor-whey-fort-3w-sabor-pacoca-pote-900g",
+        "MLB25301031"
       ],
       "msg": {
-        "id": 225005,
-        "canal": "lobaopromo",
-        "texto": "REPRESENTANTE COMERCIAL APROVA ESSA SARJA\n👖\nCalça de Sarja Bolso Faca c/ Lycra\n💵\nDe R$ 99,90 por R$ 59,41 (-41%) à vista\n🎟️\nResgate o cupom:\nMODA1212\n👉\nhttps://meli.la/2u8K3kJ",
-        "foto": "https://cdn1.telesco.pe/file/VakK4kBnoqPUmXvg_mu7wGK3vBrse8sFsaN1SDT_D84_EW_C9lwr2sVMvGUN3_4JUqlJrHQ-twbQeyDWCKHk9jiOlA7MxxUO93NGJHUiJkHM5fBl5tX9XGOuiHG6AcfkPl0NhLrXs9go0K3-7OKKQ-LMj-SeG-9khO4H5cAOzbrBR8EI261GPTofmoBk1D81mp7UBOJNOf4M5H1xlllNVArAj6N97ygFKZPC40wjwOYW_D9A5iqyLsnBPsvt2bY6_UtRp8w3zTNOhd8W1N3huUSpjLwcBRBwRdAQruEp_-K4UGJGmfKW_KWjv1q1rCD4jTUD6t1IcT7VQmHXxHUUNA.jpg"
+        "id": 70831,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nWhey Protein Vitafor Fort 3W Paçoca 900g\nR$ 166,24\nhttps://meli.la/2fR64Du\nUse o código: MELHORESOFERTAS\nRECUPERAÇÃO MUSCULAR APÓS O TREINO\nO precinho tá chamando! Cupom e Oferta Boa 12.12 na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/EWCOXGxBYNgJoUAr0kgcGtIfMQps2_Oyw9xPJ4kgoWJzExdb9SXC7FNFEXP8JLqBdpnXI2wXJeWSw6zF71fYPnGZxmc1Kl_5TqqGqagJ6F02Ti6NFax9FaLlKgUpFzPqJ0M823eay5HwZp15eaVxJH_yDzTr4uNDUSjFQy-rsshHrH_dOJAoCiTXkHjEGQTf-U1FT_Ck7BZquhM-zXI1Y4W2UT8PHysbp6sQB7H3biud5hH8j1MNdCEmwDXdP6LUhCQ-PspHM_ggPO6u5YkmIp9X_7e2_9YUNJpBFbrbUH_AOkrRm3_zuFixNsFEs-fyNKKTnoOzPMvdL8JUGyihAA.jpg"
       },
-      "quando": "2026-12-12T14:10:17.558304+00:00"
+      "quando": "2026-12-12T20:20:29.303779+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Notebook Vaio FE16 AMD Ryzen 3-7330U 8GB RAM 256GB SSD 16\" IPS Full HD",
+        "preco_de": 3999.0,
+        "preco_por": 2416.0,
+        "desconto": 40,
+        "cupom": "TECHPRACASA",
+        "descricao": null
+      },
+      "chave": "ml:MLB79377679",
+      "loja": "mercadolivre",
+      "dado": [
+        "notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite",
+        "MLB79377679"
+      ],
+      "msg": {
+        "id": 225474,
+        "canal": "lobaopromo",
+        "texto": "TÁ PRECISANDO DE UM NOTEBOOK NOVO AÍ NÉ?\n💻\nNotebook Vaio FE16 AMD Ryzen 3-7330U 8GB RAM 256GB SSD 16\" IPS Full HD\n💵\nDe R$ 3.999 por R$ 2.416 (-40%)\n🎟️\nResgate o cupom:\nTECHPRACASA\n👉\nhttps://meli.la/33eCihs",
+        "foto": "https://cdn1.telesco.pe/file/AKahIfSMfPax9c8cAxDysKQ5Kpky_2umQ1SDRDUCZBWj_JZhGrsMzH-1joniMku-SpDKURsBCmhkVqAwjZ0yuRWcx-RexJSunmYTdvIlMoyhNPCyJdKtC1tunxGKOjO8PSVkoM7KCEeMpUAhsyTzDIVubMbmbfXssr0QPxj5yreBybA841GXDTYYyO4PPoYFxBMb-s2yZdG6twf6S0Q_DwY4pK5XsMBjVT30dGMHGDEMoCid7QuqKwpwkdLOwvG6z0qe_4RiwZjH046QYXVPERGBhqyZVJ52uNd2sNEVErSToAqqUavZ5Muf3EJScVpubzDFY9Lay9Vrprs8WUIXDA.jpg"
+      },
+      "quando": "2026-12-12T20:20:29.303779+00:00"
     },
     {
       "dados": {
@@ -1166,6 +1188,29 @@
     },
     {
       "dados": {
+        "nome": "Roku Tv Stick Aparelho que Transforma Tv em Smart Conversor Smart TVs Original",
+        "preco_de": null,
+        "preco_por": 152.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22398712338",
+      "loja": "shopee",
+      "dado": [
+        "1063928511",
+        "22398712338"
+      ],
+      "msg": {
+        "id": 159981,
+        "canal": "nerdofertas",
+        "texto": "➡️\nRoku Tv Stick Aparelho que Transforma Tv em Smart Conversor Smart TVs Original\n✅\nR$ 152\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/5VWUhQB4zj\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/Vhpa_U9IeWDyY2mVa7O8ZTQzR1OpQ-XrU1-ube8wVCwLAyNh4VG0Bh__ezpdz1HugA9Px6lrx0UJ21ObCDJLJxdrMyhkcv_V8DX12WCpAkI-5Pj_2FZvsyuO0OUBBMspluvc6Kd2crc0AuPWiW69TjMGlQyAepjSbRHmhB3eqA63eantFDFORclzRZVvC92_vSr9blx9GqZ7_2NbV1-Yuf4gOTt2GjoH45tBrP2JQ7mqnJqYYbFEQHaDOvcJ5xcmJdIwel8Drz7nHgcv9TeTssR07fLG7r9BrUF8idBQzqIqAF8RB9Lv2kMGOj6pvVOlQt9tQY7dAYSmTLaAuLfZOA.jpg"
+      },
+      "quando": "2026-12-12T19:50:16.145753+00:00"
+    },
+    {
+      "dados": {
         "nome": "Vitafor Omegafor Plus 120 Cáps + Frete Grátis",
         "preco_de": 240.24,
         "preco_por": 89.62,
@@ -1226,29 +1271,6 @@
         "foto": "https://cdn1.telesco.pe/file/ZcwCFlTFwlJGb7tPWn5LhtYxg1akxa_7xIsfe0EBtZ5upg9SqhqQjTlHS-F5htUS28wQ9nDKINm1Qo4ZTBx3uZ5oAqvfzLVw0z3Kg5S1YrX4V0tG5o0hzZryTv74Ogp1FUmNmBmXH7GkOw-5SQPNGRoc0ZinFN1O7NI7CovBRCdKlsG2egxYWliznSE83OVpb15AdJBTCfcwVJrOtIHKYViAnhy03YcWzAuE-ydZxubSA9X8A4I3nzg4cARsIUaOobvSW8uyXYN4pMPmNQSGLBAyiUvsozXrGEScdLkf0fIWHxbjMJKKgdHi_8QZh7mqcUsQf-gyjedS64MfL806lQ.jpg"
       },
       "quando": "2026-12-12T20:00:22.245633+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Roku Tv Stick Aparelho que Transforma Tv em Smart Conversor Smart TVs Original",
-        "preco_de": null,
-        "preco_por": 152.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22398712338",
-      "loja": "shopee",
-      "dado": [
-        "1063928511",
-        "22398712338"
-      ],
-      "msg": {
-        "id": 159981,
-        "canal": "nerdofertas",
-        "texto": "➡️\nRoku Tv Stick Aparelho que Transforma Tv em Smart Conversor Smart TVs Original\n✅\nR$ 152\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/5VWUhQB4zj\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/Vhpa_U9IeWDyY2mVa7O8ZTQzR1OpQ-XrU1-ube8wVCwLAyNh4VG0Bh__ezpdz1HugA9Px6lrx0UJ21ObCDJLJxdrMyhkcv_V8DX12WCpAkI-5Pj_2FZvsyuO0OUBBMspluvc6Kd2crc0AuPWiW69TjMGlQyAepjSbRHmhB3eqA63eantFDFORclzRZVvC92_vSr9blx9GqZ7_2NbV1-Yuf4gOTt2GjoH45tBrP2JQ7mqnJqYYbFEQHaDOvcJ5xcmJdIwel8Drz7nHgcv9TeTssR07fLG7r9BrUF8idBQzqIqAF8RB9Lv2kMGOj6pvVOlQt9tQY7dAYSmTLaAuLfZOA.jpg"
-      },
-      "quando": "2026-12-12T19:50:16.145753+00:00"
     },
     {
       "dados": {
@@ -1453,6 +1475,29 @@
         "foto": "https://cdn1.telesco.pe/file/F3b2jUzDlzTxi9zdfUzqp-Ct59jIoFBlh0x_xNBdo_VisVEouVMpSV34lHXy8LB9fwTrsuL4hSxJxMJ7bHSGi1rsV5iag5DuBOchyzUq_ziAm35uTeAXIpO-kqJF7QyUYgtYJgj9oeNjj4bRwQy0sFw9zF1Gz5Zs1DYfiv2tIRuzuEumND3p3e31CgLvnE2N7uwytjOIx4-PvlSWH61jotoWfqP76fLDU9tEDVBlCXRFPWhy27tlpXNyrzhMHVLfiqQRYkq_lfy8pw0WYlXEN-vyk8nZVFE85aRFazQX0wYjmIKXZXO_wDUUMYfsS8Skv15GP0-BBr4H8w9WCy1ktg.jpg"
       },
       "quando": "2026-12-12T17:10:19.598036+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Body Splash Masculino Barbarius e Midtown (200ml)",
+        "preco_de": 139.0,
+        "preco_por": 64.0,
+        "desconto": 54,
+        "cupom": "PROMOFLASH18",
+        "descricao": null
+      },
+      "chave": "ml:MLB61856977",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-body-splash-masculino-barbarius-e-midtown-200ml-primacial-perfume-fresco-amadeirado",
+        "MLB61856977"
+      ],
+      "msg": {
+        "id": 225463,
+        "canal": "lobaopromo",
+        "texto": "É CHEIRO DE IMPORTADO ESSES AQUI\n🧴\nKit Body Splash Masculino Barbarius e Midtown (200ml)\n💵\nDe R$ 139 por R$ 64 (-54%)\n🎟️\nCupom PROMOFLASH18\n👉\nhttps://meli.la/1xk9ZxJ",
+        "foto": "https://cdn1.telesco.pe/file/emXofp4wViQG9YbD4Uf3vYT9p5haYGzeGYrQARZ--9du-fByzcrf49RAookR405rkwN6-7WAT-ii4V7WUxy6iXCaq7YnqrKttrWJ9nf-1Tu9AQQKE_30GyjY_2Db1GSIrpzsSl4Ym1aMizt95s21yq0xnV5H_7zxUC1zkXIQ5SQDQ5LDfc3ygKJpknXsfOPZKhP8HGCpwc1mAQt0mCqIdfHADH4BQFHq9rin-WTCLsOZrRSmVHmaP0e7_uYiPsGKlxT9zG4O2sjqn41Pu8cPgMvT-ZUOt6gZElIdLLIO00xUoKozK4yjJ3iV2Ho3mcb0MwYMaZNNqt_di-P26aRUug.jpg"
+      },
+      "quando": "2026-12-12T20:20:29.303779+00:00"
     },
     {
       "dados": {
@@ -1835,6 +1880,29 @@
     },
     {
       "dados": {
+        "nome": "Espelho Orgânico Lapidado Design Moderno 70cm",
+        "preco_de": 139.0,
+        "preco_por": 59.0,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3460372802",
+      "loja": "mercadolivre",
+      "dado": [
+        "espelho-organico-70cm-decoracao-lapidado-design-moderno-luxo",
+        "MLBU3460372802"
+      ],
+      "msg": {
+        "id": 501102,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEspelho Orgânico Lapidado Design Moderno 70cm\n❌\nDe: R$139,00\n✅\nPor: R$59,00\n🔻\n58% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2EosUcF\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/VvIyZxm9r_VdcRRo9O9vRj2SnjjFFJfVAR61-UyjRMfzxGPCCWMmZXgxX57d3zS_8FU-TDfWePAdox5vGQfR_j1hoJF1P8ZplZ5T4TRixzSm9Rr-seoy5HEmsfV3K1Qz-KWZkHJo5NoN2FFBYBskmA5Di6mgZiIm1B3EZHlgnaeswezWKs3NBvAArRVSOdy5I-lDF3EdSih-w9wl5tqmxEcFRVdezU2g_UfSqdvfSvEmusWV9CEnsJJiNFtTBEsswrhdOL0KIKzJSpJAtkM_LB8XmoYchXXDBZN8_VFuuFd_cbL0KpWCCCSCzq-NX4MK_4pdcLr-C_A6arilhjo5qg.jpg"
+      },
+      "quando": "2026-12-12T20:20:29.303779+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Cargo Jogger Jeans Feminina Com Bolso Lateral Premium",
         "preco_de": 109.9,
         "preco_por": 47.7,
@@ -2214,29 +2282,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 6 Camisetas Mais Procuradas Alpha",
-        "preco_de": 300.0,
-        "preco_por": 133.0,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4081012173",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-camisetas-mais-procuradas-alpha",
-        "MLB-4081012173"
-      ],
-      "msg": {
-        "id": 225357,
-        "canal": "lobaopromo",
-        "texto": "AUUUUUUU\n👕\nKit 6 Camisetas Mais Procuradas Alpha\n💵\nDe R$ 300 por R$ 133 (-56%)\n👉\nhttps://meli.la/163h346",
-        "foto": "https://cdn1.telesco.pe/file/CzjSwNG79w93b0uDstMV8UGh9IhyEwbRVNHIgsuwT-78ZIXzvjj5ukKSu6a-npwZCSMrgghGVgYx2XjrJpI7XAagGwpjggxSuKQPADmZUf1y2P-dQAprhCFjj4SdxukzMD32O06biQUuUn2p_0imBbVPyFHC4O6V8wzSiN7UVEDVRK6PcwG_hSuH0fgHEfmKnDdKw__zi_r8yXdqBHX_wQ2jQHhpUm3VpdqS7r2q-qJqOUrPxZFDjjG8KeqGM6I0qtWUidchD0GTxbLn4jhva37azbB4IK8XQ97WZWSKiU96co9CxB9NsltnaO3-ifbruUL2Fl4b8grPMyATwoj_Bg.jpg"
-      },
-      "quando": "2026-12-12T19:00:19.944888+00:00"
-    },
-    {
-      "dados": {
         "nome": "Teclado Mecânico Bettdow KM004: Compacto e Silencioso",
         "preco_de": null,
         "preco_por": 143.49,
@@ -2254,52 +2299,6 @@
         "foto": "https://cdn1.telesco.pe/file/D-tLsqsunNug7ZN60zHJssnYVYyV06LJct5slReMSZbvxaZqCK1JUoAsW_XFEDagSZNPwICDTzR9lGCMSrb_7b9GrPq64BsghG7GKnjhHy7IR2QQfUMgUUUPRKUyM9YPI7iuyJ-RIDrpasSE8B4Jt9q2054MYUkTNAbGFPdEQyYVei6QqNc8sc-MgUpVHORtrhg-tiuNqs7nGsf5-a18ut1RKc0RWtVNRc36QWHJpctKHAfu7BqC6yT8fwjIfpRt2iChmcdVpmX92LJuyEiqrvctwDCrTkLCBohV6oujf41qTOKkKckBEIshY601v1CpjG8V12KiHS-KPAW0ssUL8w.jpg"
       },
       "quando": "2026-12-12T19:50:16.145753+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Water Cooler Mach1 Logic GK360 RGB 360mm Preto",
-        "preco_de": null,
-        "preco_por": 195.0,
-        "desconto": null,
-        "cupom": "GARANTENOML",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4881508725",
-      "loja": "mercadolivre",
-      "dado": [
-        "water-cooler-mach1-logic-gk360-rgb-360mm-preto",
-        "MLBU4881508725"
-      ],
-      "msg": {
-        "id": 70690,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nWater Cooler Mach1 Logic GK360 RGB 360mm Preto\nR$ 195,00\nhttps://meli.la/1ovrxB4\nUse o código: GARANTENOML\nPC GELADO PRA JOGAR SEM SUAR\nAchadinhos 12.12, desconto e cupom esperando por você na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/d1LV4I05mU_qK__52CEPrqMJ-Q4hg7sohirWWeAqsnStcQudkF7I8u7nv1CsDn3kGVEKts1v1VQEa3Lp9m8oiWdkxWx6A3cGrPHl6Ev_NjMPhIC-m7i8rDDNKmi2FZ_UYp7-m4VoeypHHr_eQOqbyEdnRdvIMEgbBeKpc5_7uF12Iblu1JQC-Lu1DxFqvUS11jZcn1QARzG03EyV13f742cWoAIiV7gd3VtfpK-YygW2CKECm_eQytV_KHTC5ZD5d54zqsfGNTGM2Kw1xWVFd3jYXgaCO2AAWCOruXLBuUWIAV60pdSoVAcu0apiQk6ehMbfWEFOiexmiU35K90aSQ.jpg"
-      },
-      "quando": "2026-12-12T16:10:31.964233+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Water Cooler Mach1 Logic GK120 RGB 120mm AMD Intel Preto",
-        "preco_de": null,
-        "preco_por": 93.0,
-        "desconto": null,
-        "cupom": "GARANTENOML",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4881508773",
-      "loja": "mercadolivre",
-      "dado": [
-        "water-cooler-mach1-logic-gk120-rgb-120mm-amd-intel-preto",
-        "MLBU4881508773"
-      ],
-      "msg": {
-        "id": 70683,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nWater Cooler Mach1 Logic GK120 RGB 120mm AMD Intel Preto\nR$ 93,00\nhttps://meli.la/14KqJsy\nUse o código: GARANTENOML\nGELADO MESMO NOS JOGOS PESADOS\nAchadinhos 12.12, desconto e cupom esperando por você na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Hzxs4YEAm0Zg6EyYzZE_fC-OAZNYp6LpLlA-FV0zuHRBhNjIxXE2VpIQMj7RDmiV4rpXV4IPY6gcVAmf0gXPANTq9P7jpundTUljKjn5PnsQDm7IyBJmBmTbEUQLOGuM68nKedfZUXvyBAqMCMsBBV77lvevAKEC2aNbgRHwYLcfM3zj0Rgp6DaPbbLpkZ-KJMCPlVboS1OU---saA3N4543w_TLVQwEoHgFjL1M0Wu1pRRRjIHsYjwcQ5C1GQHY_HEe--yp8Hzfn3LxbhsYRMQhj876WyKjlX2D2SvAF0a_FuiEN0mwqGkrpldPTEb4bwQF45nSBF2GHSlJPK7fWw.jpg"
-      },
-      "quando": "2026-12-12T16:00:20.749434+00:00"
     }
   ],
   "fila_postados": [
@@ -2388,7 +2387,8 @@
     "ml:MLB-5324186464": "2026-12-12T19:00:19.944888+00:00",
     "ml:MLB28859007": "2026-12-12T19:20:19.006161+00:00",
     "shopee:22799669620": "2026-12-12T19:40:16.565782+00:00",
-    "ml:MLB-7069019464": "2026-12-12T20:00:22.245633+00:00"
+    "ml:MLB-7069019464": "2026-12-12T20:00:22.245633+00:00",
+    "shopee:8045496897": "2026-12-12T20:20:29.303779+00:00"
   },
   "threads_postadas": [
     "t01",
