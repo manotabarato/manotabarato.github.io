@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46522,
     "ofertasrelampago": 61929,
-    "ofertasdodia": 500646,
+    "ofertasdodia": 500652,
     "cupomorg": 612,
-    "tudonapromo": 114176,
-    "promodeal": 70505,
+    "tudonapromo": 114178,
+    "promodeal": 70506,
     "grupotempromo": 239225,
-    "grupodepromocoes1": 200804,
-    "lobaopromo": 224727
+    "grupodepromocoes1": 200805,
+    "lobaopromo": 224733
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -429,7 +429,8 @@
     "ml:MLB-5408593708": "2026-12-12T04:50:16.257965+00:00",
     "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00",
     "shopee:53163487684": "2026-12-12T09:40:16.463928+00:00",
-    "ml:MLB52963289": "2026-12-12T10:00:18.909153+00:00"
+    "ml:MLB52963289": "2026-12-12T10:00:18.909153+00:00",
+    "ml:MLB33630217": "2026-12-12T10:20:16.447260+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -477,20 +478,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 592,
-      "aprovadas": 302,
+      "lidas": 597,
+      "aprovadas": 305,
       "postadas": 19
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 389,
+      "lidas": 391,
       "aprovadas": 71,
       "postadas": 2
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 769,
-      "aprovadas": 391,
+      "lidas": 770,
+      "aprovadas": 392,
       "postadas": 2
     },
     "grupotempromo": {
@@ -501,23 +502,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 688,
+      "lidas": 689,
       "aprovadas": 280,
       "postadas": 10
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 1166,
-      "aprovadas": 550,
-      "postadas": 23
+      "lidas": 1172,
+      "aprovadas": 554,
+      "postadas": 24
     }
   },
-  "ultimo_post": "2026-12-12T10:00:18.909153+00:00",
+  "ultimo_post": "2026-12-12T10:20:16.447260+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "eletronicos"
@@ -525,29 +522,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "NIVEA Sabonete Líquido Íntimo Suave 250ml",
-        "preco_de": 26.9,
-        "preco_por": 11.46,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07F3DK2CK",
-      "loja": "amazon",
-      "dado": "B07F3DK2CK",
-      "msg": {
-        "id": 224727,
-        "canal": "lobaopromo",
-        "texto": "SUA INTIMIDADE MERECE CUIDADO DE VERDADE\n🧴\nNIVEA Sabonete Líquido Íntimo Suave 250ml\n💵\nDe R$ 26,90 por R$ 11,46 (-57%) por un.\n↪️\nSelecione Programe e Poupe (cancele quando quiser)\n↪️\nDesconto aplicado na finalização\n↪️\nMínimo 2 unidades\n👉\nhttps://amzlink.to/az0PgmczDyoYR",
-        "foto": "https://cdn1.telesco.pe/file/A4IJr_873YS5kKq_DB17aglE2LMbgRpzO8EP6x5O2fQruZS3Kx9iRe1uTc8Y0Khek5rc_VZt5-m8jdwTpE_aNm3vCIYrPpFN-emDOeSZSeJg77FQkydA6gO9fMA9XLCm4JSiYS-x1cE9rpqJYUlScv2rMGVnHiJujQjZWRCupHFNE0l46d3w_wkqSbQ3KxDbk7WEBDpCkUIGx_d4N76GeAshYaJZFq_oZFLSotvCfQnVysb6i4haxLhwYqu369JHaMRjZO6VgoJhe2PpL2DImo92NFTW3ZzQbGLtWu6BuEOcHmDYUCEMcwoNWAgSC1RGOtz9Oc_GsnAY1SXQyOnKrA.jpg"
-      },
-      "quando": "2026-12-12T10:10:17.560543+00:00"
-    },
     {
       "dados": {
         "nome": "Monitor AOC 23.8\" Full HD 100Hz para Jogos",
@@ -845,6 +826,29 @@
     },
     {
       "dados": {
+        "nome": "Estabilizador Celular Gimbal Com Led Smart Xe 3 Eixos iPhone Preto",
+        "preco_de": null,
+        "preco_por": 365.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3632699295",
+      "loja": "mercadolivre",
+      "dado": [
+        "estabilizador-celular-gimbal-com-led-smart-xe-3-eixos-iphone",
+        "MLBU3632699295"
+      ],
+      "msg": {
+        "id": 70506,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nEstabilizador Celular Gimbal Com Led Smart Xe 3 Eixos iPhone Preto\nR$ 365,99\nhttps://meli.la/1QYM5mf\nFILMAGEM ESTÁVEL NO IPHONE COM LUZ DE LED\nOfertas 12.12 e Natal com Cupom é na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/oGhYbaz_E6lyJUSydK9sgs-aYTKCAfsVr-5S6DIJQstJo6A1YPDCOfdRud2Xq_7vUCbBn56GBLE0_U1SuhonWRVaVc60K3_0JO68jGINRbc0OjE_jHmzUsf-_WHtiSx_-x47auduHCQXnEpd5LjFaS71C4rMn_MJNvtvOl5lpJM7Hg_TMXZMg_mpQ5hCFODB_OnG95Z79XAwe7oY2qVTR35ZKX3cWN6iKPfLoOKF4rVr8TU1hU9d5Sa-IrgFiA6BdLTurTZv8m7HPnhJW-3TQ39oDbg5a58BR8VfHyN_jn-dEWiYbgG86ibCH_GF6fqPEz357Y-ZSXZs7YfN_PNd0w.jpg"
+      },
+      "quando": "2026-12-12T10:20:16.447260+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smart Tv 55\" Samsung 4K Uhd Crystal Uhd Un55u8000hgxzd One Ui Tizen 2026",
         "preco_de": null,
         "preco_por": 2129.0,
@@ -931,6 +935,26 @@
         "foto": "https://cdn1.telesco.pe/file/CuMp1J4PQ3oH-519qp129bWxHmlUuHqa6oeblLa8P4eLiUBWrc87G5RjThAckoKLj6N-04BDLE-WurcCFE-YW15p0fja-2Np791nWqgLjCBKzsaOogbjfn4LdEhTg9m-GDX_294EtkkRr4TudBafuqxYW8K8DQNmVBjf-oRzNYKxd0RZ2A-0Uu6uaYhbJ9qlJHRwM-xQ0LqPOeT4yQNi2B7ct8E0SFN_ylXswKflv9O4JZbZvx3ZPNXbwai_Vg7a9-VdeWAOw5SNkfmax9uK2x1dVKm9XIlFdOlcug_GQMf7GyRVD_qR-Ukr3MQv_aIoFhKaET9cWVFXxFnY35DnZw.jpg"
       },
       "quando": "2026-12-12T04:50:16.257965+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 2 un. Sabonete Líquido Nivea Óleo de Banho 200ml",
+        "preco_de": 64.9,
+        "preco_por": 49.89,
+        "desconto": 23,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0F56WW6Q3",
+      "loja": "amazon",
+      "dado": "B0F56WW6Q3",
+      "msg": {
+        "id": 224728,
+        "canal": "lobaopromo",
+        "texto": "SAI DO BANHO CHEIROSO E HIDRATADO\n🧴\nKit 2 un. Sabonete Líquido Nivea Óleo de Banho 200ml\n💵\nDe R$ 64,90 por R$ 49,89 (-23%) à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n↪️\nSelecione Programe e Poupe\n↪️\nOferta regional (verifique se está disponível pra você)\n👉\nhttps://amzlink.to/az0iGdgCF7Uvc",
+        "foto": "https://cdn1.telesco.pe/file/OmT0AwYm9OCk0ZQPMpceBpwfrWfXpKiNAmTwFLi-Co6Tf2SiOQBJaCnr2drBLArXpJ5DqP4DOt3acoY5LlTMmcfygK3xKAMne2M3pNCZi0M_wf_rAEa4vtXuuVTO-9Ttmtil1ArxDQJJBDCSJb4OPtVxkGnoCrDRmUAuiMEmGJy2KCgJVU8U785C5sxNQTwXwVDvD4Dqb1Byg27YPGlWE24WrR4LQHxVgHfKho7iPwbTqROHXDi5uH-N3ePXQ8i9ut9d4nm8Shs_rRRBWDtsn6y-Ao5pTq3PdlOI9U6YT_dVXk6bFC4sprX1upqbILc_L-IMVDmEhQo_dS8xA5YmYg.jpg"
+      },
+      "quando": "2026-12-12T10:20:16.447260+00:00"
     },
     {
       "dados": {
@@ -1026,6 +1050,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 2 un. O Boticário Egeo Dolce Presente",
+        "preco_de": 209.8,
+        "preco_por": 140.16,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5365034983",
+      "loja": "mercadolivre",
+      "dado": [
+        "o-boticario-egeo-dolce-kit-presente-2-itens",
+        "MLBU5365034983"
+      ],
+      "msg": {
+        "id": 224733,
+        "canal": "lobaopromo",
+        "texto": "PERFUME BOM PRA NINGUÉM DESCONFIAR QUE FOI NA CORRERIA\n🧴\nKit 2 un. O Boticário Egeo Dolce Presente\n💵\nDe R$ 209,80 por R$ 140,16 (-33%) no Pix\nLoja Oficial O Boticário no ML\n👉\nhttps://meli.la/1LEbvTA",
+        "foto": "https://cdn1.telesco.pe/file/ZN3V2lQI6IdBC5HvkSBQvaP0p_v2bvhlr0Fk6CSR6h4hxIheYpN_1LJKa-EVbcmdrjGJgxsLrVvbTsQJT6PmpcGYOVh2E40212TClDu8gur8Y2q0r1gg2Z9mGEx8_XB7WTlSby2vd0jrLBwkUQLugSbqJPMIS96p6zilsSYBADqvmXiX_entqDY9lj85NRY8SQvUjhEXKF1aquYNBtl9_Lm9tMgHSmewWqI_ow0vGmZRvtZXLC8xJosW39fmKLQHW8NS5vIBTSxv4NNLFgUPBRvJFf_oB0fbS97-67GuxzAScr6h-zXcpo7e5tjb1aunrm4zZ4ElmQuSa4hmhj0qIg.jpg"
+      },
+      "quando": "2026-12-12T10:20:16.447260+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 3 Óleo Wd40 Multiusos - Desengripante Lubrifica 300ml",
         "preco_de": 125.0,
         "preco_por": 84.0,
@@ -1049,26 +1096,86 @@
     },
     {
       "dados": {
-        "nome": "O Boticário Egeo Dolce Kit Presente (2 Itens)",
-        "preco_de": 209.0,
-        "preco_por": 140.0,
-        "desconto": 33,
+        "nome": "Mixer Mini Processador Vertical 3 em 1 MK600 Black Decker (110V)",
+        "preco_de": null,
+        "preco_por": 171.67,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU5365034983",
+      "chave": "amazon:B07RHVJ9SL",
+      "loja": "amazon",
+      "dado": "B07RHVJ9SL",
+      "msg": {
+        "id": 500649,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMixer Mini Processador Vertical 3 em 1 MK600 Black Decker (110V)\n✅\nPor: R$171,67\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0cZIC6tF\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/aQ54pqp8_Wn8P8qvsPG2QrEZNR5LPMHoB_faOEM4xjhaaoQE0eKBI6AEn4RdUyMseXZIccHg0FNZA0EgHuAXnsHI-cR2qudwC7vYpwCDbtDSyCMvAVOvDAd1zXWJK2l7VKvaJ0Wp9tVF2T42oagZLtzc_mCbg3Tzyc8FbzvH_KJdNuuVTkdg3YZjoWZVK2S5BaK9pzhvQOkUgbQbsuiC-_w0ppLD0cP5XzRPX0EUCtf_9l7OXaHyXU80yjGT2sYWakgb68cMObmsPh-kO3WkPahrZr9GrjSArX6JXYqvI_iqp5_gfaMqTfXIX2w8UdXqgqM1QwShhsEmhZH-odrSzw.jpg"
+      },
+      "quando": "2026-12-12T10:20:16.447260+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creme Clareador Corporal Hidrabene 70g",
+        "preco_de": null,
+        "preco_por": 25.94,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DNKG83M9",
+      "loja": "amazon",
+      "dado": "B0DNKG83M9",
+      "msg": {
+        "id": 500650,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCreme Clareador Corporal Hidrabene 70g\n✅\nPor: R$25,94\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08rkQYVI\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/fAJst9XRA9V3RsonBlJYc4GTrdojOaamw_BpZRIoI6GasrnGtqcu6zhWccRnByHxsKEPvMdZRDzxcPs-nj7ONAjuEAkbyUcfDJvDPp753aJ9GL_ZHAVAa1DPNPABMeo1h4UviT8vjKWUYPLALYSTkO1EdreTfoU784YeN4SXb9kLrRYEdlEMDh9gxUjBy48NOpIR0siKInCRBrlwAI1pl2haZJXm4ANldADd7zWPVzP6A1sumEKskxkEvlfFxctJV7KNPkDnrjTmFjpCVy-UCbyRB1-6lRbZcMPmWuIrzp72Afi1CKqII2ZSfI1chiZLLnR4Me8YpajARMfTm2Ww9g.jpg"
+      },
+      "quando": "2026-12-12T10:20:16.447260+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Extrator de Sucos Turbo Premium 250W E-10 MONDIAL Bivolt",
+        "preco_de": null,
+        "preco_por": 159.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0764H7W59",
+      "loja": "amazon",
+      "dado": "B0764H7W59",
+      "msg": {
+        "id": 500651,
+        "canal": "ofertasdodia",
+        "texto": "💥\nExtrator de Sucos Turbo Premium 250W E-10 MONDIAL Bivolt\n✅\nPor: R$159,00\n🔴\nAcima do preço comum (R$143,10): se puder, espere\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B094K9Q5b\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HfXSySQbKzhq8Sol32ATrzzFhATtJjZXViHyxkx3b5XpwDKB6IiA-1V0QLoEVATSzztsydtXSxZNn9PFMh7qPX5uEfTOtynHqkt9JanaRHi9SX53wdIgwjzyZyGpG5JLcWd1T8T66AhRw7ziZpbBx7KapDzNzE41u4XKn1RGvWWVSaMRZW3uoB4VRCukrhFiIogiFJJrEUBWPSxfJMIsVsnpi7cqCL8GW1Py-3Z9s9QqBjkHKTCrK7C-jTmIBV0l6938OOFrMJqfqWGfWjkDKbr8tMldUczsHGJ8LXrlm05xz4_GqXYCJRDR7KS7Ux2IKdVpPl0jO7X9ubp8kvZ2VQ.jpg"
+      },
+      "quando": "2026-12-12T10:20:16.447260+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Robô Aspirador Kabum! Smart K800 Bivolt",
+        "preco_de": 777.0,
+        "preco_por": 558.45,
+        "desconto": 28,
+        "cupom": "RBMELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB81568919",
       "loja": "mercadolivre",
       "dado": [
-        "o-boticario-egeo-dolce-kit-presente-2-itens",
-        "MLBU5365034983"
+        "robo-aspirador-e-passa-pano-kabum-smart-k800-preto-bivolt-preto",
+        "MLB81568919"
       ],
       "msg": {
-        "id": 200803,
-        "canal": "grupodepromocoes1",
-        "texto": "TÁ AQUI O PRESENTE PARA SUA AMADA\nO Boticário Egeo Dolce Kit Presente (2 Itens)\nDe: R$ 209 Por: R$ 140 no pix\n💥\nLoja Oficial no ML:\nhttps://meli.la/1yCwV5c\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/QvRPbzHvCFSFqs290t0GsjQ1T5vjk89AWLB6u_hLoWt1zZHeW9s7QmCgyRTu-VdsseW-G2wjLzrYPYAGYGKXNgqR2xX-Is0fY_4dhM2O-_g-7QSIM6K_dwhd-5L0pt49twWEc8z2gbwoSykZ5LpYx56Yydy6v0hk8c_DJhfLdV3BvDqe5E3pTVlKNpPkALta-xriRyG2meF4hJOrmMzT5XiES-b-XlW5vj4AWoI1-DC5FXxFOw5NZ9ktxyk1rr7b1eIHRQdTtlOlYjedTD3U0X3Vi6pxdZTH81z7RVAQ64jd0OTDjJo9jAzgplIk54r049nDQ2LBgXTSXuPwUqJNfA.jpg"
+        "id": 224730,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ PARAR DE VARRER A CASA NO BRAÇO\n🧹\nRobô Aspirador Kabum! Smart K800 Bivolt\n💵\nDe R$ 777 por R$ 558,45 (-28%) no Pix\n🎟️\nResgate o cupom:\nRBMELI\nKabum no Meli\n👉\nhttps://meli.la/2jTRdth",
+        "foto": "https://cdn1.telesco.pe/file/p2QoHuM4U8BhP49mAQya_XeIW4CtYeZVXzNdXj8qyL2mx061i0we3uzyzdx7R78ioIHbW4K9I5mwI-PSy2ztkqdHoAVPcOPhjXO641vewnah6d_590sobNhPLh2czKSmi_iPIw_dZQEsN9ibBij_dujXHsJwF1MZRWuRiJaRm_nPpJAFC_Ky99IDM9eXxkb_y8RzBgUVWJ6eeOMeSiIiruRozMZr3gxterFeU9SHTn0DVyfruTRFODKtTfZVGMmVUw1NMQaALcvggEhCHWav_tazgz-wu2w23LJ6G16P7N3cdMvw7yK9cEjeBV7gj-W2sqmcSn-g7XIPnB-lA1J8Bw.jpg"
       },
-      "quando": "2026-12-12T09:00:20.281251+00:00"
+      "quando": "2026-12-12T10:20:16.447260+00:00"
     },
     {
       "dados": {
@@ -1446,7 +1553,8 @@
     "amazon:B08VBXJY7P": "2026-12-12T09:00:20.281251+00:00",
     "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00",
     "shopee:53163487684": "2026-12-12T09:40:16.463928+00:00",
-    "ml:MLB52963289": "2026-12-12T10:00:18.909153+00:00"
+    "ml:MLB52963289": "2026-12-12T10:00:18.909153+00:00",
+    "ml:MLB33630217": "2026-12-12T10:20:16.447260+00:00"
   },
   "threads_postadas": [
     "t01"
