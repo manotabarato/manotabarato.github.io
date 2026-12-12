@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 14836,
+    "achadosdotb": 14838,
     "canaltechofertas": 14559,
     "cuponomia": 13056,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 159800,
+    "nerdofertas": 159802,
     "achadinhos": 58483,
-    "ninjaofertas": 46584,
+    "ninjaofertas": 46587,
     "ofertasrelampago": 61929,
     "ofertasdodia": 500837,
     "cupomorg": 612,
-    "tudonapromo": 114295,
-    "promodeal": 70632,
-    "grupotempromo": 239377,
-    "grupodepromocoes1": 200868,
-    "lobaopromo": 225027
+    "tudonapromo": 114304,
+    "promodeal": 70641,
+    "grupotempromo": 239385,
+    "grupodepromocoes1": 200873,
+    "lobaopromo": 225034
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -423,7 +423,8 @@
     "ml:MLB66843697": "2026-12-12T13:10:20.153219+00:00",
     "ml:MLBU5331305202": "2026-12-12T13:30:18.567072+00:00",
     "ml:MLB68930584": "2026-12-12T13:50:20.348146+00:00",
-    "ml:MLB18724527": "2026-12-12T14:10:17.558304+00:00"
+    "ml:MLB18724527": "2026-12-12T14:10:17.558304+00:00",
+    "ml:MLB-4085597457": "2026-12-12T14:30:17.437692+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -441,13 +442,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 419,
-      "aprovadas": 105,
+      "lidas": 421,
+      "aprovadas": 106,
       "postadas": 2
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 488,
+      "lidas": 490,
       "aprovadas": 255,
       "postadas": 1
     },
@@ -459,7 +460,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 240,
+      "lidas": 243,
       "aprovadas": 93,
       "postadas": 1
     },
@@ -477,41 +478,37 @@
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 508,
+      "lidas": 517,
       "aprovadas": 100,
       "postadas": 3
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 896,
-      "aprovadas": 473,
-      "postadas": 2
+      "lidas": 905,
+      "aprovadas": 480,
+      "postadas": 3
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 528,
-      "aprovadas": 239,
+      "lidas": 536,
+      "aprovadas": 240,
       "postadas": 1
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 752,
-      "aprovadas": 310,
+      "lidas": 757,
+      "aprovadas": 312,
       "postadas": 11
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 1432,
-      "aprovadas": 691,
+      "lidas": 1439,
+      "aprovadas": 693,
       "postadas": 28
     }
   },
-  "ultimo_post": "2026-12-12T14:10:17.558304+00:00",
+  "ultimo_post": "2026-12-12T14:30:17.437692+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -519,6 +516,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
@@ -607,6 +608,29 @@
         "foto": "https://cdn1.telesco.pe/file/D9ndF9KTeUPY8Aglc0VMxWD4fDJfsxsnG7nI3OzkBLbk2xVuWpU2OZ48PAuHwicnqvHx5i8I5SPzm5SwOuZBJba38ZVzGSu6IGEEmDBxtqXunn4hMulNHmjoFKoGy-lcgWDYM-9ZCL18VNOAbb4nFBmznpcXMDm4n_HYw1BCZObxeWnm4Pp2eY9pqVArMshOO7jKyVgHB833VmLawEhxjBzwR9TduhqlzEuNn9_GYAb30OU8__Lu-EcvTo-mggOm7ARvRQijkNLvlwB_IbRXcGFVFi8JtBVfQzNBuZGVbh1L-syjx_TbSS8Coykt0rv5vCVmT5C0BRLmWhJnxhZPCA.jpg"
       },
       "quando": "2026-12-12T13:10:20.153219+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit com 8 Camisas Sandrini Dry Fit Academia",
+        "preco_de": 249.0,
+        "preco_por": 114.0,
+        "desconto": 54,
+        "cupom": "MODA1212",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3919297417",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-8-camisas-sandrini-dry-fit-masculina-caminhada-academia",
+        "MLB-3919297417"
+      ],
+      "msg": {
+        "id": 114287,
+        "canal": "tudonapromo",
+        "texto": "JÁ PASSOU DA HORA DE RENOVAR AS DE TREINO\nKit com 8 Camisas Sandrini Dry Fit Academia\n💵\nDe R$249 por R$114 pix\n🛒\nhttps://meli.la/1M9Ln2g\n🏷️\nUse o cupom\nMODA1212\nou\nMODANOMELI\n+ Selecione\nPIX",
+        "foto": "https://cdn1.telesco.pe/file/BDxS0TAg4DjChEwWCSLU4tM4k3i03Hp4wXxFT9n9e2Ssc0incjN_ySwNaKZt6O_Zf3kdAymizTIMxH7ERE4X7ZJal5YlK16oN3Ya6V1u2UzuF84G-RRn4i_T04R9jzXspRyiv7cfeLaa1JtWdefV02QNTn4APuJPHL2CLTOIFfD82IXisdS1bIILvPQ7qIM0AA0NFJJrQ14oWZjx1vLDcuuq6NeluCLnMQNCOROS7RdImIylSBbf6LTpwDjcBU2OgfAefKil_ULmlAyx_eh4cY42EAG3TJwjHYdv9mar6f_la3FsfBInmzi_Pbx6kNOFk5BwWE0n_-0hsjVnixnq3Q.jpg"
+      },
+      "quando": "2026-12-12T14:20:16.940270+00:00"
     },
     {
       "dados": {
@@ -929,6 +953,29 @@
     },
     {
       "dados": {
+        "nome": "Jaqueta Puffer Bobojaco",
+        "preco_de": 129.99,
+        "preco_por": 51.94,
+        "desconto": 60,
+        "cupom": "MODA1212",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4720360792",
+      "loja": "mercadolivre",
+      "dado": [
+        "jaqueta-puffer-bobojaco-de-frio-blusa-impermeavel-inverno",
+        "MLB-4720360792"
+      ],
+      "msg": {
+        "id": 225032,
+        "canal": "lobaopromo",
+        "texto": "VENTO NA CARA SÓ SE VOCÊ QUISER\n🧥\nJaqueta Puffer Bobojaco\n💵\nDe R$ 129,99 por R$ 51,94 (-60%) à vista\n🎟️\nResgate o cupom:\nMODA1212\n👉\nhttps://meli.la/1BcmWdA",
+        "foto": "https://cdn1.telesco.pe/file/V0RDN5MqQnqbASH6WnC8cjwktmfFEpAKBEdx9rlqk2CsE7zfccWYgg2pOfvUV3g2mpOQCuAdUFMwAGO8uIoTnd7lmcjlhKmtzABig4wCe76mn7egECDDGA9bMKzxw4LLVqZqdUNU21ZK761NDjLs8rAfMO3pryEneVezdpFKiOwSHlUZIGS7rO_kYH_XJTHCmyKW4G1iYwy9gPzkkb7p5WaYxU6otuZL9ILbzbM54CDj43ljkjw66RCK0kIH0gtBUUGca39qnJuMmWu95-1slEnJAHNqSINCvir-9dCDXVVCxwDOquKrn9DZukHYiXb5b4Mcvt7cIMl_gH0jXTr9Tw.jpg"
+      },
+      "quando": "2026-12-12T14:30:17.437692+00:00"
+    },
+    {
+      "dados": {
         "nome": "FRAN BY FRANCINY EHLKE Base Mate Real Filter M-02",
         "preco_de": 59.9,
         "preco_por": 19.9,
@@ -946,29 +993,6 @@
         "foto": "https://cdn1.telesco.pe/file/gKHJa-21bboHfTwuMPme2Q-QO1xNj6153jqBBdouUiTNFF06SNThwcgs1igiKNGlhnGB0ls6fNZeLadRKXrJAfiu-nx2f4FudkyHYf5icjj1KfNnXoqDnCMokOZdBy3xnyPopIyBRBVZn9g5mDY06mOR36SISyDdNAIoqFJFU_XA6Q15g89YPFIAknxLK1RmmPwbnBHBYribsBQMq1NWlkuesf3IXWtNC7TL_Qjdc3hvmf5PZYuCjqgpuiduXQuDaGa5bgxvaNQro74K83w8_V8Mbcd96zV8a9LMgIJbfALHR1KHrkoLrG5hzcnXtoiUPykFMsqM3O5MhH2UagLVbg.jpg"
       },
       "quando": "2026-12-12T12:50:18.552348+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jaqueta Puffer Bobojaco",
-        "preco_de": 129.0,
-        "preco_por": 51.0,
-        "desconto": 60,
-        "cupom": "MODA1212",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4720360792",
-      "loja": "mercadolivre",
-      "dado": [
-        "jaqueta-puffer-bobojaco-de-frio-blusa-impermeavel-inverno",
-        "MLB-4720360792"
-      ],
-      "msg": {
-        "id": 200861,
-        "canal": "grupodepromocoes1",
-        "texto": "ROUPA DE FRIO SE COMPRA NO VERÃO\nJaqueta Puffer Bobojaco\nDe R$ 129 Por R$ 51 À vista\n💥\nUse o cupom:\nMODA1212\n⚠️\nLoja oficial no ML:\nhttps://meli.la/1eUUy9P\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/tAhz9i8WGAZDQeYB0qrKOBPLgMbhm4GvoCdo6KSfflCBeGQ2kXgciWqyjlCbS3bi4Tn-H0OhD2uqDVDXsljnnhvz3FwvHeXoEtjtCsmwWonUL41X8ePOPPjvnoiK3opNYB66fJ4JUGkmo_22XrXLd4ptn74HQSmww6ioI1yuv7NEEE-IV4A2DxDbpgbMwwauT3Uz98EsxWpgZS2JGN2UajdMP4NKUfRyXvlrEGHiNTSN4-sJGIbEv-Hp2PwJO0rKd80GmOLVgXEsifqrnJ3OXz9qIIK5S2WLHvSTNO2BuHZ6NYTzWCEjKwlvFTt4Z9UqClYNJZEnFk9O1iFUKu6CJw.jpg"
-      },
-      "quando": "2026-12-12T14:00:25.072404+00:00"
     },
     {
       "dados": {
@@ -1256,29 +1280,6 @@
         "foto": "https://cdn1.telesco.pe/file/YsHDZU46-oSJm_4XaoGSnPV1DLfVw4xNo50U3WX526nP1w5peN0Tj6kXIL-dYmj-wHUWsloh3M6hH5RvqNjvRXRz3_6cTWWd0ZF4kgn-mgp6jPpYb-VlPVtWYubrhCVCjiwglwfTqGiXeiD0WargOat5pBdam8NpnfwQLIfIPie6w0qJpgRgQLxJ5Mj02aZYc2uNlVf2wcZGYff3KPOkL08Ks3k0LjXtmNwzr5EXfBEfbxo-1nK0ffYHh0-l5_V0ZTdbkKV1T9rA5cPc_r0YuT988l2lnFBj6_KOMChSJ1ar0loxcDelNK5T6CsG9Wufjok0fNQQDJM2wQelEj9ovw.jpg"
       },
       "quando": "2026-12-12T12:40:23.695287+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 8 Camisas Sandrini Dry Fit Academia",
-        "preco_de": 249.0,
-        "preco_por": 114.0,
-        "desconto": 54,
-        "cupom": "MODA1212",
-        "descricao": null
-      },
-      "chave": "ml:MLB-3919297417",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-8-camisas-sandrini-dry-fit-masculina-caminhada-academia",
-        "MLB-3919297417"
-      ],
-      "msg": {
-        "id": 114287,
-        "canal": "tudonapromo",
-        "texto": "JÁ PASSOU DA HORA DE RENOVAR AS DE TREINO\nKit com 8 Camisas Sandrini Dry Fit Academia\n💵\nDe R$249 por R$114 pix\n🛒\nhttps://meli.la/1M9Ln2g\n🏷️\nUse o cupom\nMODA1212\nou\nMODANOMELI\n+ Selecione\nPIX",
-        "foto": "https://cdn1.telesco.pe/file/BDxS0TAg4DjChEwWCSLU4tM4k3i03Hp4wXxFT9n9e2Ssc0incjN_ySwNaKZt6O_Zf3kdAymizTIMxH7ERE4X7ZJal5YlK16oN3Ya6V1u2UzuF84G-RRn4i_T04R9jzXspRyiv7cfeLaa1JtWdefV02QNTn4APuJPHL2CLTOIFfD82IXisdS1bIILvPQ7qIM0AA0NFJJrQ14oWZjx1vLDcuuq6NeluCLnMQNCOROS7RdImIylSBbf6LTpwDjcBU2OgfAefKil_ULmlAyx_eh4cY42EAG3TJwjHYdv9mar6f_la3FsfBInmzi_Pbx6kNOFk5BwWE0n_-0hsjVnixnq3Q.jpg"
-      },
-      "quando": "2026-12-12T14:20:16.940270+00:00"
     },
     {
       "dados": {
@@ -1666,6 +1667,29 @@
     },
     {
       "dados": {
+        "nome": "Perfume Árabe Rayhaan Pacific Aura Edp 100 Ml Original",
+        "preco_de": null,
+        "preco_por": 223.44,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4832979427",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-arabe-rayhaan-pacific-aura-edp-100-ml-original",
+        "MLBU4832979427"
+      ],
+      "msg": {
+        "id": 70633,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Árabe Rayhaan Pacific Aura Edp 100 Ml Original\nR$ 223,44\nhttps://meli.la/1vQPsfD\nFRAGRÂNCIA ÁRABE PARA USAR EM QUALQUER OCASIÃO\nSábado 12.12 de descontos! Tem cupom e muita oferta boa na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/kjbQ_qmoECsz5Gzi1phLQwbuxZccnuSpYXPrgiBNLDyHYPpGPhkdWNhdmSIDgI1MCKi6hdMBDDmarg1VMvehyPQH9Hg7bDANtjbaMkVq8K1IfzhwMBcTvE_2JZV5Tz830Fz4xHdPUTsOkA4EsRdK2MOPpZQpQATTVqBeN90Sr4ymHP00hfZFpb7HN0NAqLHzJTpthCqigRhiIY8A5IsdYzSD2ezS6JIlbT8Y7eSs5UIeNYY1YhcRrjKMa4QZKSxdzM5UScqWlZNyaqUveD0KIIHcUXPvhk1Jx1x5ieU2chpyfewylXFpc3_yQIDTpjUw8uexzG1uYdIyWMXVujty6g.jpg"
+      },
+      "quando": "2026-12-12T14:30:17.437692+00:00"
+    },
+    {
+      "dados": {
         "nome": "Nescafé Farmers Origins Colombia Cápsulas 10 unidades",
         "preco_de": 23.39,
         "preco_por": 10.44,
@@ -1821,6 +1845,26 @@
         "foto": "https://cdn1.telesco.pe/file/rMKjCMBAnYH0-nr0uU7wuMwdgDosi_eoxZhoIIYUI8dYu6vWi9wCnkMP90satSMb3tvm1_iaETmcefoN-4bWDz9Ie9lRpjWoYKcQEPGB0E-lqYQj6zExjyFKSLNCpHkCNyDdZ3JyxxozU0tD8ITGENOOjrATpsy5TyzjT5yDUNSDfxL0ObBlMRvAfh7j3eFRsB_pYtdEURWY38gfiawn9Ii6NA6Zj_aAf8xOjDTbYwxeVJlrf4SpPPJ2cZ-P1NLB_BVdTrBLUPPq7c8APPZqCO3AEEC7dAoq59QihL591UkLcmE-QIlSv20rG-ylx2gFZ_j6MltmR5Ef5CE7XylJwQ.jpg"
       },
       "quando": "2026-12-12T12:20:17.675095+00:00"
+    },
+    {
+      "dados": {
+        "nome": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
+        "preco_de": null,
+        "preco_por": 114.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BTYCRJSS",
+      "loja": "amazon",
+      "dado": "B0BTYCRJSS",
+      "msg": {
+        "id": 200873,
+        "canal": "grupodepromocoes1",
+        "texto": "‼️\nsoundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA\n💰\nR$ 114 no pix\n‼️\npreto:\nhttps://cacadordelinks.com.br/p/5hjrxk4d\n‼️\nbranco:\nhttps://cacadordelinks.com.br/p/pqqz6qjn\n‼️\nazul:\nhttps://cacadordelinks.com.br/p/o5fzv0jv\n⏰\nVimos esse preço às 11:23. Pode variar na sua conta, região ou se o cupom acabar\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/CeVB7--SheZTcugQ99dXho22DVJueIEd4YHi9ndySBh1dht6YGkPanydRLOB49qQPx1BmsvYPjvEWNzTUzoIJsK91Nr3bqX5lAwtdCwUfyvSezWH5v26vGaqfVLgRarDQNNOAKAsBH1HA_VT5Vd6dxEs6BNbiP5jB8pIxwcqaIENgMUFfu67rSEgzFIL6Y9XLi0bz75e1Sch1qy1HYqpozl06vYpdmRDlVriWCznC-tUCppzki9c4rGM20Hmd_aQFLspx7cgBGXlo5BKG8RS50jq9fegoJgQDT-Vuvdw8l_pflE_Ncl52zGwtXtoLlyP-4ONzHyZSfzs3fzrxJrx6w.jpg"
+      },
+      "quando": "2026-12-12T14:30:17.437692+00:00"
     },
     {
       "dados": {
@@ -2197,6 +2241,26 @@
     },
     {
       "dados": {
+        "nome": "Fire TV Stick 4K – Streaming 4K e Alexa+",
+        "preco_de": null,
+        "preco_por": 389.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GSGYB632",
+      "loja": "amazon",
+      "dado": "B0GSGYB632",
+      "msg": {
+        "id": 14837,
+        "canal": "achadosdotb",
+        "texto": "📺\nFire TV Stick 4K – Streaming 4K e Alexa+\n📉\n32% OFF\nR$ 389,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/0ko\n✨\nStreaming em 4K com HDR10+\n✨\nSuporte a Wi-Fi 6\n✨\nControle remoto por voz com Alexa+\n✖️\nNão permite instalar apps de fontes externas\n✖️\nDepende da loja da Amazon para apps",
+        "foto": "https://cdn1.telesco.pe/file/bYnPQJatqdvK8O3bCUoJSZoWB6LLSjOYlW-wLUS1mjsE6VOMttb63Rzqj7rsFlK8L41gk2kFsOAgBOTcACz6ereBxATZDZL0CrViQWcGznBojENW0O3oiDElOsUBSOCIICvZj7_S6VXWFqRRbAYA2NjAi6oPLal0085gUccT14IMBLrzVCLR4hWYeZE0szk2Y72GWMcCZqzkovMIYJxw36sRNtqRBr0yaRsE8wl8Qd4L3sjKOWXrAh-57T8feFiGLhH9MmJMfvhDN-PgE4P4kswr601Zw3gxq7Gu3tRpCKLcyqCmVBtoxpIH25ZcZhTMjmRXeLw8JQOyKxrasKkgsQ.jpg"
+      },
+      "quando": "2026-12-12T14:30:17.437692+00:00"
+    },
+    {
+      "dados": {
         "nome": "Carregador Geonav 2 USB 10W Bivolt",
         "preco_de": null,
         "preco_por": 21.9,
@@ -2214,72 +2278,6 @@
         "foto": "https://cdn1.telesco.pe/file/CYM7HctSVw_udVvgzlmVdVxx3M8xnSdCkrk3Wz8uc7EACjG12cpWZb8P637Ur253pIGfbFuBi3qKOHyhDiH0VRxl3WGb-NcpSlLy8cnox4XQAqB9Du-KEQ4JMO6BXIA_Re9LTkkns1UoneJ-9OtTkm8wfFLI9_D8ciALvZwPXgYld-twZcps1StfqzX-6of8ZDCyIJT9g0NSEGFsQeg7ZKPZ6es7VvPRHCEDmqAz6Us5lkWtkjO2fGd5LEf6vGmu-7a5YRQDNvDqSy80sxPqtaza9zcoE61i3xrNpCU5gTQevahi5kWOqsjnZAxHg7PhlFdGJI36mfrYGax7yTN38g.jpg"
       },
       "quando": "2026-12-12T11:30:21.591893+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth",
-        "preco_de": null,
-        "preco_por": 827.08,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58270475390",
-      "loja": "shopee",
-      "dado": [
-        "1929663743",
-        "58270475390"
-      ],
-      "msg": {
-        "id": 239355,
-        "canal": "grupotempromo",
-        "texto": "WATCH8 40MM!\nSmartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth\n🔥\nR$ 827,08 no pix\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/6AnIyp1Qbv\n🎟\nResgate todos os cupons da página:\nhttps://s.shopee.com.br/A001RIAvIM",
-        "foto": "https://cdn1.telesco.pe/file/JugJCQSEiEmB7VMUTjwQbFQ0NL-OA0a5713VEJWEIJ_Gki774CpIIlULqlbiNqjWp1ebRY2Mao2xIUc-xG9houaIe1-PpqW_ZV4-2dvZqQtUeG2gVzybR5a4DJ_8ZWDrjBD6tDeJvlFcUNpj8bs9ucyJ-HAbcFFGIOPI-XXfx_WSl5HgAJeVAtVeD0sPciiFcyTHes1w5WaqucPcFpKEhW4xWpyRqkM9Xlv8u2KCaVo23qzWs-uslFZ9dVGdfXqbqiiwh3bRaA5a_HJSu6MGOhIraYkd54_PN9qos1Ren0HPN_D1RllsNXcbvkJSaRDNTXFyDdIk0KCoeVud-d1ZUg.jpg"
-      },
-      "quando": "2026-12-12T13:50:20.348146+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2 Camisa Polo Piquet",
-        "preco_de": 88.9,
-        "preco_por": 56.94,
-        "desconto": 36,
-        "cupom": "MODA1212",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5507084252",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-camisa-polo-piquet-masculina-casual-premium",
-        "MLB-5507084252"
-      ],
-      "msg": {
-        "id": 225020,
-        "canal": "lobaopromo",
-        "texto": "DUAS POLOS PRA TODA OCASIÃO\n👕\nKit 2 Camisa Polo Piquet\n💵\nDe R$ 88,90 por R$ 56,94 (-36%) à vista\n🎟️\nResgate o cupom:\nMODA1212\n👉\nhttps://meli.la/1hjRCvM",
-        "foto": "https://cdn1.telesco.pe/file/noPpjOxanQ2Ou5ShzmEMjYRv2ys4-XQsxvSNx2-pXZc_nkjYWtieS5yBx3KdFM0OBmBxvXPv55VGOmzrbWK6UAZrid8Upo1Lw-YTivmqnrzHWsr5u5exjtvssGvIsDlBmRodbpi6PoEP2JR8id-OdrxF3lbNQ0xsa8rIEa1IqG54shG9sNzQU1oARhtTVusyQttXW5gUgQMkqsKMJM-zzuWQt3gfDOvbW3jeE2iN2FjOhvASfoqmjRfK5axg0Mxw9KRxCWOY9EB-0MUYsCPryIaSgQmZPyQxIcnvTC8ewBt5rS2hMLyUHYM0aLDQyrmUpM8bDXZxDMjUZAtjZBidoQ.jpg"
-      },
-      "quando": "2026-12-12T14:20:16.940270+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Celular Positivo P41 4G Tela 2.4 32MB RAM Dual SIM Preto",
-        "preco_de": null,
-        "preco_por": 161.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BV3FLK6M",
-      "loja": "amazon",
-      "dado": "B0BV3FLK6M",
-      "msg": {
-        "id": 70502,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCelular Positivo P41 4G Tela 2.4 32MB RAM Dual SIM Preto\nR$ 161,00\nhttps://link.amazon/B02WTpSVO\nDOIS CHIPS NO MESMO CELULAR PARA USAR NO DIA A DIA\nOfertas 12.12 e Natal com Cupom é na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/WiV3cxqN5cM6rHsfUuwKT4YfqYjFA6fNvC58ePMGhW8Kys9z65WpfuUGAQ7ZXH67MoE9iUbz1kVdYl9B4jTB_EHRXQvFMr102fJL42dwPv41Aqw_kFE2jLxEzwBFg7KZcLL-KDcir-h58IdgGDaK4Y-tnd7o-MQaFN-igST8390IfX4OwOrOPgDnMbq4TzmnDvQJoutr-hnHQIV3cW4tNoTmnlGb2a6rZQ1vfWHUJFV8gbIXkx1Tazmy9miwD_NhbOZYeEZCamZfxi85EuoVQAqjSAi4VciZbBLGLR8X0IQoHO547flSr8ZqB-bQsOpaHWILHPtiu-FGnzbHlRZ29g.jpg"
-      },
-      "quando": "2026-12-12T09:30:18.593727+00:00"
     }
   ],
   "fila_postados": [
@@ -2350,7 +2348,8 @@
     "shopee:49468944736": "2026-12-12T13:00:29.494068+00:00",
     "ml:MLBU5331305202": "2026-12-12T13:30:18.567072+00:00",
     "ml:MLB68930584": "2026-12-12T13:50:20.348146+00:00",
-    "ml:MLB18724527": "2026-12-12T14:10:17.558304+00:00"
+    "ml:MLB18724527": "2026-12-12T14:10:17.558304+00:00",
+    "ml:MLB-4085597457": "2026-12-12T14:30:17.437692+00:00"
   },
   "threads_postadas": [
     "t01",
