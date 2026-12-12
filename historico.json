@@ -12,7 +12,7 @@
     "ofertasdodia": 500638,
     "cupomorg": 612,
     "tudonapromo": 114176,
-    "promodeal": 70500,
+    "promodeal": 70501,
     "grupotempromo": 239225,
     "grupodepromocoes1": 200803,
     "lobaopromo": 224724
@@ -426,7 +426,8 @@
     "ml:MLB35413857": "2026-12-12T03:50:14.644888+00:00",
     "ml:MLB23249699": "2026-12-12T04:10:15.649108+00:00",
     "shopee:28989018404": "2026-12-12T04:30:16.525235+00:00",
-    "ml:MLB-5408593708": "2026-12-12T04:50:16.257965+00:00"
+    "ml:MLB-5408593708": "2026-12-12T04:50:16.257965+00:00",
+    "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -476,7 +477,7 @@
       "desde": "2026-12-10",
       "lidas": 590,
       "aprovadas": 301,
-      "postadas": 17
+      "postadas": 18
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -486,7 +487,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 764,
+      "lidas": 765,
       "aprovadas": 388,
       "postadas": 2
     },
@@ -509,12 +510,8 @@
       "postadas": 22
     }
   },
-  "ultimo_post": "2026-12-12T09:00:20.281251+00:00",
+  "ultimo_post": "2026-12-12T09:20:20.994783+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -522,55 +519,13 @@
     {
       "loja": "amazon",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
-        "preco_de": 289.99,
-        "preco_por": 111.0,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5532075156",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-kappa-pulse-rx-unissex-corrida-conforto",
-        "MLB-5532075156"
-      ],
-      "msg": {
-        "id": 500586,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Kappa Pulse Rx Unissex Corrida Conforto\n❌\nDe: R$289,99\n✅\nPor: R$111,00\n🔻\n62% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1XY1fVM\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/iS-2yRvbOfZuuL2zQZ73FJNNcNTGFzHIj_ML89QktTiiZOxr78aIyy8Ih-KOsKvBn9qkZ49ZWFNNhgM69jKssltUsc3Ep1EHJnFhmK5ETxSzMYKdngVLPZ05g8NUEPO4mJNHQyR_dabyQ6iPFPTVRbGxYueyargWW8r3nxWdY7P8gwoR_2on8_vi_l6LVuRQg5VpdPpiA7GUV8oJPjbjNANgenyxuhXT-MTWUkh6WVrgifWeImmppIJFm2q4ReYaCC9OtpQU-WskcGo-PCBFXwjT1hrEe-siuVLe-Nl83CxrhEZszZhMyKrELYKxpa3YrFcfpu5b2MtMgR7KiTaQ2w.jpg"
-      },
-      "quando": "2026-12-12T04:30:16.525235+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor LG UltraWide 29\" IPS Full HD 100Hz HDR10",
-        "preco_de": 1651.0,
-        "preco_por": 743.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:54463932042",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "54463932042"
-      ],
-      "msg": {
-        "id": 224580,
-        "canal": "lobaopromo",
-        "texto": "TELA GRANDE PRA TRABALHAR SEM FICAR ALTERNANDO JANELA\n🖥️\nMonitor LG UltraWide 29\" IPS Full HD 100Hz HDR10\n💵\nDe R$ 1.651 por R$ 743 (-55%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/6q2z4n05IJ\nProduto\n👉\nhttps://s.shopee.com.br/4Vf4IV8pUe",
-        "foto": "https://cdn1.telesco.pe/file/RiP2gS-cu8jJbij1kpMZBJ1IjyQAcRgIYYfsORk6L2k_trqmlrObu0ZoCFx7bHHMNrnTpT6WKwDQeILWoCIImTURy-js48oJlNYUw2pzCC3UdxAYrTwVw-Xta3xCiJAHSKB-r2x0mQ-2ItGAJafBEla4BfSsuwZtDi2kV0kYBf337oNdFtNR364far_nTn3CfaatZ8zcUsYTpAy5JBbCxNqyUVxD3Gu7p9q8xFa_LWOMTabf487G0e53Tpm63A0PZPdkVUKGloKLKrt-_mjdORbdvlxz1VaAU2--EyE-Qug8KY-7hIYHavAROoaAuD2pjg26dYDxY4mproKWM0UBSg.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
     {
       "dados": {
         "nome": "Suplemento em pó Darkness Pré Treino Évora sabor Laranja x 300g",
@@ -619,26 +574,26 @@
     },
     {
       "dados": {
-        "nome": "Smart TV HQ 32\" HD",
-        "preco_de": 1199.0,
-        "preco_por": 695.81,
-        "desconto": 42,
+        "nome": "Mouse Sem Fio World of Warcraft Paw3395",
+        "preco_de": null,
+        "preco_por": 129.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:22893854531",
-      "loja": "shopee",
+      "chave": "ml:MLB50518142",
+      "loja": "mercadolivre",
       "dado": [
-        "1388709282",
-        "22893854531"
+        "mouse-gamer-world-of-warcraft-horda-paw3395-vermelho",
+        "MLB50518142"
       ],
       "msg": {
-        "id": 224587,
-        "canal": "lobaopromo",
-        "texto": "ACABOU O CELULAR APOIADO NO TRAVESSEIRO\n📺\nSmart TV HQ 32\" HD\n💵\nDe R$ 1.199 por R$ 695,81 (-42%) no Pix\n🎟️\nResgate o cupom de R$ 110 OFF no anúncio\nhttps://s.shopee.com.br/9KkK3URbSj\nCompre aqui\n👉\nhttps://s.shopee.com.br/6AnIHfdj96?lp=aff",
-        "foto": "https://cdn1.telesco.pe/file/ncShVNxpZgEkF5epFIq8owRKXBFDkgOAo5sTBd3vliUzWqP_YOMLf_gHN9xnGXdiSHYLevKUegS7T_PzCv0nwcgmLDPB5aKuWJDPctZ8EQ-quoHm1mxpfyge3yjqDf1tlM_W6WleUwdW8W7ufJwRENB0Vmu2wx-A9y1lIpCGDMLRNgIvsfWm1qMKm5_twZBMCDt-TBp2fGHaM14UDnsZeDsPOfcNKgmF3BwyDlw6_kvGqTYPaCQERWoa1JkFcal6kjlhr-xYKumUnJvNF9YuHbQwdLm6DGA3paq_wAZZ9O1_r-Hz8kB2FaGfHMZdWz1Av3KM72S5hdhKCiPkZMyY9w.jpg"
+        "id": 500637,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMouse Sem Fio World of Warcraft Paw3395\n❗\n✅\nPor: R$129,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/12KSgzr\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/eV529MbFxSOV0KsudhQWoeeeKPtMjuICsYlUhBTqh_M0Igb6-Qj-0zv2xp44Zxp3rXUoVzZxw_n6bonGvKqEdulzXWZLe-jU5tWDU-cdM-dDs3GaFXG6YxB66cRkrV2oZg7EA83-ICX_Ss1F05oCRxMPNYsfSTjih4ORjzUszIGsJaEKxOFjEk9gZJhZJpObek8LR57eLxXY-v8HPZaxws885xjVR2yLP3MirB3obcef8sbe9nQuXfYZmFEEFF87nTquMbwPQCw6pNHdfpcQlclrdPYZGJPNvfsjRd3NAGVOoOW1u0wuEtf8APm6LQ8swdozHBUATuF65C_yw6vmwg.jpg"
       },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
+      "quando": "2026-12-12T09:10:15.913799+00:00"
     },
     {
       "dados": {
@@ -734,144 +689,6 @@
     },
     {
       "dados": {
-        "nome": "Monitor Gamer LG UltraGear",
-        "preco_de": null,
-        "preco_por": 140.0,
-        "desconto": null,
-        "cupom": "1212D4SH0",
-        "descricao": null
-      },
-      "chave": "shopee:55363931627",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "55363931627"
-      ],
-      "msg": {
-        "id": 46504,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor Gamer LG UltraGear\n™\nCurvo 34\" QuadHD 2K UltraWide 160Hz HDR10\n✅\nR$ 1406\n🎟\nCupom:\n1212D4SH0\nhttps://s.shopee.com.br/2BH7uYAGTC\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/UPIohOi0VM747Kidp34kshdvtxhQGGLp6Quwlo1I0dMJv9ASIrxCPy-JxhVXju3r-ZyaR0JgEpTpo5W40pWysKalBYBUEA15FlI5g-wNi69U_aPdTzFO9UZIhgdk8PP0dX2QJp50pYorH79kAwGyMXKbWScF3hUu1GC1tHibMkM_0yUQuvK9Ru_4Xn9iAfIAwBCRzUGZR1Gr_Kdj0wESEAhqYMvg23KrGFMsFOlUn5UHPZke4Q1MyK2WvzGOhnee_A-fY03KXFrzfZwNGb4MmnrJC2OwMNEVgHVN0f8zdJvwLXX4JGPj-YDftia_cw9287dxfco_LOvxEf9GRR-zdA.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer Curvo ASUS TUF 34\", WQHD, 250Hz, 0.5ms, Fast VA, FreeSync Premium, Altura Ajustável, Preto - VG34WQML5A",
-        "preco_de": null,
-        "preco_por": 152.0,
-        "desconto": null,
-        "cupom": "1212D4SH0",
-        "descricao": null
-      },
-      "chave": "shopee:22699879214",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "22699879214"
-      ],
-      "msg": {
-        "id": 46505,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor Gamer Curvo ASUS TUF 34\", WQHD, 250Hz, 0.5ms, Fast VA, FreeSync Premium, Altura Ajustável, Preto - VG34WQML5A\n✅\nR$ 1526\n🎟\nCupom:\n1212D4SH0\nhttps://s.shopee.com.br/8KrmrDFv18\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/Ihi6rrao2mDsNIu9AeedoYoGsp50B1CTNihXJIBtzEzK9jf_9YK0M6RDZ20c0WnS4obh25T7QsCZ-dNJA4teChQg8iYl6YixLXPuyBZJntwc0AI6GlnWJ7wMyQTTXhiSydpkVqX63XX15gozPIfmg9iO6-AB3_28qKM7ojQBy5BaAsK8TG63VuhbnamxN0LFJBQxzd4enGw_MueVW9BAN1SYX2owkZj-JPUc98qpPTCppEs8R-HMQXTY8YgnY1LvdmS8teApuYMEyQB8CqXk015AbT8UGyHD9XZuucUCjIdm6jGchnk3vcLN3tBBDFvmFTa7KMsu0si6XYYzGRLRKA.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto",
-        "preco_de": null,
-        "preco_por": 295.0,
-        "desconto": null,
-        "cupom": "OQMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4728919283",
-      "loja": "mercadolivre",
-      "dado": [
-        "controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto",
-        "MLB-4728919283"
-      ],
-      "msg": {
-        "id": 159558,
-        "canal": "nerdofertas",
-        "texto": "➡️\nControle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto\n✅\nR$ 295\n😱\n😱\n🏷\nCupom:\nOQMELI\n🛒\nhttps://meli.la/2i7iZdY\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/nLAsxzsbpjdUOH4Hkr8uG9sgzxzpb4ZTNmw7mApE556s0keQVAFxzWre-2hA74UdXz712wAxexsOEaLpVFN-I5vQfcgmev-uyzA0zwFfPAiYtYlcN1oOtS3_31si2GXnzA_0GRdWn751RsuTS7Oam2Zypz8oYy9wl8vtWAysB4QjrfIZ_mcXIIi17UA268lKFncVa0e0dZwHRVL269Fq8gXCh0jrDHXokGexv226a6b8sAEQmUJ1lDQqaxdnwYps4kKXrbpRlOMJqwtjpzzw6gV_9_GYHZrHVLMIYBJGm39pTSsm8hdEjolxUxJcLiF2rTxoYaDiMCYr6SEDqyWh0w.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle Joystick Sem Fio Sony PlayStation 5 Midnight Black Preto",
-        "preco_de": null,
-        "preco_por": 295.0,
-        "desconto": null,
-        "cupom": "OQMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB18010993",
-      "loja": "mercadolivre",
-      "dado": [
-        "controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto",
-        "MLB18010993"
-      ],
-      "msg": {
-        "id": 224590,
-        "canal": "lobaopromo",
-        "texto": "ACHADO DO DIA, SEM EXAGERO\n🎮\nControle Joystick Sem Fio Sony PlayStation 5 Midnight Black Preto\n💵\nR$ 295\n🎟️\nResgate o cupom:\nOQMELI\n👉\nhttps://meli.la/2Y4oQDj",
-        "foto": "https://cdn1.telesco.pe/file/JvZXX3jxMgpP4iu6u5wvWEx2KzXIHnSHZgUbpgxEXm8hC76yCSFCy4_YpS-oTgWBKoAHIAJjErWAhneqWn2tkjqHz5PHq1tNkxgNYF9J7bEZJ8nXItgAOabIt1bV53bxQI7z2Qqgk2MDaC4mezRvUlFj6AGfhXRjvjA-bpCbr_yZlwxpYJZCXisUndqD_k5iYQ7p_6DI0ToAbNyqFaLc-PTPZLFEb2m9_vAWnnADuQ40PSQVCQWs8r0SHZk1m4DdvTWnoTSIoT-ltqlNAlGwaayb2ZWtX-GfAejR5rj5xMKuKm9VSDi6_z4im6QR7Hl-cdqawlEtrmTnQRgoYFmAug.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Acer Aspire 5 R5 5500U Linux 8GB RAM SSD 256GB Tela 15.6\" FHD IPS Prata A515-45-R1AC",
-        "preco_de": null,
-        "preco_por": 255.0,
-        "desconto": null,
-        "cupom": "1212D4SH0",
-        "descricao": null
-      },
-      "chave": "shopee:44708050044",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "44708050044"
-      ],
-      "msg": {
-        "id": 200770,
-        "canal": "grupodepromocoes1",
-        "texto": "🖥️\nNotebook Acer Aspire 5 R5 5500U Linux 8GB RAM SSD 256GB Tela 15.6\" FHD IPS Prata A515-45-R1AC\n💰\nR$ 2551\n🤑\nUse o cupom\n1212D4SH0\n🖥️\nCompre aqui:\nhttps://s.shopee.com.br/9pgadoIiSB\n⏰\nÀs 00:09 estava esse preço para nós. Na sua conta, pode variar com o cupom ou a região\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/I8TSDctHD6VotloQguAs_icyeki58RBb_9zZG7wmp9X80Qcj8ZfLeNrNgoTloOg9Cvtcvkpo6l94GXNMKbWxVV5knBh0leH1qCcWDzg872LSv230qMvHfQ3DNQQL6WbDefD_aINOq4RWvIHmp3SwvTkTB0fy5FO_SVECFnxpEyct5yfBi1NjLv9193GrwFGQJrI-x3PQ4lcrmFsPT3gvWQrSelU2RMwYTQdPsAHgPZz2SOLri07rueyQL-Ez2YBXjzPZckiIYUgF-OIHezARNj28zTkLQ-_LyQry_yDMSZgrgiukFV_AlKa19XEc9m3Syv_MPWsiqsVAQZ1c_wsuWg.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer Curvo AOC AGON QUAD 34\" Ultrawide WQHD 180Hz 0,5ms Base Ajustável U34G4C",
-        "preco_de": null,
-        "preco_por": 128.0,
-        "desconto": null,
-        "cupom": "1212D4SH0",
-        "descricao": null
-      },
-      "chave": "shopee:55450760237",
-      "loja": "shopee",
-      "dado": [
-        "564780452",
-        "55450760237"
-      ],
-      "msg": {
-        "id": 46493,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor Gamer Curvo AOC AGON QUAD 34\" Ultrawide WQHD 180Hz 0,5ms Base Ajustável U34G4C\n✅\nR$ 1287\n🎟\nCupom:\n1212D4SH0\nhttps://s.shopee.com.br/BVifPCa4h\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/E-2S5yEGOfgwmUS5p3XqkpFcjH3STaNyLxRvZbXJ_Wf5ebqe7VVFDDowKnAWHhfraUl5ipQCPj8vnKMHEFEkmBZOKvGejHI9jMtoNsMwifMo6eUTThDyy96OpQ5wUu5uY045ojL1gtlOi_8nO0FvfplrUL-YDL3O0Lff5L2Nvx5tPw5GLhxrczqDDcpTuz6kYrAbhbXW5nV5sWNvLNJLJcrZu-rNnSM12x1RylkCBBQARABWHMtrauuAHS4sFvaSm0K4h0gqo7hPoTKt4vGjWBu68XRGvLd4BmM9rw1s5nDkv8tXaKaPriuM_1A8Mh238c5R6sZ_LfR9a90zu8IkCA.jpg"
-      },
-      "quando": "2026-12-12T03:10:16.290439+00:00"
-    },
-    {
-      "dados": {
         "nome": "Samsung Smart TV 32\" HD 2025",
         "preco_de": 1499.0,
         "preco_por": 889.0,
@@ -958,29 +775,6 @@
     },
     {
       "dados": {
-        "nome": "Calça De Moletom Masculina Essentials No. 1 Logo Puma",
-        "preco_de": 329.0,
-        "preco_por": 110.0,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3729315253",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-de-moletom-masculina-essentials-no-1-logo-puma",
-        "MLBU3729315253"
-      ],
-      "msg": {
-        "id": 224575,
-        "canal": "lobaopromo",
-        "texto": "PUMA NO PRECIN\n👖\nCalça De Moletom Masculina Essentials No. 1 Logo Puma\n💵\nDe R$ 329 por R$ 110 (-67%)\n🎟️\nCupom: Resgate 12% off em Fashion\n👉\nhttps://meli.la/1Ru7sub",
-        "foto": "https://cdn1.telesco.pe/file/DQyjmgYV9qqsO2SgkUfgwAkFcLiypk-UwzJ0-kd43tpe9yqcitFLCtvAeEii1LIRP5JYIm7ST1rzbjWDaAmwFrrez9JJKJ1dQwKDW0tzsuCid1nJ46a1cnz4JLThwytKgljdiYAvOmS5d3LCBVpR9PKdhTNvfToWz7X6hDe5I42d1SRGsul3fe0I1B8D2FDX0_Xuif4WJ5J9b07XG8wcjgeoyisVPP_izTtjH32nejgisk96fptJx2xFKUijCvbJTn6iWS0Z0IxN1DN_Hi6Z1HrqKVbbk9yHpHxcfu2CIjr4S85ww4VpfrB-njdio7YMkpuftn8eahURrOZW8WHrPg.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
-    {
-      "dados": {
         "nome": "Aspirador de Pó Compacto Britânia 3 Acessórios 1250W BAS1430",
         "preco_de": 289.0,
         "preco_por": 119.0,
@@ -1004,29 +798,6 @@
     },
     {
       "dados": {
-        "nome": "Mouse Sem Fio World of Warcraft Paw3395",
-        "preco_de": null,
-        "preco_por": 129.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB50518142",
-      "loja": "mercadolivre",
-      "dado": [
-        "mouse-gamer-world-of-warcraft-horda-paw3395-vermelho",
-        "MLB50518142"
-      ],
-      "msg": {
-        "id": 500637,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMouse Sem Fio World of Warcraft Paw3395\n❗\n✅\nPor: R$129,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/12KSgzr\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/eV529MbFxSOV0KsudhQWoeeeKPtMjuICsYlUhBTqh_M0Igb6-Qj-0zv2xp44Zxp3rXUoVzZxw_n6bonGvKqEdulzXWZLe-jU5tWDU-cdM-dDs3GaFXG6YxB66cRkrV2oZg7EA83-ICX_Ss1F05oCRxMPNYsfSTjih4ORjzUszIGsJaEKxOFjEk9gZJhZJpObek8LR57eLxXY-v8HPZaxws885xjVR2yLP3MirB3obcef8sbe9nQuXfYZmFEEFF87nTquMbwPQCw6pNHdfpcQlclrdPYZGJPNvfsjRd3NAGVOoOW1u0wuEtf8APm6LQ8swdozHBUATuF65C_yw6vmwg.jpg"
-      },
-      "quando": "2026-12-12T09:10:15.913799+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador",
         "preco_de": null,
         "preco_por": 73.0,
@@ -1047,52 +818,6 @@
         "foto": "https://cdn1.telesco.pe/file/cXSD3EPkG2Vl7raKE1ZcqkK-QYJdipJNQ5eT5O9reIDa8bi0drpiizrHSiDoYHVi3-Q2CMRRbqMm4x-MQiX-sq4m1z_WykxxoTAwl8-npXuSg3R-bABJx42snQApWScnXyZO_tN-v8D5vhCP8I6vdNlEiIEgvJA_E6yYEN2PIaqpZq-vGDExaCjMJVXQ3t8J7mrnsZYf2SC43IbIQ_EuWd_KCd3DyhDX3YgrtlrHhlrkf6BHypc8lmJppaBfbsChqEaHa2JY4d_i75byGNpBY2J2uPHtTln_QLTh3b8Ic4g9yuYA98P9WWNbW-phrC7t-0ZHSVGKRf7N43eq6oN7NA.jpg"
       },
       "quando": "2026-12-12T03:50:14.644888+00:00"
-    },
-    {
-      "dados": {
-        "nome": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
-        "preco_de": null,
-        "preco_por": 409.0,
-        "desconto": null,
-        "cupom": "1212D4SH0",
-        "descricao": null
-      },
-      "chave": "shopee:58269935748",
-      "loja": "shopee",
-      "dado": [
-        "1929663743",
-        "58269935748"
-      ],
-      "msg": {
-        "id": 46500,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nPlayStation 5 Slim Disk 1TB 1 Controle Branco Sony\n✅\nR$ 4093\n🎟\nCupom:\n1212D4SH0\nhttps://s.shopee.com.br/20xjJS7etm\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/oo7VR7llpN-ScdWYSTROBXvPecNnJYZDaiZuScN8E-rPvv1Nqj_dFsHSRQdXRbRIeKNOsoqzady2JSvrHV0SfJUwPJIenBxuFxZUQyPxI7OhqmGE7QVXcYA49mDpBakIQLx72xMeSZPJ-whQ15ZTdy94Lbrf0YEkRsxKIwAVrQFkgalbDClbULabWe2874baXE0VgUWsL8WIlNlII0kvdkbIBnjd1k1mSrr3hXuPofoU45i0LAgi_4LWqRaiNl2L3GEt3CLsKOrRVstv_0OLzmvqBAHD4pSbjqxZ4w_osn_Z5Sbua1nrAKVOeckCm38pxRaArXlv1AYGT-YonHJcQw.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo",
-        "preco_de": null,
-        "preco_por": 104.93,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB30144703",
-      "loja": "mercadolivre",
-      "dado": [
-        "parafusadeira-furadeira-de-impacto-the-black-tools-profissional-tb-21px-2-baterias-com-maleta-60hz-amarelo",
-        "MLB30144703"
-      ],
-      "msg": {
-        "id": 159570,
-        "canal": "nerdofertas",
-        "texto": "➡️\nParafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo\n✅\nR$ 104,93\n😱\n😱\n🏷\nCupom:\no 30% OFF pra que resgatou\n🛒\nhttps://meli.la/2gvot1Q\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/piM4cjJ1UoahcPrkPsrHjZE4ZuiQ0utyGGpwAaw6Ntmfc71H26UoLZTTrAOz70y19KHv2nNGzM8tbZgPY0uxktyn56-HJDAI7uQXtQAccWPHn2yfmK5eJgtSqwW9jq4pRyUffIkJISov5QrT6AfhWbGxZQZ4rnKUzq_O-6r3XT-Ng9P1TtsaGBRoQSX-35ykbG7hN9NSsEfHSxM-nUUFJcxLvRu44xt5778AGqYlFDYMXCwjU2VY3_RbeOTOXJ-0GmWuDKXlZIlMQoVSBLSiC6WRohzlfJmL0fZa0gFe21G6_XtBZ5HCGbnW-6b_Om2JkJuZdStIjbzZXwHZw2rDXg.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
     },
     {
       "dados": {
@@ -1245,29 +970,6 @@
         "foto": "https://cdn4.telesco.pe/file/v3lBZ40AVRsQCdMo0_RcHaa2v-4kQXRyYqL9pun0Has-Q89hNRvtixizfOv7REHBXvPiB0WFWXKoNZU8H137CpC3GdTkWhv1Enm9hJ1LxkCpGscIjh_so4myeU6IcO-AGt2OAcDPj6t0gia8moL8ELvzqal4swWhhf6R0fzhzH7-q8rcMeH_7hXDb3Sp1wTlVfaleLI2PlumhMwSpJjDmWBzBgkI2avqy6ylGa91KL5zYH82aRLpsIApJcAHhDvYaNevKdGi_NwFOXqzGBXVdQAh6rEL7BOX-09rTMeTQ5mHeQq1ZZIHdlWTy7uav1Yum196A0T7_Qez5YC4aN3dMw.jpg"
       },
       "quando": "2026-12-12T04:40:23.540805+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Arabe Armaf Club De Nuit Elite Edp 105ml",
-        "preco_de": null,
-        "preco_por": 287.0,
-        "desconto": null,
-        "cupom": "OQMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLBU5202220979",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-arabe-armaf-club-de-nuit-elite-edp-105ml-masculino",
-        "MLBU5202220979"
-      ],
-      "msg": {
-        "id": 200776,
-        "canal": "grupodepromocoes1",
-        "texto": "VOLTOU, ELITE DOS ÁRABES\nPerfume Arabe Armaf Club De Nuit Elite Edp 105ml\nPor R$ 287 à vista\n💥\nUse Cupom:\nOQMELI\n⚠️\nLoja Oficial Lipx no ML\nhttps://meli.la/2o6KHcV\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/AWmlGx9o3lEHHCVbW7Dwe74YbJfuPywgMzREd8rFyLeQgNnAPiEdL4aQ3cH0tHyV2irNl9kI8Pkg2VS-LQZD9VU0md0K486qWpNDiREg9km7iad3TOiI0_02VyITXilM42IL-fBOGpj8LJPSGaY7-wthbuRR-paqpWimNGZGz1-DTxJMWKmJ-qf4E6q6zvLVFuxIvQkC1IzeSZZONe6wyQTc0HLgqbGooKzY4tnpVDJ_d7pVcFFcuh6G0j7-ObgAULVw5R_KesQp3usOMO9RtmJzm0R45PSOkp4cM-8Ravh8JKRPciRHkBl-oPcO3tjZ8EZy8lgZjIpXjXtHz_efow.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
     },
     {
       "dados": {
@@ -1538,29 +1240,6 @@
         "foto": "https://cdn1.telesco.pe/file/jNC18Y4Ycb9AvE3Q-UEhUIYzYLfqCCWeXtUvBJskAjyln0KIqmFUEZopyY0ac1Cf46B7ldHSY1T42MFOf2mOFFwtUWY-cwRjgVU_LvZKuFVtJUzxmM5kxl8d7-7srxQ479MYtiJDU8kuAGJNy3SXFNQMwk1G9xPWqaocgwkjgRXaO10CI-ZU_AzkPJj9PnnMq2OO2irmVyBgN7VSzU_teLlGSe5BaFjvbvyEOoLPXvOLdmhY00GVewKEUS7V9n-ZaoYj5vr6i-MtHDDdq1x19NUtbyrTSxzCIkulV1yWlrUDCPb6Euo9bJiiPWq7Bds75_CtCCGnYZ54GH-PKmThcw.jpg"
       },
       "quando": "2026-12-12T09:00:20.281251+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Flyer Runner Mesh Bdp Puma",
-        "preco_de": null,
-        "preco_por": 139.64,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB65661155",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-flyer-runner-mesh-bdp-puma",
-        "MLB65661155"
-      ],
-      "msg": {
-        "id": 159569,
-        "canal": "nerdofertas",
-        "texto": "➡️\nTênis Flyer Runner Mesh Bdp Puma\n✅\nR$ 139,64\n😱\n😱\n💳\n6x sem juros\n🏷\nCupom:\no 30% OFF pra que resgatou\n🛒\nhttps://meli.la/1rN7YxM\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/qkzHWG95s9GdxlmspuGvdHdl1KSVpRazTlE-eWILXcmNCUly5nUwXuIN_pDOMgXeW6yjXIcXkQhG61ulRaIFZDuwVlNoKF6vLBmS_4_tVgrot6hBvBb_0IFc71zVCWOLfS66_EsdoQaMFziKfqSV0bFqvG6L2GWHHFLJtGiJfKvuMShmCJorizo-LdlyZiIpFntCPt2Hg1IO6VhJr1zHdAnUZRhEqzqAOZ0Pn_Tzn5ROKkB1KRXVy35aN2UcgIeC_aLoHtK6kJON6R3OUjboOdQVL3-ZdTahUg8nLAaqGcJ8JcRgYjDW7BvBqsSYgilaAJp9_XhCYvhro0Q-7VPXcw.jpg"
-      },
-      "quando": "2026-12-12T03:20:16.958570+00:00"
     },
     {
       "dados": {
@@ -1963,7 +1642,8 @@
     "ml:MLB23249699": "2026-12-12T04:10:15.649108+00:00",
     "shopee:28989018404": "2026-12-12T04:30:16.525235+00:00",
     "ml:MLB-5408593708": "2026-12-12T04:50:16.257965+00:00",
-    "amazon:B08VBXJY7P": "2026-12-12T09:00:20.281251+00:00"
+    "amazon:B08VBXJY7P": "2026-12-12T09:00:20.281251+00:00",
+    "ml:MLB-5532075156": "2026-12-12T09:20:20.994783+00:00"
   },
   "threads_postadas": [
     "t01"
