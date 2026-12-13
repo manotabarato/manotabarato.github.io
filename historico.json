@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 14997,
+    "achadosdotb": 14998,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46676,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501460,
+    "ofertasdodia": 501464,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 71020,
-    "grupotempromo": 239417,
-    "grupodepromocoes1": 201126,
-    "lobaopromo": 225766
+    "promodeal": 71024,
+    "grupotempromo": 239418,
+    "grupodepromocoes1": 201128,
+    "lobaopromo": 225772
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -28,8 +28,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B077C2L366": "2026-12-06T12:20:20.727890+00:00",
-    "B0HJ9XLZG5": "2026-12-06T12:20:20.727890+00:00",
     "B08PPKQTFB": "2026-12-06T12:40:17.417026+00:00",
     "B0GKPXSZR6": "2026-12-06T12:40:17.417026+00:00",
     "B0713TJNJ5": "2026-12-06T13:00:34.709156+00:00",
@@ -410,7 +408,8 @@
     "amazon:B07LFFGZ93": "2026-12-13T10:40:20.111786+00:00",
     "ml:MLBU3460372802": "2026-12-13T11:20:18.917813+00:00",
     "ml:MLB48484383": "2026-12-13T11:40:30.230904+00:00",
-    "ml:MLB61642613": "2026-12-13T12:00:18.965741+00:00"
+    "ml:MLB61642613": "2026-12-13T12:00:18.965741+00:00",
+    "amazon:B0GSSDWRZJ": "2026-12-13T12:20:30.431891+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -428,8 +427,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 580,
-      "aprovadas": 148,
+      "lidas": 581,
+      "aprovadas": 149,
       "postadas": 2
     },
     "nerdofertas": {
@@ -458,8 +457,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 940,
-      "aprovadas": 509,
+      "lidas": 943,
+      "aprovadas": 511,
       "postadas": 30
     },
     "tudonapromo": {
@@ -470,35 +469,31 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1284,
-      "aprovadas": 673,
-      "postadas": 8
+      "lidas": 1288,
+      "aprovadas": 675,
+      "postadas": 9
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 568,
+      "lidas": 569,
       "aprovadas": 254,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1008,
+      "lidas": 1010,
       "aprovadas": 423,
       "postadas": 16
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2165,
-      "aprovadas": 1061,
+      "lidas": 2171,
+      "aprovadas": 1065,
       "postadas": 53
     }
   },
-  "ultimo_post": "2026-12-13T12:00:18.965741+00:00",
+  "ultimo_post": "2026-12-13T12:20:30.431891+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": null
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -506,9 +501,59 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "academia"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Whey Protein Fort 3W Vitafor 900g Baunilha",
+        "preco_de": 373.0,
+        "preco_por": 170.0,
+        "desconto": 54,
+        "cupom": "W9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB22336595",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-fort-3w-900g-protein-sabor-baunilha-vitafor",
+        "MLB22336595"
+      ],
+      "msg": {
+        "id": 225770,
+        "canal": "lobaopromo",
+        "texto": "PRA TU BATER A META DA PROTEÍNA\n💪\nWhey Protein Fort 3W Vitafor 900g Baunilha\n💵\nDe R$ 373 por R$ 170 (-54%)\n🎟️\nResgate o cupom:\nW9MELI\n👉\nhttps://meli.la/2xqkcRp",
+        "foto": "https://cdn1.telesco.pe/file/DzghURq2ZGtycZDpI_PP6vRqmpaFkH7Rk3ezyv2g5xJCtXTCJ67kmKkKZ1MtWWHCiSYYaW8q12bKDDzc4b6_19GQDh0iVVFzvcf3jl7yftHpzvMKLcPsD6ZQ9Rc_ZfUA0ubpYNgh7yNVjNw1X0Dy0E6FA2cqZLGkpjpc86EUV6iWLyAHr1Cxa3-Wi56otGA5VgBfgFNOjV9VZeNWFo79F5YF67Wrf1eb_oog6YFNzyTT4Uw5g7vfW_WGb0-sgN6oO3WNTJhx6KndTbxShRT-WespsIcSewU_1SfTixDY3iNFQ7RQ6LG6__EIEKUnzdX0kY6GSRlmxeWZm389FpOr0Q.jpg"
+      },
+      "quando": "2026-12-13T12:20:30.431891+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina Espartanos em Pó 1kg",
+        "preco_de": 197.0,
+        "preco_por": 75.0,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB27290865",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-espartanos-em-po-sem-sabor-x-1kg",
+        "MLB27290865"
+      ],
+      "msg": {
+        "id": 501463,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCreatina Espartanos em Pó 1kg\n❌\nDe: R$197,00\n✅\nPor: R$75,00\n🔻\n62% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2jMp2EA\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/bhNvxnTCUONyUIyR94qINmy201Ie4gkne7KIGmsqUM7uFQKiK_eScIL1fn-XGrPWjCo-BVq67_M7mxmYvTYqzLasYkV13t2pkzZiLhZnFYmZQZ04PAHYJAWWJAe09RiXaZu4v510iPnud0EcHOuoDPxuN9OvzN0OXlKPyvASUb7X6yq1I_bUD6XR75sjpHODBvJUSuFiHG3auxcryzSRcTFwxbMyLpT6znvtH0bFHLLJB3-AhUwCCHudVY_xjxie_bl0fe9TejQ2RQztQl5UsyTU1UCELtR_GQfK9hDGvyghcPkv3CM_UsKKkwhRBqEwRnstp6lClZfNYfbeqA-WYQ.jpg"
+      },
+      "quando": "2026-12-13T12:20:30.431891+00:00"
+    },
     {
       "dados": {
         "nome": "Torradeira Britânia Tosta Pane 3 em 1 Inox 7 Níveis 850W",
@@ -571,26 +616,6 @@
         "foto": "https://cdn1.telesco.pe/file/nvjSzOjX9eY3f-MM5Nab-QFdKBr67FQWaNIbXaRLkkt2MQaNsswVCnzzXxfAbu1E4TwyKcYZP7h37KlUQnqbA561ZPp4E9Ud6Serx7IO3volpNrMU522EP2Bl5poGB45_ziZ3jTcZiwMaKMaAa64lgCGL3vWtbaudj8fIN0lmAUETkrJK1GKIYxtj0qavKoFZ7nBHnNz4__qwNpYL8vDanmZ8dOZYrriq2j7mxCuUPG93ylYbkYFYVuJDZYQ9lrVAhdQh7A0RyrxGmC4IytiJz2ZPYisiw_pXn-XuSKOiUNIvfmXG2SDSxaDDI0LqJTbKWPUkr0wXUyvw200YygFiw.jpg"
       },
       "quando": "2026-12-13T11:40:30.230904+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mor Piscina Inflável 4.600 Litros",
-        "preco_de": null,
-        "preco_por": 228.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B076X7LQV7",
-      "loja": "amazon",
-      "dado": "B076X7LQV7",
-      "msg": {
-        "id": 71016,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMor Piscina Inflável 4.600 Litros\nR$ 228,90\nhttps://www.amazon.com.br/dp/B076X7LQV7?tag=bsc034-20\nDIVERSÃO EM CASA NO VERÃO\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/TLqzfyLYLWNxh-oASkY55anHGDcsrlOAgNUSfNsI6RAHIiy8GFmpfqfa1OrcJNifwkMDZuh_6tmoHRXyccjvkLmvWb29bGaSfVJsFLwAnEFB8gg9MUFzrIHTQFrYHK4Ff2oTPECvHSKY_llf84ub6PrZ_JsdaT5PxTufGENVLL_FgNrem6xSc06zuVU1kxZnP8k-9XhANzWVPumlHVsmQBNsVJJdaib--OnepfXfVMPNSnCoRFot3wjDz0xo6A7VY47QsWrsV_Fr5nqVOQISwemNUUPJbFQzuoprna2JKF3ahSJqw92bWaMabqDAScRza1102aRYV6YPbGUhB4kmhg.jpg"
-      },
-      "quando": "2026-12-13T12:10:19.479040+00:00"
     },
     {
       "dados": {
@@ -706,6 +731,29 @@
     },
     {
       "dados": {
+        "nome": "Panela Pressão Inox 7 Litros Para Fogão A Gás Indução",
+        "preco_de": 499.0,
+        "preco_por": 263.0,
+        "desconto": 47,
+        "cupom": "MELI8T",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5313936731",
+      "loja": "mercadolivre",
+      "dado": [
+        "panela-pressao-inox-7-litros-para-fogao-a-gas-inducao",
+        "MLBU5313936731"
+      ],
+      "msg": {
+        "id": 225769,
+        "canal": "lobaopromo",
+        "texto": "AGORA VOCÊ PERDE O MEDO DE FAZER FEIJÃO\n🍳\nPanela Pressão Inox 7 Litros Para Fogão A Gás Indução\n💵\nDe R$ 499 por R$ 263 (-47%)\n🎟️\nResgate o cupom:\nMELI8T\n👉\nhttps://meli.la/1hhcvXh",
+        "foto": "https://cdn1.telesco.pe/file/vG8qdkuU8fu2rKyBwcNJyEhGjYvAtP30HdYH2DMRFos0Zm_l3q2Urcg2XkPVrWYVGugSpDFpgJyk1O_VjjKN7rrP3d933IlLvQEKCyEpNtQnpQwvCWywOiXpjw7bSkqI7Az6QshKEYOLELmofefSo3sQwdMRaB5Q6HUYZDwcXgL8X6ahmhd47ZbwRDloKUrJGkhIMfP49_gg2pe4E3pUp3SJQcBsdyxt3dwl8XSSZZfpHL10XWT6bfF3ZCGsmZPbBxwf20S-_ayEj6-ZMB0TErh6BPe4EBObnZSuR0OUSENSo-rF7zKbeySgy_wxVZTTusaAAw7ITXhHDbX2lmbysg.jpg"
+      },
+      "quando": "2026-12-13T12:20:30.431891+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ração Pedigree Nutrição Essencial Carne Para Cães Adultos 10.1kg",
         "preco_de": 146.9,
         "preco_por": 81.14,
@@ -746,10 +794,10 @@
     },
     {
       "dados": {
-        "nome": "Intelbras porteiro residencial ipr 1010 preto",
-        "preco_de": 249.0,
-        "preco_por": 118.0,
-        "desconto": 53,
+        "nome": "Intelbras Porteiro Residencial IPR 1010 Preto",
+        "preco_de": null,
+        "preco_por": 118.94,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -760,12 +808,12 @@
         "MLB36303892"
       ],
       "msg": {
-        "id": 501442,
-        "canal": "ofertasdodia",
-        "texto": "💥\nIntelbras porteiro residencial ipr 1010 preto\n❌\nDe: R$249,00\n✅\nPor: R$118,00\n[no pix]\n🔻\n53% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2meaTbh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/mx7LQTnlfIS_qm_6om1pgCVIAODEv196b6JmFJwNMCkj9K7JrDfWtIIgVADZ1cWPZBZJj40aGFOU_ZXvkw5fLaY1n52ilkl1YR93XxsWsYRW07AtIXswVK-VCmYfzqJ6IAkiXKMT1lrlzigWynRJh4VRK6vghgOnnpS-IsVvR34eYhMzzGVB_mLhIab-dsKkKuCFHlYtS6jEV7LCaE5C-cOdakNt1xxPMIXBwPIt8FZKmQ_Vt7euN67c-uQJhaBAgHDCW37iNA1b-kJDY0chlchf6CX5ZJmraIkNnTsqBRuS0Uxzii9YLbih3k6nDaTil22vbdJRPktBPXJRE_8wGA.jpg"
+        "id": 71023,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nIntelbras Porteiro Residencial IPR 1010 Preto\nR$ 118,94\nhttps://meli.la/2M5pibq\nATENDA SEM SAIR DE CASA\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/WrU9AyTamsecWDRNOsId6OVymDOgHAL3ymz6PqEryzeoTCoWIKQpv3gTeWGrnTtC8pOVg-O0lyhgApq_zkmBqS5zvYa3i02VInp9k0BbEabPMD57R2wGSNX_KXO3qcPcCbobQW3xCzZIjmgiL7zFZ3cqpdKLkw9fAHFUtE18OR2rHnVHvlF_dGTj6u3m4oS4Pm3uvWP7DLVbR4vwjGz8StO5mcW3jsqvAKhcz205UQXB0i3dDgs4nXrwdNYK_RCyuQfmd9t72Bq8gjCMroCg3PlghjdfbKFnHBjXeNXX_kYFVqYTCnHmwM1wW0Uy1phL5yKJUUIresvrr1yESotW2w.jpg"
       },
-      "quando": "2026-12-13T11:50:16.294048+00:00"
+      "quando": "2026-12-13T12:20:30.431891+00:00"
     },
     {
       "dados": {
@@ -1021,6 +1069,46 @@
         "foto": null
       },
       "quando": "2026-12-13T12:00:18.965741+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Câmera Intelbras iM6 E27 com Visão 360° e Noturno Colorido",
+        "preco_de": null,
+        "preco_por": 199.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DPJSL6N9",
+      "loja": "amazon",
+      "dado": "B0DPJSL6N9",
+      "msg": {
+        "id": 14998,
+        "canal": "achadosdotb",
+        "texto": "📷\nCâmera Intelbras iM6 E27 com Visão 360° e Noturno Colorido\n📉\n64% OFF\nR$ 199,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/h1e\n✨\nMonitoramento remoto via app Mibo Smart\n✨\nVisão 360° sem pontos cegos com giro controlado\n✨\nImagens coloridas à noite com tecnologia Full Color\n✖️\nDepende de conexão Wi-Fi estável para funcionamento remoto\n✖️\nPode exigir lâmpada E27 para instalação, limitando locais de uso",
+        "foto": "https://cdn1.telesco.pe/file/Mm4ewi_l2bt6EiDpNr4nmvutAmsoAL-9FYH46dAku6Jp9Kd56ZZmnCh_JhpMN4DbneGmRNk388bq6XCDWwpkSqQwx1NuQeoeHy_VeQHYpxjS_hkGXoTRpreocwT7tOpM5uwLfh6nTDo_o_AedHA0f7TZZdzNApZvSvSomUjDwYPvsyOmFaPlLGKWHDDCdqVT2Jrnp99E6c52aY7p_ej9yQ5kTDAmdTRCwWtH16t4PatoaYSx3MFqRJYXx08PLbienU-StZPYlZ8e0jNx6oWtguY_MmC0HQbh5E00a53oRU9NjFDMOJjoRIbVrcXfR-EGukR7laMPUtdguJT6RJBAEg.jpg"
+      },
+      "quando": "2026-12-13T12:20:30.431891+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mor Piscina Inflável 4.600 Litros",
+        "preco_de": null,
+        "preco_por": 228.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B076X7LQV7",
+      "loja": "amazon",
+      "dado": "B076X7LQV7",
+      "msg": {
+        "id": 71016,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMor Piscina Inflável 4.600 Litros\nR$ 228,90\nhttps://www.amazon.com.br/dp/B076X7LQV7?tag=bsc034-20\nDIVERSÃO EM CASA NO VERÃO\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/TLqzfyLYLWNxh-oASkY55anHGDcsrlOAgNUSfNsI6RAHIiy8GFmpfqfa1OrcJNifwkMDZuh_6tmoHRXyccjvkLmvWb29bGaSfVJsFLwAnEFB8gg9MUFzrIHTQFrYHK4Ff2oTPECvHSKY_llf84ub6PrZ_JsdaT5PxTufGENVLL_FgNrem6xSc06zuVU1kxZnP8k-9XhANzWVPumlHVsmQBNsVJJdaib--OnepfXfVMPNSnCoRFot3wjDz0xo6A7VY47QsWrsV_Fr5nqVOQISwemNUUPJbFQzuoprna2JKF3ahSJqw92bWaMabqDAScRza1102aRYV6YPbGUhB4kmhg.jpg"
+      },
+      "quando": "2026-12-13T12:10:19.479040+00:00"
     },
     {
       "dados": {
@@ -1471,6 +1559,29 @@
     },
     {
       "dados": {
+        "nome": "Realme C75 5G, Câmera 50MP, Versão Global, 256GB + 8GB RAM, Proteção IP 69",
+        "preco_de": null,
+        "preco_por": 1465.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23294848375",
+      "loja": "shopee",
+      "dado": [
+        "1263980831",
+        "23294848375"
+      ],
+      "msg": {
+        "id": 501464,
+        "canal": "ofertasdodia",
+        "texto": "💥\n⏰\nRealme C75 5G, Câmera 50MP, Versão Global, 256GB + 8GB RAM, Proteção IP 69\n✅\nPor: R$1.465,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9V3kF3NCwr?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/AAJTEir3e8?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/CPlNXfwag4s4NTZp9pKnI43abD0-4SKRtqjT6Bn_uQyuHi7nqk9URPOgZ-4rigRLMbX6LSZ5zmlUyKC7tvLub2ImRtkfxfcr7q91ua7UzrXrxehsU1YAzG5hkMFlAD-x2Wji1f8goouqLYvKAgL88_v3iaSn2LLjOz-S1RIKyuEcrdj4N4RFzKtbUARz0ToFFPbK-1KOJqjNAA9gwL4UcjN6bZ0M-KFMAvbX_uSEhJKf5Jcsd46NXhVEjxcN6ekrRq7yh2-6Zw6QMvL94ND_y0BKZHfFANiU0HT8_mU2yq153JJZqRcFBcsAgH-tRlpIj1wDcyDdyrdNzSeeTEq04Q.jpg"
+      },
+      "quando": "2026-12-13T12:20:30.431891+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ar Condicionado TCL Inverter 9000 BTU Frio AI Eco SaveIN AI",
         "preco_de": null,
         "preco_por": 1603.0,
@@ -1635,7 +1746,8 @@
     "amazon:B07LFFGZ93": "2026-12-13T10:40:20.111786+00:00",
     "ml:MLBU3460372802": "2026-12-13T11:20:18.917813+00:00",
     "ml:MLB48484383": "2026-12-13T11:40:30.230904+00:00",
-    "ml:MLB61642613": "2026-12-13T12:00:18.965741+00:00"
+    "ml:MLB61642613": "2026-12-13T12:00:18.965741+00:00",
+    "amazon:B0GSSDWRZJ": "2026-12-13T12:20:30.431891+00:00"
   },
   "threads_postadas": [
     "t01",
