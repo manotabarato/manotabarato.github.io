@@ -5,17 +5,17 @@
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160067,
+    "nerdofertas": 160068,
     "achadinhos": 58483,
     "ninjaofertas": 46675,
     "ofertasrelampago": 61937,
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70973,
+    "promodeal": 70974,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201113,
-    "lobaopromo": 225719
+    "lobaopromo": 225720
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -406,7 +406,8 @@
     "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
     "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00",
     "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00",
-    "ml:MLB6087972": "2026-12-13T04:00:21.772557+00:00"
+    "ml:MLB6087972": "2026-12-13T04:00:21.772557+00:00",
+    "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -430,7 +431,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 744,
+      "lidas": 745,
       "aprovadas": 392,
       "postadas": 2
     },
@@ -456,7 +457,7 @@
       "desde": "2026-12-10",
       "lidas": 905,
       "aprovadas": 485,
-      "postadas": 28
+      "postadas": 29
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -466,7 +467,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1237,
+      "lidas": 1238,
       "aprovadas": 652,
       "postadas": 5
     },
@@ -484,17 +485,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2118,
+      "lidas": 2119,
       "aprovadas": 1041,
       "postadas": 50
     }
   },
-  "ultimo_post": "2026-12-13T04:20:31.407896+00:00",
+  "ultimo_post": "2026-12-13T04:40:18.945433+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -502,32 +499,13 @@
     {
       "loja": "amazon",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Camiseta Lupo Dry Fit (3 cores)",
-        "preco_de": 118.0,
-        "preco_por": 59.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5539429429",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-masculina-academia-dry-lupo-blusa-sport-fit",
-        "MLBU5539429429"
-      ],
-      "msg": {
-        "id": 501333,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Lupo Dry Fit (3 cores)\n❌\nDe: R$118,00\n✅\nPor: R$59,00\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1KXHfqA\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/DJH0HW_No2iZ8JDcdCRZIZsn6zJRP8eTnCZ0SGzVX8c4InK0OBrsMAUJKxzKP_VaIeYihpssvbTJ4eWOGenjdRAZTEChrBb7XNJr5_yD6QVqU58KZRSvp1zdr4jJUD5fE-BVe9jwPdXE57j4nRacFXB9w0OIh1yL8d6g3_T3IxLBdGh2q3iG9zvBu44wPW1NlHPI5GXbsiPXucBmhIX1lLHQShjavq2KluKXaj4FuYO7ov4YrNfizj3Y88ieVD6t4yCamYI2PkyDZzonRdKkvEPK8Zh-Bs8EWXFTMqY8GKlNWpZBBukmM-LYWv4aZ9N9qrFOY-3CZ2Z8IJm46zYRRg.jpg"
-      },
-      "quando": "2026-12-13T00:50:19.746468+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Puma Flyer Runner Mesh Bdp",
@@ -691,6 +669,29 @@
     },
     {
       "dados": {
+        "nome": "Perfume Masculino Polo Sport Ralph Lauren Eau de Toilette 100ml",
+        "preco_de": null,
+        "preco_por": 240.08,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB63184696",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-masculino-aromatico-citrico-fresco-e-energizante-eau-de-toilette-polo-sport-ralph-lauren-100ml",
+        "MLB63184696"
+      ],
+      "msg": {
+        "id": 70967,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Masculino Polo Sport Ralph Lauren Eau de Toilette 100ml\nR$ 240,08\nhttps://meli.la/2mcZyAm\nAROMA FRESCO PARA SAIR DE CASA COM CONFIANÇA\nO precinho tá chamando! Cupom e Oferta Boa 12.12 na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/cWwcZU-8kGCO2zVjt5-T7HNDMZNVWwoLZHuRc0Amgax8oNd_mT3dYK9BFmN8iAtMsgHAaqesjG8UlbXnikXADXDc1Pqii0wiQBl6Zoj0Yets4_B2PYcAewzyPK7jHYWEmOP17_jW2TA_tl4yw1Dxzcf6AugzN72KaJib3fYkvX4MW7LkZPKWZ7p4gq1TEupZDYcvyfR7HDVMZDBtGz3hypXcayyLboLt0mWxR2iFA-Nrpa7_ANpwz3f4glSWz5Iuo4YR7O_sQG0Vbi_x-rTRXGUQNec2xebDIgLJUlfu45U8O8O6PpLOZdmaydIF20KKiCmFtOGD-LvN_VMIjGXdVg.jpg"
+      },
+      "quando": "2026-12-13T03:30:18.125200+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra",
         "preco_de": 289.0,
         "preco_por": 129.0,
@@ -734,29 +735,6 @@
         "foto": "https://cdn1.telesco.pe/file/NiNKkAOrx7G5jSzMK1A4vRi-1TmChsu-kLA6-rYrmEW4v30Ff9Ruyg1YPom38Xz-tznZKYcXMmdUwMaLpyG9rZrCVv-SLnagxaWdMc9quwRK0yaRBUPRxo-ddmhB8Y-u5o-W1P92eZl0jnunXCFjtI79jC14HUIxOFHPG8z19CFdCXcCxJJNpWrAToG2SuTd9eD321NOTgdOlinFepsnb6_ScJgGomXT__4fOIWAHkOSvp5Cjg4xOkSIjNDADgdrf9E19W5r_JUsso05Wm-1nIQ-6bcyIl5m-e61WT6FuTcxc7Yby9pkvTl6VvP1l-zVwwzDXIXiqEFs8siXqIdkmA.jpg"
       },
       "quando": "2026-12-13T01:40:15.278597+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Masculino Polo Sport Ralph Lauren Eau de Toilette 100ml",
-        "preco_de": null,
-        "preco_por": 240.08,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB63184696",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-masculino-aromatico-citrico-fresco-e-energizante-eau-de-toilette-polo-sport-ralph-lauren-100ml",
-        "MLB63184696"
-      ],
-      "msg": {
-        "id": 70967,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPerfume Masculino Polo Sport Ralph Lauren Eau de Toilette 100ml\nR$ 240,08\nhttps://meli.la/2mcZyAm\nAROMA FRESCO PARA SAIR DE CASA COM CONFIANÇA\nO precinho tá chamando! Cupom e Oferta Boa 12.12 na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/cWwcZU-8kGCO2zVjt5-T7HNDMZNVWwoLZHuRc0Amgax8oNd_mT3dYK9BFmN8iAtMsgHAaqesjG8UlbXnikXADXDc1Pqii0wiQBl6Zoj0Yets4_B2PYcAewzyPK7jHYWEmOP17_jW2TA_tl4yw1Dxzcf6AugzN72KaJib3fYkvX4MW7LkZPKWZ7p4gq1TEupZDYcvyfR7HDVMZDBtGz3hypXcayyLboLt0mWxR2iFA-Nrpa7_ANpwz3f4glSWz5Iuo4YR7O_sQG0Vbi_x-rTRXGUQNec2xebDIgLJUlfu45U8O8O6PpLOZdmaydIF20KKiCmFtOGD-LvN_VMIjGXdVg.jpg"
-      },
-      "quando": "2026-12-13T03:30:18.125200+00:00"
     },
     {
       "dados": {
@@ -826,29 +804,6 @@
         "foto": "https://cdn1.telesco.pe/file/Q5dKd63Jqq75osgt3w2AlguNbD7aHWF9jtGvI9N4JBcXbTq3vAQ3Jnnc5T5IpZ7DOdKr-noL6ye-nEy8Usr6QnLepXn77FEo86cXmTK7Yf1iUHihONRDPUmek1nERpY8pMTQeOOkUBGwqmFgjwEYfDSw5dSijEgJiiA3bkP70KsWN2DiTASpRBK__gy-xj1VONJGdArE00bWh3KYfKS7aj0zYl9poj_dadyQK7mK6ActcucDd9kYdRInrS3RG_OHrn6OdYw0ZWEnKOJCe6ZxpCxqhWFspGkjdaajp1L8EZd2TVS-7PdnMWdkQxrjEejFzOlK1YiGBuEPn1tybYkCvA.jpg"
       },
       "quando": "2026-12-13T00:50:19.746468+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Hipercalórico Anabolic Mass 3kg Profit Labs",
-        "preco_de": 129.0,
-        "preco_por": 78.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB12406685",
-      "loja": "mercadolivre",
-      "dado": [
-        "anabolic-mass-28500-3kg-profit-labs-sabor-chocolate",
-        "MLB12406685"
-      ],
-      "msg": {
-        "id": 501210,
-        "canal": "ofertasdodia",
-        "texto": "💥\nHipercalórico Anabolic Mass 3kg Profit Labs\n❌\nDe: R$129,00\n✅\nPor: R$78,00\n🔻\n40% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1nwNt79\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dM_pLWDMONBB8oczrwamEBPdCkyCxFEOhrooRFWM_NcSGPvpoD6-jBXWidIh0GW59ZqrmQB5aozTc1ETGxWn8W7lQe0Z4zIvdXNIuzdg0DsRVdrqyEvjhWyT-wRszQKcKWuIb-9au-16-mUyUpBCIjg3nfSWIsR7WtvXwXxxJcsWDSuSGWCrU94SklnWxehdYvMUKUnvI-7MjFskE_vMoAEloAWtwKqMQjV0_CVQJ4bwnXBEKkkGBWPnZp-yf-YqMuaI4CjoxAuUCgpZPI_WpIpp5laArCeenNmYNdGXnGdcfNMT-zS7meNtIztByLSfLxc8CRO4DM25urDWVSGqeQ.jpg"
-      },
-      "quando": "2026-12-12T22:30:19.579023+00:00"
     },
     {
       "dados": {
@@ -1447,6 +1402,29 @@
     },
     {
       "dados": {
+        "nome": "Cueca Boxer Masculina Adulto Reebok Kit 12 Unidades Original",
+        "preco_de": 180.0,
+        "preco_por": 88.0,
+        "desconto": 51,
+        "cupom": "LEVEAGORA35",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4990419816",
+      "loja": "mercadolivre",
+      "dado": [
+        "cueca-boxer-masculina-adulto-reebok-kit-12-unidades-original",
+        "MLB-4990419816"
+      ],
+      "msg": {
+        "id": 225589,
+        "canal": "lobaopromo",
+        "texto": "CUEQUINHA NUNCA É DEMAIS\n🩲\nCueca Boxer Masculina Adulto Reebok Kit 12 Unidades Original\n💵\nDe R$ 180 por R$ 88 (-51%)\n🎟️\nCupom:\nLEVEAGORA35\n👉\nhttps://meli.la/2JDfYUB",
+        "foto": "https://cdn1.telesco.pe/file/EACU-IpVom5kQGdmdgG6X7qnQYvFj0feNZ07J5KX5M2i5bQrBT3zP5vHrKsYlfj6__VABQN0vZjRdsnZAaiavLS1n5r0L2RB3upRn3to9C2WZJmXdWDCiAJeyMRgIjzTtm8A7NFgwqnKwu28jciT9EiAES23vYFfDQg2uqbjFoIxInu6Ud7ZYT7iyRBuqOjBgvbNJAEC-_MQ0SCagkYIyVqwk9onu8kdGLfjjvN3Ma2ZGfXGDGnPRInHltyLHarSzUUwp5zzDhIUozAGKRqUrXTZl-m3SUcmDPPu39RpZZdLWEETSgSFKeVKFpOt-GIQRWmhm65IRD00wkaUMTvUGg.jpg"
+      },
+      "quando": "2026-12-12T23:00:31.675406+00:00"
+    },
+    {
+      "dados": {
         "nome": "Console Nintendo Switch OLED Bundle Super Mario Bros Wonder",
         "preco_de": null,
         "preco_por": 1639.0,
@@ -1490,29 +1468,6 @@
         "foto": "https://cdn1.telesco.pe/file/GxYzNVdALxfJGSOAUwoSoxuTuSkc1ClTdRwPLLrfMfXj2ilgYeyJd0PzsEYza2wo0LeZqr6nD_UT6oZ2B37rFjf_bGQBfbGSOj_DhaN1FkRuaxiPAA-pOJiFD_rWpfGLJtc0Dq-TNw8SuVQ0Mfrxf3puZv4Bd17S-UrHrvoqC9NfYzuEpFNngb68roMDIU_DSNZADXj8QA8YS765opcHq3QuyTG9r2nfE-kLvJeAIoiRyUXcV8c32IFFYJr8ZVpgFp-akuSqkL4Dwg4pe7A2hrOh4xYp0-ID-tlA9wW9ptmLlFQ_kat9ak0odjEbDK7vbUGMRYKW_I9J6qoQtRqWAQ.jpg"
       },
       "quando": "2026-12-13T03:10:13.846232+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cueca Boxer Masculina Adulto Reebok Kit 12 Unidades Original",
-        "preco_de": 180.0,
-        "preco_por": 88.0,
-        "desconto": 51,
-        "cupom": "LEVEAGORA35",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4990419816",
-      "loja": "mercadolivre",
-      "dado": [
-        "cueca-boxer-masculina-adulto-reebok-kit-12-unidades-original",
-        "MLB-4990419816"
-      ],
-      "msg": {
-        "id": 225589,
-        "canal": "lobaopromo",
-        "texto": "CUEQUINHA NUNCA É DEMAIS\n🩲\nCueca Boxer Masculina Adulto Reebok Kit 12 Unidades Original\n💵\nDe R$ 180 por R$ 88 (-51%)\n🎟️\nCupom:\nLEVEAGORA35\n👉\nhttps://meli.la/2JDfYUB",
-        "foto": "https://cdn1.telesco.pe/file/EACU-IpVom5kQGdmdgG6X7qnQYvFj0feNZ07J5KX5M2i5bQrBT3zP5vHrKsYlfj6__VABQN0vZjRdsnZAaiavLS1n5r0L2RB3upRn3to9C2WZJmXdWDCiAJeyMRgIjzTtm8A7NFgwqnKwu28jciT9EiAES23vYFfDQg2uqbjFoIxInu6Ud7ZYT7iyRBuqOjBgvbNJAEC-_MQ0SCagkYIyVqwk9onu8kdGLfjjvN3Ma2ZGfXGDGnPRInHltyLHarSzUUwp5zzDhIUozAGKRqUrXTZl-m3SUcmDPPu39RpZZdLWEETSgSFKeVKFpOt-GIQRWmhm65IRD00wkaUMTvUGg.jpg"
-      },
-      "quando": "2026-12-12T23:00:31.675406+00:00"
     },
     {
       "dados": {
@@ -1880,26 +1835,6 @@
         "foto": "https://cdn1.telesco.pe/file/faHRFrPScEMzHxVkrYVUsl2q9oyrD6mFLq6oUjqHqCr6fhu09aMakPSW62EuWu65UyuD4SKYKtBOVNO82jxZYye6t3NVlu3ASPobqY_K-ZXOKxhAv5B0vrJQjQn3eRoAKAnORvpDXyNm3GIsh0pwGe25Hywh0ouo5rKSsO9w-Uk1Lq5nQZr-or_7OGJnAFSiDzFKWsvZrQMHSzd65QHGO1ilgpzXKmCHWp183Br296EqICtqTA88imn_B3yfjujW_OQXxYQ2a9FeAEQB4IOyG61rGtlR0ph8AG7BaBR3SVSxcT3kXuKwYOUi66pO8KGszup1B5tY4TpCgjleKk4_Uw.jpg"
       },
       "quando": "2026-12-13T00:30:21.338267+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Flash Limp, MOP6065, Mop Spray EVO 2 em 1 com reservatório 380 ml, Verde",
-        "preco_de": 159.0,
-        "preco_por": 63.0,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0F2B7K4FZ",
-      "loja": "amazon",
-      "dado": "B0F2B7K4FZ",
-      "msg": {
-        "id": 501208,
-        "canal": "ofertasdodia",
-        "texto": "💥\nFlash Limp, MOP6065, Mop Spray EVO 2 em 1 com reservatório 380 ml, Verde\n❌\nDe: R$159,00\n✅\nPor: R$63,00\n🔻\n60% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/8qJf8Jyf\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/P05u2iDrCSOF1YpmFFZzh3ytuzXkgxHv47kWY0-YcoFZSA38Zi3jhVYf50Grcf0FsH2k0BvDFGc7DO9kybSrgWCM_Crs4vwmpvVfrV1F3M4Xaiq3kd7w37ENICLrGQAWz7UqfH31s-fudeFdFokHfEhqNJkT9ibiC3xvCFA_3otPUCwKfGrq-e5wqCI9AXv3RwUp4umJmiBZNabBC9jxLcsLj24jmgsNWnH23F_DWw54cW2cvxDo-a_uNHl6-VjPzCPJoRk37fkIow0waHzRbND0OrdSd3Rg_JbtPn5tUqGe05uAHArokgJIojJ_RKr8rt-iwwHXCoyQYsy-vufJQQ.jpg"
-      },
-      "quando": "2026-12-12T22:30:19.579023+00:00"
     },
     {
       "dados": {
@@ -2319,7 +2254,8 @@
     "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00",
     "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00",
     "ml:MLB6087972": "2026-12-13T04:00:21.772557+00:00",
-    "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00"
+    "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
+    "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00"
   },
   "threads_postadas": [
     "t01",
