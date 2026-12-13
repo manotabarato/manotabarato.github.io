@@ -5,17 +5,17 @@
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160091,
+    "nerdofertas": 160092,
     "achadinhos": 58483,
     "ninjaofertas": 46686,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501900,
+    "ofertasdodia": 501904,
     "cupomorg": 612,
-    "tudonapromo": 114534,
-    "promodeal": 71291,
+    "tudonapromo": 114535,
+    "promodeal": 71294,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201374,
-    "lobaopromo": 226100
+    "lobaopromo": 226101
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -383,7 +383,8 @@
     "ml:MLB-4119262869": "2026-12-13T22:20:17.779900+00:00",
     "ml:MLB54552603": "2026-12-13T22:40:20.203058+00:00",
     "ml:MLBU3487064882": "2026-12-13T23:00:20.699977+00:00",
-    "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00"
+    "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
+    "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -407,7 +408,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 768,
+      "lidas": 769,
       "aprovadas": 400,
       "postadas": 2
     },
@@ -431,20 +432,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1176,
-      "aprovadas": 651,
+      "lidas": 1180,
+      "aprovadas": 652,
       "postadas": 38
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 747,
+      "lidas": 748,
       "aprovadas": 125,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1555,
-      "aprovadas": 832,
+      "lidas": 1558,
+      "aprovadas": 833,
       "postadas": 11
     },
     "grupotempromo": {
@@ -461,17 +462,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2499,
+      "lidas": 2500,
       "aprovadas": 1248,
-      "postadas": 66
+      "postadas": 67
     }
   },
-  "ultimo_post": "2026-12-13T23:20:29.857474+00:00",
+  "ultimo_post": "2026-12-13T23:40:25.997079+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "churrasco"
@@ -479,32 +476,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Masculino Park Lifestyle Easy Puma",
-        "preco_de": 549.0,
-        "preco_por": 212.0,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3058722608",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-park-lifestyle-easy-puma",
-        "MLBU3058722608"
-      ],
-      "msg": {
-        "id": 226066,
-        "canal": "lobaopromo",
-        "texto": "NO STYLE DE CRIA\n👟\nTênis Masculino Park Lifestyle Easy Puma\n💵\nDe R$ 549 por R$ 212 (-61%)\n👉\nhttps://meli.la/2kjjCaW",
-        "foto": "https://cdn1.telesco.pe/file/YMES-2TZNlqKiwv5Jkza406s9OPTgAaucQRqTD3cAOKlNSn5OIZ7VCIMdwDphd4God7znUQSaKMtjV8auvcQkS4lCGKCmzEx0EyvleiJqqadqupb2vbZl-nxrDlvNxwyqH6fmtPXiiPffnRdbPzdZa_GSYiHy_0Q0Nx2robjVDPvY897jXa43ufEUQ_DCiO7TweiW9btNL68iTE2S25xr_pRgnISD8yJoksIjhI50vTPMOf2SKHSjRXmW4nMo4ao61N5cgkFsnr0hKrWBgNy1lCv9iVaLn0F2YVxNRcMv-ATO9Trg5F8M5GLoM_XPx51wgSaHb7fVMQB8Vr0Eii2DA.jpg"
-      },
-      "quando": "2026-12-13T22:10:16.517922+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 3 Camiseta Oversized Streetwear Premium Algodão",
@@ -823,26 +801,6 @@
         "foto": "https://cdn1.telesco.pe/file/e2-eAMrETdanqN4RIvAHbuWcB5PyEBDNZuhVOc2jlRLBj7uf-SwO3slM9HsE9O_ZJMzXgS32Mi9t9O6FvKUwkPH8Ec0VBp-pGNvcqJEjXsrn5kkxd5lTECs7QlRUwPQRdrIHmmHqQ7aQg3pD6nRRrlR998SZgfpUIBdvCmsiNo4mrfLFxvrTdcNHL3L3jgvDTp1fLjR1QkDjF7k1cnSUe5hyD9NHHDSckDJM8rkU3Sn715hNzOaP-ANm_ynLCGDdDAWnxj7BJ49rXxXOSZUC2Rlqp_OPV20cOnGn8M9MqiDSYkucWYsOzG2qooXBWSI2wO7mcnDYzHOudfOvXBakIg.jpg"
       },
       "quando": "2026-12-13T18:30:23.464194+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Cool Water Davidoff EDT 125ml",
-        "preco_de": 279.0,
-        "preco_por": 176.0,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B01F2LBFJ6",
-      "loja": "amazon",
-      "dado": "B01F2LBFJ6",
-      "msg": {
-        "id": 501666,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Cool Water Davidoff EDT 125ml\n❌\nDe: R$279,00\n✅\nPor: R$176,00\n🔻\n37% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/r1uM72x7\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/q_wQIQF80nVfYxFCE0sRTuLES95IFXQGsqLIpKawpCpF3AJlKmELqXX6sQGyqcx8cGQOsaCdHnbkckzZjB0nl-ixpikZ-zl8MWPouURGamce6iM1uUfTA-hbMAvO_QC8onHbAOVpFx_5r6SvBBhv2sdrfafjEVOpiWxN7t8k77kJdx8bbxA6gvlrCded_EVP09IwCtvfwVbAyZWRJ-FeWzPGUU4FPlSN4Qj71acDgQNNR2Fff5k01owslJdpsTleO9pW5OykizEVC5affojI-0nez7tuosZHLeDm-vAes_zFzfRfjSZoauFLBkYZ_sk_jsQUmObCdrRTW8xi9iGBpw.jpg"
-      },
-      "quando": "2026-12-13T17:40:19.273984+00:00"
     },
     {
       "dados": {
@@ -1822,10 +1780,10 @@
     },
     {
       "dados": {
-        "nome": "Kit 3 Pares Meias Puma Cano Alto",
-        "preco_de": 129.0,
+        "nome": "Kit 3 Pares Meias Puma Cano Alto Longo Academia Original",
+        "preco_de": null,
         "preco_por": 55.0,
-        "desconto": 57,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1836,12 +1794,12 @@
         "MLB-3547023142"
       ],
       "msg": {
-        "id": 501826,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 3 Pares Meias Puma Cano Alto\n❌\nDe: R$129,00\n✅\nPor: R$55,00\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/19KCrbe\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ImGmbJk8yac0CYISxSdmKqaOvGD4IAJhPr8aMcbJqKrghomnrf1Q5UvmTNgZafF9UQxiNnWLCLPxdLLSp_CHDazLDwzSFi_2bz6uHulOz9W4mq0TsZtvwjbG4gNbfC9DIdRRyXzLZSSR0CAB6YTx7bfxTSi25W4VMKnXo_5F_VIAVYu4HtZ1fnMJIHTZ_fUb6Tn-Lb9gQd-GIb8THAy9NYx9U68JPfdLSoNM8aqZnBpW9LoRXyYGlxQYllTixBnLq5nyhokWlV1N47fVfQDZGtfwj9_YDkg8yPf1O_2QrzUHEroN62vCU2YMjgG5TP3gOMhKh4oKjmHklP5MXfT9wg.jpg"
+        "id": 71293,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nKit 3 Pares Meias Puma Cano Alto Longo Academia Original\nR$ 55,00\nhttps://meli.la/2rE1uNY\nMEIAS NOVAS PARA TREINAR SEM FURO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ADLBDj6_U6d6D7W2NQSwdlyrndo1qMFeBefCaCweiXzR4HceFrdhGwY97hDoqWi9rlEt4z3PxLC36U6RmAQq06-f8N8zApcomwdijIbA-mMy0pLHu_e6-vRPSBeZTyHCZjGoH4Rf9bgpL8LZLlbd4J_rRMUsGwBzQKkxID5gH6x5xCagbGbp_jjXta5CdEVve7ojBY8ESYJxw70CP9w4aXkHj3aGuTx2h1ZOlcoYR-pjex5VA9sAS4gKt8zn3GURGrxvERjyQDsEu9-qadt9QGjs_DbIoEouJmVylteNgIUFiGSkwLWmMkhvsXWPIIKKPt5OnF36zwMIANHL-X21Cw.jpg"
       },
-      "quando": "2026-12-13T21:50:19.361616+00:00"
+      "quando": "2026-12-13T23:40:25.997079+00:00"
     },
     {
       "dados": {
@@ -2279,6 +2237,29 @@
         "foto": "https://cdn1.telesco.pe/file/cIj0iPPaNknb1ICj_DenNSxhH5UOVVx1frtDMyY3tLozfhhfDE5U79oiGPVNhYJQCAnEoKJ7DXUaN6aUbBrw836-puyVqODS7FEZcFCOJ9LCTHEbsa8wft1qDd5WrUDRDbKZzre6ojw_4Kg3UyjVYlhhS69nc8OoOHhMJgxNEdYOXloYUJ-MfbhNoJidYkuytsJpr6SYoEQPArMPIWcFr3fEPaBvBWBv1fi52nS7_kASfLBpseyqEWHc0UtY5IDJUH-w2zgZlQaFQgF3IW16HPecZSgA1WOjFKKKbvJIY6S2589WChprVBnRBjEtIaujradCCRqdP1c5kvJwmr5Muw.jpg"
       },
       "quando": "2026-12-13T23:20:29.857474+00:00"
+    },
+    {
+      "dados": {
+        "nome": "LILYEVE Grow:Turn Brush Ampoule",
+        "preco_de": null,
+        "preco_por": 59.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:27438255053",
+      "loja": "shopee",
+      "dado": [
+        "920292999",
+        "27438255053"
+      ],
+      "msg": {
+        "id": 501904,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLILYEVE Grow:Turn Brush Ampoule\n✅\nPor: R$59,99\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7VIioVc3EJ?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/I8i3C-lMEstJi3VrH_FgTOUwwDLa-6hNyElkT1et96HTBobxJbOEgARvEe8hWUxUskYO2kQwBNWyNfnisML10CKR3GNxP-hFXWEF7J9ahCnyfdx45GaPVFdXIYGpiudI0-wHopyGIWEJYK5GzGskzWWnmMUh0Pv1A8oOF0gj-5cSzFtIH6RtRmBC9Yc2hlMSatDv6od9Tsv0VT6e5PhHflPsGEZpT4SCeMwNxW-WMC9OXy0wS-iLoHHuqPGvtdgHnfS1HApWpDFGovEbmOtfANeN0LQ-HHKhS1WDt8TKsvce3ZjKZYcSlfZVeaWkKHmnmoFN3MzvJfNhRDOJ4x-eHQ.jpg"
+      },
+      "quando": "2026-12-13T23:40:25.997079+00:00"
     }
   ],
   "fila_postados": [
@@ -2435,7 +2416,8 @@
     "ml:MLB-4119262869": "2026-12-13T22:20:17.779900+00:00",
     "ml:MLB54552603": "2026-12-13T22:40:20.203058+00:00",
     "ml:MLBU3487064882": "2026-12-13T23:00:20.699977+00:00",
-    "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00"
+    "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
+    "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2448,7 +2430,8 @@
       "t02",
       "t04",
       "t05",
-      "t06"
+      "t06",
+      "t08"
     ]
   }
 }
