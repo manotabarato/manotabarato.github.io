@@ -12,10 +12,10 @@
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70967,
+    "promodeal": 70968,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201113,
-    "lobaopromo": 225706
+    "lobaopromo": 225711
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -404,7 +404,8 @@
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
     "amazon:B07FN1MZBH": "2026-12-13T02:40:16.736310+00:00",
     "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
-    "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00"
+    "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00",
+    "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -464,7 +465,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1231,
+      "lidas": 1232,
       "aprovadas": 649,
       "postadas": 5
     },
@@ -482,17 +483,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2105,
-      "aprovadas": 1034,
-      "postadas": 47
+      "lidas": 2110,
+      "aprovadas": 1036,
+      "postadas": 48
     }
   },
-  "ultimo_post": "2026-12-13T03:20:18.042179+00:00",
+  "ultimo_post": "2026-12-13T03:40:16.830466+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -500,32 +497,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Mochila Tática Impermeável Militar Reforçada Grande 50litros",
-        "preco_de": 179.0,
-        "preco_por": 93.0,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5004194280",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-tatica-impermeavel-militar-reforcada-grande-50litros",
-        "MLB-5004194280"
-      ],
-      "msg": {
-        "id": 225661,
-        "canal": "lobaopromo",
-        "texto": "NAO VAI TE DEIXAR NA MÃO\n🎒\nMochila Tática Impermeável Militar Reforçada Grande 50litros\n💵\nDe R$ 179 por R$ 93 (-48%)\n👉\nhttps://meli.la/2yQJ5iJ",
-        "foto": "https://cdn1.telesco.pe/file/eoD1Es2mBUo18r2yG1LUJfLiJR_5OInJbrRtC7Ez8XrZATj46kndcOd_-tyL94Sofr1BylEEKxgSE3g_84dJilDQG1oJSTk5WM7ZeI5hxKJ-8Hw9AhCjgNVo9x5115XT3UO5kfdoWY-tpEHp9CEIspZjKSDDgpe-aKjVkKJ68GPCXOJh3CVUbbPwV0qPnJGQfRxEFEJEH1t5Wm8-Cq_WohV-SIgwpgwus1m4Eh0UlDINcc8snk96p0iD_tvh1SwUmXS15zQxDRNZxDjgSfHINx0sGPZzFJCUcBbHTpl4FUfDtjLeNWp3A0XkTl_VjTvCY8YFgZtXxwjvoxleZyPI4g.jpg"
-      },
-      "quando": "2026-12-13T02:00:25.609489+00:00"
-    },
     {
       "dados": {
         "nome": "Camiseta Lupo Dry Fit (3 cores)",
@@ -801,6 +779,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra",
+        "preco_de": 289.0,
+        "preco_por": 129.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-1010954920",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-6-cuecas-lupo-boxer-box-sem-costura-basic-microfibra",
+        "MLB-1010954920"
+      ],
+      "msg": {
+        "id": 225707,
+        "canal": "lobaopromo",
+        "texto": "SUA GAVETA VAI FICAR RENOVADO\n🩲\nKit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra\n💵\nDe R$ 289 por R$ 129 (-55%)\n👉\nhttps://meli.la/2A2Sw1y",
+        "foto": "https://cdn1.telesco.pe/file/enpojbeHmkue3HD6N7_vRM8ILKrFuT4CImMZCvk1IaSXqDpY3GmwegbmgeZI5E-EVKJNFlYHKLkQjX2WNn4v6QLX5sGkKffDXBrV34ZL4rL2Zyqo2W1KZbcRz6QX2GLqBUde9XEh69LP6_cS1mrk2n1rLPVDj1cQpKRrm1eJZEMpnPnQN_JSUTZZDSnwJJSMSQVRM02WC4dqcW5JFg2cpT2ZBH4e44PuC1_HJfSgYNnozHmZPNQyV0nKsz4uiTyC-lh5WFc3V-JcCUpoNt8nAfcRR64hRRYe6Q09A8CF6YaMx5kY7F48M0iKpjrSytTQydcwLz38IIAZgsmKNx-6RA.jpg"
+      },
+      "quando": "2026-12-13T03:40:16.830466+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Masculino Polo Sport Ralph Lauren Eau de Toilette 100ml",
         "preco_de": null,
         "preco_por": 240.08,
@@ -844,6 +845,29 @@
         "foto": "https://cdn1.telesco.pe/file/NiNKkAOrx7G5jSzMK1A4vRi-1TmChsu-kLA6-rYrmEW4v30Ff9Ruyg1YPom38Xz-tznZKYcXMmdUwMaLpyG9rZrCVv-SLnagxaWdMc9quwRK0yaRBUPRxo-ddmhB8Y-u5o-W1P92eZl0jnunXCFjtI79jC14HUIxOFHPG8z19CFdCXcCxJJNpWrAToG2SuTd9eD321NOTgdOlinFepsnb6_ScJgGomXT__4fOIWAHkOSvp5Cjg4xOkSIjNDADgdrf9E19W5r_JUsso05Wm-1nIQ-6bcyIl5m-e61WT6FuTcxc7Yby9pkvTl6VvP1l-zVwwzDXIXiqEFs8siXqIdkmA.jpg"
       },
       "quando": "2026-12-13T01:40:15.278597+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Calça Feminina Plus Size Pantalona Básica Wide Leg Duna",
+        "preco_de": 70.0,
+        "preco_por": 37.0,
+        "desconto": 47,
+        "cupom": "MELICOMPRAAI",
+        "descricao": null
+      },
+      "chave": "ml:MLB-5186898458",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-feminina-plus-size-pantalona-basica-wide-leg-duna",
+        "MLB-5186898458"
+      ],
+      "msg": {
+        "id": 225708,
+        "canal": "lobaopromo",
+        "texto": "PRA ELAS FICAREM MAIS ARRUMADINHAS\n👖\nCalça Feminina Plus Size Pantalona Básica Wide Leg Duna\n💵\nDe R$ 70 por R$ 37 (-47%)\n🎟️\nCupom:\nMELICOMPRAAI\n👉\nhttps://meli.la/31QmGUX",
+        "foto": "https://cdn1.telesco.pe/file/SBpSGGD7QN1JbqrWj66kpWCkOkt7CB5a5h8YylKHGfPnSB3JHvnruHXTzJYFYEYwH8lhwQNAEyIKKP1e1QJxOz4BtfZldxqUuoCXZZAPxIy3tMPFIcXPNZ8whscAAPLA4chuziTgdBaDGBk-iVSBlKNvoS5xet60coeeo_18gwbKVfPDKKCK8PdG_BxYWDrtfxRLbfXPGaOx4I6Sac1sVtRh-2b7YD0p0pkXWLyALRlXlrqXrxqIuHUCqe2cauUBNRCd3bER8ABb7-mdvX50J0JnLfnYWVaYdYoOcAN3oeweIzNb2LfYAiSKlJM-8P1mkKTO15pZx_8x3F9lNHWkBQ.jpg"
+      },
+      "quando": "2026-12-13T03:40:16.830466+00:00"
     },
     {
       "dados": {
@@ -1352,29 +1376,6 @@
         "foto": "https://cdn1.telesco.pe/file/JlB1-FjhIgELIRUP5vj3ecb9QfGT9zdqcnWeWV4HThzSQZe6lTcYGwQaW0DgNDUILg7d00z8H2sm-bAD-pH3v1OpClr4BPBgYC_KqlO58QqocB134ugfs4JQLfP9xAufKhoG6bz0GkZFBb4m7okHiyhIRa1bUjjLgSlB_d5U--tVGCbkcgt9WngaskHqdy0GP8lbh50OvqfHGeItvDH2mW14JWZu_l7GySU7g9JBz4X6LsrqpPev6KroBbdpRioO466WgR80EWK7dPURGk2PHTKvZdeEswKWwavwV5UYve1OnFbE3B9uSTma8QXBGmrDTVinfxo_XoXHWEtdjg1zLg.jpg"
       },
       "quando": "2026-12-13T01:30:23.600321+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Masculina Tactel Jogger Esportiva Slim",
-        "preco_de": 59.99,
-        "preco_por": 28.49,
-        "desconto": 53,
-        "cupom": "SEMPREML",
-        "descricao": null
-      },
-      "chave": "ml:MLBU2990814678",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-masculina-tactel-jogger-esportiva-academia-slim-treino",
-        "MLBU2990814678"
-      ],
-      "msg": {
-        "id": 225524,
-        "canal": "lobaopromo",
-        "texto": "COM ESSE DESCONTO VOCÊ LEVA DUAS E NÃO PASSA APERTO\n👖\nCalça Masculina Tactel Jogger Esportiva Slim\n💵\nDe R$ 59,99 por R$ 28,49 (-53%) à vista\n🎟️\nResgate o cupom:\nSEMPREML\n👉\nhttps://meli.la/1pi7um7",
-        "foto": "https://cdn1.telesco.pe/file/IYo0Hv7O2VWSQMJsGicl02L_wInHG8uS69DvkZy7pVWojDGfdweBxtPw7re1QYoSolHlXTNbjU9sRrvilqI2MXGy3HfrznJXFq5-3_q4E1-R6iXb5_e63uSJuENArYM81-iFUNBTCtiVrOBW4WJEEvFp1bO62EP-0nGELWYZJFElovXjA2KoKJX_O_3PGxJn-_Dl-wZsbzaQaMqs4ucf3NVchvRojql8HyorhsauxAR26XOQbkI6gWTi5eOTRVzzE14uOxJc8TwiaZETYtUT6iVdTJ8TbfTuhxTvvexmkS9WZxNOM4aiJhgdxmsSR9opkCao9s1BKOWX-ilrmb79TA.jpg"
-      },
-      "quando": "2026-12-12T21:30:19.702713+00:00"
     },
     {
       "dados": {
@@ -2392,7 +2393,8 @@
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
     "amazon:B07FN1MZBH": "2026-12-13T02:40:16.736310+00:00",
     "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
-    "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00"
+    "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00",
+    "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00"
   },
   "threads_postadas": [
     "t01",
