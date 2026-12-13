@@ -12,10 +12,10 @@
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70985,
-    "grupotempromo": 239402,
+    "promodeal": 70986,
+    "grupotempromo": 239414,
     "grupodepromocoes1": 201113,
-    "lobaopromo": 225726
+    "lobaopromo": 225727
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -412,7 +412,8 @@
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
     "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
     "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
-    "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00"
+    "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00",
+    "amazon:B07LFFGZ93": "2026-12-13T10:40:20.111786+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -472,15 +473,15 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1249,
+      "lidas": 1250,
       "aprovadas": 655,
       "postadas": 7
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 553,
-      "aprovadas": 247,
-      "postadas": 1
+      "lidas": 565,
+      "aprovadas": 252,
+      "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
@@ -490,17 +491,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2125,
+      "lidas": 2126,
       "aprovadas": 1044,
       "postadas": 52
     }
   },
-  "ultimo_post": "2026-12-13T10:20:25.689776+00:00",
+  "ultimo_post": "2026-12-13T10:40:20.111786+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "eletronicos"
@@ -508,48 +505,95 @@
     {
       "loja": "mercadolivre",
       "categoria": null
+    },
+    {
+      "loja": "amazon",
+      "categoria": "academia"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Nivea Tônico Facial Controle do Brilho 200ml",
-        "preco_de": 32.0,
-        "preco_por": 17.37,
-        "desconto": 46,
+        "nome": "No mercado tá mais de 40 reais",
+        "preco_de": null,
+        "preco_por": 29.9,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B00D76IEJS",
+      "chave": "amazon:B07R1GV92N",
       "loja": "amazon",
-      "dado": "B00D76IEJS",
+      "dado": "B07R1GV92N",
       "msg": {
-        "id": 225723,
-        "canal": "lobaopromo",
-        "texto": "SEU ROSTO NÃO É ESPELHO PRA FICAR BRILHANDO\n🧴\nNivea Tônico Facial Controle do Brilho 200ml\n💵\nDe R$ 32 por R$ 17,37 (-46%)\n↪️\nSelecione \"programe e poupe\". Cancele quando quiser.\n👉\nhttps://amzlink.to/az0WM278vZwgU",
-        "foto": "https://cdn1.telesco.pe/file/ElHogwOConYY4VNvAWyab3CFLd-SwQEVpAyLN61WM8H5AcdRsJblh7a-5aNrlUztAJJV5fVuGBM-N9uGrnBVzFnQsKgkq2kSZgUExt_VYi94R2c7wcddFlaHNuGCdOWZdjfRJgMx3xdObUYi-8q3812XsImQ3cM8oRbYFpW1Wd6vTuVTVYDfebweLcbmDZ-9McSbQL6IqhTJhBcMsDH7KqaKD-_Xrfv3Iz7wYPISCihSij8Il6gGVWpsUxoGOIPJqdQfmZgp5nChJjZ0YGNqQIgNNOGY93uxjbpYXNtXYqjoN0J1JMQ0tMEbmGlAejf6usgULS_vt7aGe7DDIciNdQ.jpg"
+        "id": 239408,
+        "canal": "grupotempromo",
+        "texto": "No mercado tá mais de 40 reais\n😮\nSmirnoff Vodka Nº 21 998ml | Vodka premium triplamente destilada, com sabor suave e versátil.\n🔥\nR$ 29,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/VGwgGgu3Cx",
+        "foto": "https://cdn1.telesco.pe/file/q85rQ-Q2eBEMiNgDBKxLoj8CgGNXtzOLgvNmDhIif6kYHvliimRip_Ne8m7vhkI0go-AoTeSsBHX7UlpU1FzAeJrBP40fAiugf2OMDlJsRO2Uz_gi9dhnPKhkYlfmJL3z5Bt8x0GeNGn1o4HcK_EII0ZAc2Pa7n4jL_VqTwt-RYJGa82NH5BvgKsFBwg3DzX-xSQtdENWYGYyQvYw2TDOOJkS8_miju8Sr5RV5TaEwF4vVgPT9pouBAU1RqjYhFpkX6c7q6Njyja1jeNH0HjL3vlXNF8Cfh0fRqOItJ_cBjdIrH56Naam7S0WSM8YOPx4JrLTLlUip-8pPtp1HUAfw.jpg"
       },
-      "quando": "2026-12-13T10:20:25.689776+00:00"
+      "quando": "2026-12-13T10:40:20.111786+00:00"
     },
     {
       "dados": {
-        "nome": "Pasta de Amendoim Dr. Peanut c/ Whey Protein Bombom Italiano 600g",
-        "preco_de": 48.0,
-        "preco_por": 35.7,
-        "desconto": 26,
+        "nome": "Puro cuidado é muito cheiroso",
+        "preco_de": null,
+        "preco_por": 23.65,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0CN9NZB43",
+      "chave": "amazon:B0HD2DR2YP",
       "loja": "amazon",
-      "dado": "B0CN9NZB43",
+      "dado": "B0HD2DR2YP",
       "msg": {
-        "id": 225722,
-        "canal": "lobaopromo",
-        "texto": "DOCINHO QUE NÃO PESA NA CONSCIÊNCIA\n🥜\nPasta de Amendoim Dr. Peanut c/ Whey Protein Bombom Italiano 600g\n💵\nDe R$ 48 por R$ 35,70 (-26%) no Pix\n👉\nhttps://amzlink.to/az0uq4jOgUZRJ",
-        "foto": "https://cdn1.telesco.pe/file/eeWCy9yGfTiMXeICfdEbhppTbg5kLNW63viMWy02WGaYhVTYe73XYN9yTbu8U-r-KWzi07-VqmXEICP7mJ89phmRNi2ukTtxuUHm6voShP7qBvqXOe0AzTcp8hHSY1Q7-147CDP2O8hXy4ttwuZQ-lYjZFETLDXaQxbMihQvGqTbBoCoGALCIYhsy_l6mJtIYA8iNaODnkxiW2wqY2QQrGQRLBBSKOivVVx-uCLMWq1CltvKTE_7iH4z34y3smdpEPw2proWGiZiSg2vJWkoGFL-tyjpnsee42J8NLOt2XxjHaZ1VBgz5_YOLvQvtxgtVAcMWY-R4zhaboTGt20msQ.jpg"
+        "id": 239409,
+        "canal": "grupotempromo",
+        "texto": "Puro cuidado é muito cheiroso\n🤍\nLava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa\n🔥\nR$ 23,65\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/itr1CQEMLm",
+        "foto": "https://cdn1.telesco.pe/file/CacUYZPLRWB30AcCDIEcvqwWvn_p0uxNCvB5zv4RjE4Facl04JQE3eFj6hde4GPEGIlwsYKUu4wQtEa8d0LN_Zn-_BWh1ZQDo1PjLZ1CvQhshlaMyDex5YatFydxyF_lIgz7fBSe3WGb7ZAt6OsZL1RafvcmkQzWFgkd8JEC5gwqT07C6nRxagljYs7URP2kaM1bDnZZaBmrkxoifHL7NkstC9oDYXSfxjJBvz8QwJSFrzHQCb4YHzpwKy-pHOPWj16phI0HRkL8Im5s_IpV-IsUO3quHOEHf8e3E0ZE-XL3W1-pETtw2TXCtapdyuboIvaGoYTwqUisyw8XmOeSRg.jpg"
       },
-      "quando": "2026-12-13T10:20:25.689776+00:00"
+      "quando": "2026-12-13T10:40:20.111786+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jameson - Whiskey Irlandês, 750 ml",
+        "preco_de": null,
+        "preco_por": 69.09,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07FPW95CM",
+      "loja": "amazon",
+      "dado": "B07FPW95CM",
+      "msg": {
+        "id": 239412,
+        "canal": "grupotempromo",
+        "texto": "Precinho no Jameson!\nJameson - Whiskey Irlandês, 750 ml\n🔥\nR$ 69,09\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/CxQrF0xtp5",
+        "foto": "https://cdn1.telesco.pe/file/LIrPswdBWcU_wracLx2IP6NwQaECwU8CWu7gyJHQs35066z0MxD9uel9xRseiPNGamgvQhzz_LeDmsoq_P4ZRUO7Lfi3v9govEVBjuxwxNUvUL-P2JOqYyJ6BYkkogf6HGBHBdqEPpbQc082aG_wpfdD8a-yKapRjiYC8J1rVpMPijonErlf-yCd5FwTUXnQ_T_NCQWPCjvxKWpAc1ETTeAyQnJyJR2jrlsIj3xkEir3n-xcmzxCgo78yofpiEDemYVaAl88LrGUgnH2i1rxhn3yByDSAt6LDgAA-Q5pc9NyyQlckHRP6F7rUvE_GLoqdsSim1bbgCp2CBnCAIvu2Q.jpg"
+      },
+      "quando": "2026-12-13T10:40:20.111786+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Garrafa Térmica Stanley Quick Flip Rose Quartz 710ml",
+        "preco_de": null,
+        "preco_por": 139.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB46076551",
+      "loja": "mercadolivre",
+      "dado": [
+        "garrafa-termica-stanley-quick-flip-rose-quartz-710ml",
+        "MLB46076551"
+      ],
+      "msg": {
+        "id": 239404,
+        "canal": "grupotempromo",
+        "texto": "A queridinha da Stanley!\nGarrafa Térmica Stanley Quick Flip Rose Quartz 710ml\n🔥\nR$ 139,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/vJsnC36I7A?r=1",
+        "foto": "https://cdn1.telesco.pe/file/fCflCY2EIE8ldD8RXQ9cx6fTKXFtlXj2lCKWqHFy5WQArIUU8IvmMrhGq_3Yo4IfsluAsFDH7MZ1hDFJTBqU_wjn1BDJhL4-SyyldiGT4-dI7Myv4KMS9O3z93F20zB2oCr2__AUyotC9uumjr0wfXHT92ChEdt8Klr0CfohdqmXT3jcKZ9yyNbK9o17w-r7MxgTBP9QUtQWxqG4-eVlDSs1-ujdE2vJ-G1gnoguEF0p6dBJZTmaILqSbsnHDBMpWHhwJQpxdEol9ikGqHIH7B-MXrkyEVJFULX7sw3KQCEAaJSD8h1-S2qs3c-9lqpOlervyMcCDVW1DL3er4Rc4A.jpg"
+      },
+      "quando": "2026-12-13T10:40:20.111786+00:00"
     },
     {
       "dados": {
@@ -692,7 +736,8 @@
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
     "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
     "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
-    "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00"
+    "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00",
+    "amazon:B07LFFGZ93": "2026-12-13T10:40:20.111786+00:00"
   },
   "threads_postadas": [
     "t01",
