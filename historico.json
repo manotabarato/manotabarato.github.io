@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15045,
+    "achadosdotb": 15047,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46686,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501881,
+    "ofertasdodia": 501887,
     "cupomorg": 612,
-    "tudonapromo": 114529,
-    "promodeal": 71283,
+    "tudonapromo": 114532,
+    "promodeal": 71287,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201366,
-    "lobaopromo": 226097
+    "grupodepromocoes1": 201368,
+    "lobaopromo": 226098
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -402,7 +402,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 628,
+      "lidas": 630,
       "aprovadas": 164,
       "postadas": 3
     },
@@ -432,20 +432,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1166,
-      "aprovadas": 646,
+      "lidas": 1169,
+      "aprovadas": 648,
       "postadas": 38
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 742,
+      "lidas": 745,
       "aprovadas": 125,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1547,
-      "aprovadas": 827,
+      "lidas": 1551,
+      "aprovadas": 830,
       "postadas": 11
     },
     "grupotempromo": {
@@ -456,14 +456,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1248,
-      "aprovadas": 560,
+      "lidas": 1250,
+      "aprovadas": 562,
       "postadas": 22
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2496,
-      "aprovadas": 1246,
+      "lidas": 2497,
+      "aprovadas": 1247,
       "postadas": 65
     }
   },
@@ -483,6 +483,72 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Whey Protein Isolado Housewhey Paçoca 900g Sem Glúten WPI",
+        "preco_de": 391.0,
+        "preco_por": 198.0,
+        "desconto": 49,
+        "cupom": "MELIGARANTE25",
+        "descricao": null
+      },
+      "chave": "ml:MLB37007396",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-protein-isolado-housewhey-pacoca-900g-sem-gluten-wpi",
+        "MLB37007396"
+      ],
+      "msg": {
+        "id": 226016,
+        "canal": "lobaopromo",
+        "texto": "ESSE É DO BOM\n💪\nWhey Protein Isolado Housewhey Paçoca 900g Sem Glúten WPI\n💵\nDe R$ 391 por R$ 198 (-49%)\n🎟️\nCupom MELIGARANTE25\n👉\nhttps://meli.la/2mDLYSK",
+        "foto": "https://cdn1.telesco.pe/file/vo3jRv31zyjnxEQT8s2FRbOmt0Mk6cnHk3HQMCuKjyOzNhcoUVguoVwyJM3m1Ji2kyPTOdGH6gHBU4_9CMPZmAc0CxGjyPfgxlzliKEFk1Suxb248nsMUimaLZCZnwnCJf5STdJHzPC5N6sLoBQiJKGh84RqSo1P_KZ8xlSs5ext5nNy_ZW0VY0MHxZJVTc0avGyP_jNhJRudP-FSjdeAzdgLmvyzm3JN-dvLwxFxniFykpYYUg9W_JwXRXU-lRHXQudEEb-HjaE0RKb_-LNix8TCW2Jmnw1wVd9mmgR7qNHLrzFZm4cjUBbzxgaIz3-iVpWyfMQ6KzhCJnoqHwsZg.jpg"
+      },
+      "quando": "2026-12-13T20:10:21.270738+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Feminina Dry Fit Térmica Academia Fitness Koenig",
+        "preco_de": 69.0,
+        "preco_por": 38.0,
+        "desconto": 45,
+        "cupom": "OFERTAJA35",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5119362855",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-feminina-dry-fit-termica-academia-fitness-koenig",
+        "MLBU5119362855"
+      ],
+      "msg": {
+        "id": 226040,
+        "canal": "lobaopromo",
+        "texto": "DE DRY FIT PRA VC IR TREINAR\n💪\nCamiseta Feminina Dry Fit Térmica Academia Fitness Koenig\n💵\nDe R$ 69 por R$ 38 (-45%)\n🎟️\nCupom:\nOFERTAJA35\n👉\nhttps://meli.la/2rake1p",
+        "foto": "https://cdn1.telesco.pe/file/drGb80tiGDH4lz_Fi2bmJtGxWbsTO4WvPWgVMRrvuqm-VFYbQMh8QhQfPi6Ktx-q4RVWX9x7_e7nytbDyisCDdbNQ0Vzf6i3lhDXfvfq_mLgjBRIgpuUw1PJ-6dlE2ODsJK-x4KGpLIObARTtGDqmUzo_IeKJ5u26bchEPi6GXyWACUlLQr4Cig7C7VldFC02Euw5saX4o-fcAmlyLQx7fKeQ-X0Q8yzU8trUCTyhMjKkOA4vATKtV8jvj9woR20ITFvIiNvZeerDfziCNvyUFjiKpWyzz3uUJYDxTFhmIbriZ-gXfI0_IpXJamfbH5qWa6XA-RPte6n9t43-5YknQ.jpg"
+      },
+      "quando": "2026-12-13T21:10:16.308298+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Controle DualSense PS5 Midnight Black",
+        "preco_de": null,
+        "preco_por": 320.23,
+        "desconto": null,
+        "cupom": "ACESSORIOS10",
+        "descricao": null
+      },
+      "chave": "amazon:B0FY6Y9WZT",
+      "loja": "amazon",
+      "dado": "B0FY6Y9WZT",
+      "msg": {
+        "id": 71285,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nControle DualSense PS5 Midnight Black\nR$ 320,23\nhttps://www.amazon.com.br/dp/B0FY6Y9WZT?tag=bsc034-20\nUse o código: ACESSORIOS10\nJOGATIVA SEM PAUSA: MAIS CONFORTO NA MÃO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/m6Jsq2q61szdXnt_x2ZzjohGXWgX_3fYKGa3G2uWy9RIiDv66pxB5yb4rZme7fLGt2_RQAhCaFZbO23WJB4c0q9Uiotcy_fNbTqFpJ3iuji_favKOqbhBSgdueV_xUNp2h_ZtZewNxvxU-QWlZIaR6hjYXJvENcwawvSQqOdxBAu58qrRyxBsv2pY-tn3Z6SldVw3By6HAQkAdMWXjPnjzMDq1we7Ba9c3j2qMerLXJGIMs9ePhCXH9LWMnH6aD6u78fhBLOdr7dFxTC8yFvqCxHYipHt-M378SqnfLLjocTOQjnAsQLhig3fYun0R94I6cdRtHnR1Nz8IGi1UeTdg.jpg"
+      },
+      "quando": "2026-12-13T23:10:18.614511+00:00"
+    },
     {
       "dados": {
         "nome": "Tênis Masculino Park Lifestyle Easy Puma",
@@ -508,26 +574,49 @@
     },
     {
       "dados": {
-        "nome": "Perfume Paco Rabanne One Million 200ml",
-        "preco_de": null,
-        "preco_por": 465.41,
-        "desconto": null,
-        "cupom": "RNMELI",
+        "nome": "Calça Jogger Academia Tactel Com Elastano Com Zíper Treino",
+        "preco_de": 39.9,
+        "preco_por": 22.9,
+        "desconto": 43,
+        "cupom": "MELIOFF35",
         "descricao": null
       },
-      "chave": "ml:MLBU1093721976",
+      "chave": "ml:MLB-5397513762",
       "loja": "mercadolivre",
       "dado": [
-        "one-million-200ml-edt-paco-rabanne-original-selo-adipec-12x-sem-juros",
-        "MLBU1093721976"
+        "calca-academia-tactel-elastano-jogger-ziper-academia-dry-fit",
+        "MLB-5397513762"
       ],
       "msg": {
-        "id": 71283,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPerfume Paco Rabanne One Million 200ml\nR$ 465,41\nhttps://meli.la/1SLMHkt\nUse o código: RNMELI\nSEU PERFUME PARA TODA OCASIÃO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/NHGcTmbYi1cUmuzyFhbqzPDf7KQmYL-MYAT6k3bks3uKTlEvCF12GB-36mbMc1BckRtvYCEdGZ0dfTWquNJ3MeK9lCz7WH4Q19NGtfhnryrThZfKK_kBBHjt9oBVt3akbkZlq6yk0qi-qVNo08swOibh3YqUCqFCYhs34UjwL9ZUTAAis3-Abfd2ZUd80v2bk4OMRIVd0tJbfbxY6M3GHn4p_OYDGbFtb5oLg0pSL5zIOYfjyD1QQO-1docQqKU_VDFxeSoIw7WW07eWrq_xH9jjw5fnnXEzcaztZZjDrnwdEEGVQXr0SnccPXoXG0GjW7d_aGNoCWLMecBHl3vztw.jpg"
+        "id": 226021,
+        "canal": "lobaopromo",
+        "texto": "NESSE PRECINHO AQUI É LOUCURA\n👖\nCalça Jogger Academia Tactel Com Elastano Com Zíper Treino\n💵\nDe R$ 39,90 por R$ 22,90 (-43%) no pix\n🎟️\nCupom:\nMELIOFF35\n👉\nhttps://meli.la/2MRv87u",
+        "foto": "https://cdn1.telesco.pe/file/RLHspLvVeBpSNhkcW0uOJGMrIZGkSHXMmMGU6-V9EWuKdhNHLMxRXZSgw--xf6f-7bROM5xAC8larA73YlY2hsZOZtKEssCvEl_Cvi7Uy8I2CxMnfnlQksZ1u5dnM45ywW5OA26V7NSdjd0cQB2PTZzpYaZgn1hInqjFivwrpjdeuQB_oLmS9vLV5yk5VRIwO_T9ED8lcIaG85cJbAbC56s211bbfubW-RVNwEwUFcUe2tB0aFZl3z8W58ECREnFKEfrdfigxzyocT9--fQNw8iNUWdStmzTUXFB13vDjWEK_iNErBZIA8sF7g4BxXR1q6ca0CtYFhocSHnwssdTmw.jpg"
       },
-      "quando": "2026-12-13T23:00:20.699977+00:00"
+      "quando": "2026-12-13T20:20:30.677858+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg",
+        "preco_de": 178.39,
+        "preco_por": 99.9,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB6087971",
+      "loja": "mercadolivre",
+      "dado": [
+        "proteina-max-titanium-whey-pro-concetrado-em-po-sabor-morango-x-1kg",
+        "MLB6087971"
+      ],
+      "msg": {
+        "id": 201354,
+        "canal": "grupodepromocoes1",
+        "texto": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg\n💵\nDE:\nDe R$ 178,39\n🔥\nPor:\nR$ 99,90\nhttps://meli.la/22XC6mX\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/O48pZJMh6S78Cy17beD48kGbCQVSOcGmhVjWCHuTaokZH4mfBo7F6Pxh6H6RuXodpmwqITzZXGMpJNgcwFb2mhwlYu3KEtRWcFCuWI1tdpdmjv3i-5Uoso8yRMammSFhf4zlt2dSrW9_C7L1iIJRrduWqQhmld70IYGgi0PImhdXCK8W5-J8rp3CHk9ns3YRNLD4cnJp5Gm_OJePpfYKT8APQjNxIiBgnD9jwvNKHpyllrZHZCO9wtR0M63IADPRB2v_SC-MRJUUZsxokHWLEyBBg_D3t97J2R4eONzpF942Dwh1o0DuIQHxCuMpHA5wsJCGgVik7s-sU3Npf4nHcA.jpg"
+      },
+      "quando": "2026-12-13T22:30:18.444418+00:00"
     },
     {
       "dados": {
@@ -551,6 +640,29 @@
         "foto": "https://cdn1.telesco.pe/file/OBcuGWAjLeigTQM5UZUbrI242jzr1KRGEcIyLhtR__VnBG7QDsR6sZ1gods0_kSeiqfJtHmbGCOz-OGXMxPnkp9L80Wep3xNh91n_Z1vSjdq58l5AEmtC3N4XSzqDNbfA344r0H_GECqvOAW-5SZp85HBaksvtdwjDp4r7ZAbQyveHwDvkGKIfZVKTvY3ev2iW7JnU0NmOfjdq2zSrl2X13GANDjlNhtcwbwGHlh4Ej2oLElzjGxegaFQuF8Y5FGw81YNpcBrJ6zg9v009guFtMnbsIQdj3tzbTIT_R8oF_9lCBY4S8jXElkplBLy4_USP0jOjtUbk4p-hPnP8piNA.jpg"
       },
       "quando": "2026-12-13T21:30:18.617557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Proteína +mu Chocowheyfer Em Barra De Proteína Sabor Chocolate Branco 12 Un",
+        "preco_de": 87.0,
+        "preco_por": 51.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19551189",
+      "loja": "mercadolivre",
+      "dado": [
+        "proteina-mu-chocowheyfer-em-barra-de-proteina-sabor-chocolate-branco-12-un",
+        "MLB19551189"
+      ],
+      "msg": {
+        "id": 501836,
+        "canal": "ofertasdodia",
+        "texto": "💥\nProteína +mu Chocowheyfer Em Barra De Proteína Sabor Chocolate Branco 12 Un\n❌\nDe: R$87,00\n✅\nPor: R$51,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1GJFmwv\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/LBPLwkPRKR6Xn0e1QH5vYtlrEnNfWqJ-CAQ08YHOcN10FK_jBBz1ws2ImYh3mg-O2uQtd0KQjYFEgHnxAW3_RtPjdvq6cPu97fTG0IdF2hTNCJ3yvBs1ATi4_VnsfgJsRUZpc090AUVpb7vz5W4vevzy1YR1qCnplAvEZdeCXVsdOyjkr2pjzlMYzqm1aF0Tb4YehYFDrI3kL1Zs9vH665sXXmN-esUQ1pBq4fkSJRfLyFNQEoV39nVY4zhgoTs7Vqvoj8wyImVZUd9-0AXCy5KVaLVz38jH1Ili6_612mnvV106P3fCnWO2QuXC9ueU5ethkc3Iy4CF4-O9dfCj8g.jpg"
+      },
+      "quando": "2026-12-13T22:00:28.006420+00:00"
     },
     {
       "dados": {
@@ -643,52 +755,6 @@
         "foto": "https://cdn1.telesco.pe/file/bmZ_k235RrY1uMyqIfiY2V56_l1BZXJ5bjsRA4bZ3y08rX9lRiWHNQUFv5DdyGGNITQF2fS_zvDA1Zos7byKvaVtGUo-UFWska0K2I8KQxjLu3s4c8koWIB-wbq61K2dqkvRjl6aSjX_VEs5wzWIgr4Rufk4XAjstYeZkreE-L065iaWqV6ygoMTD00vPOxk6CpZCke0RukYWkZBvXvMfLjNHPCVyhzmHp4wCk3dyjtswYfdAtMIGXkgrUgeTN-h0owZWbiPF-1CwgY9Bl5f7nDjORE4bPwFzcK1E5NQu_aWFsv9LI2zrRN0L59Iiceh0tsWLfk8ZUz8HL0g_ELCpA.jpg"
       },
       "quando": "2026-12-13T19:51:10.324876+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whey Protein Isolado Housewhey Paçoca 900g Sem Glúten WPI",
-        "preco_de": 391.0,
-        "preco_por": 198.0,
-        "desconto": 49,
-        "cupom": "MELIGARANTE25",
-        "descricao": null
-      },
-      "chave": "ml:MLB37007396",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-protein-isolado-housewhey-pacoca-900g-sem-gluten-wpi",
-        "MLB37007396"
-      ],
-      "msg": {
-        "id": 226016,
-        "canal": "lobaopromo",
-        "texto": "ESSE É DO BOM\n💪\nWhey Protein Isolado Housewhey Paçoca 900g Sem Glúten WPI\n💵\nDe R$ 391 por R$ 198 (-49%)\n🎟️\nCupom MELIGARANTE25\n👉\nhttps://meli.la/2mDLYSK",
-        "foto": "https://cdn1.telesco.pe/file/vo3jRv31zyjnxEQT8s2FRbOmt0Mk6cnHk3HQMCuKjyOzNhcoUVguoVwyJM3m1Ji2kyPTOdGH6gHBU4_9CMPZmAc0CxGjyPfgxlzliKEFk1Suxb248nsMUimaLZCZnwnCJf5STdJHzPC5N6sLoBQiJKGh84RqSo1P_KZ8xlSs5ext5nNy_ZW0VY0MHxZJVTc0avGyP_jNhJRudP-FSjdeAzdgLmvyzm3JN-dvLwxFxniFykpYYUg9W_JwXRXU-lRHXQudEEb-HjaE0RKb_-LNix8TCW2Jmnw1wVd9mmgR7qNHLrzFZm4cjUBbzxgaIz3-iVpWyfMQ6KzhCJnoqHwsZg.jpg"
-      },
-      "quando": "2026-12-13T20:10:21.270738+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Feminina Dry Fit Térmica Academia Fitness Koenig",
-        "preco_de": 69.0,
-        "preco_por": 38.0,
-        "desconto": 45,
-        "cupom": "OFERTAJA35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU5119362855",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-feminina-dry-fit-termica-academia-fitness-koenig",
-        "MLBU5119362855"
-      ],
-      "msg": {
-        "id": 226040,
-        "canal": "lobaopromo",
-        "texto": "DE DRY FIT PRA VC IR TREINAR\n💪\nCamiseta Feminina Dry Fit Térmica Academia Fitness Koenig\n💵\nDe R$ 69 por R$ 38 (-45%)\n🎟️\nCupom:\nOFERTAJA35\n👉\nhttps://meli.la/2rake1p",
-        "foto": "https://cdn1.telesco.pe/file/drGb80tiGDH4lz_Fi2bmJtGxWbsTO4WvPWgVMRrvuqm-VFYbQMh8QhQfPi6Ktx-q4RVWX9x7_e7nytbDyisCDdbNQ0Vzf6i3lhDXfvfq_mLgjBRIgpuUw1PJ-6dlE2ODsJK-x4KGpLIObARTtGDqmUzo_IeKJ5u26bchEPi6GXyWACUlLQr4Cig7C7VldFC02Euw5saX4o-fcAmlyLQx7fKeQ-X0Q8yzU8trUCTyhMjKkOA4vATKtV8jvj9woR20ITFvIiNvZeerDfziCNvyUFjiKpWyzz3uUJYDxTFhmIbriZ-gXfI0_IpXJamfbH5qWa6XA-RPte6n9t43-5YknQ.jpg"
-      },
-      "quando": "2026-12-13T21:10:16.308298+00:00"
     },
     {
       "dados": {
@@ -804,52 +870,6 @@
     },
     {
       "dados": {
-        "nome": "Calça Jogger Academia Tactel Com Elastano Com Zíper Treino",
-        "preco_de": 39.9,
-        "preco_por": 22.9,
-        "desconto": 43,
-        "cupom": "MELIOFF35",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5397513762",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-academia-tactel-elastano-jogger-ziper-academia-dry-fit",
-        "MLB-5397513762"
-      ],
-      "msg": {
-        "id": 226021,
-        "canal": "lobaopromo",
-        "texto": "NESSE PRECINHO AQUI É LOUCURA\n👖\nCalça Jogger Academia Tactel Com Elastano Com Zíper Treino\n💵\nDe R$ 39,90 por R$ 22,90 (-43%) no pix\n🎟️\nCupom:\nMELIOFF35\n👉\nhttps://meli.la/2MRv87u",
-        "foto": "https://cdn1.telesco.pe/file/RLHspLvVeBpSNhkcW0uOJGMrIZGkSHXMmMGU6-V9EWuKdhNHLMxRXZSgw--xf6f-7bROM5xAC8larA73YlY2hsZOZtKEssCvEl_Cvi7Uy8I2CxMnfnlQksZ1u5dnM45ywW5OA26V7NSdjd0cQB2PTZzpYaZgn1hInqjFivwrpjdeuQB_oLmS9vLV5yk5VRIwO_T9ED8lcIaG85cJbAbC56s211bbfubW-RVNwEwUFcUe2tB0aFZl3z8W58ECREnFKEfrdfigxzyocT9--fQNw8iNUWdStmzTUXFB13vDjWEK_iNErBZIA8sF7g4BxXR1q6ca0CtYFhocSHnwssdTmw.jpg"
-      },
-      "quando": "2026-12-13T20:20:30.677858+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg",
-        "preco_de": 178.39,
-        "preco_por": 99.9,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB6087971",
-      "loja": "mercadolivre",
-      "dado": [
-        "proteina-max-titanium-whey-pro-concetrado-em-po-sabor-morango-x-1kg",
-        "MLB6087971"
-      ],
-      "msg": {
-        "id": 201354,
-        "canal": "grupodepromocoes1",
-        "texto": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg\n💵\nDE:\nDe R$ 178,39\n🔥\nPor:\nR$ 99,90\nhttps://meli.la/22XC6mX\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/O48pZJMh6S78Cy17beD48kGbCQVSOcGmhVjWCHuTaokZH4mfBo7F6Pxh6H6RuXodpmwqITzZXGMpJNgcwFb2mhwlYu3KEtRWcFCuWI1tdpdmjv3i-5Uoso8yRMammSFhf4zlt2dSrW9_C7L1iIJRrduWqQhmld70IYGgi0PImhdXCK8W5-J8rp3CHk9ns3YRNLD4cnJp5Gm_OJePpfYKT8APQjNxIiBgnD9jwvNKHpyllrZHZCO9wtR0M63IADPRB2v_SC-MRJUUZsxokHWLEyBBg_D3t97J2R4eONzpF942Dwh1o0DuIQHxCuMpHA5wsJCGgVik7s-sU3Npf4nHcA.jpg"
-      },
-      "quando": "2026-12-13T22:30:18.444418+00:00"
-    },
-    {
-      "dados": {
         "nome": "Cesto de Roupa Suja Bambu Com Tampa e Alças 50 Litros Grande Organizador Multiuso",
         "preco_de": 189.31,
         "preco_por": 54.9,
@@ -913,6 +933,26 @@
         "foto": "https://cdn1.telesco.pe/file/E5eGK1DFdpDh0MSkjVttbJgF3UWsYJVeV8pJ5y47oBwdDrKx03NnRTei23_NrUdhgh2wPIcdqYfptChRzrpf0d4Yu5IlRxpGpDJj8wcZRTMnmWfD6X6r1zj_XvIdyXjY12uMz9kuc44mfMAQLpaqd_8yzy7cBSks-DUnEFpm5wlK7BsRkZOEYbibGvSQ3ez88b_9B2PR7rbkc--6hMkcL3uHFGrPvMBh3JtJKCU3HBFYfw4JWQpb-GQCg0cAS1MQ1AIgwMr3cmrXndVXIgcYRnvpi9Sgx-gp6ao5XrDQvL4NYgg0mr4ash-Y3LWXRQVARbgkckp6i1L2KX5AG7do4w.jpg"
       },
       "quando": "2026-12-13T21:30:18.617557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone Gamer Havit H2015pro Sem Fio 5 Modos Multiplataforma Preto",
+        "preco_de": null,
+        "preco_por": 293.55,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GPS46D1M",
+      "loja": "amazon",
+      "dado": "B0GPS46D1M",
+      "msg": {
+        "id": 501887,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFone Gamer Havit H2015pro Sem Fio 5 Modos Multiplataforma Preto\n✅\nPor: R$293,55\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/bASbyYb6\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-13T23:10:18.614511+00:00"
     },
     {
       "dados": {
@@ -985,29 +1025,6 @@
     },
     {
       "dados": {
-        "nome": "Faqueiro Aurora 24 Peças Aço Inox Cabo Amadeirado Jogo de Talheres Garfo e Faca Completo Mesa Posta Cozinha Alta Qualidade EPM IMPORTS",
-        "preco_de": 78.43,
-        "preco_por": 54.9,
-        "desconto": 30,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB76231078",
-      "loja": "mercadolivre",
-      "dado": [
-        "faqueiro-aurora-24-pecas-aco-inox-cabo-amadeirado-jogo-de-talheres-garfo-e-faca-completo-mesa-posta-cozinha-alta-qualidade-epm-imports",
-        "MLB76231078"
-      ],
-      "msg": {
-        "id": 201345,
-        "canal": "grupodepromocoes1",
-        "texto": "Faqueiro Aurora 24 Peças Aço Inox Cabo Amadeirado Jogo de Talheres Garfo e Faca Completo Mesa Posta Cozinha Alta Qualidade EPM IMPORTS\n💵\nDE:\nDe R$ 78,43\n🔥\nPor:\nR$ 54,90\nhttps://meli.la/13TvccC\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/LZgEObrrX_Au9FAnuQ4hq4Z_YLRZPgODtZzr--v6Wgpvfhn6ngwYBQxXACMZiKy596zFP1C8ErzNndYlFltaBThXWCv-laWfsvDMSHcVDRVc6dWcyJ2zQjl_5B_KlTjApOustovCVav83_wtjm0V79dK96nc7DV2hTPHtJlban_uhX_yK4cA84MsrFm9D53aZ_qmqhG9pFvlsGcFgyP7RFR_QAAF7R-sVwLnQNOF-Fp3U1MjWWjFIxp3-G_6G2PYISZ-25SJGPTs_RB78qbWsM9SweNVRDPUAkG3TL8C8pBKodzPgsHZQMSwlGkxw9tvcTePbI9IIOs6OnB_WKfScg.jpg"
-      },
-      "quando": "2026-12-13T22:00:28.006420+00:00"
-    },
-    {
-      "dados": {
         "nome": "Perfume Empire Intense Masculina Hinode 100ml",
         "preco_de": 200.0,
         "preco_por": 129.0,
@@ -1031,29 +1048,6 @@
     },
     {
       "dados": {
-        "nome": "Proteína +mu Chocowheyfer Em Barra De Proteína Sabor Chocolate Branco 12 Un",
-        "preco_de": 87.0,
-        "preco_por": 51.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB19551189",
-      "loja": "mercadolivre",
-      "dado": [
-        "proteina-mu-chocowheyfer-em-barra-de-proteina-sabor-chocolate-branco-12-un",
-        "MLB19551189"
-      ],
-      "msg": {
-        "id": 501836,
-        "canal": "ofertasdodia",
-        "texto": "💥\nProteína +mu Chocowheyfer Em Barra De Proteína Sabor Chocolate Branco 12 Un\n❌\nDe: R$87,00\n✅\nPor: R$51,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1GJFmwv\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/LBPLwkPRKR6Xn0e1QH5vYtlrEnNfWqJ-CAQ08YHOcN10FK_jBBz1ws2ImYh3mg-O2uQtd0KQjYFEgHnxAW3_RtPjdvq6cPu97fTG0IdF2hTNCJ3yvBs1ATi4_VnsfgJsRUZpc090AUVpb7vz5W4vevzy1YR1qCnplAvEZdeCXVsdOyjkr2pjzlMYzqm1aF0Tb4YehYFDrI3kL1Zs9vH665sXXmN-esUQ1pBq4fkSJRfLyFNQEoV39nVY4zhgoTs7Vqvoj8wyImVZUd9-0AXCy5KVaLVz38jH1Ili6_612mnvV106P3fCnWO2QuXC9ueU5ethkc3Iy4CF4-O9dfCj8g.jpg"
-      },
-      "quando": "2026-12-13T22:00:28.006420+00:00"
-    },
-    {
-      "dados": {
         "nome": "Bálsamo Pós-Barba Nivea Men 100ml",
         "preco_de": null,
         "preco_por": 26.93,
@@ -1074,6 +1068,29 @@
     },
     {
       "dados": {
+        "nome": "Jogo de Toalhas Banho Velvet 4 Peças Barra Aveludada Toque Macio Alta Absorção Antipiling Altenburg",
+        "preco_de": 132.49,
+        "preco_por": 86.0,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB70040495",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-toalhas-banho-velvet-4-pecas-barra-aveludada-toque-macio-alta-absorcao-antipiling-altenburg",
+        "MLB70040495"
+      ],
+      "msg": {
+        "id": 160080,
+        "canal": "nerdofertas",
+        "texto": "➡️\nJogo de Toalhas Banho Velvet 4 Peças Barra Aveludada Toque Macio Alta Absorção Antipiling Altenburg\n✅\nDe\nDe R$ 132,49\npor\nR$ 86\n😱\n😱\n🏷\nCupom: do anúncio\n🛒\nhttps://meli.la/29wzgiY\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/WpNgEHkJp1-ktpax9BoAjhudEJXvlhJ11I4Ym1Ty6XOpcnFscLqwrkUMmemu3fJuw0c2WjAGkx-8adsKZyQjaoarx4T_6Kga_aL1OqrdP5cQLkjPFipMMCj5WnaxS_2rpCsduucKLwE8NWiVP9y45469iuHd8f4G9ZpysFmdjR3ILIDgLlmDok9qE1J_uwBqAOLEU9O_Ph54eg7gtxHIvgaDW3-weYZGuL3_d5Hjk-INd3OvRq8rlWMBKmJVqz6MAJU1vzL15D714_gQxGsvWDJcx3opSOAf5HKUEx0nwzH5yo9T3M34QI_biWejCBLam-xwlYg3U4jpkN-5RuEJvQ.jpg"
+      },
+      "quando": "2026-12-13T19:31:15.268627+00:00"
+    },
+    {
+      "dados": {
         "nome": "Papel Toalha Snob Multiuso Folha Dupla 360 Toalhas — 3 rolos",
         "preco_de": 25.99,
         "preco_por": 12.24,
@@ -1091,6 +1108,29 @@
         "foto": "https://cdn1.telesco.pe/file/n3WqyXQtsON2lnMrE_GKjGdUjS_KPl0uuNORXxmSNasXwPbTLvlw8FFGZDEIMe-xRGY2g0M58_ND5ZH37cTW5eEJsgauVhLLawpAkCYsYyftnB4CzNgKKVjVvnMa-a7DUn_S8U6SB75NXtak_erciyE10nnWFi0MVFpMLvuFAfbFMpChmP_qPAb3DBdhER1NpFr3DCOlejyU-8ZWo2_QaNntNM0p3d831fUqE1T_-cuzDQbHfieQQphKwkLA3fALZQYqP3ozvctw4UFgHAHpViB5z57EJJMi7Kz08lROxWSF6RRUC-hp4MAV25MwsPfsrfG6xWdu0t393kdajJMfDQ.jpg"
       },
       "quando": "2026-12-13T22:50:19.121151+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lixeira Automática 12 Litros Com Sensor Infravermelho Tampa Para Cozinha Banheiro Escritório Quarto",
+        "preco_de": 118.71,
+        "preco_por": 56.98,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23698853317",
+      "loja": "shopee",
+      "dado": [
+        "1397076460",
+        "23698853317"
+      ],
+      "msg": {
+        "id": 201367,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nLixeira Automática 12 Litros Com Sensor Infravermelho Tampa Para Cozinha Banheiro Escritório Quarto\n💵\nde:\nDe R$ 118,71\n🔥\nPor:\nR$ 56,98\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/115F2bjocW?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/JLEZcr9B8zLLyw82lCDr-MtqbdK4_Gqd1wHRK79gVH_W-tEkRyZi7knDLSrSaROqftQE9m6rSmt_tXb_1i9v8BRpWt-8WUixBCoBpJjBTsD3UQxzkmgC6Hu6gOb83vJW4IkeoHUSpKeLXEqhdST1H_HFiEzKvLF5OpSO_SDw4hDU1tx7RVvG04nMRFw3YyBk2I5n-vnQaN-ZD7qdGPhxMpzTleMrQer_lVTZp6EEySAT9ZkHV0UY3h-W-yZmIMv2Pnq6oHMS8tbHrM6LcmVXA1Y_maBfFplZbwwttSJtbYOGgoFfdp9fb9vd85qqNN3gjyu8yTS7uI02dj1MXuKFAg.jpg"
+      },
+      "quando": "2026-12-13T23:10:18.614511+00:00"
     },
     {
       "dados": {
@@ -1421,6 +1461,29 @@
         "foto": "https://cdn1.telesco.pe/file/mCi_ueB96eJfwU2NOmoktSd_O8r8gMVTycxTSu7OKdiepetSkTHq3iXPmw1ZfI1PbbVuYSYQvm9ui8ISJNpg0_Eap6tRu61f6dnBxi5WplDNcvAMIo0LSnX4nIF360eZMlXmslaF6ToGevuwnPfRhV6M36LNlq7PsrgWinuwgtfQqTtzB7tY3a9s9lzRHWX6bxRVImT7Jd29evOQ_wLjTwU-zrvsgU391e7gWC8-WAiP8IKbTGSn8OLSQy1187jiRGaGG5J0flNarTxcIBh9uN68QKXhrgN4bjw8r6wHtClebHYr_g_llfwtPSzQFgozU9gIIuoAr4278PpMBaPb7g.jpg"
       },
       "quando": "2026-12-13T21:00:23.898667+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Colcha Cobre Leito Bouti Casal Dupla Face com  Viés",
+        "preco_de": 129.91,
+        "preco_por": 68.85,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:10170714204",
+      "loja": "shopee",
+      "dado": [
+        "443253356",
+        "10170714204"
+      ],
+      "msg": {
+        "id": 201368,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nKit Colcha Cobre Leito Bouti Casal Dupla Face com  Viés\n💵\nde:\nDe R$ 129,91\n🔥\nPor:\nR$ 68,85\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/4qHxbmj6n6?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/QYCJDjGs_QS8wtqYpNHgZT3I-xHZ97YRZ1-vweMIzY9_iUgwhk96f4D18cOx6bOS_gPDmULaHxJTmG-lu22OWeo9qdNpDUpukENrMWLpbG3LZZNcGQf0filmRqY8OQVQIC8gJVxR9Ap39u6a-8vVjdjXEcAxXQ4AaUTgg69INTR2h9osekMA7IFPu6Qna9E3FV4_ZIJD7a8PRBK2FmuvuKO2rWPYZZ9mbtf7hubszYHu7B98bA3YLoSvzsjRrYx0GxORFRAVcbPMuZoO4amEFCRaiRu__avHux0i0HFdgz19LVDPxabFrJGiEaqbjgkL8Cwh3_x0K4EmHlLowXtI4Q.jpg"
+      },
+      "quando": "2026-12-13T23:10:18.614511+00:00"
     },
     {
       "dados": {
@@ -1812,6 +1875,29 @@
     },
     {
       "dados": {
+        "nome": "Faqueiro Aurora 24 Peças Aço Inox Cabo Amadeirado Jogo de Talheres Garfo e Faca Completo Mesa Posta Cozinha Alta Qualidade EPM IMPORTS",
+        "preco_de": 78.43,
+        "preco_por": 54.9,
+        "desconto": 30,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB76231078",
+      "loja": "mercadolivre",
+      "dado": [
+        "faqueiro-aurora-24-pecas-aco-inox-cabo-amadeirado-jogo-de-talheres-garfo-e-faca-completo-mesa-posta-cozinha-alta-qualidade-epm-imports",
+        "MLB76231078"
+      ],
+      "msg": {
+        "id": 201345,
+        "canal": "grupodepromocoes1",
+        "texto": "Faqueiro Aurora 24 Peças Aço Inox Cabo Amadeirado Jogo de Talheres Garfo e Faca Completo Mesa Posta Cozinha Alta Qualidade EPM IMPORTS\n💵\nDE:\nDe R$ 78,43\n🔥\nPor:\nR$ 54,90\nhttps://meli.la/13TvccC\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/LZgEObrrX_Au9FAnuQ4hq4Z_YLRZPgODtZzr--v6Wgpvfhn6ngwYBQxXACMZiKy596zFP1C8ErzNndYlFltaBThXWCv-laWfsvDMSHcVDRVc6dWcyJ2zQjl_5B_KlTjApOustovCVav83_wtjm0V79dK96nc7DV2hTPHtJlban_uhX_yK4cA84MsrFm9D53aZ_qmqhG9pFvlsGcFgyP7RFR_QAAF7R-sVwLnQNOF-Fp3U1MjWWjFIxp3-G_6G2PYISZ-25SJGPTs_RB78qbWsM9SweNVRDPUAkG3TL8C8pBKodzPgsHZQMSwlGkxw9tvcTePbI9IIOs6OnB_WKfScg.jpg"
+      },
+      "quando": "2026-12-13T22:00:28.006420+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
         "preco_de": 119.9,
         "preco_por": 78.9,
@@ -1904,26 +1990,26 @@
     },
     {
       "dados": {
-        "nome": "Jogo de Toalhas Banho Velvet 4 Peças Barra Aveludada Toque Macio Alta Absorção Antipiling Altenburg",
-        "preco_de": 132.49,
-        "preco_por": 86.0,
-        "desconto": 35,
+        "nome": "Kit 3x Magnésio e Inositol Taurina Melatonina 210g Bodyaction",
+        "preco_de": 272.55,
+        "preco_por": 132.05,
+        "desconto": 52,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB70040495",
-      "loja": "mercadolivre",
+      "chave": "shopee:23494418394",
+      "loja": "shopee",
       "dado": [
-        "jogo-de-toalhas-banho-velvet-4-pecas-barra-aveludada-toque-macio-alta-absorcao-antipiling-altenburg",
-        "MLB70040495"
+        "443076516",
+        "23494418394"
       ],
       "msg": {
-        "id": 160080,
-        "canal": "nerdofertas",
-        "texto": "➡️\nJogo de Toalhas Banho Velvet 4 Peças Barra Aveludada Toque Macio Alta Absorção Antipiling Altenburg\n✅\nDe\nDe R$ 132,49\npor\nR$ 86\n😱\n😱\n🏷\nCupom: do anúncio\n🛒\nhttps://meli.la/29wzgiY\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/WpNgEHkJp1-ktpax9BoAjhudEJXvlhJ11I4Ym1Ty6XOpcnFscLqwrkUMmemu3fJuw0c2WjAGkx-8adsKZyQjaoarx4T_6Kga_aL1OqrdP5cQLkjPFipMMCj5WnaxS_2rpCsduucKLwE8NWiVP9y45469iuHd8f4G9ZpysFmdjR3ILIDgLlmDok9qE1J_uwBqAOLEU9O_Ph54eg7gtxHIvgaDW3-weYZGuL3_d5Hjk-INd3OvRq8rlWMBKmJVqz6MAJU1vzL15D714_gQxGsvWDJcx3opSOAf5HKUEx0nwzH5yo9T3M34QI_biWejCBLam-xwlYg3U4jpkN-5RuEJvQ.jpg"
+        "id": 501701,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 3x Magnésio e Inositol Taurina Melatonina 210g Bodyaction\n❌\nDe: R$272,55\n✅\nPor: R$132,05\n[no pix]\n🔻\n52% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6VQBHoj8JV?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/TQbSeDS3TvNa1aqaNBRaXSe9-12LdEMuK6RYR1g1BebmqWhle1yqU3utBv46o6KGODi8kATpVxgNgv34SMypNNkuk-3q9Xyv3L9KvnLuodvNzrQY273Zu-G0qHadiDY84EHLQE5H-uXrt9QG1tqN55HJ5bh97h3Af9eVqzGzlI0kUBglfO2HNZlriyG9X6hsFgT0lFioCbLZI-GPrnU9MghW879YEnw3uQtEP-ThKyyMZQv_EX6xyQpEt3EnStox3xHI2S-Ib0DTRdytLogzYrtFwXN2uVq2S8-WbUBCulTRJM2h48TMWc9yZQAf6GdkGHW3xBESqRY9-03SLzTWeQ.jpg"
       },
-      "quando": "2026-12-13T19:31:15.268627+00:00"
+      "quando": "2026-12-13T18:40:31.210445+00:00"
     },
     {
       "dados": {
@@ -1947,29 +2033,6 @@
         "foto": "https://cdn1.telesco.pe/file/cMjUWi1pDjMLxPhB_YuCpmvWryihpj7U9gj9LQFwUHSinWxBRIy_XJpsqJVaZ9BS-Z1eHmWZ4SiXObiYtTpL-rAVsUx_JreJQG8pq9vo8EYvLHaJDftcX9t0nko8hY36IrKI0rbQg50mqb3A1jNYwnNwXIXHFf6HNPjSqlINuk14IWTIdA7i3P66Qx_se28YOwGedd6Ih2IKl35uZmzj9nsX1bpuUpg86oV9-UxgVr5Vi33N5F7cgZOSdVpeeGHsv1i6LVX-CnVkHbm6SV-pMG0Y-o9WidlHI44qRwTSyu7fnBPktHVBo5rUVAD3VoUz9FQMa5lcsn95giO-jbX06w.jpg"
       },
       "quando": "2026-12-13T22:50:19.121151+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3x Magnésio e Inositol Taurina Melatonina 210g Bodyaction",
-        "preco_de": 272.55,
-        "preco_por": 132.05,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23494418394",
-      "loja": "shopee",
-      "dado": [
-        "443076516",
-        "23494418394"
-      ],
-      "msg": {
-        "id": 501701,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 3x Magnésio e Inositol Taurina Melatonina 210g Bodyaction\n❌\nDe: R$272,55\n✅\nPor: R$132,05\n[no pix]\n🔻\n52% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6VQBHoj8JV?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/TQbSeDS3TvNa1aqaNBRaXSe9-12LdEMuK6RYR1g1BebmqWhle1yqU3utBv46o6KGODi8kATpVxgNgv34SMypNNkuk-3q9Xyv3L9KvnLuodvNzrQY273Zu-G0qHadiDY84EHLQE5H-uXrt9QG1tqN55HJ5bh97h3Af9eVqzGzlI0kUBglfO2HNZlriyG9X6hsFgT0lFioCbLZI-GPrnU9MghW879YEnw3uQtEP-ThKyyMZQv_EX6xyQpEt3EnStox3xHI2S-Ib0DTRdytLogzYrtFwXN2uVq2S8-WbUBCulTRJM2h48TMWc9yZQAf6GdkGHW3xBESqRY9-03SLzTWeQ.jpg"
-      },
-      "quando": "2026-12-13T18:40:31.210445+00:00"
     },
     {
       "dados": {
@@ -2220,75 +2283,6 @@
         "foto": "https://cdn1.telesco.pe/file/QnUy6ZcthFxm0LpPSzNeOmKlb097uNM-ZISex2st7TqlW1VrrNq3rUIa4doGecUW4VNyQ7pvlkuaP6693JC3Xype_4Lm0BySYU6BBS4wV7yN2EXzf9i3Vvx4gbeSLFCYNMAPan_CXv56v4VEFQ2aF5QM2B-zDJ6oP2ggx6iKr0NzEM1OfhWR9NoSCctvxBUfL_2TQ7nM5HZpz0j6WOlKaxz0PURME8ha4ySWub3g03fOBNAYGbwc7Ju2oh_wVngRooC64n6RvTi9YAJBgRx9fqTGXtNE3BqtLL8vSdc9tx_pQQkWFBjCJR3-XCHTZoSnvu-Oc0UWVh7AJiRVfaVKxQ.jpg"
       },
       "quando": "2026-12-13T19:20:17.138783+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pulverizador Elétrico Portátil 2l - Espuma Snow Foam",
-        "preco_de": 299.0,
-        "preco_por": 101.0,
-        "desconto": 66,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB87853357",
-      "loja": "mercadolivre",
-      "dado": [
-        "pulverizador-eletrico-portatil-2l-espuma-snow-foam-potente-ativa-lavagem-automotivo-limpeza-detalhamento-jardim-uso-geral-hibrido-cor-bege",
-        "MLB87853357"
-      ],
-      "msg": {
-        "id": 501697,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPulverizador Elétrico Portátil 2l - Espuma Snow Foam\n❌\nDe: R$299,00\n✅\nPor: R$101,00\n🔻\n66% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2MapKqQ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/TbvsaElyN-wmWLQVDY2ziWcCIkucIC3BkzxWn1kmA0vBgq0sRR9cP_AstRVHRWP3abUHojRgZaHNsY6vOy1Jea2jNNl-RyexMyDf6c4-msFIbSR6DHuUov2DQ3lxY0m_XYW3p215mlY8Rdd46gGyCxUyl1XM1DyaGdKiEs2TAA8tiZknv7uRhizes6ODzoyPlYDirTqrbWoJ8vFF46eJtj3iVYOq9NU5gFmKtLTij1NZwy4_hN5v3U4L2KXPNXGzHHJ9PhlShNxwSh7JQjmKZgR7UsbckX75WSRZznib22tHehN-XctbwPnzWKmh5EK5FYHWB120OX0ga1dCPOQhsw.jpg"
-      },
-      "quando": "2026-12-13T18:30:23.464194+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Positivo Vision N15M Intel N100 8GB 128GB SSD",
-        "preco_de": null,
-        "preco_por": 2102.0,
-        "desconto": null,
-        "cupom": "NKMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB63236522",
-      "loja": "mercadolivre",
-      "dado": [
-        "notebook-positivo-vision-n15m-intel-n100-8gb-ram-128gb-ssd-windows-11-home-tela-156-full-hd-ips-antirreflexo-preto",
-        "MLB63236522"
-      ],
-      "msg": {
-        "id": 71276,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNotebook Positivo Vision N15M Intel N100 8GB 128GB SSD\nR$ 2.102,00\nhttps://meli.la/298Hv3U\nUse o código: NKMELI\nMAIS ESPACO PARA GRAVAR TUDO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/uhpxbZ6Bl-1p0bM8Ehhat8Zv1X7-W67LRB89hWcUSLo0ooAUoQgMvoFxZ_6ikOCH6kDGaIIygCD_KLjkWHQYS9qZ3Z-fy6_yfRNaCvxIFdE13nQV7W21eETPvc2Fd3qcwiK4yIDePbnOcurKv3N9sfMi938PVk34sbzaXWvlNkjpWoWsOvoFtA2Q-uKn2sbyUl7JZCD8GYbq3nbkKo46tRxTZ21oc4V45iQ-d-ExaAK3NKrd-1ARGY06R33aamJZy5YvGrtNsoQuj2ClnDlRB3D8CUXKrAOb7cZv-S2s-ekapnpwr8T2T40EafTkMOmdHanJxstR4vUia6plveb3AA.jpg"
-      },
-      "quando": "2026-12-13T22:40:20.203058+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Panela Frigideira Antiaderente Cerâmica Dinda Home Indução Gás Elétrico Linha Premium",
-        "preco_de": 98.09,
-        "preco_por": 51.99,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5654276382",
-      "loja": "mercadolivre",
-      "dado": [
-        "panela-frigideira-antiaderente-cermica-dinda-home-induco-gas-eletrico-linha-premium-cinza",
-        "MLB-5654276382"
-      ],
-      "msg": {
-        "id": 201361,
-        "canal": "grupodepromocoes1",
-        "texto": "Panela Frigideira Antiaderente Cerâmica Dinda Home Indução Gás Elétrico Linha Premium\n💵\nDE:\nDe R$ 98,09\n🔥\nPor:\nR$ 51,99\nhttps://meli.la/2dc4RPd\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/AGavh4PPN-OxxzJ2GLFkISiiAMDdH7_wj9ecxHZFfTVfgDdEhnnkt3tPxCkXMFipJRIlw2pUTEGxyi8NfTnMmiijfp83-NKwovepj7boODMGmpnHmaFSHunLUDNcXF5C_I8xhpe2D636oj7FNwKMmAh3DJcKiQ17TUfU3BYRV3AqdW_DzYi67yOpSxSUfUhoYBlVn7XcIQdJtxPLsCqhX50O538dPAkVlZSwcVOy3H9qUwMLH3WyPxDrqA1i_Bs0EIk6OGL9n4naTLSDSFp6Ka4dU7O0I02IKxAPXyLEylhpyeJciKjDwzc0caySxc0VJQ3dxcwiwb_4viEiOZk6Wg.jpg"
-      },
-      "quando": "2026-12-13T22:50:19.121151+00:00"
     }
   ],
   "fila_postados": [
@@ -2454,7 +2448,8 @@
   "thread_ultimo": "2026-12-13-10",
   "thread_falhas": {
     "2026-12-13-20": [
-      "t02"
+      "t02",
+      "t04"
     ]
   }
 }
