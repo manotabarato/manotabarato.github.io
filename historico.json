@@ -12,7 +12,7 @@
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70982,
+    "promodeal": 70983,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201113,
     "lobaopromo": 225720
@@ -410,7 +410,8 @@
     "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
-    "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00"
+    "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
+    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -470,9 +471,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1246,
+      "lidas": 1247,
       "aprovadas": 655,
-      "postadas": 6
+      "postadas": 7
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -493,12 +494,8 @@
       "postadas": 51
     }
   },
-  "ultimo_post": "2026-12-13T09:40:19.210677+00:00",
+  "ultimo_post": "2026-12-13T10:00:20.102058+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": null
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -506,52 +503,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Smartphone OPPO A5 Pro 5G 256GB 8GB RAM Rosa",
-        "preco_de": null,
-        "preco_por": 1799.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FTFVQ3SN",
-      "loja": "amazon",
-      "dado": "B0FTFVQ3SN",
-      "msg": {
-        "id": 70977,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmartphone OPPO A5 Pro 5G 256GB 8GB RAM Rosa\nR$ 1.799,00\nhttps://link.amazon/B0482uXxF\nTELA GRANDE PARA ASSISTIR E ROLAR REDES SOCIAIS\nO precinho tá chamando! Cupom e Oferta Boa 12.12 na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/IAeJvIU-EqzR6awzHSB_zQg2hLBw77n9hgzDFwuVo0GUC2Ul4QCLemvXctQEO_tpwECY4XdJQ0JQD1THJtEaPLeTZrBtXFaVeexRW7ah1vygpbCbs1Lzom6K124V3jf1iQapkM6QiJKuEP1qABz8LkEgV4VUniB1Hxzt9OnCzF7gqJ6AscCuPw6sxJCDHN6GbjOrTofmm3g0T6tjQtH46mDKqIBy9M7_Ta2tzlFYWw4nU9m3UWUqGUqJSPA9kRdcRLk3EFNQwj4KiutzkTg7a84hPRlFHMTbLwXGAKqlIsMjGKP7PDpBlf9LjgCNRDuUdoF9QQ9nFaj9H3RGnhSFSA.jpg"
-      },
-      "quando": "2026-12-13T09:00:24.246392+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Aspirador Vertical WAP POWER SPEED MAX CI10 3 EM 1 1600W 127V",
-        "preco_de": 360.0,
-        "preco_por": 203.0,
-        "desconto": 44,
-        "cupom": "MELICOMPRAAI",
-        "descricao": null
-      },
-      "chave": "ml:MLB62021471",
-      "loja": "mercadolivre",
-      "dado": [
-        "aspirador-vertical-wap-power-speed-max-ci10-3-em-1-1600w-127v",
-        "MLB62021471"
-      ],
-      "msg": {
-        "id": 225714,
-        "canal": "lobaopromo",
-        "texto": "TE AJUDA NA FAXINA\n🌬️\nAspirador Vertical WAP POWER SPEED MAX CI10 3 EM 1 1600W 127V\n💵\nDe R$ 360 por R$ 203 (-44%)\n🎟️\nCupom:\nMELICOMPRAAI\n👉\nhttps://meli.la/2C94mEg",
-        "foto": "https://cdn1.telesco.pe/file/HtNYMHJrEH_aEARTvd8BKUAmB5zSNLz0C5FdFF5ofC_VcVgt5CzND8P8EMEAmfFe8lBdUTj79E41ktmS9dTbAoqhMucRHAMiT57fZqfx6XKU-frn1VapuhCThO_TfoOYeEofUBEKpO9JBGXSOLOZ0nhYlYY_AL73CQ4i-3I4ivqKnKguOPXNoi0FDuDmlB6WbUb8yZLO5AKgtO4g8nLofK0VfVn8QfIv0lJRoSOst223WrXWKTYTAEStbRS3xw6MKeaYme_IISTTxYxFrNNHjgC2mHdUO3QAxJzhELQu1f1jh1yUW3kbFweXePo7aY_hL_xmFkhcDOcJFt-_gkdA-g.jpg"
-      },
-      "quando": "2026-12-13T03:50:22.864462+00:00"
-    },
     {
       "dados": {
         "nome": "Smartphone Motorola Moto g86 5G 256GB 8GB RAM Tela 1.5K pOLED 50MP",
@@ -774,7 +732,8 @@
     "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
-    "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00"
+    "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
+    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00"
   },
   "threads_postadas": [
     "t01",
