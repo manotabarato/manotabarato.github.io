@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46681,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501659,
+    "ofertasdodia": 501667,
     "cupomorg": 612,
     "tudonapromo": 114489,
-    "promodeal": 71159,
+    "promodeal": 71163,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201233,
-    "lobaopromo": 225939
+    "grupodepromocoes1": 201235,
+    "lobaopromo": 225944
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -28,8 +28,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0779YFTB3": "2026-12-06T17:40:20.390402+00:00",
-    "B0C3SQL65C": "2026-12-06T17:40:20.390402+00:00",
     "B086BT95SH": "2026-12-06T18:00:26.460490+00:00",
     "B0DQQPK92B": "2026-12-06T18:00:26.460490+00:00",
     "B0CVCG6S9C": "2026-12-06T18:20:21.132324+00:00",
@@ -399,7 +397,8 @@
     "ml:MLB62040230": "2026-12-13T16:20:16.838997+00:00",
     "amazon:B000JLEZY2": "2026-12-13T16:40:16.591874+00:00",
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
-    "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00"
+    "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
+    "ml:MLB44015571": "2026-12-13T17:40:19.273984+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -447,8 +446,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1032,
-      "aprovadas": 569,
+      "lidas": 1039,
+      "aprovadas": 574,
       "postadas": 34
     },
     "tudonapromo": {
@@ -459,8 +458,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1423,
-      "aprovadas": 756,
+      "lidas": 1427,
+      "aprovadas": 759,
       "postadas": 11
     },
     "grupotempromo": {
@@ -471,23 +470,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1115,
-      "aprovadas": 486,
+      "lidas": 1117,
+      "aprovadas": 487,
       "postadas": 20
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2338,
-      "aprovadas": 1155,
-      "postadas": 56
+      "lidas": 2343,
+      "aprovadas": 1157,
+      "postadas": 57
     }
   },
-  "ultimo_post": "2026-12-13T17:20:21.699902+00:00",
+  "ultimo_post": "2026-12-13T17:40:19.273984+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -495,31 +490,32 @@
     {
       "loja": "shopee",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Relógio Masculino Original Olevs 9970 Aço Luminoso Clássico",
-        "preco_de": 299.0,
-        "preco_por": 98.0,
-        "desconto": 67,
-        "cupom": "OFERTAS35",
+        "nome": "Perfume Cool Water Davidoff EDT 125ml",
+        "preco_de": 279.0,
+        "preco_por": 176.0,
+        "desconto": 37,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU4032112204",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-masculino-original-olevs-9970-aco-luminoso-classico",
-        "MLBU4032112204"
-      ],
+      "chave": "amazon:B01F2LBFJ6",
+      "loja": "amazon",
+      "dado": "B01F2LBFJ6",
       "msg": {
-        "id": 225933,
-        "canal": "lobaopromo",
-        "texto": "DE PATRÃO PRA VOCÊ\n⌚️\nRelógio Masculino Original Olevs 9970 Aço Luminoso Clássico\n💵\nDe R$ 299 por R$ 98 (-67%)\n🎟️\nCupom OFERTAS35 ou MELIOFF35\n👉\nhttps://meli.la/1WJLDMP",
-        "foto": "https://cdn1.telesco.pe/file/fu8zp0tzqzN4Xb-4VgpzkhbffZjBJqdzxXClDdiAbNA03oxrsaGx6MGdBUua68nbNkrd6azCsXaHfaIm5VG93vWrYlXfcK2seLtzlFff6VeCooggkh6dvcRpLJfOjFhGSe5QhjtQGq9IG-FCxyMjeUGOzQClxUd6r-VTY-2T4SWNb70u9U9_qnCq8FJnyxG5-k3deigLCDgpVePzO0v53Qcmge4PQVL4PS1J-miqlm0ZCB_IrkA9pKw_GR7LywNzqnHmJt2tplfbAmEW5Zax4v_gUF31h6Iup5dz6wHQWNnMDPtdfo00F947mpJcrZi8GibPAaKKQCQQUVudBBysSQ.jpg"
+        "id": 501666,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Cool Water Davidoff EDT 125ml\n❌\nDe: R$279,00\n✅\nPor: R$176,00\n🔻\n37% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/r1uM72x7\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/q_wQIQF80nVfYxFCE0sRTuLES95IFXQGsqLIpKawpCpF3AJlKmELqXX6sQGyqcx8cGQOsaCdHnbkckzZjB0nl-ixpikZ-zl8MWPouURGamce6iM1uUfTA-hbMAvO_QC8onHbAOVpFx_5r6SvBBhv2sdrfafjEVOpiWxN7t8k77kJdx8bbxA6gvlrCded_EVP09IwCtvfwVbAyZWRJ-FeWzPGUU4FPlSN4Qj71acDgQNNR2Fff5k01owslJdpsTleO9pW5OykizEVC5affojI-0nez7tuosZHLeDm-vAes_zFzfRfjSZoauFLBkYZ_sk_jsQUmObCdrRTW8xi9iGBpw.jpg"
       },
-      "quando": "2026-12-13T17:10:20.461586+00:00"
+      "quando": "2026-12-13T17:40:19.273984+00:00"
     },
     {
       "dados": {
@@ -681,6 +677,52 @@
         "foto": "https://cdn1.telesco.pe/file/PQqbJ21Hb1JQtKAsyfiwN7IZx-dmMEWK3XLY6mWzzx9VgJV5J1hWSlNkKDtFLLZ5Q3k8izjoinf5rftZ01WxoUQYShz2I72t8OYK-0ketID5u3CZKSxLAPRQgfrnOTswraYh5522ojt-GWyvLYwzX7O3WkDLCHDDKwPhdbpfENlbnOeaNTSWNkkqDF4zIMNvlH-i9u_mfpC9tvhiZoMIBKEttrlpDsUZ9SoXogxGLhoVrG30ylTivyGg3NgjlAgmp5mQTkOlGNs96ktG99Xk2nbGFlMg5DSc_QoaxPkdYEFndvNzekVihTanwEB0J0dQyGWJxqI6Fr-j5D-QFlvAfg.jpg"
       },
       "quando": "2026-12-13T16:40:16.591874+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart TV AIWA 32” Android HD Borda Ultrafina HDR10 Dolby Áudio",
+        "preco_de": 1399.0,
+        "preco_por": 949.0,
+        "desconto": 32,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19955269",
+      "loja": "mercadolivre",
+      "dado": [
+        "smart-tv-aiwa-32-android-hd-borda-ultrafina-hdr10-dolby-audio-aws-tv-32-bl-02-a",
+        "MLB19955269"
+      ],
+      "msg": {
+        "id": 501662,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSmart TV AIWA 32” Android HD Borda Ultrafina HDR10 Dolby Áudio\n❌\nDe: R$1.399,00\n✅\nPor: R$949,00\n🔻\n32% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/299dD6C\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/n8g8PMOvvGNry0CbZap9SNymkxqCbWfpVptvqaofsbIgGtr_qIGSeJSvzgjXFv0aVLqAfqmqz3B5_v_9aIUNrYyn7KMOrU9Jro0B_-TQtIlrN87PzR-nwEufTuhc1iEx9YgZFbj89rMcaFe0StAyVBjD6pWLbDJBoR_KfhoyUIr5iiRYJzLnrAF4bwq4O6LZiFFDPAWJzkyZhi8fBA3xFFpihwyOi5PAey9oIPMxrkkjI0JzuZreuI0xPIqHX-oDw9-RyajB90wRYGyMIXT_yICcZ6HzD8XW-Y-JiC9MMPqx2udEawiibe3R7H95LDV8ZnW4Ki29KeGUnKq7iXeWkw.jpg"
+      },
+      "quando": "2026-12-13T17:40:19.273984+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Rastreador Gps Veicular Android Inteligente",
+        "preco_de": 184.0,
+        "preco_por": 84.0,
+        "desconto": 54,
+        "cupom": "GANHEDESCONTO",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3506039603",
+      "loja": "mercadolivre",
+      "dado": [
+        "rastreador-gps-veicular-android-inteligente",
+        "MLBU3506039603"
+      ],
+      "msg": {
+        "id": 225940,
+        "canal": "lobaopromo",
+        "texto": "PRA RASTREAR SEU CARRO\n📍\nRastreador Gps Veicular Android Inteligente\n💵\nDe R$ 184 por R$ 84 (-54%) em 3x\n🎟️\nCupom:\nGANHEDESCONTO\n+ cupom de 5% off na descrição\n👉\nhttps://meli.la/2eNjznv",
+        "foto": "https://cdn1.telesco.pe/file/Awt9XN9CZm-xH7OfGKG35ofL4W5MPzrCm5Qx4Q3zr7THS_axS57lEqg4zrh54S5P4MGQJepvNDQyAVCIwCqke02lovKa59gAmcCj740pHdVPKo_o8pBFMrxVXDOMTD-RC5ipgTnIDdwHMsMjaVySohsjM7nYVAr0P1m-aF_FckPTCy6QZkiXlxwc2HaF9i_v7FfAhZ77BNahE68Mj8He-acxBRtXKmUfJFyFudE8j7ulryZ0zgPUGEM7ye7XwL-eGqAz-jlUyRrjce_g_avO_Rxd4lTkr9V7vk_ZAOCZ4hO9L-4WuGkW-uPyaQPgJhjtstypjlL0eU-AvRVixwVANQ.jpg"
+      },
+      "quando": "2026-12-13T17:40:19.273984+00:00"
     },
     {
       "dados": {
@@ -1089,6 +1131,29 @@
         "foto": "https://cdn1.telesco.pe/file/o5fuSYDpcSFcBvkIZQYJ3Aim6nHt_X7RqL1efhEzs8ePLb5fFCYTN70jgR5TFyef6d72LXrpU6uya9AxzvRJloOr5Voq3cU-bkmt4QKrBq2khLS5c3S0FJQV_uwTv5PxTlpJyI7sEv6SDFvoik6TozILIPYtPkv80-fnOoVQij_x3sxuWwa9dA3cM5tIvspnQ4Zz2Bvs6nlCZ0kXbGSjZdG6TcM-Q0yiYh_QMtkd-VEi1buSdWpcLAHA_OwC6SqSelekeBznAZbH8dwAdlmsby6JPmdzsCc3mbyOXvgzc5lBqY5VqbDJjJziZaw2AL_Uy_UvpF7wwPtZGWXkK8Oqaw.jpg"
       },
       "quando": "2026-12-13T16:50:17.809867+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cozinha Compacta Arizona Glam Carvalho com Branco  Carraro",
+        "preco_de": 1272.7,
+        "preco_por": 369.99,
+        "desconto": 71,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB29119748",
+      "loja": "mercadolivre",
+      "dado": [
+        "cozinha-compacta-arizona-glam-carvalho-com-branco-carraro",
+        "MLB29119748"
+      ],
+      "msg": {
+        "id": 201235,
+        "canal": "grupodepromocoes1",
+        "texto": "OLHA O BUGGGGGGG\n😱\n😱\n😱\n😱\n😱\n😱\n😱\nCozinha Compacta Arizona Glam Carvalho com Branco  Carraro\n💵\nDE:\nDe R$ 1.272,70\n🔥\nPor:\nR$ 369,99\nhttps://meli.la/1c56VuZ\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/nYVq8L2yy0e_dKamMt_mOj8ZLtJdFj-u8Qy1bVzZOxPNKNwmaRNq4Teljc3vT_DLWhaGHKH6kQUzcVRaqghyrng-AEB015-GT3KtZc_9RJDu3b02xbEED9sPKZLfAcjfUabV3HI9KvX9x6FmdXUmGnpnnC0ko6CRlORf4RZr7YMRSBK-2RN1SdkWubpmWyP68oUG71v_5e0oW6hS-bfXFEy9ykhefU2yvLKhOGnrYhjiPf9L7ndudMrpG75eJPLdKtiXIUJjdy7eoAFGS_f5Xmj-USWvFB4n0Odit4ICv8ExDSDWGdZmrDKBKIOseJ7IvPsg9kTmYZ7n4kY6mO6FXw.jpg"
+      },
+      "quando": "2026-12-13T17:40:19.273984+00:00"
     },
     {
       "dados": {
@@ -1511,6 +1576,26 @@
     },
     {
       "dados": {
+        "nome": "Kit NIVEA Desodorante Aerosol Men Black&White Invisible - 2 unidades",
+        "preco_de": 34.9,
+        "preco_por": 18.88,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08NX5DKM1",
+      "loja": "amazon",
+      "dado": "B08NX5DKM1",
+      "msg": {
+        "id": 501664,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit NIVEA Desodorante Aerosol Men Black&White Invisible - 2 unidades\n❌\nDe: R$34,90\n✅\nPor: R$18,88\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0eN2JqyQ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/JFZ5AvDmt4NRS9HsW88t7kOatRIrgW7vnySL5Vxc4VKir37iYaSOOEJFW91HxTf2Mn6lRo20Qg9amgJNxmgCWLo1c1E7JscZQl1SCmjXLm83nGvxqAOaQPGZH0fZ3kl8S4DhQMflO44xEK6iCoOQqXRC64-kHw_i-JIP6Rr9ulopGwDeAInP936RAU2pFhBPcHhKViMzdA_AcCDbKC6qM535cyiOs9aAw5fVibh3pwCJSsp6MwPmkv4g5Ej3yhfybrhGGVxR4dlMH0-jOGrZMclsuhI4AkYe8cf9IlhfjeJ8uC7pox_LpMeZjA0or8M6P4zqwDfts7yCTztCap894Q.jpg"
+      },
+      "quando": "2026-12-13T17:40:19.273984+00:00"
+    },
+    {
+      "dados": {
         "nome": "White Horse Whisky 1L | Whisky escocês blended de 1L, com sabor equilibrado, notas doces e frutadas e um toque defumado marcante.",
         "preco_de": null,
         "preco_por": 59.9,
@@ -1841,6 +1926,29 @@
     },
     {
       "dados": {
+        "nome": "Haze Hardcore Pré-treino 300g Growth Supplements Açaí com Guaraná",
+        "preco_de": null,
+        "preco_por": 99.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB25943978",
+      "loja": "mercadolivre",
+      "dado": [
+        "haze-hardcore-pre-treino-300g-growth-supplements-sabor-acai-com-guarana",
+        "MLB25943978"
+      ],
+      "msg": {
+        "id": 71162,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nHaze Hardcore Pré-treino 300g Growth Supplements Açaí com Guaraná\nR$ 99,90\nhttps://meli.la/13VybfH\nTREINO QUE ACORDA O CORPO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/JYKpHmrDNYNTx5esr2Z_ff0tBCRPvA_MpMlDYgr5xXFmxAwTnXvmV1nOgY7Hl5eGxDH_yS9SKEbGFR3tRcy38dK7m5Am8musHMq7PnDQkcPh4w3gWI_2I6Mv1f1jRnoB6jeJHCHxziPejJDHxDJj5iGDoMCSmOfB6y0Aon_tJimwIsJZcTF0ezM7u65Axp59u6pQvPoyyCMkwKlPGRyR5fDksNLqXhOru9tV7IfOLgS4SSryHvsECUYGkmgJ229DUr3UuYrwbwEICc384Srh0Z7lEmIqOArk0FZzqGFypWsBKGis5y-f7ZFE32A3lw8sKmBWt9iuV1tT20sSPNd6bQ.jpg"
+      },
+      "quando": "2026-12-13T17:40:19.273984+00:00"
+    },
+    {
+      "dados": {
         "nome": "Water Cooler Obsid Pro 360 Digital ARGB Preto",
         "preco_de": null,
         "preco_por": 329.0,
@@ -1884,6 +1992,26 @@
         "foto": "https://cdn1.telesco.pe/file/mddcxDMnGimum5Sr568UKLvzrfULTcGKV1XGhW630plS8o2tBXCRVnpqyt_tDDnW3kMylJ2mVkYerQpeJbsiX6no9suonkwn_T__Oq6tEKS2bOQphZUsIzzHTkNIXaTmZeFyi5En_qHxnAk2pmxHz5uPnsiBNmTebcpr30AMC0SxvAg1ViZGTcBocgYbElA13Uz7_o1OAk743C25gtoOqxT-ddhWw-7N7T2qWpTkpu9aa-bmWxt-vMU3vfMW8MR3bMfjKd4Q-seAf8ESE_64jLb2V1gpe23_cdPBU_dNfYLji5iJiCa1hreAnenTJNKzqFeJrkQ9FpbfpeTXKCudJA.jpg"
       },
       "quando": "2026-12-13T12:10:19.479040+00:00"
+    },
+    {
+      "dados": {
+        "nome": "L'Oréal Paris Protetor Facial Solar Expertise Antioleosidade FPS 60, 40g",
+        "preco_de": 55.89,
+        "preco_por": 31.8,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0B695DMC2",
+      "loja": "amazon",
+      "dado": "B0B695DMC2",
+      "msg": {
+        "id": 501663,
+        "canal": "ofertasdodia",
+        "texto": "💥\nL'Oréal Paris Protetor Facial Solar Expertise Antioleosidade FPS 60, 40g\n❌\nDe: R$55,89\n✅\nPor: R$31,80\n🔻\n43% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/jPhuplew\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/vYhXS6xkDmDTIB5OKTWhh4abAYfWOmetcIJTgmubkrVtJZ9OKj1kG5RwLKLYGJZhSPlYuc8DdO8qROygRI8HW9geDutl4L5XCTTwHok-jCkCftfsMlMUmQ8FKBYcrc_AsBNt5wRxU7gjqdd-XoRY3hXnqszLtj_StIPOpY14Fo4lX2goGHEenwx2HXwysSwwSq-Z1VFm0_ZS0uVrnhu9QYe9WcXbZBjzKqS22g66X5cj3r6a8yvkSgOhtrGHKqia4o_Ro6z8uhzD_aNLn7duVrNeMq_9d80lYFE6QReJreY4caKvQeY5rhiyJar1WZibLqEtTyL7AYfaTnk4p0Pk0A.jpg"
+      },
+      "quando": "2026-12-13T17:40:19.273984+00:00"
     },
     {
       "dados": {
@@ -2148,144 +2276,6 @@
         "foto": "https://cdn1.telesco.pe/file/gcqawk9OrHVNX-hnRIsmwYGgbgbKqwuDhZDnw6RBKtfklKtKbehL6TwrcI4XXyHYYafUXsmmqQjzanNkSOey3PzWcOUyjaUBzrVbyXn6i04m-_qjhHtrAvF1Pd6mbH7_vpPiXR-HvL6M4HEvftiJOdAG8LzquX0frYcDVvJfvy15mE2Nom7su2AvTnNAPBypzg_h8L2NtLtUZjKFSG1dfCbCy0Q8H0x9KAPYuiigyXPcUbrmHwIzYv2TvBjVw9r5AM7XQHH3US7DAnQD4AnuWdVivW6sjhTfS71rwqJQ4zWRLRFaUA3tIAc1mna0FMA9yc3rCqBQlorkqY91fdFvQQ.jpg"
       },
       "quando": "2026-12-13T14:30:24.497014+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cômoda 4 Gavetas 104x80 Cm 100% MDF Viena Cor Nature Casamia",
-        "preco_de": 1220.0,
-        "preco_por": 463.88,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:19599893893",
-      "loja": "shopee",
-      "dado": [
-        "1605250258",
-        "19599893893"
-      ],
-      "msg": {
-        "id": 501487,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCômoda 4 Gavetas 104x80 Cm 100% MDF Viena Cor Nature Casamia\n❌\nDe: R$1.220,00\n✅\nPor: R$463,88\n[no pix]\n🔻\n62% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7AfrhaiI65?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/k9DAMl4WRJa81HWJUj3hRrZ-ZNUbZ5AL8yKTtkIjBWqseBo3WINRU4DlMvwh_P3KT8n9p3nUKtvuQ1eAUZCM62mZQrukPqaudndcZGkmkiopmSYWlB1O8n3ETR4Sc77CeemMcaZoXSM7y15YjX7rc24NZSPyK_lLG8_mLuoULwSXlvUaK8ss0dW-lsE-lKiGZNSsCW3MMikVwo-aNrHdGmxasaPCDsOkkFfqwM0702VYI1kUy8HPNhP87luERrSGmGnGsmmyMISw-n5CB6YwqSbeqz7hkKg5aRTCAHefoj99fdpEY-jl2E1iPfbyFoYQ2I9yrcilnt-faLJ-zjmAbw.jpg"
-      },
-      "quando": "2026-12-13T13:00:24.868833+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mollycook Jogo Panelas Kit 5 Peças Antiaderente Cerâmica Para Indução Gás Akoya",
-        "preco_de": 2333.0,
-        "preco_por": 625.6,
-        "desconto": 73,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22199011885",
-      "loja": "shopee",
-      "dado": [
-        "310711835",
-        "22199011885"
-      ],
-      "msg": {
-        "id": 501491,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMollycook Jogo Panelas Kit 5 Peças Antiaderente Cerâmica Para Indução Gás Akoya\n❌\nDe: R$2.333,00\n✅\nPor: R$625,60\n[no pix]\n🔻\n73% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7KzHuHuRTA?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/p8cK7CqzFU0XCuYXdGwoXym_-DUf3v81xUU0qkO9Hvo_55Ukz6GjUEXywnMPLq4ze6Yq3v2HAF4hUrQyywTn5BB1z6GCerhK0c5a2by-Eyi2ipG5c4FK4CZ3cS7MCYkgsO8dL9pXHhKWn4f_Wmgpxec1cLuPK186gtr6-fZDMt8aL_mBWhEAaRVyIB2jd1apOa0zJOFSfusVbtRViN7rujU2oYHgoXRa0v9SNGLM1JPd8wD4m2RSm1WPQdVl6FQ28zJ2gSg4jkUnxlACpDMksLoCDZG3Q9-s22iynjE3lZTratYSGbdP9n5c3M5z0iRIDzI0Njfs11ZaP5ORb634hA.jpg"
-      },
-      "quando": "2026-12-13T13:00:24.868833+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fritadeira Elétrica Airfryer Ichef Polishop Smart Vision 6L",
-        "preco_de": 997.63,
-        "preco_por": 441.18,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23698169812",
-      "loja": "shopee",
-      "dado": [
-        "810071078",
-        "23698169812"
-      ],
-      "msg": {
-        "id": 501536,
-        "canal": "ofertasdodia",
-        "texto": "💥\nFritadeira Elétrica Airfryer Ichef Polishop Smart Vision 6L\n❌\nDe: R$997,63\n✅\nPor: R$441,18\n[no pix]\n🔻\n56% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1Li4q56QXO?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rnCUEtFLQqgXh9tBs1oKQl9GSNgWyfek8QOnVqyiQjuePVVugTkiXZLUCm2ZLXafj123_SriAbH4HZqXnaN_Wz_1Z_lxbqZjD7tqBBuUq-_ZSv70txRrrjKhV_hReIGGBBO0uCp54KydACdc07rXEqNzBcx8UkKRjqU63LGKC76CJwb0kdVv1_pPYH5tCFMhxEHmhSZY8FYzF5OTosIVVkaaXyR9Fi-QxiWOmvcfaosJ_Mn4QbHdobQlh-LY1Qt_mSDDC8Px5kITR9rUf9AWfKGHqrnEClcG8_LFbDnJp_-FMxq_YecgRCbnD-kE9JuKvnDTh7DR5z170qmlieHNRg.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
-        "nome": "SONGMICS Cesto de Roupa Suja Suplo com Divisórias, Preto Castanho Rústico",
-        "preco_de": 854.15,
-        "preco_por": 358.34,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:55310000621",
-      "loja": "shopee",
-      "dado": [
-        "1730265575",
-        "55310000621"
-      ],
-      "msg": {
-        "id": 501495,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSONGMICS Cesto de Roupa Suja Suplo com Divisórias, Preto Castanho Rústico\n❌\nDe: R$854,15\n✅\nPor: R$358,34\n[no pix]\n🔻\n58% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/3VmZLgoRZa?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/G-KNvc-g16egN7OKPCM0JtrQF-CGFkdK2ZIn2_SZXwcImjqa6wXna0fdUdARmJ6YshXOGo-gYQmWVZ-ybDfkKkJJmX7KKoNoPuVXaEV-QBtIdmLOOizm1tPG_JTHYN7ahLyUVhP04xbonPyyUn2dMpk6d_uIuTkLkpo74x34LtrPT0f0FYHEHGLpLsT0aZ_c_A4Z0MYp_9z4w-VDTA_g6hD0Kmdrw3arr8vjzL5rGufDF7ukrpjwew7JFZmYyouL6KkPG-r-SOUn5_H7Dlg5dpPZgMbD9xdOukKRzKdi20LZr0kubeOJWk_kofouXM-k8T2Cfc5QlDlKgQylac3y7w.jpg"
-      },
-      "quando": "2026-12-13T13:10:17.822023+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Modelador de Cachos Mondial Infinity EM-12 Bivolt",
-        "preco_de": 152.92,
-        "preco_por": 77.99,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:40752263772",
-      "loja": "shopee",
-      "dado": [
-        "359168917",
-        "40752263772"
-      ],
-      "msg": {
-        "id": 201148,
-        "canal": "grupodepromocoes1",
-        "texto": "PRECINHO NO MODELADOR DE CACHOS\n😱\n😱\n🔥\nModelador de Cachos Mondial Infinity EM-12 Bivolt\n💵\nde:\nDe R$ 152,92\n🔥\nPor:\nR$ 77,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/1gKvBlCkWU?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/SC8BMm5YgvK1QgZKaK2t72KGfxUdBDpV8SZmRaa58F1Ca54js39R9iQhvDBS1-cntMxhnhj1L7ELh9DzmD89ldNBhE2I27qPdqRaucnvdkqWS8Veona-4-_pswygtMC8zbfnlbNMxfW-VHdg1eM7fO3n6NITsS8ihh_y_9ddZnfJ9SLchmTVI7XGernfMjn4l1Ndhk6cP2acOOlLfhEI-AbEbx_r1tRlhIg9DDgCu1rUMZP2nRu8Pz_M-_RBBA_vGeXEsdb095e1juagbNUC8FD2PZdjltwdbIAFhdz-3rONjNDQpjGVN7zwTzfXjY2nVFYkY0z08902FNFCQxdyoQ.jpg"
-      },
-      "quando": "2026-12-13T13:30:27.985633+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Macacão Pantalona Forrado Gola Alta",
-        "preco_de": 109.99,
-        "preco_por": 79.99,
-        "desconto": 27,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5776104536",
-      "loja": "mercadolivre",
-      "dado": [
-        "macaco-pantalona-forrado-gola-alta",
-        "MLB-5776104536"
-      ],
-      "msg": {
-        "id": 501657,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMacacão Pantalona Forrado Gola Alta\n❌\nDe: R$109,99\n✅\nPor: R$79,99\n🔻\n27% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2y2Z481\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/kBlcm177oP6UWB8C-q0E-3Dns_nYHT8XyfLmYu9zJgb1fUXH842Ngzx_7WhWIWQoAoIR39CsJC3PhKc8d1cYnziSJkWFkSDFIsOf87WVwaKqwcpM7_toUF1sT7C1yCDLkjTVILgXYDkn18mg-igGOJN-NBg7dXeLPwuBMopc3RzJt-25fBDnlvcSMHjeCzoGWOqbPYIA6N7DkWLakVs6vWyY0U2_Igt-seBFEJcVFNNYI0rpYsXnRsqoAmFkaseLf0ReJ88dBZXal1DuloQEMUMSTmHP8iyV5Ld0ANoTLjVxJOq_ZIppJoN5yvci8cTE87x1mYQVn5V6tjCBS9g65Q.jpg"
-      },
-      "quando": "2026-12-13T17:30:19.600214+00:00"
     }
   ],
   "fila_postados": [
@@ -2425,7 +2415,8 @@
     "ml:MLB62040230": "2026-12-13T16:20:16.838997+00:00",
     "amazon:B000JLEZY2": "2026-12-13T16:40:16.591874+00:00",
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
-    "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00"
+    "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
+    "ml:MLB44015571": "2026-12-13T17:40:19.273984+00:00"
   },
   "threads_postadas": [
     "t01",
