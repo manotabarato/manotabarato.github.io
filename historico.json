@@ -5,17 +5,17 @@
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160047,
+    "nerdofertas": 160048,
     "achadinhos": 58483,
-    "ninjaofertas": 46669,
+    "ninjaofertas": 46671,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501391,
+    "ofertasdodia": 501398,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70958,
+    "promodeal": 70959,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201110,
-    "lobaopromo": 225661
+    "lobaopromo": 225664
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -424,7 +424,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 725,
+      "lidas": 726,
       "aprovadas": 383,
       "postadas": 2
     },
@@ -436,7 +436,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 322,
+      "lidas": 324,
       "aprovadas": 114,
       "postadas": 1
     },
@@ -448,8 +448,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 887,
-      "aprovadas": 473,
+      "lidas": 891,
+      "aprovadas": 476,
       "postadas": 28
     },
     "tudonapromo": {
@@ -460,8 +460,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1222,
-      "aprovadas": 641,
+      "lidas": 1223,
+      "aprovadas": 642,
       "postadas": 5
     },
     "grupotempromo": {
@@ -478,8 +478,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2060,
-      "aprovadas": 1008,
+      "lidas": 2063,
+      "aprovadas": 1010,
       "postadas": 44
     }
   },
@@ -499,115 +499,6 @@
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Kit 2 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida",
-        "preco_de": 58.0,
-        "preco_por": 31.0,
-        "desconto": 47,
-        "cupom": "MELIGARANTE35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4576772946",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-shorts-2-em-1-duplo-bolso-para-academia-treino-corrida",
-        "MLBU4576772946"
-      ],
-      "msg": {
-        "id": 225497,
-        "canal": "lobaopromo",
-        "texto": "SHORTINHO DA MASSA PRO TREINO\n🩳\nKit 2 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida\n💵\nDe R$ 58 por R$ 31 (-47%)\n🎟️\nCupom:\nMELIGARANTE35\n👉\nhttps://meli.la/2CifuwJ",
-        "foto": "https://cdn1.telesco.pe/file/OLswJNuRa4s8_Mi62U_LiP6DW6szJMB9ELCWnYPdDGzrauMEVbu0dpEWlpCOnl2OFbjjdrYMGQu3OuGRqnhsSXIOc41Xt7--gMcOkWQRWBZKuo26AiKXR_6YTdLkrGgLOuudjx9XF2IxRBV8v7TqS2i3lmJDsla7I67PNJjPspNAaIoV9f9x8bWeHOlfsCd9MF_u3i5gckh8FzWKb-XqBXyGfSPZJh0m9YS7MVv23WYyymXPJaVqDgWplw98xVJ0_MOE_xfSRECgRCvqFF4NI72AJD9zEgf10LhVxD2hcQ2hLmG6EatdEWt3cJFuv5TlPJ2oYBYJUOA6qKs0c8i7pw.jpg"
-      },
-      "quando": "2026-12-12T20:50:28.827450+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Panic Pré Treino 300g Adaptogen Limonada",
-        "preco_de": 108.0,
-        "preco_por": 61.0,
-        "desconto": 44,
-        "cupom": "PROMOFLASH18",
-        "descricao": null
-      },
-      "chave": "ml:MLB55341230",
-      "loja": "mercadolivre",
-      "dado": [
-        "panic-pre-treino-300g-adaptogen-limonada",
-        "MLB55341230"
-      ],
-      "msg": {
-        "id": 225545,
-        "canal": "lobaopromo",
-        "texto": "PRA CHEGAR LIGADÃO NO TREINO\n🔋\nPanic Pré Treino 300g Adaptogen Limonada\n💵\nDe R$ 108 por R$ 61 (-44%)\n🎟️\nCUPOM PROMOFLASH18\n👉\nhttps://meli.la/1LAz31y",
-        "foto": "https://cdn1.telesco.pe/file/qYLxDJmFTLSvLa5ayexaYdG8jocDcAekfMFZC1o3i8maEZjO6LXv6hvmZZyGN6iWSC-UqYMK_-vUnZ7vhdI3x0QTm7CR4Uh39IQp5DHu9GUUDnazz01K1321lnXUNYmNbCSyKF1N7FPxt678LfVU1SExHWDBiMcvvKnRnFsM6G_NgKe39EtJN7iB6kPkrvwGAbqc17HPmoM_G3azajcEgbGI9DmvmyAyCIOeXgwHYmLgFDVusrYi50H0hjgbLO7YbWFNaRI03-QV7gYAG8PrZIwABCS2subdeJxzRKWQZl6pPZs2vottfwS-yBozX64Ey_IiG462x8QvjRELUfJGyw.jpg"
-      },
-      "quando": "2026-12-12T21:50:14.436966+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Dove Sabonete em Barra Original 90g 6 Unidades",
-        "preco_de": 37.11,
-        "preco_por": 23.39,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07LFFGZ93",
-      "loja": "amazon",
-      "dado": "B07LFFGZ93",
-      "msg": {
-        "id": 501252,
-        "canal": "ofertasdodia",
-        "texto": "💥\nDove Sabonete em Barra Original 90g 6 Unidades\n❌\nDe: R$37,11\n✅\nPor: R$23,39\n🔻\n37% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/BAVxbBzZ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/cgBmwbxz4KIPST0c7J_vB6MaFC8gi3-LyiEa4Gbq8GhoUr9ChiS12-s8G6V0N5N9D_PMq4MEO15aQR4ADbYyYqkzCAgR6XeRzF7kKL9JCKxXRgy6iTsmxHHb7_dbPwvQOVnUTNCU2CJOYfaiyxCtmY9TwnOhj8DGib0mLZSxQugQ_B8Y0NVW9harPxOjfqAtcs05ZX5owwPMRg0LaDrrdU9RSh0etRVvRg9iKiHvpSeLcHdMMOwxr2CNHxSN9gO_KN8PO3YjLIcirSGsCwpIRa0y9T-MI6LPu28ZaDgQ6UqxfjsjCoOD3ag_va9iFkS-GlkhdzrRyo9cOcak95dj2Q.jpg"
-      },
-      "quando": "2026-12-12T23:20:19.512955+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gráficos refeitos do zero para PS5",
-        "preco_de": 224.0,
-        "preco_por": 143.65,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08QTLJDD2",
-      "loja": "amazon",
-      "dado": "B08QTLJDD2",
-      "msg": {
-        "id": 14951,
-        "canal": "achadosdotb",
-        "texto": "🎮\nDemon's Souls Remake em Oferta!\n📉\n36% OFF\nDe R$ 224,00\nR$ 143,65\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t6o\n✨\nGráficos refeitos do zero para PS5\n✨\nJogabilidade desafiadora e recompensadora\n✨\nAtmosfera sombria e imersiva\n✖️\nDificuldade extremamente alta\n✖️\nAusência de checkpoints frequentes",
-        "foto": "https://cdn1.telesco.pe/file/M5avWYuvcbExD1Ww-NxjhSV-2KzrhZTbfauelOEJET0tuzEvMSvFR1G5PymORJNoqKlCLezzZ5k_1bXz7uDvUM8JT_X0Ttfq8Dn4eFuIZx1qRZrDfiv7J094wcwmIB1FakOGAHFRtIDteaq-nCcSanNmg7Ovhk9BokQyGrm1jXrRtN71nTgiNNFSOTn142JZ8_4Rax9hFYaXhyjmG1mrq0RohxxstmsctJrz1s_xXLHapT5m80JZnl0cITtFfzb149SN7hExRY7zBJHlH45MgEcia54ZA8RnF27e7GgfkouXQpltf1e2jaUyyWq60KADykG7mTy6ctWkMRVxVJHXtg.jpg"
-      },
-      "quando": "2026-12-12T23:10:20.418152+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lavadora De Alta Pressão Wap Ousada Wl 2610 1500w E 1750psi",
-        "preco_de": 755.0,
-        "preco_por": 379.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB28659782",
-      "loja": "mercadolivre",
-      "dado": [
-        "lavadora-de-alta-pressao-wap-ousada-wl-2610-1500w-e-1750psi-cor-cinza-e-amarelo-frequencia-60-hz-110v",
-        "MLB28659782"
-      ],
-      "msg": {
-        "id": 501308,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLavadora De Alta Pressão Wap Ousada Wl 2610 1500w E 1750psi\n❌\nDe: R$755,00\n✅\nPor: R$379,00\n[no pix]\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1WnGH27\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/oEuw5F-yomEaZboaQcELGZy1FLN1VcfUUg26t9f8ghZ1SblhzP-kf7UkQ3q1qJqqddHRHyNaHbwGpDqpgrtx6Ayxkix6dFjPc04ped3d_k18u2Ut0MhpTKhZgNQLmtkNtihtlGt6FBIBzNt5qBnwomYrlZ3RtxRZflvlSyzDcVfs5E84kMjmIW6IZVC3IzsZ7yBkffYZIWOZZ_Vvq0GSAIkvtwiNMTuixOUPBNb_zw42Rq2AYBBEGGhDdQxogojqyMZgjR4v6og83p3TgZ8t_lneeZMFZRa3YNaezTXG8ESSPMZv-Dqn2KJ3OkB4vvTqI6InoqHrR34O94WO5myDpQ.jpg"
-      },
-      "quando": "2026-12-13T00:20:15.054179+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Response Runner 2 adidas",
@@ -630,29 +521,6 @@
         "foto": "https://cdn1.telesco.pe/file/vBhktKEawtr3FgGedMDReIoLrl-ZCr2R3oqbSMsMS5NQbrvdQgkcmxyqyP03lcVLLWL9bh-rSVJjmcUtO3rxfrCqNcQbsaJ4ZOkCu5VNaSMuBa_BnQYyRk0griaTj7KQJsoyPSYZeAbrY_trR4fWrY1hCDqN6ga8QiSnP2s7cx30h6OtHlb4NyeBttXtU8klJTTQ2vbf0swTkT0X3qxOOVSkYgjHLjs_V1bwtD-la2SB4lmaDso0IW79pUCDPHq_QSMKID5OZiNruwqIPb-FWSVSjqeu97olkoIvqBqUtkS0tSd_ClIuCB63_xIaET26BoYrJeBBI38GihbDHs5Ijw.jpg"
       },
       "quando": "2026-12-12T23:50:16.252431+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Relógio Smartwatch Aurafit G6 Com Gps À Prova D'água 5atm",
-        "preco_de": 359.0,
-        "preco_por": 212.0,
-        "desconto": 41,
-        "cupom": "LEVEAGORA35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU5161577338",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-smartwatch-aurafit-g6-com-gps-prova-dagua-5atm",
-        "MLBU5161577338"
-      ],
-      "msg": {
-        "id": 225537,
-        "canal": "lobaopromo",
-        "texto": "SEM ATRASOS OK\n⌚\nRelógio Smartwatch Aurafit G6 Com Gps À Prova D'água 5atm\n💵\nDe R$ 359 por R$ 212 (-41%)\n🎟️\nCupom:\nLEVEAGORA35\n👉\nhttps://meli.la/1eUNHyB",
-        "foto": "https://cdn1.telesco.pe/file/oUI8gmwqBSEgUYi7mG79E1gE-kel4hzM4q27XQG4khpHriosC5fhEOhhbRI9dFTaxRwPE3D-bysshXWML4fMc-b0B_eLF269h5xpPbM8u7C3vz6c0TPXxzUmRdnVB1p60wxQYxzY4R2Xhb89Zn-UibZbfdAhNeI2NiVD8haoV9YC0PpW9Y586w2ps_UwGMOwwhSAXzKnrJm-XycRiztvXSReZWXpg1NvgadBL17iMoUTYOnGySDcvdxqstypvv_gtDD6ztHalrw4NMDRj45n4Wi9p9fXBVZrMIpdPe-yeOMvsIuNHbaJ9sla19pTcA2u7CnI4V-8QLiEzAuM47yhZA.jpg"
-      },
-      "quando": "2026-12-12T21:40:19.428424+00:00"
     },
     {
       "dados": {
@@ -699,6 +567,72 @@
         "foto": "https://cdn1.telesco.pe/file/DJH0HW_No2iZ8JDcdCRZIZsn6zJRP8eTnCZ0SGzVX8c4InK0OBrsMAUJKxzKP_VaIeYihpssvbTJ4eWOGenjdRAZTEChrBb7XNJr5_yD6QVqU58KZRSvp1zdr4jJUD5fE-BVe9jwPdXE57j4nRacFXB9w0OIh1yL8d6g3_T3IxLBdGh2q3iG9zvBu44wPW1NlHPI5GXbsiPXucBmhIX1lLHQShjavq2KluKXaj4FuYO7ov4YrNfizj3Y88ieVD6t4yCamYI2PkyDZzonRdKkvEPK8Zh-Bs8EWXFTMqY8GKlNWpZBBukmM-LYWv4aZ9N9qrFOY-3CZ2Z8IJm46zYRRg.jpg"
       },
       "quando": "2026-12-13T00:50:19.746468+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Gráficos refeitos do zero para PS5",
+        "preco_de": 224.0,
+        "preco_por": 143.65,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08QTLJDD2",
+      "loja": "amazon",
+      "dado": "B08QTLJDD2",
+      "msg": {
+        "id": 14951,
+        "canal": "achadosdotb",
+        "texto": "🎮\nDemon's Souls Remake em Oferta!\n📉\n36% OFF\nDe R$ 224,00\nR$ 143,65\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t6o\n✨\nGráficos refeitos do zero para PS5\n✨\nJogabilidade desafiadora e recompensadora\n✨\nAtmosfera sombria e imersiva\n✖️\nDificuldade extremamente alta\n✖️\nAusência de checkpoints frequentes",
+        "foto": "https://cdn1.telesco.pe/file/M5avWYuvcbExD1Ww-NxjhSV-2KzrhZTbfauelOEJET0tuzEvMSvFR1G5PymORJNoqKlCLezzZ5k_1bXz7uDvUM8JT_X0Ttfq8Dn4eFuIZx1qRZrDfiv7J094wcwmIB1FakOGAHFRtIDteaq-nCcSanNmg7Ovhk9BokQyGrm1jXrRtN71nTgiNNFSOTn142JZ8_4Rax9hFYaXhyjmG1mrq0RohxxstmsctJrz1s_xXLHapT5m80JZnl0cITtFfzb149SN7hExRY7zBJHlH45MgEcia54ZA8RnF27e7GgfkouXQpltf1e2jaUyyWq60KADykG7mTy6ctWkMRVxVJHXtg.jpg"
+      },
+      "quando": "2026-12-12T23:10:20.418152+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lavadora De Alta Pressão Wap Ousada Wl 2610 1500w E 1750psi",
+        "preco_de": 755.0,
+        "preco_por": 379.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB28659782",
+      "loja": "mercadolivre",
+      "dado": [
+        "lavadora-de-alta-pressao-wap-ousada-wl-2610-1500w-e-1750psi-cor-cinza-e-amarelo-frequencia-60-hz-110v",
+        "MLB28659782"
+      ],
+      "msg": {
+        "id": 501308,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLavadora De Alta Pressão Wap Ousada Wl 2610 1500w E 1750psi\n❌\nDe: R$755,00\n✅\nPor: R$379,00\n[no pix]\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1WnGH27\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/oEuw5F-yomEaZboaQcELGZy1FLN1VcfUUg26t9f8ghZ1SblhzP-kf7UkQ3q1qJqqddHRHyNaHbwGpDqpgrtx6Ayxkix6dFjPc04ped3d_k18u2Ut0MhpTKhZgNQLmtkNtihtlGt6FBIBzNt5qBnwomYrlZ3RtxRZflvlSyzDcVfs5E84kMjmIW6IZVC3IzsZ7yBkffYZIWOZZ_Vvq0GSAIkvtwiNMTuixOUPBNb_zw42Rq2AYBBEGGhDdQxogojqyMZgjR4v6og83p3TgZ8t_lneeZMFZRa3YNaezTXG8ESSPMZv-Dqn2KJ3OkB4vvTqI6InoqHrR34O94WO5myDpQ.jpg"
+      },
+      "quando": "2026-12-13T00:20:15.054179+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Relógio Smartwatch Aurafit G6 Com Gps À Prova D'água 5atm",
+        "preco_de": 359.0,
+        "preco_por": 212.0,
+        "desconto": 41,
+        "cupom": "LEVEAGORA35",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5161577338",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-smartwatch-aurafit-g6-com-gps-prova-dagua-5atm",
+        "MLBU5161577338"
+      ],
+      "msg": {
+        "id": 225537,
+        "canal": "lobaopromo",
+        "texto": "SEM ATRASOS OK\n⌚\nRelógio Smartwatch Aurafit G6 Com Gps À Prova D'água 5atm\n💵\nDe R$ 359 por R$ 212 (-41%)\n🎟️\nCupom:\nLEVEAGORA35\n👉\nhttps://meli.la/1eUNHyB",
+        "foto": "https://cdn1.telesco.pe/file/oUI8gmwqBSEgUYi7mG79E1gE-kel4hzM4q27XQG4khpHriosC5fhEOhhbRI9dFTaxRwPE3D-bysshXWML4fMc-b0B_eLF269h5xpPbM8u7C3vz6c0TPXxzUmRdnVB1p60wxQYxzY4R2Xhb89Zn-UibZbfdAhNeI2NiVD8haoV9YC0PpW9Y586w2ps_UwGMOwwhSAXzKnrJm-XycRiztvXSReZWXpg1NvgadBL17iMoUTYOnGySDcvdxqstypvv_gtDD6ztHalrw4NMDRj45n4Wi9p9fXBVZrMIpdPe-yeOMvsIuNHbaJ9sla19pTcA2u7CnI4V-8QLiEzAuM47yhZA.jpg"
+      },
+      "quando": "2026-12-12T21:40:19.428424+00:00"
     },
     {
       "dados": {
@@ -768,26 +702,26 @@
     },
     {
       "dados": {
-        "nome": "Hipercalórico Anabolic Mass 3kg Profit Labs",
-        "preco_de": 129.0,
-        "preco_por": 78.0,
-        "desconto": 40,
-        "cupom": null,
+        "nome": "Kit 2 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida",
+        "preco_de": 58.0,
+        "preco_por": 31.0,
+        "desconto": 47,
+        "cupom": "MELIGARANTE35",
         "descricao": null
       },
-      "chave": "ml:MLB12406685",
+      "chave": "ml:MLBU4576772946",
       "loja": "mercadolivre",
       "dado": [
-        "anabolic-mass-28500-3kg-profit-labs-sabor-chocolate",
-        "MLB12406685"
+        "kit-2-shorts-2-em-1-duplo-bolso-para-academia-treino-corrida",
+        "MLBU4576772946"
       ],
       "msg": {
-        "id": 501210,
-        "canal": "ofertasdodia",
-        "texto": "💥\nHipercalórico Anabolic Mass 3kg Profit Labs\n❌\nDe: R$129,00\n✅\nPor: R$78,00\n🔻\n40% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1nwNt79\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dM_pLWDMONBB8oczrwamEBPdCkyCxFEOhrooRFWM_NcSGPvpoD6-jBXWidIh0GW59ZqrmQB5aozTc1ETGxWn8W7lQe0Z4zIvdXNIuzdg0DsRVdrqyEvjhWyT-wRszQKcKWuIb-9au-16-mUyUpBCIjg3nfSWIsR7WtvXwXxxJcsWDSuSGWCrU94SklnWxehdYvMUKUnvI-7MjFskE_vMoAEloAWtwKqMQjV0_CVQJ4bwnXBEKkkGBWPnZp-yf-YqMuaI4CjoxAuUCgpZPI_WpIpp5laArCeenNmYNdGXnGdcfNMT-zS7meNtIztByLSfLxc8CRO4DM25urDWVSGqeQ.jpg"
+        "id": 225497,
+        "canal": "lobaopromo",
+        "texto": "SHORTINHO DA MASSA PRO TREINO\n🩳\nKit 2 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida\n💵\nDe R$ 58 por R$ 31 (-47%)\n🎟️\nCupom:\nMELIGARANTE35\n👉\nhttps://meli.la/2CifuwJ",
+        "foto": "https://cdn1.telesco.pe/file/OLswJNuRa4s8_Mi62U_LiP6DW6szJMB9ELCWnYPdDGzrauMEVbu0dpEWlpCOnl2OFbjjdrYMGQu3OuGRqnhsSXIOc41Xt7--gMcOkWQRWBZKuo26AiKXR_6YTdLkrGgLOuudjx9XF2IxRBV8v7TqS2i3lmJDsla7I67PNJjPspNAaIoV9f9x8bWeHOlfsCd9MF_u3i5gckh8FzWKb-XqBXyGfSPZJh0m9YS7MVv23WYyymXPJaVqDgWplw98xVJ0_MOE_xfSRECgRCvqFF4NI72AJD9zEgf10LhVxD2hcQ2hLmG6EatdEWt3cJFuv5TlPJ2oYBYJUOA6qKs0c8i7pw.jpg"
       },
-      "quando": "2026-12-12T22:30:19.579023+00:00"
+      "quando": "2026-12-12T20:50:28.827450+00:00"
     },
     {
       "dados": {
@@ -808,6 +742,49 @@
         "foto": "https://cdn1.telesco.pe/file/uV3sUrzILf7hFZA03Vzj54P2zOgFOffgARiG5CJUDBvJxX-1WNDBnQtI1RUY1yUHOoz7OYuhROUleQxyIvvBj9h_mD9rLm03ZLhyQAe9PhTZDpOuxcY-X0dFYvglWq1RrWRV8whrJYRb16HtvunOL_YzXaso-uED2TBCERNFtfqFTol58szUS4tS1pQ-5bZJXVanwg6SvV0Os2c46InTvOCI2ITwnWb7lLJwSovKwE2-df654XUSk7qOpQNfjQFqkJQtKpdYd94X4iIiEiQuqhJ-afHeed8Bb7UIGB_IiVs3y_2LgoWhEH2sOepEPTfncMWugWC7knIZTqEi1dCtMg.jpg"
       },
       "quando": "2026-12-12T23:00:31.675406+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Panic Pré Treino 300g Adaptogen Limonada",
+        "preco_de": 108.0,
+        "preco_por": 61.0,
+        "desconto": 44,
+        "cupom": "PROMOFLASH18",
+        "descricao": null
+      },
+      "chave": "ml:MLB55341230",
+      "loja": "mercadolivre",
+      "dado": [
+        "panic-pre-treino-300g-adaptogen-limonada",
+        "MLB55341230"
+      ],
+      "msg": {
+        "id": 225545,
+        "canal": "lobaopromo",
+        "texto": "PRA CHEGAR LIGADÃO NO TREINO\n🔋\nPanic Pré Treino 300g Adaptogen Limonada\n💵\nDe R$ 108 por R$ 61 (-44%)\n🎟️\nCUPOM PROMOFLASH18\n👉\nhttps://meli.la/1LAz31y",
+        "foto": "https://cdn1.telesco.pe/file/qYLxDJmFTLSvLa5ayexaYdG8jocDcAekfMFZC1o3i8maEZjO6LXv6hvmZZyGN6iWSC-UqYMK_-vUnZ7vhdI3x0QTm7CR4Uh39IQp5DHu9GUUDnazz01K1321lnXUNYmNbCSyKF1N7FPxt678LfVU1SExHWDBiMcvvKnRnFsM6G_NgKe39EtJN7iB6kPkrvwGAbqc17HPmoM_G3azajcEgbGI9DmvmyAyCIOeXgwHYmLgFDVusrYi50H0hjgbLO7YbWFNaRI03-QV7gYAG8PrZIwABCS2subdeJxzRKWQZl6pPZs2vottfwS-yBozX64Ey_IiG462x8QvjRELUfJGyw.jpg"
+      },
+      "quando": "2026-12-12T21:50:14.436966+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Dove Sabonete em Barra Original 90g 6 Unidades",
+        "preco_de": 37.11,
+        "preco_por": 23.39,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07LFFGZ93",
+      "loja": "amazon",
+      "dado": "B07LFFGZ93",
+      "msg": {
+        "id": 501252,
+        "canal": "ofertasdodia",
+        "texto": "💥\nDove Sabonete em Barra Original 90g 6 Unidades\n❌\nDe: R$37,11\n✅\nPor: R$23,39\n🔻\n37% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/BAVxbBzZ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/cgBmwbxz4KIPST0c7J_vB6MaFC8gi3-LyiEa4Gbq8GhoUr9ChiS12-s8G6V0N5N9D_PMq4MEO15aQR4ADbYyYqkzCAgR6XeRzF7kKL9JCKxXRgy6iTsmxHHb7_dbPwvQOVnUTNCU2CJOYfaiyxCtmY9TwnOhj8DGib0mLZSxQugQ_B8Y0NVW9harPxOjfqAtcs05ZX5owwPMRg0LaDrrdU9RSh0etRVvRg9iKiHvpSeLcHdMMOwxr2CNHxSN9gO_KN8PO3YjLIcirSGsCwpIRa0y9T-MI6LPu28ZaDgQ6UqxfjsjCoOD3ag_va9iFkS-GlkhdzrRyo9cOcak95dj2Q.jpg"
+      },
+      "quando": "2026-12-12T23:20:19.512955+00:00"
     },
     {
       "dados": {
@@ -960,26 +937,6 @@
         "foto": "https://cdn1.telesco.pe/file/aH7BtfcQCdzK1SZmQ7xCVGgJ98s4BJ7LDN08E6oO-RaLn27VUaIAjipezX4CXZp9-8TJjSVgyQeHSPE4km5WymkHe6TYiAhlgQD18IAYwzs-WEdYe3feYe1AfkfKcupGvzJ5l_ewCAbIaqmh1T1JybjQOjkv2SmJgvJh-MuD9SM8r31W6jBNqr95MD9dYD9FQZZml8-vQIr1CqjRPtTAscRNotqFvL6t-_wbw-INyjNM8NKVXdkdZcicj1AwDEWvxXhEZ4uTiJBhOnUb_ClosZ75Fn9LOQ_CNUEx0i4haUyCEXUeMRMtAcTnCiAKiGkzt9Uxiyzfewe9U5ZflEI5mw.jpg"
       },
       "quando": "2026-12-13T00:40:20.180613+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Legging Feminina Fitness Academia Cintura Alta Calca Legging Yoga Com Bolso",
-        "preco_de": null,
-        "preco_por": 45.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HGL4SJMS",
-      "loja": "amazon",
-      "dado": "B0HGL4SJMS",
-      "msg": {
-        "id": 501312,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCalça Legging Feminina Fitness Academia Cintura Alta Calca Legging Yoga Com Bolso\n✅\nPor: R$45,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/e8sIooWe\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-13T00:30:21.338267+00:00"
     },
     {
       "dados": {
@@ -1287,26 +1244,49 @@
     },
     {
       "dados": {
-        "nome": "Pré Treino Diabo Verde Pre-Workout 150g FTW",
+        "nome": "basike Caixa de Som Sem Fio Basike 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6",
         "preco_de": null,
-        "preco_por": 21.63,
+        "preco_por": 370.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:23098028068",
+      "chave": "shopee:54418260857",
       "loja": "shopee",
       "dado": [
-        "1397772996",
-        "23098028068"
+        "992612253",
+        "54418260857"
       ],
       "msg": {
-        "id": 160027,
-        "canal": "nerdofertas",
-        "texto": "➡️\nPré Treino Diabo Verde Pre-Workout 150g FTW\n✅\nR$ 21,63\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/3qOFM7AluY\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/XrV772bpbPzp7Aaf2bbgDbYC3V39_uZNquhZQcxnSYUMhB-fxJQLFFYCodbozYxCiyByLwV75mjKuInMbDdBnd2KHWoj0b6JHtYnGucNt5cFJwxXo0SDrUSQAlbhp8VE6TfvXONxD0sDdfxk5sixjZe5pF6LSyWGSeReo9u1JNTTvGlWVjPwVTMk5-0PBCS_OKl-XQLmgP1ETpo2jCfX8HuMWAD-2JB1zOQExJoo18v6g3FzdHbJSKZxB7wESVwPtvrqaBek5ZBhUrabajBtD9FpUx3_clUk0SRMa25aza08ATdVu9U-FfS3jriWeC3I6u4UTlLourBlwfzENQ6HzQ.jpg"
+        "id": 501392,
+        "canal": "ofertasdodia",
+        "texto": "💥\nbasike Caixa de Som Sem Fio Basike 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6\n✅\nPor: R$370,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7VIhNMrD9Z?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/5Aumb50EPn?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/DJHnYpACdRN2hNpEdkgE7fr3ZV-ag1Lpk7npUmEx2CHJrfXsAhCaYH4Sv77ZeSHbGtzopx5kvtlGF2dvEiA5CPbgIzj6O5LewNDPX3P4_562rD9cno0P-kdIN5g0FQNnJ1X3GJVyeNEP2S2S8Zrcyfj92TxsSikEYJQDxykPI-Ys7DG33UuY-K1NQQNtHCVlcT_Bg_HUQPvfOc7W-zX2Y7IB-hnRmuOijJxCC88iNt38yEW_BmctMhFHS8BI7VBrxkch6C_VvtGm28ulqNjEKDqQIOpGb6sZHtyzDJRDf_pzYwbh0uLu0GZzkG_O3j9l7GxSIlcZvkKFKV1HewrM3g.jpg"
       },
-      "quando": "2026-12-12T23:10:20.418152+00:00"
+      "quando": "2026-12-13T02:10:17.409763+00:00"
+    },
+    {
+      "dados": {
+        "nome": "BETTDOW Monitor De Tela Dupla De 15.4 Polegadas Dobrável 315 Graus Portátil 16: 9 IPS FHD Display Com Suporte HD",
+        "preco_de": null,
+        "preco_por": 788.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:57907267136",
+      "loja": "shopee",
+      "dado": [
+        "1125040258",
+        "57907267136"
+      ],
+      "msg": {
+        "id": 501393,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBETTDOW Monitor De Tela Dupla De 15.4 Polegadas Dobrável 315 Graus Portátil 16: 9 IPS FHD Display Com Suporte HD\n✅\nPor: R$788,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1gKswRv4La?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/4fyW0QzfRZ?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/jrxzGSapcJCCYs8TPJPladNs47ENu1mb91cp6-CaOPVGhINpvMhQOmWZS6qWnzENcLPcjMKVtSxMjFdzjBUet5hSItmwWHwJ_HhZeGVcyUWdFJM9hnmwq1bq6y8EXT9GuzOo94dzEXBUHZGPSiWarM4lgpqt1tCRIuDCuT34S3_nbiYwNX1PiG9aZOJxu_RrKvUlwdQUfdn-qZTsflrIVx0VfF7ZJUKYndXefFoPuvFs9Dw21ciDu_UMBACmhi8glhgxktCrGL07Rv4X3XJSwxntVF9QrCTwVwLc3gMZlvdxv6i2LSMywAaEWzBHHWSZDoa86B-TpZfACffkqKXh-Q.jpg"
+      },
+      "quando": "2026-12-13T02:10:17.409763+00:00"
     },
     {
       "dados": {
@@ -1511,6 +1491,29 @@
     },
     {
       "dados": {
+        "nome": "Hipercalórico Anabolic Mass 3kg Profit Labs",
+        "preco_de": 129.0,
+        "preco_por": 78.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB12406685",
+      "loja": "mercadolivre",
+      "dado": [
+        "anabolic-mass-28500-3kg-profit-labs-sabor-chocolate",
+        "MLB12406685"
+      ],
+      "msg": {
+        "id": 501210,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHipercalórico Anabolic Mass 3kg Profit Labs\n❌\nDe: R$129,00\n✅\nPor: R$78,00\n🔻\n40% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1nwNt79\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/dM_pLWDMONBB8oczrwamEBPdCkyCxFEOhrooRFWM_NcSGPvpoD6-jBXWidIh0GW59ZqrmQB5aozTc1ETGxWn8W7lQe0Z4zIvdXNIuzdg0DsRVdrqyEvjhWyT-wRszQKcKWuIb-9au-16-mUyUpBCIjg3nfSWIsR7WtvXwXxxJcsWDSuSGWCrU94SklnWxehdYvMUKUnvI-7MjFskE_vMoAEloAWtwKqMQjV0_CVQJ4bwnXBEKkkGBWPnZp-yf-YqMuaI4CjoxAuUCgpZPI_WpIpp5laArCeenNmYNdGXnGdcfNMT-zS7meNtIztByLSfLxc8CRO4DM25urDWVSGqeQ.jpg"
+      },
+      "quando": "2026-12-12T22:30:19.579023+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer Asus Tuf Gaming Series 5",
         "preco_de": null,
         "preco_por": 745.0,
@@ -1600,26 +1603,26 @@
     },
     {
       "dados": {
-        "nome": "Bermuda Shorts Masculino Dry Fit Corrida Treino Academia",
+        "nome": "Fone de Ouvido Bluetooth Sem Fio Basike 37H com Gancho",
         "preco_de": null,
-        "preco_por": 23.0,
+        "preco_por": 148.83,
         "desconto": null,
-        "cupom": "LEVEAGORA35",
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU750084097",
+      "chave": "ml:MLB80516309",
       "loja": "mercadolivre",
       "dado": [
-        "bermuda-shorts-masculino-dry-fit-corrida-treino-academia",
-        "MLBU750084097"
+        "fone-de-ouvido-bluetooth-sem-fio-basike-37h-com-gancho-intra-ideal-para-corrida-academia-e-games-som-grave-com-anc-ipx5-e-hi-fi",
+        "MLB80516309"
       ],
       "msg": {
-        "id": 225597,
-        "canal": "lobaopromo",
-        "texto": "ÓTIMO PRA QUEM CORRE\n🩳\nBermuda Shorts Masculino Dry Fit Corrida Treino Academia\n💵\nPor: R$ 23\n🎟️\nCupom:\nLEVEAGORA35\n👉\nhttps://meli.la/1GKRNa4",
-        "foto": "https://cdn1.telesco.pe/file/H9_-iLmHj_bu1LEhmlPHE4uLuOsrTObOUJswmS_IIPa--tphC0FULfuhfak0k4yDgNv00Qn9uiGsFKs9O2D_HEIqEnnnalGsSrW73wHJRI2XvkPLP6VzpFwCEo0J4BDRhPw1NcxM0pg9spfAkT8hcfekLcafkFnlEgwRr1GnFQUyhzUzFajRtzTDky2FHcqgji403-hf1X2_C3i7DvU4zANR98CXCCkOUCiLt4qJ9YGziM2eXNRfrwo4bBW3eXEiFk4urpDAHzADFSrmd9sAz9RJls991vgjel7jisrSB9-YWPy24NUWy2MG_k8SH-9e595gJei3duzq9CAvLbTnzg.jpg"
+        "id": 70959,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Bluetooth Sem Fio Basike 37H com Gancho\nR$ 148,83\nhttps://meli.la/2UYENwN\nFONE SEM FIO PARA CORRER SEM PERDER O SOM\nO precinho tá chamando! Cupom e Oferta Boa 12.12 na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/K8NUp9Jln6Pd1WWVNfCBFvkf7iJxbg6I2bzx0JLspLBy6iARoR-uwIhBZyB7yLIGZMJgrPZSQtxe8qqU3h4kJGczfzUilutLmqz6yftmvuaBmJ2HI771X-s-pb14vkyc4siPAv_ibSd6Ar7ZyjxLKkYDBe30MxUw7-piUMRUl_NaRZ1aoGb0g5qDc9m_p3cV-zBakGSBYqg59ui8Zm1Tko420Ze4HLbo6OZ3puYz6YWhtiqqafaZlcZ8mxR2xH9vYa1Fd7u5lw_oD2tIfUHPQRt0PKWglmfprLXQsTa4EmgD2Y6pE4_an229kyAVkZG8xCTRq_v7Y0qB2zvQxVmeDA.jpg"
       },
-      "quando": "2026-12-12T23:10:20.418152+00:00"
+      "quando": "2026-12-13T02:10:17.409763+00:00"
     },
     {
       "dados": {
@@ -1755,29 +1758,6 @@
         "foto": "https://cdn1.telesco.pe/file/LV40jlZ0w_bUX2DMo2ca8PG9_vApFO52oGEdDHsTNuV7ZmMVMYanKkNbiXiNWPtrIxDma444KLN2eM2HLdP_zMHDcgFRKKqtvJxnTC51Bj2nMd7YV-vHlyiUXM0ybyvMno02j4H7TkitD4VfH7H9btdh_RAOqirROCNI-Q-Ikl79B_Yl-7QWeMs9oqrXEzXrIb-DSLB-LFmo4he-BRDcFj1JQ1xegjLrd4Jp9hNMSZ7neRuRNPLWZevXPZxn00rMKLjAuYliXRb06koRyb3pH6mH58Jw05L_8itA9Fu09l61hWy9UaAdKiuUobVaT3UDg8Y_RXfnzX_pY2dxtuFHUQ.jpg"
       },
       "quando": "2026-12-13T01:10:19.796649+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 Regata Masculina Algodão Básica Verão Praia Academia",
-        "preco_de": null,
-        "preco_por": 99.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2875059247",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-regata-masculina-algodo-basica-vero-praia-academia",
-        "MLB-2875059247"
-      ],
-      "msg": {
-        "id": 225653,
-        "canal": "lobaopromo",
-        "texto": "ESSE KIT É PRO CASUAL QUE FALTA\n👕\nKit 3 Regata Masculina Algodão Básica Verão Praia Academia\n💵\nPor R$ 99\n👉\nhttps://meli.la/1DACRiC",
-        "foto": "https://cdn1.telesco.pe/file/CrOuFlhq-q7tr-UaF4T36ldT9CcszMS5UE9HHfNnFcRCnRFKUFetzCXoB0hSKT5aBtVmEoi6spgBxxt2gKWB6OBmriwBTND36GDB791tbV-nWpu7tDDCpHfuZci2ozI6_u7gCtILdqLE4AG5EbnpTYeYBU8uPtfO9MRKF-VJ8IOSX5JF-kQLzPMsOJw5uZtEfF0KM2zmBzDbjVwHNiPirt891Zvq_0gTCO6ejAzB5SEBXSYhHZSAQg9jDraM5oQ6NnTMx54vDP655a0WJRmZlxzkF4cjrPUY3X7XrUNxUv_VKMtTph7FhgaVwKpvRQx4SFBuNhBsR6-rpyWnyMLNMA.jpg"
-      },
-      "quando": "2026-12-13T01:30:23.600321+00:00"
     },
     {
       "dados": {
@@ -2100,6 +2080,26 @@
     },
     {
       "dados": {
+        "nome": "Calça Legging Feminina Fitness Academia Cintura Alta Calca Legging Yoga Com Bolso",
+        "preco_de": null,
+        "preco_por": 45.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HGL4SJMS",
+      "loja": "amazon",
+      "dado": "B0HGL4SJMS",
+      "msg": {
+        "id": 501312,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCalça Legging Feminina Fitness Academia Cintura Alta Calca Legging Yoga Com Bolso\n✅\nPor: R$45,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/e8sIooWe\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-13T00:30:21.338267+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto",
         "preco_de": 1699.0,
         "preco_por": 706.0,
@@ -2192,6 +2192,29 @@
     },
     {
       "dados": {
+        "nome": "Pré Treino Diabo Verde Pre-Workout 150g FTW",
+        "preco_de": null,
+        "preco_por": 21.63,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23098028068",
+      "loja": "shopee",
+      "dado": [
+        "1397772996",
+        "23098028068"
+      ],
+      "msg": {
+        "id": 160027,
+        "canal": "nerdofertas",
+        "texto": "➡️\nPré Treino Diabo Verde Pre-Workout 150g FTW\n✅\nR$ 21,63\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/3qOFM7AluY\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/XrV772bpbPzp7Aaf2bbgDbYC3V39_uZNquhZQcxnSYUMhB-fxJQLFFYCodbozYxCiyByLwV75mjKuInMbDdBnd2KHWoj0b6JHtYnGucNt5cFJwxXo0SDrUSQAlbhp8VE6TfvXONxD0sDdfxk5sixjZe5pF6LSyWGSeReo9u1JNTTvGlWVjPwVTMk5-0PBCS_OKl-XQLmgP1ETpo2jCfX8HuMWAD-2JB1zOQExJoo18v6g3FzdHbJSKZxB7wESVwPtvrqaBek5ZBhUrabajBtD9FpUx3_clUk0SRMa25aza08ATdVu9U-FfS3jriWeC3I6u4UTlLourBlwfzENQ6HzQ.jpg"
+      },
+      "quando": "2026-12-12T23:10:20.418152+00:00"
+    },
+    {
+      "dados": {
         "nome": "e olha que eu já vi muita gente tentar",
         "preco_de": 19.0,
         "preco_por": 12.13,
@@ -2235,46 +2258,23 @@
     },
     {
       "dados": {
-        "nome": "Notebook Acer Aspire 5 Ryzen 5 5500U 8GB 256GB SSD 15.6\" FHD IPS",
+        "nome": "Smart TV LG QNED Mini Led AI 4K QNED70 85 polegadas 2026",
         "preco_de": null,
-        "preco_por": 3189.0,
+        "preco_por": 5990.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B082Y9DXG4",
+      "chave": "amazon:B0H5FWG458",
       "loja": "amazon",
-      "dado": "B082Y9DXG4",
+      "dado": "B0H5FWG458",
       "msg": {
-        "id": 501379,
+        "id": 501398,
         "canal": "ofertasdodia",
-        "texto": "💥\nNotebook Acer Aspire 5 Ryzen 5 5500U 8GB 256GB SSD 15.6\" FHD IPS\n✅\nPor: R$3.189,00\n🤏🏽\n[em até 12x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/375ptjRC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/lR7GagJ6UicvOhh1t0uFxt-MMu5343MylY_OhZfueX7eSkeFFM7W1tCr39OaLFk7-h3g-jiaFw3Q4AUdXKo4BZyfNScEEbT957wSk1XGabdns7DETYMGwH4tlpZTqcmLGbPeeE1N10UUsZKbOXzHVIdX6jB6eqRxW3wEAxdAj6GqYU-uuqUX2VaThUaX7b0XpHMTfH8L12OUkjqj7EFkKdjblMl4NHZMBF_VC6taYT8gz0-azQ_yTPN4gFzobsXMMc2_OKzkHVWVoxbu3tQvTM2bjEU73umgmwl3gAXA4BsArgmDZNpOzqMKPSya-cWKnFUfVcEfLEw52QyJlSassA.jpg"
+        "texto": "💥\nSmart TV LG QNED Mini Led AI 4K QNED70 85 polegadas 2026\n✅\nPor: R$5.990,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/uXkCDw8i\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/jV4flbvQi7eeTOgfYBuCyp0BWzdo8zBOAFZfXEgJwGNdwiulMNlamp3Jqx8qPB2sOn0LHwf_L1PwScTFPGNFjvS4cxdY1w_mpWbbPM1mzIS2Y1OPRoq6-mlX3mcRIRJPFKP4SzDGiJsTf3jqGeideoGBMipM8Oom4qQt8HSkHw83OFuFqbqZUQYkx9-W7zSl4ABHccdttMFmf7_BIDXwDVJ7i3UUBlATT9vboQpFuRsEh1aixwJqEPhP8kvO9NdzTMizUk2KWcMwZjzkH-2NR5iGRjFv2XIYhz_6og913JGcu16gKAxEaEl4lP-LOtWKtmrJJ9iDVf0GfSgs1ZWbaA.jpg"
       },
-      "quando": "2026-12-13T01:50:26.732475+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Papel De Parede Linho Bege Autocolante Adesivo Lavável 5mts",
-        "preco_de": 35.0,
-        "preco_por": 22.0,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5752361552",
-      "loja": "mercadolivre",
-      "dado": [
-        "papel-de-parede-linho-bege-autocolante-adesivo-lavavel-5mts",
-        "MLBU5752361552"
-      ],
-      "msg": {
-        "id": 201107,
-        "canal": "grupodepromocoes1",
-        "texto": "Papel De Parede Linho Bege Autocolante Adesivo Lavável 5mts\nde\nDe R$ 35\n🔥\npor\nR$ 22\n🛒\nLink:\nhttps://meli.la/1QMQpcB\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Wcx2LNSo9szSLXon-S8J2pAk-LqToy1h0SvcbdF0yfo26NjD_0ijZ3CAxDQtf7crL6vjyT5vimYgzhLO-UxbvakYx7kbkfdk5CUK3og1XjS9kSlyjrz9x9spasf9_u0e7Lze-gtEHEiMA9zjedrbNXlBHXL5LPypVuHENw81DxpWe1o_fEWv1Jir1pGz9t_d8giho9ykgpGjihOr6LPO6NoHA4KX0l-EpvIBCfPq6L2iNJpuEzSh_k_8IvElJcEghK45rtDikz8guILujkuf5RisOFy2YC2c74zwoGfWlj6YGwq1y6QJVpJVv4krxaqX_EpB8HlzEezDMnbnsVuIaQ.jpg"
-      },
-      "quando": "2026-12-13T02:00:25.609489+00:00"
+      "quando": "2026-12-13T02:10:17.409763+00:00"
     }
   ],
   "fila_postados": [
