@@ -12,10 +12,10 @@
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70969,
+    "promodeal": 70970,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201113,
-    "lobaopromo": 225714
+    "lobaopromo": 225717
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -405,7 +405,8 @@
     "amazon:B07FN1MZBH": "2026-12-13T02:40:16.736310+00:00",
     "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
     "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00",
-    "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00"
+    "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00",
+    "ml:MLB6087972": "2026-12-13T04:00:21.772557+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -465,8 +466,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1233,
-      "aprovadas": 649,
+      "lidas": 1234,
+      "aprovadas": 650,
       "postadas": 5
     },
     "grupotempromo": {
@@ -483,17 +484,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2113,
-      "aprovadas": 1039,
-      "postadas": 48
+      "lidas": 2116,
+      "aprovadas": 1040,
+      "postadas": 49
     }
   },
-  "ultimo_post": "2026-12-13T03:40:16.830466+00:00",
+  "ultimo_post": "2026-12-13T04:00:21.772557+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "shopee",
       "categoria": "gamer"
@@ -501,55 +498,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Pijama Masculino Adulto Camiseta E Short Duomo Toque Gelado",
-        "preco_de": 171.0,
-        "preco_por": 58.0,
-        "desconto": 66,
-        "cupom": "MELICOMPRAAI",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3938003145",
-      "loja": "mercadolivre",
-      "dado": [
-        "pijama-masculino-adulto-camiseta-e-short-duomo-toque-gelado",
-        "MLBU3938003145"
-      ],
-      "msg": {
-        "id": 225712,
-        "canal": "lobaopromo",
-        "texto": "SEMPRE FRESQUINHO\n👕\nPijama Masculino Adulto Camiseta E Short Duomo Toque Gelado\n💵\nDe R$ 171 por R$ 58 (-66%)\n🎟️\nCupom:\nMELICOMPRAAI\n👉\nhttps://meli.la/2eMbjdd",
-        "foto": "https://cdn1.telesco.pe/file/pCJR0-WVjHg76VPYvbvQTodIW7ARCRf_Xb0AvaE3dDplDaqznKthN4A2EHDXWj1CgeIWwi-YJ3DnKAG9TY_yhyr3uxkZr9CSkVL8VO03UufRrePjU1M0QDwNBH0sq1Ss2Rgk1geYwKUMbuZBs2UuW-sR6PmXvTueV-rKJuksnw8Pukw0paM-9CjYiP7eWtdSDbuYKtnzeJQo0bS4DJIjb6QgxF-fy5IJxmah195QIK8zbm8ZyxkYbeA6fDmNADeimNj1gdPcbUPLQrE4FV0CYu61BM92Ncp5aXyBh640oYtUGgsGiD_EwklUAuO8lwxrk5-66WVfc61FLT0-aIK9rw.jpg"
-      },
-      "quando": "2026-12-13T03:50:22.864462+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Proteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg",
-        "preco_de": 179.0,
-        "preco_por": 99.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB6087972",
-      "loja": "mercadolivre",
-      "dado": [
-        "proteina-max-titanium-whey-pro-concetrado-em-po-sabor-chocolate-x-1kg",
-        "MLB6087972"
-      ],
-      "msg": {
-        "id": 225713,
-        "canal": "lobaopromo",
-        "texto": "ESSE É BOM PRA VOCÊ CRESCER\n💪\nProteína Max Titanium Whey Pro Concetrado em pó sabor Chocolate x 1kg\n💵\nDe R$ 179 por R$ 99 (-45%)\n👉\nhttps://meli.la/18jg5TS",
-        "foto": "https://cdn1.telesco.pe/file/nsrmzE0uuOt6Sy1gicAAYsWLl7AtxkMZlrVlYqUQiMaDjENbnyF-VIRthiH1Cw-pj7Eomx4d6BJJObzh0Il5MK7I3Qn6Wb62utc5JaQ--L2vHqgUyEcw5r6bKhN4lw711sFAQx8sVtLmw4U5bPaNelQEfOFSmt3tagBL8sQL9ByPV8hHMzPMYuCGhQKLuYj4Z2ywQQ7WHdhN5dGyE7cVL5WdPU8ScoVrZvN5hdf6tefoliKXpc5YAM7UnmNGYLPt2NR2yOwWNe3JoBQx2pBdBSu6oR5C1SzO9Y5GFT4fRM_cKR3c7Hh_ckjPxv1OBovTBVJKzd0UK7YxAo2edcVL1A.jpg"
-      },
-      "quando": "2026-12-13T03:50:22.864462+00:00"
-    },
     {
       "dados": {
         "nome": "Dove Sabonete em Barra Original 90g 6 Unidades",
@@ -641,29 +596,6 @@
     },
     {
       "dados": {
-        "nome": "Hipercalórico Anabolic Mass 3kg Profit Labs",
-        "preco_de": 129.0,
-        "preco_por": 78.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB12406685",
-      "loja": "mercadolivre",
-      "dado": [
-        "anabolic-mass-28500-3kg-profit-labs-sabor-chocolate",
-        "MLB12406685"
-      ],
-      "msg": {
-        "id": 501210,
-        "canal": "ofertasdodia",
-        "texto": "💥\nHipercalórico Anabolic Mass 3kg Profit Labs\n❌\nDe: R$129,00\n✅\nPor: R$78,00\n🔻\n40% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1nwNt79\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dM_pLWDMONBB8oczrwamEBPdCkyCxFEOhrooRFWM_NcSGPvpoD6-jBXWidIh0GW59ZqrmQB5aozTc1ETGxWn8W7lQe0Z4zIvdXNIuzdg0DsRVdrqyEvjhWyT-wRszQKcKWuIb-9au-16-mUyUpBCIjg3nfSWIsR7WtvXwXxxJcsWDSuSGWCrU94SklnWxehdYvMUKUnvI-7MjFskE_vMoAEloAWtwKqMQjV0_CVQJ4bwnXBEKkkGBWPnZp-yf-YqMuaI4CjoxAuUCgpZPI_WpIpp5laArCeenNmYNdGXnGdcfNMT-zS7meNtIztByLSfLxc8CRO4DM25urDWVSGqeQ.jpg"
-      },
-      "quando": "2026-12-12T22:30:19.579023+00:00"
-    },
-    {
-      "dados": {
         "nome": "Smartphone Samsung Galaxy A17 5G 128GB 4GB 6,7”",
         "preco_de": 1844.0,
         "preco_por": 1011.08,
@@ -684,6 +616,29 @@
         "foto": null
       },
       "quando": "2026-12-12T22:20:16.338516+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Hipercalórico Anabolic Mass 3kg Profit Labs",
+        "preco_de": 129.0,
+        "preco_por": 78.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB12406685",
+      "loja": "mercadolivre",
+      "dado": [
+        "anabolic-mass-28500-3kg-profit-labs-sabor-chocolate",
+        "MLB12406685"
+      ],
+      "msg": {
+        "id": 501210,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHipercalórico Anabolic Mass 3kg Profit Labs\n❌\nDe: R$129,00\n✅\nPor: R$78,00\n🔻\n40% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1nwNt79\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/dM_pLWDMONBB8oczrwamEBPdCkyCxFEOhrooRFWM_NcSGPvpoD6-jBXWidIh0GW59ZqrmQB5aozTc1ETGxWn8W7lQe0Z4zIvdXNIuzdg0DsRVdrqyEvjhWyT-wRszQKcKWuIb-9au-16-mUyUpBCIjg3nfSWIsR7WtvXwXxxJcsWDSuSGWCrU94SklnWxehdYvMUKUnvI-7MjFskE_vMoAEloAWtwKqMQjV0_CVQJ4bwnXBEKkkGBWPnZp-yf-YqMuaI4CjoxAuUCgpZPI_WpIpp5laArCeenNmYNdGXnGdcfNMT-zS7meNtIztByLSfLxc8CRO4DM25urDWVSGqeQ.jpg"
+      },
+      "quando": "2026-12-12T22:30:19.579023+00:00"
     },
     {
       "dados": {
@@ -1370,29 +1325,6 @@
     },
     {
       "dados": {
-        "nome": "Ventilador de Coluna 180W 8 Pás 50cm WAP FLOW TURBO WV04ES",
-        "preco_de": 469.39,
-        "preco_por": 199.5,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:52417354325",
-      "loja": "shopee",
-      "dado": [
-        "564780452",
-        "52417354325"
-      ],
-      "msg": {
-        "id": 501182,
-        "canal": "ofertasdodia",
-        "texto": "💥\nVentilador de Coluna 180W 8 Pás 50cm WAP FLOW TURBO WV04ES\n❌\nDe: R$469,39\n✅\nPor: R$199,50\n🔻\n57% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9pgbshtItH?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-12T22:00:20.787651+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit com 10 Potes Herméticos Empilháveis",
         "preco_de": 199.0,
         "preco_por": 76.0,
@@ -1548,6 +1480,26 @@
         "foto": "https://cdn4.telesco.pe/file/EsMs74axXr1umEpgJsgfwYGHV9h0IXUr7qEtvPcnlcDIZvRlojTiQtd9_u32-CytAm4umQFNfHSNyHoxjYpHUz9lWMelNzsgTuDM9vGM7TtsQoVAhflyJ5_cinIcfFxW5m3I5xtkaswBZx8xwet7MaIlUZWvvzWlBq9BKhG2FvXkCa3g8xrAaSdp2ESgbtIld-cfMsScx-wUMTHeywxLVGcKuGkD46_rPGHZnRoVWmu5IIJxWLuK9A0fLWGIGJar__5PowgTZbW-Qw7N4JHZ3qw74C5FNZAdu80aTTb7pfKLwPrzHlC1Kug4npbI95HjHAwdFNg6SSfQ19JGt4nmRg.jpg"
       },
       "quando": "2026-12-13T02:50:24.634243+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Celular Samsung Galaxy A57 5G 128GB 8GB RAM Recursos AI (Cinza)",
+        "preco_de": null,
+        "preco_por": 1998.89,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GVT1T3PB",
+      "loja": "amazon",
+      "dado": "B0GVT1T3PB",
+      "msg": {
+        "id": 70970,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCelular Samsung Galaxy A57 5G 128GB 8GB RAM Recursos AI (Cinza)\nR$ 1.998,89\nhttps://link.amazon/B0ab4Hj8J\nCELULAR COM IA PARA USAR NO DIA A DIA\nO precinho tá chamando! Cupom e Oferta Boa 12.12 na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/FrkRyxOu5OWaqtA16yFPG2Fgpkg7Q6HFU0MPrK_djXxVS2yxvP6WqQ2xFjbp5CgPLB2Xo0k0tPzvNuESp8RG8mK9VISb9XVKEsd7FItxLGz5oJfCWuCGlgVyQlENK7GDt0fQIsJ2uJC0CrQuVkNx4NLptwU8QsnTn-15DsV6v1N6xZG-IJBtt3iCMjatkOlVo3R2NHMSLLt44KhQWMoRFWvxauDl1LcGH7Qg3VfCPk0aYEuWgmXb9ZDgUEhngKs2EmbwJf6Q6gbE7LUICfJhqdpw7XDLs1pgZmTyTuIMrMhw4-cMLxASJKz5PKPaRDzHgypZU8TOHErBlza_lGLciw.jpg"
+      },
+      "quando": "2026-12-13T04:00:21.772557+00:00"
     },
     {
       "dados": {
@@ -2085,29 +2037,6 @@
     },
     {
       "dados": {
-        "nome": "Monitor LG 24\" FHD Gamer & Office IPS 144Hz 1ms FreeSync HDR10",
-        "preco_de": 659.0,
-        "preco_por": 449.0,
-        "desconto": 32,
-        "cupom": "OFERTAHOJE",
-        "descricao": null
-      },
-      "chave": "ml:MLB84721396",
-      "loja": "mercadolivre",
-      "dado": [
-        "monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b",
-        "MLB84721396"
-      ],
-      "msg": {
-        "id": 225553,
-        "canal": "lobaopromo",
-        "texto": "DESCULPA DE LAG ACABOU COM ESSE CUPOM\n🖥️\nMonitor LG 24\" FHD Gamer & Office IPS 144Hz 1ms FreeSync HDR10\n💵\nDe R$ 659 por R$ 449 (-32%)\n🎟️\nResgate os cupons:\nOFERTAHOJE\n+\nCORREAGORA\n👉\nhttps://meli.la/1E792Xn",
-        "foto": "https://cdn1.telesco.pe/file/Ae0zAtimMNtcqWrtrXBNlxmEwiTRMJT2UYMuWS2TPbB3TS3KaPuqGtsx1m3QFuwYqMF1DWuLHdzB4ZEgNWatvAvI9GRfa-ULYmVGwrjdBKsmEWsdi4KPeltMME_-phEFHQ4-7F9qT4-b-KBNdZ960ehBOqFEP9Qr7u9bDjXq9PpWvY7qgK7_KOHxf2bKMmsHSTL4BCjMHupYznY3xCzTu-CJktATp1ZVPTpLeSj4t-iVOr-MSRT80eIWw0quzn1QVjL2SSTWjr9xNZ1pPPYRzy0nlnSeozKZgQkwKt2jpyu9AgSkv_lzxKcVIDIS9WY2pO8YqwqnnNvF9yRM669g8A.jpg"
-      },
-      "quando": "2026-12-12T22:00:20.787651+00:00"
-    },
-    {
-      "dados": {
         "nome": "Perfume Masculino Polo Sport Ralph Lauren Eau de Toilette 100ml",
         "preco_de": null,
         "preco_por": 240.08,
@@ -2237,6 +2166,26 @@
         "foto": "https://cdn4.telesco.pe/file/qz4KdhL9752huB_tEov0mf5-fR5S9M29O9sRWE1zSntOGuRTOxc4ZVKc42LhJK9IeaJMw_Y-rHsM7n_yC9jTNH7RLLYlOB5G-r0DKfNOSEC7rXSgFJYVCxxKyMnqhCOkw1DVss0Uu1SA1OZw0qJDoKAi4y5dZeDqF-ZfkLX2SOh4kiYp7HPaZtvbWDF6TOmjWQoPp46SHUZd47mjhKk7igkX9rnYXKxZruH9j-BscmybHUkkV23UPKiQC_nyQ6988NtyrFWYlGyco8oDD6M4YM94ny4KWpPBxWuwNJyVTmqpDcEQIM4DCUsPwWrTP3ZwibTcozlgrgayGRKWnqx5Cg.jpg"
       },
       "quando": "2026-12-12T22:50:24.033242+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Hellmann's Supreme Kit Ketchup 390g + Maionese 330g",
+        "preco_de": 27.99,
+        "preco_por": 20.42,
+        "desconto": 27,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DJCJP1PB",
+      "loja": "amazon",
+      "dado": "B0DJCJP1PB",
+      "msg": {
+        "id": 225717,
+        "canal": "lobaopromo",
+        "texto": "A DUPLA QUE FALTAVA NA SUA GELADEIRA\n🍲\nHellmann's Supreme Kit Ketchup 390g + Maionese 330g\n💵\nDe R$ 27,99 por R$ 20,42 (-27%)\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0cwgMkMAAPB",
+        "foto": "https://cdn1.telesco.pe/file/UX328o6_zRjlHpJAM45fzqCV3U4T_aAWq_ZKizvcwcTCDHLqIWwwZCBuhcFo3z10zmRfmvKdVawz6XppT-o96-6JSICZ-vREMN46NrvB9LSLGYZGnQDw5pRrs1-fn7HuyBdL7Ib4SxyFjd4BU8m6jCLH2xSOZlmIlEVCdFcE-LG5QKc8cS6fLBxltpeD_43VnR3QFBkdf-I0KdqLTvGGHUTLTswLY0L21DZEV5FUon7pQX4ZXwlTrFquuk7O3qDFUTGZ1uAU_0N21mQzxMq4r4wXZZZXXtYbNmRhPLWlGn0fBPslkv3Z6pTwn7aGPmNDuhv8Kuft8rpjDKgkGmpDaw.jpg"
+      },
+      "quando": "2026-12-13T04:00:21.772557+00:00"
     },
     {
       "dados": {
@@ -2371,7 +2320,8 @@
     "amazon:B07FN1MZBH": "2026-12-13T02:40:16.736310+00:00",
     "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
     "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00",
-    "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00"
+    "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00",
+    "ml:MLB6087972": "2026-12-13T04:00:21.772557+00:00"
   },
   "threads_postadas": [
     "t01",
