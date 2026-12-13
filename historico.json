@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46676,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501536,
+    "ofertasdodia": 501542,
     "cupomorg": 612,
     "tudonapromo": 114480,
-    "promodeal": 71089,
-    "grupotempromo": 239468,
-    "grupodepromocoes1": 201168,
-    "lobaopromo": 225846
+    "promodeal": 71095,
+    "grupotempromo": 239474,
+    "grupodepromocoes1": 201172,
+    "lobaopromo": 225851
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -28,8 +28,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0D2RJSR92": "2026-12-06T14:20:18.843278+00:00",
-    "B0HB7FQ67Y": "2026-12-06T14:20:18.843278+00:00",
     "B0HD77M2XF": "2026-12-06T14:40:18.601935+00:00",
     "B0H7TD1GHQ": "2026-12-06T14:40:18.601935+00:00",
     "B0DJ1CLJBD": "2026-12-06T15:00:28.966990+00:00",
@@ -407,7 +405,8 @@
     "amazon:B0FDBJZ8DF": "2026-12-13T13:40:26.836949+00:00",
     "amazon:B0FNQ2TPDZ": "2026-12-13T13:40:26.836949+00:00",
     "amazon:B0F4H85FW6": "2026-12-13T13:40:26.836949+00:00",
-    "ml:MLB-4182420507": "2026-12-13T14:00:19.753830+00:00"
+    "ml:MLB-4182420507": "2026-12-13T14:00:19.753830+00:00",
+    "shopee:41267191306": "2026-12-13T14:20:16.416671+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -455,9 +454,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 976,
-      "aprovadas": 532,
-      "postadas": 31
+      "lidas": 980,
+      "aprovadas": 536,
+      "postadas": 32
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -467,35 +466,31 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1353,
-      "aprovadas": 720,
+      "lidas": 1359,
+      "aprovadas": 722,
       "postadas": 10
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 619,
-      "aprovadas": 282,
+      "lidas": 625,
+      "aprovadas": 288,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1050,
-      "aprovadas": 446,
+      "lidas": 1054,
+      "aprovadas": 448,
       "postadas": 16
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2245,
-      "aprovadas": 1102,
+      "lidas": 2250,
+      "aprovadas": 1106,
       "postadas": 55
     }
   },
-  "ultimo_post": "2026-12-13T14:00:19.753830+00:00",
+  "ultimo_post": "2026-12-13T14:20:16.416671+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -503,9 +498,36 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "kit Chuveiro Inox  Quadrado 20x20 Articulado com Acabamento para Banheiro, Piscina Área Externa",
+        "preco_de": 199.76,
+        "preco_por": 83.9,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:19499850339",
+      "loja": "shopee",
+      "dado": [
+        "1074657572",
+        "19499850339"
+      ],
+      "msg": {
+        "id": 201169,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nkit Chuveiro Inox  Quadrado 20x20 Articulado com Acabamento para Banheiro, Piscina Área Externa\n💵\nde:\nDe R$ 199,76\n🔥\nPor:\nR$ 83,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/9AQwAus67l?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/fFHlwJeEHoymkrJNBG8-8NpoxVVpDXsi2X13wQd_QG7xw15ldKFxDfjMihWCQaZOburCbCBOPY-SlJhgiKKH9e2ky6NYXjOoGT1FARvGdipTijkyQVtItWdvjsYCsxRxFFGOa33f1E1DHdNl9sSbXsELggfeIzXj0HB499GQvLdRG0nTOoCbPgSVQS6Qa6jCKf96DsJfG_czGsUjpYuQ8QepICfIXCe-PD1Ok0BzPuu4YfyvvkxrtvX2g3l4ka_CDJOEKiypAFNsA748FNv33oIqhSKOKUq8kLfNofS9HNf7AaUmjzsbHR40VLgFQPcASXBtXU3KFlP-JHzPbX_3Cg.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
     {
       "dados": {
         "nome": "Jaqueta Casaco Corta Vento Rock Saints (3 Cores)",
@@ -528,6 +550,46 @@
         "foto": "https://cdn1.telesco.pe/file/GPFatDEzQh_zl3TlD8TafpPZUg6XJjoalb5-0x9mCFbvVV2AYu2pKFCbxnt6WZcQaXoOLiNGfinVKPvT-ZBPcCJuYMsGXs1_0Pefh9R6p0oBeHW7qlRf3KKHQ5M2cPOB85Qymrd9TrKQgi-TojnuVKxDsevluNxC8YRvQzhQG3qnTvbCubp2TMSR0MyFiFXN6SbGz1Sv_y3apZAaBc-djpMvUuk_Bco3q0qKKlJRhs6O1Tecccar8j-ITvI5ZAH0OxTb_M7CEUbBW3U2ly1ivBFEo2ewnJjelwti-jX2tN8Qbg3NujCG61UbIK4V7PQ1lvHg0ykiK2AsoNOa91a1cg.jpg"
       },
       "quando": "2026-12-13T14:10:17.339889+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Headset Gamer HyperX Cloud Stinger 2 Core PC Preto",
+        "preco_de": null,
+        "preco_por": 199.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BCFKG49M",
+      "loja": "amazon",
+      "dado": "B0BCFKG49M",
+      "msg": {
+        "id": 71094,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nHeadset Gamer HyperX Cloud Stinger 2 Core PC Preto\nR$ 199,00\nhttps://www.amazon.com.br/dp/B0BCFKG49M?tag=bsc034-20\nSONS QUE TE COLOCAM NO JOGO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/NWlJzWyctd7erl-Vdgi5It-bDO_QuBwVCexF0wdCmmFT0bVA-7A9jTVES4pAaobm6RCMrTJvWDn_27HlzuPBCbF94IC6P7_oD9YsslpIy-sDO6Rrzhf5rafpJNI5ij1N1P86uK3S6b1_dgo-pcvYqXpMxSP9Dq75mRN-LDWaTkCpYgn7r1JAnfUKMgoe9_FIl3Lr4p39xlbz1SILQcb-q9DTGXRehIhaaDxXf84l46VswFaRGh7Nwx12h3_QzqVX3AogLCQktDNfRdir1qvCRL57Y_7N7VfCDim-VUvVIUQqs7uxgYBSXBBomDsZRMGzEc44hUqLGLiUMcXGMH3VCw.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jim Beam Whisky Honey Bourbon 1L",
+        "preco_de": null,
+        "preco_por": 75.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00C80O8AS",
+      "loja": "amazon",
+      "dado": "B00C80O8AS",
+      "msg": {
+        "id": 239473,
+        "canal": "grupotempromo",
+        "texto": "Precinho no Jim Beam!\nJim Beam Whisky Honey Bourbon 1L\n🔥\nR$ 75,99 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/CNrQCWcE6t",
+        "foto": "https://cdn1.telesco.pe/file/S2Eq9e523CkMEkqJbUWnHztgUQHvynz-_lCclzznqy88w2qtKvjVm1LO6zOeeE9fcDG8tw8wwTU8-hcld0JaDmTG0FhLPcPmdMMLlWR6oOR5Y2lrFW66iaFHXGSlCBDheKfCPbNx9l6qNdUmWfN2fEpxkQnry5qkabqskVdTNqNT6d4qNrS9R7xW711bRYwq2rUF6Htcj29VaZK01Khgc6mT8clDBYEGdYcqGT29ufxfnYdLNoFxxaLna1HDni54-olqIBjZtQmpMNbOxiHme1BCs-Ne45Pe1Fm7mfxQ8ryxrNKzRbh-IgIsug2P6hDUFJNHsg9HomCILFWBoqZ0zg.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
     },
     {
       "dados": {
@@ -574,26 +636,6 @@
         "foto": "https://cdn1.telesco.pe/file/ugKT6rn8k6ZNW1T7wAUSJvkTT0TSBPnQeGuHgr8c-r1ERpsoaLICA5_wRL2oNoSiTTbDXKJITbQ6v6tYAE7cOg57CImwPy-QdbiDa9mD-XrVNyiR74O0CA7XlLhi48QiGS4dcIqoGL_J-R7MGAavoTNqLz39Xds0xU71T9SutE7Q4fEPFJx-54RIZtIwGyJSHfsthSGgVDFxEs_hY-Uem5_KOzILx26xu5D0ZQSLSyQktl_IvY0w_EcklD1RmP35CufaU593UUgHrwvekS1txUb0Qhc-nw9ivsEi-PRNc44VFJsSNg9njrKgAJUEBLxLiASa2Gbpd5kTEwv3jX1ZDw.jpg"
       },
       "quando": "2026-12-13T13:50:17.487009+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído",
-        "preco_de": 399.0,
-        "preco_por": 173.0,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FP8KDP36",
-      "loja": "amazon",
-      "dado": "B0FP8KDP36",
-      "msg": {
-        "id": 501535,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSamsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído\n❌\nDe: R$399,00\n✅\nPor: R$173,00\n[no pix]\n🔻\n57% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/GHCSnKtV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/Edvd6Fm2el24Pq5WUnQLU_Dbs0_3QEWmJPOv03U5tLNHRCffB__33so4n3cU7uv8w9XqpyjWmnKP8jdmLFMEYFHBZdFyh4rsFsN2fU2Yh6nvllsACuPlE7iJB574lR8XXZ2TJtxfR2M6cE9ADRZUTrAAJ8rCTURyCF1T8sAEX0AG2uh9QCMSdzDBluF-IwLRLQwRxqlDvYNi1Soi1IBczZC1hJsU48EsLhyfEtv1NGn1zm-t8XmQPVYdRKKHgg7sabDQ02IUtjWNs9Rq1g17znvAmesbM-_waJjDUMcwS8ab8yh8zaKSJUx8kPzWVabEj3bTJhbpx4iUNTwigTShew.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
     },
     {
       "dados": {
@@ -766,6 +808,26 @@
         "foto": "https://cdn1.telesco.pe/file/AHK3MKFfKSTq4STnvRfJcAllgA4sCNkFiYPk-XW1GJT-og9me1OxOPhpo-dxBvYz8fUrZcpIBP1TOrWzHvizC1sT_TI_QAtTyz3LgXBLNgjSCGZn7U9kzs_sTgnDa_CnWyVmiuW0BydSNd9szNqN8xLFOgAL6XxqEcrok4FvqKnmZ-WWKMRbvXoV08QPgF0a28PQcggqiB7FpkTOpLB_qbMya1vSWPaNWIIFee65yz8jgmzMTXkrI9VU_HQh-Ng-k1nr08eWsuG_mBJAaivoiG-GcjgEDvGO2Jq_ViyWp9ZFKviHTf_MA0mRZvc54g0CVvjWrmlsJT8bWZe9tHmhVQ.jpg"
       },
       "quando": "2026-12-13T14:00:19.753830+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Batedeira Planetária Oster Bowl Inox III 127V",
+        "preco_de": null,
+        "preco_por": 369.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0C4CF2F67",
+      "loja": "amazon",
+      "dado": "B0C4CF2F67",
+      "msg": {
+        "id": 71093,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBatedeira Planetária Oster Bowl Inox III 127V\nR$ 369,00\nhttps://www.amazon.com.br/dp/B0C4CF2F67?tag=bsc034-20\nBOLOS DE PADARIA EM CASA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/YeXa2bzzNG7GtDm43E_5dSzyy7i6NbeI0AI7YEtXxgSODIZKGPge13GJ1uJqnWBSVqdqRNbiHa0NrH4cph7Uyehm4PGZnMVcuvZISBjktgwmru5emuMrncfrugPR5094yp9tWSmW0HlYMfHwMLkcjNpjr8mXlFdxLnVWa3fz_r1qmfk3zt2RwaKKGopLMO0HedAzqVbh7Y1SBVxOah4I8XeqlkcEqbXRgEE0gQsCxoIWys_tt3hRIQQdwWKCdqE6ovJ255UP0bNUifSgsGwy9bglvBaCVqI84yvLmd5vX48ZBGDCQB5bYaX5Da5Y9Z18ynq1OzOVJZAbSQT39u9Cmw.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
     },
     {
       "dados": {
@@ -967,29 +1029,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 4 Cuecas Boxer Microfibra Mash Sem Costura",
-        "preco_de": null,
-        "preco_por": 59.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5186402308",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura",
-        "MLB-5186402308"
-      ],
-      "msg": {
-        "id": 71089,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit 4 Cuecas Boxer Microfibra Mash Sem Costura\nR$ 59,99\nhttps://meli.la/2qYHHd2\nCONFORTO QUE SE SENTE NO DIA TODO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/PQYsepHuM-auNW0CsVy8eO-9N_4jkzeD3-PpxpqwvpAopPnhyKOERztW0IQQ2SwUNLg_WH2-XuqnmVpA5TI66MHuAIN5ZQPLrgHJN7iHOIieWo6eX5nkJRr4encXMDK30f5bTk3fvjM7WxyXVo5Xe-gMj4f2jsEFNcMj4QkKOaMnIDG3YFo7pxZS26g1Q0GK7H6UCm36QalHRlP0VRCfI2zjLSTIyR1WHbUl556kD4mpHouJPKzeZcjziHNgZF9mu9roMZq-Q5Ju3NKJtISCVDW1Ycco6szs8c9cFv2D0t8aySbBs4KYkbpE03AbRFLGxErO8KvcUDZHZgsrTvGzxA.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
         "nome": "Modelador de Cachos Mondial Infinity EM-12 Bivolt",
         "preco_de": 152.92,
         "preco_por": 77.99,
@@ -1162,32 +1201,12 @@
         "MLB-6003039860"
       ],
       "msg": {
-        "id": 201166,
-        "canal": "grupodepromocoes1",
-        "texto": "CHINELINHO KAPPA PRA VC USAR NO VERÃO\nChinelo Kappa Beach (4 opções)\nDe R$ 59 Por: R$ 28 À vista\n💥\nLoja oficial Kappa no ML:\nhttps://meli.la/2g1TqNK\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/pUQm6h4m6q75Jkw_SXCIRlD3D-BwwqsbTAzWH-A3uSms8w0qjsERl6UzUIbWyHKgikYrmvskXcLeZ5wslUvkixPdsuSVaGmSZnsUyOSBW5bcDUcCQNAfoT24d1DjPSrCy-5Upkh7F3SqapoISz54jUrxx-VyqHPzbnvNZn34DmfxsVvFk7gi69ZuBpqIiUWKyAoIP1ZHFQm0gZZKNRLMX_SAIvnUG2ySvyJ-WbCW1tdMYnn3Vtw2EPMH7PaDd6m1KyXch5SLeDzLFb7J9VqCyYH88VO2F6E8Y2BHyOI_8a_dikbEJ4ivdoHGGGJjTLnlQoETqu22DImE4jMRLamGmw.jpg"
+        "id": 501539,
+        "canal": "ofertasdodia",
+        "texto": "💥\nChinelo Kappa Beach (4 opções)\n❌\nDe: R$59,00\n✅\nPor: R$28,00\n🔻\n53% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2xqZAaJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Ms0m7nHfLRGqieCSs8DmzmouKGOAx6WwWW6mNyWXzRdp-7l6GwIguJG_F1lhRZAtFdHGcIB8CXhDPsXj8inkPd-nQICPeZOhwCMSXfl18zz-bP-W9GzN9mZLjd__Sh__G4G6aPuim9ch-yPlxLzuR03xl2qJP9qzEUbssP4kiiHTHwY6ykIWqNfF8exKOlr1YPdzBdXmNjujuoiknB-jIX3pnce6ujt1zJ6_iq884OLlzSsj1sBdIq2OF4m2GVEaHmpDtgsiz2fGKN4jcK-otyPxKgmm4CVpE2cz2YftOturYemquXN4_hwpYw2UYAlyfoW_NFGyD7zBMgm23B02LA.jpg"
       },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Café Solúvel Coado Pilão Vidro 100g",
-        "preco_de": null,
-        "preco_por": 20.57,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B096Q7N6TF",
-      "loja": "amazon",
-      "dado": "B096Q7N6TF",
-      "msg": {
-        "id": 239466,
-        "canal": "grupotempromo",
-        "texto": "Café Solúvel Coado Pilão Vidro 100g\n🔥\nR$ 20,57\n🔥\nR$ 18,51\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/Hz9w8RZwzs",
-        "foto": "https://cdn1.telesco.pe/file/Q6x5aOjdQZ4TG7EDTzZSKw1liPSXGtlGoyr1-ovLk-MVvt8KgdqMDS7HsfeUWqRmgHXHOud3Mb6NhKAIz8uJUd_n_g2OhPnkwf2PcyEBZMrVTtKuu4l1_4oDuAf00eDCiOXh2tXgvgzDId-AJ2A1y2PIzvCLcUQfTil7zGcqfPKSZbl-z_sXDQR-iydtWBmpxYqjoYcaWmpX1dP8n8foY7mDbb_A6DAp_BMyeVIBTz99jdtY3ZKVcODki5UAa3uDkTGSwuG9R5Wq43bS792vicDN1KqAc7MwGcoQB-50CByw9f2fWQNeJhx59LCky3c95r-aJumY8RAWxc7tOA7Klw.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
+      "quando": "2026-12-13T14:20:16.416671+00:00"
     },
     {
       "dados": {
@@ -1260,6 +1279,29 @@
     },
     {
       "dados": {
+        "nome": "Whey Fort 3w Baunilha 900g Vitafor Baunilha",
+        "preco_de": null,
+        "preco_por": 170.91,
+        "desconto": null,
+        "cupom": "W9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU1651517926",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-fort-3w-baunilha-900g-vitafor",
+        "MLBU1651517926"
+      ],
+      "msg": {
+        "id": 239474,
+        "canal": "grupotempromo",
+        "texto": "Vitafor é qualidade!\n👊🏻\nWhey Fort 3w Baunilha 900g Vitafor Baunilha\n🔥\nR$ 170,91\n🎯\nUse o cupom: W9MELI\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/H2ou0fGLWA?r=1",
+        "foto": "https://cdn1.telesco.pe/file/DO0hqmqyumfytZzge0LCtm1umuoW4QmpJ37jI0UAQ6ACEheCWyp6y5WH0H_A4gHrpcoVsum_24ZNnNqlvQOeZS1c1QoNhZBADSUTFAfbUXrj54BvOZOK3fz-bEDi7UkRwQ8i7QuPm1qzb_UYbLCwDfz4kq5j0yQVSyezwCASMGkv9t_u8sGqX1hVQZiwSMH19orcXJLKNymGyhuiC94FupC3WtTMaYaNfOfTwAAlhdjDtArZ38YHOtwXInRWQdkIiALuvyTymr8l49sH87YCYVwSoiArh3-iYx1Ja8v3YWcYhNZDk_16JcUwZF1L-nOurjWUI6qBUIko4RP4tvEOdA.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
         "nome": "Panela Pressão Inox 7 Litros Para Fogão A Gás Indução",
         "preco_de": 499.0,
         "preco_por": 263.0,
@@ -1303,26 +1345,6 @@
         "foto": "https://cdn1.telesco.pe/file/TDp0MusGlAhOBb4lcyfXR_YVvJkKhBi1ORYfoPOQ_SKCMUGeZDJ7wOnJD0bGFqv-tlQyiDnVJkeXq4wlK2eVbUD9NFKwhc2d9dQw7yBrdFYSVYcFzesC0_FmaCSU1bmgvIp_oZriw5eY5edC2xF62hQyi0fl8yekxEtNTE27HF2Yjm2IRe-x8tSBRAntX7veXuYX8Nm0QcykSwBlx4bz8eiJXPXOncHbQhLqoEIF-83V8UggRsCuGFr4H4mN0VFycwdCa-3XUU3NRQo3IBnN_WhBzhMZ2FsUouovHjtr2eyNA72d6LzeyTJzBpGJjFgoTJK1Zi4n96AgKiuPHhhMjA.jpg"
       },
       "quando": "2026-12-13T12:30:18.258807+00:00"
-    },
-    {
-      "dados": {
-        "nome": "PEDIGREE Ração Nutrição Essencial Carne Para Cães Adultos 10.1kg",
-        "preco_de": null,
-        "preco_por": 90.16,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B098P6Z38R",
-      "loja": "amazon",
-      "dado": "B098P6Z38R",
-      "msg": {
-        "id": 239464,
-        "canal": "grupotempromo",
-        "texto": "Pacotão de 10KG!\nPEDIGREE Ração Nutrição Essencial Carne Para Cães Adultos 10.1kg\n🔥\nR$ 90,16\n🔥\nR$ 81,14\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/MT6eNwLhga",
-        "foto": "https://cdn1.telesco.pe/file/MYKpG8XKuJEsdrwPYiEUlccjiBHUBBRCnmkjoDn_HxzI397Vkbfj77zAGSHScwRkLQIwAIpMBriSltp8bMEcQ3nSAZaKfAuaiRypC84lSw1M-Vyl91iJD_fWhbZxP0Id1c_fkQbqM0ZTfPyE40qWMsWExaEAkocjiugJymyKtKEW-fW8xm1hpZZS9vpA5PmObWz7OxoVwVVR0K2XSTSEXIMFFaCXVsp8--0qd_qPsvuh0a9RuaZXJh-Suuc5v6MVhGx3qoy9uB3ZnvjmNf9dKCREnjc9beuGNhVa752GatuLHBA7TEnj36HopwzJWUm2CzIyGn37lmjmpUkqk1wowQ.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
     },
     {
       "dados": {
@@ -1464,10 +1486,10 @@
     },
     {
       "dados": {
-        "nome": "Refil para Escova Elétrica Oral-B Precision Clean (4 unidades)",
-        "preco_de": 96.07,
-        "preco_por": 57.58,
-        "desconto": 40,
+        "nome": "04 un. Refil para Escova Elétrica Oral-B Precision Clean",
+        "preco_de": 96.0,
+        "preco_por": 57.0,
+        "desconto": 41,
         "cupom": null,
         "descricao": null
       },
@@ -1475,12 +1497,12 @@
       "loja": "amazon",
       "dado": "B00WQSFO1E",
       "msg": {
-        "id": 225778,
-        "canal": "lobaopromo",
-        "texto": "TROCA A CABEÇA DA ESCOVA E SORRI SEM MEDO\n💈\nRefil para Escova Elétrica Oral-B Precision Clean (4 unidades)\n💵\nDe R$ 96,07 por R$ 57,58 (-40%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az00dE0bjqrN9",
-        "foto": "https://cdn1.telesco.pe/file/CDwMFRp4W097vyarZ3PkwlpxileTlw5mVK4JNmhv5J7VtlgU22KttE0vBj2DebfnRAxQ5Sk1XYruxTucG-7jmq8Svw5nWJxsvrL4aYArI8UC_glZMpDlxG5ZbYNYjec4NegAxnigBR8Bv84KAepSbpTphgbEYqsjy_X2rm238lwdsnQPOkdIKMmeFPC9ZAgtXiI_SQ-kawYoZiSF2LPq2e70iiJ7T7WB_r-TDtA5EM6lbdN31XqrVbmFmzgk8FuPXdbsJQRUdBdv4E40x_HuJvD5FAlXgnRy6cywrA-2q8MPK0ewsjWX3OwOL_Xz16fmdE8RHqhZ-2f5jLVelx1JZA.jpg"
+        "id": 501542,
+        "canal": "ofertasdodia",
+        "texto": "💥\n04 un. Refil para Escova Elétrica Oral-B Precision Clean\n❌\nDe: R$96,00\n✅\nPor: R$57,00\n🔻\n41% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/34fpZTeF\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/GADavuvnKFnNLfWGjAGaYAVmMwVgLP3YuFfjAIqBYTEQQpEU7C4J8hHlc5pAvrgDFaaPjgAyEBW0NcKBteHhs74RMIJPPif7lm6erpqbM_sc2GxYXreK4dhqB0Nv39IiAnLRNtSHPP0fimX6NGzSkUABIvZa__1w3KUoJNnF6ndhwOFYmkwGG7T5CbKrghZ8xLWcacVQ2ZlIRcM-wTOvErbqZQkJ4CDpt_XZ_GviaxN40U4fAUI70UrdmgBGNRYj20ZcMf56U1lIHW0sGnkhExbBpXXIZCuhRxxHoTw1w5woDLodSjI39XEWsWJoB5mcmailFhl98khA3rY35QRkeA.jpg"
       },
-      "quando": "2026-12-13T12:40:18.079805+00:00"
+      "quando": "2026-12-13T14:20:16.416671+00:00"
     },
     {
       "dados": {
@@ -1909,6 +1931,29 @@
     },
     {
       "dados": {
+        "nome": "Sérum Facial Antioleosidade Poros Dilatados Effaclar La Roche-Posay",
+        "preco_de": 132.0,
+        "preco_por": 82.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB75000443",
+      "loja": "mercadolivre",
+      "dado": [
+        "serum-facial-antioleosidade-poros-dilatados-effaclar-la-roche-posay-40ml",
+        "MLB75000443"
+      ],
+      "msg": {
+        "id": 225850,
+        "canal": "lobaopromo",
+        "texto": "VAI DEIXAR SUA PELE MAIS SEQUINHA\n🧴\nSérum Facial Antioleosidade Poros Dilatados Effaclar La Roche-Posay\n💵\nDe R$ 132 por R$ 82 (-38%)\n👉\nhttps://meli.la/27Tx4WR",
+        "foto": "https://cdn1.telesco.pe/file/AncrZn_B9L3rxwNotl6sEP_VvhrXxehZKSA8GFGn6cN7IBJdoHFvg4KPSjjXnx7BCa-OiOsfbfbCcKFEUboYOYbXqUmTg7fnSXCLfCpoVFfTFrFqq5sV1g9syeEQPYaGXsn06OCcJiFbvNEl1X19_vMoBzkZByHkf7j8PCYSb0qbnLj65lU7f74eP7iH25RRidPBA2yeKfbulr-WElLU7NpRitYjzBZu54khLO5wNWUjYw7a4t6uRc1CDdn5a8SYmh9X3aAxcS3jVDd6ohnP7IJZZ662Yu6Fta1DnY5pDhnukvjSFoEJ57SXRr_uT68SDh8UwyJP3RXAZvdBe5R4tw.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
         "nome": "Gabinete Armário Banheiro 50cm Branco Cuba Redonda",
         "preco_de": 234.0,
         "preco_por": 129.0,
@@ -1952,23 +1997,26 @@
     },
     {
       "dados": {
-        "nome": "Atlhetica Nutrition Go Energy Gel (10 Sachês) - Sabor Morango",
-        "preco_de": null,
-        "preco_por": 19.89,
-        "desconto": null,
-        "cupom": null,
+        "nome": "Kit 4 Capas De Almofada Linho Premiun Sofa Sala Decorativa",
+        "preco_de": 79.0,
+        "preco_por": 57.0,
+        "desconto": 28,
+        "cupom": "CLIENTEVIP",
         "descricao": null
       },
-      "chave": "amazon:B07G7JVFQF",
-      "loja": "amazon",
-      "dado": "B07G7JVFQF",
+      "chave": "ml:MLB-5138069141",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-4-capas-de-almofada-linho-premiun-sofa-sala-decorativa",
+        "MLB-5138069141"
+      ],
       "msg": {
-        "id": 239465,
-        "canal": "grupotempromo",
-        "texto": "Gelzinho de Carbo na promo!\n🏃🏻‍♀️\n🏃🏻‍♂️\nAtlhetica Nutrition Go Energy Gel (10 Sachês) - Sabor Morango\n🔥\nR$ 19,89\n🔥\nR$ 18,90\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/fGwjRnaFUf",
-        "foto": "https://cdn1.telesco.pe/file/uljouU41saXuybyMYZSj6h1mzlNlCUiRSDhZi1g9Qk4ReQIWv1Sdv933cwpnVOkthAzD4cehhBoxax8ZRJcFA2gwo2x1VbwvlOG41WPkH8XEHi9qbH02ncFyJ5vpwK1yrBgpxtccv_gy212yEu-Ul8dTgKSIeQXoYR4oabO3OYQhcB-31ShS7ozIL09oNXe1MDYVQFakz86J8D5zv9zTpdlD7i8vq5rwvv1gK_jgFZV1FK_4MKVmAXA4T7HoXMKogXLgUHdZ2ttU6XINFbLEHhOFkxwtStojf2SU8q_Lu3W4AFLyyEJLZbuwW01M4Bmo23Dxdhvh-wKxDzEaiJkbug.jpg"
+        "id": 225847,
+        "canal": "lobaopromo",
+        "texto": "PRA DECORAR SEU SOFÁ\n🛋️\nKit 4 Capas De Almofada Linho Premiun Sofa Sala Decorativa\n💵\nDe R$ 79 por R$ 57 (-28%) em 2x\n🎟️\nCupom:\nCLIENTEVIP\n👉\nhttps://meli.la/1BEB3y3",
+        "foto": "https://cdn1.telesco.pe/file/rlwBL8lcAk-C59JUJidNjevhvW4gtEgC3BWbTB2BRMWTJc0tbgvX_GelFUW_kAWzpl19McCvpq4BPyEhQD3wHEyC9YwZUbNZiLGZRntutBNpfYVF_EkxacUn1l8ZTdsgvJ4-kDF1NSUU9kFjP7LglGGHXV1NvZzcmhTQB5iPSXW8AU1y5B2TPI3H6FRHvESr9oEbOIyVxZotQ8h-OL_G0nIEP1Pp7Zf3VG6IeHSUb_Z6JjCMo3zi09iK-vN-D2eKBpS691VK9AWYny7QfInRMEdiiE_--YYGyRjs0CLrOLUHZsnEJwSEphBMqBr7P6NiCLiTr5WNwBy9YRs6ffMl8g.jpg"
       },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
+      "quando": "2026-12-13T14:20:16.416671+00:00"
     },
     {
       "dados": {
@@ -2078,6 +2126,29 @@
     },
     {
       "dados": {
+        "nome": "Jogo Xícaras Café Com Pires Porcelana 12 Peças",
+        "preco_de": 89.0,
+        "preco_por": 61.0,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2175517543",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-xicaras-cafe-com-pires-porcelana-branca-12-pecas",
+        "MLBU2175517543"
+      ],
+      "msg": {
+        "id": 501541,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo Xícaras Café Com Pires Porcelana 12 Peças\n❌\nDe: R$89,00\n✅\nPor: R$61,00\n🔻\n31% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2i6QoaL\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lxkbwrci7yfGuEUybG0-qYAkFOI_yQxK2HD0Pis1cLY2Tc5WnwYzuF0dZCc4p7J6TXz90uEYPGvOhFNsWPyCZmBJvo2FBM9RH3F1cMRmSUq1xgtwd0xp0YsSIOTVAC8I93pdRKjRw9hHVMJdQ37SPGKSdR-enr2z_qQqlMvucOq0W_82io2QlrJZLXf-kW5j4GcgCYCIuHsdq1mUEaOu6A80PIbQmhe0YpKXA-jHHqd1u3H3bnFzIcQER9Ahe0ry0QurHa36vbB4XP4BObfeLUrRysZaWNmCXQ_Nc6LGUJUH87KEOo5WCRO7JuIgvTb20BXWPakDU7JTK_SXdeFT3Q.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Jogo Lençol Casal Bordado Inglês 100 Algodão 4 Peças",
         "preco_de": 73.0,
         "preco_por": 56.0,
@@ -2101,6 +2172,86 @@
     },
     {
       "dados": {
+        "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml, Muito Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuidado Solar ...",
+        "preco_de": null,
+        "preco_por": 43.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07F3RN3GB",
+      "loja": "amazon",
+      "dado": "B07F3RN3GB",
+      "msg": {
+        "id": 239469,
+        "canal": "grupotempromo",
+        "texto": "FPS 70! 200ML!\nNIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml, Muito Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuidado Solar ...\n🔥\nR$ 43,90\n🔥\nR$ 39,51\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/rb9zus6wB4",
+        "foto": "https://cdn1.telesco.pe/file/WuzgD1Cgrw9mcAYZSIFXPxtAugO_eCwzOXwHBzpIFyc1J-DJqN1DDir74ctbv6-0FS-_-A0Aque1-qZfiL98B8iFe5FJBliLSr1plJ8GnhLQvqZTFEReT0BkaMq9Wvef2U4wO6gC_lxDxYiRnRRfH8mts1zu5Hw8gNivxTpTp-gLg3jJbrDvQwHlbh4mRupWBDFL7Y2HPFNcFYekJ6U5vl92DdI_73lObbE0gxjniMSBhU2zlGWq_6MmQ2gw8yzzKS_rS_GK6HiYzHhV9nBzd49F9QplgRukFYTZvk7toCsX9KJgfzjjHQBwYve7S2fDLZE3uedM3kLis2rCeYrksA.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Colgate Sensitive Pro Alívio Imediato Xtreme Creme Dental, 3 x 90 g | Alívio Duradouro para Dentes Sensíveis a Temperaturas Extremas",
+        "preco_de": null,
+        "preco_por": 20.36,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DPGHBLMY",
+      "loja": "amazon",
+      "dado": "B0DPGHBLMY",
+      "msg": {
+        "id": 239470,
+        "canal": "grupotempromo",
+        "texto": "Sensitive Pro Alívio!\nColgate Sensitive Pro Alívio Imediato Xtreme Creme Dental, 3 x 90 g | Alívio Duradouro para Dentes Sensíveis a Temperaturas Extremas\n🔥\nR$ 20,36 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/0ZcZFkbLJA",
+        "foto": "https://cdn1.telesco.pe/file/HG8SVcEzMkT586eSxl_2eqkyOhyOyJgQgCnlJ65Q2Rj9piDcYuLyrdNIh9xI6eOXS0sfQfWduiIGk8P4kyx_h5dIOwwBNO_1lDULqS9l0WhJT3iTd9dczg8YuWFNyJpgaGJEnjxEKOFvH42OezpfmdgK1lbF48sCYqT2eEAq-t5_P9aQws5pVVtaMzZiXLKyspvnLz9jw2zpiiNBNgxGym_l-VrDB1pkFlvF_RatuHeOiEpmiJKGOcs0hYk4Vhirl6qnF38JTWnZzUN8pApxh_eRlGNSBDqWN-vdW7zIJhYGEklvoopLzsAYTydDxc2yUiudnCoBXidBeRjbM5Kl4A.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Brilhante Sabão Liquido Limpeza Total Refil 900 Ml",
+        "preco_de": null,
+        "preco_por": 8.6,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07ZQLXVN6",
+      "loja": "amazon",
+      "dado": "B07ZQLXVN6",
+      "msg": {
+        "id": 239471,
+        "canal": "grupotempromo",
+        "texto": "Precinho!\nBrilhante Sabão Liquido Limpeza Total Refil 900 Ml\n🔥\nR$ 8,60\n🔥\nR$ 8,17\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/oj5Hus8a5n",
+        "foto": "https://cdn1.telesco.pe/file/sQMWiPZvAFvokCmCa1RzQfgPd43L18bD4vG_DqXTnvC-D5HUfyBR7eLZuZWprSXyPK7kI3zVfx_F3jTcrXock1tee2HDek-TUuhj1tvL8WtTrUzRVvRgCL23QZ6THpnpxUw4-1RY8FHFxCjJo9jbZLHZaSUwuJeeYA2FS9SM22uUCahoSzOwuNUskG_2kB_FNnd610FDhzGW4ceeN6_VbQQ_vDZxSnYHhS_75oYuTXNQed1M2maunVdmxcZxV-BxXBkIrCs05AgArFr_PCzTloD1hzss9Ik1DiskDZh7gjW3fFKYG-C6ZiXHqTXI3QMcHdghoe2A8J_IYQTiUesc7A.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Salton Espumante Prosecco Brut 750 Ml",
+        "preco_de": null,
+        "preco_por": 30.68,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07XTR3YQ6",
+      "loja": "amazon",
+      "dado": "B07XTR3YQ6",
+      "msg": {
+        "id": 239472,
+        "canal": "grupotempromo",
+        "texto": "Salton Espumante Prosecco Brut 750 Ml\n🔥\nR$ 30,68\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/buZDhgpuT0",
+        "foto": "https://cdn1.telesco.pe/file/RHz0BqYRuNpFjGNi6OFkpFM9Z0mtAMHV9WNrPCyFYRdZYOITFEdK_avlxK6pbwT__Ov4CPhKYaHWD0q1Txm83QQW_b3H38ztBko9SfUyD6CymXT1FodAKlFMtNvB7TMxHpv9fGWGV1Ik2Ob8WTmxsBbnKYZnfGKQwRtbSL4ytE__Fq4oVD-UaC4zqQWCnHnD2jV7_CkFQMZQDKRciXeVKLIonTeZrzqicELHE8z4KWdzROFslHq-mMbyH-bu3d6eiz8ZlRDpHK5dvmDiQLYh0OX_tsuesxM7hsLZNXhBAS5z4Hhc8UA7DGzu-ayjhbo0Lr5o2PrLphtTTvpMS2SoUA.jpg"
+      },
+      "quando": "2026-12-13T14:20:16.416671+00:00"
+    },
+    {
+      "dados": {
         "nome": "Travesseiro Nasa Cervical Conforto Anatômico Ortopédico",
         "preco_de": 114.0,
         "preco_por": 87.0,
@@ -2118,149 +2269,6 @@
         "foto": "https://cdn1.telesco.pe/file/esd9_zlCL1XFjxxrcdd6TV0tEE-kOxvTgwQrqlEdjL7rVLNPMORUHgfX3pzgwdi3i_lQ7-QDL74QeCiATPvJpYY6vvQLAHz6UDHneW0T-ENJhP2XfK-UER75ig0K-P3rdhOiqM4XGG_rSKpSRiijNK_f38zMDKZbRymD0RZK4JbnrDKQa0sdxqhQ2CHyK1nFUqEq8-2lzlrvL2JoXd21FamSwswhKH9EoBOW9uoqiZQj0MoR2PILVgIP5arqrt7PZnL1IOmS0hQ5K4WKFi-Ufg_7yCWtkagdyWV1zkSfzvFKNhMZjSSfbvwH9MdNANUQJczTZWVMWsehHaWHUfV2Kw.jpg"
       },
       "quando": "2026-12-13T11:50:16.294048+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mesa Digitalizadora XPPen Deco 640 6 Polegadas",
-        "preco_de": null,
-        "preco_por": 239.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GV3S3VB3",
-      "loja": "amazon",
-      "dado": "B0GV3S3VB3",
-      "msg": {
-        "id": 71085,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMesa Digitalizadora XPPen Deco 640 6 Polegadas\nR$ 239,00\nhttps://www.amazon.com.br/dp/B0GV3S3VB3?tag=bsc034-20\nDESENHE COMO SE O PAPEL FOSSE SEU\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Ilh4CNJt0TpId6wi95VTeWkmpc7HD2xlM_MW56nvTkIpYlDR9mQAa8kkBow0A929eY6Lhz7c3jRKhZZqe8bd4kkAmA4p_E1f9jFW8tfeJ7DlXn-SA9F1Hiz3Jic2PLMqGHmcoOZ8r7ux9Nx0sY30yuTWwYC-F53GUMGQDaxRExX7SyKh3MAYOaZmx-pmOlTEAIT4IeuMgus_SIyRcKlf4oUdmOuXcKVGProoqtT98ZNLtDiniW_Ei7-d_dmaBl4Oonis1yh4vLVwJUTARPTay7zF5xuz5kFwQZOZpIarlzGT2yn-rJ7UwQ2BJ2d0qzayD80VsYYUUVV-6NFTwHBk_g.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Salton Espumante Brut 750 Ml",
-        "preco_de": null,
-        "preco_por": 27.33,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B00RGKPDT0",
-      "loja": "amazon",
-      "dado": "B00RGKPDT0",
-      "msg": {
-        "id": 239462,
-        "canal": "grupotempromo",
-        "texto": "Para as festas de fim de ano!\n🍾\nSalton Espumante Brut 750 Ml\n🔥\nR$ 27,33\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/6DP1b5P0Xp",
-        "foto": "https://cdn1.telesco.pe/file/H-yfd3FWHjTNZ9VyljyYZSJFoI_D-uowSgH19w4Os3LppkofMylNXzSjQxEY0cT3CnGiSZbVkyWw5P3CkgB-zA1tMEzII-WA1yzeEVH5od1rT211MDcuT39KhV_JKmlr9-oJBnBOZySwlrBovgU6_HvyfijyousHRhL0ViQkcmt_GY2cLF4K5Yye--zks0ejG5ePD9OOsvTO0YoJYSqCXL8sOwDG-zB4k1Nw7c_3mMsRXT8115HUg3_Bm8LIu0MnyuQUnkUdbvS-l0RU0L-M52YvfVH9nFxCEmluzMolyjhl9Pn8mGmL6-Mt8mVcWnQBs3_G-7D1sgaIck2DPVMfUg.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Absolut Vodka Original Sueca 750ml Absolut Sabor vodka 750 Ml",
-        "preco_de": null,
-        "preco_por": 69.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0034XJK2O",
-      "loja": "amazon",
-      "dado": "B0034XJK2O",
-      "msg": {
-        "id": 239463,
-        "canal": "grupotempromo",
-        "texto": "Absolut Vodka Original Sueca 750ml Absolut Sabor vodka 750 Ml\n🔥\nR$ 69,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/1s6KBxzX1A",
-        "foto": "https://cdn1.telesco.pe/file/Dj1X_EADhT0-BzX6fCVWiZLs9185HEKIZXzBVWMIb0t1CUO9Jp2Z1IProDR9ql5-2NIiYjeMkzaClJYwYo7qE09f3URofMAwIxvaoK2bjVjuz41aVZxzEVvD7lAjjoJDrr1pG2Uu9oXCaHQ5X9hko0riD8Cj9ONcE9PBA8SaRSkdKHgtW_tOfjHxchWuPHsTIE9GcUz2gaKGMinxfN_lel2rgugkI2G7n8tFnpd-2iZgDsJg9-EbYWIAke2m4PQanVKT4hrOHXnu71zreqflOGEqvyBf8uCgPEKS2fbgsnb2wh41tGAb_1H5yWG4r8BaVpGYNqp9bpKbCpN84KDUWQ.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo de Taças de Vidro 350ml 6 Peças Haus  Concept Canelado",
-        "preco_de": null,
-        "preco_por": 39.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58269344351",
-      "loja": "shopee",
-      "dado": [
-        "1929663743",
-        "58269344351"
-      ],
-      "msg": {
-        "id": 201167,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nJogo de Taças de Vidro 350ml 6 Peças Haus  Concept Canelado\n🔥\nR$ 39,90\nhttps://s.shopee.com.br/4Vf6bvbYMp?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Hwel2gdSbzbTEueYqTTeahRJj67lza3Bznsov-9DsIRcNts1TYzU8kuzb0QFPicDW_JGf9eGq3T2vs0Wrq9QY5DihlW4dTboIIOa-9UU1OV7CssQKCUFN_xvix8UCiygahNQdgJAmGT-bLNLmci6zvqPqUkXjYoH29L4HYW3vUkHxLxSZT0NT83pJetAuQQoW47h2Dhh6mU-pndmyjSjqzgQ12c8ON_wGasDrcTE9bqe9DfAKqeNA9OMx4FillY5CzHXn94ntk-8ZRHEPtvwBW47fIKp54RlUqkTU6gdvxHELYbFjj5Djem4Gn1lhTPGMI8M6g7GRGiQjTN-j9zzeg.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mesa Home Office 73cm x 100cm x 60cm Cor Mel",
-        "preco_de": null,
-        "preco_por": 133.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0C94XLH63",
-      "loja": "amazon",
-      "dado": "B0C94XLH63",
-      "msg": {
-        "id": 71084,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMesa Home Office 73cm x 100cm x 60cm Cor Mel\nR$ 133,00\nhttps://www.amazon.com.br/dp/B0C94XLH63?tag=bsc034-20\nTRABALHE COM CONFORTO NA SUA MESA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/qlR7yVzdHgSY-5LKYI1uMy6qNCYSUEsVwJRWaCTAZa6Md_i_0uYsSH7pPE8QDR3wn0onHY-I5Hlr6IZ3deFZKAPFlbGawHvdVMMk2s2FTS9L3xbPRtKxnt7fBT7YfroiaVIvcXNsp_p1AUr5IvlHpkBHQhgvyN2YvBiItz3WBM3Ov3kQ8ZSNTDh5KvTp4ogn5RjAmWba2TFOycL3e9z_4UM7aaOkHs1gUz28pURZeSJhzIphF5gdb3bPnT9QzXFxduQJX6sqFCF8h0qva6pyS_xnZyyrsgrsWpfo56QUSYEGwCYiN8PH-n_ewZ-IeZyWKT1HmWNUwbDfa0szJVWnjg.jpg"
-      },
-      "quando": "2026-12-13T14:10:17.339889+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Hellmann's Maionese Light 500g",
-        "preco_de": null,
-        "preco_por": 8.54,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08665CRL6",
-      "loja": "amazon",
-      "dado": "B08665CRL6",
-      "msg": {
-        "id": 71079,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nHellmann's Maionese Light 500g\nR$ 8,54\nhttps://www.amazon.com.br/dp/B08665CRL6?tag=bsc034-20\nSANDUÍCHE COM MAIONESE CREMOSA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/YCLKsFYJtrzk9WQDL3OnjYxbAIc7xX1iminuw2M1FgvxjWc6YaqjPKaJi72Vodrwx_mwPlgip4fZEIxwVWumtvEHnUifuT3ToMAIUA6sSHlvT8cWaxSttDFWoA0nfmIApiqmpB5UJZflidCCgTQ1GcMbM_CZfiCtR_vuvQb4-woZ3I3PTgGAl5lSzGl0nmywMv6qSRVkAznxFgwQHwQTSxOGgWAqjG1ZkZwZKKw1RRRVB1Wjsm7kFGSaBupTYTKnj-mrc6kzm9tQJeq2YlgmX7hJWAVScxX3D0ucQoYI8XbsIRu-bMitb_08XDzlPbMfVNej3V_Jgv-I1ZJXyBlISQ.jpg"
-      },
-      "quando": "2026-12-13T14:00:19.753830+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-        "preco_de": null,
-        "preco_por": 23.69,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07DTN9W36",
-      "loja": "amazon",
-      "dado": "B07DTN9W36",
-      "msg": {
-        "id": 239457,
-        "canal": "grupotempromo",
-        "texto": "3 Litros, com frete grátis Prime!\nBrilhante Limpeza Total - Lava Roupas Líquido 3L\n🔥\nR$ 23,69 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/vPnDFRWKFg",
-        "foto": "https://cdn1.telesco.pe/file/jttJpjNPfqFkbM10O1FLwKlWh9TDOhgsrBAyP53Z6YrxhdDO5NrHsqbhMzisPYWCXJ-6GsVTVsVtZqWYXsE5enDs41-4tZKe2CDyVlXkPG50Fl7bZget8fJAS0lmQQqeZtnFU2M0nPzN402lFx_BO3JXnw_XBk9UMcRZcnNZCVbAA8W93TmiIykCVVm8BgJnMlzxoME3-ePvbyMml8_z1Bk0NjqF8XW3cBcmY4mTGH4TQ7_bDa0JFiTChb9wJKm4ubWv-fxMZ0yauTJ9GHftBnVhZep7qPvTD-21wIP1d_TOnlP3Qg9F_hKJg_tt3kftuYq16yx5nFxlmU02sskM8g.jpg"
-      },
-      "quando": "2026-12-13T14:00:19.753830+00:00"
     }
   ],
   "fila_postados": [
@@ -2390,7 +2398,8 @@
     "ml:MLB22336595": "2026-12-13T12:40:18.079805+00:00",
     "ml:MLB27290865": "2026-12-13T13:00:24.868833+00:00",
     "ml:MLB48808745": "2026-12-13T13:20:15.751489+00:00",
-    "ml:MLB-4182420507": "2026-12-13T14:00:19.753830+00:00"
+    "ml:MLB-4182420507": "2026-12-13T14:00:19.753830+00:00",
+    "shopee:41267191306": "2026-12-13T14:20:16.416671+00:00"
   },
   "threads_postadas": [
     "t01",
