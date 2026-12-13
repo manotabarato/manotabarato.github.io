@@ -7,15 +7,15 @@
     "pechinchou": 245072,
     "nerdofertas": 160084,
     "achadinhos": 58483,
-    "ninjaofertas": 46683,
+    "ninjaofertas": 46684,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501838,
+    "ofertasdodia": 501846,
     "cupomorg": 612,
     "tudonapromo": 114522,
-    "promodeal": 71249,
+    "promodeal": 71257,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201348,
-    "lobaopromo": 226059
+    "grupodepromocoes1": 201350,
+    "lobaopromo": 226066
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -422,7 +422,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 336,
+      "lidas": 337,
       "aprovadas": 118,
       "postadas": 1
     },
@@ -434,8 +434,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1148,
-      "aprovadas": 639,
+      "lidas": 1154,
+      "aprovadas": 642,
       "postadas": 38
     },
     "tudonapromo": {
@@ -446,8 +446,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1513,
-      "aprovadas": 805,
+      "lidas": 1521,
+      "aprovadas": 810,
       "postadas": 11
     },
     "grupotempromo": {
@@ -458,14 +458,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1230,
-      "aprovadas": 547,
+      "lidas": 1232,
+      "aprovadas": 549,
       "postadas": 21
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2458,
-      "aprovadas": 1228,
+      "lidas": 2465,
+      "aprovadas": 1234,
       "postadas": 63
     }
   },
@@ -485,6 +485,75 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Tenis Branco Feminino Casual Academia Bordado Confortável",
+        "preco_de": 167.88,
+        "preco_por": 45.59,
+        "desconto": 73,
+        "cupom": "PROMOFLASH15",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4119262869",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-branco-feminino-casual-academia-bordado-confortavel",
+        "MLB-4119262869"
+      ],
+      "msg": {
+        "id": 226064,
+        "canal": "lobaopromo",
+        "texto": "NO PRECINHO QUE A LOBA GOSTA\n👟\nTenis Branco Feminino Casual Academia Bordado Confortável\n💵\nDe R$ 167,88 por R$ 45,59 (-73%) no pix\n🎟️\nCUPOM PROMOFLASH15 OU SUPERPROMO15\n👉\nhttps://meli.la/1dym4e4",
+        "foto": "https://cdn1.telesco.pe/file/ssc0VpYhjjZ9sjY8kEihwGC-IoiGu6ILGuBLftJhR7mQSL-5b1F0jkQt6VVRQ7BYqdwqNmFNC_Nmim87AwEoSWFdjtp0wlelRGSAHZlO9rfsktQMN4LD9l3HLj5mz7eKrD1Forl37rHCeY2bz4jENstavH2OJ06lihn96rXLc38gDRwey33VFvl0cKUrpkEOiI87Hk08vScsslBTW5PvrUp7Z18V7qKAMni7jstVvlKm57OLWcnTx8vfYFL1D1_ImETmnfJ-vUg8bxcwnpB45BW59RBS5yQSIcqmtPgB1ClRLqw7FowThj4BxcVk4C-yzOnnljxk6nQgh8aPbWIdNw.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Relógio Feminino Dourado Saint Germain 24mm",
+        "preco_de": 249.0,
+        "preco_por": 105.0,
+        "desconto": 58,
+        "cupom": "PROMOFLASH15",
+        "descricao": null
+      },
+      "chave": "ml:MLB54552603",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-feminino-dourado-saint-germain-24mm-correia-preta-caixa-dourada-fundo-branco-elegante-classico-delicado",
+        "MLB54552603"
+      ],
+      "msg": {
+        "id": 226065,
+        "canal": "lobaopromo",
+        "texto": "PRA TODAS AS LOBAS CHIQUES\n⌚️\nRelógio Feminino Dourado Saint Germain 24mm\n💵\nDe R$ 249 por R$ 105 (-58%) no Pix\n🎟️\nUse o Cupom:\nPROMOFLASH15\n👉\nhttps://meli.la/1s3FA98",
+        "foto": "https://cdn1.telesco.pe/file/CKo5MYemTrXBud-aA1tCIwGRzF6PncyJyobEGFsHbdKPywVs2BVOaqb02DLADfO9alnMEhzGdUpOpsb-d5OeNeFPp1-TUn1D_9Qytb800Ef0fXQWigmFm6T5YH04vhCiuVZ7UW2ngzdU0nfFTFhpSm2Wf4rCdV0-CQr6ub6ZmXR1nVduGbPP1HqCSNhO3SV1ZtkUqygdKJlREDOBLZSdIeVmsg6UDaSVIAHbYp0dDtMEGkFeu9cdjRv97CYAT8sFQIWQCo5Osd90CnV06MpYtSm_WJpi2hKpqvc0sUro4wpDRfrRoALsfQHzVIUjh2JTcoumWZm7GMG4b0GaC4aIxw.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Masculino Park Lifestyle Easy Puma",
+        "preco_de": 549.0,
+        "preco_por": 212.0,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3058722608",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-park-lifestyle-easy-puma",
+        "MLBU3058722608"
+      ],
+      "msg": {
+        "id": 226066,
+        "canal": "lobaopromo",
+        "texto": "NO STYLE DE CRIA\n👟\nTênis Masculino Park Lifestyle Easy Puma\n💵\nDe R$ 549 por R$ 212 (-61%)\n👉\nhttps://meli.la/2kjjCaW",
+        "foto": "https://cdn1.telesco.pe/file/YMES-2TZNlqKiwv5Jkza406s9OPTgAaucQRqTD3cAOKlNSn5OIZ7VCIMdwDphd4God7znUQSaKMtjV8auvcQkS4lCGKCmzEx0EyvleiJqqadqupb2vbZl-nxrDlvNxwyqH6fmtPXiiPffnRdbPzdZa_GSYiHy_0Q0Nx2robjVDPvY897jXa43ufEUQ_DCiO7TweiW9btNL68iTE2S25xr_pRgnISD8yJoksIjhI50vTPMOf2SKHSjRXmW4nMo4ao61N5cgkFsnr0hKrWBgNy1lCv9iVaLn0F2YVxNRcMv-ATO9Trg5F8M5GLoM_XPx51wgSaHb7fVMQB8Vr0Eii2DA.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
+    },
     {
       "dados": {
         "nome": "Kit 3 Camiseta Oversized Streetwear Premium Algodão",
@@ -507,6 +576,29 @@
         "foto": "https://cdn1.telesco.pe/file/OBcuGWAjLeigTQM5UZUbrI242jzr1KRGEcIyLhtR__VnBG7QDsR6sZ1gods0_kSeiqfJtHmbGCOz-OGXMxPnkp9L80Wep3xNh91n_Z1vSjdq58l5AEmtC3N4XSzqDNbfA344r0H_GECqvOAW-5SZp85HBaksvtdwjDp4r7ZAbQyveHwDvkGKIfZVKTvY3ev2iW7JnU0NmOfjdq2zSrl2X13GANDjlNhtcwbwGHlh4Ej2oLElzjGxegaFQuF8Y5FGw81YNpcBrJ6zg9v009guFtMnbsIQdj3tzbTIT_R8oF_9lCBY4S8jXElkplBLy4_USP0jOjtUbk4p-hPnP8piNA.jpg"
       },
       "quando": "2026-12-13T21:30:18.617557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 2 Camisas Pluz Size Masculina Camiseta Básica G1 Ao G4",
+        "preco_de": 122.0,
+        "preco_por": 67.0,
+        "desconto": 45,
+        "cupom": "PROMOFLASH15",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3117181997",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-camisas-pluz-size-masculina-camiseta-basica-g1-ao-g4",
+        "MLB-3117181997"
+      ],
+      "msg": {
+        "id": 226061,
+        "canal": "lobaopromo",
+        "texto": "DUAS BLUSAS PRA VOCE DAR UM ROLEZINHO NI ESTILO\n👕\nKit 2 Camisas Pluz Size Masculina Camiseta Básica G1 Ao G4\n💵\nDe R$ 122 por R$ 67 (-45%) em 3x\n🎟️\nResgate o cupom:\nPROMOFLASH15\n👉\nhttps://meli.la/2yi22ry",
+        "foto": "https://cdn1.telesco.pe/file/jJuRwfOHLZf3LSa3mz7Jzj367uDiNa9AiOuCWgIExWd75kJ7zSHZRjJUADOZGJ0LyDvViem_GrsrG4joTRQMbq6dXvcPT2zR3nJ9Gc03PfQcZTxiwJlVxjVPZ6H5uHEt5FUz1jepVDwtUpZONPoms4elx2705cRM3gla1iljGKBYZrqObc1tjkibnqe4O_iZcHmGuR_uOUAYT67zeM6aFRHd7QlggZPDVEPUEMVhOAznkiQ10k_bvcys7BW8fs6TsKcJ_1QF4BBts07Dr1o8zhkP2hs43CHZlKW_ixmQEcRWXDXgIX8y9FEqHfUklEaK7h10pbezCjabqyuMQilG1g.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
     },
     {
       "dados": {
@@ -938,6 +1030,26 @@
         "foto": "https://cdn1.telesco.pe/file/b0ZI1HAEFpc76R1Id0xEL2d9OWwUzgZhOhyZUzhkzmoDwpU8BsvjRLcFfDl6X9xE8bXBTJpUGRu8wjBWlepa8Rv__wQECb-xhzPMSbh5JGkqWRVPo6dbSrphw7F5tsSQcOZvthZZBY9rwHePo533tMyffviSWzVkgLk66TLZn2QaLgE_3HJCwCm8bku2xOv8zUt7yFLbQEHAw--gLLHQnhDY6VLLXBX00PbuYTvfG-5HekJ0ctDuNkOjpyxpFYcSlcNS5pgedgwUi1OoB7BZvGjenaXRyhW2hiQLbQPjflLhL9XTM1B8z6DgDCUjEo60nkw5CRx3ulNs_zwfIUcFmw.jpg"
       },
       "quando": "2026-12-13T21:00:23.898667+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bálsamo Pós-Barba Nivea Men 100ml",
+        "preco_de": null,
+        "preco_por": 26.93,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00GY2LASO",
+      "loja": "amazon",
+      "dado": "B00GY2LASO",
+      "msg": {
+        "id": 501841,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBálsamo Pós-Barba Nivea Men 100ml\n✅\nPor: R$26,93\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/oC4qPMLG\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/OrByI3GFRQQ5cGat2J_gCA31TLmKkBiNUxdNOoYSpPwniQjZgJQU6d-NQOCcG25SGqbJid1fMdifwcLPp36owI1wEFRU5rUQDfyo3k0wfoXsVc2acu-2Rme68Kifu3gjCTJQAw7LyvsT8lmWGH65KY4RKMOwb8NFDRYSnHthGOVm6CehY_scBMs-CSuQ2ozus1W6yIQ5TUwtwP2j-Tf3wbY8Pne-SvuRnAQH91cnrtiBi2n7VWLL5bdV-MTXlXFAjYZ-6SEbDiBT3rwFUgSymvuiYri2KJts4Hb1709GlKuAtkBLRr00DE6dNW8jV8xeNcAGOEDMcMaVqZpz_zuP6A.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
     },
     {
       "dados": {
@@ -1590,6 +1702,52 @@
     },
     {
       "dados": {
+        "nome": "Suporte Gamer Dobrável para Volante e Pedais de Simulador com Câmbio",
+        "preco_de": null,
+        "preco_por": 584.0,
+        "desconto": null,
+        "cupom": "RNMELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB80765259",
+      "loja": "mercadolivre",
+      "dado": [
+        "suporte-gamer-dobravel-para-volante-e-pedais-de-simulador-com-cambio",
+        "MLB80765259"
+      ],
+      "msg": {
+        "id": 71252,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSuporte Gamer Dobrável para Volante e Pedais de Simulador com Câmbio\nR$ 584,00\nhttps://meli.la/2QQ2Nu1\nUse o código: RNMELI\nSEU VOLANTE FIRME NA CORRIDA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/iANAJAtiyy6DRbJ0not7Wvk2Eui1ZyypSslZJtmKDXbcULzFKsSnx1aLBJR5QogNjnFSxxNljOnEhYm2tW57p8QvqQKAoL5NyBaFZwr4WDUh37P8-RJnYyryweVT3VJcGkLQvnPZvpuAoAXfjNiVUtltzcVdxT42BQ9Ub7TzovNpYU8kZG8kcxnC22jZ3i-SEdBj4Dwyd-Xkr06wPNW4pOZCmS0kdNwBbLD02Z1uqsYs17AEMMNtrCcAmX-LWNAJp3fwDEdC4yxXprIn8814i5LKW9j0STayg_hzhX94XJLLpi41XsD5PJntHusrC3KSiK78Kj3yt7yvXNOkpQFipg.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor LG 24 Full HD 24U411B 144Hz",
+        "preco_de": null,
+        "preco_por": 464.0,
+        "desconto": null,
+        "cupom": "RNMELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU6094733310",
+      "loja": "mercadolivre",
+      "dado": [
+        "monitor-lg-24-fhd-24u411b-ips-144hz-1ms-hdr10-amd-freesync",
+        "MLBU6094733310"
+      ],
+      "msg": {
+        "id": 71257,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMonitor LG 24 Full HD 24U411B 144Hz\nR$ 464,00\nhttps://meli.la/1jijfVy\nUse o código: RNMELI\nJOGOS FLUIDOS EM CADA CENA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/D-Q4BpRsnQdOp574anmBdkyQrsjCbc-ILG5nTaxj40Q14OW0sPHidkI_b8Tio-vjTjj0DQhzuR2mGYxlOQBh53oqTTSEcALojnLu57zTfnZh0704fxmXbQYKs6o_Q_Nk94ffvhmR39oieJEA8Q_r34LJZayql2AMWHDuSv-LeXLuMwo4x7F2YzoNRdbmZ879-b2wPE1-U3pSAlqk9TxqGrEu7UmOcUIH4ulML5t2sy4Ylh34tuWR8IeeCJAlRMezdCCaBfxTgKgattrZFwOkIAVx7Ubj8rBRRVch2jue-3Fdhd9ha9yUBXt07elXqj0T1zqr5R8PhOXDQAmJHVinnQ.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Utensílios de Cozinha em Aço Inoxidável 4 Peças",
         "preco_de": 59.34,
         "preco_por": 18.99,
@@ -1909,6 +2067,29 @@
     },
     {
       "dados": {
+        "nome": "Moto G47 5G 256 GB Dual SIM",
+        "preco_de": null,
+        "preco_por": 1195.1,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58225037441",
+      "loja": "shopee",
+      "dado": [
+        "1602856616",
+        "58225037441"
+      ],
+      "msg": {
+        "id": 501845,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMoto G47 5G 256 GB Dual SIM\n✅\nPor: R$1.195,10\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7VIiiKPdvv?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/RRCr3UyEXm2S70xDpxIPInkO6dz0aqr-BVRa1uWCn3Gs2M7vnDkv_28kgkqw-bddHEAELTnVTHlojIsmaEzcoeWY4h_ajv_5HyketdjGl3e7tt3s5qUrQY7hs7inn159o9wqTmE1aJnIySXLRj3NcIbHXIzgWv8PwUExFkP70ZfA-45wXfJ8VjvyR28mEnzsJR3KFsN5y75CwRRfch0PgGV1-2ODrGED3fPpVDsvcIHXWOEEvpL6OvaeRJjFxocTLT1iL43vV3bgkkJjqXMHc8gMds6od6HdBJDizxC545vYStr3lCjfEt-_BFpJkFl3kQ7Pwp3jMEQZi8Byqq8rlw.jpg"
+      },
+      "quando": "2026-12-13T22:10:16.517922+00:00"
+    },
+    {
+      "dados": {
         "nome": "Relógio Technos Militar Masculino Prata Fundo Verde",
         "preco_de": 399.0,
         "preco_por": 246.0,
@@ -1932,29 +2113,6 @@
     },
     {
       "dados": {
-        "nome": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
-        "preco_de": 77.83,
-        "preco_por": 32.69,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4002919471",
-      "loja": "mercadolivre",
-      "dado": [
-        "capa-protetora-colcho-box-casal-padro-matelado-impermeavel",
-        "MLB-4002919471"
-      ],
-      "msg": {
-        "id": 201285,
-        "canal": "grupodepromocoes1",
-        "texto": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável\n💵\nDE:\nDe R$ 77,83\n🔥\nPor:\nR$ 32,69\nhttps://meli.la/15QKikg\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/QnUy6ZcthFxm0LpPSzNeOmKlb097uNM-ZISex2st7TqlW1VrrNq3rUIa4doGecUW4VNyQ7pvlkuaP6693JC3Xype_4Lm0BySYU6BBS4wV7yN2EXzf9i3Vvx4gbeSLFCYNMAPan_CXv56v4VEFQ2aF5QM2B-zDJ6oP2ggx6iKr0NzEM1OfhWR9NoSCctvxBUfL_2TQ7nM5HZpz0j6WOlKaxz0PURME8ha4ySWub3g03fOBNAYGbwc7Ju2oh_wVngRooC64n6RvTi9YAJBgRx9fqTGXtNE3BqtLL8vSdc9tx_pQQkWFBjCJR3-XCHTZoSnvu-Oc0UWVh7AJiRVfaVKxQ.jpg"
-      },
-      "quando": "2026-12-13T19:20:17.138783+00:00"
-    },
-    {
-      "dados": {
         "nome": "Capas De Almofada Sala Sofa Cama Decorativa Trico C/zíper NOVA YORK 45x45 50x50 60x40 50x30cm",
         "preco_de": 99.95,
         "preco_por": 54.97,
@@ -1975,6 +2133,29 @@
         "foto": "https://cdn1.telesco.pe/file/hhpHJ80MRCmlTIXI_GQZTHJVl42Rjcw_Gr4uOFB9b9u8LcHeQWkFUffE67PkObDScBHXHOd5cllSwMNRmX7c4tekLEIaNMxBoeWODlaXnFbistqS1Nba99fTNvLGZgBBJ0UmKebcgvKyJYgoAps5ziqMthAyVtwOwuoOl_l-hgAOOFEwhWQztPueEJGszicznW59DQrSxh_Mru0-E2zW1DwoaNtYM6dXw1Q19rTnLeY2mH2eetycIqKtsVPgIJDf8FqN-Cq5Ov1LSRUU42yAWitpCQeQC52GmgDBdwgDHgUyBqD7f9KoTg4R_AESGUD7e0n8W5s7NUJPMUfWzHm5Kg.jpg"
       },
       "quando": "2026-12-13T20:20:30.677858+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
+        "preco_de": 77.83,
+        "preco_por": 32.69,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4002919471",
+      "loja": "mercadolivre",
+      "dado": [
+        "capa-protetora-colcho-box-casal-padro-matelado-impermeavel",
+        "MLB-4002919471"
+      ],
+      "msg": {
+        "id": 201285,
+        "canal": "grupodepromocoes1",
+        "texto": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável\n💵\nDE:\nDe R$ 77,83\n🔥\nPor:\nR$ 32,69\nhttps://meli.la/15QKikg\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/QnUy6ZcthFxm0LpPSzNeOmKlb097uNM-ZISex2st7TqlW1VrrNq3rUIa4doGecUW4VNyQ7pvlkuaP6693JC3Xype_4Lm0BySYU6BBS4wV7yN2EXzf9i3Vvx4gbeSLFCYNMAPan_CXv56v4VEFQ2aF5QM2B-zDJ6oP2ggx6iKr0NzEM1OfhWR9NoSCctvxBUfL_2TQ7nM5HZpz0j6WOlKaxz0PURME8ha4ySWub3g03fOBNAYGbwc7Ju2oh_wVngRooC64n6RvTi9YAJBgRx9fqTGXtNE3BqtLL8vSdc9tx_pQQkWFBjCJR3-XCHTZoSnvu-Oc0UWVh7AJiRVfaVKxQ.jpg"
+      },
+      "quando": "2026-12-13T19:20:17.138783+00:00"
     },
     {
       "dados": {
@@ -2113,184 +2294,6 @@
         "foto": "https://cdn1.telesco.pe/file/EqQ82Ip6rzO_f2jgj9NhbgKJHNX_seX6Lg8WA6pZ6zdqXYfiLpq3OlG04I8cBwsR_UL8PsBv3a9pK6NAPVUrmJwUvOkZYejuXOFIRGRBLMR-1CxawCpzruT-pJdxCP47_rs7_IKrqVtyB-x23dmxRZzTa7VluOecYVZdhyFmcLugZiuK7b68csnrN5Ueq9cBGVy-otaTkZZo2sRQc4s5v5EKOw_ky_W3loAuU6WMtQIb35of7yga5K9JXgAGcLsBb9MHJk5AKVszJafvMln9Rhj__YC8cVruKLWpMYDUnjnH6QajFiUYesMxZAGsqqHJ4G8_JU-rDl-1FitYBVXYAg.jpg"
       },
       "quando": "2026-12-13T19:10:17.979351+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Antena Starlink Mini Kit Internet via Satélite",
-        "preco_de": null,
-        "preco_por": 372.0,
-        "desconto": null,
-        "cupom": "CONFEREAPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLB79489248",
-      "loja": "mercadolivre",
-      "dado": [
-        "antena-starlink-mini-internet-via-satelite-spacex-kit-compacto-e-portatil",
-        "MLB79489248"
-      ],
-      "msg": {
-        "id": 71247,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nAntena Starlink Mini Kit Internet via Satélite\nR$ 372,00\nhttps://meli.la/2y9k6Ri\nUse o código: CONFEREAPROMO\nINTERNET ONDE NÃO TEM SINAL\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/roldoC7udUnh9MHg59FW4Hy6hyMUaUdXdYWdBmQgDAepgU5tMi3WMd39Vo4TLoohijX14wb__iCx1pE4auaqQgBuLTD7KKT_wBXw1fPCVIK01PhWDEhxLrsnIkuaDStmJbn114BdoR5yFhq92hM-Mb3EshgOraVtbFqmt5MV4WOw3vEeq0GljuLEG6ebWAeeAzk2MI8OIeqt601odgwOEW3jYq_qbkPvtuRld90X3qHKdEVoedOlc6sJhm_tAmIYMxdWtyy4neVawipZF7ccbfBPofKSObYAgHLaNRc_b_vJ-zx6dxYWvbRfALW0IHvE5hy2g7WWPdVE-TByqPrZxQ.jpg"
-      },
-      "quando": "2026-12-13T22:00:28.006420+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Vitamina B12 Metilcobalamina Nutrify 60 Cápsulas",
-        "preco_de": 43.0,
-        "preco_por": 20.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB29076728",
-      "loja": "mercadolivre",
-      "dado": [
-        "vitamina-b12-nutrify-capsula-60-un",
-        "MLB29076728"
-      ],
-      "msg": {
-        "id": 501790,
-        "canal": "ofertasdodia",
-        "texto": "💥\nVitamina B12 Metilcobalamina Nutrify 60 Cápsulas\n❌\nDe: R$43,00\n🟡\nPreço comum. Já esteve R$20,00 em nov\n✅\nPor: R$22,00\n🔻\n49% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2KQo3yK\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/kwHB_--FlPHa6UfymWGgSzv45OkXSfJLwROYWQ9xe6G5mtCuB0MxDiu9erkZleK-JPevBeSQ-igVF97pErF4U0kUT4O8-CdtgixSP7D9kdT9p0EAlKnBz_LZ0dGDbhhvH-I-FoiEkP6ikM1altn-KwiM2ET6bEN__DVduV-_teaK8mw0VDutZ34_awK9ePYOxDA1eUz_5jyARPqabRYNLnjwb0aeTexzk6TJdn_18AtDitRpzYP55ozNDWlCRX9xVlWoIrARoQ6dBSpMyZ02_enJs-6rd23AVW6GghD-KL6bvRitybe8vRzYFwdJ-CONTh42jQwkEFwUYDuBFzogHw.jpg"
-      },
-      "quando": "2026-12-13T20:50:21.224456+00:00"
-    },
-    {
-      "dados": {
-        "nome": "NIVEA Água Micelar Solução de Limpeza 7 em 1 Refrescante 200ml",
-        "preco_de": 29.0,
-        "preco_por": 17.81,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07GBQH128",
-      "loja": "amazon",
-      "dado": "B07GBQH128",
-      "msg": {
-        "id": 226055,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE TÁ COM A CARA CANSADA\n🧴\nNIVEA Água Micelar Solução de Limpeza 7 em 1 Refrescante 200ml\n💵\nDe R$ 29 por R$ 17,81 (-39%) (Mínimo: 2 un.)\n↪️\nSelecione \"programe e poupe\". Cancele quando quiser.\n👉\nhttps://amzlink.to/az0QfmxwWI33y",
-        "foto": "https://cdn1.telesco.pe/file/UKiQitatZ1ekJTlL58Yrj6L0dLUTFyhPfPOxeYKXCaz2ehCxl_J9r8wrAZmbnFNE4LOEQnzIAhNUAuvM8MOcjIGx_xJ23AfpMXQ9-8Ok-NtuHA9fShh9qPhb0yunRXIkN2d5JBtyct751MDszaVlQ0qS_qbQc2tM3v1XRAbNYMECwKxpI5iPORvgQoHxq7-gSHlI2RbIi4FfhzR-Uo8xfTQYDd5FT-HD8GoWKpXP-Sl4XIV8SAFokud-WquIkRmGVuG7GNdVDfwRY_wRIKXpGHt46s-A1vjA9f9aTqcf_TxGt9kApvXjszfbLsCibEuUnwx0SAOZzSOkbhsyz0j2ZA.jpg"
-      },
-      "quando": "2026-12-13T22:00:28.006420+00:00"
-    },
-    {
-      "dados": {
-        "nome": "NIVEA Hidratante Labial Original Care 4,8g",
-        "preco_de": 21.49,
-        "preco_por": 12.74,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B00UYG172U",
-      "loja": "amazon",
-      "dado": "B00UYG172U",
-      "msg": {
-        "id": 226037,
-        "canal": "lobaopromo",
-        "texto": "BOCA RACHADA NÃO BEIJA NINGUÉM\n🧴\nNIVEA Hidratante Labial Original Care 4,8g\n💵\nDe R$ 21,49 por R$ 12,74 (-41%)\n↪️\nDesconto de 15% na finalização do pedido\n↪️\nSelecione \"programe e poupe\" no pagamento\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az04Vx6LeNMfJ",
-        "foto": "https://cdn1.telesco.pe/file/qlLqUZ2W-I3VAdO16omq7jN1gEI2ml67q_mYM1H8X_fYwjofoOsiW-WofVUGSWcZW_50ljGC9cvoG--XM04WMUrqq-FjotFpSllgqCnoWd6r_B6-su1nDqOTGhVGZC125aonYFr6Xg-5_XOZ7KlelQF4GNuNKrE3TBwPVE885Bsu87zFzmg_m86XGL-MnC5lqsNjeO_qX5qWtASV9rjde8Aj9rD8hGhgGi6EwUEWSwQjCcnnZUej9O_9_AJ3ZADLrn_f9nJUpaI6mxJW2UYOs9jSboXTk-rpvIMfECkFDMRxGhK1_v1sBWduJjgc7DNy-zJQ2YhbGNs-5A4s4-trQA.jpg"
-      },
-      "quando": "2026-12-13T21:10:16.308298+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Maleta Estojo Kit Caixa Jogo Ferramentas Completa 168 Peças Preto",
-        "preco_de": null,
-        "preco_por": 149.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4359144759",
-      "loja": "mercadolivre",
-      "dado": [
-        "maleta-estojo-kit-caixa-jogo-ferramentas-completa-168-pecas",
-        "MLBU4359144759"
-      ],
-      "msg": {
-        "id": 71206,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMaleta Estojo Kit Caixa Jogo Ferramentas Completa 168 Peças Preto\nR$ 149,99\nhttps://meli.la/2wQwSHU\nKIT DE FERRAMENTAS COMPLETO PRA QUALQUER CONSERTO EM CASA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Bg9SUPIlQik0zx0PkjDiwZAi3f_NcGglU_FB83SODKGP8cbOb3YygLLZuUe8F9EafS0qhMSOrMiOVB5qwbcdpo_IwnwFRcjW7D0QCeGcI9r5f60RiukCgwc7F1xTd6MWcwhmsbvhN1_xRHPLqbcPiyzYbKxMOty6kmWYg_Z0qXIwBaAh5cejB6zlaeVJd4fdvGv6N8iyWMht5PaUh7cUmVqicFE29NTqXZrkT3PLfedyub7iwYR0Grb5RNtS3gqkUe_Q74qFsHTBA8eSd0yx3dF8SgGmqznuunLO2Fv-yDyqMSeC7xQ1mtqFZ9WfNW3DjrpS6BQjGW14fIkWBRMLhQ.jpg"
-      },
-      "quando": "2026-12-13T19:31:15.268627+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Vinho 4 Peças + 4 Facas P Queijo + Petisqueira Presente",
-        "preco_de": 89.56,
-        "preco_por": 42.99,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU1963160519",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-vinho-4-pecas-4-facas-p-queijo-petisqueira-presente",
-        "MLBU1963160519"
-      ],
-      "msg": {
-        "id": 201317,
-        "canal": "grupodepromocoes1",
-        "texto": "Kit Vinho 4 Peças + 4 Facas P Queijo + Petisqueira Presente\n💵\nDE:\nDe R$ 89,56\n🔥\nPor:\nR$ 42,99\nhttps://meli.la/1gmTuP9\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/vog4U-ZeTB9q5VbqobHt2x8ZpCJMFgVH_SjA4D-e867XPy7DccLX2RXSnugmJs5j8FGe8lgm4tZYpAT9UInFWUhtkB5EjPG5jZmW8V1rPDOCPDhJ4OuqEic1unQc0-p6LH2bnvJCYLlTP6dpbrIDEDLWDC72ZfWmWY-xX33XKsSxyWroJ_P3LXacqEchZ4O8lZ8W6ALdazcG5fZEw4_xPQwjRq8VVWVn03tOYt5c0qs1FJDR7c6TELY2FCR_r2jU2Xi-Y5gzz600_-7hUEK3DZkPk7rETl4Uh4KTprq1XreL0Y03eFdUTzsKl8qLZZFdNhw5CowZfOaMsgWpwa-Q6A.jpg"
-      },
-      "quando": "2026-12-13T20:40:17.696239+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Tronos 43\" Full HD Tizen Wi-Fi",
-        "preco_de": 1614.0,
-        "preco_por": 1256.0,
-        "desconto": 22,
-        "cupom": "CONFEREAPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLB27285784",
-      "loja": "mercadolivre",
-      "dado": [
-        "smart-tv-tronos-de-43-full-hd-led-com-android-e-wi-fi-preto",
-        "MLB27285784"
-      ],
-      "msg": {
-        "id": 226028,
-        "canal": "lobaopromo",
-        "texto": "SMART TV TRONOS ASSIM NÃO APARECE TODO DIA\n🖥️\nSmart TV Tronos 43\" Full HD Tizen Wi-Fi\n💵\nDe R$ 1.614 por R$ 1.256 (-22%)\n🎟️\nResgate os cupons:\nCONFEREAPROMO\n+ 5% OFF no anúncio\n👉\nhttps://meli.la/2DeuKGR",
-        "foto": "https://cdn1.telesco.pe/file/HPGXX6jaeKPuEmqPYJHAG5NxfeCeYQ1gBglnHc5KLPqkUb9V2GrxAFiDSLV2J9R_dnkAijitkOWoYVsOEXRZk1WWs74le5KxzG7aurEm9RJPPOjV6sqEDYC0848_k4y6mklgQs_0VCQtsQBoXFbVoiVA_QMooMF7eDNLl9cfzm_rP1Gpb5uszXkD-V9M6pxfqCYkm3Lpy2yGTOV8D1f0y5ZxQ31aHdtEVJkLIXkhB0N06Tbw2p9jr3EIHA7TCWfcPFOg-IZ5g9R_RzkvAq586Nh2ZN_jwTxYf4GWyksG4g_uOvzJlCSBn7UYJEBjarrOqQFfEVzthvdKWyuiwNeZzw.jpg"
-      },
-      "quando": "2026-12-13T20:40:17.696239+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chuveiro Popsy Redondo de Aço Inox Cromado Polido para Parede",
-        "preco_de": 78.0,
-        "preco_por": 37.0,
-        "desconto": 53,
-        "cupom": "MELIOFF35",
-        "descricao": null
-      },
-      "chave": "ml:MLB74708052",
-      "loja": "mercadolivre",
-      "dado": [
-        "chuveiro-popsy-redondo-de-aco-inox-cromado-polido-para-parede",
-        "MLB74708052"
-      ],
-      "msg": {
-        "id": 225934,
-        "canal": "lobaopromo",
-        "texto": "PRO SEU BANHO PREMIUM\n🚿\nChuveiro Popsy Redondo de Aço Inox Cromado Polido para Parede\n💵\nDe R$ 78 por R$ 37 (-53%)\n🎟️\nCupom:\nMELIOFF35\nou\nMELIVIP35\n👉\nhttps://meli.la/2kCnC1C",
-        "foto": "https://cdn1.telesco.pe/file/iQ3Rf39LUqGCXNOSjhN3p2yR7rH22F645ISwNOFYEZ5hJEmeEeBF7YT2yWaSYWLh6GHQcqvbCzpSHxVhyLzJv6Aq0A0E4NASAAxa3cFFhgEMznRuCzI6cyY-5uya22Cy_m8VG58NKtVamWb6jnKya9MnNuv8hDRZNGWqIz5UYPulkJx698Nwr6rP8BOUhVYt0MOpc-1LQIZUy9EjuylO6OB__Nt4ac-36KXeQ1RV6N1sFT1O1DgQ6PfwrAM8c-w062KGuFa-OmczL3QN25ayPTpgLfy7Lu7U4M-FMJAYYcZOvh8bLTc76K9RpcRYlm3qhdkVOCf_eLHLyYF7mTl-BQ.jpg"
-      },
-      "quando": "2026-12-13T17:10:20.461586+00:00"
     }
   ],
   "fila_postados": [
