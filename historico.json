@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15030,
+    "achadosdotb": 15031,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46682,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501724,
+    "ofertasdodia": 501731,
     "cupomorg": 612,
     "tudonapromo": 114500,
-    "promodeal": 71202,
+    "promodeal": 71205,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201280,
-    "lobaopromo": 225995
+    "grupodepromocoes1": 201285,
+    "lobaopromo": 225998
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -28,8 +28,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0GKQX8ZPN": "2026-12-06T19:20:18.390436+00:00",
-    "B0GLJ22S3N": "2026-12-06T19:20:18.390436+00:00",
     "B0FTC96JJ5": "2026-12-06T19:40:19.083718+00:00",
     "B06XWRSCSK": "2026-12-06T19:40:19.083718+00:00",
     "B0HCQYG4NM": "2026-12-06T20:00:26.529493+00:00",
@@ -393,7 +391,8 @@
     "ml:MLB44015571": "2026-12-13T17:40:19.273984+00:00",
     "amazon:B0BBJPCMQM": "2026-12-13T18:00:25.754159+00:00",
     "ml:MLB64335558": "2026-12-13T18:20:18.808378+00:00",
-    "ml:MLBU4171697329": "2026-12-13T19:00:18.048031+00:00"
+    "ml:MLBU4171697329": "2026-12-13T19:00:18.048031+00:00",
+    "ml:MLB-6485174168": "2026-12-13T19:20:17.138783+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -411,7 +410,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 613,
+      "lidas": 614,
       "aprovadas": 160,
       "postadas": 2
     },
@@ -441,8 +440,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1070,
-      "aprovadas": 596,
+      "lidas": 1075,
+      "aprovadas": 598,
       "postadas": 37
     },
     "tudonapromo": {
@@ -453,8 +452,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1466,
-      "aprovadas": 778,
+      "lidas": 1469,
+      "aprovadas": 780,
       "postadas": 11
     },
     "grupotempromo": {
@@ -465,26 +464,26 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1162,
-      "aprovadas": 511,
+      "lidas": 1167,
+      "aprovadas": 514,
       "postadas": 20
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2394,
-      "aprovadas": 1184,
-      "postadas": 58
+      "lidas": 2397,
+      "aprovadas": 1187,
+      "postadas": 59
     }
   },
-  "ultimo_post": "2026-12-13T19:00:18.048031+00:00",
+  "ultimo_post": "2026-12-13T19:20:17.138783+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "amazon",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
@@ -896,6 +895,26 @@
     },
     {
       "dados": {
+        "nome": "Hellmann's Molho Sabor Cheddar",
+        "preco_de": null,
+        "preco_por": 8.72,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GWFR7ZFL",
+      "loja": "amazon",
+      "dado": "B0GWFR7ZFL",
+      "msg": {
+        "id": 71203,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nHellmann's Molho Sabor Cheddar\nR$ 8,72\nhttps://www.amazon.com.br/dp/B0GWFR7ZFL?tag=bsc034-20\nMOLHO CHEDDAR PARA O LANCHE\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/F-5HcblKkaYbfZbaEqjiNZz9bpSVMYae3ei1volgRiH-esUojZ0kL09f6-xJOtw4O9zT0mdMd-d5BiFHNRUucr93QW7W8N8515Cgaaz52JHgNqhQnYsER7zQSvzw_KcPm0fAFMckX5XKbcE9hjNuUO1YdUJ8jyDW7ZZAlV8ZsHNJuIB6rcxumBdgfc2hFnFMTGpebsYUabDKu8w4c0Llv708vJzL4neOx9BMj6-R83bq0zo13atMKAcVRV86n12dijzchy6A7uYdqq4JpRw59GCgUTNkDE_VinQKxvpeBBBVsMflQLHdJyeQMIbEB_btVC02o6ymcgeCSe0Lg93hzA.jpg"
+      },
+      "quando": "2026-12-13T19:20:17.138783+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Utensílios de Cozinha em Aço Inoxidável 4 Peças",
         "preco_de": 59.34,
         "preco_por": 18.99,
@@ -1163,6 +1182,49 @@
     },
     {
       "dados": {
+        "nome": "Controle sem fio DualSense",
+        "preco_de": null,
+        "preco_por": 497.17,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HN336XS4",
+      "loja": "amazon",
+      "dado": "B0HN336XS4",
+      "msg": {
+        "id": 501731,
+        "canal": "ofertasdodia",
+        "texto": "💥\nControle sem fio DualSense\n®\n– Edição Limitada Gran Turismo + Frete Grátis\n✅\nPor: R$497,17\n[no pix]\n🤏🏽\n[em até 10x sem juros]\n🎟\nResgate o cupom na Página do produto 10% OFF aqui:\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0frIegjR\n🔗\nMais na Amazon\nhttps://link.amazon/A0fL2ICtd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/JfuMT0Vn3X1JWwBf8G0F6ayhF-oziho9r1I0z99ImCok1JREB3gMFrti4xxmPRLI4176szJxuKauqtsuON7M-ERA9tG5wm2Yovw3fKvcP2jPNONAW4e_cFj3r2hR0_Mzr_qb9ifn6cckTQFvpyAA9gwRPaXeRLqol8t-MYnt_FD5jp-QpgpPFYSI1SCg-Dxdkla40Awq2EsRdurSkvgxgvJaYegHRSDKrPcxXnLjcF_ui3mqfdEdPisoi13D3_1Q4HPtWAs3x-sAttXi21mS1twoeaReaYusTnhoHd7TbDsibU6JwnQbAge3nmoy1YtIJFq-F1ErRuScojQ1ZyqUKA.jpg"
+      },
+      "quando": "2026-12-13T19:20:17.138783+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
+        "preco_de": 77.83,
+        "preco_por": 32.69,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4002919471",
+      "loja": "mercadolivre",
+      "dado": [
+        "capa-protetora-colcho-box-casal-padro-matelado-impermeavel",
+        "MLB-4002919471"
+      ],
+      "msg": {
+        "id": 201285,
+        "canal": "grupodepromocoes1",
+        "texto": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável\n💵\nDE:\nDe R$ 77,83\n🔥\nPor:\nR$ 32,69\nhttps://meli.la/15QKikg\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/QnUy6ZcthFxm0LpPSzNeOmKlb097uNM-ZISex2st7TqlW1VrrNq3rUIa4doGecUW4VNyQ7pvlkuaP6693JC3Xype_4Lm0BySYU6BBS4wV7yN2EXzf9i3Vvx4gbeSLFCYNMAPan_CXv56v4VEFQ2aF5QM2B-zDJ6oP2ggx6iKr0NzEM1OfhWR9NoSCctvxBUfL_2TQ7nM5HZpz0j6WOlKaxz0PURME8ha4ySWub3g03fOBNAYGbwc7Ju2oh_wVngRooC64n6RvTi9YAJBgRx9fqTGXtNE3BqtLL8vSdc9tx_pQQkWFBjCJR3-XCHTZoSnvu-Oc0UWVh7AJiRVfaVKxQ.jpg"
+      },
+      "quando": "2026-12-13T19:20:17.138783+00:00"
+    },
+    {
+      "dados": {
         "nome": "Caixa de som Bluetooth portátil LG XBOOM à prova d'água (IP67) e 24 horas de bateria XG9S",
         "preco_de": null,
         "preco_por": 778.0,
@@ -1390,10 +1452,33 @@
     },
     {
       "dados": {
-        "nome": "Cif Cremoso Limpeza Milagrosa 450ml Original",
-        "preco_de": 22.4,
+        "nome": "Top Lupo Top Power Poliamida Sem Costura Alta Sustentação Sem Bojo",
+        "preco_de": 70.35,
+        "preco_por": 37.99,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22497648129",
+      "loja": "shopee",
+      "dado": [
+        "371728614",
+        "22497648129"
+      ],
+      "msg": {
+        "id": 501727,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTop Lupo Top Power Poliamida Sem Costura Alta Sustentação Sem Bojo\n❌\nDe: R$70,35\n✅\nPor: R$37,99\n🔻\n46% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1ChaTzUv9?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/IGEqcU7b1UhDfq5y_rczPuxhm-MLZB7Q8QTHZ1Vz8mn1K8oYDORVhNB_oQgPF26HY1_R2DadBWBh-i12DvcV5NCUSvSAhbvNgWaykpC498cN-f2q3zGIIMTgvXBX30CuRBWqLUMwT0YrRXXFZREQidDvRM1Utf5WBmOQZkbOHhYiRS-Ws7MrUWzKH7Lm2Esdizp-iwaWHoD3_h-0_9QjjASxnZocohah9ue4E3U8EdARdZJYnaL1p1MLpRtYwbPj34vIR8ebT0kD7V59mQi2rXhAMImGZxpJklXT0Me1KJOIZsKjocYRfmWFbqg5EKEgZfy9eUAriN8BnfKwaYHZAQ.jpg"
+      },
+      "quando": "2026-12-13T19:20:17.138783+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Saponáceo Cremoso Cif 450ml",
+        "preco_de": null,
         "preco_por": 11.7,
-        "desconto": 48,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1401,12 +1486,12 @@
       "loja": "amazon",
       "dado": "B07DTNB6SY",
       "msg": {
-        "id": 225977,
-        "canal": "lobaopromo",
-        "texto": "SUJEIRA TEIMOSA NÃO VAI TER VEZ\n🧹\nCif Cremoso Limpeza Milagrosa 450ml Original\n💵\nDe R$ 22,40 por R$ 11,70 (-48%) no Pix\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0RqK17yJ5cq",
-        "foto": "https://cdn1.telesco.pe/file/jBvIel30F3M289myra1iZpUzlELXayUSkKJhP3la1RVdhNtUyI9B0Jgj1rW-3u0mrjn6kyCv5Q0p_2tbJlhewaNhZ_JBYt39yyNHXpdyo18azEHkaN0oUj13XJsIdGYTcnAuCPqZWCdI3D75DDeLBhP1sTs0RyVmhhLdz35PiPaKborw7EB9ecUnS-iuOtG-Gebqt6ApfG8tHlizDRjKH1VJnQy98ZsjQ58YsH4MgXrr1ZAElHKmuxiN6DOQcUEqFgWtFAuj-GEZCH51-rlFVoS_YkglzL8g88R1bPlSRKIkIveuka0vLB_jBdPN6oxRZ0JJUjOEGAOljW0EJa_C3Q.jpg"
+        "id": 71205,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSaponáceo Cremoso Cif 450ml\nR$ 11,70\nhttps://www.amazon.com.br/dp/B07DTNB6SY?tag=bsc034-20\nADEUS À SUJEIRA TEIMOSA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/FFpPF4alJwnulcdfheHQG8Vva7L13yqnXhDxjpTyuz6rRSZOhozrexBfZWlzALicpt8GUqcDgIZUVrHlRYZPQKVrADkr16wzaSaoxegbzqYn7XClTTqxY0srQHvriNiYfeYW4e82Y3o9OhVZupR8cb-VlMuvkdikfuWaS-J6dS_xVeW1YUIH-21fe0XFP6Gix_54XlZYIq0VM9qzDGyi4I49n_Vus1deZWnuKoqOy70HZLwffBVsPOpDJOjWzIujDoBfRv3lqUMj9kiMLqTiQLOb-fT-EvpqvnWeqvxWWNnTkkuA3hVHpx8EieSUo0JC1cU2MD62GVwWeh3vgt5a_A.jpg"
       },
-      "quando": "2026-12-13T18:30:23.464194+00:00"
+      "quando": "2026-12-13T19:20:17.138783+00:00"
     },
     {
       "dados": {
@@ -1861,29 +1946,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Feminino Streettalk Slip On adidas",
-        "preco_de": 400.0,
-        "preco_por": 284.0,
-        "desconto": 29,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5302227994",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-feminino-streettalk-slip-on-adidas",
-        "MLBU5302227994"
-      ],
-      "msg": {
-        "id": 225955,
-        "canal": "lobaopromo",
-        "texto": "DISCRETO QUE ELAS GOSTAM\n👟\nTênis Feminino Streettalk Slip On adidas\n💵\nDe R$ 400 por R$ 284 (-29%)\n👉\nhttps://meli.la/169jkXR",
-        "foto": "https://cdn1.telesco.pe/file/msJBXJmdvciKhnl7bzzyxSuOCyaTFEZlzJOgCHeedxrubkccsJY00V08FyM4Y8iJGw3tpFmrzen7-OCEUUBpASafkQs1gznDFFhvNHXc_UVkDhWI0i9hQ-hR8rhCXmXtkuFobqVu-d1h7YBC4ZxGhfZdpOUgcNKGASOHJTDpZrcaeGNWNNRezf7XT4rnpuHFWGvgPxq93H_enkONze3d2gv7gJzJko9DwDa9e7F3u3nznxqf4qrcfsFgDw2swpYrMvTXVx7l2GX-SfgWM4wdg4X9A3pCH7HY1Qe1V7gcpOR_pFbTkJ7V72tn2_Ccu_nqMMmuGLOEYAwBj7KsBW4H_g.jpg"
-      },
-      "quando": "2026-12-13T18:00:25.754159+00:00"
-    },
-    {
-      "dados": {
         "nome": "Espelho Orgânico 70cm Decoração Lapidado Design Moderno Luxo",
         "preco_de": 149.0,
         "preco_por": 57.0,
@@ -1907,26 +1969,26 @@
     },
     {
       "dados": {
-        "nome": "Tênis Puma Flyer Runner Mesh Feminino (2 cores)",
-        "preco_de": 249.0,
-        "preco_por": 169.0,
-        "desconto": 32,
-        "cupom": "W9MELI",
+        "nome": "Tênis Feminino Streettalk Slip On adidas",
+        "preco_de": 400.0,
+        "preco_por": 284.0,
+        "desconto": 29,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB65639491",
+      "chave": "ml:MLBU5302227994",
       "loja": "mercadolivre",
       "dado": [
-        "tenis-flyer-runner-mesh-feminino-puma",
-        "MLB65639491"
+        "tenis-feminino-streettalk-slip-on-adidas",
+        "MLBU5302227994"
       ],
       "msg": {
-        "id": 225809,
+        "id": 225955,
         "canal": "lobaopromo",
-        "texto": "LEVINHO PRA CORRER E LINDO PRA SAIR\n👟\nTênis Puma Flyer Runner Mesh Feminino (2 cores)\n💵\nDe R$ 249 por R$ 169 (-32%)\n🎟️\nResgate os cupons:\nW9MELI\n👉\nhttps://meli.la/1sTtVmY",
-        "foto": "https://cdn1.telesco.pe/file/iNrsoepkwF4cwIDZ3Ha0tG25zM6YSeFlulH2b9ws95zm4wkjmWe9ArxOFbRMgdmwITqENDwKiWm4Xd2rOStJpYpnL4GfI8YYaRpcKG40mgJQCCyO2Ugou8hcZQ3CTaCuaE_RHuAw_WnG0fFjDchu7I9FTvW7tN5AUVBSrMFodg3VRlkpvUu4IEy-fY_O52IUg8hpQFuavQgOYU-FIQzVldKmKhlK7kuGhCnuGIswNMJ8HBUuyW8dDmvqjH23Cpowdq9s_TlWrsSEL1XwRjIDynnEHIlRJwrD8lom0-PKzD0ltSddOfNWvhS__bjfAKnwHdJWS9yYwqjJxOxgPdESCQ.jpg"
+        "texto": "DISCRETO QUE ELAS GOSTAM\n👟\nTênis Feminino Streettalk Slip On adidas\n💵\nDe R$ 400 por R$ 284 (-29%)\n👉\nhttps://meli.la/169jkXR",
+        "foto": "https://cdn1.telesco.pe/file/msJBXJmdvciKhnl7bzzyxSuOCyaTFEZlzJOgCHeedxrubkccsJY00V08FyM4Y8iJGw3tpFmrzen7-OCEUUBpASafkQs1gznDFFhvNHXc_UVkDhWI0i9hQ-hR8rhCXmXtkuFobqVu-d1h7YBC4ZxGhfZdpOUgcNKGASOHJTDpZrcaeGNWNNRezf7XT4rnpuHFWGvgPxq93H_enkONze3d2gv7gJzJko9DwDa9e7F3u3nznxqf4qrcfsFgDw2swpYrMvTXVx7l2GX-SfgWM4wdg4X9A3pCH7HY1Qe1V7gcpOR_pFbTkJ7V72tn2_Ccu_nqMMmuGLOEYAwBj7KsBW4H_g.jpg"
       },
-      "quando": "2026-12-13T13:20:15.751489+00:00"
+      "quando": "2026-12-13T18:00:25.754159+00:00"
     },
     {
       "dados": {
@@ -2226,75 +2288,6 @@
         "foto": "https://cdn1.telesco.pe/file/ivvQbANrgbx55Kt5Y8y-LRa883gT6-FAuQ1GsMgOpKxAELSfl1Mkh5qiRYOVqyhYGJNaNGzrSBj0qrnqH4PnDhViK-0ffqXMuIb3QhG3sH5EDpHuWdOKW-GeSOZfyNaU9ksptDEN2Q-Uo3gGn8_vI1nv-iQDleRT-MLxbb2JgilCH9a6ndhx7_puFDNOi2IIAH5Bg6DxGbKclSyg84owvGtiO6NtpIkc_Nn_tXG4FUB7uAJLwEQ_5sbQqCKL7MUDLy28DP9PfCiew_V355k5-FHWHdZp1EHIN32e-iPMq1yFHsOB178byNljeuugop7dlc52G0has8uvncxhu_Ia6w.jpg"
       },
       "quando": "2026-12-13T16:20:16.838997+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Vinho 4 Peças + 4 Facas P Queijo + Petisqueira",
-        "preco_de": 89.0,
-        "preco_por": 42.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU1963160519",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-vinho-4-pecas-4-facas-p-queijo-petisqueira-presente",
-        "MLBU1963160519"
-      ],
-      "msg": {
-        "id": 501615,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit Vinho 4 Peças + 4 Facas P Queijo + Petisqueira\n❌\nDe: R$89,00\n✅\nPor: R$42,00\n🔻\n53% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2H7K7UZ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/NN69DDZcJ69WWh0FZNClklix_TBgA_4xx11G_OoyUAuncolZX3mBLFc18UQ1oF1yIR1CkRRvz4OH2urA0ffuzip2oOf7zzVfQUp_MmnECTpX19nm59lCqirXsWNxKdh_Ksc2nzVvVv8CMh1ZIBHXSnyVghC4MewqjoC-VcuZ9lR8HGl12u5VSyV9zIq4WHcfz0C2iSLFPkar4PRseJyfjBufe9NTp_YzFSJA_abW6LDZG6sKohkepjT838yYN-KK9f3GbzYOi2jqp-iB1dPSct5N1dwzyBc28GC2_4881ZY0EZ_2yIbFI8q0pdp_FLwx9FNl1gNHJdgQvyG1mZwp0A.jpg"
-      },
-      "quando": "2026-12-13T16:20:16.838997+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lixeira Automática  Branco 15l 3 Modos Abertura Silenciosa  Anti Odor Recarregável Usb",
-        "preco_de": 127.64,
-        "preco_por": 59.99,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB73680113",
-      "loja": "mercadolivre",
-      "dado": [
-        "lixeira-automatica-branco-15l-3-modos-abertura-silenciosa-anti-odor-recarregavel-usb",
-        "MLB73680113"
-      ],
-      "msg": {
-        "id": 201210,
-        "canal": "grupodepromocoes1",
-        "texto": "Lixeira Automática  Branco 15l 3 Modos Abertura Silenciosa  Anti Odor Recarregável Usb\n💵\nDE:\nDe R$ 127,64\n🔥\nPor:\nR$ 59,99\nhttps://meli.la/2YGUBBu\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Y8UFoG3Z0vUlSwCLVQIjYG4Ux_595vcybtRaCgcdqSK0BQV56-qkjkR2vxBPBXXeTeL28Ouwyvd5DsYZRPnOxlGCun5nwYS1fCyOxnlUqoJg5Z6Swas0_ssGpwifeKIE5VqN-b-_5RD1boXSqw-JPtx29ykM6OiHxHPLg6RmxEkksrZ__6LpSb4W79nEESW_7ZsmbLbmYudnNaE6CHd2ejisIixi7rrDSzbI0D9k6tuWvxNXna26UvUHSlMycQJoiv7Rs8gTq7udNgnRA5tB_0KLobpbeHmgs9soYKum-FPRdj1P0fpat9fIxIwUtLYyrVXMmKUBH0bp9Y6IxpioYQ.jpg"
-      },
-      "quando": "2026-12-13T16:20:16.838997+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Relógio Despertador Digital De Mesa 16X2X6cm Alarme Temperatura 3 Pilha AAA Usb PRETO/ BRANCO Com Led canaa yl",
-        "preco_de": null,
-        "preco_por": 29.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22594399665",
-      "loja": "shopee",
-      "dado": [
-        "1000233979",
-        "22594399665"
-      ],
-      "msg": {
-        "id": 201197,
-        "canal": "grupodepromocoes1",
-        "texto": "Relógio Despertador Digital De Mesa 16X2X6cm Alarme Temperatura 3 Pilha AAA Usb PRETO/ BRANCO Com Led canaa yl\n✅\nPor: R$ 29,99\n🔗\nhttps://s.shopee.com.br/4B2GJnHdcE?lp=aff\n⚠️\nObs: As promoções estão sujeitas a alterações!\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/FYAsZZF63xwARIkUuHqmcWFA0JAZioahRXEgimLJbARTPbFcvEiSiQhKAPrFddg2kRZ165afkRshk_Moyc999QzOLmB_bds4LlYmOhziUzXii4BXmovcN9wqvB0ltjootTzpiZsluf4GwLNWa61EMF_O3Nj0UgzhTQOexyNc1lK-9p3Td73YjN5yHkZfoiJcwsyvDyi1B9Ls1Inhju2pz2kupSNalgK2dumHK3Qoc6H22j09FF0uGWV628xoeXJayJCi4YJRN9p07GJsCfmrzx3zhk_afJ75s_O3IhyN0WpsnRossdKHvqIr69G4U7vbeYm0JN6RYhpExsYKbS7VqQ.jpg"
-      },
-      "quando": "2026-12-13T15:50:16.297178+00:00"
     }
   ],
   "fila_postados": [
@@ -2439,7 +2432,8 @@
     "amazon:B0BBJPCMQM": "2026-12-13T18:00:25.754159+00:00",
     "ml:MLB64335558": "2026-12-13T18:20:18.808378+00:00",
     "amazon:B08C7VX6Q6": "2026-12-13T18:40:31.210445+00:00",
-    "ml:MLBU4171697329": "2026-12-13T19:00:18.048031+00:00"
+    "ml:MLBU4171697329": "2026-12-13T19:00:18.048031+00:00",
+    "ml:MLB-6485174168": "2026-12-13T19:20:17.138783+00:00"
   },
   "threads_postadas": [
     "t01",
