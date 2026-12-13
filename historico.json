@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46682,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501683,
+    "ofertasdodia": 501689,
     "cupomorg": 612,
     "tudonapromo": 114489,
-    "promodeal": 71177,
+    "promodeal": 71183,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201247,
-    "lobaopromo": 225966
+    "grupodepromocoes1": 201252,
+    "lobaopromo": 225974
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -28,8 +28,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0CVCG6S9C": "2026-12-06T18:20:21.132324+00:00",
-    "B07QC7HJJF": "2026-12-06T18:20:21.132324+00:00",
     "B07WXYXDF5": "2026-12-06T18:40:19.281490+00:00",
     "B0HKYBZRN1": "2026-12-06T18:40:19.281490+00:00",
     "B0HM161QDQ": "2026-12-06T19:00:28.873805+00:00",
@@ -397,7 +395,8 @@
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
     "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
     "ml:MLB44015571": "2026-12-13T17:40:19.273984+00:00",
-    "amazon:B0BBJPCMQM": "2026-12-13T18:00:25.754159+00:00"
+    "amazon:B0BBJPCMQM": "2026-12-13T18:00:25.754159+00:00",
+    "ml:MLB64335558": "2026-12-13T18:20:18.808378+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -445,8 +444,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1051,
-      "aprovadas": 581,
+      "lidas": 1054,
+      "aprovadas": 584,
       "postadas": 35
     },
     "tudonapromo": {
@@ -457,8 +456,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1441,
-      "aprovadas": 766,
+      "lidas": 1447,
+      "aprovadas": 768,
       "postadas": 11
     },
     "grupotempromo": {
@@ -469,23 +468,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1129,
-      "aprovadas": 495,
+      "lidas": 1134,
+      "aprovadas": 496,
       "postadas": 20
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2365,
-      "aprovadas": 1169,
-      "postadas": 57
+      "lidas": 2373,
+      "aprovadas": 1172,
+      "postadas": 58
     }
   },
-  "ultimo_post": "2026-12-13T18:00:25.754159+00:00",
+  "ultimo_post": "2026-12-13T18:20:18.808378+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -493,6 +488,10 @@
     {
       "loja": "amazon",
       "categoria": "ferramentas"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
@@ -794,10 +793,10 @@
     },
     {
       "dados": {
-        "nome": "Smart TV AIWA 32” Android HD Borda Ultrafina HDR10 Dolby Áudio",
-        "preco_de": 1399.0,
+        "nome": "Smart TV AIWA 32” Android HD Borda Ultrafina",
+        "preco_de": null,
         "preco_por": 949.0,
-        "desconto": 32,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -808,12 +807,58 @@
         "MLB19955269"
       ],
       "msg": {
-        "id": 501662,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSmart TV AIWA 32” Android HD Borda Ultrafina HDR10 Dolby Áudio\n❌\nDe: R$1.399,00\n✅\nPor: R$949,00\n🔻\n32% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/299dD6C\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/n8g8PMOvvGNry0CbZap9SNymkxqCbWfpVptvqaofsbIgGtr_qIGSeJSvzgjXFv0aVLqAfqmqz3B5_v_9aIUNrYyn7KMOrU9Jro0B_-TQtIlrN87PzR-nwEufTuhc1iEx9YgZFbj89rMcaFe0StAyVBjD6pWLbDJBoR_KfhoyUIr5iiRYJzLnrAF4bwq4O6LZiFFDPAWJzkyZhi8fBA3xFFpihwyOi5PAey9oIPMxrkkjI0JzuZreuI0xPIqHX-oDw9-RyajB90wRYGyMIXT_yICcZ6HzD8XW-Y-JiC9MMPqx2udEawiibe3R7H95LDV8ZnW4Ki29KeGUnKq7iXeWkw.jpg"
+        "id": 71180,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmart TV AIWA 32” Android HD Borda Ultrafina\nR$ 949,00\nhttps://meli.la/11S7caT\nASSISTA SEUS FILMES NO QUARTO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/AWy0iOde3y8w5NrvqKKh4mDVKkfMQk3mijZu5-uqnpsysDdtk1EE9nf6iFvrUSt6u6DglDe1u9P2tr_B3TM1iblc057_ch1_FPWsbLn6kx3tFVgeNjkv6H7mPnj2iGj2FXPKHnupqqHsmYlXTabxAyx5zHt0y58pbnX_3-ft7_DAw55PdG6SXJqEZRj5JqUfEa6am5wVDHSB5YePsJ8goVgrCU7wiCSYX49jIFoLApW3V2xEVPJS2LL_ZGGHJrQhlFxvIU5lRJNgqB_F55XRDhfnU4Rayjp1DkddQRDH4yIyXpPtUtCub42fRRMCM7VxT5hu_ORi9oDDJPj3sk-l7w.jpg"
       },
-      "quando": "2026-12-13T17:40:19.273984+00:00"
+      "quando": "2026-12-13T18:20:18.808378+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jogo De Soquete Aço Profissional 107 Peças Com Maleta",
+        "preco_de": 211.0,
+        "preco_por": 49.0,
+        "desconto": 77,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB27448483",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-soquete-aco-profissional-107-pecas-com-maleta",
+        "MLB27448483"
+      ],
+      "msg": {
+        "id": 501689,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo De Soquete Aço Profissional 107 Peças Com Maleta\n❌\nDe: R$211,00\n✅\nPor: R$49,00\n🔻\n77% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2Nvs8zw\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/GAs1umE1Gr1BcuJcx0hvIFRV4uKkvy45O8gpemo8COAQoQStbGWeDLihHExJSpd3JeyIoS2qgWAw5Optb2GYozYSaIvafPi_iEf9Ykd1n0UZuEOfZ0ZLQzuUk_JupDZO7iC6IIRHcys4aRzQvxG47KydY1hzqy0V0uckbha_zHab086GBK04vOu0jhkE_0AczuERv_YyWJ-i01dubIMDhGU7ED5uE6WFiwpkF36dI-dQc8-_o3p8N61qG95kSEPsXgVUnO9bgv5lw1oF7OcWB6uAJwc73XL7JBh_tzb16OTbrdjZv5zYvs8GEDcre_qgjqMQjFrJVA6lRPZ9dggo7g.jpg"
+      },
+      "quando": "2026-12-13T18:20:18.808378+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Com 10 Cuecas Boxer Masculinas 781 Sem Costura Zorba",
+        "preco_de": 347.0,
+        "preco_por": 140.0,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU756949025",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-com-10-cuecas-boxer-masculinas-781-sem-costura-zorba",
+        "MLBU756949025"
+      ],
+      "msg": {
+        "id": 225972,
+        "canal": "lobaopromo",
+        "texto": "AFF NÃO É FIO DENTAL\n🩲\nKit Com 10 Cuecas Boxer Masculinas 781 Sem Costura Zorba\n💵\nDe R$ 347 por R$ 140 (-60%)\n👉\nhttps://meli.la/15Ryi9p",
+        "foto": "https://cdn1.telesco.pe/file/L0IbAkjBpMr3-BeuZP1DUh_Uq0hQtUAMy-QWWLSLDzT4VYNvfTwiwzgnUzLxbBbdwbPR_YmdWB04ccpvjC9Z5gAtXtGNz2tgQiCKL91eWTmB45FfzYEO4FVgLbV1CsQNCbjtqdOrdGK6bD0qgkM5Xr6cJkohFZstpcwbGvYuyz7rU35DrAXkViYIxP7T2dCr8XjSh-ZCaGMt7oH5HHQaoSfYWHj1cgFYw3XHxMNKJVMQ-Wyzu_5wAO2aUU_IhoZSzSkUv0HgYUKoHaPj0CyuSLJAL5ou3-o3GgXeuMQTMignGQXHFjIA0AZEHePV82uBhhvsIO3jMZ8ItzKd3FieuQ.jpg"
+      },
+      "quando": "2026-12-13T18:20:18.808378+00:00"
     },
     {
       "dados": {
@@ -1038,12 +1083,12 @@
         "MLB70040495"
       ],
       "msg": {
-        "id": 201247,
-        "canal": "grupodepromocoes1",
-        "texto": "PREÇO MUITO BOM NESSE KIT ALTENBURG\nJogo de Toalhas Banho Velvet 4 Peças Aveludada Antipiling Altenburg\nDe: R$ 199 Por: R$ 86 no pix\n💥\n* Aplique o cupom abaixo do valor\n⚠️\nLoja Oficial no ML:\nhttps://meli.la/2ocidaL\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/wAwRK5hX87gXaxLUgeAI0fzlKb1GG8wfmnZNo8iDrAIscs5qkYBHnDJJYlcTe7v-L_GzImpT_5bf-Rk4XopAI7RfAohWKeWPT3dmG_3_MBod6XCxaeoXw9JdgC87WqRYPtfaiWD8cp6JK0n35q8kF1WUFKRSEGeAo99XyRn_h-nWcbIhVfkvBsQywpzHwfGKuOWA7fhO9_k9l80ltY4AgZPV_jtrKDRPuO5e0ljLacFuqk2B-XROWiFJWmRm8cGWJYfeYnicIBGENa7s2lXzBW9PM2ZnRLw6As-piu3SNA_gwsDFWRtete--ef-LlYZapTXzsjNM062K2tBrM_gNqw.jpg"
+        "id": 501686,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo de Toalhas Banho Velvet 4 Peças Aveludada Antipiling Altenburg\n❌\nDe: R$199,00\n✅\nPor: R$86,00\n[no pix]\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1QZh96C\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/YErZaLz9WOmsrOaLtyvWULrF1YyEkRzMmIIfomDF__ZqBnOHMJL8rGGunoo-2je_xCwBQIXupz8dnZCk6AI7IyxBsfi6WWSkUp8M3Ji3Bw6CMChCHWIrCwfrdLigcpPRJOjIOmcfBqbQzoH9F54vZXIvdGZYAWQEUwUfmoUbkypcqvSNnuQR84pKrr98pltMXX4lZqyt_I-uiBFdKDmCmg-MY-ucLPhbuKPbM1gZ2cIKiSvzsz_d95PUmYv6ijKc6I-QMuv8VNYrNKgSUF6cbo-psFbftlP8QktvYtvfE6VXeb6-j0vW3jNbi5jmZkYeh0mb-ky7aTadwlbWOVeczA.jpg"
       },
-      "quando": "2026-12-13T18:10:18.409652+00:00"
+      "quando": "2026-12-13T18:20:18.808378+00:00"
     },
     {
       "dados": {
@@ -1550,6 +1595,52 @@
     },
     {
       "dados": {
+        "nome": "Lovito Calça Feminina Linho Casual com Botões PTNS21EX224 Cores",
+        "preco_de": 98.17,
+        "preco_por": 51.21,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:47104994778",
+      "loja": "shopee",
+      "dado": [
+        "1632995122",
+        "47104994778"
+      ],
+      "msg": {
+        "id": 501688,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLovito Calça Feminina Linho Casual com Botões PTNS21EX224 Cores\n❌\nDe: R$98,17\n✅\nPor: R$51,21\n🔻\n48% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/30qJ5vAjkq?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ax71MvR9g5U1zc2RIw7L5FFW7FWChf04F19uswd3B8ZN2i7PMc2jDB58XvLkOTKAujcsb7NDh5us81LNjJrzBYDUH66pXfcA7RNY5-GNA9B-g24fqwZrS4JbcJzRMhqpheHTcotSIqhhHzH5g6fV2CSUoAajyYZQj6K4TAjREGrhqPTeOCBrM0zHAElX6r24GYaR4K0oInj8CywWRozsr5R6G2N3p4sW4yJK-7QDHsPtDi90ev8LMjWAuu03hgmMS_loTVFPHcVyQrdGpU7fV_9gW9Ln9bxK24ad6UgffATOZYKVTUh7bpLjd_TYj5tCWH-sDv2d6BPruBiTIDohjg.jpg"
+      },
+      "quando": "2026-12-13T18:20:18.808378+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart TV Hisense HI-QLED 4K 50\" 50Q6QVV",
+        "preco_de": null,
+        "preco_por": 1889.0,
+        "desconto": null,
+        "cupom": "MELIS0",
+        "descricao": null
+      },
+      "chave": "ml:MLB68345702",
+      "loja": "mercadolivre",
+      "dado": [
+        "smart-tv-hisense-hi-qled-4k-50-polegadas-com-processador-ai-dolby-atmos-e-compatibilidade-alexa-50q6qvv",
+        "MLB68345702"
+      ],
+      "msg": {
+        "id": 71178,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmart TV Hisense HI-QLED 4K 50\" 50Q6QVV\nR$ 1.889,00\nhttps://meli.la/1aCW5Pe\nUse o código: MELIS0\nCINEMA EM CASA, SEM SAIR DO SOFÁ\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/gWuQQXCiLwRj39M_CKh5PV3xQhF-D2DG_8ggwhzVAY-OjV-TeSetsGgDJvmIM5h_ZwwSxnOW8wD1tKlWcAOh0VCLHoA170--dBFIEGMEwCye-xbPY9QUtZ4c4I9ulNY-DIvELeHk7jkRIecbK1wP5C6KYUKX_4kUq-XHinUnAS_Lb6gE39QDIZ-ey13JpQhp5_qrELgyYPhqrdFsALFixkfyuqu4LbO2PsJQrRIVcpmnZG-rOinqpW9TfECuW_9TbaMPZ9HgbzRvsvQj4kFP1tRvPQUe-_NidEA451bqxGex4iHLzlzN-vcBVt77YI6sr-P5zXGAC0LfBA710qcgOg.jpg"
+      },
+      "quando": "2026-12-13T18:20:18.808378+00:00"
+    },
+    {
+      "dados": {
         "nome": "kit Chuveiro Inox  Quadrado 20x20 Articulado com Acabamento para Banheiro, Piscina Área Externa",
         "preco_de": 199.76,
         "preco_por": 83.9,
@@ -1642,29 +1733,6 @@
     },
     {
       "dados": {
-        "nome": "Havaianas Top Branca Original",
-        "preco_de": null,
-        "preco_por": 33.89,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-1971552076",
-      "loja": "mercadolivre",
-      "dado": [
-        "havaianas-top-branca-original-em-promoco",
-        "MLB-1971552076"
-      ],
-      "msg": {
-        "id": 71172,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nHavaianas Top Branca Original\nR$ 33,89\nhttps://meli.la/1tV88XE\nCONFORTO PARA O DIA INTEIRO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/M96bIaoiHO9GKalI_pPAtMMpy4zWGQrzGKp_1XEwMGN4mNvZ-Pyex_nQhMe3isGQBXYDyfWzBwQk9EavEfJKzcZtLBEVYQJjeEvfrjMhv5Xoj0eZixzftDYI5TiZGnypGg1DQ4ng2g47RemS_HIFWb_MqEDtN9mSmybY5NNkZ5acNWYNnAaUdF8Pk1Mxaaek6rhDnAOiK6WuY4qykrXqGQjzzo207yIklca1wecKrOaSPR0y8eC7TkUvxrGenSrvHA_UsdNGxY4XIpesHUL90torRYMauVeCI5GHbdtn2ImMZ_S0yZ4BF5H3lOGEemj1_w-ZdNcPcrE69fq11iez_g.jpg"
-      },
-      "quando": "2026-12-13T18:10:18.409652+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit com 9 Pares de Meias Sapatilha Kappa",
         "preco_de": 129.0,
         "preco_por": 58.0,
@@ -1754,29 +1822,6 @@
         "foto": "https://cdn4.telesco.pe/file/ZSJInSIDaPCBJdONucQtTCQagZIa1-L34HXoq0AUFqHzwjv8KcWwRJgcdKr41fqfiwgsro0PPAvZGJmh4zD6C-FIP_Xn7nm1fzA-3LuqtjMi4TjlMBJ8i_o61-6eojR1kmw2L3CUmDAYxgirfEHZ4xGuuzKoH94KiQ8loU9EanVcboKGRFyNI8Ba_a4W9JiVHBY1vgmPP82Yq4Uoe3fyu0Ao2jl6gr26W9HuznqimN8bRP8xDm0wiuKlvqeVLQs_qlwpyDJP668fLeAvTfENpi17oW8gdmBCpeM-67i0lmsoaUsPJaHLvgkGu-R-OCvtM85hO9OXSzSQzThK47dxIw.jpg"
       },
       "quando": "2026-12-13T15:50:16.297178+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Torradeira Britânia Tosta Pane 3 em 1 Inox 7 Níveis 850W",
-        "preco_de": 219.27,
-        "preco_por": 85.41,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:20298661092",
-      "loja": "shopee",
-      "dado": [
-        "811879342",
-        "20298661092"
-      ],
-      "msg": {
-        "id": 501460,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTorradeira Britânia Tosta Pane 3 em 1 Inox 7 Níveis 850W\n❌\nDe: R$219,27\n✅\nPor: R$85,41\n[no pix]\n🔻\n61% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/30qIh5m8Oj?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ZaBld2IiiJfndLVHC5l7gg9SCY9L0vjaQUXwLP7RTEZtVM2Prf5KQh3TveATcjyI83qC-Y3_akK6fzTWCKs_9-iYnFWlrVVcsKvBCile7QBEwTUKiY25KlZuvQbLc8u6XKvU5SVlBI1oFYhASCR0-WbncqRaHT2yD2ZYOfJjN71TdnEzS8mRT1-DkvzHqG-tYPRcidnVYYOjlxC9opOgcBRHtfmA61j_Ve6MDUbr49_evvTmSkiAY8oTAdvTlwBYS3R7orLr6rxW3Ltg2gm8OaZPmsqW0cec4QOttwu-iF2fMP3qfmi9LgVPxRaz1XgSL3N45MD_jDL4hSoyjmZmAQ.jpg"
-      },
-      "quando": "2026-12-13T12:10:19.479040+00:00"
     },
     {
       "dados": {
@@ -2041,6 +2086,29 @@
     },
     {
       "dados": {
+        "nome": "Cadeira De Escritório Ergonômica Efa Ark",
+        "preco_de": 1710.0,
+        "preco_por": 940.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5650053529",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-de-escritorio-ergonomica-efa-ark",
+        "MLBU5650053529"
+      ],
+      "msg": {
+        "id": 225968,
+        "canal": "lobaopromo",
+        "texto": "MUITO CONFORTO PRA SUA POSTURA\n🪑\nCadeira De Escritório Ergonômica Efa Ark\n💵\nDe R$ 1.710 por R$ 940 (-45%)\n👉\nhttps://meli.la/2mGJPLo",
+        "foto": "https://cdn1.telesco.pe/file/A6ufS1QMoCCLAkwTI0glKFJv_MH67nJjDtzXu5Xy1bOATAyUwXS7KsuDUlJyb1uUbCC-1gab2Ctq9huwpKgrTdcMS2SYku3DIlgaTVmQDT_HEaTQ4MBas1foiw0jNa3yf8pSby673AhWQuz15n1wCT3qd60DOtOQBv-0VQ8HveVblpdoSeFmuNjfuKndb-582pycxAXTucdpbawIjs7XWMT0hNqLIpyHek5Advxcxnzgs842QtYlNCB3hOe435cYI9vO2YHFLu91BRCiinXrIpCR9dP3GNY8gywOYaeBT6o2hCQsDVgVKxtfzUWeyl6AGJc_gq9daMh2xliYtmvrfA.jpg"
+      },
+      "quando": "2026-12-13T18:20:18.808378+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED Branco",
         "preco_de": null,
         "preco_por": 168.17,
@@ -2081,6 +2149,29 @@
         "foto": "https://cdn1.telesco.pe/file/FYAsZZF63xwARIkUuHqmcWFA0JAZioahRXEgimLJbARTPbFcvEiSiQhKAPrFddg2kRZ165afkRshk_Moyc999QzOLmB_bds4LlYmOhziUzXii4BXmovcN9wqvB0ltjootTzpiZsluf4GwLNWa61EMF_O3Nj0UgzhTQOexyNc1lK-9p3Td73YjN5yHkZfoiJcwsyvDyi1B9Ls1Inhju2pz2kupSNalgK2dumHK3Qoc6H22j09FF0uGWV628xoeXJayJCi4YJRN9p07GJsCfmrzx3zhk_afJ75s_O3IhyN0WpsnRossdKHvqIr69G4U7vbeYm0JN6RYhpExsYKbS7VqQ.jpg"
       },
       "quando": "2026-12-13T15:50:16.297178+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Grill E Sanduicheira Philco PGR21PI Antiaderente 2 Em 1 Inox",
+        "preco_de": 158.57,
+        "preco_por": 99.9,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB22368961",
+      "loja": "mercadolivre",
+      "dado": [
+        "grill-e-sanduicheira-philco-pgr21pi-antiaderente-2-em-1-inox",
+        "MLB22368961"
+      ],
+      "msg": {
+        "id": 201251,
+        "canal": "grupodepromocoes1",
+        "texto": "Grill E Sanduicheira Philco PGR21PI Antiaderente 2 Em 1 Inox\n💵\nDE:\nDe R$ 158,57\n🔥\nPor:\nR$ 99,90\nhttps://meli.la/2w6B5A7\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/QkxOdUV3KVjorgxd4Udye3g3Nwng5ccjwk7FeD2az3bP4upBEKzgpqhS1F0xIzm0aq6ffqaW_WSVzYF-LlBoLZON4A1LSBBQYOcV8ED53yBXdFefSTD_M_qcs_Fmj2Weut3eLBIkFzAoqiEmqT6BJowyUn58WLyNa8El1q2EyjV0YRH3SQanemYpk2RwxDOljgWr7mLMOTncHrUA_MnYX5d66iUlbB23dAd6c4ra1Se8MJw8gYy19qTR0PLv-CVvq31vXVgeZBJo23DfxOFZc8qIC7Dz-6k98T__7EfukQjEbz3VXENeOyfANnMTdHEotsyeC7wwAT9-LjVjLiGcSQ.jpg"
+      },
+      "quando": "2026-12-13T18:20:18.808378+00:00"
     },
     {
       "dados": {
@@ -2204,86 +2295,6 @@
         "foto": "https://cdn1.telesco.pe/file/JFZ5AvDmt4NRS9HsW88t7kOatRIrgW7vnySL5Vxc4VKir37iYaSOOEJFW91HxTf2Mn6lRo20Qg9amgJNxmgCWLo1c1E7JscZQl1SCmjXLm83nGvxqAOaQPGZH0fZ3kl8S4DhQMflO44xEK6iCoOQqXRC64-kHw_i-JIP6Rr9ulopGwDeAInP936RAU2pFhBPcHhKViMzdA_AcCDbKC6qM535cyiOs9aAw5fVibh3pwCJSsp6MwPmkv4g5Ej3yhfybrhGGVxR4dlMH0-jOGrZMclsuhI4AkYe8cf9IlhfjeJ8uC7pox_LpMeZjA0or8M6P4zqwDfts7yCTztCap894Q.jpg"
       },
       "quando": "2026-12-13T17:40:19.273984+00:00"
-    },
-    {
-      "dados": {
-        "nome": "White Horse Whisky 1L | Whisky escocês blended de 1L, com sabor equilibrado, notas doces e frutadas e um toque defumado marcante.",
-        "preco_de": null,
-        "preco_por": 59.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B009UWD34O",
-      "loja": "amazon",
-      "dado": "B009UWD34O",
-      "msg": {
-        "id": 239451,
-        "canal": "grupotempromo",
-        "texto": "DE 1 LITRO!\nWhite Horse Whisky 1L | Whisky escocês blended de 1L, com sabor equilibrado, notas doces e frutadas e um toque defumado marcante.\n🔥\nR$ 59,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/ir8kFe1Oav",
-        "foto": "https://cdn1.telesco.pe/file/f4AeTcY5nZ_LqapuOJTb2vrzVUmJSKNyh-DP7vRkRoNIk68pENC7rhYTjQnjEhweyXE3Ch8k-ugRmsBBKd33tfNGscMpaes8y7KTbMi-D3nDzprtaYLyrCZrunn-f1-e_s6txJXq_BKGZds1WPKuTCYkM1qITyNYyo1va6cESUihNTl7ltDr4BTc0xUT7eNHvad0WzIoemGNButMuxqpd2X5slBLsXEDVOIlEh_VrtY8SiEtzMftOLHqglk-pwz3BlI6xg58oMhbjfZyMw4cSkhpnYtxmjsefqbQAsFkybeUy9O4vxeTCgWCD6w5LS7jng8n7sILhvkmr3uBujxcXg.jpg"
-      },
-      "quando": "2026-12-13T13:50:17.487009+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whisky Jack Daniel’s Old No. 7 Tennessee Whiskey 700ml",
-        "preco_de": null,
-        "preco_por": 78.89,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B000TVHK26",
-      "loja": "amazon",
-      "dado": "B000TVHK26",
-      "msg": {
-        "id": 239453,
-        "canal": "grupotempromo",
-        "texto": "PREÇÃO NO JACK!\nWhisky Jack Daniel’s Old No. 7 Tennessee Whiskey 700ml\n🔥\nR$ 78,89 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/R7LshyCw44",
-        "foto": "https://cdn1.telesco.pe/file/d7I8YHYFtp7slgAYQc7l7wi5AayHUddOmoAC2KB8JWTWG_SGVQqOAZsx8ymfsJ6HxkH7jd_MH7J3eRsegJ1kiTTMneoE9MK2t0DgfRj2GQYHUOXOwF-fdJzG7fZh4hj8pt5eQoRrxXZa4ltr-hX7MHxCrGESY6wGPlv5JpB6Q310EAI-fyiCNtdzxe6fZER5sn4Vtzozz5tOf-HaOCmJ62jgP3cgeVJh1CGpMj1QPgwGLYr8p1KPQRBW0O4nB1grdjGdoTKaMFAmeKvqgZ3OVWlOZgfaO9xMcvAZylySktmiHKeRUazw5YEzpHuSId5_FXcYoVYq9tLg1j3a1WOYRQ.jpg"
-      },
-      "quando": "2026-12-13T13:50:17.487009+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5",
-        "preco_de": null,
-        "preco_por": 223.62,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G1TS4K54",
-      "loja": "amazon",
-      "dado": "B0G1TS4K54",
-      "msg": {
-        "id": 201161,
-        "canal": "grupodepromocoes1",
-        "texto": "🎮\nBundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5\n💰\nR$ 223,62 à vista\n🛒\nCompre aqui:\nhttps://cacadordelinks.com.br/p/v0wpr5b1\n⏰\nPreço visto às 10:42 na nossa conta. Na sua, pode mudar conforme região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/TWjN4PBPsG1qSUBFBITNDn3lUUkVE8qv2qxImktOs70bjFOl1z8iHmdKZZN_1BNEptUOXyMZF1_cDwV4MONUadn4rSu2GwpPonf-9thrKZ8Hi3bGgBkwZGhOrxNqViCFzcmbmiMVZC2QKIkYXozco1kBwacR3A2GVEFk2O5XsTgJBA1kge0AIUOflvY0kWrbXzO6JAGFAd6G0ezMf0ITL67BNM2LCz7efxvAYe9yYdTke0pAF1LBL3Hp-rgfdxvOzFJVtUhkkXzQiAjlcBsXrbyaRaEmAHst1Mh2XFkYH2XbIGWG5weVyC1Ik23OME16OtccG6CGDLFxLAiK4BbJIg.jpg"
-      },
-      "quando": "2026-12-13T13:50:17.487009+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Combo de Teclado e Mouse sem Fio Logitech MK250 Bluetooth ABNT2",
-        "preco_de": null,
-        "preco_por": 130.41,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FLFWP47Z",
-      "loja": "amazon",
-      "dado": "B0FLFWP47Z",
-      "msg": {
-        "id": 71067,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCombo de Teclado e Mouse sem Fio Logitech MK250 Bluetooth ABNT2\nR$ 130,41\nhttps://link.amazon/B01aN5Vbf\nTECLADO E MOUSE SEM FIO PARA A MESA DO COMPUTADOR\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/EkQs8m0v9Oq7XqYrlcyP0wa-yCS8vsqsVgrE6BHpEo0YqbGSktlZn_21rd8qz0X9c6EImjvVRD-jcZ5LTYwsOcSDyvjVQz3XA1oYeq7XjUlZe26YwWkL7SVn4vAtL5HsGEAzqWGpwT3NHVRLeYbHhAfBzTviMSghNnEjieTP4HBdLYI0d8GMBNPe2snoy96fSUwspyLmbng1YApMOHXbKO1ZfMCpG622JAzRJCFYTV3rdjpI1LmqSy_pebBLYJeHHl19tiRa82Z5hgFAVIMuYtOlMuUCUvqSkUwcFUkmTeKt3S5G0WU2EWPSoEZsHEtDKeek2cdRvsCcswOQ4wlKnQ.jpg"
-      },
-      "quando": "2026-12-13T13:30:27.985633+00:00"
     }
   ],
   "fila_postados": [
@@ -2425,7 +2436,8 @@
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
     "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
     "ml:MLB44015571": "2026-12-13T17:40:19.273984+00:00",
-    "amazon:B0BBJPCMQM": "2026-12-13T18:00:25.754159+00:00"
+    "amazon:B0BBJPCMQM": "2026-12-13T18:00:25.754159+00:00",
+    "ml:MLB64335558": "2026-12-13T18:20:18.808378+00:00"
   },
   "threads_postadas": [
     "t01",
