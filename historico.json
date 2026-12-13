@@ -12,7 +12,7 @@
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70978,
+    "promodeal": 70979,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201113,
     "lobaopromo": 225720
@@ -408,7 +408,8 @@
     "ml:MLB-5004194280": "2026-12-13T03:40:16.830466+00:00",
     "ml:MLB6087972": "2026-12-13T04:00:21.772557+00:00",
     "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
-    "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00"
+    "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
+    "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -468,9 +469,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1242,
-      "aprovadas": 653,
-      "postadas": 5
+      "lidas": 1243,
+      "aprovadas": 654,
+      "postadas": 6
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -491,12 +492,8 @@
       "postadas": 50
     }
   },
-  "ultimo_post": "2026-12-13T09:00:24.246392+00:00",
+  "ultimo_post": "2026-12-13T09:20:15.440044+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -504,29 +501,13 @@
     {
       "loja": "shopee",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Samsung Galaxy Buds Core - Fone sem fio com ANC",
-        "preco_de": 399.0,
-        "preco_por": 173.0,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FP8KDP36",
-      "loja": "amazon",
-      "dado": "B0FP8KDP36",
-      "msg": {
-        "id": 14989,
-        "canal": "achadosdotb",
-        "texto": "🔊\nSamsung Galaxy Buds Core - Fone sem fio com ANC\n📉\n57% OFF\nDe R$ 399,00\nR$ 173,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/ce7\n✨\nCancelamento ativo de ruído\n✨\nChamadas limpas\n✨\nTroca automática de dispositivos",
-        "foto": "https://cdn1.telesco.pe/file/Wjokknu7zhpfgdB1kJyr_KDSFvI6Q9m89GQahtNTVadmPm4mj4DO1NOU5MqwCqxAb-fpsJZ1fJrL2IBiUE8AobBaljb8WhMZZV8uTezqVYAgwv2fW5iMuoIPMNu8h7RRbU4_LgW9d_JVnDqOcKHDhHpwrph8MclG7S1a0yJlzyRjAXbFt8d3t-5hU51WP9BJR06uIJRqwl9X4DrIfNub20brasNAVJGg-zx-VU37piXu6B3iPuaAhi-gGphjIkjhig2bheBYBShMinoLHxBLuiIMowH7MwkpTEUtf8q6i8-pQVhqDFsjStZjmaMx8OlMtNMHyYijdHOiAy4q2BFVyQ.jpg"
-      },
-      "quando": "2026-12-13T09:00:24.246392+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Puma Flyer Runner Mesh Bdp",
@@ -997,7 +978,8 @@
     "ml:MLB6087972": "2026-12-13T04:00:21.772557+00:00",
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
     "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
-    "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00"
+    "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
+    "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00"
   },
   "threads_postadas": [
     "t01",
