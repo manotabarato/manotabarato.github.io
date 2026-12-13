@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46683,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501778,
+    "ofertasdodia": 501784,
     "cupomorg": 612,
     "tudonapromo": 114513,
-    "promodeal": 71223,
+    "promodeal": 71225,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201313,
-    "lobaopromo": 226027
+    "grupodepromocoes1": 201322,
+    "lobaopromo": 226031
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -28,7 +28,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0DLBLYK6B": "2026-12-06T20:40:20.628697+00:00",
     "B0GJDCLR6R": "2026-12-06T21:00:27.725055+00:00",
     "B0GKQTJD9P": "2026-12-06T21:20:20.936994+00:00",
     "B0FY6YRGRS": "2026-12-06T21:20:20.936994+00:00",
@@ -389,7 +388,8 @@
     "ml:MLB-6485174168": "2026-12-13T19:20:17.138783+00:00",
     "shopee:22599466714": "2026-12-13T19:40:16.035723+00:00",
     "ml:MLB-3986358867": "2026-12-13T20:01:59.770854+00:00",
-    "amazon:B0CGF543R2": "2026-12-13T20:20:30.677858+00:00"
+    "amazon:B0CGF543R2": "2026-12-13T20:20:30.677858+00:00",
+    "ml:MLB-5375344732": "2026-12-13T20:40:17.696239+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -437,8 +437,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1104,
-      "aprovadas": 617,
+      "lidas": 1110,
+      "aprovadas": 621,
       "postadas": 37
     },
     "tudonapromo": {
@@ -449,8 +449,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1487,
-      "aprovadas": 791,
+      "lidas": 1489,
+      "aprovadas": 793,
       "postadas": 11
     },
     "grupotempromo": {
@@ -461,23 +461,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1195,
-      "aprovadas": 532,
+      "lidas": 1204,
+      "aprovadas": 536,
       "postadas": 21
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2426,
-      "aprovadas": 1205,
-      "postadas": 60
+      "lidas": 2430,
+      "aprovadas": 1209,
+      "postadas": 61
     }
   },
-  "ultimo_post": "2026-12-13T20:20:30.677858+00:00",
+  "ultimo_post": "2026-12-13T20:40:17.696239+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "barbearia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -485,31 +481,55 @@
     {
       "loja": "amazon",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Perfume Árabe 9pm Afnan Masculino 100ML",
-        "preco_de": 324.0,
-        "preco_por": 197.0,
-        "desconto": 39,
-        "cupom": null,
+        "nome": "Fone de Ouvido Soundcore by Anker P20i",
+        "preco_de": null,
+        "preco_por": 84.0,
+        "desconto": null,
+        "cupom": "15OFFELETRO",
         "descricao": null
       },
-      "chave": "ml:MLB74490704",
+      "chave": "amazon:B0BTYCJXBK",
+      "loja": "amazon",
+      "dado": "B0BTYCJXBK",
+      "msg": {
+        "id": 71225,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Soundcore by Anker P20i\nR$ 84,00\nhttps://www.amazon.com.br/dp/B0BTYCJXBK?tag=bsc034-20\nUse o código: 15OFFELETRO\nTREINE SEM AS PEDRADAS NO OUVIDO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/eITIB5Y_7Vkzet7mRAA4R1_fF9R-RipVOWCcnNb54JQgyOXe2QaVZAjGaDG1DsERbS_DUs9szmY3mUmPmUXw3wzh0Zkck1bJm_t_xtoFD2KKMU7--eeUtcSbWZBjGCPP4tzEVren_1_c9SM7p_RIHLniV13jl06fLOxE76BPAzIfKzMujAVTXfWF45nyHRklDC5jDJQtDsCy5A0BB_iMZdHjR0WsrZgaoLDU5xQQQy3zTQsqdVrYc15cYfCxRB1IfP3jLVKQy9Dc6uSoV2RNqQzbf3HDI3FbJorPm7uG7DiBMmGUUeKDdijM3Tgigghug8095mnmRHf4TrXQShRxbA.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Feminino Plataforma Conforto Sneaker Estilo Garantidos",
+        "preco_de": 180.0,
+        "preco_por": 64.0,
+        "desconto": 64,
+        "cupom": "MELIOFF18",
+        "descricao": null
+      },
+      "chave": "ml:MLB-6224366166",
       "loja": "mercadolivre",
       "dado": [
-        "perfume-arabe-9pm-afnan-masculino-100ml",
-        "MLB74490704"
+        "tnis-feminino-plataforma-conforto-sneaker-estilo-garantidos",
+        "MLB-6224366166"
       ],
       "msg": {
-        "id": 201309,
-        "canal": "grupodepromocoes1",
-        "texto": "FIXAÇÃO ABSURDA NESSE ÁRABE\nPerfume Árabe 9pm Afnan Masculino 100ML\nDe: R$ 324 Por: R$ 197 no pix\n💥\nLoja Oficial no ML:\nhttps://meli.la/1fb6bg3\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/BcvNO06fuf2aVTP8z_FZaxCIhaI_pscM-5xYwps_YUWAvi1-v1XDA1wEQ2ELIctW8gWkpyUDl0--e_UAhyX8fKDjU2mzs_VkBDRUC_DkoaOhs7XwGunNoCH-OgI8EWiU_pVaTUixDmKU-a04oLS27Tiix7DulwtBccAuPFpFHBHkEMn-5Vzrgp1n_D-pjMic_7DYwL1UC33_JpM3NEBjkgYFA5fC_j_0tbaORMiQtEInGlbSop5v97aXr3JTgPHXGkcFQYa_a4kaJhwwRMjhTKY7avZDd8qjkdamoKJkLzGRdCa9owAEePWPeaqmRWU0u1t76U2UTjLfgC_OhoG1UA.jpg"
+        "id": 226030,
+        "canal": "lobaopromo",
+        "texto": "TENIS DE QUEM TEM ESTILO\n👟\nTênis Feminino Plataforma Conforto Sneaker Estilo Garantidos\n💵\nDe R$ 180 por R$ 64 (-64%)\n🎟️\nCupom:\nMELIOFF18\n👉\nhttps://meli.la/1miXeRw",
+        "foto": "https://cdn1.telesco.pe/file/kzljxnPFVecWPrFota2aC9tMk4yEgsmKEVSCsYXVbG3KQ5ukOtEbTR8RYUFeYcJBSzA1jMKJnmgQAS_fpLfmW3iuj1cYzftqs6KdEGXJj1jOJv7B-APbeCWm-lTMW_VAcEjH2eSHJ8TrlKK3VaTzePEOvl6bKWxBsC27r9HuXuV1qMCLeR3nkCRjbncWn8P3tKTDHwjZ_01QnNtszu7FUSBVLzCQ9mCeOjjpZlJCFvaNLnyPPTWMSV1yymmDni8LIQTgGrmPM4sSky7ujsHxNns_pSXS7EndSAW6e1R9Qvmpr5LkCPLFZF1aEr2rvwAQ3sHDVspjr850aQY1BcUHqA.jpg"
       },
-      "quando": "2026-12-13T20:30:16.515687+00:00"
+      "quando": "2026-12-13T20:40:17.696239+00:00"
     },
     {
       "dados": {
@@ -628,6 +648,52 @@
     },
     {
       "dados": {
+        "nome": "Bermuda Masculina Sarja Bolso Faca (4 cores)",
+        "preco_de": 69.0,
+        "preco_por": 45.0,
+        "desconto": 35,
+        "cupom": "MELISUPERCLUB",
+        "descricao": null
+      },
+      "chave": "ml:MLB-5144922448",
+      "loja": "mercadolivre",
+      "dado": [
+        "bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra",
+        "MLB-5144922448"
+      ],
+      "msg": {
+        "id": 201319,
+        "canal": "grupodepromocoes1",
+        "texto": "POR FAVOR PARE DE USAR BERMUDA TACTEL PRA SAIR\nBermuda Masculina Sarja Bolso Faca (4 cores)\n❌\nDe R$ 69\n🔥\nPor R$ 45\n🏷\nUse o cupom:\nMELISUPERCLUB\nLoja Oficial no ML:\nhttps://meli.la/1ub5b8X\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/EK3DwfdG2xHeWcaNmQfmf1a1Sn1_MpVpVEfUO367TE9CuUapm9fhdJAwDlYRbAN-9x8lkZhdXjnbG4Cs99qQfarLLZSyJTD0ETtEdV1zrHdQ2l2MuDPjvFyKKQcVqmoHXKmGiywyJkk6-T5ActcN-DJqJYX-0ou0jf2Gz9eT1nPoBZYr2hJYK20itOKMOqBHFeEce3DU07CuSGEAq2mjIPNeBi1Mlgn669J71uZfApVH2uDYiMaj0QvUtW_GN1-azwtdfsOe3j69y2lNAKPq1GQGq9yuBp77ZfVQDFBBivF_fC47gupOu9T0L3tiQGe8mv4jA25XL6PSH2fCCCEAsw.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Árabe 9pm Afnan Masculino 100ML",
+        "preco_de": 324.0,
+        "preco_por": 197.0,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB74490704",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-arabe-9pm-afnan-masculino-100ml",
+        "MLB74490704"
+      ],
+      "msg": {
+        "id": 201309,
+        "canal": "grupodepromocoes1",
+        "texto": "FIXAÇÃO ABSURDA NESSE ÁRABE\nPerfume Árabe 9pm Afnan Masculino 100ML\nDe: R$ 324 Por: R$ 197 no pix\n💥\nLoja Oficial no ML:\nhttps://meli.la/1fb6bg3\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/BcvNO06fuf2aVTP8z_FZaxCIhaI_pscM-5xYwps_YUWAvi1-v1XDA1wEQ2ELIctW8gWkpyUDl0--e_UAhyX8fKDjU2mzs_VkBDRUC_DkoaOhs7XwGunNoCH-OgI8EWiU_pVaTUixDmKU-a04oLS27Tiix7DulwtBccAuPFpFHBHkEMn-5Vzrgp1n_D-pjMic_7DYwL1UC33_JpM3NEBjkgYFA5fC_j_0tbaORMiQtEInGlbSop5v97aXr3JTgPHXGkcFQYa_a4kaJhwwRMjhTKY7avZDd8qjkdamoKJkLzGRdCa9owAEePWPeaqmRWU0u1t76U2UTjLfgC_OhoG1UA.jpg"
+      },
+      "quando": "2026-12-13T20:30:16.515687+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Jogger Academia Tactel Com Elastano Com Zíper Treino",
         "preco_de": 39.9,
         "preco_por": 22.9,
@@ -648,6 +714,29 @@
         "foto": "https://cdn1.telesco.pe/file/RLHspLvVeBpSNhkcW0uOJGMrIZGkSHXMmMGU6-V9EWuKdhNHLMxRXZSgw--xf6f-7bROM5xAC8larA73YlY2hsZOZtKEssCvEl_Cvi7Uy8I2CxMnfnlQksZ1u5dnM45ywW5OA26V7NSdjd0cQB2PTZzpYaZgn1hInqjFivwrpjdeuQB_oLmS9vLV5yk5VRIwO_T9ED8lcIaG85cJbAbC56s211bbfubW-RVNwEwUFcUe2tB0aFZl3z8W58ECREnFKEfrdfigxzyocT9--fQNw8iNUWdStmzTUXFB13vDjWEK_iNErBZIA8sF7g4BxXR1q6ca0CtYFhocSHnwssdTmw.jpg"
       },
       "quando": "2026-12-13T20:20:30.677858+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Feminino Lancôme La Nuit Tresor Edp 30ml",
+        "preco_de": 719.93,
+        "preco_por": 420.93,
+        "desconto": 42,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2354741254",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-feminino-lancome-la-nuit-tresor-edp-30ml-",
+        "MLBU2354741254"
+      ],
+      "msg": {
+        "id": 501780,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Feminino Lancôme La Nuit Tresor Edp 30ml\n❌\nDe: R$719,93\n✅\nPor: R$420,93\n🔻\n42% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1DFWuGv\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/JUMHQTmsMr1lG5hSiRTq8oIFev1iiftlzzkYIw_DmoG897RDHupDkLUsgszfhFN81dx6Jc6WrVqtPU5L7SXR9EHsSWrwR-LNc88IiuIVX4zdmcZxiFonqaPWk76-fQz5hclz5cUX6JZu_wfZ5A0PjnMwDJPigqK9_Wd1EfNKxs9veXL60i9QIbMBj68KEWJYJbFL03ktQFfkuLWdaJ6RIHe0oL8sw_JZT8jOl7TbwfNyoqVEux1dFLZpjEGsD09LDQYxJBFL8vsh01utWY_03k1f_rmoM8N8-g7EJhrA0lAsnrOZ4n-lSTh_VMK_CUwR4P1V_ApH2NPVph6n0tjQXQ.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
     },
     {
       "dados": {
@@ -1197,6 +1286,29 @@
     },
     {
       "dados": {
+        "nome": "Fone de Ouvido DAPON HO2D Bluetooth 5.1 Over-Ear Sem Fio",
+        "preco_de": null,
+        "preco_por": 79.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:45712892195",
+      "loja": "shopee",
+      "dado": [
+        "1793507407",
+        "45712892195"
+      ],
+      "msg": {
+        "id": 501784,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFone de Ouvido DAPON HO2D Bluetooth 5.1 Over-Ear Sem Fio\n✅\nPor: R$79,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6q31oN7RID?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/qiRaYQYqBnNZ_WwbVgu8mLgp7tJEdyd2yJ4coX3UQ2A4aPK1s-iEi0r4AUrGVGBENI89mhc6UnNeQFqQ_FiOJhA2yTe8SmCb4SeF89WNlpn6OO4AkT8D76Tfw-nCT93HihSYTRCTcZLRvQ_YVYYagfoL1_27A4JmP4UksKOkxhKcvr7De6WYKCoJGFKlXfZYnunQ9lAhT9Xi35oXitXVAUpCHm_G6ZN_zZe_Y6nIec4kK8xXomgzmOEjFpDKcuKIYLqEPZXv8cP77BLGr6_Q7zH57mLdLlQRqZG0q9shQu_dZUSu0LU9uW6k3u-h0HdPvr6PaSRejJiLWZ2095ryYA.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
+    },
+    {
+      "dados": {
         "nome": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
         "preco_de": 77.83,
         "preco_por": 32.69,
@@ -1243,6 +1355,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Growth: Whey 1kg + Coqueteleira Shaker 600ml",
+        "preco_de": null,
+        "preco_por": 82.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4552152529",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-growth-whey-protein-basic-chocolate-1kg-coqueteleira-shaker-academia-preta-600ml",
+        "MLBU4552152529"
+      ],
+      "msg": {
+        "id": 501782,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Growth: Whey 1kg + Coqueteleira Shaker 600ml\n✅\nPor: R$82,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2puJfJ8\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/cfq1Ek60BQMlg1FWJz99X_g_LATuxF-xqmkuJdgd_75G7_nmTUiH-SPVv89UkpRSDzFnda7ss-cVyO02tzCv0_ILeyHVj9d4cBqTtgBYXLiTvjGfMd8cqikcAUuhSEzLgkso8mTkk1NuGldZXLBDslXylOt9Gv7wNFEuNvgxFydVdSOewbsONZdohhDozfGH7xeLA1tY1piapV-Q9GfXoTOi-1Xe0A7YjcGx3ImT5_r7bwoZJgd8t7aPmX3NrcMWmcGhIyQehvCfuMMolPNUK8Ygfdr5fP_Hee0Bks4FRwS9VAdUGgehlhtClBJv77f8fJ0v6YnPQ0Lm3sQVRUv7bA.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo De Soquete Aço Profissional 107 Peças Com Maleta",
         "preco_de": 211.0,
         "preco_por": 49.0,
@@ -1286,29 +1421,6 @@
         "foto": "https://cdn1.telesco.pe/file/L0IbAkjBpMr3-BeuZP1DUh_Uq0hQtUAMy-QWWLSLDzT4VYNvfTwiwzgnUzLxbBbdwbPR_YmdWB04ccpvjC9Z5gAtXtGNz2tgQiCKL91eWTmB45FfzYEO4FVgLbV1CsQNCbjtqdOrdGK6bD0qgkM5Xr6cJkohFZstpcwbGvYuyz7rU35DrAXkViYIxP7T2dCr8XjSh-ZCaGMt7oH5HHQaoSfYWHj1cgFYw3XHxMNKJVMQ-Wyzu_5wAO2aUU_IhoZSzSkUv0HgYUKoHaPj0CyuSLJAL5ou3-o3GgXeuMQTMignGQXHFjIA0AZEHePV82uBhhvsIO3jMZ8ItzKd3FieuQ.jpg"
       },
       "quando": "2026-12-13T18:20:18.808378+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whey Protein Basic Chocolate 1kg",
-        "preco_de": 116.0,
-        "preco_por": 82.0,
-        "desconto": 29,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4552152529",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-growth-whey-protein-basic-chocolate-1kg-coqueteleira-shaker-academia-preta-600ml",
-        "MLBU4552152529"
-      ],
-      "msg": {
-        "id": 201308,
-        "canal": "grupodepromocoes1",
-        "texto": "O SHAKE JÁ VEM COMPLETO\nKit Growth\n• Whey Protein Basic Chocolate 1kg\n• Coqueteleira Shaker Academia 600ml\n❌\nDe R$ 116\n🔥\nPor R$ 82 à vista\nLoja Oficial no ML:\nhttps://meli.la/2PyBLx2\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/rQn2RGFV6z_gHyoxLwSIumxs5K-aAx3RtxEWyiDomg7AnStATRn60gZ1C6fXWKaXBno6nf3cMOytq1kwpLcrmLYoz3UF8pbI5oGqol5qtok8F2wmUjMnvFgo-SL4YThRcjl1Mgtw7hMU65U3GXIQCfjIcbsYh-b5SKQKzDcrn1oCbfLWv4bZKPZhIi7wtq6FLWfCewJcqcc-NsjOjmVp2DBK58obJTr39M1QuCv478LBKmzaL7LXDMBBb4_4EJog6QakcbvTTXfry0xoqaRcERFPLvQ09OlYD0yjaC68n0Xt1_uIMPlvW9zJDRPxaGMFOK9BRGSoUkrU5a5hOcl7GQ.jpg"
-      },
-      "quando": "2026-12-13T20:30:16.515687+00:00"
     },
     {
       "dados": {
@@ -1372,12 +1484,12 @@
         "MLB-5393255220"
       ],
       "msg": {
-        "id": 501778,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSuéter Masculino Lã Tricot Manga Longa (6 cores)\n❌\nDe: R$149,00\n✅\nPor: R$68,00\n[no pix]\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2EanW8h\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/qhpE7DGD3Ng7oCZRgyjdmAmj3DZibsphg9o0iL7fhIZjOBmHN5uA0iPHiD0gGsUjR72Dflnv85gpRtEPflGsvxO9NuvzZEf1EGqbX6alKy0xAB3FIq_luwRWo-Asg-KbXfzuCYGMOPTn78Ufqr8luNL12WaP941HNGqcgvEcnJBgMN52OXIjtXqE7FCuMibSp3BKqPUvWU8tY9z3goq0eCFMcO99othXCr4d5nsag6XxkOgho37SpQ86huAsB23QgnSEUixsE8z_c0qeKBZn9KdtX0Myx_ILR7MTC39tOaC_lA3a0s2WPqR3CQ2_BmbMxJRZytX7R8mFV0J8k2GjIQ.jpg"
+        "id": 201314,
+        "canal": "grupodepromocoes1",
+        "texto": "VOU USAR ESSE NA CEIA DE NATAL\nSuéter Masculino Lã Tricot Manga Longa (6 cores)\n❌\nDe R$ 149\n🔥\nPor R$ 68 no Pix\nDisponível no ML:\nhttps://meli.la/1tUpVuB\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/JqwA8hQTA7MWZbE-T7PnSsbW99EzF9szwud1MXMo2oJWIV3oeNJhWdcngmwjSrodsyGbOjX3_hLu952ChFF5L7PH8AOGd4ROSTILvMmYyYG-Xh1RBNl0XbX9l32bZ2yOFIS0TIRhDSAgwpy9lASvrGQLB65h1ipkKx7x07gIxNlumS3W9J7PscVc8KVNzcODAHR6XsF5fErrk5z8G6oh-zqUIxGcRUT1GuHkEeM72v5ZH0CsO7KTOwk0wnXdUaxDe7lzjyOkgljSkFkFDiXIcOYKPMcGVySHO1orcOaCW8WddXin-rzPodHDklAvnQUSMpMh6iGoxa6BelfFFizXTw.jpg"
       },
-      "quando": "2026-12-13T20:30:16.515687+00:00"
+      "quando": "2026-12-13T20:40:17.696239+00:00"
     },
     {
       "dados": {
@@ -1470,6 +1582,29 @@
         "foto": "https://cdn1.telesco.pe/file/tXMC7_e3QzGyjDx54gMYS30ObpG7zA321JE33s9UMSl3_hEK-emh1EpflEJpjHnqymyFoDKNNaIV7tQz10I_nYFV3X1G_HnCo7UU92-_4rbOQmM7EKmvG6LYSwuoKhjCFR7Lsr0tNaeoMfRdnwAuRqNqepFYEY6q46cOOUFS0Tj-msnVytPSsNPXgnl_ocgdo7eo2EOw6XgVm6oFKuKoPP23kA5qgW5aVNeE7CYC-7mbythcuyFG8NyvJk9MptjliUVRY3mP8pHMQM8MVSLGLzxmY5aw8uT4kGYWkBYFwjZceK6GOjhj3_Pe17Yf7YwAjOqX48N0ER9lBhwXWAXaAQ.jpg"
       },
       "quando": "2026-12-13T14:40:27.004010+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Vinho 4 Peças + 4 Facas P Queijo + Petisqueira Presente",
+        "preco_de": 89.56,
+        "preco_por": 42.99,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU1963160519",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-vinho-4-pecas-4-facas-p-queijo-petisqueira-presente",
+        "MLBU1963160519"
+      ],
+      "msg": {
+        "id": 201317,
+        "canal": "grupodepromocoes1",
+        "texto": "Kit Vinho 4 Peças + 4 Facas P Queijo + Petisqueira Presente\n💵\nDE:\nDe R$ 89,56\n🔥\nPor:\nR$ 42,99\nhttps://meli.la/1gmTuP9\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/vog4U-ZeTB9q5VbqobHt2x8ZpCJMFgVH_SjA4D-e867XPy7DccLX2RXSnugmJs5j8FGe8lgm4tZYpAT9UInFWUhtkB5EjPG5jZmW8V1rPDOCPDhJ4OuqEic1unQc0-p6LH2bnvJCYLlTP6dpbrIDEDLWDC72ZfWmWY-xX33XKsSxyWroJ_P3LXacqEchZ4O8lZ8W6ALdazcG5fZEw4_xPQwjRq8VVWVn03tOYt5c0qs1FJDR7c6TELY2FCR_r2jU2Xi-Y5gzz600_-7hUEK3DZkPk7rETl4Uh4KTprq1XreL0Y03eFdUTzsKl8qLZZFdNhw5CowZfOaMsgWpwa-Q6A.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
     },
     {
       "dados": {
@@ -1887,6 +2022,29 @@
     },
     {
       "dados": {
+        "nome": "Smart TV Tronos 43\" Full HD Tizen Wi-Fi",
+        "preco_de": 1614.0,
+        "preco_por": 1256.0,
+        "desconto": 22,
+        "cupom": "CONFEREAPROMO",
+        "descricao": null
+      },
+      "chave": "ml:MLB27285784",
+      "loja": "mercadolivre",
+      "dado": [
+        "smart-tv-tronos-de-43-full-hd-led-com-android-e-wi-fi-preto",
+        "MLB27285784"
+      ],
+      "msg": {
+        "id": 226028,
+        "canal": "lobaopromo",
+        "texto": "SMART TV TRONOS ASSIM NÃO APARECE TODO DIA\n🖥️\nSmart TV Tronos 43\" Full HD Tizen Wi-Fi\n💵\nDe R$ 1.614 por R$ 1.256 (-22%)\n🎟️\nResgate os cupons:\nCONFEREAPROMO\n+ 5% OFF no anúncio\n👉\nhttps://meli.la/2DeuKGR",
+        "foto": "https://cdn1.telesco.pe/file/HPGXX6jaeKPuEmqPYJHAG5NxfeCeYQ1gBglnHc5KLPqkUb9V2GrxAFiDSLV2J9R_dnkAijitkOWoYVsOEXRZk1WWs74le5KxzG7aurEm9RJPPOjV6sqEDYC0848_k4y6mklgQs_0VCQtsQBoXFbVoiVA_QMooMF7eDNLl9cfzm_rP1Gpb5uszXkD-V9M6pxfqCYkm3Lpy2yGTOV8D1f0y5ZxQ31aHdtEVJkLIXkhB0N06Tbw2p9jr3EIHA7TCWfcPFOg-IZ5g9R_RzkvAq586Nh2ZN_jwTxYf4GWyksG4g_uOvzJlCSBn7UYJEBjarrOqQFfEVzthvdKWyuiwNeZzw.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
+    },
+    {
+      "dados": {
         "nome": "Chinelo Kenner NK6",
         "preco_de": 149.0,
         "preco_por": 77.0,
@@ -1928,29 +2086,6 @@
         "canal": "promodeal",
         "texto": "-Anúncio\nCaixa De Som Jbl Boombox 4 Bluetooth Portátil À Prova\nR$ 2.346,00\nhttps://meli.la/1ZSvfZv\nUse o código: CONFEREAPROMO\nSOM FORTE PARA LEVAR NA PRAIA OU NO CHURRASCO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
         "foto": "https://cdn4.telesco.pe/file/AbI6FVU5brTZu9qDZLruSEq4nyzw9PSZDTNziWrDO-iJelTz7SubR1QO5NwKpoeZLxvpjNgKDlWyVo30iCcPAerVIbQvv3J9vEWZhp3_GYYi-gO3UOMGT3NLJ73xMXJS5fOAgRYAkt_mcZYQKh1AmEV3ll8ECPdValBDcO7iuloQ-VMblPRWrlad5fwbsmTjYziKyHfb88gi2btR4nfwtEJTomqQaIdLqN69__mPBTcnWR9U3wH12TEDi1L--LCB9eRRF_a8J8S3IOkn1LeU7Mgz2TO1cj5np_MlTXmX9PsnpnvmceLN4kygQs6-eN5f6Q6oVT7IC0DFblCcSSA_rA.jpg"
-      },
-      "quando": "2026-12-13T20:30:16.515687+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Tronos 43\" Full HD LED Android Wi-Fi Preto",
-        "preco_de": null,
-        "preco_por": 1256.0,
-        "desconto": null,
-        "cupom": "CONFEREAPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLB27285784",
-      "loja": "mercadolivre",
-      "dado": [
-        "smart-tv-tronos-de-43-full-hd-led-com-android-e-wi-fi-preto",
-        "MLB27285784"
-      ],
-      "msg": {
-        "id": 71223,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmart TV Tronos 43\" Full HD LED Android Wi-Fi Preto\nR$ 1.256,00\nhttps://meli.la/12iMChP\nUse o código: CONFEREAPROMO\nASSISTA SEUS FILMES NO SOFÁ\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Z0uvv03CXunUhJBU-9GHmVYW4ij_IEdxyrsYwgElToSZ8AdfKP3zT_6_y7SdYbgIkygnCq1NQqSR_4TO7LcjiyrWU70tSYIxLEusxVlSEM5W4ZazKDC36nuARrXBgfm2hDFjM8-puH0dtcApPxnE6j1Ge2H2rILH7t79nj2u1kvJSIbfjacPJs8hD9arXGfb0Q8_TrWiszt-tt4C4_O8b_dw_pO0ociOozWkDD-Ex6868xEm39v2eqMMDcUxXTq_Qji5romcSLWy9wnBdQ0ERWogCwtvKWS3BS8BlcWavi8P4qJL7VkwCAkKWY8JeTQQr5PzBturzBwpr0BkKyNxcg.jpg"
       },
       "quando": "2026-12-13T20:30:16.515687+00:00"
     },
@@ -2171,129 +2306,6 @@
         "foto": "https://cdn1.telesco.pe/file/bS6kzRg3Tt0uLawCHroHQqYKvx2JFABqIcOaFhRiAHjsgVU95knni6h0tYwL_lDZoh56GQ4lG7ck4Gj-UoJo7LJsE0IJUCV-CttpkdaxYOK-Hs7PiJqOxo--HsszgKAh-xB9gI6R_wc8EICDuZ1cHPw_bPd57_ktc-f8PBU16T6jI-d0GNupLNPS9hxK4i3CPdXVh32YUeuxbT6smnJjYb1f9Pd8C7N8ACeJZn8TdEmj7oj_2OHvnMKVP0gFKdQnhl6NTfho6SFuXdGOnY8a9G3lPjgxzHrf4RjyX_DDXWidhW8m36J-JDosRxlY2fflecQ1HrRHvE4fUb_fJSVQRA.jpg"
       },
       "quando": "2026-12-13T20:30:16.515687+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Centrifuga de Alimentos, Juicer 700, 400w, Preto, 220v, Britânia",
-        "preco_de": 377.0,
-        "preco_por": 175.91,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B076T31DVW",
-      "loja": "amazon",
-      "dado": "B076T31DVW",
-      "msg": {
-        "id": 501675,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCentrifuga de Alimentos, Juicer 700, 400w, Preto, 220v, Britânia\n❌\nDe: R$377,00\n✅\nPor: R$175,91\n🔻\n53% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/wgUmh7bY\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/mxJpjdWMJMOF-vmR2VHEN9RuD0xcbLcZeQymnOwB8cnwr8Ua3McCcNrpMjn-2FOEqQYfxPtrzY4QPfpcu0lToo79OE03WQw0_lLR27Gh_fSsRSdBLYA7XXKMSiXf7iU9PJRonRLsrrnNX_tmQc-IOCV-RZWTW6ue8iPd-0d45W_1dNBNnwDcmWxyTDvpbfmxHFToQJiKNHN3jF1rGZDPGtrKC1lNpoHHBPM0Hm3lHp7myHVeBAqHrursw_n7GgdOq6Y7XAL3fpgf8Z4Jg5aCS8vHYZYK7eQO_wma8ELqpRWemUZfUQVeo0WSaoF-9kv_w69LU7BKWQKPbkdAX2IRxA.jpg"
-      },
-      "quando": "2026-12-13T18:00:25.754159+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de som Bluetooth portátil LG XBOOM à prova d'água (IP67) e 24 horas de bateria XG9S",
-        "preco_de": null,
-        "preco_por": 778.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CTSB9LMD",
-      "loja": "amazon",
-      "dado": "B0CTSB9LMD",
-      "msg": {
-        "id": 201279,
-        "canal": "grupodepromocoes1",
-        "texto": "🔊\nCaixa de som Bluetooth portátil LG XBOOM à prova d'água (IP67) e 24 horas de bateria XG9S\n💰\nR$ 778\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔊\nCompre aqui:\nhttps://cacadordelinks.com.br/p/cbsc19sq\n⏰\nÀs 16:04 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/U7T8Mw-8l_DfhP8UazfI33AqBW0gRdREb5yNWonBm8-Buywhd9WVbtext9MQd098UBHHyrQd2nEyMIkNI3NkUc3_0gM1uM-boiJ_6RKogiPGzDjtvnsvoh8oO_gNjv2SEq6fPVmCK6PUysd6el45Wqhf6K-G42ax5MgGrWTatsKr9Y1M0JBZvJuey_6tNvJaNZoP6l6_oaQTjYJTR5xsE5t2G6mplE4V7-1mcd89VbbPsPZr_02KDUVzr5toT3wa67uRivYGK4L5enZ2pwH-vqdj4fyFPp1z6dH_JbE8I-dEjGiuKSnf5x8VsZyQEiaz-hwoehy7pqAaQrGU57oDqw.jpg"
-      },
-      "quando": "2026-12-13T19:10:17.979351+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Lenovo IdeaPad Slim 3 15AMN8 AMD Ryzen 3 7320U 8GB 256GB SSD Linux",
-        "preco_de": 3599.0,
-        "preco_por": 2820.65,
-        "desconto": 22,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HFPW41JF",
-      "loja": "amazon",
-      "dado": "B0HFPW41JF",
-      "msg": {
-        "id": 501766,
-        "canal": "ofertasdodia",
-        "texto": "💥\nNotebook Lenovo IdeaPad Slim 3 15AMN8 AMD Ryzen 3 7320U 8GB 256GB SSD Linux\n❌\nDe: R$3.599,00\n✅\nPor: R$2.820,65\n🔻\n22% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/WAhA9eN2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/SGakyDq1hLzBa9yI6Aaypwfun66PM_tvlr_JyeN9K7wVDRZOaSsEwCzFBjwtcs3WPdrwHgV0szBYExc1d_89nWa6RxZ_yJVbK2b4bwNcGy8K2yZA-KYw9tnNDDDyKJY6PcmZp0Nf3DDbOws2G6ohb50X1Czghehla8-O05sji_a9I01Pv87eqa-Z232y21Fnb6iqQTQQzK0PKznKtkWWj56KvZF7d5XyDkcDfObuANfsxUZLsaqD99YR9YvkV_VWAbVWPibLye9xJT9sPt6brnuHiWn5ac908F2h1d-DOC5HE_r0dss_vPojYCCbuQ_wrjUAhkKHf5RFMJ_GdNWZEA.jpg"
-      },
-      "quando": "2026-12-13T20:20:30.677858+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 7 Pecas Bowl com 6 Tacas de Vidro Para Sobremesa Wolff",
-        "preco_de": 141.29,
-        "preco_por": 93.96,
-        "desconto": 33,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23692674110",
-      "loja": "shopee",
-      "dado": [
-        "869809385",
-        "23692674110"
-      ],
-      "msg": {
-        "id": 501777,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 7 Pecas Bowl com 6 Tacas de Vidro Para Sobremesa Wolff\n❌\nDe: R$141,29\n✅\nPor: R$93,96\n[no pix]\n🔻\n33% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6q31oBGgb6?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/BIFw4NnJ-fDa9XGvZRku7v0jm4MXL2xYYNtr1pFyEnoKNEJzCLIEbsw4_XtgyZu0__CX7BtXsSf4NX7uK0NjILDzvAq0EKw99T89M5jRtWhEWX_lvsx__y24upg1kR7s2h1By7d1qTZPlvlTwBYVvMlaLHtkwpOyk3Qjzg07kJLbtJtf0839GkzRS8virzso_M1KrLFe75ECiWy7YpkYno7RgO7l9EYkwjsrz5CTO0UNAf78NmiPpHGn5RQH9QNiOFBJLDUCJAmOFNzU3QiUG4PbUthmj7JrLmJ2e3dOT8CvuzUUT_jU6CDdmWIKafVnKmfTHdWx9ZQHU3NsEKyipQ.jpg"
-      },
-      "quando": "2026-12-13T20:30:16.515687+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jack Daniel's Tennessee Fire 700ml",
-        "preco_de": 144.0,
-        "preco_por": 79.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07F8JQYLL",
-      "loja": "amazon",
-      "dado": "B07F8JQYLL",
-      "msg": {
-        "id": 114502,
-        "canal": "tudonapromo",
-        "texto": "WHISKY SABOR CANELA\nJack Daniel's Tennessee Fire 700ml\n💵\nDe R$144 por R$79 pix\n🛒\nhttps://link.tudonapromo.com/2XwaCWRJ",
-        "foto": "https://cdn1.telesco.pe/file/qWce_mMiz9sjXg60HA7AURzlQhImzGwkEtJjTcRdmsuzTOiwxXFqIvYEeCjdlWCJkGtxOl1IWO4EVHGsm50X032CN1SxAYNabJkXMPdgG_GRtCn-dUq2JbCXyEyXKkFHCx9zs_zr26lAB4t2V4fyMfKEDuGmFOT7xLkroO3GT3UbZAtJ4MLcTKmmpe2D8AqcakH77835JbFdhAeEV1XcT7SsKyWMtvA3EPoFu5aer7yGHIRgYrjR3MnfaWDoVPa6lCkmmOTS8zWxXOCXDK69i9GK0lXQ9hSKdF1udclBVmD_21HKkg8Kn1X9FJ227yfO7MsA4zDntAu9Da5BgZlwSA.jpg"
-      },
-      "quando": "2026-12-13T19:40:16.035723+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Coleção Kingdom Hearts Dark Seeker - PS5",
-        "preco_de": null,
-        "preco_por": 209.93,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HJSX61PX",
-      "loja": "amazon",
-      "dado": "B0HJSX61PX",
-      "msg": {
-        "id": 15029,
-        "canal": "achadosdotb",
-        "texto": "🎮\nColeção Kingdom Hearts Dark Seeker - PS5\n📉\n32% OFF\nR$ 209,93\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/je4\n✨\nReúne toda a saga Dark Seeker em um único pacote\n✨\nInclui o DLC Re Mind de Kingdom Hearts III\n✨\n10 experiências entre jogos e filmes em HD\n✖️\nExclusivo para PlayStation 5\n✖️\nNão inclui todos os jogos da franquia (apenas a saga Dark Seeker)",
-        "foto": "https://cdn1.telesco.pe/file/sq3w_sR6NsMlJb1ayO-u00WOlLvZGptksdFQKPRswjFhEcanhpFj7aF0qEcq9jkp1FnXTyBZIMiM7jDcPmUVdjtTICyOU0WBxx9hVoB77CwTKPp1FbQE3dZ46Ooej_aKvBkxHZc1p-mdfTw8jzQnFi7z8L7IlVByaumxwb48u5fvyq3LqUGhtV7QDQGKGGFU9nVShysiOqMMv2uaEu5pOvbMUs28e3jZDHRcrzWSJis7GmRUIpjLtsFdSBq-dvAktvM7GIvv-VyrWKlavEQqCCJq4GfzRW4z5CKfuT1E3cMZoHAL4RETCmmICqHMeyFDYvVbygB01oOLi8nMcvTxmg.jpg"
-      },
-      "quando": "2026-12-13T19:00:18.048031+00:00"
     }
   ],
   "fila_postados": [
@@ -2442,7 +2454,8 @@
     "ml:MLB-6485174168": "2026-12-13T19:20:17.138783+00:00",
     "shopee:22599466714": "2026-12-13T19:40:16.035723+00:00",
     "ml:MLB-3986358867": "2026-12-13T20:01:59.770854+00:00",
-    "amazon:B0CGF543R2": "2026-12-13T20:20:30.677858+00:00"
+    "amazon:B0CGF543R2": "2026-12-13T20:20:30.677858+00:00",
+    "ml:MLB-5375344732": "2026-12-13T20:40:17.696239+00:00"
   },
   "threads_postadas": [
     "t01",
