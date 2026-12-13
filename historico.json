@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46676,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501472,
+    "ofertasdodia": 501479,
     "cupomorg": 612,
-    "tudonapromo": 114456,
-    "promodeal": 71030,
-    "grupotempromo": 239418,
-    "grupodepromocoes1": 201130,
-    "lobaopromo": 225777
+    "tudonapromo": 114457,
+    "promodeal": 71037,
+    "grupotempromo": 239427,
+    "grupodepromocoes1": 201135,
+    "lobaopromo": 225786
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -28,8 +28,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B08PPKQTFB": "2026-12-06T12:40:17.417026+00:00",
-    "B0GKPXSZR6": "2026-12-06T12:40:17.417026+00:00",
     "B0713TJNJ5": "2026-12-06T13:00:34.709156+00:00",
     "B08W9GG6ZB": "2026-12-06T13:00:34.709156+00:00",
     "B07G5KH3TP": "2026-12-06T13:20:17.638377+00:00",
@@ -409,7 +407,8 @@
     "ml:MLBU3460372802": "2026-12-13T11:20:18.917813+00:00",
     "ml:MLB48484383": "2026-12-13T11:40:30.230904+00:00",
     "ml:MLB61642613": "2026-12-13T12:00:18.965741+00:00",
-    "amazon:B0GSSDWRZJ": "2026-12-13T12:20:30.431891+00:00"
+    "amazon:B0GSSDWRZJ": "2026-12-13T12:20:30.431891+00:00",
+    "ml:MLB22336595": "2026-12-13T12:40:18.079805+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -457,47 +456,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 947,
-      "aprovadas": 514,
+      "lidas": 951,
+      "aprovadas": 517,
       "postadas": 30
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 669,
-      "aprovadas": 113,
+      "lidas": 670,
+      "aprovadas": 114,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1294,
-      "aprovadas": 679,
+      "lidas": 1301,
+      "aprovadas": 683,
       "postadas": 9
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 569,
-      "aprovadas": 254,
+      "lidas": 578,
+      "aprovadas": 259,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1012,
-      "aprovadas": 423,
+      "lidas": 1017,
+      "aprovadas": 425,
       "postadas": 16
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2176,
-      "aprovadas": 1067,
-      "postadas": 53
+      "lidas": 2185,
+      "aprovadas": 1073,
+      "postadas": 54
     }
   },
-  "ultimo_post": "2026-12-13T12:20:30.431891+00:00",
+  "ultimo_post": "2026-12-13T12:40:18.079805+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -505,32 +500,13 @@
     {
       "loja": "amazon",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Whey Protein Fort 3W Vitafor 900g Baunilha",
-        "preco_de": 373.0,
-        "preco_por": 170.0,
-        "desconto": 54,
-        "cupom": "W9MELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB22336595",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-fort-3w-900g-protein-sabor-baunilha-vitafor",
-        "MLB22336595"
-      ],
-      "msg": {
-        "id": 225770,
-        "canal": "lobaopromo",
-        "texto": "PRA TU BATER A META DA PROTEÍNA\n💪\nWhey Protein Fort 3W Vitafor 900g Baunilha\n💵\nDe R$ 373 por R$ 170 (-54%)\n🎟️\nResgate o cupom:\nW9MELI\n👉\nhttps://meli.la/2xqkcRp",
-        "foto": "https://cdn1.telesco.pe/file/DzghURq2ZGtycZDpI_PP6vRqmpaFkH7Rk3ezyv2g5xJCtXTCJ67kmKkKZ1MtWWHCiSYYaW8q12bKDDzc4b6_19GQDh0iVVFzvcf3jl7yftHpzvMKLcPsD6ZQ9Rc_ZfUA0ubpYNgh7yNVjNw1X0Dy0E6FA2cqZLGkpjpc86EUV6iWLyAHr1Cxa3-Wi56otGA5VgBfgFNOjV9VZeNWFo79F5YF67Wrf1eb_oog6YFNzyTT4Uw5g7vfW_WGb0-sgN6oO3WNTJhx6KndTbxShRT-WespsIcSewU_1SfTixDY3iNFQ7RQ6LG6__EIEKUnzdX0kY6GSRlmxeWZm389FpOr0Q.jpg"
-      },
-      "quando": "2026-12-13T12:20:30.431891+00:00"
-    },
     {
       "dados": {
         "nome": "Creatina Espartanos em Pó 1kg",
@@ -556,26 +532,95 @@
     },
     {
       "dados": {
-        "nome": "Mini Mixer Misturador de Bebidas Elétrico 2 em 1 Portátil Recarregável",
-        "preco_de": null,
-        "preco_por": 17.99,
-        "desconto": null,
-        "cupom": null,
+        "nome": "Mixer Oster Processador Versátil Black 3 em 1",
+        "preco_de": 499.9,
+        "preco_por": 202.39,
+        "desconto": 60,
+        "cupom": "CONFEREAPROMO",
         "descricao": null
       },
-      "chave": "ml:MLB67146264",
+      "chave": "ml:MLBU2799703975",
       "loja": "mercadolivre",
       "dado": [
-        "mini-mixer-misturador-de-bebidas-eletrico-2-em-1-portatil-recarregavel-mexedor-de-ovos-leite-whey-cafe-espuma-shake-drinks-capuccino-suco-blackbom",
-        "MLB67146264"
+        "mixer-oster-processador-versatil-black-3-em-1",
+        "MLBU2799703975"
       ],
       "msg": {
-        "id": 71029,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMini Mixer Misturador de Bebidas Elétrico 2 em 1 Portátil Recarregável\nR$ 17,99\nhttps://meli.la/1dVQcnX\nBATE O SHAKE SEM GRUMOS EM SEGUNDOS\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/okbPtYr_sC2bJ6E8lswV_hAwgcFR8ssiEMRAvjcurtPJ6cYUXOFjUQkLlvIdlGFp3FTPpZMxbKBeR69r5D2Ek6-1Oe5Vq5g1ci_OrQ1p9N_dPviN3KkKv4h285_Ygq5dPiSSN7tQxH3srO-pjYdtgKsUTFnERB6EG_ZejfIzYEA4v16_Yy_pPDbJbJOwUqVAPLAyjWc-cCq0W4g_4k5wzaH-SgKFrFjJgvbUkYroDngBhTFgfL8TF9dKSyFKwQekyc93_w-Bo7DwxijLaDubr-e_fw7uMszJXYSwMecdDkR1AA4r7Xs8yTORUx9eRGdSWv3LsstwlROsNvgUjjVr5w.jpg"
+        "id": 225779,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE ENROLA PRA FAZER VITAMINA\n🍲\nMixer Oster Processador Versátil Black 3 em 1\n💵\nDe R$ 499,90 por R$ 202,39 (-60%)\n🎟️\nResgate o cupom:\nCONFEREAPROMO\n👉\nhttps://meli.la/27hVnRA",
+        "foto": "https://cdn1.telesco.pe/file/tfGdVNygeri42-vLboryxBwdtdhbgsFyLCzJ7A_T6JbUUtRrF0Q3cwPtNWuEaHvY1NTRcZ4V6FN5qUHd4exzZxXNcTY-QMueWO6oj3NUxbE2ZTEMH4SySfcM32Mb7CtWMNRGDcwyruendo3H_WXMFHyRaDzx0oPkk8KFJkwRD02_9M901IlhlExGXqVZUoLtPgv3fi1hhdRQwoEKihCUh6obSJEBCjoV8CRS_Fu3fP4nLl6jpnxFXUMzacgzcg5I-gvLyYKzwM89xFXZJ0-suvAbJeu9U7VmyI0-bK076DN__D8t2au71CwxEHv3Syk7qsvGeBcRdWTGOwsNcj9mxw.jpg"
       },
-      "quando": "2026-12-13T12:30:18.258807+00:00"
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Cuecas Boxer Polo Wear Algodão",
+        "preco_de": 249.99,
+        "preco_por": 107.91,
+        "desconto": 57,
+        "cupom": "W9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB-7448831150",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-cuecas-boxer-algodo-polo-wear-sortido",
+        "MLB-7448831150"
+      ],
+      "msg": {
+        "id": 225786,
+        "canal": "lobaopromo",
+        "texto": "DEZ CUECAS PRA APOSENTAR AS FREADAS DE VEZ\n🩲\nKit 10 Cuecas Boxer Polo Wear Algodão\n💵\nDe R$ 249,99 por R$ 107,91 (-57%) à vista\n🎟️\nResgate o cupom:\nW9MELI\nLoja Oficial Polo Wear no ML\n👉\nhttps://meli.la/24Vif6c",
+        "foto": "https://cdn1.telesco.pe/file/UEdemaO7wtBxtsS2YsYKmX7rV-zM2WmsRiLgVTfFd58sNHRFGjGSGN0Mhf86JAfhI0li4G41suPoBaBJAauH66jXjg7ksTTHBZC_cIW2xvI0ZPWJNVmVNBBLf6vjtb2uS6a8i7MEhzMYPnUM5-yCbFJc7-W71fG7HvX3lvXiLHGzahxt7N3GPAQ9hLPKeFUAbRWeRVLKgwqtdKmZKjmUGbNSWTYRyy8xzz8dKPI7r0NG_04s0JFFEXesdP9FoAhcm3gTt_RAvg1dLFuxddYS04mb8tazgL5u8pysxj_s5y5xX3pJbua2f6ReYNxSGMVu4pZc1tEfV89293CCUzT-XQ.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Estampada Camo Três Barras adidas Branco M",
+        "preco_de": null,
+        "preco_por": 89.99,
+        "desconto": null,
+        "cupom": "W9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4061277914",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-estampada-camo-tres-barras-adidas",
+        "MLBU4061277914"
+      ],
+      "msg": {
+        "id": 239425,
+        "canal": "grupotempromo",
+        "texto": "Opção de presente para seu amigo secreto!\nCamiseta Estampada Camo Três Barras adidas Branco M\n🔥\nR$ 89,99 no pix\n🎯\nUse o cupom: W9MELI\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/iabWL5fcNW?r=1",
+        "foto": "https://cdn1.telesco.pe/file/ujmErddk6dgAJdMaT_BwqzPPsOEG3n7NK9v7JR_y2-HcTwGjWE6TVMyylh-sMZ8mf5Wz11wSngzf_RK5dT7bCi7Yj-5zM76t5RG2BWSDX0-AoSzHZ4ii4UDHU_G7Z7U-i4IewXa450efq8ukXaJPrZEO1SZvlkD2cJCa1CyhKKP1Cbi0oeyKl6uB_gSyr1QUgqLFGdhatYfqBRMZzMyVSzOcEj7lFv8AZVufRf8VD0KxsrcMJHMnrACgHy8KZRQ0dmpc8HMeYKBVGxQNnbaxi3gcXB3iz9tt9RzVS9ZypSkArPhrrlUOvgczJXHpA2Debsv8QHuAu2mub0QgDxrNUQ.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Whey Protein Concentrado 750g Growth Supplements Baunilha",
+        "preco_de": 204.0,
+        "preco_por": 146.0,
+        "desconto": 28,
+        "cupom": "EQUILIBRIOML",
+        "descricao": null
+      },
+      "chave": "ml:MLB78932687",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-concentrado-750g-growth-supplements-variados-sabores-baunilha",
+        "MLB78932687"
+      ],
+      "msg": {
+        "id": 225782,
+        "canal": "lobaopromo",
+        "texto": "WHEY PROTEIN CONCENTRADO POR ESSE PREÇO?\n💪\nWhey Protein Concentrado 750g Growth Supplements Baunilha\n💵\nDe R$ 204 por R$ 146 (-28%)\n🎟️\nResgate o cupom:\nEQUILIBRIOML\nLoja Oficial Growth no ML\n👉\nhttps://meli.la/14FMqTs",
+        "foto": "https://cdn1.telesco.pe/file/AjQf9ioP2tAUeOMnuuYCqyH7PbVkGU_9O0cii8yN5eJWm_uRy-H9gQSmEXxe6eASwyRIkA4Xk6HOB2MQoW4qeE1Jxj7riBodsL93ga7esfdKtqHYT-r-flH4uIavQJ2-aMj-K0ZXA8m2oAkHYrTFs59lU4habCkHEskqQ7vRElv7qyVflal9sviTBNMDugbPaZoXjL5WcJTxrjQ7qFVODULU6urkDAVS3p5z0VpFupo4PN-uUaphncwvqR9UayIG5RltYzlS4TNPgQwcY-ZB6PFKzm-up1Z4IUIw5h1Qiqx9HaztQHgBNjJogFmRqMRuPF6STqUAJbxpzMtYnh4Eqg.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
     },
     {
       "dados": {
@@ -625,10 +670,10 @@
     },
     {
       "dados": {
-        "nome": "Aparador de Pelos Britânia BAP21P Multigroom 7 em 1 Bivolt Preto",
-        "preco_de": null,
-        "preco_por": 94.8,
-        "desconto": null,
+        "nome": "Aparador de Pelos Britânia Multigroom 7 em 1",
+        "preco_de": 117.0,
+        "preco_por": 94.0,
+        "desconto": 20,
         "cupom": null,
         "descricao": null
       },
@@ -639,12 +684,12 @@
         "MLB25202144"
       ],
       "msg": {
-        "id": 71014,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nAparador de Pelos Britânia BAP21P Multigroom 7 em 1 Bivolt Preto\nR$ 94,80\nhttps://meli.la/1STmyss\nDA BARBA AO CORTE, SEM TROCAR DE APARELHO\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/ouBz6c_HSLEsr2Sqksig0SWTRKFENQLaAfmIQw0yonXGyNzib4VQkn0Sg_VdPgG1JsV8p7LsoMq6Sfm22dgb5yi7FGFau4Tgk34aiUkaW0wT0ifQdxXtiDopAPguSA4K3WQzk_8dY3pcq0MOAmofqy-PW_9o4STaPXPKgRWiSZeK05Io6W_6q95bAomXnsCzVAaMbpsBV_iCzg6hJG1hLEYIrHFqgUWmI2KBtr5vel-wZPuPDcrpF5kWJzmz1I-Y7zTi4CmngSXB9JiGc-fsv_a-HzHMYF6btC8CLmoKwZADsSCCC8riaViF78w3S0kTXGG95fFgS1Pu24e8UxYx3g.jpg"
+        "id": 114457,
+        "canal": "tudonapromo",
+        "texto": "7 EM 1 DO JEITINHO QUE O DURO GOSTA\nAparador de Pelos Britânia Multigroom 7 em 1\n💵\nDe R$117 por R$94\n🛒\nhttps://meli.la/1Aw5Z16",
+        "foto": "https://cdn1.telesco.pe/file/sAP2kaXJr4sVj98ENfrxcdrcS3-R2cnffIbWBRe-ezMcVNpds4c0Fdl2XkaAJ_s3l3tdUI4WCqVYPM3o6bodqg0_Pop3p8SMlYEKjgda-Je4oVAt4bmaNIjSJyVN9LGGU9QtbX0oBl-zP71z3xTTdrxa_Q0NhpuvFZC4RUW8ORher267Lu7IAO34b_oC_wjC77OX86tOqedrzvLQ0pCOP2J1gjyDaqWm8b-g3b61KnvoQmVNNdj794eGhDaKAn4P95T1aNMvF8RJNFbVg_iVg7xKdS8YUUEOTbVBCgWltYVYlOVjPo5Lz7EXcmtcdYRd2WvhV9e77v4tCzL0gPbtWg.jpg"
       },
-      "quando": "2026-12-13T12:00:18.965741+00:00"
+      "quando": "2026-12-13T12:40:18.079805+00:00"
     },
     {
       "dados": {
@@ -849,23 +894,72 @@
     },
     {
       "dados": {
-        "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml",
-        "preco_de": null,
-        "preco_por": 39.51,
-        "desconto": null,
+        "nome": "Reservatório Dispenser Geladeira  para Água 5,85 L Plasútil",
+        "preco_de": 94.14,
+        "preco_por": 59.31,
+        "desconto": 37,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B07F3RN3GB",
-      "loja": "amazon",
-      "dado": "B07F3RN3GB",
+      "chave": "shopee:19299229463",
+      "loja": "shopee",
+      "dado": [
+        "648928964",
+        "19299229463"
+      ],
       "msg": {
-        "id": 71025,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml\nR$ 39,51\nhttps://www.amazon.com.br/dp/B07F3RN3GB?tag=bsc034-20\nCONFIRA ESTA OFERTA\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/KWQYQzU1D1IbMX3VARmpXAZGPuW3I27kMEEJ36KA15BDan3Rp_kYRYlIg7h5GLIY6L-deVNA107_HcpMF-_XguwJd3j8RHIbGJQKxtq1-YHV0IYT0m15rAFVeDJijCfU92DJzPCyURr-xU9Q9QlgQKzbh7DackrAvfRoZawKqzWhJFynwb-NdsEm3YfAOiMdduIMuD3hDxO3LofQvycNFEZy9wVVm9FgXAzXsYGTW9tyDjnndkwRDXg3wIqgOcqUcPgvd36X5Sd1ol-H41MFckKfivKDsJDUrlUSf5kS8zXTJ5fX-8WP0hzoDXqSIV7BSH-h2KOlTlQAHfi_dPUVZg.jpg"
+        "id": 201135,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nReservatório Dispenser Geladeira  para Água 5,85 L Plasútil\n💵\nde:\nDe R$ 94,14\n🔥\nPor:\nR$ 59,31\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/1Li4k4yJ0L?lp=aff\n> Utilize o cupom\n10% OFF\n— 𝐫𝐞𝐬𝐠𝐚𝐭𝐞 𝐨 𝐜𝐮𝐩𝐨𝐦 𝐚𝐪𝐮𝐢:\nhttps://s.shopee.com.br/5qAU6LlA8j\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/q7riP4zbsBvag7eeya5NiG35c6g7icTr1lYnfyHHP4JOlKLsx5WUsxpKahcDsns1z_FvSs7CT30qgsmPA5TEM7Th5tIpMzj2TylGTzQ3W3myaNmHAnkUQuzwFUQBW2n_MziFbIiqDDXdFkosux_Uzqulhp-g9jqZdC4PL9hq_QqLW7DE_vtv39l9OHXkAazyNgu_IXwgxGZAujviRohHiMG_xgoDS2p4jhyPBk6dVo_Fv3Vcx6G5VAkIX0iPUkbiy8d3uhSCD5BsVCivLsL-nBJKdNek8tnLLwo4VRPPmFeatONKieLul8ySCw7I6aos0Liy6IMVfbrgUlNcZteidw.jpg"
       },
-      "quando": "2026-12-13T12:30:18.258807+00:00"
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de Som Bluetooth Portátil JBL Boombox 4 210W RMS Preta",
+        "preco_de": null,
+        "preco_por": 2149.0,
+        "desconto": null,
+        "cupom": "CONFEREAPROMO",
+        "descricao": null
+      },
+      "chave": "ml:MLB53924359",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-bluetooth-portatil-jbl-boombox-4-jbl-pro-sound-ai-sound-boost-210w-rms-ate-34h-de-bateria-bass-boost-ip68-auracast-e-usb-c-lossless-preta",
+        "MLB53924359"
+      ],
+      "msg": {
+        "id": 71031,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa de Som Bluetooth Portátil JBL Boombox 4 210W RMS Preta\nR$ 2.149,00\nhttps://meli.la/1SqA4wa\nUse o código: CONFEREAPROMO\nCAIXA DE SOM PARA A FESTA NO QUINTAL OU NA PRAIA\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/qV5ccBXWtY5w8stTqT6ABdNdLuymVVcjO3UsOSHSVWYJXMyROjl1AeIFmDFw1DXF3hi3Y6UNrNOKIqWulFvGT6zhGjuwKwaYilmExxxuwYyFEuS1KmhcVmF2ADsqc1ZzXWT_lMfTjjsb9bmoYw0-mEOOqZUau3zlS6kuojfkyjzT2Uy2fFSiBT-X7WghmjMXRio99clWr4YIOGtPIDBm3LZO5974lkehOsUDjkp15QN2mtexTiGJPqRkonopkmLBFQdWf-ysAC2mRztXgI-_S3GjnNxkWY6yra9rGy8OaBn9Myl6FAAyOFRkWwcbM2_Z35Rb3ndxJfwyD318vYhzPQ.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Sapateira 1 Porta com Espelho Paris Fidelitá Branco",
+        "preco_de": 802.1,
+        "preco_por": 464.9,
+        "desconto": 42,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22798705540",
+      "loja": "shopee",
+      "dado": [
+        "1072763470",
+        "22798705540"
+      ],
+      "msg": {
+        "id": 501479,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSapateira 1 Porta com Espelho Paris Fidelitá Branco\n❌\nDe: R$802,10\n✅\nPor: R$464,90\n[no pix]\n🔻\n42% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/AKctSdhEqM?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/k31eUCL0PTOO_4PKXMRbcQWhXe8mkpsqiM01SdoNoUdbHmuJbM1n3bfvzrXt4ntG22iz9R1M4hTNSf9y_pOSWi3gTzHyE_TTl9I8Sl3Rg4UDNs8hYN8CcqmbwrKbe-L-DBMVVSo9fFFQ1BMCgyR38tQABDd182276vaPmkwllGkcbT8Uqzw8NsmZvcdaXIhfeKxb6EFP4qXNic2tFta3EzGgD7n0QK_Pj4sU_99KIClWvcjdmtQzyhBXBvWl_CFjBk9UoqLM1lYg5TM7D3ujuSI6ugW0yzz4Ui1iNRvrXc3TEi64g4aF5KXYQT4ENNspZpds7gKx8PUy5lKXrIzwlA.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
     },
     {
       "dados": {
@@ -889,6 +983,52 @@
         "foto": "https://cdn1.telesco.pe/file/ai8_Zuw6Ise5JhhL5UDzxLuq3R7a1Yfn_Gbup8zzm1zrd4TwHMErjQjoWslLYtNrhwJ8JDVAWfDxRD3BdEUBxjrgbIgbRkxn-qX08zrmv41xWAbys3Dv6xWH7vAhxW9Aa4eJcPg6soXXRFKOiD0wZooISSjwUs6KOp0u5ODvpfE1pNt05x5dc1ioE9LPbsah2Eq0KquJD8FvODVhoPWYg6R1RhE28pb3zEdhsT1oWLkzCw3uKXkB484q-GNDO5dNw-h1FY8cNgktxu40yiFAg38BoEkxNfOI-kp3GqTRH8ZFVUvyC_9oeisGLO5DlhtZlsp_cQR_Z49rn1LIKr3BBQ.jpg"
       },
       "quando": "2026-12-13T11:40:30.230904+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Malbec Desodorante Colônia 100ml O Boticário",
+        "preco_de": null,
+        "preco_por": 161.92,
+        "desconto": null,
+        "cupom": "W9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5796642034",
+      "loja": "mercadolivre",
+      "dado": [
+        "malbec-desodorante-colonia-100ml-o-boticario",
+        "MLBU5796642034"
+      ],
+      "msg": {
+        "id": 71034,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMalbec Desodorante Colônia 100ml O Boticário\nR$ 161,92\nhttps://meli.la/2sdVKhq\nUse o código: W9MELI\nPERFUME MARCANTE PARA O DIA TODO\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/czYecQhheB4J_14UYaZeSIb_CVj7Zvm3rdRXEVo0iaJjb1kQFn3v3Kx7eRor0X2SFAa6E1Ws_FiKCf1yEqkcosrSneakcFy_NF2T3k31ibw9SWoyOlObca1tChJ3ABUVDKLnbwUmJkGEXpeizJbZC5agW_Aw-jc3LrO0SgRf7TGdeKiu15s8buFwdJ-2VZ4KJfQdkdM2CCosISMbdmPVDIGNsUR5V3Fq6DUbMhJ_F-_Zwq4ON_BPKmCmcxDJ_cuucfytwIt3PZtRUOSCkchO6NF3MFQGFNdzV13PNGFC2iqHr6KCEnABQrcOVQ5KoC6R2BCSqJGwLyF_pWlzg4EddA.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "The Blend Saffron Eau De Parfum 100ml O Boticário",
+        "preco_de": null,
+        "preco_por": 279.1,
+        "desconto": null,
+        "cupom": "W9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5303834895",
+      "loja": "mercadolivre",
+      "dado": [
+        "the-blend-saffron-eau-de-parfum-100ml-o-boticario",
+        "MLBU5303834895"
+      ],
+      "msg": {
+        "id": 71037,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nThe Blend Saffron Eau De Parfum 100ml O Boticário\nR$ 279,10\nhttps://meli.la/2fqjRDt\nUse o código: W9MELI\nPERFUME INTENSO PARA CADA DIA\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/HQ3jYYt7V_kkoXG9MLUGFmdlP0-V27-ahT05I_O8XuwSdGjGLljDvKdkKcIpvAmmWe9eWEd5G3GrVeVuaoflVdiJWQ5_n8-DKzQoNYTmwKa2K0IPvTBWjfazeV94YBphfsmnl-bfwk4rvG6zijSsxBcoz_OrZZ9HjF_ct5ucGGqaeB3QrvRoBlvUacT6aYl4A05YclI3twd7W7Cee5UW4-UTNZpL2tuh2DP2ZI-WSQmJEDoA1NSAabsubBdEymJZCpp6Hgg2JAtx8hikmpLf-nauLRbha6L8QSymq8gjihvRlfAdynHpL64FFeKHTwPExQduMRylOpSUojoNVR1e2A.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
     },
     {
       "dados": {
@@ -955,6 +1095,26 @@
     },
     {
       "dados": {
+        "nome": "Refil para Escova Elétrica Oral-B Precision Clean (4 unidades)",
+        "preco_de": 96.07,
+        "preco_por": 57.58,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00WQSFO1E",
+      "loja": "amazon",
+      "dado": "B00WQSFO1E",
+      "msg": {
+        "id": 225778,
+        "canal": "lobaopromo",
+        "texto": "TROCA A CABEÇA DA ESCOVA E SORRI SEM MEDO\n💈\nRefil para Escova Elétrica Oral-B Precision Clean (4 unidades)\n💵\nDe R$ 96,07 por R$ 57,58 (-40%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az00dE0bjqrN9",
+        "foto": "https://cdn1.telesco.pe/file/CDwMFRp4W097vyarZ3PkwlpxileTlw5mVK4JNmhv5J7VtlgU22KttE0vBj2DebfnRAxQ5Sk1XYruxTucG-7jmq8Svw5nWJxsvrL4aYArI8UC_glZMpDlxG5ZbYNYjec4NegAxnigBR8Bv84KAepSbpTphgbEYqsjy_X2rm238lwdsnQPOkdIKMmeFPC9ZAgtXiI_SQ-kawYoZiSF2LPq2e70iiJ7T7WB_r-TDtA5EM6lbdN31XqrVbmFmzgk8FuPXdbsJQRUdBdv4E40x_HuJvD5FAlXgnRy6cywrA-2q8MPK0ewsjWX3OwOL_Xz16fmdE8RHqhZ-2f5jLVelx1JZA.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
         "nome": "Grani Amici Panetone com gotas de chocolate",
         "preco_de": 40.0,
         "preco_por": 24.0,
@@ -972,6 +1132,26 @@
         "foto": "https://cdn1.telesco.pe/file/qIGFzikJtq1ZRGCCrN4tUhv0wD7qu3d68nAdPNpgVQYcsGsNh8J_M9AAWJ2qcl5MgZGQAqELhl4jrQed19Z476aFyeGDmsgoDK8DNemV-Q3R7l5KVC44wp1VEnnKPQoDfv0QnNs7xRlvaKtYOfsQulpZ0_-MHYgy1Blm2R1vtINaNFKL4cD_rvh_7an3G1HXoBx5UEE8AcgSgO0gD5NRDKx60KlT4m_UzIaa48cPwaYFHpHf6cO1Q40QjbZhyJRunZRAySS_JJCe5venWxV8mwJmyc-TqtX4lL25xXuSdTf3rUpBGErNPDZXlNXGi5Fw4erLCRRhnoEd8T8nB1bitA.jpg"
       },
       "quando": "2026-12-13T12:30:18.258807+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Hellmann's Supreme Kit Ketchup 390g + Maionese 330g",
+        "preco_de": 32.0,
+        "preco_por": 20.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DJCJP1PB",
+      "loja": "amazon",
+      "dado": "B0DJCJP1PB",
+      "msg": {
+        "id": 501475,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHellmann's Supreme Kit Ketchup 390g + Maionese 330g\n❌\nDe: R$32,00\n✅\nPor: R$20,00\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B05alNDg3\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/po_IogbLfomzrjqJYMaKmIosQZulftiIFXRtaxtYEQvkOLpc7vU58EmfBoSxiJAOTd1f3w0Zvv-7VRBox6ScwBUqbucWxr4o7Lhg9y76qtm75hOemUa__14QVvrRPZWkPq-JZ--yvrt6Vqarv1wuSe59gP6-HxbkoqkNDdDjBtUrEtl2MDLYS24OBuw8Lc51PhfqxV1UvivLmFa3uqS_0GhKa-2HwvhL9O2NSO6HPTfycM5rAMHjG1kPC4B3w5d4bCA3N54qtacHZpJEB3cL9j7ALSpCM0cc0MsPWECiHZVWtqMIyzQ-hqVxDtm9bpSIXFWjU14QzRq7ehtV853_wg.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
     },
     {
       "dados": {
@@ -1018,6 +1198,29 @@
     },
     {
       "dados": {
+        "nome": "Men Only Desodorante Colônia 100ml",
+        "preco_de": null,
+        "preco_por": 107.91,
+        "desconto": null,
+        "cupom": "W9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB20710836",
+      "loja": "mercadolivre",
+      "dado": [
+        "men-only-desodorante-colonia-100ml",
+        "MLB20710836"
+      ],
+      "msg": {
+        "id": 239426,
+        "canal": "grupotempromo",
+        "texto": "Men Only Desodorante Colônia 100ml\n🔥\nR$ 107,91 no pix\n🎯\nUse o cupom: W9MELI\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/h54nJKKm5p?r=1",
+        "foto": "https://cdn1.telesco.pe/file/UCb1y-t8BKG__KYBh083A_hfGHhhjHwsjRThTRQQllLjeGOH078RIvzR4iiDXW9Tz3wsAgrsZMknWDt3iu-_H8bvsMtehv3XZb7ccpE7K6hFXyHnf8Y58I9y3Vt0G801SNnnO42W1QqGLnkDLKt0zf8TN_mgmxHETOtaobR8PJiMoYFtQgbXgi-EJH9HoTR5jK4zBZ3cKvVy8uBie6Lzt7fwmTqJv02DdA9EXQNf_20rDzCXdNIaYPeU8EzaI7rp3CebsaaG2OsHD8jjTiFuK_Pm3UrghkgB8jgfinOJtE-YHoTtwaDjpumpccp_iAYAtwC3p3Otykb-MztHWK7FUw.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cadeira Presidente HomeNow Columbus Ergonômica Tela Mesh Cinza",
         "preco_de": null,
         "preco_por": 295.0,
@@ -1061,6 +1264,52 @@
     },
     {
       "dados": {
+        "nome": "Mary & May Máscara Ampola Complexo Premium Idebenon Blackberry 250g",
+        "preco_de": null,
+        "preco_por": 154.11,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23284118830",
+      "loja": "shopee",
+      "dado": [
+        "920292999",
+        "23284118830"
+      ],
+      "msg": {
+        "id": 501476,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMary & May Máscara Ampola Complexo Premium Idebenon Blackberry 250g\n✅\nPor: R$154,11\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/3LT97722Nh?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/IiIhXdotwHXCsIfm1qqccjyGGX1u0tRWpTWY8YI9W9pynkZDG2bUNwvD5BRbuznNWxd7yM1h6YNOc-yVU4ZnKIVTCcq9KELNq6w3txgeCLEmlIi1GeWrS4D4i61laeAFfhFqRlgZ7PpABwISHt7yNB1hJ_96o-9IFejt9olc6d8gIFo9hwq2G4-XlyLyF0uvljOuKfksD-aNRRejLSA-x9HhPatXxJv1JEArLAI8_YagVr0_KYl4dj5diw6ZRcQacULZnWggI2QISxUNMXQG608Z-5Nm_LEEdI_CXqvULRfcIdwxPHDh2lxPN4q-zCCjcAwL0aX5ELOXWuzAb_eAKQ.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fonte XPG Coreshift II VE 850W 80 Plus Gold Preto",
+        "preco_de": null,
+        "preco_por": 364.0,
+        "desconto": null,
+        "cupom": "VANTAGEMHOJE",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5859280417",
+      "loja": "mercadolivre",
+      "dado": [
+        "fonte-xpg-coreshift-ii-ve-850w-80-plus-gold-preto",
+        "MLBU5859280417"
+      ],
+      "msg": {
+        "id": 71036,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFonte XPG Coreshift II VE 850W 80 Plus Gold Preto\nR$ 364,00\nhttps://meli.la/2XryQdT\nUse o código: VANTAGEMHOJE\nPC ESTÁVEL SEM SUSTOS\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/bsjDtBV1etD1azuopGpB_yVerpYCWPqPTvRdfegWdfmvO6sJDC4JG9Apya4JzUHmZQPp2W5wrxkaegSl21MGr3n7efErNxP79w3MyJVur5WyEtQPgbD56vIynT7z4bEdroTq3LDDhDWhSiY7hrXcOtqZBgc81K-P-KqKJNYbK1tAZXIRk8rIDSMZ_DW3Q5nZPn9lFCqD8CDFwq5pU_HTF4-KOYk_Opi34KPgVS4wab8Xifd3H4G06LpckEhL4O36JhtX_vnyo-anD8jubjpsJUWYr4OleCgYsr6rov8cHx5Ql88BlZKtUsvjAi0WnVlVDZXKM2KjDAWpWn4J2eEOnQ.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
         "nome": "Panela Elétrica Multifuncional Vermelho, 110v, Cadence",
         "preco_de": 209.0,
         "preco_por": 145.0,
@@ -1078,6 +1327,29 @@
         "foto": "https://cdn1.telesco.pe/file/qN9yLMCPUpLkg1opecihJnCJLFwaDLcAJ2wsLTP-by8rQVfGIeOtx03mC-G-9wZXtkP1TCPa8oVzjLWVkuTQarp6sCJlhSWtJIKE4fUMTG-dECYxQ-hhLMdCg8RCPoBaByvfdAi2dxbdidm5_qEEcpvnbMApY0u5T00DItlEStvhI-WGjaD3azLrjdswAOU8rp4OTNT352xV1KVyS4ojiQsLwgiiM0k0sGdcwyq01gwIRzORNir1OqrEWUQrvBogMpPl9z5hJSR-prFo_ow7O6Aawq8fobNhqFX8Kj5pOtxn3g7yVfjQoRowddGV-NwIEHrYK2zw-lY6-DAPv_LwCw.jpg"
       },
       "quando": "2026-12-13T11:40:30.230904+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mini Mixer Misturador de Bebidas Elétrico 2 em 1 Portátil Recarregável",
+        "preco_de": null,
+        "preco_por": 17.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB67146264",
+      "loja": "mercadolivre",
+      "dado": [
+        "mini-mixer-misturador-de-bebidas-eletrico-2-em-1-portatil-recarregavel-mexedor-de-ovos-leite-whey-cafe-espuma-shake-drinks-capuccino-suco-blackbom",
+        "MLB67146264"
+      ],
+      "msg": {
+        "id": 71029,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMini Mixer Misturador de Bebidas Elétrico 2 em 1 Portátil Recarregável\nR$ 17,99\nhttps://meli.la/1dVQcnX\nBATE O SHAKE SEM GRUMOS EM SEGUNDOS\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/okbPtYr_sC2bJ6E8lswV_hAwgcFR8ssiEMRAvjcurtPJ6cYUXOFjUQkLlvIdlGFp3FTPpZMxbKBeR69r5D2Ek6-1Oe5Vq5g1ci_OrQ1p9N_dPviN3KkKv4h285_Ygq5dPiSSN7tQxH3srO-pjYdtgKsUTFnERB6EG_ZejfIzYEA4v16_Yy_pPDbJbJOwUqVAPLAyjWc-cCq0W4g_4k5wzaH-SgKFrFjJgvbUkYroDngBhTFgfL8TF9dKSyFKwQekyc93_w-Bo7DwxijLaDubr-e_fw7uMszJXYSwMecdDkR1AA4r7Xs8yTORUx9eRGdSWv3LsstwlROsNvgUjjVr5w.jpg"
+      },
+      "quando": "2026-12-13T12:30:18.258807+00:00"
     },
     {
       "dados": {
@@ -1127,7 +1399,7 @@
     },
     {
       "dados": {
-        "nome": "Mesa Suporte Lateral MDF e Metal Marrom",
+        "nome": "Mesa Suporte Lateral Mdf E Metal Sofá Sala Quarto Decorativa Marrom",
         "preco_de": null,
         "preco_por": 64.99,
         "desconto": null,
@@ -1141,12 +1413,12 @@
         "MLBU4116085007"
       ],
       "msg": {
-        "id": 71018,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMesa Suporte Lateral MDF e Metal Marrom\nR$ 64,99\nhttps://meli.la/25ksfW1\nCASA COM CARA DE NOVO\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/HEhGBmbOqi5lqileHc--ozJ8Fsu2LV94BURBhMgZUwy_iu_Orlvnm3loq91yGSSlBPnBKKhGopOqKyzgY7kzx8ZMHkBS-YUtBn8ZjYcMEa_Ts7QOsqamOEWhQ5-mSWWPsATUe4YYf4SSkarnSFAEyfIiuXXdHu6mF_pJg0jhH_mYPP_hzvSpjt5-JgqAmR_uK2Q_K5OncOjVlrcsjKgcdt_0uVZ062vth1_KtGUkgWRC5v_YZOxON45pcpCD-P8UFN7IWpEtxJ1oTeGRPvxS4u3c2UnBi7Mu-Mr2ib3Zpz0uL4cV3I_mZBCh6q2ETd-ZI93tNuxvw2bdqyS_rAjpdg.jpg"
+        "id": 239421,
+        "canal": "grupotempromo",
+        "texto": "3 cores!\nMesa Suporte Lateral Mdf E Metal Sofá Sala Quarto Decorativa Marrom\n🔥\nR$ 64,99\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/1bj4JsfbKO?r=1",
+        "foto": "https://cdn1.telesco.pe/file/SooZeA8pMVCH0ercrIdGbuYPFR2snyfY7r8t-L1iq394yZkkLgyquI-chy40rXMS5HuZD3ch8FhDkpuWSsuJ1PFIYB_emfq9HRe02DamXqH3B1xl6zlGY6OukZrLHxSr1q_8rE8SHaDPoW-oiivnUfEy4zshXaOsFjqRBrEsHxtJygDTTlxBxGpC0cq-WJtN9gq30wksoxHUid-5tQoPADLsA-5AA4pEXoHcJkMi7mH38Ip9CUlqhwWSvjJJWAC0YAjY0fjMihj4FLCt1M41CfWJ6Lj8VaLfcyg13vhShSOSvRyDyJi24XmgpoSGqWkysTPUHGutly5ShYiu2qig8Q.jpg"
       },
-      "quando": "2026-12-13T12:10:19.479040+00:00"
+      "quando": "2026-12-13T12:40:18.079805+00:00"
     },
     {
       "dados": {
@@ -1411,6 +1683,26 @@
         "foto": null
       },
       "quando": "2026-12-13T12:00:18.965741+00:00"
+    },
+    {
+      "dados": {
+        "nome": "NIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml",
+        "preco_de": null,
+        "preco_por": 39.51,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07F3RN3GB",
+      "loja": "amazon",
+      "dado": "B07F3RN3GB",
+      "msg": {
+        "id": 71025,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nNIVEA SUN Protetor Solar Protect & Hidrata FPS 70 200ml\nR$ 39,51\nhttps://www.amazon.com.br/dp/B07F3RN3GB?tag=bsc034-20\nCONFIRA ESTA OFERTA\nNatal Chegando, Oferta 12.12 e Cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/KWQYQzU1D1IbMX3VARmpXAZGPuW3I27kMEEJ36KA15BDan3Rp_kYRYlIg7h5GLIY6L-deVNA107_HcpMF-_XguwJd3j8RHIbGJQKxtq1-YHV0IYT0m15rAFVeDJijCfU92DJzPCyURr-xU9Q9QlgQKzbh7DackrAvfRoZawKqzWhJFynwb-NdsEm3YfAOiMdduIMuD3hDxO3LofQvycNFEZy9wVVm9FgXAzXsYGTW9tyDjnndkwRDXg3wIqgOcqUcPgvd36X5Sd1ol-H41MFckKfivKDsJDUrlUSf5kS8zXTJ5fX-8WP0hzoDXqSIV7BSH-h2KOlTlQAHfi_dPUVZg.jpg"
+      },
+      "quando": "2026-12-13T12:30:18.258807+00:00"
     },
     {
       "dados": {
@@ -1740,6 +2032,26 @@
     },
     {
       "dados": {
+        "nome": "Geladeira Frost Free Duplex 333 Litros Branca Consul - CRM40MB 220v",
+        "preco_de": null,
+        "preco_por": 1781.34,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G448L8S1",
+      "loja": "amazon",
+      "dado": "B0G448L8S1",
+      "msg": {
+        "id": 239427,
+        "canal": "grupotempromo",
+        "texto": "FROST FREE CONSUL COM 333L!\nGeladeira Frost Free Duplex 333 Litros Branca Consul - CRM40MB 220v\n🔥\nR$ 1.781,34  no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/LwTZgfwGpy",
+        "foto": "https://cdn1.telesco.pe/file/dfStrD8mKOEBLnNCdjCt9sBQVU-9YvvgL7v-iboixBHqoV6H7Ofnix-4tthdgQT657nFR7dThI6wA5jt0sfR2SBV2DMiYjW1GgrNAbWBU8qwsy1vkwTY7I-n0Kur3OQ9hB3Stz29t2wKPxjorcQlm5qfxqmL4vNCcgQtUhH1WnOdDEFQcQHhCiZt4pyEQCrBIu4QsTKG1FW4sThlKig9EhXIIuMtrdi9Zv1berUuGNA8SsllrXXWgbvSN-Ri-kPoZknWYz-sPNxMjgqjrf9h4qrdfigUG8C100pJ6BBD30dbC7fdFsK5AQHGm2T8VrEtY8IRVO_Y4WZkzJ_k8uJxbw.jpg"
+      },
+      "quando": "2026-12-13T12:40:18.079805+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ar Condicionado TCL Inverter 9000 BTU Frio AI Eco SaveIN AI",
         "preco_de": null,
         "preco_por": 1603.0,
@@ -1882,7 +2194,8 @@
     "ml:MLBU3460372802": "2026-12-13T11:20:18.917813+00:00",
     "ml:MLB48484383": "2026-12-13T11:40:30.230904+00:00",
     "ml:MLB61642613": "2026-12-13T12:00:18.965741+00:00",
-    "amazon:B0GSSDWRZJ": "2026-12-13T12:20:30.431891+00:00"
+    "amazon:B0GSSDWRZJ": "2026-12-13T12:20:30.431891+00:00",
+    "ml:MLB22336595": "2026-12-13T12:40:18.079805+00:00"
   },
   "threads_postadas": [
     "t01",
