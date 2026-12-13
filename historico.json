@@ -12,10 +12,10 @@
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70984,
+    "promodeal": 70985,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201113,
-    "lobaopromo": 225720
+    "lobaopromo": 225724
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -411,7 +411,8 @@
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
     "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
-    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00"
+    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
+    "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -471,7 +472,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1248,
+      "lidas": 1249,
       "aprovadas": 655,
       "postadas": 7
     },
@@ -489,17 +490,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2119,
-      "aprovadas": 1041,
-      "postadas": 51
+      "lidas": 2123,
+      "aprovadas": 1044,
+      "postadas": 52
     }
   },
-  "ultimo_post": "2026-12-13T10:00:20.102058+00:00",
+  "ultimo_post": "2026-12-13T10:20:25.689776+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -507,9 +504,53 @@
     {
       "loja": "amazon",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Nivea Tônico Facial Controle do Brilho 200ml",
+        "preco_de": 32.0,
+        "preco_por": 17.37,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00D76IEJS",
+      "loja": "amazon",
+      "dado": "B00D76IEJS",
+      "msg": {
+        "id": 225723,
+        "canal": "lobaopromo",
+        "texto": "SEU ROSTO NÃO É ESPELHO PRA FICAR BRILHANDO\n🧴\nNivea Tônico Facial Controle do Brilho 200ml\n💵\nDe R$ 32 por R$ 17,37 (-46%)\n↪️\nSelecione \"programe e poupe\". Cancele quando quiser.\n👉\nhttps://amzlink.to/az0WM278vZwgU",
+        "foto": "https://cdn1.telesco.pe/file/ElHogwOConYY4VNvAWyab3CFLd-SwQEVpAyLN61WM8H5AcdRsJblh7a-5aNrlUztAJJV5fVuGBM-N9uGrnBVzFnQsKgkq2kSZgUExt_VYi94R2c7wcddFlaHNuGCdOWZdjfRJgMx3xdObUYi-8q3812XsImQ3cM8oRbYFpW1Wd6vTuVTVYDfebweLcbmDZ-9McSbQL6IqhTJhBcMsDH7KqaKD-_Xrfv3Iz7wYPISCihSij8Il6gGVWpsUxoGOIPJqdQfmZgp5nChJjZ0YGNqQIgNNOGY93uxjbpYXNtXYqjoN0J1JMQ0tMEbmGlAejf6usgULS_vt7aGe7DDIciNdQ.jpg"
+      },
+      "quando": "2026-12-13T10:20:25.689776+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pasta de Amendoim Dr. Peanut c/ Whey Protein Bombom Italiano 600g",
+        "preco_de": 48.0,
+        "preco_por": 35.7,
+        "desconto": 26,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CN9NZB43",
+      "loja": "amazon",
+      "dado": "B0CN9NZB43",
+      "msg": {
+        "id": 225722,
+        "canal": "lobaopromo",
+        "texto": "DOCINHO QUE NÃO PESA NA CONSCIÊNCIA\n🥜\nPasta de Amendoim Dr. Peanut c/ Whey Protein Bombom Italiano 600g\n💵\nDe R$ 48 por R$ 35,70 (-26%) no Pix\n👉\nhttps://amzlink.to/az0uq4jOgUZRJ",
+        "foto": "https://cdn1.telesco.pe/file/eeWCy9yGfTiMXeICfdEbhppTbg5kLNW63viMWy02WGaYhVTYe73XYN9yTbu8U-r-KWzi07-VqmXEICP7mJ89phmRNi2ukTtxuUHm6voShP7qBvqXOe0AzTcp8hHSY1Q7-147CDP2O8hXy4ttwuZQ-lYjZFETLDXaQxbMihQvGqTbBoCoGALCIYhsy_l6mJtIYA8iNaODnkxiW2wqY2QQrGQRLBBSKOivVVx-uCLMWq1CltvKTE_7iH4z34y3smdpEPw2proWGiZiSg2vJWkoGFL-tyjpnsee42J8NLOt2XxjHaZ1VBgz5_YOLvQvtxgtVAcMWY-R4zhaboTGt20msQ.jpg"
+      },
+      "quando": "2026-12-13T10:20:25.689776+00:00"
+    },
     {
       "dados": {
         "nome": "Multiprocessador Risma 2L 250W Aço Inoxidável",
@@ -555,26 +596,6 @@
         "foto": "https://cdn4.telesco.pe/file/tfzNegMuEXUlXrW0OuPwg2x2L6C1wgnuYx2Erkd0or0WEHg0dOO_7biaisYVAqNPNM0omuPFbsNnNjOFVrhQX32P02hDN4va5u2TBC6XKFLIJNxD5hX11Xv1pwVeakiNn60EXRThBhgLwONYtoyg4GyrhKb5sNzhhJfBoNvoXzoSaklWPRNRjoSdeES0q-OlJ_eumUQ8LVFUY-M1jZfDrrF0VbHDpv_p75KLlE7nnNNvhj04gfxNB1B01KDJ1oA8ino5Nom71CCa_9zhsaRQo4GNORYiZwLzzlClJe6BxMVLQLOPYO0upVthC_B20wWKK3HVD4Yv7FHtO0d8Urc6LQ.jpg"
       },
       "quando": "2026-12-13T04:20:31.407896+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartphone Motorola Moto g86 5G 256GB 8GB RAM Tela 1.5K pOLED 50MP",
-        "preco_de": null,
-        "preco_por": 1895.03,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FCYP5FB2",
-      "loja": "amazon",
-      "dado": "B0FCYP5FB2",
-      "msg": {
-        "id": 70971,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmartphone Motorola Moto g86 5G 256GB 8GB RAM Tela 1.5K pOLED 50MP\nR$ 1.895,03\nhttps://link.amazon/B05rohfHl\nMOTOROLA COM CÂMERA SONY PARA FOTOS NO DIA A DIA\nO precinho tá chamando! Cupom e Oferta Boa 12.12 na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/a-9Yb0jzApTG3Afzl8V9en71RLpdRcktgdBtxQoiqvjP4GGpPLsJTgklldfOx77jz75RlOMkDIhaacKDuVxhmw19ADptHXw2Q9sIMXaLI-h9gS3ORueFX6MJIlFxpl0AoaI1Yag_6Kv45BmFGridYpMoPgoXjIhTmn2FGOek_sb1OUhBQQFwn4HPB38uf1CRUsfm30dOkZ2Af7_LbcFmhxeHsKu0cW8nKT2rSPc7DFuGzkvZc5Md78X7jQKj-tstZaFfC5goFOxPxMkxF6TP2DIB9LNuQCpHJcMxBsN9yFyZlUbXAtGvkRBq8iRh5OLs_ccWg29Lbb6rjoxeTW0aZQ.jpg"
-      },
-      "quando": "2026-12-13T04:10:22.166137+00:00"
     }
   ],
   "fila_postados": [
@@ -693,7 +714,8 @@
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
     "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
-    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00"
+    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
+    "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00"
   },
   "threads_postadas": [
     "t01",
