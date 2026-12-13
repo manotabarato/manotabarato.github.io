@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 14983,
+    "achadosdotb": 14984,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160061,
+    "nerdofertas": 160067,
     "achadinhos": 58483,
-    "ninjaofertas": 46674,
+    "ninjaofertas": 46675,
     "ofertasrelampago": 61937,
     "ofertasdodia": 501418,
     "cupomorg": 612,
     "tudonapromo": 114453,
-    "promodeal": 70965,
+    "promodeal": 70966,
     "grupotempromo": 239402,
     "grupodepromocoes1": 201113,
-    "lobaopromo": 225689
+    "lobaopromo": 225701
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -403,7 +403,8 @@
     "ml:MLB23930598": "2026-12-13T02:00:25.609489+00:00",
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
     "amazon:B07FN1MZBH": "2026-12-13T02:40:16.736310+00:00",
-    "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00"
+    "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
+    "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -421,14 +422,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 566,
+      "lidas": 567,
       "aprovadas": 146,
       "postadas": 2
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 738,
-      "aprovadas": 386,
+      "lidas": 744,
+      "aprovadas": 392,
       "postadas": 2
     },
     "achadinhos": {
@@ -439,7 +440,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 327,
+      "lidas": 328,
       "aprovadas": 114,
       "postadas": 1
     },
@@ -463,8 +464,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1229,
-      "aprovadas": 647,
+      "lidas": 1230,
+      "aprovadas": 648,
       "postadas": 5
     },
     "grupotempromo": {
@@ -481,17 +482,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2088,
-      "aprovadas": 1021,
-      "postadas": 46
+      "lidas": 2100,
+      "aprovadas": 1030,
+      "postadas": 47
     }
   },
-  "ultimo_post": "2026-12-13T03:00:21.678633+00:00",
+  "ultimo_post": "2026-12-13T03:20:18.042179+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "gamer"
@@ -499,6 +496,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
@@ -547,6 +548,29 @@
         "foto": "https://cdn1.telesco.pe/file/DJH0HW_No2iZ8JDcdCRZIZsn6zJRP8eTnCZ0SGzVX8c4InK0OBrsMAUJKxzKP_VaIeYihpssvbTJ4eWOGenjdRAZTEChrBb7XNJr5_yD6QVqU58KZRSvp1zdr4jJUD5fE-BVe9jwPdXE57j4nRacFXB9w0OIh1yL8d6g3_T3IxLBdGh2q3iG9zvBu44wPW1NlHPI5GXbsiPXucBmhIX1lLHQShjavq2KluKXaj4FuYO7ov4YrNfizj3Y88ieVD6t4yCamYI2PkyDZzonRdKkvEPK8Zh-Bs8EWXFTMqY8GKlNWpZBBukmM-LYWv4aZ9N9qrFOY-3CZ2Z8IJm46zYRRg.jpg"
       },
       "quando": "2026-12-13T00:50:19.746468+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Puma Flyer Runner Mesh Bdp",
+        "preco_de": 350.0,
+        "preco_por": 199.0,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3806655487",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-flyer-runner-mesh-bdp-puma",
+        "MLB-3806655487"
+      ],
+      "msg": {
+        "id": 225701,
+        "canal": "lobaopromo",
+        "texto": "SEU TÊNIS NOVO DE CAMINHAR\n👟\nTênis Puma Flyer Runner Mesh Bdp\n💵\nDe R$ 350 por R$ 199 (-43%)\n👉\nhttps://meli.la/2kVAUvB",
+        "foto": "https://cdn1.telesco.pe/file/qyTvRZPsJtfvpOnFRWYJvXw6_Ww2Xd11eXNci8PTrBysrLrEgzGbi88KwnB_iOYqBjMejOaLr_2eOSjGX9RZiyc_-FUMrfrttK6mGSfw1G2yPXeiFvz1xPfh3wRA5x_sjgoOY5AnflYBm50UP_e_qkKhGdJinSw3ceA9X0x2ebotPNckO32MeqF-w60glo7j-w9z6JBP9h9GebD1pcIrtf30Mgw47r-cq7XSaLTbbbYJ0POKNtDgGBzvDzzJ3IQ6eqNX2os9URXEcHqNAZRgNQ9GI9Z3Ki_RdQa7mOFnEVF341UiDhtV5Edf_vOMwWSc3q6KIduDlolLIzK4IzLAbg.jpg"
+      },
+      "quando": "2026-12-13T03:20:18.042179+00:00"
     },
     {
       "dados": {
@@ -1029,52 +1053,6 @@
     },
     {
       "dados": {
-        "nome": "Tablet Vaio Tl10 128GB 4GB 4G + Teclado Magnético 10,4” Preto",
-        "preco_de": 2201.0,
-        "preco_por": 1103.08,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:53457967672",
-      "loja": "shopee",
-      "dado": [
-        "564780452",
-        "53457967672"
-      ],
-      "msg": {
-        "id": 501144,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTablet Vaio Tl10 128GB 4GB 4G + Teclado Magnético 10,4” Preto\n❌\nDe: R$2.201,00\n✅\nPor: R$1.103,08\n🔻\n50% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8AYNqca3u7?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-12T21:10:18.209723+00:00"
-    },
-    {
-      "dados": {
-        "nome": "2 Rádio Comunicador BF 777S 16 Canais Baofeng",
-        "preco_de": 200.0,
-        "preco_por": 82.0,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22397617913",
-      "loja": "shopee",
-      "dado": [
-        "1252070618",
-        "22397617913"
-      ],
-      "msg": {
-        "id": 501150,
-        "canal": "ofertasdodia",
-        "texto": "💥\n2 Rádio Comunicador BF 777S 16 Canais Baofeng\n❌\nDe: R$200,00\n✅\nPor: R$82,00\n[no pix]\n🔻\n59% de desconto\n🎟\nResgate o cupom aqui:\nhttps://s.shopee.com.br/30qHhdu4ZQ?lp=aff\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/907UqfWkYe?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/WGgeZo9lDqGhY94EyGrqLnsiEJ7Lg74SJBxtvckdAbCAJ3CfWIi6jgeJF7hP1JG9pkeABxaugbbCWhEJcmUGFrL-2BHsNkwRzjuSflXaCvi04K_xPjDRran9ShWDSvqHsGY1-ykz4DjeWMoWnQwomcoEQLyMhCrjOShryWb0Sw21li1rYzjLd_mipjshYCFU5L5e9xzY4fOlpfz1bXaYXOQQ4dNPEe1xjChcqOTi7xQiJ40n3ffxYekzgxx9KAU_nKBTD6V3zfKqjC6wenPSf8jKb7mT5Tmfsw25bEKPJi-t696G05239_us__unRYO5L6t5Or_DuY77GAcjamGLQg.jpg"
-      },
-      "quando": "2026-12-12T21:20:14.610810+00:00"
-    },
-    {
-      "dados": {
         "nome": "Frigideira Funda Antiaderente 24Cm Wok - Tramontina",
         "preco_de": 103.21,
         "preco_por": 48.99,
@@ -1276,29 +1254,6 @@
         "foto": "https://cdn1.telesco.pe/file/ZdTTjcUX4QvHFIkRD9u-Y3FhJKktDGewAXO40cNpcZ2kV55xBZ-mkaPa7Pv6fU_DL0lpxBRU45_ryJr1Z2mdiAxKVF6LCe7-v4CVM5Ked5b3PbMEkw5Df5jpls5R7fXe1JMpY5fm6pDybQe5ttfeEthKarHd5mPQn48YRiN3hEASCD1pQC9JfA2CkZU5NmsCPCBRV87jSRe1Fj_RKH6dIy1II2ryOjLT02d2beihzEZvuePb2twYUKs3ZzPiDmAuImBnXeZgpNz-ZqWw-EAyWSw-iu88H0HuACNjxqWp5M8mGTjmFXuHmPvixC0Itjg_YOaWiAL0Kg3gRH3kISbL6A.jpg"
       },
       "quando": "2026-12-13T01:00:26.428250+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 T-shirts Femininas Básicas Algodão Lisa Manga Curta",
-        "preco_de": 297.0,
-        "preco_por": 60.0,
-        "desconto": 80,
-        "cupom": "MELIGARANTE35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3969114501",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-t-shirts-femininas-basicas-algodao-lisa-manga-curta",
-        "MLBU3969114501"
-      ],
-      "msg": {
-        "id": 225511,
-        "canal": "lobaopromo",
-        "texto": "NO PRECINHO PRA ELAS\n👚\nKit 3 T-shirts Femininas Básicas Algodão Lisa Manga Curta\n💵\nDe R$ 297 por R$ 60 (-80%)\n🎟️\nCupom:\nMELIGARANTE35\n👉\nhttps://meli.la/1FEccT5",
-        "foto": "https://cdn1.telesco.pe/file/ZzgYL2BQbDfuyxx32AslJIDoCbJVj3ZpeUUDriYd4e_QKvsDEg7n6r6JvRxwFkU2pckyDQjV3Q9NYrW6Q8JZshUUbM-KKKAPe33p15kiXFQTxsfMJpvWx6ydalLRLVQ-9m_JorIQXXyc0X5BQBj2SoYL8tmoVhFNiaQneyursBvlYm7bm2SoPKAyz2vpEAfA-ecEeMhUVXwa2SYHQDET7jf5Buxdmlv8aMDcy7TjMRJPeP4OqmdL2ykZStc5V0cGZuQxMKyFX-CHK7wqtiNURFD-WC6JOxyL_0JsPhx2ZW2PCR_ZYFreuncCy3QldsNGA39cliWQcN2afq4OQfJ13Q.jpg"
-      },
-      "quando": "2026-12-12T21:10:18.209723+00:00"
     },
     {
       "dados": {
@@ -1747,6 +1702,75 @@
     },
     {
       "dados": {
+        "nome": "Smart Tv Lg 43\" Nano 4k Uhd Thinq Ai Hdmi Usb Wifi 43un85cbpsa",
+        "preco_de": null,
+        "preco_por": 1565.0,
+        "desconto": null,
+        "cupom": "1212D4SH0",
+        "descricao": null
+      },
+      "chave": "shopee:53665376026",
+      "loja": "shopee",
+      "dado": [
+        "898761179",
+        "53665376026"
+      ],
+      "msg": {
+        "id": 160062,
+        "canal": "nerdofertas",
+        "texto": "➡️\nSmart Tv Lg 43\" Nano 4k Uhd Thinq Ai Hdmi Usb Wifi 43un85cbpsa\n✅\nR$ 1.565\n😱\n😱\n🏷\nCupom:\n1212D4SH0\n🛒\nhttps://s.shopee.com.br/7VHW6UxjGi\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/huErhxlBltYgylrqszZJ7Zasjhl7xXG7v_BSEpnasxfqZvIZ5tJ0Y_S3N3_eik6XW3eDBxg3HdBfzrhUL2Dwad7hfHf8rwYXmg-MGx6FkhPhy9mWhtzioctIGT9GJ2o-7GuzIr4gVQItV-w0URs0_R0aSVjQRw_kkhHx-wcwyQ8WoZx9qu6T5akbSovS41AIb0xy-zITMprv9LiWa13LsEetEQZbvZBZUmvOnXhEIsj7yelS3phe9TxNngIiyHlgi-jUnC0eE1qR6X8vUA98RKNIjOQsV3-02b1siczuy8xWPUjp3gH6a9DvbKs2pvL4vsGB2HrKzsdv1TXPz0CAtA.jpg"
+      },
+      "quando": "2026-12-13T03:20:18.042179+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart Tv Hq 43\" Full Hd tela sem bordas Android 11 design Slim Hqs43nkhm",
+        "preco_de": null,
+        "preco_por": 1115.0,
+        "desconto": null,
+        "cupom": "1212D4SH0",
+        "descricao": null
+      },
+      "chave": "shopee:23598349880",
+      "loja": "shopee",
+      "dado": [
+        "1388709282",
+        "23598349880"
+      ],
+      "msg": {
+        "id": 160066,
+        "canal": "nerdofertas",
+        "texto": "➡️\nSmart Tv Hq 43\" Full Hd tela sem bordas Android 11 design Slim Hqs43nkhm\n✅\nR$ 1.115\n😱\n😱\n🏷\nCupom:\n1212D4SH0\n🛒\nhttps://s.shopee.com.br/9V2dKrvWa0\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/S-O0vDrAN8HRUKcRjtmuPUtEG0AYJieMLiEpeFr7MLDd3XftlbLeGOdrPpzbMUWfyezWtyar9_jY_qKo7HDvUIXeSYhz0iC7Ikag-OOvA-JHdx61NUV1mpyv4fdFn0UUISmEqJldqofZPvTERTrrkpWRymnG2pcvuIKyTVfCr-eIzZZl_MK0edcpyK5nsLUIIhMK3Vf4x4vOOdd3ksrtoq6Q-4Hi1oRZ1y8IICazZ2zzd8YQC1sMEry2qKiLjLSPAjxKXZR9osTBwlYhYE9NMbWyOzfeRvPrKKzqfIGAi3E1kZaE6eV1SAtKOnvTtGRYGNQ0fgjRXSX_zmTSa2tXhg.jpg"
+      },
+      "quando": "2026-12-13T03:20:18.042179+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Philcosmart Tv 50\" Philco Qled Uhd P50cra",
+        "preco_de": null,
+        "preco_por": 1563.0,
+        "desconto": null,
+        "cupom": "1212D4SH0",
+        "descricao": null
+      },
+      "chave": "shopee:58275028909",
+      "loja": "shopee",
+      "dado": [
+        "811034337",
+        "58275028909"
+      ],
+      "msg": {
+        "id": 160067,
+        "canal": "nerdofertas",
+        "texto": "➡️\nPhilcosmart Tv 50\" Philco Qled Uhd P50cra\n✅\nR$ 1.563\n😱\n😱\n🏷\nCupom:\n1212D4SH0\n🛒\nhttps://s.shopee.com.br/A000sNvuVL\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/a1AozNEpHdLg0CKvTF-kZLQ78XfQNtkgrzEjKffbKzn9VAud4d0S5y1pcfNSdKZRKH521V9WMiBDs3C_LKpwQdNkcAIVn4mTwpU5XL5beyMvEt-FTeWxGS59IcWdjTn-mRTvoWA54xT-4hCCtId0NF02v8iXy71b5BQeUs-OCAr8kgqNe7tXl2m6tQwOcOV5-qtZvKcqmKaiIIQexQ7-FpokOcKb0Jq7hCchohl9DW9_RInsNiBipsxfg97CKdTU4TuRaB_d5XZQGUpUWRZG1I8XGZ6zGODiVWV-2gaTjuMa0HSr9XyVfUdW2pIhtR5pA-aLsdHw4XeUZRWmwIcvvw.jpg"
+      },
+      "quando": "2026-12-13T03:20:18.042179+00:00"
+    },
+    {
+      "dados": {
         "nome": "Console Nintendo Switch OLED Bundle Super Mario Bros Wonder",
         "preco_de": null,
         "preco_por": 1639.0,
@@ -1876,29 +1900,6 @@
         "foto": "https://cdn1.telesco.pe/file/elj_87NJsapKQLKm5OAGypyukov73c3L2dQASkUjVQmhxVhT3XMdsyM5msG7LwzUiT6yIYTEzKDAV2jh9adTSRv0hKliZQMxsYA4fwQTaqDvukvH48Far3SVQLup_4eBE-ZZ1Ji7VhFlWpcWfaHJFyjj0QpUKIA9-S0Brc4cMBOv2qSQlhEq4xsFKwtgGVaUB41nmS4O_YPEqV09aHhbExQKovS9v7n8NoNskNrxyfzH455BoXxt1KxaZsfN4VfLVtr-ssX7TxuTvuva2Wo4o7FZNZC_5Zf_UKfZD9EaA9_gaRoSJfnEgf29npye7a62zJwY_EgKeAHcsYjIKcTauQ.jpg"
       },
       "quando": "2026-12-12T23:50:16.252431+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Penteadeira Camarim Inova Nina Glamour Com Espelho LED e 2 Gavetas Branca",
-        "preco_de": 1099.0,
-        "preco_por": 384.0,
-        "desconto": 65,
-        "cupom": "MELHORESOFERTAS",
-        "descricao": null
-      },
-      "chave": "ml:MLB78887639",
-      "loja": "mercadolivre",
-      "dado": [
-        "penteadeira-camarim-inova-nina-glamour-com-espelho-led-e-2-gavetas-branca",
-        "MLB78887639"
-      ],
-      "msg": {
-        "id": 201022,
-        "canal": "grupodepromocoes1",
-        "texto": "CORRE\n🆘\nPENTEADEIRA COM ESPELHO LED\nTá dada por menos de R$400\nPenteadeira Camarim Inova Nina Glamour Com Espelho LED e 2 Gavetas Branca\nDe: R$ 1.099 Por: R$ 384 no pix\n💥\nUse o cupom:\nMELHORESOFERTAS\n⚠️\nLoja verificada no ML:\nhttps://meli.la/1UV6Fi6\n* Exclusivo Meli+\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/bYMTBjR_WEofKQNzqSkPfCAnKI2norTEvxTquyutEP177kQENVJb33_HACjOZmFsdXiD-VgTN3SiQuQRzIEhlt9EKg6FL83kx4c1K2E63sJKnIYXHK1ImL7eyyovXtlr4MJu9AEueNv267Z-xyBwQgf6QJ7yXEMTM9ZMZZROv_pxPueNpSmrK93XWMt6yyXuWg5tqsul3xVtYWWCMSvwkdm8xk68OSCttR29thjHrhgW36G2GI0cTX2BnM1THP-6XmEeCLX6iCqU_if3DK1rvUPAii0wFYIzMLeZISgsmnSCs5Tv0_n8l8YFRsPIH90YZLBaz5vTL7YAjzk7UnXsvA.jpg"
-      },
-      "quando": "2026-12-12T21:20:14.610810+00:00"
     },
     {
       "dados": {
@@ -2238,26 +2239,6 @@
     },
     {
       "dados": {
-        "nome": "Caixa de Som INAVA Bluetooth 5.4 - 12h, IPX6, RGB",
-        "preco_de": null,
-        "preco_por": 117.96,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G2H43MQF",
-      "loja": "amazon",
-      "dado": "B0G2H43MQF",
-      "msg": {
-        "id": 14923,
-        "canal": "achadosdotb",
-        "texto": "🔊\nCaixa de Som INAVA Bluetooth 5.4 - 12h, IPX6, RGB\n📉\n26% OFF\nR$ 117,96\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/fda\n✨\nBluetooth 5.4 com conexão estável\n✨\nBateria de 12 horas de reprodução\n✨\nResistente à água IPX6",
-        "foto": "https://cdn1.telesco.pe/file/sN_RVLngT3Yw1fN9AkloI83opDHMlIssAII_BrkHsRFr979-msxq0OQtF4TKIxvoXezlK2mAobRCq9otRXY9hxZ8p--j3b4FLnr75ZQEbfkYK3mxd6jDEdsUwHd1NykIXa-EO8h22opMRXjv_nAa3X5wTbY1LEYRHiKFMyhbWjb_PkcOsM15xVfXgZuytCf6cxoyhc3vyJYFbmi6xO6AxQOrKda_FoqTo61Urwiqg0t3gB3-HiXhv5GNpqoB7BzZJcp7WS6PlT_dgDbzJGrrolLG_H1ZGBjAqqnd1ToGZSDeiN15NBZVOw0m3-hWZdfsmEVocgPPtZOp98v3dfV8dw.jpg"
-      },
-      "quando": "2026-12-12T21:10:18.209723+00:00"
-    },
-    {
-      "dados": {
         "nome": "Caixa de som PROFISSIONAL IMENSO STUDIO X74 200W RMS Bateria interna e 2 microfones sem Fio!",
         "preco_de": null,
         "preco_por": 1380.0,
@@ -2278,6 +2259,29 @@
         "foto": "https://cdn1.telesco.pe/file/GqkQfumZo5LrpbfGNVXbwoOitobBIdWshsIF4mP1jeD4n5X6wfNpqd_1d0gMakpCVtyJVnmGGwbtN_2aJWDB1Jy0dXcVJar6twxRvsbnuugpKwrbn_5YG5j-TIXZc6aopF6RhBpauMhwdsPDN2wpn1LZk2VBuAa99iV04XunIHV_7LFRVelOetC-3faaRUkk-jQ8iirsgqFZuWFyzX-B_Jj1sH6JBzNHrDPBV8tx1iLMDux98TY6TzsK9sVVmhGkIJPlA75KDPrMHXy3t04Fs562zqEEBHROecNqq-3v-7G6Opf_ok61gbUpEIO5qpPgZ3r_8i0NevjsiYfGvZoLXg.jpg"
       },
       "quando": "2026-12-13T02:30:32.386040+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ar Condicionado Haier Split 12000 BTUs Inverter Frio",
+        "preco_de": 2044.0,
+        "preco_por": 1455.0,
+        "desconto": 29,
+        "cupom": "1212D4SH0",
+        "descricao": null
+      },
+      "chave": "shopee:58223814218",
+      "loja": "shopee",
+      "dado": [
+        "822103155",
+        "58223814218"
+      ],
+      "msg": {
+        "id": 225698,
+        "canal": "lobaopromo",
+        "texto": "INVERTER PRA CONTA DE LUZ NÃO VIR QUENTE TAMBÉM\n❄️\nAr Condicionado Haier Split 12000 BTUs Inverter Frio\n💵\nDe R$ 2.044 por R$ 1.455 (-29%)\n🎟️\nResgate o cupom:\n1212D4SH0\n👉\nhttps://s.shopee.com.br/3VmYhLeSln",
+        "foto": "https://cdn1.telesco.pe/file/SLAsx-WzCxS_RCSEn0wALePxiyzR_kOcl2PbrxEWpCE8HSko1AuxL-VHuiP4ow_9JbGkczUyDIcvFEnsTgLPzPdmRhl6sygwkLtdcgjT5Ilodk-moKoIbZkXCDc_xRacfOtZSpfXssIat59Rhi6wV0giosy7WJF-4eyk-VB_ZTi96FlB_Jn8JLImJMY2PBt1AqiIoXqAByZInrLs_Jp2QXVjevK-TnOOM4Mf0DlPRr5tAEfy4qySOoEsP_VxFRoh0aPdAyHCdcYW5sToS1hLSDqcHgna7fEobwOocJeSXPPCqP37tyJ2PrTamLFL-XAG3idkgvFp4oHRs8DO0QG5Mw.jpg"
+      },
+      "quando": "2026-12-13T03:20:18.042179+00:00"
     }
   ],
   "fila_postados": [
@@ -2387,7 +2391,8 @@
     "ml:MLB23930598": "2026-12-13T02:00:25.609489+00:00",
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
     "amazon:B07FN1MZBH": "2026-12-13T02:40:16.736310+00:00",
-    "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00"
+    "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
+    "shopee:55450760237": "2026-12-13T03:20:18.042179+00:00"
   },
   "threads_postadas": [
     "t01",
