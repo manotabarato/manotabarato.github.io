@@ -12,10 +12,10 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71321,
+    "promodeal": 71322,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201405,
-    "lobaopromo": 226174
+    "lobaopromo": 226178
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -386,7 +386,8 @@
     "ml:MLB-4090795069": "2026-12-14T02:40:14.765036+00:00",
     "ml:MLBU3367056950": "2026-12-14T03:00:31.320025+00:00",
     "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
-    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00"
+    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
+    "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -446,7 +447,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1585,
+      "lidas": 1586,
       "aprovadas": 847,
       "postadas": 11
     },
@@ -464,17 +465,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2573,
-      "aprovadas": 1294,
-      "postadas": 71
+      "lidas": 2577,
+      "aprovadas": 1297,
+      "postadas": 72
     }
   },
-  "ultimo_post": "2026-12-14T03:40:20.634614+00:00",
+  "ultimo_post": "2026-12-14T04:00:23.780238+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "amazon",
       "categoria": "churrasco"
@@ -482,51 +479,35 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Calça Legging Leg Flare Gkd Zero Transparência Academia",
-        "preco_de": 90.0,
-        "preco_por": 36.0,
-        "desconto": 60,
-        "cupom": "SUPERDESCONTO",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3993088018",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-legging-leg-flare-gkd-zero-transparencia-academia",
-        "MLBU3993088018"
-      ],
-      "msg": {
-        "id": 226174,
-        "canal": "lobaopromo",
-        "texto": "PRA ELA TREINAR SEM PREOCUPAÇÃO\n👖\nCalça Legging Leg Flare Gkd Zero Transparência Academia\n💵\nDe R$ 90 por R$ 36 (-60%)\n🎟️\ncupom de 30% OFF\n🎟️\nCupom:\nSUPERDESCONTO\n👉\nhttps://meli.la/24231YV",
-        "foto": "https://cdn1.telesco.pe/file/TNgGa_u1J8FQkJrbRcFfzju3epxnXGnsIQim5YZZPMQfHA3lMCyE11qFaOi2KJ4BXQHV6A2nnOS0sVEJQZ4HwXem7JtJyqb2R3rvRf1slvASUQup-e11-_PX2dptleZ4KzqXWSGdp402PI3uo0gasLR2fhb3xfRLrsdEPPvViuJk0lCnniC-38NVmF5sRdlmKEl4WUNB7noqIOwX9OdgqFZp5RsRpwJ5FDBEIWbfGBxs2tJlX87m2OccCfKI7hq02svVffi0Mdbb9Q2xVkRoJ9o5EnNeH5F4748xCNrq-saHAdh53fjBj-MiYipEdjAdRQwq2_XRFCKxCb55HlrsmQ.jpg"
-      },
-      "quando": "2026-12-14T03:50:31.199056+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Headset Sem Fio Logitech Zone 300",
-        "preco_de": 479.9,
-        "preco_por": 299.9,
-        "desconto": 38,
+        "nome": "Fone De Ouvido Bluetooth Boytond Q102ai Tradução Tempo Real",
+        "preco_de": 238.0,
+        "preco_por": 99.0,
+        "desconto": 58,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0CJT7RXLM",
-      "loja": "amazon",
-      "dado": "B0CJT7RXLM",
+      "chave": "ml:MLBU3700485654",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-bluetooth-boytond-q102ai-traducao-tempo-real",
+        "MLBU3700485654"
+      ],
       "msg": {
-        "id": 226173,
+        "id": 226175,
         "canal": "lobaopromo",
-        "texto": "PRA REUNIÃO NÃO PEGAR O BARULHO DA CASA\n🎧\nHeadset Sem Fio Logitech Zone 300\n💵\nDe R$ 479,90 por R$ 299,90 (-38%) em 6x\n👉\nhttps://amzlink.to/az0umgRDnYdI7",
-        "foto": "https://cdn1.telesco.pe/file/UwlIEkX4xKANNbpYmig7dzGArBFPsTOgkrmlgk6u0sUzOzRHek1DJveNHqPEhDF139lq1k5gcMctd3ciYg1LWzBTn83kwZOWMqECDSJby7aBqEBUP-IhDo3PCRlnJESQpqB9co5J1vLHG6QOtEcapMFsfHQr1flBWCph_hBUBQ5mm74k4pTT5oMArqjR4CAlnQmuTgvxd6KHERAbe56RDB-LviQnbixcGtfCYkK_eusBzkoabUj3nmLWe1WA8wWBWfp9XsN0fKJY-8m6g1Z54wG4Xj0Iolr9JDDB6k7PoW7ksV7iFVfp4d1T1OLdjECFvWO3P3_riu-zzYXFe0VaTA.jpg"
+        "texto": "NÃO VAI CAIR DO SEU OUVIDO\n🎧\nFone De Ouvido Bluetooth Boytond Q102ai Tradução Tempo Real\n💵\nDe R$ 238 por R$ 99 (-58%)\n👉\nhttps://meli.la/1tLPmAn",
+        "foto": "https://cdn1.telesco.pe/file/mHmFYoFotUZxtGWexqVY6lMcBsPXN6ZZCW2eE_LYK8OhJExTJL070fqt01Hxcqmda8DZM49ty1aQNz7OixixaPyfuKUTmnW1CwUkpT8qJG93EbLD9VRWS85Ld0LKhbsX3ejtvC5MILaefXypRsLgGFiKNTKI3yL0EaeWxxTN5irJf4jf3-UHuBA7R15x2l63ynFF2unebZG9IR8WCLMFCDd7knLWbS5J-rGvnpw8mj0qfC27bs82GtaVa_0W41Wi6Rt2pVRWubwYGJ6HEpnJbcPBwSlyXO-XkEVL75acE17dK8IN8GyQJDibqhF9Zt6a-tkFLr9R32wHot-lEaSjgA.jpg"
       },
-      "quando": "2026-12-14T03:50:31.199056+00:00"
+      "quando": "2026-12-14T04:00:23.780238+00:00"
     },
     {
       "dados": {
@@ -987,6 +968,26 @@
     },
     {
       "dados": {
+        "nome": "e a culpa não é do jogo",
+        "preco_de": 27.0,
+        "preco_por": 13.5,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07LHC55HY",
+      "loja": "amazon",
+      "dado": "B07LHC55HY",
+      "msg": {
+        "id": 226131,
+        "canal": "lobaopromo",
+        "texto": "SE A MÃO TREMER, PERDEU\n🎮\ne a culpa não é do jogo\nJogo de Habilidade Manual Caiu Perdeu com 54 Peças\n💵\nDe R$ 27 por R$ 13,50 (-50%)\n👉\nhttps://amzlink.to/az0QLd9kR1D4N",
+        "foto": "https://cdn1.telesco.pe/file/vNxsU9ZWIlUE2-N0mZG-JhEmfCbZwZgvmnD4Hfe_E_fyEpm872yxB24ZnW19ETzdhr5Su0an_bpQqRzsUN5u-Nku74reo40yQ9hqqepz4iFCN8WSiim1f_fEfZycj_2dfTyX-aUn2RSCLlsosMhPGPkbWJWcrJwR9gZSXGpt0u9sqG4IMkvYCL6ELbHlJpCNJ7cGkgHqANQTHcMnc4dy9PFWu-DkxlMl-BhGNfmvwQB6FC4TjGxN98muQNsucK68HetOmr6CkbgJ7b8c1ujkhyXTvN_gVucMS3xRVwyTjPTNkOGzxNO07kTbJjt5yUWMC2pzIvRohmFEJToKHBYeDA.jpg"
+      },
+      "quando": "2026-12-14T02:20:24.001223+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mini Compressor Digital Portátil Bomba De Encher Pneus Bola Inflável",
         "preco_de": 158.0,
         "preco_por": 61.0,
@@ -1007,26 +1008,6 @@
         "foto": "https://cdn1.telesco.pe/file/kqhbqrKGizvwr_yF9iOzcFp8txGGJdYHFyt1pYuwO_Pqx8vkOI90gDYW_9NCbRWHWYG4Tut_cKM4YKbL801--AXgwzjApfm5MjYthQ4H9OHUS3sRl8OQeW3rD5nh1ip6c2TPAldfyaU-c9LTHxe1piJSd-neiSv97Cd7NfHi5SPWop-EIYm6UCZe49mb5cyBipoDGIvCG3p2coNf0jz3gbiiGh8iZRVhXlttFQ0obD_qr0S7VOZNB9QrP_xiNDWMVmp_EpnuZ0J6l5V0kZM4YmEWAjGd6WFRrIBWD1e1lKW3oNxpONe-wHPwY7HkGP9cdcXzpmCnGCCiKMvLirEXHQ.jpg"
       },
       "quando": "2026-12-14T02:30:18.880210+00:00"
-    },
-    {
-      "dados": {
-        "nome": "e a culpa não é do jogo",
-        "preco_de": 27.0,
-        "preco_por": 13.5,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07LHC55HY",
-      "loja": "amazon",
-      "dado": "B07LHC55HY",
-      "msg": {
-        "id": 226131,
-        "canal": "lobaopromo",
-        "texto": "SE A MÃO TREMER, PERDEU\n🎮\ne a culpa não é do jogo\nJogo de Habilidade Manual Caiu Perdeu com 54 Peças\n💵\nDe R$ 27 por R$ 13,50 (-50%)\n👉\nhttps://amzlink.to/az0QLd9kR1D4N",
-        "foto": "https://cdn1.telesco.pe/file/vNxsU9ZWIlUE2-N0mZG-JhEmfCbZwZgvmnD4Hfe_E_fyEpm872yxB24ZnW19ETzdhr5Su0an_bpQqRzsUN5u-Nku74reo40yQ9hqqepz4iFCN8WSiim1f_fEfZycj_2dfTyX-aUn2RSCLlsosMhPGPkbWJWcrJwR9gZSXGpt0u9sqG4IMkvYCL6ELbHlJpCNJ7cGkgHqANQTHcMnc4dy9PFWu-DkxlMl-BhGNfmvwQB6FC4TjGxN98muQNsucK68HetOmr6CkbgJ7b8c1ujkhyXTvN_gVucMS3xRVwyTjPTNkOGzxNO07kTbJjt5yUWMC2pzIvRohmFEJToKHBYeDA.jpg"
-      },
-      "quando": "2026-12-14T02:20:24.001223+00:00"
     },
     {
       "dados": {
@@ -1070,6 +1051,29 @@
         "foto": "https://cdn4.telesco.pe/file/ZbKt4WU2WXh5ZTUTGq2RkrvQfNmiVRleQCU9lGSZefEUoMYYRh-CwyFvcsVLC743DXnjv4EqdsI88H8qvjf6pk2xU951QINIB9Lkx09sUcS44DiW0ujZSwsyAOxqpZ7xyfaIdLT8G6BXTNcj_8kGDa9Q0-dI_GTmUFOEkq7c-MdQPIm6kxAIcd0MAfAAYYELf_maBUgjK1L8iIwWX7kpc-vdiX1xwCVNiU80MolpIsYMXAmRpQPpxtRITua27yy-GSaaRjAOlwN_SfkGRMhD7ZHxqvxNmjdmihs_hBVOODVzKV106oktvmHLV9mFHLh_bnFSwfMkBm9q7VhsnVCQVA.jpg"
       },
       "quando": "2026-12-14T01:10:16.616031+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Relógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Branco",
+        "preco_de": null,
+        "preco_por": 23.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB32101995",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-digital-despertador-mesa-cabeceira-quarto-idoso-cor-branco-micgeek",
+        "MLB32101995"
+      ],
+      "msg": {
+        "id": 226177,
+        "canal": "lobaopromo",
+        "texto": "PRA NÃO PERDER AS HORAS\n⏰\nRelógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Branco\n💵\nPor: R$ 23\n👉\nhttps://meli.la/3448s9h",
+        "foto": "https://cdn1.telesco.pe/file/R0bLteuIhIhI74xgOdC2hUKwdNjBCgBB26sFkYI46dT0WwBdHdqlbCTnwUdg-Ga0digo1fokOFtgODadI-x6c_jiEcTT668OuvB3yPOMpDc9MHtL1uvu9XuM_6ET6lOivVIC4IqCEfyo3BHEc9sTV8srRcjNxU0K2RCubuKbaEG4D83hvT8Wt_zcKbucTpoUicqgGo78bX4OiqMZZwkJZKINi9V-_uBrllBCF4a6FAZWk8AIhNxvNudqj8u1yfYqs9jOGPeZxMcBftu9tjTOgn6R0hvwos5Cm90dX8zolAX432nwjW4491BB7MCW768aefQfxgaScMmpdnNLigdtrQ.jpg"
+      },
+      "quando": "2026-12-14T04:00:23.780238+00:00"
     },
     {
       "dados": {
@@ -1561,29 +1565,6 @@
     },
     {
       "dados": {
-        "nome": "Pipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd",
-        "preco_de": 129.0,
-        "preco_por": 68.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU6072213742",
-      "loja": "mercadolivre",
-      "dado": [
-        "pipoqueira-vidro-microondas-sem-oleo-pipoca-fitness-2l-saud",
-        "MLBU6072213742"
-      ],
-      "msg": {
-        "id": 226160,
-        "canal": "lobaopromo",
-        "texto": "DIGA ADEUS AO ÓLEO\n🍿\nPipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd\n💵\nDe R$ 129 por R$ 68 (-47%)\n👉\nhttps://meli.la/1oBLuQk",
-        "foto": "https://cdn1.telesco.pe/file/cI8UBC69OShHZOINw5EmNVA4QQ3VmgTmxrXvamIFimZcyJXWCHb18y8jAdffJLlzbziyLdyiNmPpmZ1sgCmUPK7ggBDHXZZxuKxUDRK788rrRJ3q_OfTlKKP-NoT7VyMohdByIA-wtYIVrJEWzLVxaDBAB8rPOGRLKx2HSfy4ner7__nA8uKe1pxPGFjOqdZfEuU4kBrdUyktmxUVAkMJ0Rqsrmg6h1EhMDmRDF7ITSngs3cYKfwNj4EA-15Bu1TwQ-942qmU4wlaArq7MlC1oWY43Yqm2o9on1oR35NBNYTcrtEUJGwOc8cphNfVEQt62-NF_9_ALlTsCUEktcgmw.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit Colcha Cobre Leito Bouti Casal Dupla Face com  Viés",
         "preco_de": 129.91,
         "preco_por": 68.85,
@@ -1604,6 +1585,29 @@
         "foto": "https://cdn1.telesco.pe/file/QYCJDjGs_QS8wtqYpNHgZT3I-xHZ97YRZ1-vweMIzY9_iUgwhk96f4D18cOx6bOS_gPDmULaHxJTmG-lu22OWeo9qdNpDUpukENrMWLpbG3LZZNcGQf0filmRqY8OQVQIC8gJVxR9Ap39u6a-8vVjdjXEcAxXQ4AaUTgg69INTR2h9osekMA7IFPu6Qna9E3FV4_ZIJD7a8PRBK2FmuvuKO2rWPYZZ9mbtf7hubszYHu7B98bA3YLoSvzsjRrYx0GxORFRAVcbPMuZoO4amEFCRaiRu__avHux0i0HFdgz19LVDPxabFrJGiEaqbjgkL8Cwh3_x0K4EmHlLowXtI4Q.jpg"
       },
       "quando": "2026-12-13T23:10:18.614511+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd",
+        "preco_de": 129.0,
+        "preco_por": 68.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6072213742",
+      "loja": "mercadolivre",
+      "dado": [
+        "pipoqueira-vidro-microondas-sem-oleo-pipoca-fitness-2l-saud",
+        "MLBU6072213742"
+      ],
+      "msg": {
+        "id": 226160,
+        "canal": "lobaopromo",
+        "texto": "DIGA ADEUS AO ÓLEO\n🍿\nPipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd\n💵\nDe R$ 129 por R$ 68 (-47%)\n👉\nhttps://meli.la/1oBLuQk",
+        "foto": "https://cdn1.telesco.pe/file/cI8UBC69OShHZOINw5EmNVA4QQ3VmgTmxrXvamIFimZcyJXWCHb18y8jAdffJLlzbziyLdyiNmPpmZ1sgCmUPK7ggBDHXZZxuKxUDRK788rrRJ3q_OfTlKKP-NoT7VyMohdByIA-wtYIVrJEWzLVxaDBAB8rPOGRLKx2HSfy4ner7__nA8uKe1pxPGFjOqdZfEuU4kBrdUyktmxUVAkMJ0Rqsrmg6h1EhMDmRDF7ITSngs3cYKfwNj4EA-15Bu1TwQ-942qmU4wlaArq7MlC1oWY43Yqm2o9on1oR35NBNYTcrtEUJGwOc8cphNfVEQt62-NF_9_ALlTsCUEktcgmw.jpg"
+      },
+      "quando": "2026-12-14T03:20:18.282385+00:00"
     },
     {
       "dados": {
@@ -1805,6 +1809,26 @@
     },
     {
       "dados": {
+        "nome": "Concha y Toro Casillero Del Diablo Merlot 750ml",
+        "preco_de": 58.0,
+        "preco_por": 37.9,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B01IT28KG6",
+      "loja": "amazon",
+      "dado": "B01IT28KG6",
+      "msg": {
+        "id": 226129,
+        "canal": "lobaopromo",
+        "texto": "VINHO BOM E BARATO PRA SEXTA-FEIRA\n🍷\nConcha y Toro Casillero Del Diablo Merlot 750ml\n💵\nDe R$ 58 por R$ 37,90 (-35%)\n↩️\nSelecione \"programe e poupe\" (cancele quando quiser)\n👉\nhttps://amzlink.to/az0gLrW9X1YUU",
+        "foto": "https://cdn1.telesco.pe/file/t_5wBRvvGVygN53fMJQbaRjzfzooflw1YiBq3Be-c1xCP-Yy1hv1HC1qQ3JapuzSo3iVXOgze6FNc4YLY6BoTT-q_HjNsjPjpHbz8uiCwbbnqcPkbQKwcirLV6ATqVnIeXqGt03R7EAsNbdaWiK7OrP9wm_TefwSHPTfUoixmxuw5_11pRBrT2c1o776smIR26Ij_INMb5pXi0yHYDlWDJyF1lyLpF7lkGtpqDWsFzPcgtG3nfZKQZf7PdTR9leAh_Gr-_zpQdSIZy39ruRFQjV4OM0-fO8HTUlxkTijObkFA9F-Zyx-O03FBRYmLmmsJ2s_lmfyoyvymvFRMAVUgQ.jpg"
+      },
+      "quando": "2026-12-14T02:20:24.001223+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smart Tv Philco 58'' 4k Uhd Led Roku Dolby Audio",
         "preco_de": 3699.0,
         "preco_por": 2319.0,
@@ -1828,26 +1852,6 @@
     },
     {
       "dados": {
-        "nome": "Concha y Toro Casillero Del Diablo Merlot 750ml",
-        "preco_de": 58.0,
-        "preco_por": 37.9,
-        "desconto": 35,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B01IT28KG6",
-      "loja": "amazon",
-      "dado": "B01IT28KG6",
-      "msg": {
-        "id": 226129,
-        "canal": "lobaopromo",
-        "texto": "VINHO BOM E BARATO PRA SEXTA-FEIRA\n🍷\nConcha y Toro Casillero Del Diablo Merlot 750ml\n💵\nDe R$ 58 por R$ 37,90 (-35%)\n↩️\nSelecione \"programe e poupe\" (cancele quando quiser)\n👉\nhttps://amzlink.to/az0gLrW9X1YUU",
-        "foto": "https://cdn1.telesco.pe/file/t_5wBRvvGVygN53fMJQbaRjzfzooflw1YiBq3Be-c1xCP-Yy1hv1HC1qQ3JapuzSo3iVXOgze6FNc4YLY6BoTT-q_HjNsjPjpHbz8uiCwbbnqcPkbQKwcirLV6ATqVnIeXqGt03R7EAsNbdaWiK7OrP9wm_TefwSHPTfUoixmxuw5_11pRBrT2c1o776smIR26Ij_INMb5pXi0yHYDlWDJyF1lyLpF7lkGtpqDWsFzPcgtG3nfZKQZf7PdTR9leAh_Gr-_zpQdSIZy39ruRFQjV4OM0-fO8HTUlxkTijObkFA9F-Zyx-O03FBRYmLmmsJ2s_lmfyoyvymvFRMAVUgQ.jpg"
-      },
-      "quando": "2026-12-14T02:20:24.001223+00:00"
-    },
-    {
-      "dados": {
         "nome": "Escorredor de Louça Tramontina em Aço e Polipropileno",
         "preco_de": 227.99,
         "preco_por": 149.98,
@@ -1865,6 +1869,26 @@
         "foto": "https://cdn1.telesco.pe/file/bKiUWWIIJTbsxlPaJFbu0f7ZWQ9QJNxttcTk-CVRH6zpHiJSAQBX0VQIBW0tBf7LsRM59YYWlvt9fQSzfxG0WgaRDxo-_xFwyXcuqu8TEi7KgxltlIGlICVmwId5GmJgOSr5ckQXMgTR6tPqamWb-jBr0BKHjTFgUI3KkCHhGenXDjIT88ARv4ZTCrLH2vWfjXF0uiqe_aZIa7xzrbCevcH53bRm1ODGPKDjfsbIfJD_G1WdU1lU87IJ6cuLmea0vsR65w5wSUPqi3p07MYATo9_qbKeTQo_Ct0Uqg4unkLZDGq9bWXxlor6_PKxEFg2EK_2FEbPk4zLgog0mpRbjg.jpg"
       },
       "quando": "2026-12-14T02:30:18.880210+00:00"
+    },
+    {
+      "dados": {
+        "nome": "3 Corações Café Solúvel Liofilizado Obra Peneirando Café 100g",
+        "preco_de": 30.0,
+        "preco_por": 19.99,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GHSZRZP4",
+      "loja": "amazon",
+      "dado": "B0GHSZRZP4",
+      "msg": {
+        "id": 226139,
+        "canal": "lobaopromo",
+        "texto": "CAFÉ SOLÚVEL PRA QUEM NÃO TEM TEMPO DE COADAR\n☕\n3 Corações Café Solúvel Liofilizado Obra Peneirando Café 100g\n💵\nDe R$ 30 por R$ 19,99 (-33%)\n👉\nhttps://amzlink.to/az0rAD9ds8APi",
+        "foto": "https://cdn1.telesco.pe/file/Xcy4ytD5qsoDOM5faVTYoDrFTei6zqx7lnEKlXrmowMzXkruWFerLfSNixmfNuOi3edI_4cAIGuMh6fi5LuZAkSmi1NNP_CH8VPTBXLOzW2ILZT70gYi7Rql3m6tIldQiwfKRZOn_xitE37zsQMIS-Lxw68ZphpfzVDjLgWNBbP9wF6ssJTdE2AF2Q21zfv74pTIgtjSJtjOSVpkCON1d7cswPXOGZOmQRVfESa1JgjkZxDsVthzxamkS0ZcEYXZGJ1LxJcCNl2YotbY_o2YMvBUra1lkI4VaYZnRKJvfqVsOmPKo9yQwZ2N_O62gTA0Qi0VraBg9KHUWRBcw88PYQ.jpg"
+      },
+      "quando": "2026-12-14T02:50:19.912964+00:00"
     },
     {
       "dados": {
@@ -1888,26 +1912,6 @@
         "foto": "https://cdn1.telesco.pe/file/LZgEObrrX_Au9FAnuQ4hq4Z_YLRZPgODtZzr--v6Wgpvfhn6ngwYBQxXACMZiKy596zFP1C8ErzNndYlFltaBThXWCv-laWfsvDMSHcVDRVc6dWcyJ2zQjl_5B_KlTjApOustovCVav83_wtjm0V79dK96nc7DV2hTPHtJlban_uhX_yK4cA84MsrFm9D53aZ_qmqhG9pFvlsGcFgyP7RFR_QAAF7R-sVwLnQNOF-Fp3U1MjWWjFIxp3-G_6G2PYISZ-25SJGPTs_RB78qbWsM9SweNVRDPUAkG3TL8C8pBKodzPgsHZQMSwlGkxw9tvcTePbI9IIOs6OnB_WKfScg.jpg"
       },
       "quando": "2026-12-13T22:00:28.006420+00:00"
-    },
-    {
-      "dados": {
-        "nome": "3 Corações Café Solúvel Liofilizado Obra Peneirando Café 100g",
-        "preco_de": 30.0,
-        "preco_por": 19.99,
-        "desconto": 33,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GHSZRZP4",
-      "loja": "amazon",
-      "dado": "B0GHSZRZP4",
-      "msg": {
-        "id": 226139,
-        "canal": "lobaopromo",
-        "texto": "CAFÉ SOLÚVEL PRA QUEM NÃO TEM TEMPO DE COADAR\n☕\n3 Corações Café Solúvel Liofilizado Obra Peneirando Café 100g\n💵\nDe R$ 30 por R$ 19,99 (-33%)\n👉\nhttps://amzlink.to/az0rAD9ds8APi",
-        "foto": "https://cdn1.telesco.pe/file/Xcy4ytD5qsoDOM5faVTYoDrFTei6zqx7lnEKlXrmowMzXkruWFerLfSNixmfNuOi3edI_4cAIGuMh6fi5LuZAkSmi1NNP_CH8VPTBXLOzW2ILZT70gYi7Rql3m6tIldQiwfKRZOn_xitE37zsQMIS-Lxw68ZphpfzVDjLgWNBbP9wF6ssJTdE2AF2Q21zfv74pTIgtjSJtjOSVpkCON1d7cswPXOGZOmQRVfESa1JgjkZxDsVthzxamkS0ZcEYXZGJ1LxJcCNl2YotbY_o2YMvBUra1lkI4VaYZnRKJvfqVsOmPKo9yQwZ2N_O62gTA0Qi0VraBg9KHUWRBcw88PYQ.jpg"
-      },
-      "quando": "2026-12-14T02:50:19.912964+00:00"
     },
     {
       "dados": {
@@ -1957,6 +1961,26 @@
     },
     {
       "dados": {
+        "nome": "Sanduicheira Duo Time Elgin 800W 220V",
+        "preco_de": 104.0,
+        "preco_por": 72.99,
+        "desconto": 30,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GRCH1MJR",
+      "loja": "amazon",
+      "dado": "B0GRCH1MJR",
+      "msg": {
+        "id": 226168,
+        "canal": "lobaopromo",
+        "texto": "MISTO QUENTE SEM PRECISAR SUJAR FRIGIDEIRA\n🥪\nSanduicheira Duo Time Elgin 800W 220V\n💵\nDe R$ 104 por R$ 72,99 (-30%)\n👉\nhttps://amzlink.to/az018I0N4HQQA",
+        "foto": "https://cdn1.telesco.pe/file/LV_7V2mN1g4evgyNYlrjyzEYATrK9pGe9txDpQ8ArlgsHm2yXYrQFWOKqBLMHG1gC9OwBeZTx6vyFC1rnsYq2cm61beANQnio6iHG1-xkq8Wyy5xf__fANgd0cvVHGf92MWbT3HKS96Tlz0NrVVB5BI7ed-AnMq_-_FLd2L2YMLqoNrknlse9cmhrO4cmON_wgqlJ1IInzSbx8Y-2Ls7Do-8oRKJs2oP2I42OLzKryEt3G22xFnv0xsTi4rhLakCDvjZey50D9-dwy6gXREwxPqUp1yN0o1QmFjJnKhETEaWc9dgQ3Mq4mV1wOCjhpOtfanS8htwggSNmkEduVOppw.jpg"
+      },
+      "quando": "2026-12-14T03:30:19.858252+00:00"
+    },
+    {
+      "dados": {
         "nome": "Varal Portátil Para  Apartamento Secador De Roupas  Prático e Retrátil Para Janela e Parede",
         "preco_de": 42.84,
         "preco_por": 26.99,
@@ -1980,23 +2004,26 @@
     },
     {
       "dados": {
-        "nome": "Sanduicheira Duo Time Elgin 800W 220V",
-        "preco_de": 104.0,
-        "preco_por": 72.99,
-        "desconto": 30,
-        "cupom": null,
+        "nome": "Cadeira Ergonômica Genebra B500 Luvinco Preto",
+        "preco_de": 907.0,
+        "preco_por": 439.0,
+        "desconto": 52,
+        "cupom": "RNMELI",
         "descricao": null
       },
-      "chave": "amazon:B0GRCH1MJR",
-      "loja": "amazon",
-      "dado": "B0GRCH1MJR",
+      "chave": "ml:MLB46220740",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-escritorio-ergonomica-genebra-b500-nr-17-luvinco-cor-preto-com-suporte-lombar-estofado-mesh",
+        "MLB46220740"
+      ],
       "msg": {
-        "id": 226168,
+        "id": 226092,
         "canal": "lobaopromo",
-        "texto": "MISTO QUENTE SEM PRECISAR SUJAR FRIGIDEIRA\n🥪\nSanduicheira Duo Time Elgin 800W 220V\n💵\nDe R$ 104 por R$ 72,99 (-30%)\n👉\nhttps://amzlink.to/az018I0N4HQQA",
-        "foto": "https://cdn1.telesco.pe/file/LV_7V2mN1g4evgyNYlrjyzEYATrK9pGe9txDpQ8ArlgsHm2yXYrQFWOKqBLMHG1gC9OwBeZTx6vyFC1rnsYq2cm61beANQnio6iHG1-xkq8Wyy5xf__fANgd0cvVHGf92MWbT3HKS96Tlz0NrVVB5BI7ed-AnMq_-_FLd2L2YMLqoNrknlse9cmhrO4cmON_wgqlJ1IInzSbx8Y-2Ls7Do-8oRKJs2oP2I42OLzKryEt3G22xFnv0xsTi4rhLakCDvjZey50D9-dwy6gXREwxPqUp1yN0o1QmFjJnKhETEaWc9dgQ3Mq4mV1wOCjhpOtfanS8htwggSNmkEduVOppw.jpg"
+        "texto": "SUA COLUNA VAI DEIXAR DE RECLAMAR DE VOCÊ\n🪑\nCadeira Ergonômica Genebra B500 Luvinco Preto\n💵\nDe R$ 907 por R$ 439 (-52%) no Pix\n🎟️\nResgate o cupom:\nRNMELI\n↪️\nSelecione Pix no pagamento\n👉\nhttps://meli.la/1iRBinP",
+        "foto": "https://cdn1.telesco.pe/file/cMjUWi1pDjMLxPhB_YuCpmvWryihpj7U9gj9LQFwUHSinWxBRIy_XJpsqJVaZ9BS-Z1eHmWZ4SiXObiYtTpL-rAVsUx_JreJQG8pq9vo8EYvLHaJDftcX9t0nko8hY36IrKI0rbQg50mqb3A1jNYwnNwXIXHFf6HNPjSqlINuk14IWTIdA7i3P66Qx_se28YOwGedd6Ih2IKl35uZmzj9nsX1bpuUpg86oV9-UxgVr5Vi33N5F7cgZOSdVpeeGHsv1i6LVX-CnVkHbm6SV-pMG0Y-o9WidlHI44qRwTSyu7fnBPktHVBo5rUVAD3VoUz9FQMa5lcsn95giO-jbX06w.jpg"
       },
-      "quando": "2026-12-14T03:30:19.858252+00:00"
+      "quando": "2026-12-13T22:50:19.121151+00:00"
     },
     {
       "dados": {
@@ -2020,29 +2047,6 @@
         "foto": "https://cdn1.telesco.pe/file/LonqGHZZphixks8TC94xMtUHZ0G1MkOaT_lapSZSTZu23MSTKoQwAA4P__wBIop98aI4kjTDN67z2tJDfGHGd3cu9sQld1iwGAh_95WadqVQlNhS43AbzIjKLkOS5BYfBrBOpfmIpCug5OKqDGRjgUHsp41qmO2dJzO1lHVXuuugCMuiK7yC7N5zdSaSEZ8LkfUgKMS5pGidQpKLtCUU-sGYnRRA2BYbLnVHzML4i5xf_Wpqvz5UaoWWT0unQDxWJX7Dwpnj9UcBbGtaAUe2RUYC8R7so8_Sge-qfTFWTLe-C3SsfST_vrSkRPeFlRfQVUyWd3M1QFS9iiUzW_smRw.jpg"
       },
       "quando": "2026-12-14T01:00:22.178341+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cadeira Ergonômica Genebra B500 Luvinco Preto",
-        "preco_de": 907.0,
-        "preco_por": 439.0,
-        "desconto": 52,
-        "cupom": "RNMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB46220740",
-      "loja": "mercadolivre",
-      "dado": [
-        "cadeira-escritorio-ergonomica-genebra-b500-nr-17-luvinco-cor-preto-com-suporte-lombar-estofado-mesh",
-        "MLB46220740"
-      ],
-      "msg": {
-        "id": 226092,
-        "canal": "lobaopromo",
-        "texto": "SUA COLUNA VAI DEIXAR DE RECLAMAR DE VOCÊ\n🪑\nCadeira Ergonômica Genebra B500 Luvinco Preto\n💵\nDe R$ 907 por R$ 439 (-52%) no Pix\n🎟️\nResgate o cupom:\nRNMELI\n↪️\nSelecione Pix no pagamento\n👉\nhttps://meli.la/1iRBinP",
-        "foto": "https://cdn1.telesco.pe/file/cMjUWi1pDjMLxPhB_YuCpmvWryihpj7U9gj9LQFwUHSinWxBRIy_XJpsqJVaZ9BS-Z1eHmWZ4SiXObiYtTpL-rAVsUx_JreJQG8pq9vo8EYvLHaJDftcX9t0nko8hY36IrKI0rbQg50mqb3A1jNYwnNwXIXHFf6HNPjSqlINuk14IWTIdA7i3P66Qx_se28YOwGedd6Ih2IKl35uZmzj9nsX1bpuUpg86oV9-UxgVr5Vi33N5F7cgZOSdVpeeGHsv1i6LVX-CnVkHbm6SV-pMG0Y-o9WidlHI44qRwTSyu7fnBPktHVBo5rUVAD3VoUz9FQMa5lcsn95giO-jbX06w.jpg"
-      },
-      "quando": "2026-12-13T22:50:19.121151+00:00"
     },
     {
       "dados": {
@@ -2247,26 +2251,23 @@
     },
     {
       "dados": {
-        "nome": "Celular Samsung Galaxy S26 Ultra 5G 512GB 12GB RAM Violeta",
-        "preco_de": null,
-        "preco_por": 8000.0,
-        "desconto": null,
+        "nome": "Repelente Longa Duração Granado 110mL",
+        "preco_de": 45.69,
+        "preco_por": 36.69,
+        "desconto": 20,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB65503965",
-      "loja": "mercadolivre",
-      "dado": [
-        "celular-samsung-galaxy-s26-ultra-5g-512gb-12gb-ram-camera-quadrupla-tela-grande-de-69-violeta",
-        "MLB65503965"
-      ],
+      "chave": "amazon:B07FFC2MGV",
+      "loja": "amazon",
+      "dado": "B07FFC2MGV",
       "msg": {
-        "id": 71320,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCelular Samsung Galaxy S26 Ultra 5G 512GB 12GB RAM Violeta\nR$ 8.000,00\nhttps://meli.la/2P6cN88\nCELULAR PARA TIRAR FOTO E GRAVAR EM ALTA QUALIDADE\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/tH2HudGtA9xQ5zy0JYmWtH_Ps9nw_Enp0xBGxAxNn5rGaKKwdBenmjPObTgYeNUuTW8dPqYp_Wm0WTDUh8mT_yH4MqfyohXuT-mFHieSkJu6YfHL63nmDmw-0fvdtHkZNEdyGl0ZrJ_XUMR2GKDomZLfQ2v_S3CR0G8vg9tW0g-tsn3vm16ZWQjtnGT0VVVxpF824Cxd6bgNneo8DRgzJYWrWWXhQHpn9DRRP3b26HSt58IyV8Xo16VHA4e8iCHoxYy6TvTWHiVuXtjmpd6K8r1dhQMheADiM_vWqjayVsuluwL7iiya5nhKJMtcp0cBISqk_G0XnHU4VUuYCHn00Q.jpg"
+        "id": 226176,
+        "canal": "lobaopromo",
+        "texto": "PRA NÃO SER O JANTAR DO MOSQUITO\n🦟\nRepelente Longa Duração Granado 110mL\n💵\nDe R$ 45,69 por R$ 36,69 (-20%)\n👉\nhttps://amzlink.to/az0rYQ6X8Dbg9",
+        "foto": "https://cdn1.telesco.pe/file/sUj2u2E5oY0PlbPP59JuAYYp5FXt6Pro28l3qGu7QxiLWbTbFFkYKcNpTxTWcmOjy96xjiuaHEDppFGoDAhSp49wVeCb68lX4dE05MlnO5jee7kWfMbGSbN53xr-Na5VuQhJJGaXOHWcAHzbL2CYaTHFEl3ulixd3I0DTVQ4RXBYl-5wGQDPo87DiPftsQfdTS9H3wIkQtPOanm0AySGMdi9kiK4J_6UjZ1yL03GzubGa1BgratLEE9KrKBHXvZKM85agNagWytdM0Czv3Hk5jp1mj9sZDG0yirhkIVdNTI3Tngfz20AdOQipXvDqZVzWI27SQMGH0yCCwKFS3hJfQ.jpg"
       },
-      "quando": "2026-12-14T03:40:20.634614+00:00"
+      "quando": "2026-12-14T04:00:23.780238+00:00"
     }
   ],
   "fila_postados": [
@@ -2435,7 +2436,8 @@
     "ml:MLB-4090795069": "2026-12-14T02:40:14.765036+00:00",
     "ml:MLBU3367056950": "2026-12-14T03:00:31.320025+00:00",
     "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
-    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00"
+    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
+    "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00"
   },
   "threads_postadas": [
     "t01",
