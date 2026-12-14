@@ -12,7 +12,7 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71323,
+    "promodeal": 71324,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201405,
     "lobaopromo": 226179
@@ -387,7 +387,8 @@
     "ml:MLBU3367056950": "2026-12-14T03:00:31.320025+00:00",
     "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
     "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
-    "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00"
+    "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
+    "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -447,8 +448,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1587,
-      "aprovadas": 847,
+      "lidas": 1588,
+      "aprovadas": 848,
       "postadas": 11
     },
     "grupotempromo": {
@@ -467,15 +468,11 @@
       "desde": "2026-12-10",
       "lidas": 2578,
       "aprovadas": 1297,
-      "postadas": 72
+      "postadas": 73
     }
   },
-  "ultimo_post": "2026-12-14T04:00:23.780238+00:00",
+  "ultimo_post": "2026-12-14T04:20:18.418222+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "churrasco"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -483,55 +480,13 @@
     {
       "loja": "amazon",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Fone De Ouvido Bluetooth Boytond Q102ai Tradução Tempo Real",
-        "preco_de": 238.0,
-        "preco_por": 99.0,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3700485654",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-de-ouvido-bluetooth-boytond-q102ai-traducao-tempo-real",
-        "MLBU3700485654"
-      ],
-      "msg": {
-        "id": 226175,
-        "canal": "lobaopromo",
-        "texto": "NÃO VAI CAIR DO SEU OUVIDO\n🎧\nFone De Ouvido Bluetooth Boytond Q102ai Tradução Tempo Real\n💵\nDe R$ 238 por R$ 99 (-58%)\n👉\nhttps://meli.la/1tLPmAn",
-        "foto": "https://cdn1.telesco.pe/file/mHmFYoFotUZxtGWexqVY6lMcBsPXN6ZZCW2eE_LYK8OhJExTJL070fqt01Hxcqmda8DZM49ty1aQNz7OixixaPyfuKUTmnW1CwUkpT8qJG93EbLD9VRWS85Ld0LKhbsX3ejtvC5MILaefXypRsLgGFiKNTKI3yL0EaeWxxTN5irJf4jf3-UHuBA7R15x2l63ynFF2unebZG9IR8WCLMFCDd7knLWbS5J-rGvnpw8mj0qfC27bs82GtaVa_0W41Wi6Rt2pVRWubwYGJ6HEpnJbcPBwSlyXO-XkEVL75acE17dK8IN8GyQJDibqhF9Zt6a-tkFLr9R32wHot-lEaSjgA.jpg"
-      },
-      "quando": "2026-12-14T04:00:23.780238+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2 Camisas Pluz Size Masculina Camiseta Básica G1 Ao G4",
-        "preco_de": 122.0,
-        "preco_por": 67.0,
-        "desconto": 45,
-        "cupom": "PROMOFLASH15",
-        "descricao": null
-      },
-      "chave": "ml:MLB-3117181997",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-camisas-pluz-size-masculina-camiseta-basica-g1-ao-g4",
-        "MLB-3117181997"
-      ],
-      "msg": {
-        "id": 226061,
-        "canal": "lobaopromo",
-        "texto": "DUAS BLUSAS PRA VOCE DAR UM ROLEZINHO NI ESTILO\n👕\nKit 2 Camisas Pluz Size Masculina Camiseta Básica G1 Ao G4\n💵\nDe R$ 122 por R$ 67 (-45%) em 3x\n🎟️\nResgate o cupom:\nPROMOFLASH15\n👉\nhttps://meli.la/2yi22ry",
-        "foto": "https://cdn1.telesco.pe/file/jJuRwfOHLZf3LSa3mz7Jzj367uDiNa9AiOuCWgIExWd75kJ7zSHZRjJUADOZGJ0LyDvViem_GrsrG4joTRQMbq6dXvcPT2zR3nJ9Gc03PfQcZTxiwJlVxjVPZ6H5uHEt5FUz1jepVDwtUpZONPoms4elx2705cRM3gla1iljGKBYZrqObc1tjkibnqe4O_iZcHmGuR_uOUAYT67zeM6aFRHd7QlggZPDVEPUEMVhOAznkiQ10k_bvcys7BW8fs6TsKcJ_1QF4BBts07Dr1o8zhkP2hs43CHZlKW_ixmQEcRWXDXgIX8y9FEqHfUklEaK7h10pbezCjabqyuMQilG1g.jpg"
-      },
-      "quando": "2026-12-13T22:10:16.517922+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis adidas Zenboost All Macio Acabamento Uso Diario Têxtil Preto",
@@ -1152,29 +1107,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 4 Cuecas Zorba sem costura em algodão",
-        "preco_de": 138.83,
-        "preco_por": 52.82,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3444744629",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-cuecas-boxer-sem-costura-algodao-zorba",
-        "MLBU3444744629"
-      ],
-      "msg": {
-        "id": 226073,
-        "canal": "lobaopromo",
-        "texto": "QUATRO CUECAS PRA SUA GAVETA VOLTAR A TER VIDA\n🩲\nKit 4 Cuecas Zorba sem costura em algodão\n💵\nDe R$ 138,83 por R$ 52,82 (-62%) no Pix\n↪️\nSelecione Pix no pagamento\nLoja Oficial Sandrini no ML\n👉\nhttps://meli.la/29mv8Tq",
-        "foto": "https://cdn1.telesco.pe/file/XMgH72MzPGOEIcD6fUQRBRNeZ29UZ2_NASG85My9GsAPZSo9qLpKRuREyQxfL8r7xup9KpUVV_Aj_oHyxpIJY5Quxlpx2Ht01MjqyLLv9vn07eMWn5Ztu7PA7OlNSnjYWLqGSZj04GWpTaZfIDeC9HFfVkD9p4Y7NMMslzET6a2y8tKR5R0KuDnIKCz8R2-Fi1U_Y_QiBcy8MKR3Id6x_M24S3f2sbbtpxJsF15YJwOQ67R3tu0yxAF4t6O3DIHQkIWAWAlRfX1g1tR410kgoFbwnng_jzLpgVotMLJNplR8PuovW_4QYwiOX5VBwqMyn1RuD_YIo6X6TOGQAZtLKg.jpg"
-      },
-      "quando": "2026-12-13T22:20:17.779900+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd",
         "preco_de": 129.0,
         "preco_por": 68.0,
@@ -1241,6 +1173,29 @@
         "foto": "https://cdn1.telesco.pe/file/aRWaZ9OMgUJWHA3DFsEa37QfhI5ecAxDHag3SDtyT2IAE1ueFYklgFmmulidqG0GyBU9ejiT60PTJWFYmtnAIEke1NIQrsVURF--EKMUZFGZbkY7_hCQfn26RGHJdXTmKGtHiCAccVgYiNfHD25GA2HTeFbtXe-nRLp2GBG15gXYWopFq_7SGUWE9693atyAi8yt7bhBOOlmo6GkDyzsDk0iDr8jy4-eI7h1L9-gwCgeeYl7mHGEBwS_bAaQHMi4eUCSyO8VPKg9rde4dmDdh3flhEx58degj32gkZq1HjKdxhMLYX748aClXNGuO59NWquILRJvBQr50i0scTgh9A.jpg"
       },
       "quando": "2026-12-14T01:40:14.684201+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit C/ 8 Cooler Fan Ventoinha 120mm Gabinete Pc Gamer Black",
+        "preco_de": null,
+        "preco_por": 131.4,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2466652000",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-c-8-cooler-fan-ventoinha-120mm-gabinete-pc-gamer-black",
+        "MLBU2466652000"
+      ],
+      "msg": {
+        "id": 71324,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nKit C/ 8 Cooler Fan Ventoinha 120mm Gabinete Pc Gamer Black\nR$ 131,40\nhttps://meli.la/2xZEHXL\nAR FRESCO CIRCULANDO DENTRO DO SEU GABINETE\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/nItvSUW6-136gcsNWa6q4ZLPvSvcJ8oeKYvO2y4XMu2DN1Hn6hUPbTb0nSH4QYg3gVseuNwklS8F7KgG5tQF8aYbNZLnqA4O_dzF4rHMMOVB-M6SbXV82IewOYnwGZkvah-XiQL1Yf5BBegdNrrIXcP4G-8KPAzx9D2uGjDUVupeCaGVrpAjwVbuaRa-pz4ItFs2PEtQsYb0nToRQ-C7bLHOrElcjJRByAOqAKNqir6LD_UmRNYaSNwPXxsuLd-LK49r-Fh1KUWPZA-06_TvzG4O673vIRR2LbrNBol6aepX_WQZ07VfsLfiCZ65aI8GMfKDiDRTvNHvghUebtJXSA.jpg"
+      },
+      "quando": "2026-12-14T04:20:18.418222+00:00"
     },
     {
       "dados": {
@@ -1655,26 +1610,6 @@
     },
     {
       "dados": {
-        "nome": "Bálsamo Pós-Barba Nivea Men 100ml",
-        "preco_de": null,
-        "preco_por": 26.93,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B00GY2LASO",
-      "loja": "amazon",
-      "dado": "B00GY2LASO",
-      "msg": {
-        "id": 501841,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBálsamo Pós-Barba Nivea Men 100ml\n✅\nPor: R$26,93\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/oC4qPMLG\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/OrByI3GFRQQ5cGat2J_gCA31TLmKkBiNUxdNOoYSpPwniQjZgJQU6d-NQOCcG25SGqbJid1fMdifwcLPp36owI1wEFRU5rUQDfyo3k0wfoXsVc2acu-2Rme68Kifu3gjCTJQAw7LyvsT8lmWGH65KY4RKMOwb8NFDRYSnHthGOVm6CehY_scBMs-CSuQ2ozus1W6yIQ5TUwtwP2j-Tf3wbY8Pne-SvuRnAQH91cnrtiBi2n7VWLL5bdV-MTXlXFAjYZ-6SEbDiBT3rwFUgSymvuiYri2KJts4Hb1709GlKuAtkBLRr00DE6dNW8jV8xeNcAGOEDMcMaVqZpz_zuP6A.jpg"
-      },
-      "quando": "2026-12-13T22:10:16.517922+00:00"
-    },
-    {
-      "dados": {
         "nome": "Papel Toalha Snob Multiuso Folha Dupla 360 Toalhas — 3 rolos",
         "preco_de": 25.99,
         "preco_por": 12.24,
@@ -1893,29 +1828,6 @@
         "foto": "https://cdn1.telesco.pe/file/hFP-yt4OnhaL1lCPnGx5zz2zsWKbST3gEUUpKPOb_dhaIno0W72dfKV3rXBneO8dF7yIbYJ3GHcyof2WaPrSmKceSBctNbQ36sPbiyI_rPQ6IBFAmBNYqkXRfBLbrCfKIXVLZqQBN3eIi2fozeM_9hNaX8smWD6ueJqIjoJ5Yizc36oW70_ooLEzeG7ZUTKEW9rXh2H_Zh_IPgaGmpsjveHCq-Ybfb4uVXWgr5r2UF9GbBHskMmgODHXNa1JrHfVaoIPLUNWbdQvT7ie43-MjYUh0-RLOGn-PlCsc-OS_t0AXVi8QVBejdmStYuxQKIoo1obrTQmfsfywGv-t_9XBA.jpg"
       },
       "quando": "2026-12-14T03:10:18.385973+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Moto G47 5G 256 GB Dual SIM",
-        "preco_de": null,
-        "preco_por": 1195.1,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58225037441",
-      "loja": "shopee",
-      "dado": [
-        "1602856616",
-        "58225037441"
-      ],
-      "msg": {
-        "id": 501845,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMoto G47 5G 256 GB Dual SIM\n✅\nPor: R$1.195,10\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7VIiiKPdvv?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/RRCr3UyEXm2S70xDpxIPInkO6dz0aqr-BVRa1uWCn3Gs2M7vnDkv_28kgkqw-bddHEAELTnVTHlojIsmaEzcoeWY4h_ajv_5HyketdjGl3e7tt3s5qUrQY7hs7inn159o9wqTmE1aJnIySXLRj3NcIbHXIzgWv8PwUExFkP70ZfA-45wXfJ8VjvyR28mEnzsJR3KFsN5y75CwRRfch0PgGV1-2ODrGED3fPpVDsvcIHXWOEEvpL6OvaeRJjFxocTLT1iL43vV3bgkkJjqXMHc8gMds6od6HdBJDizxC545vYStr3lCjfEt-_BFpJkFl3kQ7Pwp3jMEQZi8Byqq8rlw.jpg"
-      },
-      "quando": "2026-12-13T22:10:16.517922+00:00"
     },
     {
       "dados": {
@@ -2345,7 +2257,8 @@
     "ml:MLBU3367056950": "2026-12-14T03:00:31.320025+00:00",
     "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
     "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
-    "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00"
+    "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
+    "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00"
   },
   "threads_postadas": [
     "t01",
