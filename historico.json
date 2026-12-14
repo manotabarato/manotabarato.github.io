@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15121,
+    "achadosdotb": 15123,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46717,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 502203,
+    "ofertasdodia": 502207,
     "cupomorg": 612,
-    "tudonapromo": 114661,
-    "promodeal": 71505,
+    "tudonapromo": 114662,
+    "promodeal": 71508,
     "grupotempromo": 239604,
-    "grupodepromocoes1": 201717,
-    "lobaopromo": 226454
+    "grupodepromocoes1": 201721,
+    "lobaopromo": 226457
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -26,8 +26,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0F3K8RJ7R": "2026-12-07T16:40:19.499255+00:00",
-    "B082Y9DXG4": "2026-12-07T16:40:19.499255+00:00",
     "B0F67HS3N7": "2026-12-07T17:00:34.646310+00:00",
     "B09B2TSNNN": "2026-12-07T17:00:34.646310+00:00",
     "B08VBXJY7P": "2026-12-07T17:20:22.369849+00:00",
@@ -379,7 +377,8 @@
     "ml:MLBU3806804617": "2026-12-14T15:20:20.553183+00:00",
     "shopee:20997608223": "2026-12-14T15:40:18.894686+00:00",
     "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00",
-    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00"
+    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00",
+    "ml:MLB-4307047663": "2026-12-14T16:40:27.567639+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -397,7 +396,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 704,
+      "lidas": 706,
       "aprovadas": 188,
       "postadas": 6
     },
@@ -427,20 +426,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1378,
+      "lidas": 1380,
       "aprovadas": 784,
       "postadas": 47
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 874,
+      "lidas": 875,
       "aprovadas": 161,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1769,
-      "aprovadas": 944,
+      "lidas": 1772,
+      "aprovadas": 947,
       "postadas": 14
     },
     "grupotempromo": {
@@ -451,23 +450,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1598,
-      "aprovadas": 732,
+      "lidas": 1602,
+      "aprovadas": 736,
       "postadas": 29
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2851,
-      "aprovadas": 1429,
-      "postadas": 79
+      "lidas": 2854,
+      "aprovadas": 1432,
+      "postadas": 80
     }
   },
-  "ultimo_post": "2026-12-14T16:20:22.385331+00:00",
+  "ultimo_post": "2026-12-14T16:40:27.567639+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -475,31 +470,32 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Short Saia Fitness Cintura Alta Academia",
-        "preco_de": 79.99,
-        "preco_por": 29.9,
-        "desconto": 63,
+        "nome": "Whisky Johnnie Walker Blonde 750ml",
+        "preco_de": null,
+        "preco_por": 44.9,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-4307047663",
-      "loja": "mercadolivre",
-      "dado": [
-        "short-saia-academia-feminino-cintura-alta-legging-fitness",
-        "MLB-4307047663"
-      ],
+      "chave": "amazon:B08VBXJY7P",
+      "loja": "amazon",
+      "dado": "B08VBXJY7P",
       "msg": {
-        "id": 226426,
-        "canal": "lobaopromo",
-        "texto": "PERNA DE FORA E CINTURA ALTA NO PRECINHO\n👖\nShort Saia Fitness Cintura Alta Academia\n💵\nDe R$ 79,99 por R$ 29,90 (-63%)\n👉\nhttps://meli.la/2uPbwJt",
-        "foto": "https://cdn1.telesco.pe/file/KksuD6-t0OTzVtWKyL7RBT1iAGSmEUYXGAanl9rV5L0CSldUVaWJbsOkOGpGt4HZQH3Mlno7UgEgek3CgUuL5RQ5xq2Fox3DeRFl88vkKY9E-AszfZcyv_wBKGZahAbsWnCJy6z1pH-5GtT-J2TUauRseK8Z7VhfxzXRHKuI2An1_w4kjxTZJkd39p-Ab_MbHzs7CckRLxtIcn1vj_YDnd05V2seAjY2zT_sRrvv-48zcfVyprCLBqRGcvQr-ImZWRwwvFuQyqMDn0fgtgDj9C8KkpFqKj2av0tjxnFIpZumcLmdRuca3h-6WUDdfXEZgZAj6C5nDAHsdPx5bYsqkg.jpg"
+        "id": 71508,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nWhisky Johnnie Walker Blonde 750ml\nR$ 44,90\nhttps://www.amazon.com.br/dp/B08VBXJY7P?tag=bsc034-20\nUM GOLE PARA UM BRINDE ESPECIAL\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/l1AUB11VfDaoJi-HGpF-sZ9lZKIIfAO9sCpwzB0mTQJaHN70nK6e2T5eWAkA7PHwA12wcI20udfD6OGNkhst0a10lvptf_lFUdR7gaY84FHs46TbuuHhDstGBODQ4qcGe0mUqMLo5I2IGRd01wR-JhXnhbxZaVBhKPZAnqLbJUvS1FWgq6RH92hMYC0teMIFwFUDz_RuNaiZxEQEzHHmqPNTS63XmEEG2FFa--9IqLIJrJjSHEaNbnjZVqu3mnDt1HzZW5yu_C5MBb2gnLiMx_noBNvhBzfFZ55lQS1mPua2ZRi-orxZLZDIjesyd-SjNc5m3sC_628PWCjiSzsGyA.jpg"
       },
-      "quando": "2026-12-14T16:00:19.803893+00:00"
+      "quando": "2026-12-14T16:40:27.567639+00:00"
     },
     {
       "dados": {
@@ -787,6 +783,29 @@
         "foto": "https://cdn1.telesco.pe/file/l0dcC_x6JEWgjIsXYmTxzRIuKW1BlWUycPpyyvBlKuZBiBUlGaFjkZe9CkJJV8BINSBVSDhLOejBUFFeOl0bPbsMKO9nyd_XR96CGkJARHz3sBz26VKnewdxPs8jP-UmrDUximHCzddReSuhdEQOuG7CuQaujLzB9oL8auat7NYQveJYyqIR1LnDphLImojQk0TjZXHgXpY0TvKsDqUryExVn3p-nqcRhGgT5OeTqw2aUC60CgHULHYIka8WPYYXCsG4sZkIX3lm-HmoBs1qEphntfRTV6ITZfovGSR6RGZslMCIfor8w95CpJjfs80gL4IKJpojhpbxLdNxIrqdow.jpg"
       },
       "quando": "2026-12-14T13:20:20.213753+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino",
+        "preco_de": 849.0,
+        "preco_por": 470.0,
+        "desconto": 45,
+        "cupom": "A9MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB28658901",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino",
+        "MLB28658901"
+      ],
+      "msg": {
+        "id": 201720,
+        "canal": "grupodepromocoes1",
+        "texto": "ESSE RAIO DOURADO É PURA SEDUÇÃO.\nPerfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino\nDe R$ 849 Por R$ 470 À vista\n💥\nUse o cupom:\nA9MELI\n⚠️\nLoja Oficial no ML:\nhttps://meli.la/24fKY1x\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/M_7JZYgPqFyXl40cKaOuyfa3n3fK5uJxQqfN31L943cusCrW5STFfQIkaTwpMZ87MeDvsKk3QVPJCm0zY1I6E_KkwK1AcV9BLu-Rp15ZSezSzvGmbzkDrdCNdwXSzaiqUs7nJsUK8TvNK5yXrE4-qsS3yys3B3eCDigbhPXRaErlvEG0eW2UszJQzLrkGlrA7oYmKJ54YyTtN--zFQhbD6a9KKJhrbTMzAp77AV2HtDI-YOlZepMYHkO8yHtTiBW4RTj5MT4577EW7siuYB4mhJxEZQjBmMWfjOg4PlQ7cV2F9m8m4juvCXrYBNItdPlT_DkaNc4prvuevQpxdzqKw.jpg"
+      },
+      "quando": "2026-12-14T16:40:27.567639+00:00"
     },
     {
       "dados": {
@@ -1422,6 +1441,29 @@
     },
     {
       "dados": {
+        "nome": "Travesseiro de Corpo 300 Fios 1,35m x 40cm",
+        "preco_de": 69.9,
+        "preco_por": 34.9,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23193684958",
+      "loja": "shopee",
+      "dado": [
+        "929554488",
+        "23193684958"
+      ],
+      "msg": {
+        "id": 226455,
+        "canal": "lobaopromo",
+        "texto": "QUEM DORME ABRAÇADO ACORDA MELHOR\n🛏️\nTravesseiro de Corpo 300 Fios 1,35m x 40cm\n💵\nDe R$ 69,90 por R$ 34,90 (-50%) à vista\n👉\nhttps://s.shopee.com.br/5AupAOMVK6",
+        "foto": "https://cdn1.telesco.pe/file/bQ0nBT-sCbEL4pI1f44ddP6tc_4W00qYn0Rhx2OPN67Y9A0_TY9TRy8c_b91Y_OZ0MlEq_DA40cI0xyLoD4tXSJ6NQ_coAh8pm9MERn4fq4DrYlWG7LvBnWDEfxcOwAZOco3jLjNWo9CBMtM4JEH_8RVycFK00mFC40gQUrOnefdA5M8qPwuyk-CdVd1NAT0eqSU0tyvgn2A9UiSVW3XsrvHSNT7O0XeMRp_JNon-k0NhT6SeGup1FF3bwXzGPhudaJhzURLXHyOUnliVly5qy6r_vTPdJh62Eki3_Hf2CNhyKzr7HFQeqt8Vx1gzoKVm4xzhrQ-Nf9k9oLlwLxPUA.jpg"
+      },
+      "quando": "2026-12-14T16:40:27.567639+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Court Vision Low Next Nature",
         "preco_de": 599.0,
         "preco_por": 329.0,
@@ -1574,29 +1616,6 @@
         "foto": "https://cdn1.telesco.pe/file/vxAoy0hIqc5TCNg1XMpeITryi3lJ_s_fvlJqiqRevHicrTCO5w9UOE9HU5BEDljtok0JH-BaXLGM7RFfhM2fQ6jn1HP-vfbTtNUB2FpuEEKJbtMYQav7_HH4U6XRlfqnMVwXbTMXetq06EFqwyCcMeok2iYTbmPz100mlGia5jTorIYOeMk4tHK6edUTk60mvZyqi_hWjsxNmwRyon2D15KPwn1vQmToQRABfI7JAcNolFe6Sf28wEHj_I7j6oo6eiflmZXoSSqcakpVFWQQ9MQdMgZrVwVPwrQ7QIM5NbKX9XMHE8HGqz7n7pW-FybKNwNJpqRaYsZ-wCKVXigbPw.jpg"
       },
       "quando": "2026-12-14T13:20:20.213753+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
-        "preco_de": null,
-        "preco_por": 49.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4112461965",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-jeans-feminina-wide-leg-reta-cintura-alta",
-        "MLB-4112461965"
-      ],
-      "msg": {
-        "id": 71502,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCalça Jeans Feminina Wide Leg Reta Cintura Alta\nR$ 49,99\nhttps://meli.la/18GQB4e\nCALÇA QUE ALONGA E VALORIZA\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/YgVM4XTr80v_lk02v9sqYeuM-DnsgOalGznfkitejMx4yqblrWusa1HD6Gywt94Wu4JyATx2-9gBVqcEv3y9OCYoiGrs2f5a1qWv7AhzLQJnUMnYL5ze9HUovtaLud-WJw3kosgvsXY9BIvRzVbOEGhLEhWGahKQnV9mDP_FU029ccX9iOG2IlrtQmQj8E_kZt3zw_JZbroZQ93-5n_iBh0SfKmhpSP-nxCfEICRVlJtIrLJruNmJo8Xz0s-RY_g8fHfMQ8lYwNm3Y6ridX_FaG3ocU4cMYZNmnpGJWhB2mthxCuq2t7zzl542H0j3FGm9sjILe6BWoHyNRagna3mw.jpg"
-      },
-      "quando": "2026-12-14T16:30:21.739075+00:00"
     },
     {
       "dados": {
@@ -1950,26 +1969,6 @@
     },
     {
       "dados": {
-        "nome": "Tomada Adaptador de Corrente USB-C 20W Apple",
-        "preco_de": 219.0,
-        "preco_por": 123.99,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CX5DHV4Q",
-      "loja": "amazon",
-      "dado": "B0CX5DHV4Q",
-      "msg": {
-        "id": 502196,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTomada Adaptador de Corrente USB-C 20W Apple\n❌\nDe: R$219,00\n🟡\nPreço comum. Já esteve R$123,99 em nov\n✅\nPor: R$129,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/vPs9Guji\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/GsCY0LWNpb-sJvDSulwMjlNf04tBj5Q8AxfN5XrrhQviBRiS3NzksrYh9tuV-ljcJvPpq2xdOFOheuH4flkTQh6my8KZwUffXoNWPsQvLv2D91swSDkDe4wF-ifs_d4fD2pG4ZqZfWpCCnRfCYjEPuAQ2hmoa5Jc7iquLZqm8dKKbKjKde4f3sZKFfVHQcSclcQ0s2dmHoxS68uYWDF4U_WFl3NlRh80dpYF0-DCuZyuMTriyhihe6yhgAJrrZv2e4rlq8FPwz2wXnsmt4wgEaFdfbWPQLWGit9akbRck9I32liLOSc14rEhpPWUs_QMW7JFQXfig-xPqfipmHXzUA.jpg"
-      },
-      "quando": "2026-12-14T16:20:22.385331+00:00"
-    },
-    {
-      "dados": {
         "nome": "Cafeteira Elétrica 15 Xícaras Elgin Coffee Break Preta 220V",
         "preco_de": 109.0,
         "preco_por": 48.0,
@@ -1987,6 +1986,26 @@
         "foto": "https://cdn1.telesco.pe/file/rPl4N_KRUC0yQf6W4WhLO5QPL_WXo4KMmmgmh9OGx0N5lnxRfjUbePEvcFDbkL9usVigFOXfantvUXLF7yu2jgRY2M47lqEh2C0jWcUU3taevVx1Dcds2_0Xyb6N5WafXo7L2ZD6zeDuISQIhEmz81CTwyTc6MKHvt0xfsht2mPKC4f_81GbaluOR5Z38YeLAoSlbL_2JS5csVI2xWuE98VpBFdn0yhp0hzYd9EfwhimMD0D_S7xxcPcEQeOIM_IPgIZbUPkBVqmgnC3CmzXhxodhm6vW9p2vgGw3lUL4ZQZPZRiJnmyJqU1_uN9oig_5D3lrJdK72RMs55TIDlU0w.jpg"
       },
       "quando": "2026-12-14T11:10:21.725930+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tomada Adaptador de Corrente USB-C 20W Apple",
+        "preco_de": 219.0,
+        "preco_por": 123.99,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CX5DHV4Q",
+      "loja": "amazon",
+      "dado": "B0CX5DHV4Q",
+      "msg": {
+        "id": 502196,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTomada Adaptador de Corrente USB-C 20W Apple\n❌\nDe: R$219,00\n🟡\nPreço comum. Já esteve R$123,99 em nov\n✅\nPor: R$129,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/vPs9Guji\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/GsCY0LWNpb-sJvDSulwMjlNf04tBj5Q8AxfN5XrrhQviBRiS3NzksrYh9tuV-ljcJvPpq2xdOFOheuH4flkTQh6my8KZwUffXoNWPsQvLv2D91swSDkDe4wF-ifs_d4fD2pG4ZqZfWpCCnRfCYjEPuAQ2hmoa5Jc7iquLZqm8dKKbKjKde4f3sZKFfVHQcSclcQ0s2dmHoxS68uYWDF4U_WFl3NlRh80dpYF0-DCuZyuMTriyhihe6yhgAJrrZv2e4rlq8FPwz2wXnsmt4wgEaFdfbWPQLWGit9akbRck9I32liLOSc14rEhpPWUs_QMW7JFQXfig-xPqfipmHXzUA.jpg"
+      },
+      "quando": "2026-12-14T16:20:22.385331+00:00"
     },
     {
       "dados": {
@@ -2142,26 +2161,6 @@
         "foto": "https://cdn1.telesco.pe/file/R7MrT3nSDLE48PFllkac3VIRLtiZtAYPTQrgzffcRtPncya8tm9AYWtaGeJsY7_L8wmUmsRPywwtaU83SrYsJX3iLMc8fBxQ3ZOBNr70h8yiMYrlLcJUaLTwn80h32VAcqG9NE_m1Kz2jPbWrTWfiLEpELsMnRLv3C4wqxQlZPw0safgo7FTJpxasEYanBjoEEHsCcRHY2DuNxMxU3qvAMCTIfH0bi9ttXPc7b9X25_VOTjUvOsUKiV5Ud-E3vgEvSMhw0Ylbx5Kvzs0DW7zGMNFCM7eJniTf9telmKrQkZIaNTv_QxhtrppvkGXZrAZdkXbUytcR8AczcNhtLlq7w.jpg"
       },
       "quando": "2026-12-14T13:40:22.585187+00:00"
-    },
-    {
-      "dados": {
-        "nome": "e muito menos o do nenê",
-        "preco_de": 77.99,
-        "preco_por": 34.1,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CHZCWLV6",
-      "loja": "amazon",
-      "dado": "B0CHZCWLV6",
-      "msg": {
-        "id": 226191,
-        "canal": "lobaopromo",
-        "texto": "PRA ASSADURA NÃO ESTRAGAR SEU DIA\n🧴\ne muito menos o do nenê\nHipoglós Creme Preventivo De Assaduras 120g\n💵\nDe R$ 77,99 por R$ 34,10 (-56%)\n↪️\nSelecione \"Programe e Poupe\" no pagamento\n👉\nhttps://amzlink.to/az0mvyRFEGQ5a",
-        "foto": "https://cdn1.telesco.pe/file/lHPbII0rCHZ4ra8aUql5DChNDV9KZNEtg2Hv4K_68yF_853q_dS-mvX_7OciqI_vvSCPjo2r8YTKHHCVuYSvxgDfmWBpB-CPAiofQlPky-MOa3Z8qttMJu9m0U1p4ZPLeL6R9hn5KavG2tvixYyzqXaws6I8ece59TOX8fszc55DfuLbX2Ajuo5DQWug-2haFn7499FY6mKGwd5MdPegHG_8-Jih_KOgdPER_nzLsjtX4JbyxrUmeEoOJ-6bxj5jWiDlZQk06rQCgdPwzccxko10DZLxfIdckLSt-fi8ey0nkJUujuey4EzOzPjFtoIMHBxQCF_24qIOHxBrPqHFDw.jpg"
-      },
-      "quando": "2026-12-14T10:40:17.036486+00:00"
     },
     {
       "dados": {
@@ -2445,7 +2444,8 @@
     "shopee:20997608223": "2026-12-14T15:40:18.894686+00:00",
     "ml:MLB80630141": "2026-12-14T16:00:19.803893+00:00",
     "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00",
-    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00"
+    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00",
+    "ml:MLB-4307047663": "2026-12-14T16:40:27.567639+00:00"
   },
   "threads_postadas": [
     "t01",
