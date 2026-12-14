@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15060,
+    "achadosdotb": 15061,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71319,
+    "promodeal": 71320,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201405,
-    "lobaopromo": 226169
+    "lobaopromo": 226171
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -385,7 +385,8 @@
     "amazon:B09D4T7VT6": "2026-12-14T02:20:24.001223+00:00",
     "ml:MLB-4090795069": "2026-12-14T02:40:14.765036+00:00",
     "ml:MLBU3367056950": "2026-12-14T03:00:31.320025+00:00",
-    "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00"
+    "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
+    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -403,7 +404,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 643,
+      "lidas": 644,
       "aprovadas": 170,
       "postadas": 5
     },
@@ -445,8 +446,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1583,
-      "aprovadas": 846,
+      "lidas": 1584,
+      "aprovadas": 847,
       "postadas": 11
     },
     "grupotempromo": {
@@ -463,17 +464,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2568,
+      "lidas": 2570,
       "aprovadas": 1292,
-      "postadas": 70
+      "postadas": 71
     }
   },
-  "ultimo_post": "2026-12-14T03:20:18.282385+00:00",
+  "ultimo_post": "2026-12-14T03:40:20.634614+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -481,55 +478,13 @@
     {
       "loja": "amazon",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Monitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD",
-        "preco_de": null,
-        "preco_por": 470.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:46161884063",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "46161884063"
-      ],
-      "msg": {
-        "id": 46693,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD\n✅\nR$ 470\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/6AnBszZWAi\nhttps://s.shopee.com.br/2Vu2OEBBrA\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/P8Wm8aC5XS2Z0bczi4-Bt2zYmiO01AvB_GAWx2Fv_BPOvGKGuSNcv0Hwrm_JGSMbAXQS1iSVJgRSLsvEJHcJCZCvi4FaBQunJp2-4wkC470HvutSjfSd8Wo4iTtZ5LUJFvvXqq73Q2JftXEBm2U7quGWqgOn1Jn0w_TnPaFSrmg6ttMqpYDD2fI6hg1HMfLPrmpBj5Ckfk9rX2VOXhb0L_4xwrtwIKesZH_vBCf63JenxkbB0jpd9t8ORFgze-QarBwXmVCnhw-3hnhcck5QV47gOkGYqtWEa1MxIfGc7X7XPr4TELoH9QV-ajbeoTTvYlszPbwvGkONDT1tPrdKHw.jpg"
-      },
-      "quando": "2026-12-14T03:30:19.858252+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa De Som Torre Pulsebox 3 1300w Bluetooth Pulse - Sp519",
-        "preco_de": 1499.0,
-        "preco_por": 705.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB66895259",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-torre-pulsebox-3-1300w-bluetooth-pulse-sp519",
-        "MLB66895259"
-      ],
-      "msg": {
-        "id": 226161,
-        "canal": "lobaopromo",
-        "texto": "VOCÊ TEM A SENHA PRA RESENHA AGORA\n🔊\nCaixa De Som Torre Pulsebox 3 1300w Bluetooth Pulse - Sp519\n💵\nDe R$ 1.499 por R$ 705 (-53%)\n👉\nhttps://meli.la/2pSjrrd",
-        "foto": "https://cdn1.telesco.pe/file/NEMf4eODUpJadJSAxpOBsNOftFHA4calN4W_cCtOSSVOag7NYPzXRG-w0cPAVs9n07XF0g3s8o1MANO0pT7EtcpaGNYSbWbYs-Lxi60mvVX5MZnDKX5DJmnXHnS1K_GdmEUCTsDUzUjoWntj9fkiQ8ZuLRpPAVPKQ6dcV4M-Yz9CulZjoNJ5fCzbZulz9wwTozUfCsxnJSwJ-bJvXvy8C5wbj_rjysZDXhGAl5b0zWsoOX6LIIsne3L0oQgDqU_IL7HH7E53rpeTRUxPJ2KBt_t4pmk5pdkTn36iIpi0rahO0ys5cM_cXZeL9VNhYP_ghzHCk4WiZ2H4m7oEynnWqw.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 2 Camisas Pluz Size Masculina Camiseta Básica G1 Ao G4",
@@ -1193,6 +1148,29 @@
         "foto": "https://cdn1.telesco.pe/file/GioUsVLI4uv6NgnlpLz4qaC5LnQqP5u0H7yQLq1KdoqxRlcJO9NyQoncjeuPj7FU8wnE2DQEbvCzFfWSCupMv-zzRAw4w47u217oR2Iqs_ogqGPP4A6mUYpMQ33GRKLYok2-M19xkbi6pinMC9a-bPqwpcV2-IPq2yeg7kiqbC1s4oD0JXr6GQwQMY6EE3EBaKORQ0i7OQBbpurxpkCZGzYOJlN8EXEtTSxO2bTpYHx9hrTDpgFp4MJuOAUEoKvbqbSG84hgbnWFuXwRB566EPfX4QMxFhwi8TYzpX0A00SaKSbs6uMkQSFDvHFTcj-qn3TDJuFTbxBdRxZeai-92g.jpg"
       },
       "quando": "2026-12-14T01:00:22.178341+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD",
+        "preco_de": null,
+        "preco_por": 470.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:46161884063",
+      "loja": "shopee",
+      "dado": [
+        "1343318906",
+        "46161884063"
+      ],
+      "msg": {
+        "id": 46693,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD\n✅\nR$ 470\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/6AnBszZWAi\nhttps://s.shopee.com.br/2Vu2OEBBrA\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/P8Wm8aC5XS2Z0bczi4-Bt2zYmiO01AvB_GAWx2Fv_BPOvGKGuSNcv0Hwrm_JGSMbAXQS1iSVJgRSLsvEJHcJCZCvi4FaBQunJp2-4wkC470HvutSjfSd8Wo4iTtZ5LUJFvvXqq73Q2JftXEBm2U7quGWqgOn1Jn0w_TnPaFSrmg6ttMqpYDD2fI6hg1HMfLPrmpBj5Ckfk9rX2VOXhb0L_4xwrtwIKesZH_vBCf63JenxkbB0jpd9t8ORFgze-QarBwXmVCnhw-3hnhcck5QV47gOkGYqtWEa1MxIfGc7X7XPr4TELoH9QV-ajbeoTTvYlszPbwvGkONDT1tPrdKHw.jpg"
+      },
+      "quando": "2026-12-14T03:30:19.858252+00:00"
     },
     {
       "dados": {
@@ -1963,6 +1941,29 @@
     },
     {
       "dados": {
+        "nome": "Celular Samsung Galaxy S26 Ultra 5G 512GB 12GB RAM Violeta",
+        "preco_de": null,
+        "preco_por": 8000.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB65503965",
+      "loja": "mercadolivre",
+      "dado": [
+        "celular-samsung-galaxy-s26-ultra-5g-512gb-12gb-ram-camera-quadrupla-tela-grande-de-69-violeta",
+        "MLB65503965"
+      ],
+      "msg": {
+        "id": 71320,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCelular Samsung Galaxy S26 Ultra 5G 512GB 12GB RAM Violeta\nR$ 8.000,00\nhttps://meli.la/2P6cN88\nCELULAR PARA TIRAR FOTO E GRAVAR EM ALTA QUALIDADE\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/tH2HudGtA9xQ5zy0JYmWtH_Ps9nw_Enp0xBGxAxNn5rGaKKwdBenmjPObTgYeNUuTW8dPqYp_Wm0WTDUh8mT_yH4MqfyohXuT-mFHieSkJu6YfHL63nmDmw-0fvdtHkZNEdyGl0ZrJ_XUMR2GKDomZLfQ2v_S3CR0G8vg9tW0g-tsn3vm16ZWQjtnGT0VVVxpF824Cxd6bgNneo8DRgzJYWrWWXhQHpn9DRRP3b26HSt58IyV8Xo16VHA4e8iCHoxYy6TvTWHiVuXtjmpd6K8r1dhQMheADiM_vWqjayVsuluwL7iiya5nhKJMtcp0cBISqk_G0XnHU4VUuYCHn00Q.jpg"
+      },
+      "quando": "2026-12-14T03:40:20.634614+00:00"
+    },
+    {
+      "dados": {
         "nome": "Bálsamo Pós-Barba Nivea Men 100ml",
         "preco_de": null,
         "preco_por": 26.93,
@@ -2413,7 +2414,8 @@
     "amazon:B09D4T7VT6": "2026-12-14T02:20:24.001223+00:00",
     "ml:MLB-4090795069": "2026-12-14T02:40:14.765036+00:00",
     "ml:MLBU3367056950": "2026-12-14T03:00:31.320025+00:00",
-    "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00"
+    "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
+    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00"
   },
   "threads_postadas": [
     "t01",
