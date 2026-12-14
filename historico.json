@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15123,
+    "achadosdotb": 15125,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46717,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 502207,
+    "ofertasdodia": 502213,
     "cupomorg": 612,
-    "tudonapromo": 114662,
-    "promodeal": 71508,
+    "tudonapromo": 114664,
+    "promodeal": 71512,
     "grupotempromo": 239604,
-    "grupodepromocoes1": 201721,
-    "lobaopromo": 226457
+    "grupodepromocoes1": 201722,
+    "lobaopromo": 226465
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -396,7 +396,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 706,
+      "lidas": 708,
       "aprovadas": 188,
       "postadas": 6
     },
@@ -426,20 +426,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1380,
-      "aprovadas": 784,
+      "lidas": 1382,
+      "aprovadas": 786,
       "postadas": 47
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 875,
+      "lidas": 877,
       "aprovadas": 161,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1772,
-      "aprovadas": 947,
+      "lidas": 1776,
+      "aprovadas": 951,
       "postadas": 14
     },
     "grupotempromo": {
@@ -450,14 +450,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1602,
-      "aprovadas": 736,
+      "lidas": 1603,
+      "aprovadas": 737,
       "postadas": 29
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2854,
-      "aprovadas": 1432,
+      "lidas": 2862,
+      "aprovadas": 1438,
       "postadas": 80
     }
   },
@@ -479,23 +479,46 @@
   "reserva": [
     {
       "dados": {
-        "nome": "Whisky Johnnie Walker Blonde 750ml",
-        "preco_de": null,
-        "preco_por": 44.9,
-        "desconto": null,
+        "nome": "Teclado Machenike Kt68-b68w Pro Gateron Yellow",
+        "preco_de": 659.0,
+        "preco_por": 259.13,
+        "desconto": 61,
+        "cupom": "DESCONTA",
+        "descricao": null
+      },
+      "chave": "ml:MLB62321009",
+      "loja": "mercadolivre",
+      "dado": [
+        "teclado-machenike-kt68-b68w-pro-gateron-yellow-com-rgb-preto-transparente-ingles-us",
+        "MLB62321009"
+      ],
+      "msg": {
+        "id": 226407,
+        "canal": "lobaopromo",
+        "texto": "É UM TECLADO BRABO QUE VOCÊ QUERIA?\n⌨️\nTeclado Machenike Kt68-b68w Pro Gateron Yellow\n💵\nDe R$ 659 por R$ 259,13 (-61%)\n🎟️\nCupom:\nDESCONTA\nÇO\n👉\nhttps://meli.la/1rKu3J1",
+        "foto": "https://cdn1.telesco.pe/file/qvzaAqfuiy7uD6BXIVBo8TqG_DRkUVD9PBK9Jy4L2tz7LPQbqb0JcqDs3xri5_uT4OzjgDJy-Usqwl7XqxESpD3G_FbUl0d6Ll8EQZEA8km_d9JXmt6TRoo7gnfRQiijK3SDloILd1lq472sUkfyjUNaQDlVZd7oP-8BmIW6T8FnsuXXywDmU051s5-pCCMFBilyJ7ZP7qnYzSSTU4zsqiG7jmhSFF-4taXAkEGK-S47nHdZyTa6RoUvDMjWrM2FMz_fu4WNYf-JzdUnmv1WuZ8_s_ASjgnLVLxQnTRISkuEHB4N4_YNBfd8_W-91N9LpDa_uDuSRIpjEjcaYyUFgw.jpg"
+      },
+      "quando": "2026-12-14T15:20:20.553183+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Razer Basilisk V3: Mouse Gamer Ergonômico e Customizável",
+        "preco_de": 498.99,
+        "preco_por": 245.72,
+        "desconto": 51,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B08VBXJY7P",
+      "chave": "amazon:B09C13PZX7",
       "loja": "amazon",
-      "dado": "B08VBXJY7P",
+      "dado": "B09C13PZX7",
       "msg": {
-        "id": 71508,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nWhisky Johnnie Walker Blonde 750ml\nR$ 44,90\nhttps://www.amazon.com.br/dp/B08VBXJY7P?tag=bsc034-20\nUM GOLE PARA UM BRINDE ESPECIAL\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/l1AUB11VfDaoJi-HGpF-sZ9lZKIIfAO9sCpwzB0mTQJaHN70nK6e2T5eWAkA7PHwA12wcI20udfD6OGNkhst0a10lvptf_lFUdR7gaY84FHs46TbuuHhDstGBODQ4qcGe0mUqMLo5I2IGRd01wR-JhXnhbxZaVBhKPZAnqLbJUvS1FWgq6RH92hMYC0teMIFwFUDz_RuNaiZxEQEzHHmqPNTS63XmEEG2FFa--9IqLIJrJjSHEaNbnjZVqu3mnDt1HzZW5yu_C5MBb2gnLiMx_noBNvhBzfFZ55lQS1mPua2ZRi-orxZLZDIjesyd-SjNc5m3sC_628PWCjiSzsGyA.jpg"
+        "id": 15109,
+        "canal": "achadosdotb",
+        "texto": "💻\nRazer Basilisk V3: Mouse Gamer Ergonômico e Customizável\n📉\n51% OFF\nDe R$ 498,99\nR$ 245,72\n🏷\nUse o cupom\n15%\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t88\n✨\nDesign ergonômico com apoio para o polegar\n✨\n11 botões programáveis para macros e funções\n✨\nRoda de rolagem Hyperscroll com dois modos\n✖️\nPode ser pesado para alguns usuários\n✖️\nPreço elevado em relação a mouses similares",
+        "foto": "https://cdn1.telesco.pe/file/p4Xp_P3W5TUf-khgdL0C43yryn7axXT-5pi6F5ZyVNzsTaQjmp3QS__HvGWYGVzmJUWyydJgpw2pPqaG6DB9P_xWA1ul8Vkn8JvjDWq8Bo0dKxw3SdwcWuynAQx4lPy3Ys1qrVp9q6jNRM5jKV9FlkxZOsSqSvMZp4TUjY6QCNE5xCAomVTiIXrGgMYU09R6E2uiUciEwUz1UbgB1PrniUBc8m33-RkKqca8Gdoblnqe33jCs2nMsXqpKUaXOswapwmIUtrWOWdLG1eWnIl8lGMZg51DGWZBQRQsBbnVP3NVZlAdJ4oxOlblsvqgQZyc7vRHeWnIwlbIYsugGAN6Sw.jpg"
       },
-      "quando": "2026-12-14T16:40:27.567639+00:00"
+      "quando": "2026-12-14T15:40:18.894686+00:00"
     },
     {
       "dados": {
@@ -522,29 +545,6 @@
     },
     {
       "dados": {
-        "nome": "Teclado Machenike Kt68-b68w Pro Gateron Yellow",
-        "preco_de": 659.0,
-        "preco_por": 259.13,
-        "desconto": 61,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLB62321009",
-      "loja": "mercadolivre",
-      "dado": [
-        "teclado-machenike-kt68-b68w-pro-gateron-yellow-com-rgb-preto-transparente-ingles-us",
-        "MLB62321009"
-      ],
-      "msg": {
-        "id": 226407,
-        "canal": "lobaopromo",
-        "texto": "É UM TECLADO BRABO QUE VOCÊ QUERIA?\n⌨️\nTeclado Machenike Kt68-b68w Pro Gateron Yellow\n💵\nDe R$ 659 por R$ 259,13 (-61%)\n🎟️\nCupom:\nDESCONTA\nÇO\n👉\nhttps://meli.la/1rKu3J1",
-        "foto": "https://cdn1.telesco.pe/file/qvzaAqfuiy7uD6BXIVBo8TqG_DRkUVD9PBK9Jy4L2tz7LPQbqb0JcqDs3xri5_uT4OzjgDJy-Usqwl7XqxESpD3G_FbUl0d6Ll8EQZEA8km_d9JXmt6TRoo7gnfRQiijK3SDloILd1lq472sUkfyjUNaQDlVZd7oP-8BmIW6T8FnsuXXywDmU051s5-pCCMFBilyJ7ZP7qnYzSSTU4zsqiG7jmhSFF-4taXAkEGK-S47nHdZyTa6RoUvDMjWrM2FMz_fu4WNYf-JzdUnmv1WuZ8_s_ASjgnLVLxQnTRISkuEHB4N4_YNBfd8_W-91N9LpDa_uDuSRIpjEjcaYyUFgw.jpg"
-      },
-      "quando": "2026-12-14T15:20:20.553183+00:00"
-    },
-    {
-      "dados": {
         "nome": "Camiseta Masculina Térmica Segunda Pele Proteção Uv Sol Frio",
         "preco_de": 49.99,
         "preco_por": 19.6,
@@ -565,6 +565,52 @@
         "foto": "https://cdn1.telesco.pe/file/Qj9Y_JD6wgxdAJKtDMIYGNYJ7yPPmhh__ax4naAcxT3Y9dkRK7HRc-0jU81zvRYs96SkZ7DQZmsk9pSEX7T3rp9X0JeEL_aKhacboYUVTuyML467Qv0jPdJrZXyv7RCpgloLDgJjqtNx8fzHzzoSfOF4s0qANq7xiIaKZptIBOle8EjV0hvKAUST5j_4gLzt_ddJoZkGn0yniWGET6x0OUIWeQsxX67sMs7ZFm2Y3K44QcTO29lUo8oKCgizWvpKwyzsV626LNVuiym0zA-GxZQ1JJQalYhWHmklL_eqOnHZ2FqP0aR_I8NpXhs4HESnjBI78JgpI5qUaRVv26JxLg.jpg"
       },
       "quando": "2026-12-14T14:50:22.272935+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Masculino Layup Under Armour",
+        "preco_de": 549.0,
+        "preco_por": 209.0,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4044543318",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-layup-under-armour",
+        "MLBU4044543318"
+      ],
+      "msg": {
+        "id": 226462,
+        "canal": "lobaopromo",
+        "texto": "ESSE TENIS É UM ESCULACHO\n👟\nTênis Masculino Layup Under Armour\n💵\nDe R$ 549 por R$ 209 (-62%) no pix\n🎟️\nCupom no anúncio\n👉\nhttps://meli.la/1k6ntgB",
+        "foto": "https://cdn1.telesco.pe/file/NrM-vmoleVd5SAvSt1Yx_h1nN51rO_L0UhlCe6lY2zjuXeNa2wF3OAO7aFTc22Ky0fpd5SyXFWBAAZlt9ahe3GMIqxA6XvsWkcAPEEFnVtiRVB_Pop44N_AUWm8jN7G3QqJ15n4dT13VUKl7c2I0jMGGzQLn5S05IFPz1CO_yfITwpJE2gPdl0RJWolRx1wukMcCjJyBdd1k5xomldatGDPFXOhHe0zPEcrWYtgaZLEkdhB6ZsyNRTZOK5Z83mR9ZYY1itgYii2LTUwwcmTtK-uxqdJsASSN1x3FDeR4dZ7cFJvwKBpszqbbyOwSGMtWsB_AoSvH-V_Y4A97D37-lw.jpg"
+      },
+      "quando": "2026-12-14T16:50:16.306830+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
+        "preco_de": 240.0,
+        "preco_por": 76.99,
+        "desconto": 68,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5225236028",
+      "loja": "mercadolivre",
+      "dado": [
+        "opk-relogio-masculino-original-prata-prova-dagua-6010",
+        "MLB-5225236028"
+      ],
+      "msg": {
+        "id": 226465,
+        "canal": "lobaopromo",
+        "texto": "CORRE QUE TÁ BARATO\n⌚\nOpk Relógio Masculino Original Prata À Prova D'água 6010\n💵\nDe R$ 240 por R$ 76,99 (-68%) em 3x\n👉\nhttps://meli.la/2MvWbMJ",
+        "foto": "https://cdn1.telesco.pe/file/BjGh4V615jw8SIV5Ur8PMOufVZIO3uBgCmv8pfHOju9jl8KcIj26sXR2a-P4IdURbaGckzz0QKF6viplxdIizVs3QlJHAlvNC9unPbCXdiCJeB-I2wql-VJ3fmBza0FRY9sCGFIxZXLGc11ziSxhewIQ3A0MgTeezaQd2kGp-1atcggHwTLxGAkZHAzbZKn3xt7iDLfjNMH01l8O2UwDZqYiSJ9CyVnKuFSef50urKNl-ZpQzjF1JX3f0oTomQsxvi3ZqCZBBEaNhk2TpFBhPTN6TZlKUmcIYsjwpSq4IKP8Q8-9k4_0d1NjgfZDwIOg9hYKiz9kmgNKsk-ChFPj4A.jpg"
+      },
+      "quando": "2026-12-14T16:50:16.306830+00:00"
     },
     {
       "dados": {
@@ -591,46 +637,26 @@
     },
     {
       "dados": {
-        "nome": "Conjunto Top e Calça Legging roupa de academia feminina Fitness Bicolor cintura alta bojo removível",
-        "preco_de": 129.83,
-        "preco_por": 77.9,
-        "desconto": 40,
+        "nome": "Tênis Sandrini Sneaker Spryte (8 cores)",
+        "preco_de": 189.0,
+        "preco_por": 78.0,
+        "desconto": 59,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:56056100670",
-      "loja": "shopee",
+      "chave": "ml:MLB-5792527808",
+      "loja": "mercadolivre",
       "dado": [
-        "1197167339",
-        "56056100670"
+        "tnis-sneaker-sandrini-spryte-masculino-urbano-casual",
+        "MLB-5792527808"
       ],
       "msg": {
-        "id": 502160,
+        "id": 502212,
         "canal": "ofertasdodia",
-        "texto": "💥\nConjunto Top e Calça Legging roupa de academia feminina Fitness Bicolor cintura alta bojo removível\n❌\nDe: R$129,83\n✅\nPor: R$77,90\n🔻\n40% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9fNEQqfgeB?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/tgI7Bi8yi_aSYoMXvavhus7SuYfqlpevaqW6JTASkDcVJwTjZZHganfD00oyUJZL33Lagf5xeleGMUKAjEARlC4tH7DeFs5Wg6zjgnxwVHqi2_kq47HExAjfZd7z1Qf5avdXaGbEbChlhXLdh0IKa9HTVGo7mdUmvoF60xGM5rKPdwu47qLNhRosiLeTTTSAltdHfKft4TCoKw5u9VlL0S4xZFJiA82q69m-0dWAMi2aTaxl0oePmt985WNYE_rADJrYPXnbgsrzbl9rbcFrJkokPS7F9QuiHgPhaJgVbTdbBmc76k4Hb7Lkp93oxDrgLfyAGfpKxn2atnoexAUU7g.jpg"
+        "texto": "💥\nTênis Sandrini Sneaker Spryte (8 cores)\n❌\nDe: R$189,00\n✅\nPor: R$78,00\n🔻\n59% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2RqmysH\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lVsxfLaINnsp-ntY5yRlR7Q6DcgdkalaujY084rcoBj6je_v-0ARb62r5yrOm75bciC_stb3axRWZhwFbFX-xSTxDiCZP7icpWPzTrimoLUkNiB6v3IzVO5bUdZ0XJlsIrLfYiQXG11W_9snmvR56E_2gbrteTjYOdh8SvMxgZwFH4PstSeB7kpl301o-NidEm5GhLbltkvcZEuIUYSZL1KqMcXwSH8revyuM3trrlAMjJ7aD4E2qnuVSVVrw2LiuEA0aeMeGhwJcX2slZ8qSWPVLf4LKMx-_xAvKovodD7emG4eunSBr2A1DV4mfIBktWhR6ygqBaNo3uJc4PfwAw.jpg"
       },
-      "quando": "2026-12-14T15:20:20.553183+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Razer Basilisk V3: Mouse Gamer Ergonômico e Customizável",
-        "preco_de": 498.99,
-        "preco_por": 245.72,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09C13PZX7",
-      "loja": "amazon",
-      "dado": "B09C13PZX7",
-      "msg": {
-        "id": 15109,
-        "canal": "achadosdotb",
-        "texto": "💻\nRazer Basilisk V3: Mouse Gamer Ergonômico e Customizável\n📉\n51% OFF\nDe R$ 498,99\nR$ 245,72\n🏷\nUse o cupom\n15%\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t88\n✨\nDesign ergonômico com apoio para o polegar\n✨\n11 botões programáveis para macros e funções\n✨\nRoda de rolagem Hyperscroll com dois modos\n✖️\nPode ser pesado para alguns usuários\n✖️\nPreço elevado em relação a mouses similares",
-        "foto": "https://cdn1.telesco.pe/file/p4Xp_P3W5TUf-khgdL0C43yryn7axXT-5pi6F5ZyVNzsTaQjmp3QS__HvGWYGVzmJUWyydJgpw2pPqaG6DB9P_xWA1ul8Vkn8JvjDWq8Bo0dKxw3SdwcWuynAQx4lPy3Ys1qrVp9q6jNRM5jKV9FlkxZOsSqSvMZp4TUjY6QCNE5xCAomVTiIXrGgMYU09R6E2uiUciEwUz1UbgB1PrniUBc8m33-RkKqca8Gdoblnqe33jCs2nMsXqpKUaXOswapwmIUtrWOWdLG1eWnIl8lGMZg51DGWZBQRQsBbnVP3NVZlAdJ4oxOlblsvqgQZyc7vRHeWnIwlbIYsugGAN6Sw.jpg"
-      },
-      "quando": "2026-12-14T15:40:18.894686+00:00"
+      "quando": "2026-12-14T16:50:16.306830+00:00"
     },
     {
       "dados": {
@@ -677,6 +703,26 @@
     },
     {
       "dados": {
+        "nome": "Controle Access PS5: Personalização e Conforto",
+        "preco_de": 430.0,
+        "preco_por": 269.4,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CC677R8Q",
+      "loja": "amazon",
+      "dado": "B0CC677R8Q",
+      "msg": {
+        "id": 15099,
+        "canal": "achadosdotb",
+        "texto": "🎮\nControle Access PS5: Personalização e Conforto\n📉\n37% OFF\nDe R$ 430,00\nR$ 269,40\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/1kf\n✨\nPersonalização completa com capas e manípulos substituíveis\n✨\nOperação versátil: 360°, superfície plana ou montagem\n✨\nProjetado para conforto e acessibilidade a jogadores com deficiência\n✖️\nCompatível apenas com PlayStation 5\n✖️\nPode exigir adaptação para configuração personalizada",
+        "foto": "https://cdn1.telesco.pe/file/ojFB8UxGL-hahgns5bto47MqBoZbgadluYFl1pKK2W04bzuZbVI5gAVAZldqZXd0HaU8BTrQSN6OuDF7v_5yCBlsUaJKzBLcCbA22gHkp73KOPqS1McWxZB8PFBNMRB9Ox10zlN79hbA5DogNVhAyEMVvw_21rHezQnGPi8wNpk-OgBPzL2S9cTM8DQCZJl2hlEwMsCiFgBsoTgqNNzvGcBZdRs4T_MNBTh3LFYMJHfjwvadqsYuG5Vey--PfpWmzrWCa5WVA7mXo-hSxBPvXQLlaPRRPD9eEbLJfQjMYMcbZuLs9r1rhysCcQ4G43SpwvYy1MQ44K80pnpL6W7E7w.jpg"
+      },
+      "quando": "2026-12-14T15:00:25.821012+00:00"
+    },
+    {
+      "dados": {
         "nome": "Whisky Johnnie Walker Double Black 1L",
         "preco_de": 251.0,
         "preco_por": 161.0,
@@ -694,6 +740,29 @@
         "foto": "https://cdn1.telesco.pe/file/btw9eEwosJzyHcWxNmd9S5G2S7Z7VC4eSHXei0m5JuADce92qWtMW8M7k1P7P01gTU0r_XfBVPhRtDz4AIBsFndq9owzOUDlAT7m4Uea3z49PwXXMeAdM0ao8JBfd0irNIpJmvqGCMW7C6Jp37H0pHwkle1qg2hXx5jXnlIyjwTyrXpoNxVWOSPOBEwiLjwEJRR1vhVXkBU4DjXQy0Ah9x2m0wnBB7mTQ3fAex0LT8IH_lyOslgIuW_8o0aOzMNzHv1MZ5E2inWlWNSOAAnL-6hUQHu-PcSbjVRhP-EqYAS3ltp6Nho78GECV7RT6wcVFB3wPjpv4Jsm5hnaKrfIgw.jpg"
       },
       "quando": "2026-12-14T15:00:25.821012+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cadeira gamer e escritório x-ray fit",
+        "preco_de": 999.9,
+        "preco_por": 543.22,
+        "desconto": 46,
+        "cupom": "CORREAQUI",
+        "descricao": null
+      },
+      "chave": "ml:MLB43950252",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-material-do-estofamento-couro-sintetico",
+        "MLB43950252"
+      ],
+      "msg": {
+        "id": 226348,
+        "canal": "lobaopromo",
+        "texto": "SUA CADEIRA NOVA É AQUI COM O LOBÃO\n🪑\nCadeira gamer e escritório x-ray fit\n💵\nDe R$ 999,90 por R$ 543,22 (-46%) no pix ou R$584,11 em outros meios\n🎟️\nCupom:\nCORREAQUI\n👉\nhttps://meli.la/1bDjE4B",
+        "foto": "https://cdn1.telesco.pe/file/nYAmnUDZ6IaFGSXzV7rJ3jVcmjylhgTXdC2WDGvqoivzrff7yUpcjkDEXGZbQffldGV3E_GDNRvb245RehPMUm3di7Xr0Ax6rPS9-hcS04WJ8xqw6PArRyks_HU0N6NKbed9YETpFnveGU7E_RnRPGmmcydMc89WFd_spiWRW2Smq0xxpSQcvupWluLRm3MeD_706jYsZv7lOnQA0yLddSRSiV25UqaJccsN468il5FdXiqyUOtZ5JF4qxkOl-DnBmhEf905mL_a6RDEn9NkGB5LWFvVoOz6fa6O-WVQk3iTnREaVday8YBPqdF971WhX1eEMSThGCDj4PSGVLB3eQ.jpg"
+      },
+      "quando": "2026-12-14T14:20:24.234988+00:00"
     },
     {
       "dados": {
@@ -720,26 +789,26 @@
     },
     {
       "dados": {
-        "nome": "Kit Treino Funcional Musculação 20kg Kettlebell Barra Halteres Anilhas Supino Peso Ajustável",
-        "preco_de": 370.77,
-        "preco_por": 257.13,
-        "desconto": 31,
+        "nome": "Conjunto Top e Calça Legging roupa de academia feminina Fitness Bicolor cintura alta bojo removível",
+        "preco_de": 129.83,
+        "preco_por": 77.9,
+        "desconto": 40,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:56606237725",
+      "chave": "shopee:56056100670",
       "loja": "shopee",
       "dado": [
-        "885825996",
-        "56606237725"
+        "1197167339",
+        "56056100670"
       ],
       "msg": {
-        "id": 502164,
+        "id": 502160,
         "canal": "ofertasdodia",
-        "texto": "💥\nKit Treino Funcional Musculação 20kg Kettlebell Barra Halteres Anilhas Supino Peso Ajustável\n❌\nDe: R$370,77\n✅\nPor: R$257,13\n[no pix]\n🔻\n31% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/50bOskBzwX?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/SsJ9-PMR-IoxjyQAuNoX8phMqBvpYcRC5Kqo0QBsV0i76T7pstH24f4S8dfkEFjZYd7dbuxNklIyiOc8knDYT4lU-nk2xXafVACB13F2l6fOulUVqX0MpHUfKac-sUhnKOaQx1kOqN5MpfjaqAIOc9I4ddAsz-074mpaH4KkO7TX3nJ2mmBmWhb15w5Z8s3i7GQFxFjblmNoiUJInbCsOeIc8i-ZIGKrvQ3JXZY_BKNrAILGoOMUeOmJRliq941sAZ5XCDV35AwnhDSe7IoPPQqC1VHoXX-swh35hUdrlwIvGi2piT-zWmAYeiTQKS0HyzINkOUt4TznuzDUeTpleA.jpg"
+        "texto": "💥\nConjunto Top e Calça Legging roupa de academia feminina Fitness Bicolor cintura alta bojo removível\n❌\nDe: R$129,83\n✅\nPor: R$77,90\n🔻\n40% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9fNEQqfgeB?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/tgI7Bi8yi_aSYoMXvavhus7SuYfqlpevaqW6JTASkDcVJwTjZZHganfD00oyUJZL33Lagf5xeleGMUKAjEARlC4tH7DeFs5Wg6zjgnxwVHqi2_kq47HExAjfZd7z1Qf5avdXaGbEbChlhXLdh0IKa9HTVGo7mdUmvoF60xGM5rKPdwu47qLNhRosiLeTTTSAltdHfKft4TCoKw5u9VlL0S4xZFJiA82q69m-0dWAMi2aTaxl0oePmt985WNYE_rADJrYPXnbgsrzbl9rbcFrJkokPS7F9QuiHgPhaJgVbTdbBmc76k4Hb7Lkp93oxDrgLfyAGfpKxn2atnoexAUU7g.jpg"
       },
-      "quando": "2026-12-14T15:30:36.599766+00:00"
+      "quando": "2026-12-14T15:20:20.553183+00:00"
     },
     {
       "dados": {
@@ -763,6 +832,49 @@
     },
     {
       "dados": {
+        "nome": "Notebook Gamer 15,6 Polegadas Intel N5095 (2026) - 16GB RAM + 512GB SSD, Live Streaming, Leve e Rápido",
+        "preco_de": 4996.0,
+        "preco_por": 2390.16,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23898513742",
+      "loja": "shopee",
+      "dado": [
+        "1180920205",
+        "23898513742"
+      ],
+      "msg": {
+        "id": 502020,
+        "canal": "ofertasdodia",
+        "texto": "💥\nNotebook Gamer 15,6 Polegadas Intel N5095 (2026) - 16GB RAM + 512GB SSD, Live Streaming, Leve e Rápido\n❌\nDe: R$4.996,00\n✅\nPor: R$2.390,16\n🔻\n52% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/AUwLB09Q8n?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-14T11:30:17.790632+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Hot Wheels: Infinite Rush - PS5 na Amazon",
+        "preco_de": 299.9,
+        "preco_por": 219.9,
+        "desconto": 27,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HNQK8DFC",
+      "loja": "amazon",
+      "dado": "B0HNQK8DFC",
+      "msg": {
+        "id": 15104,
+        "canal": "achadosdotb",
+        "texto": "🎮\nHot Wheels: Infinite Rush - PS5 na Amazon\n📉\n27% OFF\nDe R$ 299,90\nR$ 219,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/jvq\n✨\nMundo aberto com quatro ilhas para explorar\n✨\nDesafios e chefões únicos para derrotar\n✨\nVariedade de veículos para escolher",
+        "foto": "https://cdn1.telesco.pe/file/CSMmZpQNYZMgEBb52cMiOdAelPvCW-I76PCwJ9kczm6r52L3SrkCmZ6N4MaxkehNu2k1_Tn6cC_FAIQdys0HAkPixNRmZlsVEmlsNdpaoK-3NocgPIX7KsUaH8E8BBWrc7CUY9r69e11Z2l9i0QtwR_7pgWZ9UwsyH7bDbT4IFDzzQnlDZy8jlmVDNIHWfqTrpxGE4mvWPc7ZS1rV1j4ciKtm9qQGbyrAPXneZlz7qrMXvIP7G3kTQ7MUiWbFr8J2PVMR3Tl_KxabopNZLDerRdmbiGZ6mMkWMAlpYvW3BxI1VOo4fBGARgD7w7g8wXmVKiVqsU4jyuMx6638FqwCw.jpg"
+      },
+      "quando": "2026-12-14T15:20:20.553183+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Masculino E Feminino Delta 122 Olympikus",
         "preco_de": 230.0,
         "preco_por": 106.0,
@@ -783,6 +895,26 @@
         "foto": "https://cdn1.telesco.pe/file/l0dcC_x6JEWgjIsXYmTxzRIuKW1BlWUycPpyyvBlKuZBiBUlGaFjkZe9CkJJV8BINSBVSDhLOejBUFFeOl0bPbsMKO9nyd_XR96CGkJARHz3sBz26VKnewdxPs8jP-UmrDUximHCzddReSuhdEQOuG7CuQaujLzB9oL8auat7NYQveJYyqIR1LnDphLImojQk0TjZXHgXpY0TvKsDqUryExVn3p-nqcRhGgT5OeTqw2aUC60CgHULHYIka8WPYYXCsG4sZkIX3lm-HmoBs1qEphntfRTV6ITZfovGSR6RGZslMCIfor8w95CpJjfs80gL4IKJpojhpbxLdNxIrqdow.jpg"
       },
       "quando": "2026-12-14T13:20:20.213753+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Sanduicheira Elétrica Cadence Click 220V",
+        "preco_de": 159.9,
+        "preco_por": 62.98,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CDJ5DQ7M",
+      "loja": "amazon",
+      "dado": "B0CDJ5DQ7M",
+      "msg": {
+        "id": 226458,
+        "canal": "lobaopromo",
+        "texto": "ACHADO DO DIA, SEM EXAGERO\n🥪\nSanduicheira Elétrica Cadence Click 220V\n💵\nDe R$ 159,90 por R$ 62,98 (-61%) no Pix\n👉\nhttps://amzlink.to/az0TiB353vlsr",
+        "foto": "https://cdn1.telesco.pe/file/GlvrVAF6roCJpRNUOHBBiczPqC02FpGfglzY3QtKJxMItclhOLKHTjMTbBiENImMpnykjun1_RFioU1iyYXE8bkFvHDPMHplgX-H4-fatjj3ylttLeExkYEuT8GKUCSrWzHGCiLHsZRtXDih5cNUuiZPKhlZGOl-8-c6zFhwB5hgvWu_cy_esbBWyXkQDzcoEo01z60F0zjjHHSQzayTAQbqeB9iW677ONHomJ3UESwEIoEs5wqmlO6VMiyBasj_Gknj3rqUgRk5GEQoWuxTH9Tkyag6hTS6Sx-4CYPUGfhWT6i3qxIeLY-a6BYwd6PEimW0IFlSF62zznfqp_6_XQ.jpg"
+      },
+      "quando": "2026-12-14T16:50:16.306830+00:00"
     },
     {
       "dados": {
@@ -832,26 +964,6 @@
     },
     {
       "dados": {
-        "nome": "Controle Access PS5: Personalização e Conforto",
-        "preco_de": 430.0,
-        "preco_por": 269.4,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CC677R8Q",
-      "loja": "amazon",
-      "dado": "B0CC677R8Q",
-      "msg": {
-        "id": 15099,
-        "canal": "achadosdotb",
-        "texto": "🎮\nControle Access PS5: Personalização e Conforto\n📉\n37% OFF\nDe R$ 430,00\nR$ 269,40\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/1kf\n✨\nPersonalização completa com capas e manípulos substituíveis\n✨\nOperação versátil: 360°, superfície plana ou montagem\n✨\nProjetado para conforto e acessibilidade a jogadores com deficiência\n✖️\nCompatível apenas com PlayStation 5\n✖️\nPode exigir adaptação para configuração personalizada",
-        "foto": "https://cdn1.telesco.pe/file/ojFB8UxGL-hahgns5bto47MqBoZbgadluYFl1pKK2W04bzuZbVI5gAVAZldqZXd0HaU8BTrQSN6OuDF7v_5yCBlsUaJKzBLcCbA22gHkp73KOPqS1McWxZB8PFBNMRB9Ox10zlN79hbA5DogNVhAyEMVvw_21rHezQnGPi8wNpk-OgBPzL2S9cTM8DQCZJl2hlEwMsCiFgBsoTgqNNzvGcBZdRs4T_MNBTh3LFYMJHfjwvadqsYuG5Vey--PfpWmzrWCa5WVA7mXo-hSxBPvXQLlaPRRPD9eEbLJfQjMYMcbZuLs9r1rhysCcQ4G43SpwvYy1MQ44K80pnpL6W7E7w.jpg"
-      },
-      "quando": "2026-12-14T15:00:25.821012+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis Streettalk Slip On adidas (37 ao 39)",
         "preco_de": 399.0,
         "preco_por": 189.0,
@@ -872,26 +984,6 @@
         "foto": "https://cdn1.telesco.pe/file/M9r0UN2PN-HrJUk3Ah9vViJc_3e5clSl3aXfhsKVqmWP0EWzCeS-nn8gvygL9Fc-CGNIzVYbgDlbJWgYPX86A2T8diXqs2wo3y7f0qC2InnvuDSn4BCJn3BaxsRPz2QTQYMsGMyNwAPhmtbU1sG0HL811wFNuSZ7IuwjtBQ8VEZmgNmJ8R4h-LLRgEJTCzugUGYAP5GXv0czihHX9WcNl6r_oGmIlb2B95VnVhTsc3Z76jU2BflN1818eDx9NgkCwVxVkbQL8mfzZdzUVY3fMspq7fv5cgty8sSs8OLrgCbhoN-aF0Rvg1pasxaXvyM0wUa2ur_CbQfKncK43-iKwQ.jpg"
       },
       "quando": "2026-12-14T12:30:16.657631+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Max Titanium Top Whey Bar 12 Unidades De 41G (Chocolate Com Avelã) | Fonte de proteínas",
-        "preco_de": 74.99,
-        "preco_por": 57.09,
-        "desconto": 24,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0B321TDNX",
-      "loja": "amazon",
-      "dado": "B0B321TDNX",
-      "msg": {
-        "id": 201653,
-        "canal": "grupodepromocoes1",
-        "texto": "Essa é pra comer sem culpa!\n💕\nMax Titanium Top Whey Bar 12 Unidades De 41G (Chocolate Com Avelã) | Fonte de proteínas\n❌\nDe R$ 74,99\n🔥\nPor R$ 57,09\nCompre aqui:\nhttps://cacadordelinks.com.br/p/xko4wxu5\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/ElRC5FkzqreMmbtQwdPV6TeexRErbMYbF6CX81Q5hciiAUfLl7LKVCYXPQRGo2Z5VQ0X6R15L7LlY-PTtqMRts9szbndQrWSrDhCk-Kr0jsmHMAmLjacS8BsMDlkG69RI7bQTgfouxl7SVDZywJHh82DbwPt46r13xyvUFk7ye2rwimCoZvnBBqMtYNro4jbDccKqquF-sq-kdVoG_8TUDg1kjr9sBnSfmDD1fwSbwrbFUnO7jjH7Gi6xoNFEp4Hv1NCEk0w4bkD_j2mSbkr7ETf3roimdsD_HNnO3ce5WoR6B2tLvt2ZkWcaOFt2hK7YVGb2615XxRJODzgjlO5sA.jpg"
-      },
-      "quando": "2026-12-14T15:00:25.821012+00:00"
     },
     {
       "dados": {
@@ -1010,6 +1102,26 @@
     },
     {
       "dados": {
+        "nome": "Whisky Johnnie Walker Blonde 750ml",
+        "preco_de": null,
+        "preco_por": 44.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08VBXJY7P",
+      "loja": "amazon",
+      "dado": "B08VBXJY7P",
+      "msg": {
+        "id": 71508,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nWhisky Johnnie Walker Blonde 750ml\nR$ 44,90\nhttps://www.amazon.com.br/dp/B08VBXJY7P?tag=bsc034-20\nUM GOLE PARA UM BRINDE ESPECIAL\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/l1AUB11VfDaoJi-HGpF-sZ9lZKIIfAO9sCpwzB0mTQJaHN70nK6e2T5eWAkA7PHwA12wcI20udfD6OGNkhst0a10lvptf_lFUdR7gaY84FHs46TbuuHhDstGBODQ4qcGe0mUqMLo5I2IGRd01wR-JhXnhbxZaVBhKPZAnqLbJUvS1FWgq6RH92hMYC0teMIFwFUDz_RuNaiZxEQEzHHmqPNTS63XmEEG2FFa--9IqLIJrJjSHEaNbnjZVqu3mnDt1HzZW5yu_C5MBb2gnLiMx_noBNvhBzfFZ55lQS1mPua2ZRi-orxZLZDIjesyd-SjNc5m3sC_628PWCjiSzsGyA.jpg"
+      },
+      "quando": "2026-12-14T16:40:27.567639+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Franciny Ehlke Máscara de Cílios + Lápis Multifuncional Chocoeyes",
         "preco_de": 131.0,
         "preco_por": 25.9,
@@ -1033,29 +1145,6 @@
     },
     {
       "dados": {
-        "nome": "Cadeira gamer e escritório x-ray fit",
-        "preco_de": 999.9,
-        "preco_por": 543.22,
-        "desconto": 46,
-        "cupom": "CORREAQUI",
-        "descricao": null
-      },
-      "chave": "ml:MLB43950252",
-      "loja": "mercadolivre",
-      "dado": [
-        "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-material-do-estofamento-couro-sintetico",
-        "MLB43950252"
-      ],
-      "msg": {
-        "id": 226348,
-        "canal": "lobaopromo",
-        "texto": "SUA CADEIRA NOVA É AQUI COM O LOBÃO\n🪑\nCadeira gamer e escritório x-ray fit\n💵\nDe R$ 999,90 por R$ 543,22 (-46%) no pix ou R$584,11 em outros meios\n🎟️\nCupom:\nCORREAQUI\n👉\nhttps://meli.la/1bDjE4B",
-        "foto": "https://cdn1.telesco.pe/file/nYAmnUDZ6IaFGSXzV7rJ3jVcmjylhgTXdC2WDGvqoivzrff7yUpcjkDEXGZbQffldGV3E_GDNRvb245RehPMUm3di7Xr0Ax6rPS9-hcS04WJ8xqw6PArRyks_HU0N6NKbed9YETpFnveGU7E_RnRPGmmcydMc89WFd_spiWRW2Smq0xxpSQcvupWluLRm3MeD_706jYsZv7lOnQA0yLddSRSiV25UqaJccsN468il5FdXiqyUOtZ5JF4qxkOl-DnBmhEf905mL_a6RDEn9NkGB5LWFvVoOz6fa6O-WVQk3iTnREaVday8YBPqdF971WhX1eEMSThGCDj4PSGVLB3eQ.jpg"
-      },
-      "quando": "2026-12-14T14:20:24.234988+00:00"
-    },
-    {
-      "dados": {
         "nome": "Belifou Kit 24 Jogo De Talheres  Inoxidável Suprimentos Cozinha Talheres Dourados Talheres",
         "preco_de": 118.69,
         "preco_por": 45.82,
@@ -1076,6 +1165,49 @@
         "foto": "https://cdn1.telesco.pe/file/rlCkPYMowxYDWBljeIUzPDOQhACX8vuML-L6_w0GZdcTHM1mVSuLP3oVLNFHLggh2bUuF7G8YaRK55eG2lpEcShzNFPieWnoLggz6G7TGwNoc8whsHhNNJ026qDgdNkOJXUAmkgid6P6f_kMkOo9ij-USTCpe7uNDlPxU8ApEXzAjo5u75NLBAytSqj58yPks42xSAuQ1CqReT7YmPJrmlLF-KA9tiC__SUKA05YSXh4UonqmNRdTHCM_pXMrvqjUe40YYvzmZImSSlqOCvuEGDVzMsfPkBeXXd6RhlM_nMSV13cLsj--y6bHy4jEUoyN1KKRswzs2fgUPJcNSPHWA.jpg"
       },
       "quando": "2026-12-14T14:40:18.301308+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Gamer Redragon Griffin Preto 7200 DPI M607",
+        "preco_de": null,
+        "preco_por": 73.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07GTTRBLV",
+      "loja": "amazon",
+      "dado": "B07GTTRBLV",
+      "msg": {
+        "id": 71504,
+        "canal": "promodeal",
+        "texto": "🖱️\nMouse Gamer Redragon Griffin Preto 7200 DPI M607\n💰\nPor apenas\nR$ 73,00\n👉\nCompre aqui:\nhttps://www.amazon.com.br/dp/B07GTTRBLV?tag=bsc034-20\n🏆\nAmazon Prime: 30 dias grátis para testar\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/nVRyI7G9l5EVJOXyYxM46KVPE_b43L7VYDzX-6gUX4cJLkyHzCN_dwY-lRbiWX3A_h-1QLqlibVDZ-CR9ASL9KWZXema07hAS-ewqQdWlZ8qSIsYGsjMi64HemncRF2LtbTgrvkNmHTOahf2LkNZahS0dtuh-SnpOV3-6NUutGghvgKBT_EyEZ9eixIR31USXUJSC2uVXxh46vjqXQlV6BxJnW2S9EGzpZlnYldmSjo1IdrTrR1IO-iimyYWk1jpl9iEA3REy7dn6LofHAGuQDe5Ljkpx1Y1i44js6Tj9cy4rL64nwtTRv64HzaAuiDCatuTjuV1sFxosxNvGWRDyw.jpg"
+      },
+      "quando": "2026-12-14T16:30:21.739075+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Aparador Buffet 4 Portas Com Led Arcus 218 Cm   Orgânico",
+        "preco_de": 1954.41,
+        "preco_por": 1329.0,
+        "desconto": 32,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:55966579092",
+      "loja": "shopee",
+      "dado": [
+        "373150829",
+        "55966579092"
+      ],
+      "msg": {
+        "id": 201722,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nAparador Buffet 4 Portas Com Led Arcus 218 Cm   Orgânico\n💵\nde:\nDe R$ 1.954,41\n🔥\nPor:\nR$ 1.329,00\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/4qHymPqMQu?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/KoBQlESJQB8_HtEph-7sRGiDWiFVRSZc2le9pAbc8vEu7qlAFAGUJfAdmNzyM4enM8q_WaZDbC_tAujXyouE0ta9_1UktMBcJz05XBRXObn4GfRj2GDozVw1Yb0HlWqxaM3J0Dnl9Moh6yp48qwPrQ8DbXg9qvMHcx9ZonWJMF2aILmgDmNFBwu_eUyBeOSZviS6gwB010YHo23D0TpKF5o-fDUBYUR7LDmdVEFISzUI5O2VZKhBIoBnXa06Z992L1yp7NrSs1Yjg7JqqrOy4gH0EvHZJeSgTYpMGkYS5FmecgurS8WDeHsGA5zrPi-II0ix085voOuhx4ou3H6BOg.jpg"
+      },
+      "quando": "2026-12-14T16:50:16.306830+00:00"
     },
     {
       "dados": {
@@ -1171,6 +1303,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Treino Funcional Musculação 20kg Kettlebell Barra Halteres Anilhas Supino Peso Ajustável",
+        "preco_de": 370.77,
+        "preco_por": 257.13,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:56606237725",
+      "loja": "shopee",
+      "dado": [
+        "885825996",
+        "56606237725"
+      ],
+      "msg": {
+        "id": 502164,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Treino Funcional Musculação 20kg Kettlebell Barra Halteres Anilhas Supino Peso Ajustável\n❌\nDe: R$370,77\n✅\nPor: R$257,13\n[no pix]\n🔻\n31% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/50bOskBzwX?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/SsJ9-PMR-IoxjyQAuNoX8phMqBvpYcRC5Kqo0QBsV0i76T7pstH24f4S8dfkEFjZYd7dbuxNklIyiOc8knDYT4lU-nk2xXafVACB13F2l6fOulUVqX0MpHUfKac-sUhnKOaQx1kOqN5MpfjaqAIOc9I4ddAsz-074mpaH4KkO7TX3nJ2mmBmWhb15w5Z8s3i7GQFxFjblmNoiUJInbCsOeIc8i-ZIGKrvQ3JXZY_BKNrAILGoOMUeOmJRliq941sAZ5XCDV35AwnhDSe7IoPPQqC1VHoXX-swh35hUdrlwIvGi2piT-zWmAYeiTQKS0HyzINkOUt4TznuzDUeTpleA.jpg"
+      },
+      "quando": "2026-12-14T15:30:36.599766+00:00"
+    },
+    {
+      "dados": {
         "nome": "Watersy Garrafa Térmica Portátil 532ml Aço Inox Sem BPA Presente para Viagem Trabalho",
         "preco_de": 65.66,
         "preco_por": 28.89,
@@ -1263,6 +1418,29 @@
     },
     {
       "dados": {
+        "nome": "Fone de Ouvido Bluetooth QCY HT05 MeloBuds ANC TWS 30h de Bateria IPX5",
+        "preco_de": null,
+        "preco_por": 220.23,
+        "desconto": null,
+        "cupom": "PROMOFLASH15",
+        "descricao": null
+      },
+      "chave": "ml:MLB19897574",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-bluetooth-qcy-ht05-melobuds-anc-tws-com-cancelamento-ativo-de-ruido-40db-tecnologia-enc-com-6-microfones-30h-de-bateria-ipx5-e-type-c-cor-preto",
+        "MLB19897574"
+      ],
+      "msg": {
+        "id": 71511,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Bluetooth QCY HT05 MeloBuds ANC TWS 30h de Bateria IPX5\nR$ 220,23\nhttps://meli.la/2AS3TcU\nUse o código: PROMOFLASH15\nFONE SEM FIO QUE ABAFA O BARULHO DA RUA\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/jYcsxQ-kPMOFHreKrlTPDGtMJx9Y2FALmJ0mJizwoVF6QQ6lzgwwezDC3d1fm7onIRwVRi8UEQMNEVtmjrncJtsfXOG9ftvw37_tDlm9e2eqAYbo8yi7pcSkAkW8fpUBVAPASBqgc5uo0UaoY8iM5Y1BsJZwv2G3OyF9fs6VPtUDnlig2nhr3PRH3LfeaPiJcCiVu_a094sQwuS9Zeu8nlzDR-CYAg3DCHHpZiN7mZoLQMu3UXZCkLkRV2TsB2y8KAzjWnkd5AnRinX2VxWQKzFbIqnO60xZAtbmPbF1DMsPwC7aHJDjrQm_dulAR6Hth8nX0uaz2E8TkChRrus_Rg.jpg"
+      },
+      "quando": "2026-12-14T16:50:16.306830+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo Toalhas de 2 Banho 2 Rosto 4 Peças Banhão Grande Grossa Laune Haus",
         "preco_de": 202.68,
         "preco_por": 74.99,
@@ -1329,29 +1507,6 @@
         "foto": "https://cdn1.telesco.pe/file/MYmfYvPSuRAQq1h-x29XtsZIJvj_8hqWclsRdEpnM-Ky7HzYcZZGGUiZk6uKWdIdJbfuhfMmQfxbCiBn4iHQllP15wEOeuM3WAZk5PDZwBoSCZFIK3ld4DVNJ7vV1BlDkn_PjkKKokf9_A87Y57h3pXkEMb_5i0_EVPYTanxfTXqpc-41Fdtn_rN4RVMuc3ugk8nGE798A6zRHRjeP0yU-6luBk6xIskAEUA80OGqt0v8r3apyz0NETlMzHKfbunOqQO8PTWBZeRJQpQZVRhOnNlpYLpk9uREqjahL7Kkse-CeEB1eMm4srvCm_Xqxvhcdj-uofoRRDdTiGRpTGeFg.jpg"
       },
       "quando": "2026-12-14T16:20:22.385331+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 Calça Esportiva Elastano Academia Masculina Treino",
-        "preco_de": 78.0,
-        "preco_por": 59.0,
-        "desconto": 24,
-        "cupom": "CLIENTETOP",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4106562863",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-calca-esportiva-elastano-academia-masculina-treino",
-        "MLB-4106562863"
-      ],
-      "msg": {
-        "id": 226338,
-        "canal": "lobaopromo",
-        "texto": "SERVE PRA IR PRA QUALQUER CANTO\n👖\nKit 3 Calça Esportiva Elastano Academia Masculina Treino\n💵\nDe R$ 78 por R$ 59 (-24%)\n🎟️\nCupom:\nCLIENTETOP\n👉\nhttps://meli.la/2KbgXNT",
-        "foto": "https://cdn1.telesco.pe/file/Czr9rCCc-OhuxEISVcGTdb5XMN-GPAQoz7lAndcrrX_J3wFARuNDQmzSq0vTfy18Xn4kR_hLvHCLBeaDwo8XyqKhRHrGYhaBZ3dTW7QODXOLl5AXKQ__FG1RYTqIOiYffjbO6lPkkPdhVTiu-sk__7eh8QldDbs32H07ET99wiOlhzqXbdmqaITIsq7pA1Zfq9fOJve30g7-QKWiOQ5VuprH8D3bvEHKiH8gzB02iz6YSjr6M_I-RlQZXmFQFkwsMyWkHo0dnOOq5sou2T8cw62W171FZKeTVWMTCq9UJiY9X9VG8Ds8AslXjF5R8naB5PqB_81C2GAywHxAiLiFhQ.jpg"
-      },
-      "quando": "2026-12-14T14:10:15.423516+00:00"
     },
     {
       "dados": {
@@ -1487,29 +1642,6 @@
     },
     {
       "dados": {
-        "nome": "Notebook Gamer 15,6 Polegadas Intel N5095 (2026) - 16GB RAM + 512GB SSD, Live Streaming, Leve e Rápido",
-        "preco_de": 4996.0,
-        "preco_por": 2390.16,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23898513742",
-      "loja": "shopee",
-      "dado": [
-        "1180920205",
-        "23898513742"
-      ],
-      "msg": {
-        "id": 502020,
-        "canal": "ofertasdodia",
-        "texto": "💥\nNotebook Gamer 15,6 Polegadas Intel N5095 (2026) - 16GB RAM + 512GB SSD, Live Streaming, Leve e Rápido\n❌\nDe: R$4.996,00\n✅\nPor: R$2.390,16\n🔻\n52% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/AUwLB09Q8n?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-14T11:30:17.790632+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis Fila Racer Speedzone",
         "preco_de": 549.0,
         "preco_por": 308.0,
@@ -1530,26 +1662,6 @@
         "foto": "https://cdn1.telesco.pe/file/Z5iHXhmnU4CNYJ1IHXGxzd1Ecp3dK4A2Qw4NPfY-L6da_Lgo_KtpLYLv0uefgBvndBwrYS0bpOWVIV4q1JOIYNyrn_xTVD7tU5usgGkBRpyWtdrM9_j3Db6nUHXNVJH5Aym8aYfATQ3-Hfzzye6LI7RrdvAZMuRy0Ah3Dq3GMJa8ntcN6nbbKjGlfzRiRSaO0XPrpAPG6eO-2WH8uj_uZBbfABicMGvKLWWQJtx7SmkvVco14UelFQRRGpbmpfngn7PaXgV32RhId6XPgV3wl6CF_7cqmZzlRT03j77cEhXEAaBP2A0VN0XtN_wbSvrOTAKcnzupKGaBlOR_afORMg.jpg"
       },
       "quando": "2026-12-14T12:50:20.808173+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Hot Wheels: Infinite Rush - PS5 na Amazon",
-        "preco_de": 299.9,
-        "preco_por": 219.9,
-        "desconto": 27,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HNQK8DFC",
-      "loja": "amazon",
-      "dado": "B0HNQK8DFC",
-      "msg": {
-        "id": 15104,
-        "canal": "achadosdotb",
-        "texto": "🎮\nHot Wheels: Infinite Rush - PS5 na Amazon\n📉\n27% OFF\nDe R$ 299,90\nR$ 219,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/jvq\n✨\nMundo aberto com quatro ilhas para explorar\n✨\nDesafios e chefões únicos para derrotar\n✨\nVariedade de veículos para escolher",
-        "foto": "https://cdn1.telesco.pe/file/CSMmZpQNYZMgEBb52cMiOdAelPvCW-I76PCwJ9kczm6r52L3SrkCmZ6N4MaxkehNu2k1_Tn6cC_FAIQdys0HAkPixNRmZlsVEmlsNdpaoK-3NocgPIX7KsUaH8E8BBWrc7CUY9r69e11Z2l9i0QtwR_7pgWZ9UwsyH7bDbT4IFDzzQnlDZy8jlmVDNIHWfqTrpxGE4mvWPc7ZS1rV1j4ciKtm9qQGbyrAPXneZlz7qrMXvIP7G3kTQ7MUiWbFr8J2PVMR3Tl_KxabopNZLDerRdmbiGZ6mMkWMAlpYvW3BxI1VOo4fBGARgD7w7g8wXmVKiVqsU4jyuMx6638FqwCw.jpg"
-      },
-      "quando": "2026-12-14T15:20:20.553183+00:00"
     },
     {
       "dados": {
@@ -1728,6 +1840,49 @@
     },
     {
       "dados": {
+        "nome": "Caixa De Som Britânia Bluetooth 350W RMS BCX4601",
+        "preco_de": null,
+        "preco_por": 302.0,
+        "desconto": null,
+        "cupom": "CORREAQUI",
+        "descricao": null
+      },
+      "chave": "ml:MLB42868543",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-britania-bluetooth-350w-rms-bcx4601",
+        "MLB42868543"
+      ],
+      "msg": {
+        "id": 71510,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa De Som Britânia Bluetooth 350W RMS BCX4601\nR$ 302,00\nhttps://meli.la/2GhtbXw\nUse o código: CORREAQUI\nSOM FORTE PARA SUA FESTA\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/K7xUpniNrDnsu3dSnPxMI1zI2MEciNOSSRzTNSre_AoOmS_dJETeJBxAD5_OHi5b6xx5vzExlJ7nYfJ7ewKdf_93yTuL2jTKl-LVDETbpses1IEqbQBC3p_JKBglJDEF696lfhC2s8anBJg9oYPwcbMkzAR25usi8Q0uX4Dviu5tfy-ntWdDVRUJQqg8ijjciuB3WIrl4n3xOUl66pB9xciAya9aArVLbDRAqGKgPlPXrmaA2O62moCn7Fqdu2-fqibyPlmCYfm8JDRYzz6-n0vL4097sdXKo8eno4c63f3lTok8W_msIt_KNUDtPHQpExXavSE1qnS1uRELlYxvUw.jpg"
+      },
+      "quando": "2026-12-14T16:50:16.306830+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Max Titanium Top Whey Bar 12 Unidades De 41G (Chocolate Com Avelã) | Fonte de proteínas",
+        "preco_de": 74.99,
+        "preco_por": 57.09,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0B321TDNX",
+      "loja": "amazon",
+      "dado": "B0B321TDNX",
+      "msg": {
+        "id": 201653,
+        "canal": "grupodepromocoes1",
+        "texto": "Essa é pra comer sem culpa!\n💕\nMax Titanium Top Whey Bar 12 Unidades De 41G (Chocolate Com Avelã) | Fonte de proteínas\n❌\nDe R$ 74,99\n🔥\nPor R$ 57,09\nCompre aqui:\nhttps://cacadordelinks.com.br/p/xko4wxu5\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/ElRC5FkzqreMmbtQwdPV6TeexRErbMYbF6CX81Q5hciiAUfLl7LKVCYXPQRGo2Z5VQ0X6R15L7LlY-PTtqMRts9szbndQrWSrDhCk-Kr0jsmHMAmLjacS8BsMDlkG69RI7bQTgfouxl7SVDZywJHh82DbwPt46r13xyvUFk7ye2rwimCoZvnBBqMtYNro4jbDccKqquF-sq-kdVoG_8TUDg1kjr9sBnSfmDD1fwSbwrbFUnO7jjH7Gi6xoNFEp4Hv1NCEk0w4bkD_j2mSbkr7ETf3roimdsD_HNnO3ce5WoR6B2tLvt2ZkWcaOFt2hK7YVGb2615XxRJODzgjlO5sA.jpg"
+      },
+      "quando": "2026-12-14T15:00:25.821012+00:00"
+    },
+    {
+      "dados": {
         "nome": "Luminária de Mesa Discove Recarregável Touch, Sem Fio e Com 3 Cores de Luz LED",
         "preco_de": 108.08,
         "preco_por": 39.99,
@@ -1900,26 +2055,6 @@
         "foto": "https://cdn1.telesco.pe/file/Wpax32ERd5alfaNYa_cTeRxu5aF-v0AZSkik-0qDb9cR940XHpYs_6k0o4W0L2wHvD5CQaKW5nF-Ktfw4SiPEDVGMhdfZcJ4cmrUu7psk3IB9-UL3D3197BkUI8QAhfFn80OCOVI-lOd66hBotQjcPQ2vg4WwmX73N69kUny61Uzp3kPylrt1TO2Eknayu5SKl5JUMB0K2QNBOIUBtaBFggjulm7lp2pMKu9tEq-i9iM4DmqOrhNiYxAh8wEBZ3sMCCMk6xHOEXXJe_-T8wPrYlcmJCLYvPPdUbUuuA8M06kKJuPqDOy-WgQhYbQwUPTqQjL1N2YMkLBkeCi9csEew.jpg"
       },
       "quando": "2026-12-14T14:10:15.423516+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Gamer Redragon Griffin Preto 7200 DPI M607",
-        "preco_de": null,
-        "preco_por": 73.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07GTTRBLV",
-      "loja": "amazon",
-      "dado": "B07GTTRBLV",
-      "msg": {
-        "id": 71504,
-        "canal": "promodeal",
-        "texto": "🖱️\nMouse Gamer Redragon Griffin Preto 7200 DPI M607\n💰\nPor apenas\nR$ 73,00\n👉\nCompre aqui:\nhttps://www.amazon.com.br/dp/B07GTTRBLV?tag=bsc034-20\n🏆\nAmazon Prime: 30 dias grátis para testar\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/nVRyI7G9l5EVJOXyYxM46KVPE_b43L7VYDzX-6gUX4cJLkyHzCN_dwY-lRbiWX3A_h-1QLqlibVDZ-CR9ASL9KWZXema07hAS-ewqQdWlZ8qSIsYGsjMi64HemncRF2LtbTgrvkNmHTOahf2LkNZahS0dtuh-SnpOV3-6NUutGghvgKBT_EyEZ9eixIR31USXUJSC2uVXxh46vjqXQlV6BxJnW2S9EGzpZlnYldmSjo1IdrTrR1IO-iimyYWk1jpl9iEA3REy7dn6LofHAGuQDe5Ljkpx1Y1i44js6Tj9cy4rL64nwtTRv64HzaAuiDCatuTjuV1sFxosxNvGWRDyw.jpg"
-      },
-      "quando": "2026-12-14T16:30:21.739075+00:00"
     },
     {
       "dados": {
@@ -2118,138 +2253,6 @@
         "foto": "https://cdn1.telesco.pe/file/SO6SMiOHayzsxWy-lt7xjXO5MqYafqpUS5fcYDCP9-DBQioKzpN_LCjq2APBY90j4zyjNATasxVzj27JvJFB_FToIjFAAOqrn-oETppCBIPom36sSFD2_0NlUhmJy_RaMILO1Q0uRBwS_mT3grR_-iE6kaHqOSsRFQtap2REyX5T4KMSfmZZhU3m65nfrmH4YAV-h9FsOX9LLQ1KmSomrEA7x_hpYDF5OqEhuwNKD8-1YEVLL9OI8dU-A3pVzGVTFLWSLXDxsRTIduHWGPEBgLk0PujCinqHt58heCjhMvxgQ3rdly2dyYsNMHLQo3wwkMGMKJ9TKaZRQ0KRioVPnQ.jpg"
       },
       "quando": "2026-12-14T14:20:24.234988+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Máscara Acidificante de Equilíbrio do pH 250g | Amend Essencial",
-        "preco_de": 61.9,
-        "preco_por": 29.9,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DJMP5Z6Z",
-      "loja": "amazon",
-      "dado": "B0DJMP5Z6Z",
-      "msg": {
-        "id": 502045,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMáscara Acidificante de Equilíbrio do pH 250g | Amend Essencial\n❌\nDe: R$61,90\n✅\nPor: R$29,90\n🔻\n52% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/ssCpuYF9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/lcPcW5a6MUQIINWrgPOlzJtNRZC2IyJ-ZmG14S8bJJr7YmVur4qIoKIlO3gfv1zTaS_CK1dysSz0CETlDjBUcl3PsBjDLTamFdG7pWQiTlli6tF8H0ECTZ7KyrWFWM5SRgPMf18SZYQNY6j53u-tzDVK9qOLg7VxqLn28PbkA_YawJkvIZVI7U3kywl9vq_9StCQQ8iVvjO64Lk41UsDz2tGKiZ7aM5fRpJOOWO-tkbXt_vW67oVnhJWU5PhAVDcIYW1PttY_Uvz8A4OOOkflS0lDY3dFv-Cs4PldeZMD_kb_D_n5MRS3zpqXLS2xz5g7hmTf8bz65qQ99NhWyWyPA.jpg"
-      },
-      "quando": "2026-12-14T12:20:18.828081+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Frigideira Profissional 24 cm de Cerâmica Premium Grande Antiaderente",
-        "preco_de": 121.37,
-        "preco_por": 49.99,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB70041765",
-      "loja": "mercadolivre",
-      "dado": [
-        "frigideira-profissional-24-cm-de-ceramica-premium-grande-antiaderente-com-fundo-triplo-cabo-antitermico-de-baquelite-soft-touch-frita-sem-oleo-para-cozinha-fogao-gas-eletrico-cooktop-inducao-vyrox",
-        "MLB70041765"
-      ],
-      "msg": {
-        "id": 226320,
-        "canal": "lobaopromo",
-        "texto": "JÁ TROCA SUA FRIGIDEIRA TODA QUEIMADA\n🍳\nFrigideira Profissional 24 cm de Cerâmica Premium Grande Antiaderente\n💵\nDe R$ 121,37 por R$ 49,99 (-59%)\n👉\nhttps://meli.la/2FMiour",
-        "foto": "https://cdn1.telesco.pe/file/R7MrT3nSDLE48PFllkac3VIRLtiZtAYPTQrgzffcRtPncya8tm9AYWtaGeJsY7_L8wmUmsRPywwtaU83SrYsJX3iLMc8fBxQ3ZOBNr70h8yiMYrlLcJUaLTwn80h32VAcqG9NE_m1Kz2jPbWrTWfiLEpELsMnRLv3C4wqxQlZPw0safgo7FTJpxasEYanBjoEEHsCcRHY2DuNxMxU3qvAMCTIfH0bi9ttXPc7b9X25_VOTjUvOsUKiV5Ud-E3vgEvSMhw0Ylbx5Kvzs0DW7zGMNFCM7eJniTf9telmKrQkZIaNTv_QxhtrppvkGXZrAZdkXbUytcR8AczcNhtLlq7w.jpg"
-      },
-      "quando": "2026-12-14T13:40:22.585187+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Achocolatado ALPINO 1Kg",
-        "preco_de": 36.0,
-        "preco_por": 18.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07XTFT7G1",
-      "loja": "amazon",
-      "dado": "B07XTFT7G1",
-      "msg": {
-        "id": 502073,
-        "canal": "ofertasdodia",
-        "texto": "💥\nAchocolatado ALPINO 1Kg\n❌\nDe: R$36,00\n🟢\nMenor preço dos últimos 14 dias\n✅\nPor: R$18,00\n🔻\n50% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/YMAM2iSA\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/vOeBnF255aLOityb3crLkFpyfNGXkNv9CTw71sx2gBwlVEbBvV9VlO4o29TZhVVAiS6mCP-1u9po-YLRd3NkaEGYNp1icgGigsINXlPKv3Wwpv8F1AOXFaS8ohMq016WJseaq2l6NRFQCe03J5AfusbENYshHggw9lMqvOdbPaQSiKjr5GtWGRKDmiwfZY_crpH9rf746Zw8YCzlvB85zx0Axoeu3vvanyBmQrJxUurFsXVt_2_DuiIs0-nABRPmfmt_3D_qrSuC46MpLGh-VA1ni6-yB-yBhwRk5K6LYeQAnh-rDFxrawZ5e5j04Ife6jhz0AGLsCZzvsz4dWMZng.jpg"
-      },
-      "quando": "2026-12-14T13:00:20.565655+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 9 Pares de Meias Sapatilha Kappa",
-        "preco_de": 129.0,
-        "preco_por": 58.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4518093634",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-9-pares-meias-kappa-sapatilha-soquete-invisivel-original",
-        "MLBU4518093634"
-      ],
-      "msg": {
-        "id": 201663,
-        "canal": "grupodepromocoes1",
-        "texto": "9 PARES DE MEIAS NO PRECINHO\nKit com 9 Pares de Meias Sapatilha Kappa\n❌\nDe R$ 129\n🔥\nPor R$ 58 à vista\nLoja Oficial Kappa no ML:\nhttps://meli.la/2jntKiH\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/ttSSReosMJBGLhO7T5Yni8NbKIqPwclwJQFfb0Y-lCSZLM5UM_vK098znQJLltXU31ULIvafTuhMcvxcwHDOVey9zyv-5m6O4HckWBNQgN6nmvzfPoqwcnXU5nvis9fB46LTAYF_NKj85EDDtMJ-0ZTDIWzHQotqOrc605KXQSy28cNdoCbsjzc_zz1T6fuysEzYkO5ET246Ed03GGxVgpruzMAt59mM3Mg95ViESs02Fccr3KgK0H-c7qbJKhdMrKbISZ3lWFr3gkAU5wMHKVMOUufx4Q7HR7FD9am2fwRV94NxhnZFg4ShykqCGtD96vx4uY3Xl8Q36BstpQltrA.jpg"
-      },
-      "quando": "2026-12-14T15:10:15.287133+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cama Box Baú Casal Com Colchão Pillow Angel Molas Ensacadas",
-        "preco_de": 1187.47,
-        "preco_por": 379.99,
-        "desconto": 68,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB50787250",
-      "loja": "mercadolivre",
-      "dado": [
-        "cama-box-bau-casal-com-colchao-pillow-angel-molas-ensacadas",
-        "MLB50787250"
-      ],
-      "msg": {
-        "id": 201700,
-        "canal": "grupodepromocoes1",
-        "texto": "Cama Box Baú Casal Com Colchão Pillow Angel Molas Ensacadas\n💵\nDE:\nDe R$ 1.187,47\n🔥\nPor:\nR$ 379,99\nhttps://meli.la/2d7MCDg\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/vtBDWY4sKEmcn35lnA336RcZ42-STxqJ3geVw05_Y8MBuwFd9inpgdCHI5FDb1s-u5qmhJ9ATPOetl_yG32nckHMkiy9H_x6Cv_qV3-4RDa8TdtYa4X9tWczZLYyiBUaI6shO6f9z1Z3wCDpFr94UuK4_HWllEXKXcGvg4ephytGRRdQ6qwdC2RIeiLk0EIdy8xi3QsIGVkO0yccC-t0yt-hzxIZdYytkKme2Ig9yvm5RNjL7NaiP3DC0eGiE0QWufD367G-CKNp6mBQdawY7rFFRlcFiTsyHNlbNCB1MYnsCp_QJx_6scKB6ya1R87KSZUr0kVF_98QBDSxT2hOng.jpg"
-      },
-      "quando": "2026-12-14T16:00:19.803893+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
-        "preco_de": 279.0,
-        "preco_por": 125.9,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB37698352",
-      "loja": "mercadolivre",
-      "dado": [
-        "wap-aspirador-de-po-vertical-highspeed-max-cinzaazul-1350w-cor-azul",
-        "MLB37698352"
-      ],
-      "msg": {
-        "id": 226389,
-        "canal": "lobaopromo",
-        "texto": "TÁ ESPERANDO O QUE PRA LEVAR O SEU?\n💨\nWap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul\n💵\nDe R$ 279 por R$ 125,90 (-55%) no pix ou R$135,90 em 4x\n👉\nhttps://meli.la/1yQrosG",
-        "foto": "https://cdn1.telesco.pe/file/FfuDt428YTaBp61qwM7NaG7xxSJqDOS8hde5PKLGliXjxXRF40uw3aSE41krfaA6Nt9U72PZogDL2K6DVYOVBg69G1Z8sSaYRAHaiNYEONInO5_8falwa5iLxMfmqKJ5MKEjiCIe3egnHl_eI_4aZYNlEVE0meMTQxwHGFtDB03Cm-bqdvsOleS1BDA5G2T8CHvNdc5gtr3r8B4e6fJAWJd27FdYWDFmr2wZVzzbSnxngfSgBUonD8aOtZbH6JMDSMItzzxGRONfolm5YrdfWkvtR9jFbMBITGaDitpp1j6JqBVfFgrEiastFNM55Qej4EM10o1Bt3HAbIFyEHjLzA.jpg"
-      },
-      "quando": "2026-12-14T15:00:25.821012+00:00"
     }
   ],
   "fila_postados": [
