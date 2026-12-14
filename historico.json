@@ -12,10 +12,10 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71325,
+    "promodeal": 71326,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201405,
-    "lobaopromo": 226179
+    "lobaopromo": 226180
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -388,7 +388,8 @@
     "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
     "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
     "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
-    "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00"
+    "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
+    "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -438,7 +439,7 @@
       "desde": "2026-12-10",
       "lidas": 1250,
       "aprovadas": 705,
-      "postadas": 42
+      "postadas": 43
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -448,8 +449,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1589,
-      "aprovadas": 848,
+      "lidas": 1590,
+      "aprovadas": 849,
       "postadas": 11
     },
     "grupotempromo": {
@@ -466,17 +467,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2578,
+      "lidas": 2579,
       "aprovadas": 1297,
       "postadas": 73
     }
   },
-  "ultimo_post": "2026-12-14T04:20:18.418222+00:00",
+  "ultimo_post": "2026-12-14T04:40:31.620936+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "amazon",
       "categoria": "gamer"
@@ -484,32 +481,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis adidas Zenboost All Macio Acabamento Uso Diario Têxtil Preto",
-        "preco_de": 699.99,
-        "preco_por": 373.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4472765562",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-adidas-zenboost-all-macio-acabamento-uso-diario-textil",
-        "MLBU4472765562"
-      ],
-      "msg": {
-        "id": 501978,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis adidas Zenboost All Macio Acabamento Uso Diario Têxtil Preto\n❌\nDe: R$699,99\n✅\nPor: R$373,00\n🔻\n47% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1mcu4yy\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/vsRJy1LmP6ucvCK6paJ1RPxv8MUAjOj2c0F_-9ZnQzyWx8wHd3mPf4Mep9mGOMcgnRYEus7pMxbaUzcuXWN4moxY4iUpsTRSvhBjtAxiiAjIy-vFYWv2NeZDAuNKP_GRotG1IQBsnYiauJr9gLC7KpRDrbrBdGImgM4vkpItHtlxBxdaNeQz4vNJ_L3_6CrHZz-EuALgv64KOkolSqA3PwGRBF1SlDZn5XFI8j5_ugkokHODPHkURIHMAHXP1eMG-HFoMn4_ElvtHII4a_yXLIZz9iAYhCJ3l4dzEZFc80rhlwFr7RBbFM7EhEdLPR4ducRcdZlaISjS1xIHAHTPxA.jpg"
-      },
-      "quando": "2026-12-14T02:00:25.551277+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis adidas Masculino Amortecimento Tração Aderente Treino",
@@ -1101,6 +1079,29 @@
     },
     {
       "dados": {
+        "nome": "Caixa De Ferramentas 85 Peças",
+        "preco_de": null,
+        "preco_por": 630.4,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6151887296",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-ferramentas-85-pecas",
+        "MLBU6151887296"
+      ],
+      "msg": {
+        "id": 71326,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa De Ferramentas 85 Peças\nR$ 630,40\nhttps://meli.la/1DJBfAn\nKIT COMPLETO DE FERRAMENTAS PARA O REPARO DE CASA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/kotp3xSPrUewjg975NLE4pSy3HX_-8qbUqEC2Grvlrbwj33LDcDh0GqnLbKCDivNLFD7uey4Hfv2AhgOYPJ-PA72kgd3kqahCKdzdG340CdbKVrFDfrFKkaLRkItc5Qn9WQq6V_YFNwNNeCZrF0VpVG2QoHq8kduLEYvOjJGPw5p1tDyHeJFef-Q3h62w0au1fSFZPDW5C8v07_mVNTipyeZqfvujttfyXFl_zzSzxihe5gkTwrKLWuYSUWlPW0uIPq-MhteklPqpT4KGhfWuVzHQO4ZE9eP9hoS4gKC4StUMc-s_35AQ4aVLyZXfAxL4KTI6SrQhkl6nzQgW5gM9Q.jpg"
+      },
+      "quando": "2026-12-14T04:40:31.620936+00:00"
+    },
+    {
+      "dados": {
         "nome": "LEGO Creator 3 em 1 – Câmera Retrô",
         "preco_de": 199.99,
         "preco_por": 118.73,
@@ -1233,29 +1234,6 @@
     },
     {
       "dados": {
-        "nome": "Pipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd",
-        "preco_de": 129.0,
-        "preco_por": 68.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU6072213742",
-      "loja": "mercadolivre",
-      "dado": [
-        "pipoqueira-vidro-microondas-sem-oleo-pipoca-fitness-2l-saud",
-        "MLBU6072213742"
-      ],
-      "msg": {
-        "id": 226160,
-        "canal": "lobaopromo",
-        "texto": "DIGA ADEUS AO ÓLEO\n🍿\nPipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd\n💵\nDe R$ 129 por R$ 68 (-47%)\n👉\nhttps://meli.la/1oBLuQk",
-        "foto": "https://cdn1.telesco.pe/file/cI8UBC69OShHZOINw5EmNVA4QQ3VmgTmxrXvamIFimZcyJXWCHb18y8jAdffJLlzbziyLdyiNmPpmZ1sgCmUPK7ggBDHXZZxuKxUDRK788rrRJ3q_OfTlKKP-NoT7VyMohdByIA-wtYIVrJEWzLVxaDBAB8rPOGRLKx2HSfy4ner7__nA8uKe1pxPGFjOqdZfEuU4kBrdUyktmxUVAkMJ0Rqsrmg6h1EhMDmRDF7ITSngs3cYKfwNj4EA-15Bu1TwQ-942qmU4wlaArq7MlC1oWY43Yqm2o9on1oR35NBNYTcrtEUJGwOc8cphNfVEQt62-NF_9_ALlTsCUEktcgmw.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit Colcha Cobre Leito Bouti Casal Dupla Face com  Viés",
         "preco_de": 129.91,
         "preco_por": 68.85,
@@ -1276,6 +1254,29 @@
         "foto": "https://cdn1.telesco.pe/file/QYCJDjGs_QS8wtqYpNHgZT3I-xHZ97YRZ1-vweMIzY9_iUgwhk96f4D18cOx6bOS_gPDmULaHxJTmG-lu22OWeo9qdNpDUpukENrMWLpbG3LZZNcGQf0filmRqY8OQVQIC8gJVxR9Ap39u6a-8vVjdjXEcAxXQ4AaUTgg69INTR2h9osekMA7IFPu6Qna9E3FV4_ZIJD7a8PRBK2FmuvuKO2rWPYZZ9mbtf7hubszYHu7B98bA3YLoSvzsjRrYx0GxORFRAVcbPMuZoO4amEFCRaiRu__avHux0i0HFdgz19LVDPxabFrJGiEaqbjgkL8Cwh3_x0K4EmHlLowXtI4Q.jpg"
       },
       "quando": "2026-12-13T23:10:18.614511+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd",
+        "preco_de": 129.0,
+        "preco_por": 68.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6072213742",
+      "loja": "mercadolivre",
+      "dado": [
+        "pipoqueira-vidro-microondas-sem-oleo-pipoca-fitness-2l-saud",
+        "MLBU6072213742"
+      ],
+      "msg": {
+        "id": 226160,
+        "canal": "lobaopromo",
+        "texto": "DIGA ADEUS AO ÓLEO\n🍿\nPipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd\n💵\nDe R$ 129 por R$ 68 (-47%)\n👉\nhttps://meli.la/1oBLuQk",
+        "foto": "https://cdn1.telesco.pe/file/cI8UBC69OShHZOINw5EmNVA4QQ3VmgTmxrXvamIFimZcyJXWCHb18y8jAdffJLlzbziyLdyiNmPpmZ1sgCmUPK7ggBDHXZZxuKxUDRK788rrRJ3q_OfTlKKP-NoT7VyMohdByIA-wtYIVrJEWzLVxaDBAB8rPOGRLKx2HSfy4ner7__nA8uKe1pxPGFjOqdZfEuU4kBrdUyktmxUVAkMJ0Rqsrmg6h1EhMDmRDF7ITSngs3cYKfwNj4EA-15Bu1TwQ-942qmU4wlaArq7MlC1oWY43Yqm2o9on1oR35NBNYTcrtEUJGwOc8cphNfVEQt62-NF_9_ALlTsCUEktcgmw.jpg"
+      },
+      "quando": "2026-12-14T03:20:18.282385+00:00"
     },
     {
       "dados": {
@@ -1712,6 +1713,26 @@
     },
     {
       "dados": {
+        "nome": "Sanduicheira Duo Time Elgin 800W 220V",
+        "preco_de": 104.0,
+        "preco_por": 72.99,
+        "desconto": 30,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GRCH1MJR",
+      "loja": "amazon",
+      "dado": "B0GRCH1MJR",
+      "msg": {
+        "id": 226168,
+        "canal": "lobaopromo",
+        "texto": "MISTO QUENTE SEM PRECISAR SUJAR FRIGIDEIRA\n🥪\nSanduicheira Duo Time Elgin 800W 220V\n💵\nDe R$ 104 por R$ 72,99 (-30%)\n👉\nhttps://amzlink.to/az018I0N4HQQA",
+        "foto": "https://cdn1.telesco.pe/file/LV_7V2mN1g4evgyNYlrjyzEYATrK9pGe9txDpQ8ArlgsHm2yXYrQFWOKqBLMHG1gC9OwBeZTx6vyFC1rnsYq2cm61beANQnio6iHG1-xkq8Wyy5xf__fANgd0cvVHGf92MWbT3HKS96Tlz0NrVVB5BI7ed-AnMq_-_FLd2L2YMLqoNrknlse9cmhrO4cmON_wgqlJ1IInzSbx8Y-2Ls7Do-8oRKJs2oP2I42OLzKryEt3G22xFnv0xsTi4rhLakCDvjZey50D9-dwy6gXREwxPqUp1yN0o1QmFjJnKhETEaWc9dgQ3Mq4mV1wOCjhpOtfanS8htwggSNmkEduVOppw.jpg"
+      },
+      "quando": "2026-12-14T03:30:19.858252+00:00"
+    },
+    {
+      "dados": {
         "nome": "Varal Portátil Para  Apartamento Secador De Roupas  Prático e Retrátil Para Janela e Parede",
         "preco_de": 42.84,
         "preco_por": 26.99,
@@ -1732,26 +1753,6 @@
         "foto": "https://cdn1.telesco.pe/file/E64ZPz3a0zaZa82lnzcMDgT7ATOsQkzXar3eAFak-H6Ju2bZ2ak4vQpCPsNi-EkhPVhfYiiZYPyfBj63OJamL10blKZyrb_9EBIqOQF9F0Qttgz7ScZct1QIn274TX_qZwMgWUuhUr1ccuOoXuZcrYu0DOPTRV1oaSQ2untYJMYjPtxUU7JTBu3JhOoqh6TEnbk3adrW3KwPrmoJ5y2qpMZSHjUsx5x3EMjG-d6Hs2u0mR_Bboc6E9aa8gy7PHnP3J_23s2fAplqz3T8wp5ZVo4xQUsek31jpJN3KeJmsyzTYAd3BCiDH5IaAfwBNprjhCMbSZKWCF0kWGa57Mpw9w.jpg"
       },
       "quando": "2026-12-14T00:40:17.741086+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Sanduicheira Duo Time Elgin 800W 220V",
-        "preco_de": 104.0,
-        "preco_por": 72.99,
-        "desconto": 30,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GRCH1MJR",
-      "loja": "amazon",
-      "dado": "B0GRCH1MJR",
-      "msg": {
-        "id": 226168,
-        "canal": "lobaopromo",
-        "texto": "MISTO QUENTE SEM PRECISAR SUJAR FRIGIDEIRA\n🥪\nSanduicheira Duo Time Elgin 800W 220V\n💵\nDe R$ 104 por R$ 72,99 (-30%)\n👉\nhttps://amzlink.to/az018I0N4HQQA",
-        "foto": "https://cdn1.telesco.pe/file/LV_7V2mN1g4evgyNYlrjyzEYATrK9pGe9txDpQ8ArlgsHm2yXYrQFWOKqBLMHG1gC9OwBeZTx6vyFC1rnsYq2cm61beANQnio6iHG1-xkq8Wyy5xf__fANgd0cvVHGf92MWbT3HKS96Tlz0NrVVB5BI7ed-AnMq_-_FLd2L2YMLqoNrknlse9cmhrO4cmON_wgqlJ1IInzSbx8Y-2Ls7Do-8oRKJs2oP2I42OLzKryEt3G22xFnv0xsTi4rhLakCDvjZey50D9-dwy6gXREwxPqUp1yN0o1QmFjJnKhETEaWc9dgQ3Mq4mV1wOCjhpOtfanS8htwggSNmkEduVOppw.jpg"
-      },
-      "quando": "2026-12-14T03:30:19.858252+00:00"
     },
     {
       "dados": {
@@ -2189,7 +2190,8 @@
     "amazon:B0821SHKZV": "2026-12-14T03:20:18.282385+00:00",
     "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
     "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
-    "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00"
+    "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
+    "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00"
   },
   "threads_postadas": [
     "t01",
