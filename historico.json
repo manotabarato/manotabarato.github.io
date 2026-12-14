@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15138,
+    "achadosdotb": 15140,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
     "nerdofertas": 160162,
     "achadinhos": 58483,
-    "ninjaofertas": 46717,
+    "ninjaofertas": 46718,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 502249,
+    "ofertasdodia": 502256,
     "cupomorg": 612,
-    "tudonapromo": 114682,
-    "promodeal": 71536,
-    "grupotempromo": 239625,
-    "grupodepromocoes1": 201757,
-    "lobaopromo": 226502
+    "tudonapromo": 114684,
+    "promodeal": 71543,
+    "grupotempromo": 239629,
+    "grupodepromocoes1": 201762,
+    "lobaopromo": 226508
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -26,8 +26,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0CZY1N1JY": "2026-12-07T18:00:34.510152+00:00",
-    "B0GTRKK1R2": "2026-12-07T18:00:34.510152+00:00",
     "B09GSQMVJS": "2026-12-07T18:20:22.003802+00:00",
     "B0DGMBY82G": "2026-12-07T18:20:22.003802+00:00",
     "B0F1C2P82S": "2026-12-07T18:40:20.682755+00:00",
@@ -375,7 +373,8 @@
     "ml:MLB-4307047663": "2026-12-14T16:40:27.567639+00:00",
     "ml:MLB54497519": "2026-12-14T17:00:21.268168+00:00",
     "ml:MLBU3827063446": "2026-12-14T17:20:20.948943+00:00",
-    "ml:MLBU3756851628": "2026-12-14T17:40:20.070849+00:00"
+    "ml:MLBU3756851628": "2026-12-14T17:40:20.070849+00:00",
+    "ml:MLB62321009": "2026-12-14T18:00:17.828973+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -393,8 +392,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 721,
-      "aprovadas": 195,
+      "lidas": 723,
+      "aprovadas": 197,
       "postadas": 6
     },
     "nerdofertas": {
@@ -411,7 +410,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 369,
+      "lidas": 370,
       "aprovadas": 136,
       "postadas": 1
     },
@@ -423,80 +422,57 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1400,
-      "aprovadas": 796,
+      "lidas": 1406,
+      "aprovadas": 798,
       "postadas": 47
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 895,
-      "aprovadas": 163,
+      "lidas": 897,
+      "aprovadas": 164,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1800,
-      "aprovadas": 968,
+      "lidas": 1807,
+      "aprovadas": 973,
       "postadas": 14
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 776,
-      "aprovadas": 371,
+      "lidas": 780,
+      "aprovadas": 373,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1638,
-      "aprovadas": 756,
+      "lidas": 1643,
+      "aprovadas": 758,
       "postadas": 29
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2899,
-      "aprovadas": 1457,
-      "postadas": 83
+      "lidas": 2905,
+      "aprovadas": 1458,
+      "postadas": 84
     }
   },
-  "ultimo_post": "2026-12-14T17:40:20.070849+00:00",
+  "ultimo_post": "2026-12-14T18:00:17.828973+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
+      "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
       "categoria": "gamer"
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Teclado Machenike Kt68-b68w Pro Gateron Yellow",
-        "preco_de": 659.0,
-        "preco_por": 259.13,
-        "desconto": 61,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLB62321009",
-      "loja": "mercadolivre",
-      "dado": [
-        "teclado-machenike-kt68-b68w-pro-gateron-yellow-com-rgb-preto-transparente-ingles-us",
-        "MLB62321009"
-      ],
-      "msg": {
-        "id": 226407,
-        "canal": "lobaopromo",
-        "texto": "É UM TECLADO BRABO QUE VOCÊ QUERIA?\n⌨️\nTeclado Machenike Kt68-b68w Pro Gateron Yellow\n💵\nDe R$ 659 por R$ 259,13 (-61%)\n🎟️\nCupom:\nDESCONTA\nÇO\n👉\nhttps://meli.la/1rKu3J1",
-        "foto": "https://cdn1.telesco.pe/file/qvzaAqfuiy7uD6BXIVBo8TqG_DRkUVD9PBK9Jy4L2tz7LPQbqb0JcqDs3xri5_uT4OzjgDJy-Usqwl7XqxESpD3G_FbUl0d6Ll8EQZEA8km_d9JXmt6TRoo7gnfRQiijK3SDloILd1lq472sUkfyjUNaQDlVZd7oP-8BmIW6T8FnsuXXywDmU051s5-pCCMFBilyJ7ZP7qnYzSSTU4zsqiG7jmhSFF-4taXAkEGK-S47nHdZyTa6RoUvDMjWrM2FMz_fu4WNYf-JzdUnmv1WuZ8_s_ASjgnLVLxQnTRISkuEHB4N4_YNBfd8_W-91N9LpDa_uDuSRIpjEjcaYyUFgw.jpg"
-      },
-      "quando": "2026-12-14T15:20:20.553183+00:00"
-    },
     {
       "dados": {
         "nome": "Razer Basilisk V3: Mouse Gamer Ergonômico e Customizável",
@@ -536,6 +512,26 @@
         "foto": "https://cdn1.telesco.pe/file/lxy2qIensjgMa_qC3Km3mNP167i-t1xcoKI1Zyto02VOUoMi9OtkB-1YAFzuAgVtUL9QW8JUOsCbEnnu2-_7DF6qTWTaR1ZIS2zgbV629CIar2sqEOZo-Gv8sCt2bCKEcncFUYdgStkVmL83I82BPNp_SJwbAmDz6EG_2sdJnBhuv9a38oihmxedWDKEG6kmX8w_ZLSjwaixv4s8IwaBCsXYQwfxfSdi2sDOLFRTP9Tfc1sfmrqd3i5JXQSe0j2TYhncq68g37qhRJO1JvjW7LHrRlERJA0O9Jj_rSkUr3w5k3FyOrZ2_R_6oYDjZb1m1LrGWlju4ifs_4evZQaTHA.jpg"
       },
       "quando": "2026-12-14T17:10:19.865414+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
+        "preco_de": 22.35,
+        "preco_por": 9.99,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FJSCVHSK",
+      "loja": "amazon",
+      "dado": "B0FJSCVHSK",
+      "msg": {
+        "id": 502256,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVeja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml\n❌\nDe: R$22,35\n✅\nPor: R$9,99\n🔻\n55% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/RK3b6SFv\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/Aj1sEnqe1Zsh88BodPectVabPYqO6v7uQRjuroosRJcpcN0t07Qzu00tgsnt723Oh2-sjHVyYAltv8N2a9WRG1iPwsR0khP6idTbtBFWUDpc4rMKuklCw9bd90Vfd4pcv22XlRSj59VQn3CIWZsBSmeuQsoHMlMXeqCijql_MYuMBaHJ3ZgQrTczUjOryTKMLhVrjLVS1lgENuQNAv6jyN7uLyzKXGZZ0kN_wLF8D_YMERSAMxUa5b2KVD4Jv6xnetFvsH2hJcf1Q9qxa17pkFnle8mRNwzcUOLNH42bSZuWJcf-e7BZdHqLtUhxKAWBCj-5q-Ex_vYwHtgYU83ctQ.jpg"
+      },
+      "quando": "2026-12-14T18:00:17.828973+00:00"
     },
     {
       "dados": {
@@ -1056,6 +1052,46 @@
     },
     {
       "dados": {
+        "nome": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml",
+        "preco_de": 109.0,
+        "preco_por": 47.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B072MK7BN2",
+      "loja": "amazon",
+      "dado": "B072MK7BN2",
+      "msg": {
+        "id": 114683,
+        "canal": "tudonapromo",
+        "texto": "AGORA O CICAPLAST DE 40ML\nCreme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml\n💵\nDe R$109 por R$47 pix\n🛒\nhttps://link.tudonapromo.com/g59JWxFA",
+        "foto": "https://cdn1.telesco.pe/file/AN1ocBHpyzY2mXxu_cg8jePmrNj5YRtB3S92AseHemYwsreGrvjWjCxAdbTTjpLfPIhRmfLijfknJ6IuF3Tt8g9gXYlOB16GQS_z-DFUsgU9qqrDyCgrPvj2YZSeqY3bFzPjA04m8Q9O8HTzy-83WHXTCGC9aktLls7z7g74oEcnJIx_2dDFgcqqq7UmUM4FakHXT4_UrNf3xm01OU_8gKollzvfaftVNxb28rvSKrJHYv4tH07NRqsxAhnTArhAhqhcb3BHBhPHI4WTvqBgvUHMjt-wq6JB4KEBkibYEIDo9Plq0WRHaNp7Q95qYGFIOgwDKlfzr-QqaEWLl4eazw.jpg"
+      },
+      "quando": "2026-12-14T18:00:17.828973+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa Barra de Proteína Nutrata 8 Unidades",
+        "preco_de": null,
+        "preco_por": 57.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GJ7G5QNC",
+      "loja": "amazon",
+      "dado": "B0GJ7G5QNC",
+      "msg": {
+        "id": 71542,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa Barra de Proteína Nutrata 8 Unidades\nR$ 57,00\nhttps://www.amazon.com.br/dp/B0GJ7G5QNC?tag=bsc034-20\nLANCHE PROTEICO SEM CULPA\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/QcokgvRvMxt5u1_kD9e5jxxbLucRZgn3huO98Cf3lODppvvphDjquhrVimNrg_FI3a7plxzSrtQhNsNMDyCW9XUxyeJQv0Od0P_7kuoYsz4L7aSH_IoCGRsMFjhRr-HV0XgERRI33Kj2hgYgdik_nSnd3yWyIGQD6XRO6WHLv4Ad0PLn66zK8OGg6s_lzTyN7Ew274W4pH3QRHZnM7o_siHzWHZsJPY6kDcfJ9uTv6LFXbMbme2BhN7skFWdW-vPN9jyFjfrNHAVTYe_or0rXtGPL-Z4-dTHUAyHZ0gLYFw7L0KMKeRaaZ3-sxDXjuGbWVckMRAOu_ycUwenTpfiCA.jpg"
+      },
+      "quando": "2026-12-14T18:00:17.828973+00:00"
+    },
+    {
+      "dados": {
         "nome": "Base De Carregamento Do Dualsense - PlayStation 5",
         "preco_de": null,
         "preco_por": 178.99,
@@ -1185,10 +1221,10 @@
     },
     {
       "dados": {
-        "nome": "Finish Abrilhantador Secante 250ml",
-        "preco_de": 59.42,
+        "nome": "Finish Secante Lava Louças 250ml",
+        "preco_de": null,
         "preco_por": 26.72,
-        "desconto": 55,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1196,12 +1232,12 @@
       "loja": "amazon",
       "dado": "B07FGYQCKM",
       "msg": {
-        "id": 226489,
-        "canal": "lobaopromo",
-        "texto": "SUA LOUÇA NÃO É FOSCA, É FALTA DE ABRILHANTADOR\n🍲\nFinish Abrilhantador Secante 250ml\n💵\nDe R$ 59,42 por R$ 26,72 (-55%) à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az03kp2xc3sBv",
-        "foto": "https://cdn1.telesco.pe/file/f2-NoPLwWKkb3Hx0vFNWiMRVyq7rB2HOfWpgBeCh_L0n4hIdZFwHOiZa0Xs7-P37w3kXjbPJoaF3WW3n4KVnrlU2sGVEqtAnTqoYvux75YFyh2JyaoM7L9SvrNvJY-ZYR_ZaXlP5WlFD_9XOU9gpYsk6NhUh-XZomsLAoZEwh7lCchLqO13qVQ1ddDo7GpJXt_r4FOg5Bz6e2APRbpzdLXCHrq_NIu8JHvxwCng7gw9K9fEbkQMkTWu9Fj3s_QocEHDd6MXGzxRyc0lzX3NiYJX3jszaT29TRj3Jm543d-VpR8zrPYwNdhBdhIacrwXR786CfI8Upgo6JVoYAEJjqg.jpg"
+        "id": 71543,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFinish Secante Lava Louças 250ml\nR$ 26,72\nhttps://www.amazon.com.br/dp/B07FGYQCKM?tag=bsc034-20\nLOUÇA SEM MANCHA NO SECAR\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/IR6kR_nz8JG9XFgjLn1MgCFHDm_VLkwjuB-uQh5zLy2q0NR7s-H_wQ76NT3_lsZgVFUNRRCWVa7bbZctO0hp1455uu9gUP6R8cHkTgxc-NU-pMgxzvuEHTRBRCThacUuztfusaw-GUXoLmWmMrHfdtLroQOGVoge8bdJRugk9U2wcuATMqnBKudUBWx6Zxn4rzXOByGmcrQZmC1Zqc6lMT8Yhm6ustInE41fox0Czl8DDoPVBxlNvwQn-4W16jTRLgfjbS8lRerYiY0EmuvrnQKGpGmYhIOxl9b1-RGTuGTLUXCQ0XB4eXw0gwZeV0O4Nnbp9J6WQ1-KTUJnblKOvQ.jpg"
       },
-      "quando": "2026-12-14T17:30:21.070332+00:00"
+      "quando": "2026-12-14T18:00:17.828973+00:00"
     },
     {
       "dados": {
@@ -1837,26 +1873,6 @@
     },
     {
       "dados": {
-        "nome": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml",
-        "preco_de": 109.0,
-        "preco_por": 47.0,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B072MK7BN2",
-      "loja": "amazon",
-      "dado": "B072MK7BN2",
-      "msg": {
-        "id": 502245,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCreme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml\n❌\nDe: R$109,00\n🟢\nMenor preço dos últimos 15 dias\n✅\nPor: R$47,00\n[no pix]\n🔻\n57% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/6RQdd7E4\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/cAuMAA_McUiKIGU_dDtBFh8RKVhNXZBV5OVzJzT4d8XxK9pYMmPfj_77VO1Du0PjuAGcuCMqf6TB2FYB4a6AOn71nAAJbt2sCOEhbtDTJrVcItik47YuCiK7M7DlJy3M1Ji64zIvzclNLnJxtsIzj3SFfcp6nHnAtthTU8s6Ja0Wt0dGuBwpeTTnLPjzUh5_332FrhDkITVow2KikyJTV4S8A-fDieV-RVNt-1Z0LPESIN1sdU5EbmtuJv9CynzxvcJEf5ludsecIbVGh5KUFfI6NlclhWBDA4ucPFDa2396QoJUru1834dMGwFZCgTLe-5gqY5--6crtAfvfChK9g.jpg"
-      },
-      "quando": "2026-12-14T17:50:21.052187+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis Fila Racer Speedzone",
         "preco_de": 549.0,
         "preco_por": 308.0,
@@ -2101,11 +2117,11 @@
     },
     {
       "dados": {
-        "nome": "Caixa De Som Britânia Bluetooth 350W RMS BCX4601",
-        "preco_de": null,
+        "nome": "Caixa De Som Britânia  Bluetooth 350w Rms Bcx4601",
+        "preco_de": 598.18,
         "preco_por": 302.0,
-        "desconto": null,
-        "cupom": "CORREAQUI",
+        "desconto": 50,
+        "cupom": null,
         "descricao": null
       },
       "chave": "ml:MLB42868543",
@@ -2115,12 +2131,12 @@
         "MLB42868543"
       ],
       "msg": {
-        "id": 71510,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCaixa De Som Britânia Bluetooth 350W RMS BCX4601\nR$ 302,00\nhttps://meli.la/2GhtbXw\nUse o código: CORREAQUI\nSOM FORTE PARA SUA FESTA\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/K7xUpniNrDnsu3dSnPxMI1zI2MEciNOSSRzTNSre_AoOmS_dJETeJBxAD5_OHi5b6xx5vzExlJ7nYfJ7ewKdf_93yTuL2jTKl-LVDETbpses1IEqbQBC3p_JKBglJDEF696lfhC2s8anBJg9oYPwcbMkzAR25usi8Q0uX4Dviu5tfy-ntWdDVRUJQqg8ijjciuB3WIrl4n3xOUl66pB9xciAya9aArVLbDRAqGKgPlPXrmaA2O62moCn7Fqdu2-fqibyPlmCYfm8JDRYzz6-n0vL4097sdXKo8eno4c63f3lTok8W_msIt_KNUDtPHQpExXavSE1qnS1uRELlYxvUw.jpg"
+        "id": 201761,
+        "canal": "grupodepromocoes1",
+        "texto": "Caixa De Som Britânia  Bluetooth 350w Rms Bcx4601\n💵\nDE:\nDe R$ 598,18\n🔥\nPor:\nR$ 302,00\n>\n🎟️\nUse cupom `CORREAQUI`\nhttps://meli.la/1o3sn8i\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/lq46Lx8ZW9aihLL39vL56nYj4gFvt9wOjCZIEejoSGy9hXd_9B0di53gBz56doQLhVQHt5zqAM4iSVQpRmPh8TOQ06ovfXA_CEEmq69_J9KuBqajr6Op-mPzdpI1ILOmXmsNTRYWklKmqsLXIU86r-P8wtcI4Cv8ZOWuxVU8MYhNeqPl6taS1seVZsm9qJcaEXzuVVZwV8Oh9JY_bdV7cE6f2ggbruaQH1XkVLfoyVyO8Hjo__ZxfJdSEFA5Sx3uHbylr9Af_AmuHuqn21zLykRzopJWCOeX1FbH_gIWAuKXsTwwQaN0Y1BtMiCVOE2Sn24JfbM7hwjV2ORleXh36A.jpg"
       },
-      "quando": "2026-12-14T16:50:16.306830+00:00"
+      "quando": "2026-12-14T18:00:17.828973+00:00"
     },
     {
       "dados": {
@@ -2230,26 +2246,6 @@
         "foto": "https://cdn1.telesco.pe/file/LcGoeOcJbaWPAGl5sPeR2HSRUYl6u16nw_-BfecaHdsk67mgIv2HHskPN9md43uV8sPH6zR2lp9pT3byQ4CMztsLsGcJGR4B3MxEqQ7c0kuvHb1-gPgWcc3aXbwdKuqSOE8s-MSVbwCuzBZsMP_-Jutdlx4ceafiee6zh-lHfHwSj6PfgfDLms4qnCNloxcBoE89hT99zW_-sadHHwLd5DPTMBIisRzsgwovuFUB7oCIjUGdJsMx1a3ijvfVy6xwnoElH_JO6sczTUuyYEfM_paN-iGGDp-bzV2PpqMVaC9BGeCKacZHd0ySAknHJa26qxnDzdsk-NWMON8YGUZybQ.jpg"
       },
       "quando": "2026-12-14T13:40:22.585187+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Panificadora Automática 700W 19 programas Master Bread - NPF-54 - Mondial (110V)",
-        "preco_de": 540.0,
-        "preco_por": 282.0,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0F2HSZ49N",
-      "loja": "amazon",
-      "dado": "B0F2HSZ49N",
-      "msg": {
-        "id": 502144,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPanificadora Automática 700W 19 programas Master Bread - NPF-54 - Mondial (110V)\n❗\n❌\nDe: R$540,00\n✅\nPor: R$282,00\n🔻\n48% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/1ccWtBOC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-14T14:50:22.272935+00:00"
     }
   ],
   "fila_postados": [
@@ -2448,7 +2444,8 @@
     "ml:MLB-4307047663": "2026-12-14T16:40:27.567639+00:00",
     "ml:MLB54497519": "2026-12-14T17:00:21.268168+00:00",
     "ml:MLBU3827063446": "2026-12-14T17:20:20.948943+00:00",
-    "ml:MLBU3756851628": "2026-12-14T17:40:20.070849+00:00"
+    "ml:MLBU3756851628": "2026-12-14T17:40:20.070849+00:00",
+    "ml:MLB62321009": "2026-12-14T18:00:17.828973+00:00"
   },
   "threads_postadas": [
     "t01",
