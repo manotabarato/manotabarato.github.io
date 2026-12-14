@@ -14,7 +14,7 @@
     "tudonapromo": 114546,
     "promodeal": 71334,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201405,
+    "grupodepromocoes1": 201407,
     "lobaopromo": 226180
   },
   "postados": {
@@ -391,7 +391,8 @@
     "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
     "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
     "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00",
-    "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00"
+    "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00",
+    "ml:MLB54486096": "2026-12-14T10:00:23.290259+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -453,7 +454,7 @@
       "desde": "2026-12-10",
       "lidas": 1598,
       "aprovadas": 853,
-      "postadas": 12
+      "postadas": 13
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -463,8 +464,8 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1287,
-      "aprovadas": 586,
+      "lidas": 1289,
+      "aprovadas": 587,
       "postadas": 23
     },
     "lobaopromo": {
@@ -474,12 +475,8 @@
       "postadas": 74
     }
   },
-  "ultimo_post": "2026-12-14T09:40:28.309072+00:00",
+  "ultimo_post": "2026-12-14T10:00:23.290259+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": null
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -487,32 +484,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Headset Gamer Sem Fio Logitech G522 LIGHTSPEED - Branco",
-        "preco_de": null,
-        "preco_por": 726.66,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB54486096",
-      "loja": "mercadolivre",
-      "dado": [
-        "headset-gamer-sem-fio-logitech-g522-lightspeed-branco",
-        "MLB54486096"
-      ],
-      "msg": {
-        "id": 71334,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nHeadset Gamer Sem Fio Logitech G522 LIGHTSPEED - Branco\nR$ 726,66\nhttps://meli.la/11umjqD\nHEADSET SEM FIO PARA JOGAR SEM FIO NA MESA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/TUchnJvb-cG9wEIYJ-1lERcuot5fykU20V_JaGaRL6Cvu0rdPAEsB-wmZ3abMpg5tk8vLbcs2pCYsAQJQuU_g4kX-j5rrCC-c3bY2pYMh8W-Z_J7dfHsLOi91yJzrHzt90iQFnGSpFzLV2VSX_1lv5qiD66LDpQiazPIXC_F13owwCHCAEHPMYpcEdrsDqeN71v0VqOh4KyO0h1RKUV5lGnpTdaHYcQgkedlkgSgqOWAYhNmnCy3avbsyMejuaQGfcHw_193YgJM4nX_LMccMawTUcJFnELpYKygZ3YakVa0sucL673xXVhj1gWR8SF_ti6xaUqkrbgb6yz05KCJuQ.jpg"
-      },
-      "quando": "2026-12-14T09:50:16.951288+00:00"
-    },
     {
       "dados": {
         "nome": "Caixa de Ferramentas Fercar Sanfonada 5 Gavetas Metal 50cm Azul",
@@ -604,6 +582,29 @@
         "foto": "https://cdn4.telesco.pe/file/kotp3xSPrUewjg975NLE4pSy3HX_-8qbUqEC2Grvlrbwj33LDcDh0GqnLbKCDivNLFD7uey4Hfv2AhgOYPJ-PA72kgd3kqahCKdzdG340CdbKVrFDfrFKkaLRkItc5Qn9WQq6V_YFNwNNeCZrF0VpVG2QoHq8kduLEYvOjJGPw5p1tDyHeJFef-Q3h62w0au1fSFZPDW5C8v07_mVNTipyeZqfvujttfyXFl_zzSzxihe5gkTwrKLWuYSUWlPW0uIPq-MhteklPqpT4KGhfWuVzHQO4ZE9eP9hoS4gKC4StUMc-s_35AQ4aVLyZXfAxL4KTI6SrQhkl6nzQgW5gM9Q.jpg"
       },
       "quando": "2026-12-14T04:40:31.620936+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Luminária de madeira rústica  moderno, de teto, 48 cm para 3 lâmpadas.",
+        "preco_de": null,
+        "preco_por": 239.5,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58212896364",
+      "loja": "shopee",
+      "dado": [
+        "1712871882",
+        "58212896364"
+      ],
+      "msg": {
+        "id": 201406,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nLuminária de madeira rústica  moderno, de teto, 48 cm para 3 lâmpadas.\n🔥\nR$ 239,50\nhttps://s.shopee.com.br/6AnLuRkQEz?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/lNe1ZYxhdneIzC9aLZx8QAKs6qOPLltsYrQgB2ZoN2VqRU-drDDbzZRqN1tLyqp80180BiEafKH7lFILW4sVsrqxppvdH1IyeK5tEZ28637AwTXMFnXC09z5mhEkJmXGVoCGv6qpmKJiYWUzdtZ9B5eCzrjUntToKFApN0k3Y0gx8rMfjKcQumecv5sFUgFe6miSNO83HY9hakEe08gmxQVIPa6QG2GUNJsArCcd1XW_BN0SshIMizAp6_iuMYUwGagFlY6WC6bbalJidilf7HfK54uPF_Iyl3szQ6_ZJhC84yOVvimDoO8NIXV5Snys4-u_jqgHJpJi_pd-VQzCTw.jpg"
+      },
+      "quando": "2026-12-14T10:00:23.290259+00:00"
     },
     {
       "dados": {
@@ -821,7 +822,8 @@
     "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
     "amazon:B0BVGPWVYL": "2026-12-14T09:00:23.202100+00:00",
     "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00",
-    "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00"
+    "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00",
+    "ml:MLB54486096": "2026-12-14T10:00:23.290259+00:00"
   },
   "threads_postadas": [
     "t01",
