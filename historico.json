@@ -12,7 +12,7 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71331,
+    "promodeal": 71332,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201405,
     "lobaopromo": 226180
@@ -450,8 +450,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1595,
-      "aprovadas": 851,
+      "lidas": 1596,
+      "aprovadas": 852,
       "postadas": 11
     },
     "grupotempromo": {
@@ -489,6 +489,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Smartwatch Xiaomi Black Shark S3 Classic Anatel Amoled",
+        "preco_de": null,
+        "preco_por": 323.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4295245031",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartwatch-xiaomi-black-shark-s3-classic-anatel-amoled-prata",
+        "MLBU4295245031"
+      ],
+      "msg": {
+        "id": 71332,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartwatch Xiaomi Black Shark S3 Classic Anatel Amoled\nR$ 323,99\nhttps://meli.la/1kvcyJE\nRELÓGIO INTELIGENTE COM TELA AMOLED NO SEU PULSO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/HpjrIEfe7tl6hmVkZZr2cwu95muLGZEo2oPT8NMaxsPTFTQ8UfCuRpMeNOdVJM_aNUj3zTWugJF2NiAy9ATN4lQ4hH52TY-CO7Hnp53xK5J5uAZlzbAODNd4usVHd8pt4fEohxKUUJl-YsM-Q6RzEiszkgGVI7BbSG2nq9RmBi9mGKOVSE_QgmLypZT11UNMG8LUI3FgZK2c8J_Tqmx2UnJH9TSFCCpptt19tRULOqH-dfjnl0xqGa-aXqgi0C2iEQh5r6Gb_yFbjjDbp4Alu-_29maCIOpR4qE3Npcy2uP70Ot_GsZLw40RicshpeXMGoxRK1z7O-CQUH3ShvPoRw.jpg"
+      },
+      "quando": "2026-12-14T09:30:22.691930+00:00"
+    },
     {
       "dados": {
         "nome": "Caixa de Ferramentas Fercar Sanfonada 5 Gavetas Metal 50cm Azul",
@@ -537,26 +560,26 @@
     },
     {
       "dados": {
-        "nome": "Camiseta Raglan Térmica Proteção Solar Uv50+ Academia Treino",
+        "nome": "Relógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Branco",
         "preco_de": null,
-        "preco_por": 37.0,
+        "preco_por": 23.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-3900108006",
+      "chave": "ml:MLB32101995",
       "loja": "mercadolivre",
       "dado": [
-        "camiseta-raglan-termica-proteco-solar-uv50-academia-treino",
-        "MLB-3900108006"
+        "relogio-digital-despertador-mesa-cabeceira-quarto-idoso-cor-branco-micgeek",
+        "MLB32101995"
       ],
       "msg": {
-        "id": 226166,
+        "id": 226177,
         "canal": "lobaopromo",
-        "texto": "BÁSICA TÉRMICA PRO TREINO DE HYROX\n👕\nCamiseta Raglan Térmica Proteção Solar Uv50+ Academia Treino\n💵\nPor: R$ 37\n👉\nhttps://meli.la/2mpj8hW",
-        "foto": "https://cdn1.telesco.pe/file/YiPTGMKUdDa3HSf8hpHsQ-57mi3Ek5IljD_FCrjZNpQ6edsA78A58eQwPjzgyCk7n0tQ4XRH3F1R0g2kj9KYjjgZ0GMLEnGemzJQeBH0nl7Iby4-rNRV6uB5lBL2WlDCTFuqj7cag76B--1N65ippvT9JWSXhKyLap6xaWXu0Lugg3E_zq-IkSHCRYO3iMfY0OvCamQsb3tnqXPMK1o6YlNoAZD5KX4ZImnhpfF0VdQ4Ckr48UY6CM0wpTjQr16KEnHE5Q2OIn46VH4yQHzV5x6w8HG7t-c2ux8t-jYTiBGn8Mtk_Fe3GXHsyp_zpghoy47gOZNQy1vqeaASP0FSkg.jpg"
+        "texto": "PRA NÃO PERDER AS HORAS\n⏰\nRelógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Branco\n💵\nPor: R$ 23\n👉\nhttps://meli.la/3448s9h",
+        "foto": "https://cdn1.telesco.pe/file/R0bLteuIhIhI74xgOdC2hUKwdNjBCgBB26sFkYI46dT0WwBdHdqlbCTnwUdg-Ga0digo1fokOFtgODadI-x6c_jiEcTT668OuvB3yPOMpDc9MHtL1uvu9XuM_6ET6lOivVIC4IqCEfyo3BHEc9sTV8srRcjNxU0K2RCubuKbaEG4D83hvT8Wt_zcKbucTpoUicqgGo78bX4OiqMZZwkJZKINi9V-_uBrllBCF4a6FAZWk8AIhNxvNudqj8u1yfYqs9jOGPeZxMcBftu9tjTOgn6R0hvwos5Cm90dX8zolAX432nwjW4491BB7MCW768aefQfxgaScMmpdnNLigdtrQ.jpg"
       },
-      "quando": "2026-12-14T03:30:19.858252+00:00"
+      "quando": "2026-12-14T04:00:23.780238+00:00"
     },
     {
       "dados": {
@@ -583,52 +606,6 @@
     },
     {
       "dados": {
-        "nome": "Monitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD",
-        "preco_de": null,
-        "preco_por": 470.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:46161884063",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "46161884063"
-      ],
-      "msg": {
-        "id": 46693,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD\n✅\nR$ 470\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/6AnBszZWAi\nhttps://s.shopee.com.br/2Vu2OEBBrA\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/P8Wm8aC5XS2Z0bczi4-Bt2zYmiO01AvB_GAWx2Fv_BPOvGKGuSNcv0Hwrm_JGSMbAXQS1iSVJgRSLsvEJHcJCZCvi4FaBQunJp2-4wkC470HvutSjfSd8Wo4iTtZ5LUJFvvXqq73Q2JftXEBm2U7quGWqgOn1Jn0w_TnPaFSrmg6ttMqpYDD2fI6hg1HMfLPrmpBj5Ckfk9rX2VOXhb0L_4xwrtwIKesZH_vBCf63JenxkbB0jpd9t8ORFgze-QarBwXmVCnhw-3hnhcck5QV47gOkGYqtWEa1MxIfGc7X7XPr4TELoH9QV-ajbeoTTvYlszPbwvGkONDT1tPrdKHw.jpg"
-      },
-      "quando": "2026-12-14T03:30:19.858252+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Relógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Branco",
-        "preco_de": null,
-        "preco_por": 23.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB32101995",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-digital-despertador-mesa-cabeceira-quarto-idoso-cor-branco-micgeek",
-        "MLB32101995"
-      ],
-      "msg": {
-        "id": 226177,
-        "canal": "lobaopromo",
-        "texto": "PRA NÃO PERDER AS HORAS\n⏰\nRelógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Branco\n💵\nPor: R$ 23\n👉\nhttps://meli.la/3448s9h",
-        "foto": "https://cdn1.telesco.pe/file/R0bLteuIhIhI74xgOdC2hUKwdNjBCgBB26sFkYI46dT0WwBdHdqlbCTnwUdg-Ga0digo1fokOFtgODadI-x6c_jiEcTT668OuvB3yPOMpDc9MHtL1uvu9XuM_6ET6lOivVIC4IqCEfyo3BHEc9sTV8srRcjNxU0K2RCubuKbaEG4D83hvT8Wt_zcKbucTpoUicqgGo78bX4OiqMZZwkJZKINi9V-_uBrllBCF4a6FAZWk8AIhNxvNudqj8u1yfYqs9jOGPeZxMcBftu9tjTOgn6R0hvwos5Cm90dX8zolAX432nwjW4491BB7MCW768aefQfxgaScMmpdnNLigdtrQ.jpg"
-      },
-      "quando": "2026-12-14T04:00:23.780238+00:00"
-    },
-    {
-      "dados": {
         "nome": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
         "preco_de": null,
         "preco_por": 105.05,
@@ -649,26 +626,6 @@
         "foto": "https://cdn4.telesco.pe/file/P8EtHQM-bCxu-mMsptbU8QwAFArdXlj-oO2JuwyCNVQinvFEvNdUW45J46KzTlPUfaGgLbbHdZ6_P2SjLSGiUyDzLB4SUBU0OzjhMIu48mDQw-YsVbyZfEWhq7W037aoLw33dlMu2yPOuNnKrIux5PXkv_SmkGnBPGKQu7tPIUfc6fM3mwT7ILrh-cp6kVYR-GwfOZoYo7eH4PWVCdUq0TtblnvzIVhbFVAlP957b2DnHG5kboYRhWhQ_ICmU0S-DczwQYczJRTsGKEsNMcsmuagyx9hp_VkX3Hma7mE1R1ECLecv8Qfyogz_cvLtyvNwPIGrjA1BRXpCjmu25TBgA.jpg"
       },
       "quando": "2026-12-14T09:10:19.624043+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Sanduicheira Duo Time Elgin 800W 220V",
-        "preco_de": 104.0,
-        "preco_por": 72.99,
-        "desconto": 30,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GRCH1MJR",
-      "loja": "amazon",
-      "dado": "B0GRCH1MJR",
-      "msg": {
-        "id": 226168,
-        "canal": "lobaopromo",
-        "texto": "MISTO QUENTE SEM PRECISAR SUJAR FRIGIDEIRA\n🥪\nSanduicheira Duo Time Elgin 800W 220V\n💵\nDe R$ 104 por R$ 72,99 (-30%)\n👉\nhttps://amzlink.to/az018I0N4HQQA",
-        "foto": "https://cdn1.telesco.pe/file/LV_7V2mN1g4evgyNYlrjyzEYATrK9pGe9txDpQ8ArlgsHm2yXYrQFWOKqBLMHG1gC9OwBeZTx6vyFC1rnsYq2cm61beANQnio6iHG1-xkq8Wyy5xf__fANgd0cvVHGf92MWbT3HKS96Tlz0NrVVB5BI7ed-AnMq_-_FLd2L2YMLqoNrknlse9cmhrO4cmON_wgqlJ1IInzSbx8Y-2Ls7Do-8oRKJs2oP2I42OLzKryEt3G22xFnv0xsTi4rhLakCDvjZey50D9-dwy6gXREwxPqUp1yN0o1QmFjJnKhETEaWc9dgQ3Mq4mV1wOCjhpOtfanS8htwggSNmkEduVOppw.jpg"
-      },
-      "quando": "2026-12-14T03:30:19.858252+00:00"
     },
     {
       "dados": {
