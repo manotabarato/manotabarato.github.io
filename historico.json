@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15057,
+    "achadosdotb": 15058,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71313,
+    "promodeal": 71314,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201404,
-    "lobaopromo": 226137
+    "lobaopromo": 226138
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -382,7 +382,8 @@
     "ml:MLB-3670578339": "2026-12-14T01:00:22.178341+00:00",
     "ml:MLB-4056488811": "2026-12-14T01:40:14.684201+00:00",
     "ml:MLB70040495": "2026-12-14T02:00:25.551277+00:00",
-    "amazon:B09D4T7VT6": "2026-12-14T02:20:24.001223+00:00"
+    "amazon:B09D4T7VT6": "2026-12-14T02:20:24.001223+00:00",
+    "ml:MLB-4090795069": "2026-12-14T02:40:14.765036+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -400,8 +401,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 640,
-      "aprovadas": 168,
+      "lidas": 641,
+      "aprovadas": 169,
       "postadas": 5
     },
     "nerdofertas": {
@@ -442,7 +443,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1577,
+      "lidas": 1578,
       "aprovadas": 844,
       "postadas": 11
     },
@@ -460,17 +461,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2536,
-      "aprovadas": 1272,
-      "postadas": 68
+      "lidas": 2537,
+      "aprovadas": 1273,
+      "postadas": 69
     }
   },
-  "ultimo_post": "2026-12-14T02:20:24.001223+00:00",
+  "ultimo_post": "2026-12-14T02:40:14.765036+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -478,32 +475,13 @@
     {
       "loja": "amazon",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Kit 3 Camiseta Oversized Streetwear Premium Algodão",
-        "preco_de": 139.0,
-        "preco_por": 72.0,
-        "desconto": 48,
-        "cupom": "PROMOFLASH15",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4090795069",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-camiseta-oversized-streetwear-premium-algodo",
-        "MLB-4090795069"
-      ],
-      "msg": {
-        "id": 226048,
-        "canal": "lobaopromo",
-        "texto": "MELHOR QUE BLUSA COLADA\n👕\nKit 3 Camiseta Oversized Streetwear Premium Algodão\n💵\nDe R$ 139 por R$ 72 (-48%)\n🎟️\nCupom PROMOFLASH15\n👉\nhttps://meli.la/12PHNG4",
-        "foto": "https://cdn1.telesco.pe/file/OBcuGWAjLeigTQM5UZUbrI242jzr1KRGEcIyLhtR__VnBG7QDsR6sZ1gods0_kSeiqfJtHmbGCOz-OGXMxPnkp9L80Wep3xNh91n_Z1vSjdq58l5AEmtC3N4XSzqDNbfA344r0H_GECqvOAW-5SZp85HBaksvtdwjDp4r7ZAbQyveHwDvkGKIfZVKTvY3ev2iW7JnU0NmOfjdq2zSrl2X13GANDjlNhtcwbwGHlh4Ej2oLElzjGxegaFQuF8Y5FGw81YNpcBrJ6zg9v009guFtMnbsIQdj3tzbTIT_R8oF_9lCBY4S8jXElkplBLy4_USP0jOjtUbk4p-hPnP8piNA.jpg"
-      },
-      "quando": "2026-12-13T21:30:18.617557+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 2 Camisas Pluz Size Masculina Camiseta Básica G1 Ao G4",
@@ -710,6 +688,26 @@
         "foto": "https://cdn1.telesco.pe/file/tYNwJiQZbNdlDtRbY3BzMuAc2TCyGm7Q0nGqYb1hU5wAH7iZ-PYhOJwEzCJHa1ubjtnvoEcBkh4YufRwHE9oOD1sBbfWa3A4wXBGwBcdrRCxMSUX7UKKMf28sSljmv9wDwzcxpFBsM5DeJXrw-6o_dIG3hwcmrfbSv7I7euLAHW5IE1Mvf_9rJpyz-c-270TnPMDz1KEIVEfiMUEQAUsWfAsVhptzvGAtUyUhXF4QyvaEvioBKvDAz1ojz3FSykvUFAK3wwM_2zslT5FBcfom07NycgMuK3wSONhV_UWoZipOLKzlUs8YShHibhZlXRq2MQ53ymK9ytZ8XZfwOROxQ.jpg"
       },
       "quando": "2026-12-14T01:50:17.756998+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Dune: Awakening - Sobrevivência em Arrakis (PS5)",
+        "preco_de": 299.9,
+        "preco_por": 139.93,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H7CQ6PHY",
+      "loja": "amazon",
+      "dado": "B0H7CQ6PHY",
+      "msg": {
+        "id": 15058,
+        "canal": "achadosdotb",
+        "texto": "🎮\nDune: Awakening - Sobrevivência em Arrakis (PS5)\n📉\n53% OFF\nDe R$ 299,90\nR$ 139,93\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/ggp\n✨\nMundo aberto imersivo e dinâmico de Arrakis\n✨\nCombina exploração, construção e história cinematográfica\n✨\nOferta na Amazon por R$ 194,92\n✖️\nRequer conhecimento prévio da franquia Duna\n✖️\nDepende de conexão online para modo multiplayer",
+        "foto": "https://cdn1.telesco.pe/file/foFhu9izbZFfvtHOLUq4cSD9d8wucaLplcFV9CSsKVfPiDxaGvRSJxd-4gMQrU239mfWeMH7AtAAIgmuoeVikopy5-DOROL2aZMmWaHcsmPnCbOthcfYrUxTsLfB36XeTbj69R7xx09EoMRCLmgAzOR9FtBm1IeOgxYjFG8uf0BOh17U2f96pXLA_JYmVyNPG0xzB7pHjV0rhYvD7ildET31AOScAhjQQnCNN_82qaE5rkWgVKgLMvjpcxkDP8Ss_Rpc5RxVIJ5VhUuwryrz9D4jNJ69Nj64niPv4y4FDt7vRBY46a2VFhJcAik0qVGJEgYqsd9ohGEKT07U-y4R9w.jpg"
+      },
+      "quando": "2026-12-14T02:40:14.765036+00:00"
     },
     {
       "dados": {
@@ -1262,6 +1260,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 60 Bolas Bolinhas Enfeite Natal 3cm",
+        "preco_de": 59.9,
+        "preco_por": 29.9,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3918857007",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter",
+        "MLB-3918857007"
+      ],
+      "msg": {
+        "id": 226133,
+        "canal": "lobaopromo",
+        "texto": "SUA ÁRVORE TÁ PELADA E O NATAL TÁ CHEGANDO\n🎄\nKit 60 Bolas Bolinhas Enfeite Natal 3cm\n💵\nDe R$ 59,90 por R$ 29,90 (-50%)\n👉\nhttps://meli.la/1LFzc37",
+        "foto": "https://cdn1.telesco.pe/file/rZ8dMnWkwn3SZb5YCIBgtjO8WM6kvC_r3w07YxYokSf6appuV-LyknojG_4UNZ7REKqiP1AuJr8ZQQ-EoSMYY1eBIyx0wV30gW9V1ejN9g_Sk1TKX3r9PE0TArx8LiDw8oRii6xhqtwZz8epVcCLJa7JeHfD1lbWKEJ611QuduBwUhGbym5tRQmMDx3GjGgnGlgviRnaEU2kOa4JNEOgQLeryY4OwAq_w5acxcGkCgemXvdBkPJTUDkU8WDODabcFaxSJA4FsNeQW5oix85yK_2TmivOZiBb2Ds5eQSy3SJawYXJFmXAcu3dJQBLWEVXAH7MDinroMAu4Ceq6_qCZQ.jpg"
+      },
+      "quando": "2026-12-14T02:30:18.880210+00:00"
+    },
+    {
+      "dados": {
         "nome": "EUCERIN Creme Corporal DermoPure Controle Óleo Clínico 200ml",
         "preco_de": null,
         "preco_por": 170.02,
@@ -1512,29 +1533,6 @@
         "foto": "https://cdn1.telesco.pe/file/jAiIf2fJ29kGhvnaudSjL662aT5PV1SLhMwx7gV7d3i_kFOtce5gSjQQL9aUzWf3nWxzmXuaPEyE6RXnSyfPeIehK0aBFO4a7Aau9wEV6i_HB9L-KjDQ8pWaRgdWX1j8D6Kplr5gSYN-qsxQjICK1_UEHLwAYe1QqvTPAmD0TiSoe4t7jue8NXF_5Lj074YGAxvUEykIvjCxwCxelnTn62NW9xRf6hBDgs1qxkqg66ilA6lEsZ5-aegZH6yCAFGYYryzxkoFAMRtCPf-oKWKNDEjy_xK07-04qB86vi-yseqyhYDJJe5ouBGO7Ujzf2JgWdD2ZCRbwjyWXuisjbFXA.jpg"
       },
       "quando": "2026-12-13T21:00:23.898667+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 60 Bolas Bolinhas Enfeite Natal 3cm",
-        "preco_de": 59.9,
-        "preco_por": 29.9,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3918857007",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter",
-        "MLB-3918857007"
-      ],
-      "msg": {
-        "id": 226133,
-        "canal": "lobaopromo",
-        "texto": "SUA ÁRVORE TÁ PELADA E O NATAL TÁ CHEGANDO\n🎄\nKit 60 Bolas Bolinhas Enfeite Natal 3cm\n💵\nDe R$ 59,90 por R$ 29,90 (-50%)\n👉\nhttps://meli.la/1LFzc37",
-        "foto": "https://cdn1.telesco.pe/file/rZ8dMnWkwn3SZb5YCIBgtjO8WM6kvC_r3w07YxYokSf6appuV-LyknojG_4UNZ7REKqiP1AuJr8ZQQ-EoSMYY1eBIyx0wV30gW9V1ejN9g_Sk1TKX3r9PE0TArx8LiDw8oRii6xhqtwZz8epVcCLJa7JeHfD1lbWKEJ611QuduBwUhGbym5tRQmMDx3GjGgnGlgviRnaEU2kOa4JNEOgQLeryY4OwAq_w5acxcGkCgemXvdBkPJTUDkU8WDODabcFaxSJA4FsNeQW5oix85yK_2TmivOZiBb2Ds5eQSy3SJawYXJFmXAcu3dJQBLWEVXAH7MDinroMAu4Ceq6_qCZQ.jpg"
-      },
-      "quando": "2026-12-14T02:30:18.880210+00:00"
     },
     {
       "dados": {
@@ -1851,6 +1849,26 @@
         "foto": "https://cdn4.telesco.pe/file/eITIB5Y_7Vkzet7mRAA4R1_fF9R-RipVOWCcnNb54JQgyOXe2QaVZAjGaDG1DsERbS_DUs9szmY3mUmPmUXw3wzh0Zkck1bJm_t_xtoFD2KKMU7--eeUtcSbWZBjGCPP4tzEVren_1_c9SM7p_RIHLniV13jl06fLOxE76BPAzIfKzMujAVTXfWF45nyHRklDC5jDJQtDsCy5A0BB_iMZdHjR0WsrZgaoLDU5xQQQy3zTQsqdVrYc15cYfCxRB1IfP3jLVKQy9Dc6uSoV2RNqQzbf3HDI3FbJorPm7uG7DiBMmGUUeKDdijM3Tgigghug8095mnmRHf4TrXQShRxbA.jpg"
       },
       "quando": "2026-12-13T20:40:17.696239+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart TV Ambilight PHILIPS 50\" 4K HDR10+ Dolby Atmos",
+        "preco_de": 2899.0,
+        "preco_por": 2188.89,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FPBR8V26",
+      "loja": "amazon",
+      "dado": "B0FPBR8V26",
+      "msg": {
+        "id": 226138,
+        "canal": "lobaopromo",
+        "texto": "A LUZ DE TRÁS DA TV VAI FAZER SEU FILME PARECER CINEMA\n🖥️\nSmart TV Ambilight PHILIPS 50\" 4K HDR10+ Dolby Atmos\n💵\nDe R$ 2.899 por R$ 2.188,89 (-24%) até 10x\n👉\nhttps://amzlink.to/az0WPlQFe3sb2",
+        "foto": "https://cdn1.telesco.pe/file/MGiOltlEGNXvOAG357_00Rv2l155EpSSnHA5SvBjeYaov9_2mQyTWSSxsLPsSUVrwHZwlTU4C9wA3qn14NDyyh1nzRnpDgTrfgSR06gStcvZXVaN54IfQwd-iesGPD0-Tp8pzPnjd44RrKbcL3nH5F-_sjAzUAeYvTQS_66a8CyvOHL8QeSu0plPO3UlCkvfD2O22KWqTMBeprq6rwJFzFe4Jne0v1iyMi5mYA0W80FSwNQZMZokZ-yHNpcCH52UyyYL2H1QYT35lBjIHZ199OJ3ewZVTES6xopfGxh0Bp7n8korRlEbGHny2tDaJ8m9yE2_BeTmwv6HKS2JzhbNoA.jpg"
+      },
+      "quando": "2026-12-14T02:40:14.765036+00:00"
     },
     {
       "dados": {
@@ -2393,7 +2411,8 @@
     "ml:MLB-3670578339": "2026-12-14T01:00:22.178341+00:00",
     "ml:MLB-4056488811": "2026-12-14T01:40:14.684201+00:00",
     "ml:MLB70040495": "2026-12-14T02:00:25.551277+00:00",
-    "amazon:B09D4T7VT6": "2026-12-14T02:20:24.001223+00:00"
+    "amazon:B09D4T7VT6": "2026-12-14T02:20:24.001223+00:00",
+    "ml:MLB-4090795069": "2026-12-14T02:40:14.765036+00:00"
   },
   "threads_postadas": [
     "t01",
