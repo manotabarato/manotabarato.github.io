@@ -12,7 +12,7 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71332,
+    "promodeal": 71333,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201405,
     "lobaopromo": 226180
@@ -390,7 +390,8 @@
     "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
     "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
     "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
-    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00"
+    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00",
+    "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -450,9 +451,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1596,
+      "lidas": 1597,
       "aprovadas": 852,
-      "postadas": 11
+      "postadas": 12
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -473,12 +474,8 @@
       "postadas": 74
     }
   },
-  "ultimo_post": "2026-12-14T09:20:32.176210+00:00",
+  "ultimo_post": "2026-12-14T09:40:28.309072+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": null
@@ -486,32 +483,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Smartwatch Xiaomi Black Shark S3 Classic Anatel Amoled",
-        "preco_de": null,
-        "preco_por": 323.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4295245031",
-      "loja": "mercadolivre",
-      "dado": [
-        "smartwatch-xiaomi-black-shark-s3-classic-anatel-amoled-prata",
-        "MLBU4295245031"
-      ],
-      "msg": {
-        "id": 71332,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmartwatch Xiaomi Black Shark S3 Classic Anatel Amoled\nR$ 323,99\nhttps://meli.la/1kvcyJE\nRELÓGIO INTELIGENTE COM TELA AMOLED NO SEU PULSO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/HpjrIEfe7tl6hmVkZZr2cwu95muLGZEo2oPT8NMaxsPTFTQ8UfCuRpMeNOdVJM_aNUj3zTWugJF2NiAy9ATN4lQ4hH52TY-CO7Hnp53xK5J5uAZlzbAODNd4usVHd8pt4fEohxKUUJl-YsM-Q6RzEiszkgGVI7BbSG2nq9RmBi9mGKOVSE_QgmLypZT11UNMG8LUI3FgZK2c8J_Tqmx2UnJH9TSFCCpptt19tRULOqH-dfjnl0xqGa-aXqgi0C2iEQh5r6Gb_yFbjjDbp4Alu-_29maCIOpR4qE3Npcy2uP70Ot_GsZLw40RicshpeXMGoxRK1z7O-CQUH3ShvPoRw.jpg"
-      },
-      "quando": "2026-12-14T09:30:22.691930+00:00"
-    },
     {
       "dados": {
         "nome": "Caixa de Ferramentas Fercar Sanfonada 5 Gavetas Metal 50cm Azul",
@@ -819,7 +797,8 @@
     "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
     "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
     "amazon:B0BVGPWVYL": "2026-12-14T09:00:23.202100+00:00",
-    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00"
+    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00",
+    "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00"
   },
   "threads_postadas": [
     "t01",
