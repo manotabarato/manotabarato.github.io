@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46687,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501932,
+    "ofertasdodia": 501937,
     "cupomorg": 612,
     "tudonapromo": 114539,
-    "promodeal": 71301,
+    "promodeal": 71302,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201387,
-    "lobaopromo": 226110
+    "grupodepromocoes1": 201389,
+    "lobaopromo": 226111
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -26,8 +26,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B07L5943GH": "2026-12-07T00:40:20.093867+00:00",
-    "B0GKW5SW3C": "2026-12-07T00:40:20.093867+00:00",
     "B0F8R9NDXC": "2026-12-07T01:00:25.537895+00:00",
     "B07YT1GLV9": "2026-12-07T01:00:25.537895+00:00",
     "6555521856": "2026-12-07T11:00:32.469543+00:00",
@@ -381,7 +379,8 @@
     "ml:MLBU3487064882": "2026-12-13T23:00:20.699977+00:00",
     "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
     "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00",
-    "amazon:B099H1RFQR": "2026-12-14T00:20:16.576130+00:00"
+    "amazon:B099H1RFQR": "2026-12-14T00:20:16.576130+00:00",
+    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -429,9 +428,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1204,
-      "aprovadas": 668,
-      "postadas": 38
+      "lidas": 1209,
+      "aprovadas": 672,
+      "postadas": 39
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -441,8 +440,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1565,
-      "aprovadas": 836,
+      "lidas": 1566,
+      "aprovadas": 837,
       "postadas": 11
     },
     "grupotempromo": {
@@ -453,23 +452,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1269,
-      "aprovadas": 575,
+      "lidas": 1271,
+      "aprovadas": 577,
       "postadas": 22
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2509,
+      "lidas": 2510,
       "aprovadas": 1253,
       "postadas": 67
     }
   },
-  "ultimo_post": "2026-12-14T00:20:16.576130+00:00",
+  "ultimo_post": "2026-12-14T00:40:17.741086+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -477,32 +472,13 @@
     {
       "loja": "amazon",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Mochila Notebook Impermeável",
-        "preco_de": 121.0,
-        "preco_por": 65.0,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB80776826",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros",
-        "MLB80776826"
-      ],
-      "msg": {
-        "id": 501910,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMochila Notebook Impermeável\n❌\nDe: R$121,00\n✅\nPor: R$65,00\n🔻\n46% de desconto\n🎟\nAtive o Cupom de 10% OFF do Anúncio\n🎟️\n(logo abaixo do preço):\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/24Lz5jn\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ReE1EX991nj1PGnF4ov4-gEpjuSr1xPwJHooN7PEIs01hnR1uX84gWW-mWFej8MJwpxobjsgz7YgPFNVg1TqYuEzoY1WHzy2DUvGq1SgRtQ7z1lZsBaG_IAOlmc1X8m936U54vIFuu903v5hdGOA60YF5jqD-FDp8nFzYiqdRimy7jIg5w8UbxBBihUUjKtUd0qsea1zRYbamaG8XbXZ5BmdWeEMh8ynCemOlJEC9yRvhDMqbhWxS3F8BcF_CCG8FCfPgizyrG6IMMqFNbvyNLQNmU9AiJFbcabf7VxTIod7K-aAdeV9Fo3iov3UOgA9YimvBxWxIpKvn7iMgcYKnA.jpg"
-      },
-      "quando": "2026-12-14T00:00:18.732847+00:00"
-    },
     {
       "dados": {
         "nome": "Camiseta Feminina Dry Fit Térmica Academia Fitness Koenig",
@@ -548,6 +524,29 @@
         "foto": "https://cdn1.telesco.pe/file/f2uu3Cx8qP8FRGZUHshde0edzDQoIpfIn_DCAJEZMevBQvejyrOqFZtOowPfPtWjWjmOlJpeXnDB3YU7x1Bx6Rfwws-SevcWvdnyN4fK2N-KPEjrJwzTLM3xDVbaLNMP9_mRgnLDR5cTHf11Rp5RpVYsH_QEz5rhdhsV2pvMJXLdCQ1kJPA-zACB6p_XLHCuKx06AuU7OpukwxWcQI-wSKleGYif5DGYMidPsNTvXG-x7eCBLe1feM10p5nMZvcl68P5guXHk_5UBIi6tg3IWl7mc07LulU3-8OdnWN6fW3_FiAdCj4P90O4ZbA_EYo7z8DpHrpWOiF2SVrjXYE-IA.jpg"
       },
       "quando": "2026-12-14T00:30:19.962674+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Ramarim Fly High",
+        "preco_de": 249.0,
+        "preco_por": 119.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3670578339",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-preto-feminino-ramarim-versatil-dia-a-dia-confortavel",
+        "MLB-3670578339"
+      ],
+      "msg": {
+        "id": 501934,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Ramarim Fly High\n❌\nDe: R$249,00\n✅\nPor: R$119,00\n🔻\n52% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/22rkuFH\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/jnLQAuSdSgoszohYJ8HLD-BfFp73cvCyUGoHBidTMOXuve_4A0YPgfcZa6T1tDhJ5oNu_xYTZYa1TQB9Z2568SF8M5jsy5SDaD4BuWQf9uJykXlJUFQhrraevvv6hOqh1m9HoUpOt593BKbVHgeaTkO4k_15lZVBZxFlOWc-CSOIPhFNVOh4zrfQ8AOqaiZ9xVjj2QuOBGK4lGeWn9LpM4EGca9vJmqNfC7wcHzAAiGViqpu1sJITuEVetqCaShl9nEMEr7vBBF1UBxyhIJhUw8eC5QgP0cKwfLHP1q8MBC63BfBxebN26puktJfDWf8KYWJ1aHD2SirfwenlQzH6w.jpg"
+      },
+      "quando": "2026-12-14T00:40:17.741086+00:00"
     },
     {
       "dados": {
@@ -824,29 +823,6 @@
     },
     {
       "dados": {
-        "nome": "Capa De Chuva Moto Motoqueiro Impermeável Reforçada",
-        "preco_de": 65.56,
-        "preco_por": 39.99,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:41619217982",
-      "loja": "shopee",
-      "dado": [
-        "408653169",
-        "41619217982"
-      ],
-      "msg": {
-        "id": 501696,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCapa De Chuva Moto Motoqueiro Impermeável Reforçada\n❌\nDe: R$65,56\n✅\nPor: R$39,99\n🔻\n39% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1BOevWp1Fc?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/h0uDJTG9b0ITSy3OBr0sX7YkFqs3QMC0pQgc5YcLb20ShAkMMx_XMK9BsiGjaN3KBeS8bg5XjsoEhSWN0iHxjPLcqhHVCskfYSCo1qFQYxkyTKBwlenCUqi7f3k_paOGwSMcp1Bk_mrwm7gHYIPLlOWlbFJdQBHIm5IFEzTo-hpSizGmGBScRZw0gUYoVL4hRZ4LkTqgw-UuLZW6MUSYgtkl9SgUmjs2SNK3t44Az7QIi9kpae5ol77OKlmQAeb0X3h0Rx-V_KgySg55Vxd03WrzbVXAwX0qZVLeAHvDQSbQvegIi8x4H2s5anChg2zmbdF3YotA_uWYq1mb8-G52g.jpg"
-      },
-      "quando": "2026-12-13T18:30:23.464194+00:00"
-    },
-    {
-      "dados": {
         "nome": "Faqueiro Aurora 24 Peças Aço Inox Cabo Amadeirado Jogo de Talheres Garfo e Faca Completo Mesa Posta Cozinha Alta Qualidade EPM IMPORTS",
         "preco_de": 78.43,
         "preco_por": 54.9,
@@ -959,29 +935,6 @@
         "foto": "https://cdn1.telesco.pe/file/EK3DwfdG2xHeWcaNmQfmf1a1Sn1_MpVpVEfUO367TE9CuUapm9fhdJAwDlYRbAN-9x8lkZhdXjnbG4Cs99qQfarLLZSyJTD0ETtEdV1zrHdQ2l2MuDPjvFyKKQcVqmoHXKmGiywyJkk6-T5ActcN-DJqJYX-0ou0jf2Gz9eT1nPoBZYr2hJYK20itOKMOqBHFeEce3DU07CuSGEAq2mjIPNeBi1Mlgn669J71uZfApVH2uDYiMaj0QvUtW_GN1-azwtdfsOe3j69y2lNAKPq1GQGq9yuBp77ZfVQDFBBivF_fC47gupOu9T0L3tiQGe8mv4jA25XL6PSH2fCCCEAsw.jpg"
       },
       "quando": "2026-12-13T20:40:17.696239+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cadeira Gamer E Escritório X-ray Fit Com Led Rgb",
-        "preco_de": 999.0,
-        "preco_por": 543.0,
-        "desconto": 46,
-        "cupom": "CONFEREAPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLB43950252",
-      "loja": "mercadolivre",
-      "dado": [
-        "cadeira-gamer-e-escritorio-x-ray-fit-com-led-rgb-ergonomica-cor-preta-material-do-estofamento-couro-sintetico",
-        "MLB43950252"
-      ],
-      "msg": {
-        "id": 225975,
-        "canal": "lobaopromo",
-        "texto": "ESSA ATÉ BRILHA\n🪑\nCadeira Gamer E Escritório X-ray Fit Com Led Rgb\n💵\nDe R$ 999 por R$ 543 (-46%)\n🎟️\nCupom CONFEREAPROMO\n👉\nhttps://meli.la/1W2oehV",
-        "foto": "https://cdn1.telesco.pe/file/e2-eAMrETdanqN4RIvAHbuWcB5PyEBDNZuhVOc2jlRLBj7uf-SwO3slM9HsE9O_ZJMzXgS32Mi9t9O6FvKUwkPH8Ec0VBp-pGNvcqJEjXsrn5kkxd5lTECs7QlRUwPQRdrIHmmHqQ7aQg3pD6nRRrlR998SZgfpUIBdvCmsiNo4mrfLFxvrTdcNHL3L3jgvDTp1fLjR1QkDjF7k1cnSUe5hyD9NHHDSckDJM8rkU3Sn715hNzOaP-ANm_ynLCGDdDAWnxj7BJ49rXxXOSZUC2Rlqp_OPV20cOnGn8M9MqiDSYkucWYsOzG2qooXBWSI2wO7mcnDYzHOudfOvXBakIg.jpg"
-      },
-      "quando": "2026-12-13T18:30:23.464194+00:00"
     },
     {
       "dados": {
@@ -1873,29 +1826,6 @@
     },
     {
       "dados": {
-        "nome": "Opulent Dubai Lattafa 100ml",
-        "preco_de": null,
-        "preco_por": 249.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4023112870",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-lattafa-opulent-dubai-edp-100ml",
-        "MLBU4023112870"
-      ],
-      "msg": {
-        "id": 501931,
-        "canal": "ofertasdodia",
-        "texto": "💥\nOpulent Dubai Lattafa 100ml\n✅\nPor: R$249,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2NksAyf\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/uMCXmuReHo1lIgV7y4ezicmBh9UHwC2M68u6HBop7QSEUu30t5IoZMCEBy_NGwcUXP3seh9AeNAN9WIA5gsPRdE5TPo5do-hOYWBC41jaV--NyX7XDZispxvpl4NKcEfhrgZGzxI7QqEiJ2FA2j8roNx65Ic8ZVv6eDtanZVnCK8Ou0-Fy8L4sILt1AJLh4COuxhPn25mPwrQlxjQhI5jVzZqwflUDpwJUbTxDC_TyALLm9Vruy2QHb4ueOQM43w7XitJI6Z05IzYn1OVpPn6qadlYdtTeTwwc3Kf5H33L22Q0erASZmRCuWscqZ9znu-aal8HckzarfX--8Jo5-xg.jpg"
-      },
-      "quando": "2026-12-14T00:30:19.962674+00:00"
-    },
-    {
-      "dados": {
         "nome": "Papel Toalha Snob Multiuso Folha Dupla 360 Toalhas — 3 rolos",
         "preco_de": 25.99,
         "preco_por": 12.24,
@@ -1962,6 +1892,26 @@
     },
     {
       "dados": {
+        "nome": "Smart TV TCL 32 Polegadas QLED Full HD S5K WiFi Bluetooth Google TV",
+        "preco_de": null,
+        "preco_por": 989.1,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FTGL2XBC",
+      "loja": "amazon",
+      "dado": "B0FTGL2XBC",
+      "msg": {
+        "id": 71302,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmart TV TCL 32 Polegadas QLED Full HD S5K WiFi Bluetooth Google TV\nR$ 989,10\nhttps://link.amazon/B0icadGQ5\nTELA QLED PARA ASSISTIR SEUS SÉRIES COM IMAGEM NÍTIDA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/spJw2mUzMwNhQC1GQKk4DpDqmydATPztKGuIJaQqRzIl7YYCBPizZHW0ktbqyN6hJDVtn2riEbHHeY33DbbRi8FM6MTyguS2YzzMxLkef0wrtb6YkcAHa9f4Kahlw2xbCx7Hd72qWXxW51JXnJrCCA9TtALxqvv1YyYqpcARrx-IEtgbI6-eD9_5kU-qwboddE3d5Sfe-vcV8FcQpbBwTV9F_A421n3r3_F4c7RmnVGq6jviTik8Y6K-6pPVtA_go7iyvxNVzjCtSDficuxpWV_AqK7WpfFkwyE14bY0-H32ymjZ_xjVb7pbBm2Dc_4R_CYkbMzhickSH4dFpQP55Q.jpg"
+      },
+      "quando": "2026-12-14T00:40:17.741086+00:00"
+    },
+    {
+      "dados": {
         "nome": "Suporte Gamer Dobrável para Volante e Pedais de Simulador com Câmbio",
         "preco_de": null,
         "preco_por": 584.0,
@@ -2005,6 +1955,29 @@
         "foto": "https://cdn4.telesco.pe/file/D-Q4BpRsnQdOp574anmBdkyQrsjCbc-ILG5nTaxj40Q14OW0sPHidkI_b8Tio-vjTjj0DQhzuR2mGYxlOQBh53oqTTSEcALojnLu57zTfnZh0704fxmXbQYKs6o_Q_Nk94ffvhmR39oieJEA8Q_r34LJZayql2AMWHDuSv-LeXLuMwo4x7F2YzoNRdbmZ879-b2wPE1-U3pSAlqk9TxqGrEu7UmOcUIH4ulML5t2sy4Ylh34tuWR8IeeCJAlRMezdCCaBfxTgKgattrZFwOkIAVx7Ubj8rBRRVch2jue-3Fdhd9ha9yUBXt07elXqj0T1zqr5R8PhOXDQAmJHVinnQ.jpg"
       },
       "quando": "2026-12-13T22:10:16.517922+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Varal Portátil Para  Apartamento Secador De Roupas  Prático e Retrátil Para Janela e Parede",
+        "preco_de": 42.84,
+        "preco_por": 26.99,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:13697446869",
+      "loja": "shopee",
+      "dado": [
+        "408653169",
+        "13697446869"
+      ],
+      "msg": {
+        "id": 201388,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nVaral Portátil Para  Apartamento Secador De Roupas  Prático e Retrátil Para Janela e Parede\n💵\nde:\nDe R$ 42,84\n🔥\nPor:\nR$ 26,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6L6lUOcId6?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/E64ZPz3a0zaZa82lnzcMDgT7ATOsQkzXar3eAFak-H6Ju2bZ2ak4vQpCPsNi-EkhPVhfYiiZYPyfBj63OJamL10blKZyrb_9EBIqOQF9F0Qttgz7ScZct1QIn274TX_qZwMgWUuhUr1ccuOoXuZcrYu0DOPTRV1oaSQ2untYJMYjPtxUU7JTBu3JhOoqh6TEnbk3adrW3KwPrmoJ5y2qpMZSHjUsx5x3EMjG-d6Hs2u0mR_Bboc6E9aa8gy7PHnP3J_23s2fAplqz3T8wp5ZVo4xQUsek31jpJN3KeJmsyzTYAd3BCiDH5IaAfwBNprjhCMbSZKWCF0kWGa57Mpw9w.jpg"
+      },
+      "quando": "2026-12-14T00:40:17.741086+00:00"
     },
     {
       "dados": {
@@ -2280,6 +2253,29 @@
         "foto": "https://cdn1.telesco.pe/file/IXXTrlfUl6E4qFhYalfh3hr6DtAogphEX4ib7GhXlCYKZ2xWjMVUeghSPA4M_tGAN_ubPXxIb_NIMW_ywjxZb-1bZPjfWm1Hf8AE-E3sOvZODlRmdPZ4LDNezXH6CqQE_0r7Td6I0kWcFvuFKbJ6T-r1MP1UQDEx-dmeMzg-55wJiPDzZ2QAUieawEECy78ck0ZSbreowpTYfPjnoeQ6Jp_BzPv93uv5RRiEKA6ZCKXG-TbhExbpBO2TeHCbI4vBQnGSE1FfG4m_aBOMHgkB7hcCMFnnHrK_bUAN7pXkxJkaRhT1lwLoaXx4ulpsqV16NxTL2Hxqe8yfmwFR0Um-9w.jpg"
       },
       "quando": "2026-12-13T21:30:18.617557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "MEDICUBE Zero Pore Pad 2.0 / Zero Pore Pad Mild 3 Types",
+        "preco_de": null,
+        "preco_por": 134.97,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:25155478447",
+      "loja": "shopee",
+      "dado": [
+        "457864097",
+        "25155478447"
+      ],
+      "msg": {
+        "id": 501935,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMEDICUBE Zero Pore Pad 2.0 / Zero Pore Pad Mild 3 Types\n✅\nPor: R$134,97\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8fUgGlrnOn?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/aCNL34GdgfVZ0yCdzSPV8zvetSezemgHOqgwavnOOlyth8S9nZ7bNYeZLJgsjR2b2FY8Lry1mnEDWvJZJjhTWRt6Sy8SsfARzNGkpGt8qclRjY7BxCXwS4HP3OP1lcaif7VLz6TE_KTEQiP06Syb5k7p-Ulpo-uoAXEY5ETIAr55KSG0qoOeIPY9z4sxpVNz17YCB_flsTNsLYTdU5abMHmeS11QnW0_7XSp02yuC6ukTzc4Aooj4vr1tw-bp84rVy9dQEg8CCdm9ehWKEdS_AQ29f1Dr61p7tWaYqXTWo8697dJVZnPuf3P5Me1M-8hezIWFfLJqtOpaJ_LPQDQzw.jpg"
+      },
+      "quando": "2026-12-14T00:40:17.741086+00:00"
     }
   ],
   "fila_postados": [
@@ -2439,7 +2435,8 @@
     "ml:MLBU3487064882": "2026-12-13T23:00:20.699977+00:00",
     "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
     "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00",
-    "amazon:B099H1RFQR": "2026-12-14T00:20:16.576130+00:00"
+    "amazon:B099H1RFQR": "2026-12-14T00:20:16.576130+00:00",
+    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00"
   },
   "threads_postadas": [
     "t01",
