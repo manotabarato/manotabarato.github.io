@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15118,
+    "achadosdotb": 15119,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46717,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 502187,
+    "ofertasdodia": 502196,
     "cupomorg": 612,
-    "tudonapromo": 114660,
-    "promodeal": 71492,
+    "tudonapromo": 114661,
+    "promodeal": 71501,
     "grupotempromo": 239604,
-    "grupodepromocoes1": 201708,
-    "lobaopromo": 226435
+    "grupodepromocoes1": 201711,
+    "lobaopromo": 226445
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -26,8 +26,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0HJSX61PX": "2026-12-07T16:20:19.728921+00:00",
-    "B0F8KD3YGQ": "2026-12-07T16:20:19.728921+00:00",
     "B0F3K8RJ7R": "2026-12-07T16:40:19.499255+00:00",
     "B082Y9DXG4": "2026-12-07T16:40:19.499255+00:00",
     "B0F67HS3N7": "2026-12-07T17:00:34.646310+00:00",
@@ -380,7 +378,8 @@
     "ml:MLB40183218": "2026-12-14T14:40:18.301308+00:00",
     "ml:MLBU3806804617": "2026-12-14T15:20:20.553183+00:00",
     "shopee:20997608223": "2026-12-14T15:40:18.894686+00:00",
-    "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00"
+    "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00",
+    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -398,7 +397,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 701,
+      "lidas": 702,
       "aprovadas": 187,
       "postadas": 6
     },
@@ -428,20 +427,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1370,
-      "aprovadas": 779,
+      "lidas": 1373,
+      "aprovadas": 781,
       "postadas": 47
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 873,
+      "lidas": 874,
       "aprovadas": 161,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1756,
-      "aprovadas": 940,
+      "lidas": 1765,
+      "aprovadas": 942,
       "postadas": 14
     },
     "grupotempromo": {
@@ -452,23 +451,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1589,
-      "aprovadas": 727,
+      "lidas": 1592,
+      "aprovadas": 728,
       "postadas": 29
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2832,
-      "aprovadas": 1418,
-      "postadas": 78
+      "lidas": 2842,
+      "aprovadas": 1423,
+      "postadas": 79
     }
   },
-  "ultimo_post": "2026-12-14T16:00:19.803893+00:00",
+  "ultimo_post": "2026-12-14T16:20:22.385331+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "eletronicos"
@@ -476,6 +471,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
@@ -860,6 +859,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Bermuda Masculina Poliéster",
+        "preco_de": 74.0,
+        "preco_por": 46.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5717390388",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-bermuda-masculina-poliester-pra-academia-caminhada",
+        "MLBU5717390388"
+      ],
+      "msg": {
+        "id": 226441,
+        "canal": "lobaopromo",
+        "texto": "AQUELA DE BEIJAR NA BOCA\n🩳\nKit 3 Bermuda Masculina Poliéster\n💵\nDe R$ 74 por R$ 46 (-38%)\n🎟️\nCupom por seguir a loja\n👉\nhttps://meli.la/1aYWzV6",
+        "foto": "https://cdn1.telesco.pe/file/MYmfYvPSuRAQq1h-x29XtsZIJvj_8hqWclsRdEpnM-Ky7HzYcZZGGUiZk6uKWdIdJbfuhfMmQfxbCiBn4iHQllP15wEOeuM3WAZk5PDZwBoSCZFIK3ld4DVNJ7vV1BlDkn_PjkKKokf9_A87Y57h3pXkEMb_5i0_EVPYTanxfTXqpc-41Fdtn_rN4RVMuc3ugk8nGE798A6zRHRjeP0yU-6luBk6xIskAEUA80OGqt0v8r3apyz0NETlMzHKfbunOqQO8PTWBZeRJQpQZVRhOnNlpYLpk9uREqjahL7Kkse-CeEB1eMm4srvCm_Xqxvhcdj-uofoRRDdTiGRpTGeFg.jpg"
+      },
+      "quando": "2026-12-14T16:20:22.385331+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Court Vision Low Next Nature",
         "preco_de": 599.0,
         "preco_por": 329.0,
@@ -1012,6 +1034,29 @@
         "foto": "https://cdn1.telesco.pe/file/ElRC5FkzqreMmbtQwdPV6TeexRErbMYbF6CX81Q5hciiAUfLl7LKVCYXPQRGo2Z5VQ0X6R15L7LlY-PTtqMRts9szbndQrWSrDhCk-Kr0jsmHMAmLjacS8BsMDlkG69RI7bQTgfouxl7SVDZywJHh82DbwPt46r13xyvUFk7ye2rwimCoZvnBBqMtYNro4jbDccKqquF-sq-kdVoG_8TUDg1kjr9sBnSfmDD1fwSbwrbFUnO7jjH7Gi6xoNFEp4Hv1NCEk0w4bkD_j2mSbkr7ETf3roimdsD_HNnO3ce5WoR6B2tLvt2ZkWcaOFt2hK7YVGb2615XxRJODzgjlO5sA.jpg"
       },
       "quando": "2026-12-14T15:00:25.821012+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Cuecas Masculinas Slip Em Algodão Lupo",
+        "preco_de": 341.18,
+        "preco_por": 123.11,
+        "desconto": 64,
+        "cupom": "DESCONTA",
+        "descricao": null
+      },
+      "chave": "ml:MLBU809217282",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-cuecas-masculinas-slip-em-algodao-lupo",
+        "MLBU809217282"
+      ],
+      "msg": {
+        "id": 226439,
+        "canal": "lobaopromo",
+        "texto": "QUE NÃO TE FALTE CUECA NOVA NESSE FIM DE ANO\n🩲\nKit 10 Cuecas Masculinas Slip Em Algodão Lupo\n💵\nDe R$ 341,18 por R$ 123,11 (-64%)\n🎟️\nCupom:\nDESCONTA\nÇO\n👉\nhttps://meli.la/2xyuwD2",
+        "foto": "https://cdn1.telesco.pe/file/AXr1LvrxbPdvj_241dvF8pLdbUzIZYpRjpzKMFroJs0xFWkJJoNnuWlKia3U8_ooQnfepykluSAEpzRd4vwSXE4CzoTu_yX4o7otU1kVQPPrPHMcg5ghc_k4FpQ5xxUFKJ0OV8v1Szfm5-wCTZHMy_piANEjZ5WsEo0XZ8zI7f7GCF_ynz6oMNf7Rx3Ait-LBdZt-m5C3Deq3WvSulwM6dqhLLhOSU6seZyiB_HABEg6YYNRMwHdlkzZDnwzirqSzegVVMCtWO_cgrKY3_-gmd0aNgrp9dC5TE6qCAovsKBzkUk67lN-_-dWrx5y3-CFHlQeooxpwCVYcID07Y8plQ.jpg"
+      },
+      "quando": "2026-12-14T16:20:22.385331+00:00"
     },
     {
       "dados": {
@@ -1314,26 +1359,6 @@
     },
     {
       "dados": {
-        "nome": "MONDIAL Panela Elétrica Multicook Premium, Preto, 1200W, 110V - PE-49",
-        "preco_de": 289.0,
-        "preco_por": 84.0,
-        "desconto": 71,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B092378KDM",
-      "loja": "amazon",
-      "dado": "B092378KDM",
-      "msg": {
-        "id": 201558,
-        "canal": "grupodepromocoes1",
-        "texto": "CORRE\n🆘\nTA DADA ESSA PANELA\nMONDIAL Panela Elétrica Multicook Premium, Preto, 1200W, 110V - PE-49\nDe R$ 289 Por R$ 84 no pix\n💥\nloja Oficial na Amazon:\nhttps://cacadordelinks.com.br/p/m70wadf4\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/kpUIub7bLQz-d3eqphmSwGnxgw574XudRTkdzKoTtrs9zVxsv3tCd4PwCrbzKsviMk2osz_StjP7xcPhrq3A2F0QQYkPEax3oidmE2azldFFrYC2M8OBUT3gVbSg00eZnEE_RlXgJNLA0HO4ojKzhS5orwPZW9mXUHiZGgLiKFNEzJO0mW6SNAdH90LkUpm3R3_mntj1vrfwd6zYAGvhkKD-nFFxC8NGjuySQymXBQe5Cc4LpQRXw-8j4OijjgSFiVqlb3svVCxFL0USq58ICtyCxIR06O-pmL2CDlDArsSr04liVorTOgWaPOXk6GYi-LGyC_JNbISpYsgF0RVhjQ.jpg"
-      },
-      "quando": "2026-12-14T13:20:20.213753+00:00"
-    },
-    {
-      "dados": {
         "nome": "Jogo de Jantar Floralis Porcelana  Decorada 20 Peças Tramontina",
         "preco_de": 479.8,
         "preco_por": 199.91,
@@ -1357,23 +1382,23 @@
     },
     {
       "dados": {
-        "nome": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
-        "preco_de": null,
-        "preco_por": 54.99,
-        "desconto": null,
+        "nome": "MONDIAL Panela Elétrica Multicook Premium, Preto, 1200W, 110V - PE-49",
+        "preco_de": 289.0,
+        "preco_por": 84.0,
+        "desconto": 71,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B07YNYMP5B",
+      "chave": "amazon:B092378KDM",
       "loja": "amazon",
-      "dado": "B07YNYMP5B",
+      "dado": "B092378KDM",
       "msg": {
-        "id": 239583,
-        "canal": "grupotempromo",
-        "texto": "Precinho nesse Ballantine’s!\nWhisky Ballantine's Finest Blended Escocês - 750 ml\n🔥\nR$ 54,99\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/iNAMFBctBX",
-        "foto": "https://cdn1.telesco.pe/file/k1RIYBCpuutd2V7XIzEtBbIQXrnHvvmwxXimH3I0p2BUaQkslUHWgYsUNpXun-xxZqlYMlVpKrRsAxi9JHx0Fdq9kFfJ1XegAXf9I62oyaDg52YhdVqbjplzpB7wfHcK8U-zEQIbV-LPtV-NaeUzamGBFEXQm7_04zUpfcbyViQq5qwff6JvoEFOGpFj6Q1cNAzlNojKWvIKWbz5XftnQt8REX6iQAHtbNau2YRRPfGx1nedguVS-Q8GHAz0_F39-UErLEc7MoiG2eXd7EibtZkwYGzb_LNTtnKp2pxywK3MjWteuTNODJ2SEUlw-IKB_WSnzS9cUvw5v2cRh1uH3Q.jpg"
+        "id": 201558,
+        "canal": "grupodepromocoes1",
+        "texto": "CORRE\n🆘\nTA DADA ESSA PANELA\nMONDIAL Panela Elétrica Multicook Premium, Preto, 1200W, 110V - PE-49\nDe R$ 289 Por R$ 84 no pix\n💥\nloja Oficial na Amazon:\nhttps://cacadordelinks.com.br/p/m70wadf4\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/kpUIub7bLQz-d3eqphmSwGnxgw574XudRTkdzKoTtrs9zVxsv3tCd4PwCrbzKsviMk2osz_StjP7xcPhrq3A2F0QQYkPEax3oidmE2azldFFrYC2M8OBUT3gVbSg00eZnEE_RlXgJNLA0HO4ojKzhS5orwPZW9mXUHiZGgLiKFNEzJO0mW6SNAdH90LkUpm3R3_mntj1vrfwd6zYAGvhkKD-nFFxC8NGjuySQymXBQe5Cc4LpQRXw-8j4OijjgSFiVqlb3svVCxFL0USq58ICtyCxIR06O-pmL2CDlDArsSr04liVorTOgWaPOXk6GYi-LGyC_JNbISpYsgF0RVhjQ.jpg"
       },
-      "quando": "2026-12-14T14:50:22.272935+00:00"
+      "quando": "2026-12-14T13:20:20.213753+00:00"
     },
     {
       "dados": {
@@ -1397,6 +1422,26 @@
         "foto": "https://cdn1.telesco.pe/file/oMDfwcf2Bi-Ki3K1qeoojlLZ-rZIhm3nVUc-NHJuvD6rl_v815rOKcAaKfAPbxIyI127EnvzMPjVonGJA6oDQok8ZrYc2yvUnghEQ7xpSbnUQZ6-X2L9avvfygkcOee-a85W6zoZSStz3lViYEGgzSPerTBrXmd2bDekFfaYsQHu65w1CddwUsPh66_UIgjWKbXpIgES-wyXnwcyQusak-KcSszCsVDjIhQhyqv_p1IcATMWHZyhO6wUgQWHyK7RVaLZNbMnLNQYmGfOJHm2GlNl1N1ObqBJ1PUvYx_MxrNp1ASSCdjGZq7u-8twRhbd1HgWOEX9sXLAQTxaTa-TFg.jpg"
       },
       "quando": "2026-12-14T12:40:20.972620+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
+        "preco_de": null,
+        "preco_por": 54.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07YNYMP5B",
+      "loja": "amazon",
+      "dado": "B07YNYMP5B",
+      "msg": {
+        "id": 239583,
+        "canal": "grupotempromo",
+        "texto": "Precinho nesse Ballantine’s!\nWhisky Ballantine's Finest Blended Escocês - 750 ml\n🔥\nR$ 54,99\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/iNAMFBctBX",
+        "foto": "https://cdn1.telesco.pe/file/k1RIYBCpuutd2V7XIzEtBbIQXrnHvvmwxXimH3I0p2BUaQkslUHWgYsUNpXun-xxZqlYMlVpKrRsAxi9JHx0Fdq9kFfJ1XegAXf9I62oyaDg52YhdVqbjplzpB7wfHcK8U-zEQIbV-LPtV-NaeUzamGBFEXQm7_04zUpfcbyViQq5qwff6JvoEFOGpFj6Q1cNAzlNojKWvIKWbz5XftnQt8REX6iQAHtbNau2YRRPfGx1nedguVS-Q8GHAz0_F39-UErLEc7MoiG2eXd7EibtZkwYGzb_LNTtnKp2pxywK3MjWteuTNODJ2SEUlw-IKB_WSnzS9cUvw5v2cRh1uH3Q.jpg"
+      },
+      "quando": "2026-12-14T14:50:22.272935+00:00"
     },
     {
       "dados": {
@@ -1816,6 +1861,26 @@
     },
     {
       "dados": {
+        "nome": "Tomada Adaptador de Corrente USB-C 20W Apple",
+        "preco_de": 219.0,
+        "preco_por": 123.99,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CX5DHV4Q",
+      "loja": "amazon",
+      "dado": "B0CX5DHV4Q",
+      "msg": {
+        "id": 502196,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTomada Adaptador de Corrente USB-C 20W Apple\n❌\nDe: R$219,00\n🟡\nPreço comum. Já esteve R$123,99 em nov\n✅\nPor: R$129,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/vPs9Guji\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/GsCY0LWNpb-sJvDSulwMjlNf04tBj5Q8AxfN5XrrhQviBRiS3NzksrYh9tuV-ljcJvPpq2xdOFOheuH4flkTQh6my8KZwUffXoNWPsQvLv2D91swSDkDe4wF-ifs_d4fD2pG4ZqZfWpCCnRfCYjEPuAQ2hmoa5Jc7iquLZqm8dKKbKjKde4f3sZKFfVHQcSclcQ0s2dmHoxS68uYWDF4U_WFl3NlRh80dpYF0-DCuZyuMTriyhihe6yhgAJrrZv2e4rlq8FPwz2wXnsmt4wgEaFdfbWPQLWGit9akbRck9I32liLOSc14rEhpPWUs_QMW7JFQXfig-xPqfipmHXzUA.jpg"
+      },
+      "quando": "2026-12-14T16:20:22.385331+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cafeteira Elétrica 15 Xícaras Elgin Coffee Break Preta 220V",
         "preco_de": 109.0,
         "preco_por": 48.0,
@@ -2186,72 +2251,6 @@
         "foto": "https://cdn4.telesco.pe/file/iV9b96MC4rwX2HiQm6-J9cvau0taVRB7W70H0Sj3mNaMiQ_awMBCkItOtTUpXIPu0YkIjsNgwYrHkWrg-KrnGPBDocR7nKW_Gsu0F3lbtKOQHSJF83viUztzM7jXgpjeFKANARwFcYhS5fat4dEmEk4ABeRsm4iZexRMwAV6j2LnkRf8bp95SFXOhUHj-zJTsqOPBJj0JajX9YwfFHvRWUxZH4b_RwXiDBxjgPZNGXOypNGjHk1l_d7m-5UOQg-cWapR7PueYbNaAgKLL8rU0-AdgzVyF33WeMAIJDi88uo_lDhTozZ4snK0VPAkIEkWZcYQSRQeg2P8qxvoklRVzw.jpg"
       },
       "quando": "2026-12-14T15:40:18.894686+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suéter Lã Tricot Xadrez (10 cores)",
-        "preco_de": 149.0,
-        "preco_por": 74.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5454959278",
-      "loja": "mercadolivre",
-      "dado": [
-        "blusa-de-frio-masculina-trico-sueter-l-gola-careca-xadrez",
-        "MLB-5454959278"
-      ],
-      "msg": {
-        "id": 502187,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSuéter Lã Tricot Xadrez (10 cores)\n❌\nDe: R$149,00\n✅\nPor: R$74,00\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1UGkAzQ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/KwX-aL4IqtFfN_enNPRTdhR2sn3EldQj2gNujAGQEzFgR8UDHqp71zbG5wNTbpqEwcmKgSNIg4W_Fik0JGbTuYfFVg96JthuiEjswdkrf1WPpDctf1aIIZ_OtiQSG_CUff72iVDFHisxi90P5uuk-li7S7WoDXRZkF8QW4WXgcv6VLEbODx8kyJ8eCzNIQeMb7VpDmqNLhzTq6iyJWwT-ypx9HnSx9EeSlGJByc4O0aUBzH8aIwecNaTLh70eik1_uPY-ixwfI4SOwiUcYSfa2ZC2vrt77o7XfBxBc96y5rHRNRjvanlEVTC7AehgsZKyp-C87FtdKvYYbZvmCB9_Q.jpg"
-      },
-      "quando": "2026-12-14T16:10:20.183393+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartwatch HUAWEI Band 10",
-        "preco_de": null,
-        "preco_por": 181.0,
-        "desconto": null,
-        "cupom": "VALEHOJEMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB46202402",
-      "loja": "mercadolivre",
-      "dado": [
-        "smartwatch-huawei-band-10-caixa-de-polimeros-duraveis-analise-do-sono-em-nivel-profissional-assistente-de-bem-estar-emocional-relogio-smartwatch-compativel-com-android-e-ios-preto",
-        "MLB46202402"
-      ],
-      "msg": {
-        "id": 71472,
-        "canal": "promodeal",
-        "texto": "Smartwatch HUAWEI Band 10\n🔥\nCaixa de polímeros duráveis e análise do sono em nível profissional\n✅\nPOR R$ 181\n🎟\nCupom:\nVALEHOJEMELI\n👉\nCompre aqui:\nhttps://meli.la/2tpvPjG\n🏆\nAmazon Prime\ncom 30 dias grátis:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/LRbNhhl98qtWHXHA7BfZ5h7uDz-TUvs79jnkLrXt33gNZ9YqwSyYBU2kTVFIOAi5yCobu8D19ZtUug16ufG-39hM0apNy6NqLqmuOv2VdpzFEBJA-uZdvSQZtwNDlZ-zQKZ7gOvNT7mtlxE2aq43X4SUzNOId7ZNiaHvGCpkzfJffpQHoCWJWjeXxACtOzWJzRgewMjpMOfdfWkvyJOtuQ_Q84Ho8UD2kNjYNaGkEWD6DdbOyzqgO3gVljHbYSDEx2vAlTtRAiTOX5rcfNgXeblw5zy9moc8GevGxjKsZESdVCqgiWyOltsGlI17-4_qhWoYu5wt8U73HOVcu0t_rA.jpg"
-      },
-      "quando": "2026-12-14T15:30:36.599766+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Downy Amaciante Concentrado Frescor da Primavera 1,5L",
-        "preco_de": null,
-        "preco_por": 24.58,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08553P1JV",
-      "loja": "amazon",
-      "dado": "B08553P1JV",
-      "msg": {
-        "id": 71484,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nDowny Amaciante Concentrado Frescor da Primavera 1,5L\nR$ 24,58\nhttps://www.amazon.com.br/dp/B08553P1JV?tag=bsc034-20\nROUPAS CHEIRANDO A PRIMAVERA O DIA TODO\nNatal com economia! Tem cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/vmCHqd18R0DV3aZih2k3YEf95hzntHcJoL0vVZ59osUWbkzoLbII5WSsqITFBX1-eXOVS0L-Ql510Hppr7DzL9MWQULXPFe9o9oPFX4OIfmDlSiL0paF4M2_l8NQbC18EzKL-qdf46Ho6SLdt_kjEKvHLpFYJnvuWwRwq58w7thspi3tS32vgLi_cRDnw6iiJyNCmiIBzEGYlpaDikKaZI-PW6T8Nz0yYu2YXrZB8GuPTPx9PL3UjMSehCetb3LZ5zPn2L29wVe03FqmP8msv7pZhY2S4Pcg6SCfA1Auo2cnr0RkX54J4_qDjC4q2fY6AMY6h11AHl-Ewx2Z0d6wgg.jpg"
-      },
-      "quando": "2026-12-14T16:10:20.183393+00:00"
     }
   ],
   "fila_postados": [
@@ -2445,7 +2444,8 @@
     "ml:MLBU3806804617": "2026-12-14T15:20:20.553183+00:00",
     "shopee:20997608223": "2026-12-14T15:40:18.894686+00:00",
     "ml:MLB80630141": "2026-12-14T16:00:19.803893+00:00",
-    "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00"
+    "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00",
+    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00"
   },
   "threads_postadas": [
     "t01",
