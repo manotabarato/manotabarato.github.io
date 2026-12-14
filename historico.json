@@ -12,7 +12,7 @@
     "ofertasdodia": 501981,
     "cupomorg": 612,
     "tudonapromo": 114546,
-    "promodeal": 71330,
+    "promodeal": 71331,
     "grupotempromo": 239493,
     "grupodepromocoes1": 201405,
     "lobaopromo": 226180
@@ -389,7 +389,8 @@
     "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
     "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
     "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
-    "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00"
+    "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
+    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -449,7 +450,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1594,
+      "lidas": 1595,
       "aprovadas": 851,
       "postadas": 11
     },
@@ -469,15 +470,11 @@
       "desde": "2026-12-10",
       "lidas": 2579,
       "aprovadas": 1297,
-      "postadas": 73
+      "postadas": 74
     }
   },
-  "ultimo_post": "2026-12-14T09:00:23.202100+00:00",
+  "ultimo_post": "2026-12-14T09:20:32.176210+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -485,32 +482,13 @@
     {
       "loja": "amazon",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Combo 2 Camiseta Esportiva Masculina Academia Fit Treino Dry",
-        "preco_de": 130.0,
-        "preco_por": 95.0,
-        "desconto": 27,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4002586369",
-      "loja": "mercadolivre",
-      "dado": [
-        "combo-2-camiseta-esportiva-masculina-academia-fit-treino-dry",
-        "MLB-4002586369"
-      ],
-      "msg": {
-        "id": 226167,
-        "canal": "lobaopromo",
-        "texto": "A CARA DO TREINO\n👕\nCombo 2 Camiseta Esportiva Masculina Academia Fit Treino Dry\n💵\nDe R$ 130 por R$ 95 (-27%)\n👉\nhttps://meli.la/2BJRSAh",
-        "foto": "https://cdn1.telesco.pe/file/Xf-u2EquvsUc3eMBZpMAlc4i-o5_iolH1d-FagO0W7pbsZ-UUOalbUYariLybFeBKw5oQSqIlDAdl4DQ6dQ5T3IZo4zRwYVMw74zumkSpqzmppCIrtjZEfwwN2eYUGVzX3KUGiPxoEOB_4kTpUbz91by5GZuFWPtA5J9fubRt2RMHGxiUESG64xxUpqJmBE_8SDQE1K3h4CQ3I4mgydDv-uFwyWiy64aRe-VXLZTLWx3ccudM50z6Zo1mDl8wPPnEvfopHZG1hF4_IgQYRUYlX22J_-7ci_Z5_9cQsUUIxo1QeShMbZh9EJYeYgOcKn9y6U8zIA4czw4MbPpugM4iQ.jpg"
-      },
-      "quando": "2026-12-14T03:30:19.858252+00:00"
-    },
     {
       "dados": {
         "nome": "Caixa de Ferramentas Fercar Sanfonada 5 Gavetas Metal 50cm Azul",
@@ -628,75 +606,6 @@
     },
     {
       "dados": {
-        "nome": "Smart TV 32\" HD AOC 32S5155/78G Roku TV Wi-Fi",
-        "preco_de": null,
-        "preco_por": 760.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:46660824148",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "46660824148"
-      ],
-      "msg": {
-        "id": 160102,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmart TV 32\" HD AOC 32S5155/78G Roku TV Wi-Fi\n✅\nR$ 760\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/9zyu08U9JF\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/QSQ7HiLSnmfXLDNO8ULidSPyZEa36GWJLszUSCDzSpxxBIXiDlMj0b2fTbB7_vHARfbURYZi8CoDfEi1AWl8XME0VgiRkUGOFVFcl55WFWx5TXdZHZrEuWkz9nMPb3s5ABkGoN3_woTgbH1cEVXv_UrqXnKdnT6UElHbb8oPgAK0Fv-yckB0nKm8Ae8sXRktRAIznPTPTA48d5c0Gd9JZ2_-wpgr8tVTnN-ZGH6iQRLM7hn6MxNd7jL_7tR4LlYSoxPa1xHNq77tsDcfyyhnnx0nlVq2URPNLaCZUhH-BRUClPQu0eyksyz1AOe8sbtU_OaNCGZjlBv0bHsdl5BgsQ.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de Som Bluetooth Portátil Stagesound Stage GoFree Max 80W IP67",
-        "preco_de": null,
-        "preco_por": 513.59,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB48388729",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-bluetooth-portatil-stagesound-stage-gofree-max-80w-ip67-resistente-agua-com-luz-rgb-e-tws-som-portatil-12h-para-festa-exteriore",
-        "MLB48388729"
-      ],
-      "msg": {
-        "id": 71318,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCaixa de Som Bluetooth Portátil Stagesound Stage GoFree Max 80W IP67\nR$ 513,59\nhttps://meli.la/14HhubH\nSOM PORTÁTIL PARA LEVAR NA FESTA DA RUA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/A_iISXNoK2oQX8hDhZKCZBv5KcHLaYQNNV08-UWbjLqnBuQTwBZNaeUNSLIQGrnROozRYXLSPT1p595kNiKWY8d06XzlWEYiLhXeFyA6xs7ULh0LRS773AmwKmP85ERqobg-h6alx0eSIqabTQYG0MV8VsF9ZtpE0fAbT_GXFLIZrE4XqymzSjTRJ-Ovgfb3QmZmolrUEZHnqMm8YH2BZWKQv7Uu_bVOzBZsLtTroT0TFsk--qts1d1LU1_6Oska3Dd8adBFDYNpHlr7z585KJfsHukBhvxW1H9HOLAHp4WNPP14rkprmWx-q_suJfNSBIIs_QNLMz1GDwM-Y977Rg.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd",
-        "preco_de": 129.0,
-        "preco_por": 68.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU6072213742",
-      "loja": "mercadolivre",
-      "dado": [
-        "pipoqueira-vidro-microondas-sem-oleo-pipoca-fitness-2l-saud",
-        "MLBU6072213742"
-      ],
-      "msg": {
-        "id": 226160,
-        "canal": "lobaopromo",
-        "texto": "DIGA ADEUS AO ÓLEO\n🍿\nPipoqueira Vidro Microondas Sem Óleo Pipoca Fitness 2l Saúd\n💵\nDe R$ 129 por R$ 68 (-47%)\n👉\nhttps://meli.la/1oBLuQk",
-        "foto": "https://cdn1.telesco.pe/file/cI8UBC69OShHZOINw5EmNVA4QQ3VmgTmxrXvamIFimZcyJXWCHb18y8jAdffJLlzbziyLdyiNmPpmZ1sgCmUPK7ggBDHXZZxuKxUDRK788rrRJ3q_OfTlKKP-NoT7VyMohdByIA-wtYIVrJEWzLVxaDBAB8rPOGRLKx2HSfy4ner7__nA8uKe1pxPGFjOqdZfEuU4kBrdUyktmxUVAkMJ0Rqsrmg6h1EhMDmRDF7ITSngs3cYKfwNj4EA-15Bu1TwQ-942qmU4wlaArq7MlC1oWY43Yqm2o9on1oR35NBNYTcrtEUJGwOc8cphNfVEQt62-NF_9_ALlTsCUEktcgmw.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
         "nome": "Relógio Digital Despertador Mesa Cabeceira Quarto Idoso Cor Branco",
         "preco_de": null,
         "preco_por": 23.0,
@@ -717,121 +626,6 @@
         "foto": "https://cdn1.telesco.pe/file/R0bLteuIhIhI74xgOdC2hUKwdNjBCgBB26sFkYI46dT0WwBdHdqlbCTnwUdg-Ga0digo1fokOFtgODadI-x6c_jiEcTT668OuvB3yPOMpDc9MHtL1uvu9XuM_6ET6lOivVIC4IqCEfyo3BHEc9sTV8srRcjNxU0K2RCubuKbaEG4D83hvT8Wt_zcKbucTpoUicqgGo78bX4OiqMZZwkJZKINi9V-_uBrllBCF4a6FAZWk8AIhNxvNudqj8u1yfYqs9jOGPeZxMcBftu9tjTOgn6R0hvwos5Cm90dX8zolAX432nwjW4491BB7MCW768aefQfxgaScMmpdnNLigdtrQ.jpg"
       },
       "quando": "2026-12-14T04:00:23.780238+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Ventilador De Coluna Turbo Silencioso Baixo Consumo 110v",
-        "preco_de": 290.0,
-        "preco_por": 168.0,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5378695662",
-      "loja": "mercadolivre",
-      "dado": [
-        "ventilador-de-coluna-turbo-silencioso-baixo-consumo-110v",
-        "MLBU5378695662"
-      ],
-      "msg": {
-        "id": 226164,
-        "canal": "lobaopromo",
-        "texto": "PRA BATER AQUELA FRESCA\n🌀\nVentilador De Coluna Turbo Silencioso Baixo Consumo 110v\n💵\nDe R$ 290 por R$ 168 (-42%)\n👉\nhttps://meli.la/2UBHaPd",
-        "foto": "https://cdn1.telesco.pe/file/n-teMlk-HZY6LaDsXsscaL95jZVVFJbbXnSYgxMgDtX6zKjeaNibLhjgSJrBitRW0BAcMYiD74j7sfNdVvOyDs_e5I52seMbuHqmm5d2do4d9_ScnNkerxR5Sutjr6dVbMcu-qYABiDe_6goG4-S5egZnMjeD4xzq_6NzZ8ds7x5RBdAPnGnHoyDGfWoUSe-21xsr5C8MFI1vX_bHugMLUXhh6rQ8RnRcfFBHnlKMw-1Um4fy2xvmwT7zQKAl72nmdFgbqts-gNBE6J5SMeO8g-fQwj5Nmyz9Q-tRQS55rw5f6_i89N9ad66QQHyV8zUiY5zwywSN66sXNJQq4eprQ.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Console Nintendo Switch",
-        "preco_de": null,
-        "preco_por": 1471.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58220453291",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "58220453291"
-      ],
-      "msg": {
-        "id": 226156,
-        "canal": "lobaopromo",
-        "texto": "SE O GTA VI NÃO RODA AQUI, O MARIO WONDER RODA\n🎮\nConsole Nintendo Switch\n💵\nR$ 1.471\n🎟️\nResgate todos os cupons desta página\n👉\nhttps://s.shopee.com.br/60TvGkXGbq?lp=aff",
-        "foto": "https://cdn1.telesco.pe/file/V7PqkVvXocr-4AFQMdyKsLLnSm5xlNpeCn3O06vXXkSrX5cwnDPkShlmpxc0osceJETeqqMuFF7oJAiG1gwZk2Yl8jKypCGzVVXzDf3Vg_qr6OeoXrzJFTuE6AXFELMo8kYuNci4Xi-gX2_p7fYRGqr_k_Y6EHTxSR_-kNmz27nGc6b8_QqJr8yMtV_ILM5e9_g8c73aU8S8bRSqcssgSxD8oj-S7y9OnUSMvKX-SB_nE_CXeMBOoRAxn9XW6U83WHH-JqOMAkEHQ89x_GxHnRBo_zjWRVcniGZpzAbHwYF6wNwGFs4ADsMiw8IzCXQvVyrbPK2IQS46If-cq7fPFg.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Semp 50\" LED Full HD Roku TV 50S42R",
-        "preco_de": null,
-        "preco_por": 1504.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:52418827103",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "52418827103"
-      ],
-      "msg": {
-        "id": 160100,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmart TV Semp 50\" LED Full HD Roku TV 50S42R\n✅\nR$ 1.504\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/BVel9UGBb\n🛒\nhttps://s.shopee.com.br/5q9BJphbXE\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/dech1VXIQFTAzI3c0qp-Iw3G-tWyza1kaVfZDZGIv0uXpTybSr0V6knD-5Jpzxgd6oCw7gpHA_QCcalUs6dn45yc1h1aQbk46doGUvxmvNi6mmOCL7tou6tf4gqC2-CFTL38dMC414xJw3sGtDL6QkzKDK0DfYCmbdpJELzwaBOHn7OppF8Aa3K_mj0DNpqftt2kNo6Tjjj7-RF1qD4AdTJh_ElrKAIvHIwLH8oFDAUdMpRxzQ59T10rlP6bwWjLsavf5_bCTzxKybT_GK9yRWkGMeGOw_pTjIkSeTZPI-8smSCulnFviDbocF_JuWIa4seXuqR-9hguj52xgOiUbQ.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart Tv Hisense 43\" Full Hd Dled Vidaa Wi-fi Bluetooth Hdr10 43a4nvv Bivolt",
-        "preco_de": null,
-        "preco_por": 1103.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:44522348555",
-      "loja": "shopee",
-      "dado": [
-        "1009975506",
-        "44522348555"
-      ],
-      "msg": {
-        "id": 160099,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmart Tv Hisense 43\" Full Hd Dled Vidaa Wi-fi Bluetooth Hdr10 43a4nvv Bivolt\n✅\nR$ 1.103\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/BVel9UGBb\n🛒\nhttps://s.shopee.com.br/9V3VsdzIwR\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/Ua4Lfv7yqXHXdAWwKBRe0ADPI5SVHyby_q1z7kGKtAjZoh0BGJMvTscciqzaNFRbB3kK3P4oNqeJjvWVQCFji2zyuIc3RX4out2wdphH9nmJ2N5mLUXVBq-RdeUlCLwntMQp5YzLyQczl5qh_4ZFFLRwLiZjI28-DJCvo9Zjge-6Nn9FFI-gLTbWml1NMuA_rbR7pZt-LsudCr0suLCVw5m9rhR9IKd-a_1T-y6drByCdnJQ31Htwz5aAahIeLZnun7ycLeKmQ_Qy30_GfTlsjkg_dleRyXicWcUIfM1yuu0qW0-1IxCOpfirslIdcxMhTNJvAvJWAhYLWF1e5G5Jw.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Toshiba 50\" QLED Full HD 60Hz",
-        "preco_de": null,
-        "preco_por": 1697.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:52118993857",
-      "loja": "shopee",
-      "dado": [
-        "1009975506",
-        "52118993857"
-      ],
-      "msg": {
-        "id": 226162,
-        "canal": "lobaopromo",
-        "texto": "50 POLEGADAS PRA SALA PARAR DE PARECER CELULAR\n🖥️\nSmart TV Toshiba 50\" QLED Full HD 60Hz\n💵\nR$ 1.697 no Pix\n🎟️\nResgate o cupom de R$ 100 OFF no anúncio\nhttps://s.shopee.com.br/AAJUEjrK6q\nCompre aqui\n👉\nhttps://s.shopee.com.br/30qJhZIfxO",
-        "foto": "https://cdn1.telesco.pe/file/WbW1Oup4stu_5oyXZZHfIj_o959kZB6mLFfB2LiPB_o6opiXPxDw4UMnuJJCLAArlhLHC2iAoGWesbzz4MeDPqvVNZSs58iDoJ7QMqAQ0R7Q7NkHh3zERsimhbSAn939jNlDsZZOHHq8RThK0IFT_8M3lOc7UqDvoaVwP3TW6O81_PMQ3G0pyvjJ4BpAsllXb_35C0g8sRTJnNaCZkH4gPwcEQKaN_DkVYnJDemAzoROCm2mvBkU8E8-gvkWj5pZcteElG1KjJ_gONh4i2QflpmBTIXLoTrCjT-42NO8wL8DpNnB6BjglwwBo5ZSoc0YfAWgU9ZWDZwKXa8e3G98TQ.jpg"
-      },
-      "quando": "2026-12-14T03:20:18.282385+00:00"
     },
     {
       "dados": {
@@ -1067,7 +861,8 @@
     "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
     "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
     "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
-    "amazon:B0BVGPWVYL": "2026-12-14T09:00:23.202100+00:00"
+    "amazon:B0BVGPWVYL": "2026-12-14T09:00:23.202100+00:00",
+    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00"
   },
   "threads_postadas": [
     "t01",
