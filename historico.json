@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15053,
+    "achadosdotb": 15056,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46687,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501956,
+    "ofertasdodia": 501961,
     "cupomorg": 612,
     "tudonapromo": 114544,
-    "promodeal": 71305,
+    "promodeal": 71306,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201395,
-    "lobaopromo": 226115
+    "grupodepromocoes1": 201397,
+    "lobaopromo": 226116
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -240,7 +240,7 @@
     "amazon:B0FNXB6DWY": "2026-12-10T23:45:18.953625+00:00",
     "ml:MLB80706033": "2026-12-11T00:45:16.972420+00:00",
     "ml:MLBU4084422918": "2026-12-11T01:30:25.105391+00:00",
-    "amazon:B0FY6Y9WZT": "2026-12-11T02:15:22.537775+00:00",
+    "amazon:B0FY6Y9WZT": "2026-12-14T01:20:15.982502+00:00",
     "ml:MLB-990629441": "2026-12-11T03:00:29.787653+00:00",
     "ml:MLBU5567540316": "2026-12-13T22:00:28.006420+00:00",
     "ml:MLBU3851825344": "2026-12-11T14:53:34.981114+00:00",
@@ -397,8 +397,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 636,
-      "aprovadas": 166,
+      "lidas": 639,
+      "aprovadas": 167,
       "postadas": 4
     },
     "nerdofertas": {
@@ -427,8 +427,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1227,
-      "aprovadas": 687,
+      "lidas": 1232,
+      "aprovadas": 691,
       "postadas": 40
     },
     "tudonapromo": {
@@ -439,8 +439,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1569,
-      "aprovadas": 838,
+      "lidas": 1570,
+      "aprovadas": 839,
       "postadas": 11
     },
     "grupotempromo": {
@@ -451,23 +451,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1277,
-      "aprovadas": 581,
-      "postadas": 22
+      "lidas": 1279,
+      "aprovadas": 582,
+      "postadas": 23
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2514,
+      "lidas": 2515,
       "aprovadas": 1254,
       "postadas": 67
     }
   },
-  "ultimo_post": "2026-12-14T01:00:22.178341+00:00",
+  "ultimo_post": "2026-12-14T01:20:15.982502+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -475,28 +471,58 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Controle sem fio PlayStation DualSense Midnight Black",
-        "preco_de": 599.99,
-        "preco_por": 320.23,
-        "desconto": 47,
-        "cupom": "ACESSORIOS10",
+        "nome": "Tênis Sapato Street Feminino Ramarim Casual Estilo Conforto",
+        "preco_de": 309.9,
+        "preco_por": 109.0,
+        "desconto": 65,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0FY6Y9WZT",
-      "loja": "amazon",
-      "dado": "B0FY6Y9WZT",
+      "chave": "ml:MLB-4056488811",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-sapato-street-feminino-ramarim-casual-estilo-conforto",
+        "MLB-4056488811"
+      ],
       "msg": {
-        "id": 201383,
-        "canal": "grupodepromocoes1",
-        "texto": "COMPRA E CHAMA O PARCEIRO PRO X1\nControle sem fio PlayStation DualSense Midnight Black\n❌\nDe R$ 599,99\n🔥\nPor R$ 320,23 no Pix\n🏷\nUse o cupom:\nACESSORIOS10\nDisponível na Amazon:\nhttps://cacadordelinks.com.br/p/s1zgfgev\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/V74_MJbuJxMZrLBTF_5snqujxLJ1vSEpW9a0mfZwEJt-S3rc_rPwxngRbqjRSPrqdmJUHHSODeMi0ROaUu2P-yGUeidMhTqUIhsb2WV3fmGMbSEVZSOnRVZxKir5JjNyZLsHbI-kNVUaz1vC42oAnd8yJHkimPSpjTLH3B70OjmYjib9_BDTbn57Iw0KblyDBAaMiLpC7MX32psuvZQE6eBz8TJyXSgAAahaU54EbXGXrpos2h_rT3NfdPbFScd9o_8gW1QIa_-UI4bxnOJT7xV2yyIbnNQK7KlFTyIhK0ETEYV6sxlKAmwQ6H-u-Sc53jNahooDixDOsePiJy4I4Q.jpg"
+        "id": 501958,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Sapato Street Feminino Ramarim Casual Estilo Conforto\n❌\nDe: R$309,90\n✅\nPor: R$109,00\n🔻\n65% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2TebYUF\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ixAQ4KjfcoATMvEwryWTnp4xKn6QbK6Gbwe0XXN47bgFZxnyRgSkwetUEsGLK0j_Dna0mgURXuHSVrpJZbWduTtXSPPUqkiTdpILN5N7uUy-qyrY2XsGPzS12o0HRzXaPlfu0yQC99Gx-msfts5mU8TR949FLh-CVA7zVaAMObjbm3tFVJdueNFnwe8oxizOoLN1Iml6nC6B-emVnH5kxjR8tddWnS5cAL0027-VFZuCyil6MRPFttZtAfDs6821D01-pXrK6ouhKU0_1Aoc5lQm3TQzKakX8Dtb-MtGT5ec0CjEjVxcq3EvcXEf9_YltoUxl65QfdSgN1JlYepAkA.jpg"
       },
-      "quando": "2026-12-14T00:20:16.576130+00:00"
+      "quando": "2026-12-14T01:20:15.982502+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit com 5 Bermudas de Moletom Masculinas Sortidas para Academia - Lote Variado",
+        "preco_de": 138.9,
+        "preco_por": 72.22,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3367056950",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-bermudas-moletom-masculina-sortidas-academia-full-lote",
+        "MLBU3367056950"
+      ],
+      "msg": {
+        "id": 501960,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 5 Bermudas de Moletom Masculinas Sortidas para Academia - Lote Variado\n❌\nDe: R$138,90\n✅\nPor: R$72,22\n🔻\n48% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2GpSQX2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/oVOrdsU8FGEC_pxhwG53RIJqfgnehjiNVWGK-5aDMaEmvtxbVZ0-9qrsDVs0ilIwnDAl1Uiqe2HblQTX8vRwlfRb8LFjQ3eXUCHz3yD3cXBSivbsTo_B6ndKiQfowkAfKKkEjOXRSBwynxX1vsqwEzfKypW_lDt5LORTVzMhdHs2U-c_y24OonEG5_kVSY93xGmaet-hIwX30xnhyiBHM8Lu4RpjR5tyykltoZhoAVRdxcVmLVZ7eLCvFJruHsqPUcGjlNkHEvIgVYHRvopgQthPVvI_lGLBlXdPRUCWUqn5qVBnE5kSB0sFxN0o74gr0ePLbRpLETngmhyNnpUCqA.jpg"
+      },
+      "quando": "2026-12-14T01:20:15.982502+00:00"
     },
     {
       "dados": {
@@ -520,6 +546,26 @@
         "foto": "https://cdn1.telesco.pe/file/drGb80tiGDH4lz_Fi2bmJtGxWbsTO4WvPWgVMRrvuqm-VFYbQMh8QhQfPi6Ktx-q4RVWX9x7_e7nytbDyisCDdbNQ0Vzf6i3lhDXfvfq_mLgjBRIgpuUw1PJ-6dlE2ODsJK-x4KGpLIObARTtGDqmUzo_IeKJ5u26bchEPi6GXyWACUlLQr4Cig7C7VldFC02Euw5saX4o-fcAmlyLQx7fKeQ-X0Q8yzU8trUCTyhMjKkOA4vATKtV8jvj9woR20ITFvIiNvZeerDfziCNvyUFjiKpWyzz3uUJYDxTFhmIbriZ-gXfI0_IpXJamfbH5qWa6XA-RPte6n9t43-5YknQ.jpg"
       },
       "quando": "2026-12-13T21:10:16.308298+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Base de Carregamento PSVR2 Sense - Branca",
+        "preco_de": 299.9,
+        "preco_por": 121.41,
+        "desconto": 60,
+        "cupom": "ACESSORIOS10",
+        "descricao": null
+      },
+      "chave": "amazon:B0BVGPWVYL",
+      "loja": "amazon",
+      "dado": "B0BVGPWVYL",
+      "msg": {
+        "id": 15055,
+        "canal": "achadosdotb",
+        "texto": "🎮\nBase de Carregamento PSVR2 Sense - Branca\n📉\n60% OFF\nDe R$ 299,90\nR$ 121,41\n🏷\nUse o cupom\nACESSORIOS10\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/f3n\n✨\nCarregamento dedicado e prático\n✨\nDesign compacto e na cor branca\n✨\nEncaixe rápido para jogar\n✖️\nFunciona apenas com o controle Sense\n✖️\nPreço pode ser elevado para uma base",
+        "foto": "https://cdn1.telesco.pe/file/HLLrjH5kVAEGReq60SQajb2x0fDOgZgd4YTZpCMQemaFEXvVpv5Wr5DnOFPDuQu-2xYUiyl46NxQj1o7S7zFQ499dyd2fnDzZaahqoAbsXU-M5M59_JjvYny81AKGSPsfeDXPJeMLXXzk9xeMA6OK4vRFVchh5nWMwfQq-cNRgUNcbghLmYYQ_-tYxMrD8lO9GLTFFFk_LYu2FXeXOhldLOzDJTYHr6Qh4RXJRyALytxk3y_P1SMuzd0eVSXO6KNq_a-i2E_K76ZyOAXOPBd17bJaNm8HkGz1VrGBtkibRl0E_BexfeaFrX-c-oEjfRqNd4h2KlM0bUagg994PgsQA.jpg"
+      },
+      "quando": "2026-12-14T01:20:15.982502+00:00"
     },
     {
       "dados": {
@@ -750,6 +796,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis adidas Masculino Amortecimento Tração Aderente Treino",
+        "preco_de": 799.99,
+        "preco_por": 419.0,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4237546861",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-adidas-masculino-amortecimento-traco-aderente-treino",
+        "MLB-4237546861"
+      ],
+      "msg": {
+        "id": 501959,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis adidas Masculino Amortecimento Tração Aderente Treino\n❌\nDe: R$799,99\n✅\nPor: R$419,00\n🔻\n48% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1qoGD9U\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/kBWQAS-NK5Xrc6slMtEfoVfu5ic4XbXHpIwHm1AafMX3bi8X8J_fWl0L0RFCO0IHHD_aTfkE4zmTQww3if0wJdQ2UWf7dowwy4Hhu9MI1r9OKipkd75M9bjJaIbOS3ATbLIewqTnCGl25xFMGRw39R176vz4nh5fMtzbhQy5SDSVA6NwX5TGr_z8032M7R8_dOeL7RGxweVLtM9AQO5Zbx1dn9XGBmCup5A2O-N3L0Fi6pvlFA_uF32Qk0nVJXMxJsQ6Eb_87VD8v7SLCSyy_6NF9_ZoDSYe-BSUZ-Mt5kjkPDz-Iqcc8Hwhn03xfba_-yVflcLBT8EYke9qhQBFrA.jpg"
+      },
+      "quando": "2026-12-14T01:20:15.982502+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Supremacy Collectors Edition 100ml Edp Erian",
         "preco_de": 649.0,
         "preco_por": 352.0,
@@ -948,6 +1017,29 @@
         "foto": "https://cdn1.telesco.pe/file/CXWdQ1GEzuxk09a0yN2RxlqCOJ69Lab2cRdGsFSvpzdz425wvhhaLZYT4MctX3rZkpweF7Q8ZXvmOHdrc7cUIXiLO0sM26oIgjR-moHyhVAABkTsXMQ_hpx8pTAK4xRpCErVAfLyKsD1HSOdHHa9QZQZEA5LUijqNx40ZMQMjBeoZhHPDfUX6L5klea9uY3aZAfn05OD2QI8CWC7mWT3_SmyEdm8r5ZvPcm0UF7dMRttFZCKaf5vErh_ttqBLPgQ6KPVyGPg1CTSJJvzkUtRg4cV_icBlKhuBzNNbuiD4e6jv4pFm2QsVY5KcL--owgDZ6G7TlTgw2ImspDylm0RUQ.jpg"
       },
       "quando": "2026-12-14T00:50:16.121834+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Seladora De Alimentos Portátil Bivolt Extração De Ar Automática Seco E Úmido + 10 Sacos Embaladora Preto",
+        "preco_de": 136.0,
+        "preco_por": 32.64,
+        "desconto": 76,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB78872670",
+      "loja": "mercadolivre",
+      "dado": [
+        "seladora-de-alimentos-portatil-bivolt-extracao-de-ar-automatica-seco-e-umido-10-sacos-embaladora-preto",
+        "MLB78872670"
+      ],
+      "msg": {
+        "id": 201397,
+        "canal": "grupodepromocoes1",
+        "texto": "Seladora De Alimentos Portátil Bivolt Extração De Ar Automática Seco E Úmido + 10 Sacos Embaladora Preto\n💵\nDE:\nDe R$ 136,00\n🔥\nPor:\nR$ 32,64\nhttps://meli.la/1kEDdnj\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/DPnQlNENXi95GGvcqhZy6QmmzVZRnH0YycQjhO9_plhlzT0JkFlMnsawKwQCJjE88Xl3FR0qI-8xwsGfRLCAUay_ILN_T141doPPqJ0mzJ5zArVFDb0gKP4gcglW8m61Sh21DtQ-BO21TBAqXCBRt2ePwX_P_aeb8Ud89oQPiHdnJBm09h1AZIvnYm9F4vOxmv2F_UTbe64-6k3nP22RRtkpJPkp-o2A1xAkls5cu9UMTFp0qy98phzti2DgVD_G1tvzkviqZL0EO16IfnOoLN21-WCIe6W9ZaVHudYWWYR7usO46zAdcmOrju4mNQ-G-sZIouBb40Ex1CTiICFyew.jpg"
+      },
+      "quando": "2026-12-14T01:20:15.982502+00:00"
     },
     {
       "dados": {
@@ -2189,95 +2281,6 @@
         "foto": "https://cdn1.telesco.pe/file/QnUy6ZcthFxm0LpPSzNeOmKlb097uNM-ZISex2st7TqlW1VrrNq3rUIa4doGecUW4VNyQ7pvlkuaP6693JC3Xype_4Lm0BySYU6BBS4wV7yN2EXzf9i3Vvx4gbeSLFCYNMAPan_CXv56v4VEFQ2aF5QM2B-zDJ6oP2ggx6iKr0NzEM1OfhWR9NoSCctvxBUfL_2TQ7nM5HZpz0j6WOlKaxz0PURME8ha4ySWub3g03fOBNAYGbwc7Ju2oh_wVngRooC64n6RvTi9YAJBgRx9fqTGXtNE3BqtLL8vSdc9tx_pQQkWFBjCJR3-XCHTZoSnvu-Oc0UWVh7AJiRVfaVKxQ.jpg"
       },
       "quando": "2026-12-13T19:20:17.138783+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone de Ouvido DAPON HO2D Bluetooth 5.1 Over-Ear Sem Fio",
-        "preco_de": null,
-        "preco_por": 79.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:45712892195",
-      "loja": "shopee",
-      "dado": [
-        "1793507407",
-        "45712892195"
-      ],
-      "msg": {
-        "id": 501784,
-        "canal": "ofertasdodia",
-        "texto": "💥\nFone de Ouvido DAPON HO2D Bluetooth 5.1 Over-Ear Sem Fio\n✅\nPor: R$79,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6q31oN7RID?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/qiRaYQYqBnNZ_WwbVgu8mLgp7tJEdyd2yJ4coX3UQ2A4aPK1s-iEi0r4AUrGVGBENI89mhc6UnNeQFqQ_FiOJhA2yTe8SmCb4SeF89WNlpn6OO4AkT8D76Tfw-nCT93HihSYTRCTcZLRvQ_YVYYagfoL1_27A4JmP4UksKOkxhKcvr7De6WYKCoJGFKlXfZYnunQ9lAhT9Xi35oXitXVAUpCHm_G6ZN_zZe_Y6nIec4kK8xXomgzmOEjFpDKcuKIYLqEPZXv8cP77BLGr6_Q7zH57mLdLlQRqZG0q9shQu_dZUSu0LU9uW6k3u-h0HdPvr6PaSRejJiLWZ2095ryYA.jpg"
-      },
-      "quando": "2026-12-13T20:40:17.696239+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Relógio Árabe Obsidian Quartzo (2 cores)",
-        "preco_de": null,
-        "preco_por": 43.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5769738959",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-masculino-arabe-preto-fosco-obsidian-quartzo",
-        "MLBU5769738959"
-      ],
-      "msg": {
-        "id": 501915,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRelógio Árabe Obsidian Quartzo (2 cores)\n❗\n✅\nPor: R$43,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/213B8Vj\nR$43 Vendido por Loja Oficial no ML Clique aqui para comprar:\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/MG9E7PcEgsHvNu_ljp1SjgZOJcN0mcHJ-Y7Ru0iG0kMlPMJb62BS4zqhnpHOvJ-BRmOv9zKlZzlnt6QDdEfYjPdl6uYxUmCQyuljOl-ONL0m7Ee3--qQ5onHctJqQ8yL2CB9uaNCYLRV1eqhXP4mG6ohiEfY75Wq9TQBJ-D8uM9m4zK5SY4nVTGccCcWO1GJk7cBz8yh4HfGthF-R2FEeSe7ID-Iq_Mn9rI_J7geG7V6UQN9L_zsLAWXlKfjxYTMYwK7RW8ttbMcPWTArlDKE1uF6Dm9ULLzNSFLqVmsPSihPF1iAqII7Gv2252IDyeuG0b-1iaK7eklOpdR3pM7Xw.jpg"
-      },
-      "quando": "2026-12-14T00:00:18.732847+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Samsung Smartwatch Galaxy Fit3 Grafite",
-        "preco_de": null,
-        "preco_por": 180.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CVCLGV1W",
-      "loja": "amazon",
-      "dado": "B0CVCLGV1W",
-      "msg": {
-        "id": 201293,
-        "canal": "grupodepromocoes1",
-        "texto": "⌚️\nSamsung Smartwatch Galaxy Fit3 Grafite\n💰\nR$ 180 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n⌚️\nCompre aqui:\nhttps://cacadordelinks.com.br/p/mdtornou\n⏰\nVimos às 16:49. Preço e estoque podem mudar e variar na sua conta\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/u-lkJiWm394oJQMjZB2NPOI6IXQTqL7-kzYr66XGpvwcxI_NVA-t2ZKkJKQEbKoDdu90Pz2tuvP2Uo9lNvqLT6SuimEQicEHioCrt-j0HRLjGKVaIftQdkCvvEYwtOaWof3TBH1B5SigKymddvmAzSU_PCG_LqUXA7FsgSfH1EizGme5Zkayn4SfxWJRLEVViljTxpCp5Rmv75iUctVBVg8M-8IozT0WExOKY4oN1DqCDtk7Rz9-tkwxNujoGkf9MZTIHgIw3ChTUoehq1WOtNcbfUk2YHmJS-7N9UwM_Zwf22CxI8nlW6ZCgpXEkRbCN6lltZfYrBlmSxNVW7J9Gw.jpg"
-      },
-      "quando": "2026-12-13T19:51:10.324876+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Espelho Orgânico 120X50cm e  95x40cm Lapidado Moderno Grande Forms C/ SUPORTE ou LED TOUCH (FORM SUPORTE) OU LED",
-        "preco_de": 119.39,
-        "preco_por": 79.99,
-        "desconto": 33,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22898373049",
-      "loja": "shopee",
-      "dado": [
-        "1434695436",
-        "22898373049"
-      ],
-      "msg": {
-        "id": 201376,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nEspelho Orgânico 120X50cm e  95x40cm Lapidado Moderno Grande Forms C/ SUPORTE ou LED TOUCH (FORM SUPORTE) OU LED\n💵\nde:\nDe R$ 119,39\n🔥\nPor:\nR$ 79,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/7AfsQsNTnf?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/FRz1qvhifQ8Gu7anZ4YP2HwXEyfrrehjQGjXbFvHmDKrK-jdxw3mHvC-QQvWCTutHI3uFd3VRxW58DVU4CHLhLvhzWL_KYmZfsH6A-Cz0f6rxJv-jgjR15laZQhvP4cKu1IHpR3Vw6IFlo7rECcmm_v3e0yWXRn2O5ln_Gc8s3K-9tQMBSreYqJOGFIS8ThvPCrh2EDGQVlnO0K_w1ndzP5XjHeCmRlWpnSZjORlHkItCnD0BhQ45bH7zLleXNQ6hjI8kWVIktWztG3ZfIHgC2wcquX4u2ak3LIVZJbd3Mhvw5RFnlPrOFkWADBK0RVh3vGNFe9n2wqIgeCa-GS38Q.jpg"
-      },
-      "quando": "2026-12-13T23:50:21.295240+00:00"
     }
   ],
   "fila_postados": [
@@ -2303,7 +2306,7 @@
     "amazon:B0FNXB6DWY": "2026-12-10T23:45:18.953625+00:00",
     "ml:MLB80706033": "2026-12-11T00:45:16.972420+00:00",
     "ml:MLBU4084422918": "2026-12-11T01:30:25.105391+00:00",
-    "amazon:B0FY6Y9WZT": "2026-12-11T02:15:22.537775+00:00",
+    "amazon:B0FY6Y9WZT": "2026-12-14T01:20:15.982502+00:00",
     "ml:MLB-990629441": "2026-12-11T03:00:29.787653+00:00",
     "ml:MLBU5567540316": "2026-12-13T22:00:28.006420+00:00",
     "ml:MLBU3851825344": "2026-12-11T14:53:34.981114+00:00",
