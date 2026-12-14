@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46687,
     "ofertasrelampago": 61937,
-    "ofertasdodia": 501942,
+    "ofertasdodia": 501950,
     "cupomorg": 612,
-    "tudonapromo": 114541,
-    "promodeal": 71303,
+    "tudonapromo": 114542,
+    "promodeal": 71304,
     "grupotempromo": 239493,
-    "grupodepromocoes1": 201393,
-    "lobaopromo": 226112
+    "grupodepromocoes1": 201395,
+    "lobaopromo": 226114
   },
   "postados": {
     "B0CTD3R6JN": "2026-12-07T22:20:26.740656+00:00",
@@ -26,8 +26,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0F8R9NDXC": "2026-12-07T01:00:25.537895+00:00",
-    "B07YT1GLV9": "2026-12-07T01:00:25.537895+00:00",
     "6555521856": "2026-12-07T11:00:32.469543+00:00",
     "B0FCZLXQY3": "2026-12-07T11:00:32.469543+00:00",
     "B09HW92VTZ": "2026-12-07T11:20:19.549314+00:00",
@@ -380,7 +378,8 @@
     "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
     "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00",
     "amazon:B099H1RFQR": "2026-12-14T00:20:16.576130+00:00",
-    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00"
+    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00",
+    "ml:MLB-3670578339": "2026-12-14T01:00:22.178341+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -428,19 +427,19 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1214,
-      "aprovadas": 677,
-      "postadas": 39
+      "lidas": 1221,
+      "aprovadas": 683,
+      "postadas": 40
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 754,
+      "lidas": 755,
       "aprovadas": 125,
       "postadas": 6
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 1567,
+      "lidas": 1568,
       "aprovadas": 837,
       "postadas": 11
     },
@@ -452,23 +451,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1275,
-      "aprovadas": 580,
+      "lidas": 1277,
+      "aprovadas": 581,
       "postadas": 22
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 2511,
+      "lidas": 2513,
       "aprovadas": 1254,
       "postadas": 67
     }
   },
-  "ultimo_post": "2026-12-14T00:40:17.741086+00:00",
+  "ultimo_post": "2026-12-14T01:00:22.178341+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "gamer"
@@ -476,32 +471,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Ramarim Fly High",
-        "preco_de": 249.0,
-        "preco_por": 119.0,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3670578339",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-preto-feminino-ramarim-versatil-dia-a-dia-confortavel",
-        "MLB-3670578339"
-      ],
-      "msg": {
-        "id": 501934,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Ramarim Fly High\n❌\nDe: R$249,00\n✅\nPor: R$119,00\n🔻\n52% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/22rkuFH\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/jnLQAuSdSgoszohYJ8HLD-BfFp73cvCyUGoHBidTMOXuve_4A0YPgfcZa6T1tDhJ5oNu_xYTZYa1TQB9Z2568SF8M5jsy5SDaD4BuWQf9uJykXlJUFQhrraevvv6hOqh1m9HoUpOt593BKbVHgeaTkO4k_15lZVBZxFlOWc-CSOIPhFNVOh4zrfQ8AOqaiZ9xVjj2QuOBGK4lGeWn9LpM4EGca9vJmqNfC7wcHzAAiGViqpu1sJITuEVetqCaShl9nEMEr7vBBF1UBxyhIJhUw8eC5QgP0cKwfLHP1q8MBC63BfBxebN26puktJfDWf8KYWJ1aHD2SirfwenlQzH6w.jpg"
-      },
-      "quando": "2026-12-14T00:40:17.741086+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 3 Camiseta Oversized Streetwear Premium Algodão",
@@ -728,6 +704,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Nike Court Vision Low Next Nature (38 ao 42)",
+        "preco_de": 599.99,
+        "preco_por": 329.99,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-2608162557",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-nike-court-vision-low-next-nature-masculino",
+        "MLB-2608162557"
+      ],
+      "msg": {
+        "id": 226112,
+        "canal": "lobaopromo",
+        "texto": "TÊNIS NIKE COURT POR ESSE PREÇO?\n👟\nTênis Nike Court Vision Low Next Nature (38 ao 42)\n💵\nDe R$ 599,99 por R$ 329,99 (-45%) no Pix\n👉\nhttps://meli.la/145bkg4",
+        "foto": "https://cdn1.telesco.pe/file/h-T6_mcsmBUiCuU9ax-fYtuainh9RLK51UpqYcXlsAWdZj0GwSeaE4b18BQ0foJy0f_09NgahGVLquWc_8PBkNtKUnl02YLgroqYpf2CajAYWHqN4p0ivww5JXAwdInIy7meDpbAiaoaUAjlR6OJvwPcioOUfUczvllPYs1Blcmoa9QednPXMH_4f3wYG4OKIxM9J8d5KjiMJ9tzhDWU-TlF34uGmxNCPQEsa8zJ9lYmu3czV478mfJcUxBy6lJHunM4Ll_gWg4r8EudKa5cn4zsJNzelmWO5ytzeuC-9zhn4yzgdQI5OW_aSffmY_tKHoWPGy1q8hYCHY4RpT-blw.jpg"
+      },
+      "quando": "2026-12-14T00:50:16.121834+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Jump Hook adidas",
         "preco_de": 349.0,
         "preco_por": 222.0,
@@ -886,29 +885,6 @@
         "foto": "https://cdn1.telesco.pe/file/BcvNO06fuf2aVTP8z_FZaxCIhaI_pscM-5xYwps_YUWAvi1-v1XDA1wEQ2ELIctW8gWkpyUDl0--e_UAhyX8fKDjU2mzs_VkBDRUC_DkoaOhs7XwGunNoCH-OgI8EWiU_pVaTUixDmKU-a04oLS27Tiix7DulwtBccAuPFpFHBHkEMn-5Vzrgp1n_D-pjMic_7DYwL1UC33_JpM3NEBjkgYFA5fC_j_0tbaORMiQtEInGlbSop5v97aXr3JTgPHXGkcFQYa_a4kaJhwwRMjhTKY7avZDd8qjkdamoKJkLzGRdCa9owAEePWPeaqmRWU0u1t76U2UTjLfgC_OhoG1UA.jpg"
       },
       "quando": "2026-12-13T20:30:16.515687+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Nike Court Vision Low Next Nature (38 ao 42)",
-        "preco_de": 599.99,
-        "preco_por": 329.99,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2608162557",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-nike-court-vision-low-next-nature-masculino",
-        "MLB-2608162557"
-      ],
-      "msg": {
-        "id": 226112,
-        "canal": "lobaopromo",
-        "texto": "TÊNIS NIKE COURT POR ESSE PREÇO?\n👟\nTênis Nike Court Vision Low Next Nature (38 ao 42)\n💵\nDe R$ 599,99 por R$ 329,99 (-45%) no Pix\n👉\nhttps://meli.la/145bkg4",
-        "foto": "https://cdn1.telesco.pe/file/h-T6_mcsmBUiCuU9ax-fYtuainh9RLK51UpqYcXlsAWdZj0GwSeaE4b18BQ0foJy0f_09NgahGVLquWc_8PBkNtKUnl02YLgroqYpf2CajAYWHqN4p0ivww5JXAwdInIy7meDpbAiaoaUAjlR6OJvwPcioOUfUczvllPYs1Blcmoa9QednPXMH_4f3wYG4OKIxM9J8d5KjiMJ9tzhDWU-TlF34uGmxNCPQEsa8zJ9lYmu3czV478mfJcUxBy6lJHunM4Ll_gWg4r8EudKa5cn4zsJNzelmWO5ytzeuC-9zhn4yzgdQI5OW_aSffmY_tKHoWPGy1q8hYCHY4RpT-blw.jpg"
-      },
-      "quando": "2026-12-14T00:50:16.121834+00:00"
     },
     {
       "dados": {
@@ -1360,26 +1336,6 @@
     },
     {
       "dados": {
-        "nome": "pergunta pro seu ombro",
-        "preco_de": 65.9,
-        "preco_por": 19.14,
-        "desconto": 71,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BXV89N21",
-      "loja": "amazon",
-      "dado": "B0BXV89N21",
-      "msg": {
-        "id": 225986,
-        "canal": "lobaopromo",
-        "texto": "PELE TORRADA NÃO É BRONZEADO\n🧴\npergunta pro seu ombro\nProtetor Solar Corporal OAZ FPS 70 200ml\n💵\nDe R$ 65,90 por R$ 19,14 (-71%) à vista\n🎟️\nResgate o cupom de 40% OFF no anúncio\n👉\nhttps://amzlink.to/az0hFqcB16Lns",
-        "foto": "https://cdn1.telesco.pe/file/oN0r05MnicruDVP5r0jcUkIO_3nYkxjNn5AeW7dZ9CQq_Bep8_6UXM2NlbuECXvu-kv2NCVveKOeXCnEgb7eUjdke_oWivD5rXAjiRT7a0c1oPWdJezBj2SuhgrRlL8Vj5rW6Ma2aR0ffulNhwuObTNrtFqqK_IqHeBarB0bSNph02xrvlWVBbgaaOuo53EQWHfmAqimsrVVoncflJgA_4emZQ5O2kYZajVBawwENjm0GoNDNWCeTSpv8ctIsGP_Mc2xMmq-NuZzivWlX_VPHRN7jDMB_af2Chi5DyhulyNW5ojtqZoR9zuDz6CXR3qAoRW6DQebw2FrEm4vygLD2A.jpg"
-      },
-      "quando": "2026-12-13T18:50:18.264210+00:00"
-    },
-    {
-      "dados": {
         "nome": "Necessaire Viagem Trabalho Organizador",
         "preco_de": 59.0,
         "preco_por": 22.0,
@@ -1400,6 +1356,29 @@
         "foto": "https://cdn1.telesco.pe/file/mdWaOgJMMEcHC9jjrTyBX4Zd_pOR0OPNOz4f84InemENnimAJXIOKpQZlUbSjwaEyHctauFOl2WvSyJN33CJ3c3YIOi3XlpdTF4g8nAfcRZyw8qdYNlILgFeE1HNr4RWMfD8kPzd8jcRwHYTDa_evffh2-mEQQQOdfsmkDk1K2XI2fl1Trp_A9Vxc5wtKArvi0ontPLMcITBGPJtR2MwjoFzBMYetLdhhipXSlK66hLLK9c3vLWwJFmQrBK5lHa974M46IiR9iJSyFjkAJ0-IOaqHQKigp79rY1xwyN3X5jICEibkWw7bvnzbjqiZPnCFfdNIXmP2tziWVCdCjirDQ.jpg"
       },
       "quando": "2026-12-13T19:51:10.324876+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de som LENYES S236 16W",
+        "preco_de": null,
+        "preco_por": 59.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58209270813",
+      "loja": "shopee",
+      "dado": [
+        "1650332851",
+        "58209270813"
+      ],
+      "msg": {
+        "id": 501948,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCaixa de som LENYES S236 16W\n🔊\n✅\nPor: R$59,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1BOfLjoEQT?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/GioUsVLI4uv6NgnlpLz4qaC5LnQqP5u0H7yQLq1KdoqxRlcJO9NyQoncjeuPj7FU8wnE2DQEbvCzFfWSCupMv-zzRAw4w47u217oR2Iqs_ogqGPP4A6mUYpMQ33GRKLYok2-M19xkbi6pinMC9a-bPqwpcV2-IPq2yeg7kiqbC1s4oD0JXr6GQwQMY6EE3EBaKORQ0i7OQBbpurxpkCZGzYOJlN8EXEtTSxO2bTpYHx9hrTDpgFp4MJuOAUEoKvbqbSG84hgbnWFuXwRB566EPfX4QMxFhwi8TYzpX0A00SaKSbs6uMkQSFDvHFTcj-qn3TDJuFTbxBdRxZeai-92g.jpg"
+      },
+      "quando": "2026-12-14T01:00:22.178341+00:00"
     },
     {
       "dados": {
@@ -1584,26 +1563,6 @@
     },
     {
       "dados": {
-        "nome": "Fone de Ouvido Soundcore by Anker P20i",
-        "preco_de": null,
-        "preco_por": 84.0,
-        "desconto": null,
-        "cupom": "15OFFELETRO",
-        "descricao": null
-      },
-      "chave": "amazon:B0BTYCJXBK",
-      "loja": "amazon",
-      "dado": "B0BTYCJXBK",
-      "msg": {
-        "id": 71225,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone de Ouvido Soundcore by Anker P20i\nR$ 84,00\nhttps://www.amazon.com.br/dp/B0BTYCJXBK?tag=bsc034-20\nUse o código: 15OFFELETRO\nTREINE SEM AS PEDRADAS NO OUVIDO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/eITIB5Y_7Vkzet7mRAA4R1_fF9R-RipVOWCcnNb54JQgyOXe2QaVZAjGaDG1DsERbS_DUs9szmY3mUmPmUXw3wzh0Zkck1bJm_t_xtoFD2KKMU7--eeUtcSbWZBjGCPP4tzEVren_1_c9SM7p_RIHLniV13jl06fLOxE76BPAzIfKzMujAVTXfWF45nyHRklDC5jDJQtDsCy5A0BB_iMZdHjR0WsrZgaoLDU5xQQQy3zTQsqdVrYc15cYfCxRB1IfP3jLVKQy9Dc6uSoV2RNqQzbf3HDI3FbJorPm7uG7DiBMmGUUeKDdijM3Tgigghug8095mnmRHf4TrXQShRxbA.jpg"
-      },
-      "quando": "2026-12-13T20:40:17.696239+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tapioqueira Peneira Polvilhador Armazena Tapioca",
         "preco_de": 49.98,
         "preco_por": 22.99,
@@ -1624,6 +1583,26 @@
         "foto": "https://cdn1.telesco.pe/file/WvLgXAJhrmz2B2R-IzqjKQF--34xaGcp-M43ivyLTGo7Dvj7IVBgSkSdJpkhx_bMjnMnTUlIAw4MeLL7YEL4lPEc3IkHq0RspTML3IdkPiHDdkQP4c3ly5MTCJjDFuy8bWRJq4oc3gwC_NjaiQBbQVZKS2B9EpYlwp7iibpoNejBrWMxc9aqBm8h9iJWUUs3TahWFwG2WjbE0BGxLIWJ-DgOgwvO8UfjNWyiNb3mXGMzjSUsrvmfFNmwPCQ6rn0DH0cGU2I7y8XfYTkg1gQNAbc6JALj2eKgdHaFcPqxPdvqBEUgTlo1HMnDnGh4g_V0XWe-vf78oI-HiYQ4d3nvLg.jpg"
       },
       "quando": "2026-12-13T19:31:15.268627+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone de Ouvido Soundcore by Anker P20i",
+        "preco_de": null,
+        "preco_por": 84.0,
+        "desconto": null,
+        "cupom": "15OFFELETRO",
+        "descricao": null
+      },
+      "chave": "amazon:B0BTYCJXBK",
+      "loja": "amazon",
+      "dado": "B0BTYCJXBK",
+      "msg": {
+        "id": 71225,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Soundcore by Anker P20i\nR$ 84,00\nhttps://www.amazon.com.br/dp/B0BTYCJXBK?tag=bsc034-20\nUse o código: 15OFFELETRO\nTREINE SEM AS PEDRADAS NO OUVIDO\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/eITIB5Y_7Vkzet7mRAA4R1_fF9R-RipVOWCcnNb54JQgyOXe2QaVZAjGaDG1DsERbS_DUs9szmY3mUmPmUXw3wzh0Zkck1bJm_t_xtoFD2KKMU7--eeUtcSbWZBjGCPP4tzEVren_1_c9SM7p_RIHLniV13jl06fLOxE76BPAzIfKzMujAVTXfWF45nyHRklDC5jDJQtDsCy5A0BB_iMZdHjR0WsrZgaoLDU5xQQQy3zTQsqdVrYc15cYfCxRB1IfP3jLVKQy9Dc6uSoV2RNqQzbf3HDI3FbJorPm7uG7DiBMmGUUeKDdijM3Tgigghug8095mnmRHf4TrXQShRxbA.jpg"
+      },
+      "quando": "2026-12-13T20:40:17.696239+00:00"
     },
     {
       "dados": {
@@ -1805,6 +1784,29 @@
     },
     {
       "dados": {
+        "nome": "Perfume Jean Paul Gaultier Le Male Eau de Parfum Intense 75 ml",
+        "preco_de": null,
+        "preco_por": 468.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB17512827",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-jean-paul-gaultier-le-male-eau-de-parfum-intense-75-ml-masculino",
+        "MLB17512827"
+      ],
+      "msg": {
+        "id": 501946,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Jean Paul Gaultier Le Male Eau de Parfum Intense 75 ml\n✅\nPor: R$468,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1212PMq\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/a5dCOaQ3SkY9QGTRNnO8ub2U-fuPX10YUSuC5BULsJnUI67Ac6CVNEyjrIMGxH0V10tsW9QSB5BChGc7P0-Ifcb9BRFhUorGW0RTxd-27E7axSKnRf3-AAgOH580oGHx2BB3SoDYpIPDNHdIk-r8dofrBBpchczWgQOYFzJO16FjdTk81usg2pd9ETAxUXJJBx6rwT3-61NxPMzxNVq3hNY3juzSuL9Hym1w5n2LDXOeTpADRox6yFpINiSgu71S2eKdfuPgxXE4EiWNSW1SXqAELNJScbbxP0IjzLPEi5TNv0wCfXALaBvLizpaZYRAeLPFgyeQ3krPCP9XA_mFjg.jpg"
+      },
+      "quando": "2026-12-14T01:00:22.178341+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo De Toalhas Banho 4pç 100 Algodão Softmax Imperial Karsten Azul",
         "preco_de": 229.0,
         "preco_por": 108.0,
@@ -1871,6 +1873,29 @@
         "foto": "https://cdn1.telesco.pe/file/cMjUWi1pDjMLxPhB_YuCpmvWryihpj7U9gj9LQFwUHSinWxBRIy_XJpsqJVaZ9BS-Z1eHmWZ4SiXObiYtTpL-rAVsUx_JreJQG8pq9vo8EYvLHaJDftcX9t0nko8hY36IrKI0rbQg50mqb3A1jNYwnNwXIXHFf6HNPjSqlINuk14IWTIdA7i3P66Qx_se28YOwGedd6Ih2IKl35uZmzj9nsX1bpuUpg86oV9-UxgVr5Vi33N5F7cgZOSdVpeeGHsv1i6LVX-CnVkHbm6SV-pMG0Y-o9WidlHI44qRwTSyu7fnBPktHVBo5rUVAD3VoUz9FQMa5lcsn95giO-jbX06w.jpg"
       },
       "quando": "2026-12-13T22:50:19.121151+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de som LENYES S900 120W com 2 microfones",
+        "preco_de": null,
+        "preco_por": 407.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23399435339",
+      "loja": "shopee",
+      "dado": [
+        "1650332851",
+        "23399435339"
+      ],
+      "msg": {
+        "id": 501944,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCaixa de som LENYES S900 120W com 2 microfones\n🔊\n✅\nPor: R$407,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/BW8A4EOfc?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/LonqGHZZphixks8TC94xMtUHZ0G1MkOaT_lapSZSTZu23MSTKoQwAA4P__wBIop98aI4kjTDN67z2tJDfGHGd3cu9sQld1iwGAh_95WadqVQlNhS43AbzIjKLkOS5BYfBrBOpfmIpCug5OKqDGRjgUHsp41qmO2dJzO1lHVXuuugCMuiK7yC7N5zdSaSEZ8LkfUgKMS5pGidQpKLtCUU-sGYnRRA2BYbLnVHzML4i5xf_Wpqvz5UaoWWT0unQDxWJX7Dwpnj9UcBbGtaAUe2RUYC8R7so8_Sge-qfTFWTLe-C3SsfST_vrSkRPeFlRfQVUyWd3M1QFS9iiUzW_smRw.jpg"
+      },
+      "quando": "2026-12-14T01:00:22.178341+00:00"
     },
     {
       "dados": {
@@ -2098,6 +2123,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 7 Pecas Bowl com 6 Tacas de Vidro Para Sobremesa Wolff Conjunto para Doces Mesa Posta Cafe e Receber  Praticidade Uso",
+        "preco_de": 141.29,
+        "preco_por": 98.9,
+        "desconto": 30,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23692674110",
+      "loja": "shopee",
+      "dado": [
+        "869809385",
+        "23692674110"
+      ],
+      "msg": {
+        "id": 201395,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nKit 7 Pecas Bowl com 6 Tacas de Vidro Para Sobremesa Wolff Conjunto para Doces Mesa Posta Cafe e Receber  Praticidade Uso\n💵\nde:\nDe R$ 141,29\n🔥\nPor:\nR$ 98,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/W8yZMrQZC?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/AJ2kjza-Z1wrPRTgo9ceb7zSXzK5pPiVfvZLmc7rxfUoMVQcDxQFxC2PSfVgkxdNWVX5WEV7ksDUNkrov80Zs6DzYNOp5-m--GPsZAlit8hqIKLUpdQiIfOwVi9TTP0QDebzbXBPQjOOxxi9_N5iZ26yxJBuF42kTHKZQcOG10P-cHuoIHZ8Sx10GBRtfhLeGTSbRAAOtrKEXpMDmD0PJYappZpACEx0fK7IiDp5r2IjJAb3pXO8hv67B7NFCvqfSU48cItRvWpCKR8N9OQmIA8A11dQIYe1jumH0jfsh8My7C29jjFbzyqXM7fOjd44FrkBGvYQSduusGYNxcWndg.jpg"
+      },
+      "quando": "2026-12-14T01:00:22.178341+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tablet 10 Android 16 8gb Ram 32gb Wifi 6 Dark Gray",
         "preco_de": null,
         "preco_por": 418.12,
@@ -2230,52 +2278,6 @@
         "foto": "https://cdn1.telesco.pe/file/HHS1GPaHhJNQqEH8G6V91pq2uC308LPuAt7L2gQHKmFuPCSm1oCUS3LH9_xTyiyYN9Iu-ewkbMvQ6dVa5d75hsm8o09eAKKrLk_9jCPAl9NsIc9zhO8iM3sYqneHKQTocXoSiIeGASvNaNNt9EboQ1Nh14LnZhJqGm4VV5CzYNKKDbxStNpWr3Tc-9NhUWwJ-xJxBf6TnFr_DPPizqRNz4ZZeQfSdO_CHPosfSIsuN9AXA4Czx5lN99dyaNxaw5dkamNsbEbGI_LUQzCgeOYnoK-VRzN_eCK6FxnvEarN1k4U7DsJx2bbICuhewfw-WYLWZLgoWVIYdJg178ndHTFw.jpg"
       },
       "quando": "2026-12-13T23:50:21.295240+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone De Ouvido Bluetooth soundcore Q31i Anker ANC 80H Autonomia",
-        "preco_de": null,
-        "preco_por": 551.08,
-        "desconto": null,
-        "cupom": "CONFEREAPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLB78745707",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-de-ouvido-bluetooth-60-soundcore-q31i-da-anker-anc-adaptativo-4-microfones-80h-autonomia-hi-res-ldac-conexao-dupla-chamadas-claras-3-microfones-ia-conforto-superior-hearid-eq-preto",
-        "MLB78745707"
-      ],
-      "msg": {
-        "id": 71230,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone De Ouvido Bluetooth soundcore Q31i Anker ANC 80H Autonomia\nR$ 551,08\nhttps://meli.la/2Z7fjk9\nUse o código: CONFEREAPROMO\nFONE SEM FIO PARA CHAMADA CLARA NO MEIO DA RUA\nDomingo com Achadinhos e Cupom 12.12 na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/eBGIS3tE53mjKPm1Zvm22BXt6wU4N2sOV1FhbehzjYpPBnu1ZT3E3u89D5bg2mOG_Lh6avtego7SIXOT5WyIAV-IrNFVxWS0hiSqcENiCw-QiFqXqW_x-wm4b9ThGPSyTNX4zJ54N5TlVH4zQEID4mRRnHRqjTzWf85onjb4vTIVdYxrwxjQC061CgdraRDGRhfJ5kWm70FU2L9JGjecjtDk8sPbm-NgAG1MiWy7f5bS24uVsz4q-MCvWlFHoQmAY_FYquIajY_Gv0r5PGmrQqvbwXgFXfsANCXyic0CQuekwPKYrsGPRVU0SzIrOqul7CiqunW_L02NgslXMk70cw.jpg"
-      },
-      "quando": "2026-12-13T21:10:16.308298+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2 Travesseiro Pena Pluma de Ganso Sintetica Siliconada Lavavel Toque Macio 70x50cm",
-        "preco_de": 44.1,
-        "preco_por": 29.99,
-        "desconto": 32,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB42976203",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-travesseiro-pena-pluma-de-ganso-sintetica-siliconada-lavavel-toque-macio-70x50cm",
-        "MLB42976203"
-      ],
-      "msg": {
-        "id": 201392,
-        "canal": "grupodepromocoes1",
-        "texto": "Kit 2 Travesseiro Pena Pluma de Ganso Sintetica Siliconada Lavavel Toque Macio 70x50cm\n💵\nDE:\nDe R$ 44,10\n🔥\nPor:\nR$ 29,99\nhttps://meli.la/16yRbMa\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/O6u8qurgOnaCCOJrBpqqoaCChj7Oq_7mn-oEZ4S3gjfwG9VTq2FKa0oWGZjwKojUyLLT7sD8Fi4uZFBhJ5oo2USR-T98bY31uzKVK4DQRKGs7gAjZEu6nuEwDkPN67dDuX9piUPJEop-jFdboHWNGyqOT_9GX-p_1nnfGNqlJPJrCsf0a8nUELVwUjiYBDgzOCAGquCtBqhPfHKsvM739PcYu3r2vF2cZcUac5x7cJCiliFIf0F0RkkfyBFzOt1GPBQ1D9GzcE_dHK93Gpbwq3NwBgzAX3gG1XkkCkAbHvRAwnvb81z0Q7tQVw6MKQF4IMPm1-1K2IWD1qWQSiJ5Iw.jpg"
-      },
-      "quando": "2026-12-14T00:50:16.121834+00:00"
     }
   ],
   "fila_postados": [
@@ -2436,7 +2438,8 @@
     "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
     "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00",
     "amazon:B099H1RFQR": "2026-12-14T00:20:16.576130+00:00",
-    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00"
+    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00",
+    "ml:MLB-3670578339": "2026-12-14T01:00:22.178341+00:00"
   },
   "threads_postadas": [
     "t01",
