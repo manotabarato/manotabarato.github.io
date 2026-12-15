@@ -12,10 +12,10 @@
     "ofertasdodia": 502559,
     "cupomorg": 612,
     "tudonapromo": 114751,
-    "promodeal": 71752,
+    "promodeal": 71753,
     "grupotempromo": 239688,
     "grupodepromocoes1": 201987,
-    "lobaopromo": 226886
+    "lobaopromo": 226895
   },
   "postados": {
     "B0CKJNCZ8P": "2026-12-08T18:20:22.081364+00:00",
@@ -360,7 +360,8 @@
     "amazon:B0GWCCBDRR": "2026-12-15T02:40:16.959735+00:00",
     "ml:MLB-7898237028": "2026-12-15T03:00:19.739638+00:00",
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
-    "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00"
+    "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00",
+    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -420,7 +421,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2016,
+      "lidas": 2017,
       "aprovadas": 1106,
       "postadas": 15
     },
@@ -438,12 +439,12 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3283,
-      "aprovadas": 1639,
-      "postadas": 99
+      "lidas": 3292,
+      "aprovadas": 1644,
+      "postadas": 100
     }
   },
-  "ultimo_post": "2026-12-15T03:40:31.127857+00:00",
+  "ultimo_post": "2026-12-15T04:00:22.015393+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
@@ -451,37 +452,14 @@
     },
     {
       "loja": "mercadolivre",
-      "categoria": "estilo"
+      "categoria": "gamer"
     },
     {
       "loja": "mercadolivre",
-      "categoria": "gamer"
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Creatina monohidratada pura Black Skull Pura 300g",
-        "preco_de": 74.0,
-        "preco_por": 38.0,
-        "desconto": 49,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLB46235017",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-monohidratada-pura-black-skull-pura-300g-100-monoidratada-em-po-sem-sabor-x-300g",
-        "MLB46235017"
-      ],
-      "msg": {
-        "id": 226831,
-        "canal": "lobaopromo",
-        "texto": "TEM QUE TOMAR PRA CRESCER\n💪\nCreatina monohidratada pura Black Skull Pura 300g\n💵\nDe R$ 74 por R$ 38 (-49%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/1DYuE7t",
-        "foto": "https://cdn1.telesco.pe/file/prN4oeGjl6DkqP-rp61jvvl5qFShLgFHs7gtp2RIq7UxKa1-DEALafl3iJh7Ev6Y6cn6vUqvuWmpDp2w0jA9YaSbO-Q7AZfxSaMI8m_CXLhMmbFIdOU2c9yHqaAQ26luX2Q1tNIy5e2e5_5VddtbDFePtCB-cxJ0kdxN5efC4xAsFVSOpHaGvQW4OLjg0P6kc9nTbf4RvFMerfb0jYWeKHfPZPqH562SZBADvfDMeGqKnbmEM66nw0yqVKjIzRKBBcyYl6iiHpV4jcHrmjvjjnh6Tyikob7BPZxnayR75JlKPnU0XSRjyGd_vVoVSo5CwIELuvcVeiV17U23NoBW7Q.jpg"
-      },
-      "quando": "2026-12-15T02:30:18.806661+00:00"
-    },
     {
       "dados": {
         "nome": "Kit Ferramentas 200 Peças com Maleta Titanium",
@@ -527,6 +505,29 @@
         "foto": "https://cdn1.telesco.pe/file/rVj5-nb29uxduOzgnRQ8Ii6BpnaK8NXHvxkbPDHWrsM9MHLRuuDBfYS7WURkyVMpjydcWAmzR0iZB6r_Dqp0sQ37wBYqwf0KqCfqw8o5qumnFr6L_8_Jna5GyPo5WBF9cjZJlHXZKqGU7aWr4J_VJ5EA77nX-vR5SwLV2jwQlsr9WXTe0XB9wopbAg0fKtsC9FKSYxMZv-Lij47QyzGOQ-78xW0MZmwG9JIrgbdwpAuqZEyC4-MK3Wo31XxrtV69hAeQaufoRXZ_5JrPl4tuVBNlvt4GAy5anRUFyEUNLDMpAmTX6JiAqojIiceDW5ku9Bo_fRQ2ougN7E3Vk3dQ_w.jpg"
       },
       "quando": "2026-12-15T01:50:18.755758+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone de Ouvido Dapon Bluetooth",
+        "preco_de": 149.0,
+        "preco_por": 75.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB24117280",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-bluetooth-dapon-h02dmodo-sem-fio-e-p2-35mm-dobravel-almofadas-maciasmicrofone-integrado-controle-no-fone-carregamento-tipo-c-preto",
+        "MLB24117280"
+      ],
+      "msg": {
+        "id": 226892,
+        "canal": "lobaopromo",
+        "texto": "TREINO SEM MÚSICA NÃO RENDE LEGAL\n🎧\nFone de Ouvido Dapon Bluetooth\n💵\nDe R$ 149 por R$ 75 (-50%)\n👉\nhttps://meli.la/2XhiyPQ",
+        "foto": "https://cdn1.telesco.pe/file/iwzB-g4jWnznPCc3XW13rk2X6JpQuvP4Bkkhqq6d8M3MDfAtcTZieqbAd-40PQ5B6RoPmjP5K76vmwa0t3x4N5tOVtfb-xwARr98UJHCIeeJixd9mLZs0mOjoj1RbQQ_-h1CERLUO817BrwfCggL1pBaMPihnydz5nF9B9bgdIR9eUT3ie2Z6DRbxRqZEJ1rXRC0iH09zN26SycxvRKAqDFNvwIi570LqbAIecI1wcHa6bpHSwF7M3j_UvgG25zoi7C0t3hcPShioQrTt4ZLO1RJCWp3dn6wgRoRCoit0Ici3KGeaEDwmpMxbDbmFuKOnAz7yLYrr_R7fgvOqqUR-w.jpg"
+      },
+      "quando": "2026-12-15T04:00:22.015393+00:00"
     },
     {
       "dados": {
@@ -731,29 +732,6 @@
     },
     {
       "dados": {
-        "nome": "Creatina Turbo Hardcore 300g Black Skull Laranja",
-        "preco_de": 59.0,
-        "preco_por": 27.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3931880745",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-turbo-hardcore-pura-monohidratada-300g-black-skull-sabor-laranja",
-        "MLB-3931880745"
-      ],
-      "msg": {
-        "id": 502408,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCreatina Turbo Hardcore 300g Black Skull Laranja\n❌\nDe: R$59,00\n✅\nPor: R$27,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1NM1UqQ\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dJaCHV7naLbKZCiqzlElEZz-QtfYa1yY7-wlxCP9c2V3vzxq9hOSmL5t8XRwM40_EZYqihecH3NpwzZbieBRlU43qMTT7yDMg-DpDsl4DSx8BebzAd8VrZoGWQ3CWNPoXTDvdUkJJKa2ziEMUmBe-_Ux97xQmr9YBTgx-6H_LwgzkEDV_fP7P6yP5pLPOqI3zLH1RZMUYxliBc81YJr9pkFTMY9Uvcq1st_ET5qYKeuoluQCncK8hgJpEdTGDX-JUjG1AjOvCFU3Mzbniis8FFjiG6yi4vCr34KM4RcCDI8RYrgtRgtM0KLbynlyd3k2UkydX0zP4pO34BL7V8sWIw.jpg"
-      },
-      "quando": "2026-12-14T22:00:20.712547+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis Charged Skyline 5 Under Armour",
         "preco_de": 500.0,
         "preco_por": 216.0,
@@ -869,6 +847,29 @@
     },
     {
       "dados": {
+        "nome": "Fone De Ouvido Bluetooth JBL Wave Buds 2 Tws",
+        "preco_de": 370.0,
+        "preco_por": 250.0,
+        "desconto": 32,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB44895127",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-bluetooth-wave-buds-2-tws-azul-jblwbuds2blu",
+        "MLB44895127"
+      ],
+      "msg": {
+        "id": 226895,
+        "canal": "lobaopromo",
+        "texto": "JBL É ELITE DEMAISSS\n🎧\nFone De Ouvido Bluetooth JBL Wave Buds 2 Tws\n💵\nDe R$ 370 por R$ 250 (-32%)\n👉\nhttps://meli.la/2vhb3yC",
+        "foto": "https://cdn1.telesco.pe/file/mePYPauIFkvJDkTsf3fIHKflBua-fpcCUudzcSiWovB17Zfsp5tFNMY_OEMVNZQ2913KImrIrTPtyvgTSaEGNAzxgh2jZGQLF3GBiB0cfd9FvlJAsjoJpXk_OhBg9c378gm-ZEYSTjsp3OV9iHzR_ODJRJCEAEi4RArvfSN2FrA_MCpwJY7o5-3cahg6p2NMChODb1cPcxxGvjWWaj3Wku8jAESAGAHz_1ktfFizgBDmKourArlg856acaIkw8pUa6hlX0YA1vosuC5X37xsTSfryXNrLZTYJy8U1IwfUVv6WqaHo0i7n5C9StIkl5ivG1DLn5Ixi54PPtpqbC6pKw.jpg"
+      },
+      "quando": "2026-12-15T04:00:22.015393+00:00"
+    },
+    {
+      "dados": {
         "nome": "White Horse Whisky 1L",
         "preco_de": 89.0,
         "preco_por": 59.0,
@@ -929,6 +930,26 @@
         "foto": "https://cdn1.telesco.pe/file/YOcK29B4pZOzi0GGZTf6yxA5FlaRBNVMh4t89k3u96V8DDrNBxS_psCbk190Lsc85ey9Y4kKVqmyt6VFdcQsFcL7cPwPJ_QZVcCUDmY63WFAB58KH2yymjjkfFa0zdYMmC22b6X-csPUpIHZ0jTrw0ntezCvBDXQXPl1DxhVsNuzKn3nMLLeQeILWlFabJql6mEjTyLggFOtykjTrlcnqDPChSILwpNhQ5JwWGW3J3575Ek1k6-wW8IAqPHY6sgSEiHQisKJ17WBnC8Cnonn3DkGqK0IoWNLlzVS3tSF0NzJuJi7PqV1JOe0c0-uPcEflx2OoJUlBqn_FXN5ZVxMfw.jpg"
       },
       "quando": "2026-12-15T03:40:31.127857+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Hipoglós Creme Preventivo de Assaduras 120g",
+        "preco_de": 77.99,
+        "preco_por": 34.1,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CHZCWLV6",
+      "loja": "amazon",
+      "dado": "B0CHZCWLV6",
+      "msg": {
+        "id": 226893,
+        "canal": "lobaopromo",
+        "texto": "BUNDA FELIZ NÃO RECLAMA DE NADA\n🧴\nHipoglós Creme Preventivo de Assaduras 120g\n💵\nDe R$ 77,99 por R$ 34,10 (-56%)\n↪️\nSelecione \"Programe e Poupe\". Cancele quando quiser.\n👉\nhttps://amzlink.to/az0FSS5arpkGF",
+        "foto": "https://cdn1.telesco.pe/file/PFx6MEYA2t2RRvjIrgVBtkqUgkV6hls71pS4UqV2pK_Y5olsLaeko8qG-JcIGGe59ictx3ORgJ07T14mVhPDC9vbq5l0sxfpbOrsmnt5W-OOuLupHtk8wy4j6rzhQaNvLJnU4v3nVXwWPPx0JwDzJCxIflHBANQVNRrcNGCdsu8LfvsAN01aXq6dxtbeq4vmvXdDvIwP2F7M6Txr_t_vowcCVPY1GkaCMvAc4e419PWRU4wHI63J4tNzkpqOCbnffZj23kiiFklBEQEti0LsN74JeWXO18kIqjAyRpc13V2Z8rPdUG-c6TyugLj1Mecyv_U67F_NnL2yqDdkF2cBGw.jpg"
+      },
+      "quando": "2026-12-15T04:00:22.015393+00:00"
     },
     {
       "dados": {
@@ -1756,29 +1777,6 @@
     },
     {
       "dados": {
-        "nome": "Kit potes mantimentos cozinha com 5 peças para armazenar  alimentos",
-        "preco_de": 70.44,
-        "preco_por": 28.88,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22693426012",
-      "loja": "shopee",
-      "dado": [
-        "552958714",
-        "22693426012"
-      ],
-      "msg": {
-        "id": 201897,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nKit potes mantimentos cozinha com 5 peças para armazenar  alimentos\n💵\nde:\nDe R$ 70,44\n🔥\nPor:\nR$ 28,88\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/qlqMROimb?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/lmnZnmTGhr9XIruWUtYT3lTvLeHzhwuQaescm_6rDol8cHt-xAlsn53-tvEdinTrt54sYz9gkyEif7gmaI8yXLDgDgyIyXtwspu7o_fNCYtlfjIHfScbxMtQ-JV9q-cFSsh0r8CNqrgHI3IyxkgS5mtB_HkjWGSx_i2iIjUa0FQMHZDOE8HnWoz4ozI04RsBh3F93Qo1ZpdY9xy8R_pJuhAH0m-dQz0Hp5p3s1JrqJl1cQIBi7TLJ_0ZmNG6i9szriOdrqJt5LuAPiyipPOWkvG5J8VJOucAxvq88DFt-C3UUlOCMrLn0hlWkI1M2uTMiPCNaLe4Uf2Qs4J72H_kLw.jpg"
-      },
-      "quando": "2026-12-14T22:00:20.712547+00:00"
-    },
-    {
-      "dados": {
         "nome": "Controle Gamesir Tegenaria T3 Lite Com Fio Hall Effect USB",
         "preco_de": 99.9,
         "preco_por": 80.0,
@@ -2006,52 +2004,6 @@
     },
     {
       "dados": {
-        "nome": "Heemli Torneira Cozinha Flexível Parede Chuveirinho Trompete",
-        "preco_de": 112.0,
-        "preco_por": 26.0,
-        "desconto": 77,
-        "cupom": "MAISDESCONTO",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3134582877",
-      "loja": "mercadolivre",
-      "dado": [
-        "heemli-torneira-cozinha-flexivel-parede-chuveirinho-trompete",
-        "MLBU3134582877"
-      ],
-      "msg": {
-        "id": 226685,
-        "canal": "lobaopromo",
-        "texto": "TORNEIRA NOVA PRA SUA COZINHA\n🚰\nHeemli Torneira Cozinha Flexível Parede Chuveirinho Trompete\n💵\nDe R$ 112 por R$ 26 (-77%)\n🎟️\nCupom:\nMAISDESCONTO\n+ cupom por seguir a loja\n👉\nhttps://meli.la/1syuvG5",
-        "foto": "https://cdn1.telesco.pe/file/eYt8fmydFeYFlUzfdiDS9tdBNG73eAigcysbcOXCtgRsIbM4vcq-K0Dx8fXFHSTPmmfvCQTxgF04_qzDspbuhMR0nn1Sc1kr98wOT8rjnrG_aZMWfnezGj9lm9oaJ380d-FxOmlxCpiCRoZSeYIwdEc0YE-tgSGm_8qWDBJqi4WgwVN836Htnwz6ZLlJCFZk4_K-huMaUEZpyNPKMCJKXOXviHgtconejAy7KS5dD3iqMu7hFgVXHAEuKxAz8Y3z7bh25nirdQdl_RI6anHxEGREKkWvo6gPqsW3LW1kZvWnkq1AUD8tzMC9RfRJoDVnxNbx9y9kCamdm1l80s236w.jpg"
-      },
-      "quando": "2026-12-14T21:50:19.161350+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cuecas Boxer Pack X2 Calvin Klein Masculina Mas1843",
-        "preco_de": 169.0,
-        "preco_por": 68.0,
-        "desconto": 60,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU1649776275",
-      "loja": "mercadolivre",
-      "dado": [
-        "cuecas-boxer-pack-x2-calvin-klein-masculina-mas1843",
-        "MLBU1649776275"
-      ],
-      "msg": {
-        "id": 226692,
-        "canal": "lobaopromo",
-        "texto": "CALVIN KLEIN É ELITE\n🩲\nCuecas Boxer Pack X2 Calvin Klein Masculina Mas1843\n💵\nDe R$ 169 por R$ 68 (-60%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/2UJS2Mt",
-        "foto": "https://cdn1.telesco.pe/file/PUfmUg5ZPIHtO_-9l2N_quob8QKOJpnd2Ubc4PF9p8gZYp08kwEdqIUD2uOnYE6r-EmKFgEoPVasttDlH-7n7O9nLTQB5SDq5682ESqokKOr4vNdJpQp_P3eAC3aXp9O-X0QvDzRCLddg3QBfhq0QeIInH2DK7zWyrvB_wXpDmr8nFEfO54XDxReGukPJPvg_Spm2A2X-hNtVKowTRvWSedms-bS18C8Ehy4iKp_LdMvWOk3gEvk7-XRvvFH7tpQUIVdbSZpjEBCBjylndkgQNnDtBe8Z639oqTbRF1JRRIgSz0uUpx6SLehgSnL9wQ_IKjwSmES1EHv0INXCbeeWw.jpg"
-      },
-      "quando": "2026-12-14T21:50:19.161350+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pneu 175/75 R14 Touring H7 87T Transmate",
         "preco_de": null,
         "preco_por": 935.0,
@@ -2250,6 +2202,49 @@
         "foto": "https://cdn1.telesco.pe/file/Bh0J6dEcbpg1UxC0CYHGvP8t5XnsRu9y4wjeCwN63s60yq0NdJz92VAR9BkN4-TBXGHsZr6bV8CE0KlHk-R8MQ2MBhbntmiGBiVREsuaPQo0yKA9SV7Px8R2mgZgsAtuZs-5gas3v6CPWxDEiWe_YL9rwyUfRNjnRYNF19jPdGXECJVhVMf2BkWWq4VabAkgh-EBU-fwHjfdbcVPlhYKK5QBoe1Wn1fW8m2d3Rac-6Ur4iFrilZlKLuPi_qDU59mLG6idoTHZdMXfZZpnUD2hD6lxKgtww_-JH0LBgy6puCjdmEuC5c-K0oNDhwSO0ygLVvuQmKO-TjGY1Uy6SDskQ.jpg"
       },
       "quando": "2026-12-14T22:30:21.488241+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Echo Spot 2024 Com Alexa Despertador Inteligente Preto",
+        "preco_de": 899.0,
+        "preco_por": 479.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB38277443",
+      "loja": "mercadolivre",
+      "dado": [
+        "echo-spot-2024-com-alexa-despertador-inteligente-preto-amazon",
+        "MLB38277443"
+      ],
+      "msg": {
+        "id": 226890,
+        "canal": "lobaopromo",
+        "texto": "APROVEITA PRA LEVAR A SUA\n🔊\nEcho Spot 2024 Com Alexa Despertador Inteligente Preto\n💵\nDe R$ 899 por R$ 479 (-47%)\n👉\nhttps://meli.la/1JoxZ53",
+        "foto": "https://cdn1.telesco.pe/file/SJGmpGeJEoP84J5aGQoiJrHRb1l5jO_s-uIpq_kVLonhVDadHCeqdkziXGWbZO1JolWTcGQdd6r78sxoP7gwW_DFUcBsDE-Adk2LezS7lsTz2nWKmTRUOi7fSqGftyxMc6jIpHdN9LQz7QX2qq9v06l4cjRJ4LH_XQMMPOHPBg5_nCqhMC3Uz8qATXVQ6nX5p7R-FNSjqrDbsPF_AxZmrPwM-jKGKZ3NsnUkBhYS9ijfpgINlcJkI9QRjpLBiwTnnXiwpd9Y5RTUrwuEUjqt5DLFa_tAZNKVyQQA3exFzYuRu7mL64JDQDm34WiD9wUfjrieTLvYZRqRgoxgEB3Riw.jpg"
+      },
+      "quando": "2026-12-15T04:00:22.015393+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Melatonina Sabor Morango 60 Gomas Mastigáveis Fini Dr Good",
+        "preco_de": null,
+        "preco_por": 39.42,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FJ2ZWD97",
+      "loja": "amazon",
+      "dado": "B0FJ2ZWD97",
+      "msg": {
+        "id": 226891,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM DEITA E FICA OLHANDO O TETO\n💡\nMelatonina Sabor Morango 60 Gomas Mastigáveis Fini Dr Good\n💵\nR$ 39,42 no Pix\n👉\nhttps://amzlink.to/az0hFzCgpqYVO",
+        "foto": "https://cdn1.telesco.pe/file/QW2Ae4okpiVJAdYyI3dH6-RHbr0ouTxj4oY45tcsMDAE6tLLSPXbGWokeWIM7Vmgu9T3QwNqs6IAjNxeygoGqJhDgMa3RuTmZrUNLAnL0owCloa7aclc3P-7apFwcpURpMWOXIZZI_hrycJLODTiFq6S2QqQTtpnOYn6gpsHKytvq_-p9MnC5BgkrLG7QX5Dil6yWn0qxEJ4AGugGqZcG0Lh8v2-VW3TBzUOyJwHH6jlYH5rUDBgTi3UPBzQtvZs59mmvlIPmZ1Z72Dq8ann_MzbeGehU4aPnK1TmySQ7its3tl3Ch9t6Lt8vQNO_a8bhIpIzvndhUMVkpy0Jh436w.jpg"
+      },
+      "quando": "2026-12-15T04:00:22.015393+00:00"
     }
   ],
   "fila_postados": [
@@ -2474,7 +2469,8 @@
     "amazon:B0GWCCBDRR": "2026-12-15T02:40:16.959735+00:00",
     "ml:MLB-7898237028": "2026-12-15T03:00:19.739638+00:00",
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
-    "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00"
+    "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00",
+    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00"
   },
   "threads_postadas": [
     "t01",
