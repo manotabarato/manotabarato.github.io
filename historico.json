@@ -9,17 +9,16 @@
     "achadinhos": 58483,
     "ninjaofertas": 46743,
     "ofertasrelampago": 61953,
-    "ofertasdodia": 502984,
+    "ofertasdodia": 502992,
     "cupomorg": 612,
     "tudonapromo": 114907,
-    "promodeal": 72042,
+    "promodeal": 72045,
     "grupotempromo": 239898,
-    "grupodepromocoes1": 202275,
-    "lobaopromo": 227370
+    "grupodepromocoes1": 202284,
+    "lobaopromo": 227382
   },
   "postados": {
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B0GMY6MCC4": "2026-12-08T21:20:19.290089+00:00",
     "B0HBR5KJWX": "2026-12-08T22:00:29.276801+00:00",
     "B0BH59HP23": "2026-12-08T22:20:19.159014+00:00",
     "B09NF9TGBR": "2026-12-08T22:40:21.914524+00:00",
@@ -338,7 +337,8 @@
     "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00",
     "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00",
     "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00",
-    "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00"
+    "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00",
+    "ml:MLBU3938350639": "2026-12-15T21:20:22.369213+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -386,8 +386,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1841,
-      "aprovadas": 1030,
+      "lidas": 1848,
+      "aprovadas": 1033,
       "postadas": 60
     },
     "tudonapromo": {
@@ -398,8 +398,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2306,
-      "aprovadas": 1279,
+      "lidas": 2309,
+      "aprovadas": 1280,
       "postadas": 17
     },
     "grupotempromo": {
@@ -410,23 +410,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2155,
-      "aprovadas": 1023,
+      "lidas": 2164,
+      "aprovadas": 1029,
       "postadas": 41
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3766,
-      "aprovadas": 1849,
-      "postadas": 115
+      "lidas": 3778,
+      "aprovadas": 1856,
+      "postadas": 116
     }
   },
-  "ultimo_post": "2026-12-15T21:00:23.155047+00:00",
+  "ultimo_post": "2026-12-15T21:20:22.369213+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -434,52 +430,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Whisky Jack Daniel's Apple Tennessee 700ml",
-        "preco_de": 144.0,
-        "preco_por": 79.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07T9LP2C3",
-      "loja": "amazon",
-      "dado": "B07T9LP2C3",
-      "msg": {
-        "id": 114896,
-        "canal": "tudonapromo",
-        "texto": "SEXTA-FEIRA É LOGO ALI\nWhisky Jack Daniel's Apple Tennessee 700ml\n💵\nDe R$144 por R$79 pix\n🛒\nhttps://link.tudonapromo.com/5cnARqFL",
-        "foto": "https://cdn1.telesco.pe/file/cm4z6Et6LeFtbeKALhVxCxxQsBQAbe-bFUYTB10XWmt0uE34_Lal7KL5mvAVMHhK6kCkDH8-tRRnBFpNcAAYd1xPrf_Uogeder14WcvZfAnF3h50tw3SnNFXdzHGYSZnqIpikasvbaIeDgQ_R0gz_6_s3ZrLRyJcizzgT8r_JmBhtKdwP7AtI70Wq2ydWhBeNsDkb0TEe5s08uqxeZcLTgEelcRId1JsoSV7169ONJIXpRMRX9OnpiNEIpAmQV-NhEr4OJ5XH48sWgwEgAWGhVwTP4Zq2tHL7CjNN7zRJ449okycVBgOPui3o1AaTo1GcVGZtTbu76-mSkhfV9xz7A.jpg"
-      },
-      "quando": "2026-12-15T19:50:17.440536+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila Esportiva Defender adidas",
-        "preco_de": 349.99,
-        "preco_por": 134.79,
-        "desconto": 61,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3938350639",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-esportiva-defender-adidas",
-        "MLBU3938350639"
-      ],
-      "msg": {
-        "id": 227287,
-        "canal": "lobaopromo",
-        "texto": "MOCHILA DA ADIDAS COM AQUELE DESCONTO BRABO\n🎒\nMochila Esportiva Defender adidas\n💵\nDe R$ 349,99 por R$ 134,79 (-61%)\n🎟️\nCupom:\nDESCONTAÇO\nLoja oficial Adidas no ML\n👉\nhttps://meli.la/19RP1jQ",
-        "foto": "https://cdn1.telesco.pe/file/UnC_bhFQTk7GsSNbwcj1cnEUMveRKFQFbGv7Ov4jfetar0Qy2VRYp53A0l1qiIHiaChKKcxBUswCLS_fatW_PREAMY9wCI-4v-uKjwiosaKJuCV4-uedP9dN0vMVjAyRTqulp3e2YBD0LGBwnOTc0bpOy-VsjTLSNl7B4W6gSKNNE_4oHhHQeAtKsiDK3xiIu_l4WUHFQeF8sSdddFthyih7mWlYQ5mjLcZjtXsvApzo5HmBLibSglf6MAsUFP3759txnvr1UmIQwjeEBhs-1S_WYVSXh2QWfrvWk3Ykgu6p4AdHF-CM7CrOc0TfeROyUpZVgRQiWZ6IpVuCUgkOFA.jpg"
-      },
-      "quando": "2026-12-15T19:30:37.482329+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Sandrini Evoke Lite (5 cores)",
@@ -709,6 +666,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Break Start Adidas",
+        "preco_de": 399.0,
+        "preco_por": 200.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3938379169",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-break-start-adidas",
+        "MLBU3938379169"
+      ],
+      "msg": {
+        "id": 202278,
+        "canal": "grupodepromocoes1",
+        "texto": "ESTILO DE SOBRA NESSE ADIDAS\n🧙🏼‍♂️\nTênis Break Start Adidas\n❌\nDe R$ 399\n🔥\nPor R$ 200 no Pix\n🏷\nResgate o cupom de 10% OFF\nDisponível no ML:\nhttps://meli.la/2X2KduL\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/kfShVJrwAaVtXRd8q7KOYAyjX2a2HqEwk3nC2FdiO75S83kATLxGenq4EKA-lb6Y-CSYSheF5t2jWpGPBMQD2LDVDhY5_VLBo51desV8S7qIePalQjw-Tly1u9TbwrFenxo2RidU_vpsNuCMPaXD4gnCQosGKfDg6QiYmwe7KPS2kEFcPE5AD1wwsw7qrZ0pyublMQp3x1xL2MwEdgd0kZlI_NNuBhyqh5VgIp2puD8lk-sCbd5kAyepAX_i33iWKIlWUCAXY_3bDlWFIz80Q4t389WkXQB7qHzWpNGK-U7W9g2w2pH64O9_7qEhEcQvrsFMb1h7s_7Uq-rxtw6hjw.jpg"
+      },
+      "quando": "2026-12-15T21:20:22.369213+00:00"
+    },
+    {
+      "dados": {
         "nome": "Banho de Cheiro Algodão e Jasmim 2L",
         "preco_de": 22.0,
         "preco_por": 8.63,
@@ -726,6 +706,29 @@
         "foto": "https://cdn1.telesco.pe/file/iWEi-pIWCbhgr2arUlruMKIrlU44-Y5_7gCYWJxJnWNezWozWMnNKyxnung-L-XJh0Mqeuc_6Uhl4bHOArvrb4eJw8CfiPmnNjmob-ZTW5MLV1x6WqkJKPWsL0DRoBREKzD0r0dQyKwvCSV7RxXS_Mb8E1E5TyPT0KLi6op-k4FRGoNiQrf9agQNnIhl0KW2XnQF8ksUXFlvhkalwInEO62AoALu5hbrhIlyD5JQ1e9r8icFaCDwbC0wS9alf4EGNJDrFJOnQATRFr_esfIfkTph0owBTw6_tMUslAEc0QrtSLSNq6AncYDvdRnQzCOAqb-Z--P-QbMrzMqieMmTNA.jpg"
       },
       "quando": "2026-12-15T20:00:29.628786+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Feminino Break Start Low adidas",
+        "preco_de": 399.99,
+        "preco_por": 234.0,
+        "desconto": 41,
+        "cupom": "SNEAKERS",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3950228378",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-feminino-break-start-low-adidas",
+        "MLBU3950228378"
+      ],
+      "msg": {
+        "id": 227371,
+        "canal": "lobaopromo",
+        "texto": "AS LOBAS ACHAM UM MIMO\n👟\nTênis Feminino Break Start Low adidas\n💵\nDe R$ 399,99 por R$ 234 (-41%)\n🎟️\nCupom:\nSNEAKERS\nLoja oficial Adidas no ML\n👉\nhttps://meli.la/11JrymV",
+        "foto": "https://cdn1.telesco.pe/file/H95hELnZCIL6UnKVU8vjNujkGLexJZRncWuDyzkMg2h6VmE3yM6vEgObk2wDdE2wbNUOa0_DJSM_LRyYLrobL4Ra8LbQ6vWDstZyjP3qgzobKsfejugaqP9hUY721CGuWqUrOa_aS6AYlOOzFzqwnDzFA3m4zeYvyCubWkFmaiVYF7u9FNIbNyxdT2s2M8Bv20GEM_j3zFyzSMEKe9DSlat8dmSx4gohFPPYywc1woQqD5i0DeupwxZzamTyxa6IxkPPhsPXwGuNuP2wyEfeajiN7KOvRSazFx8bGCmeHXB0xoTXLisifs2DtHranLhMgcx0p9Vb3vQS7ywYzCUFAQ.jpg"
+      },
+      "quando": "2026-12-15T21:20:22.369213+00:00"
     },
     {
       "dados": {
@@ -752,6 +755,29 @@
     },
     {
       "dados": {
+        "nome": "Sapato Tênis Redley Casual Originals Presente Exclusivo",
+        "preco_de": 259.0,
+        "preco_por": 138.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4043167233",
+      "loja": "mercadolivre",
+      "dado": [
+        "sapato-tnis-redley-casual-originals-presente-exclusivo",
+        "MLB-4043167233"
+      ],
+      "msg": {
+        "id": 202284,
+        "canal": "grupodepromocoes1",
+        "texto": "TÊNIS CASUAL PRA USAR TODO DIA\nSapato Tênis Redley Casual Originals Presente Exclusivo\n❌\nDe R$ 259\n🔥\nPor R$ 138\n🏷\nAtive o cupom do anúncio\nLoja Oficial no ML:\nhttps://meli.la/2vAcwFF\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn4.telesco.pe/file/tWQYkwYmIGKUICAAp8LSjs7vfl4xa4j69mR21JsWZefhWISPdnCKqNtcrfPOZ4PbEn8dtEbG8bEIUA81s752rOGKMCyibYlcS7dfLbsc72uKbxUPG9vBbGjSE0le_m8zDiE-Wsq2MUiCBULSiz-963dD6OwaX13jkaX330kJYpQmNqk6hadF1QVurUYSNwixEQJCOGniprAkcFLaStKbwVEHnWIUwnbS8rcQ0DIYr2V-zymm2yCGstjWbQ5HO0dZuaLRTnbrxfY1RKvvRIptJnDTW_qauzu8aMOIcNE0BlbpdroUH7CDgEG9gVC1xDevToa_j-oaO4kbwvySEJTlTw.jpg"
+      },
+      "quando": "2026-12-15T21:20:22.369213+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Aramis Daily Knit (38 ao 42)",
         "preco_de": 379.99,
         "preco_por": 193.99,
@@ -775,26 +801,26 @@
     },
     {
       "dados": {
-        "nome": "Bermuda Masculina Jeans Cargo Baggy Larga Streetwear Grafite",
-        "preco_de": 119.9,
-        "preco_por": 41.3,
-        "desconto": 66,
+        "nome": "YESOP Torneira Gourmet Cozinha Bancada Monocomando Premium Extensível Bica Tipo Cisne Inox Prata Escovada",
+        "preco_de": 494.87,
+        "preco_por": 183.65,
+        "desconto": 63,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU5322593273",
-      "loja": "mercadolivre",
+      "chave": "shopee:23992930916",
+      "loja": "shopee",
       "dado": [
-        "bermuda-masculina-jeans-cargo-baggy-larga-streetwear-grafite",
-        "MLBU5322593273"
+        "464586953",
+        "23992930916"
       ],
       "msg": {
-        "id": 227128,
-        "canal": "lobaopromo",
-        "texto": "TÁ PRECISANDO DE UMA BERMUDA NOVA NÉ?\n🩳\nBermuda Masculina Jeans Cargo Baggy Larga Streetwear Grafite\n💵\nDe R$ 119,90 por R$ 41,30 (-66%) no pix\n🎟️\nCupom de 10% OFF no anúncio\n👉\nhttps://meli.la/2m1NFqW",
-        "foto": "https://cdn1.telesco.pe/file/hXA4eKclDbErS39oXJH0oLAcdufUOz7sr-2QzcDO_bxZEhp2SFGJ9scsGNYqLvogo2IBgupBXCV0-dNo5JLkEgDABfBmXRKhM4vbc3FwnDS_QsztN5meJRVB-LAsNXDqFxar-cKOuNQ8ewbN3GCu2-Te9e6pnkGIqf27eymVe4lEjl6Hl6iZtplC_mitBiUXgxsMpoGthchUdComcGgdpplax599tCEyc0vHY_N3OmLU8FhVw6CcG6DqMkaayaLiK2N7XYjw7gQi0wW7q9bk84is1g7mFJ-u3Rd9M-dWCJFi-xhyA5bAhci19tED1ehMmbtTSNfepUbqrqAx1SRCsQ.jpg"
+        "id": 502986,
+        "canal": "ofertasdodia",
+        "texto": "💥\nYESOP Torneira Gourmet Cozinha Bancada Monocomando Premium Extensível Bica Tipo Cisne Inox Prata Escovada\n❌\nDe: R$494,87\n✅\nPor: R$183,65\n[no pix]\n🔻\n63% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/BWB6bIDaT?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/TIhBL2lDhq76oduUUfOM9dvCUbCI1qxaW7tOzX-MJsFktQziNmZ2pvWkfj3IVTrrddx6Hf5zBwA1x4nHGoyvE-LVOKE2yaPqysfzEijOPO2WF4UY1bS_UJ1S6JThl81acKct1Ks4HYD437kySnmyHLnhAoEjJjcrsHUn--SPH0VA1Pij6in60Fin3gMNgPYlTHePWPMUN-OH-fJVXVesM2XFqJiF2iJS9XZBG0uFyLZWa5smGJs4KhVKqle3T7MPDfXg278WMF_LLJgTKFpVmA8omi6UJNB202Orm0URo-fPrOoGYfw66iY341rUswFLwKRtkf8jtsWdzCDixpuI4w.jpg"
       },
-      "quando": "2026-12-15T15:20:17.688706+00:00"
+      "quando": "2026-12-15T21:20:22.369213+00:00"
     },
     {
       "dados": {
@@ -884,26 +910,6 @@
         "foto": "https://cdn1.telesco.pe/file/IanC6r2Eu2-NUMit47-TdxzWSyi-2BgycPPXt4o1uLmKcvMWtvgWxag5e7EBRBAIFUFrcsiSuPttaV7Y0YsCErlWBOqWNoSDXkxJ8ZLHcfuCHOSUdh7hUDmSYpVDPuiCNN4ZFlj8Fk1E5j3HDH9v7-Zwa4r3lC1gpS0eLMw37Qx1LG1TS4YuGL45MmSaT6WwkHFDhJV6Q_upds_GK2qEHFTxbbJwvywrYUkpaqiXC6Bt1bl1izR0880R6eYL6qdbk5uFXJeTKu1IIVi3B0IzduFlX6Gq74OQ7fd27oOy14l_EOYIFOgVWbSd97iHc_s0Z6Y6RyaJcjUKEKKfV6cLLw.jpg"
       },
       "quando": "2026-12-15T20:30:16.890004+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fogão Elétrico Portátil Elgin Single Cook 1 Boca 110V",
-        "preco_de": null,
-        "preco_por": 39.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DCLKNY2Q",
-      "loja": "amazon",
-      "dado": "B0DCLKNY2Q",
-      "msg": {
-        "id": 72042,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFogão Elétrico Portátil Elgin Single Cook 1 Boca 110V\nR$ 39,90\nhttps://www.amazon.com.br/dp/B0DCLKNY2Q?tag=bsc034-20\nCONFIRA ESTA OFERTA\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/FOauOE-WEy5PVDMnUdpxOoirAbC34sTaAyXcGedpIQ7PEogQon6kcczu38SjNdjHXuU70Gyf4nJmm0xpOLVxmGyvgR2EGznWerWiPlqxKsCMyX9kXUK0PIpdJUlmWZX6igCx2hoCmGcz5zjEqft9Cl165sJK7uoPHOWE4n9fwOuI5Isy3YjTAeMDZjSvdHsQbnMztoLf-c1grx_znTpFG1YVqBdIzALv7gCL0MWXdEsViIkGWgOYHijeV65UjTRYcZ0jgw6iw76AnokMV8oY_MJ3NN6CPRhf19J9LNTOxoPzAc_BsUMke_3KkWpDi40MsldfgOZ1y9_Av27J0JV1zA.jpg"
-      },
-      "quando": "2026-12-15T21:10:18.928007+00:00"
     },
     {
       "dados": {
@@ -1016,52 +1022,6 @@
         "foto": "https://cdn1.telesco.pe/file/mGclmr5y1kDJfsKglbFjmI6DvI0dEoLtCOZRJQQKXP6lwDony67_INrCvm_EG-cDLh6x9raWu88CmpZgZqQxCwxnk1PRGDtEDhD52tuT_otZ2lXA4bPRUbsC87z_HROC8GQ1LSOboMndOAg7oe99Tgts9TBmt-SuiBfrJXdSE0BdLub18PjwPBC1GmS8SFiaxOTYEj0x7jEE6VOej6UB-r1c55ZHsByZFJimt4qOOTK2KM8uCX2uZ82NTjEVgJWoMWCoSiR4J6ilGBvEA39b0monG4EXPSg8O30RwfftHHCxOIWqX4G_5Me6R8XbAP_XSvDhksD5kPgKiMD93b6BPA.jpg"
       },
       "quando": "2026-12-15T19:40:21.932600+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Tommy Hilfiger Masculino",
-        "preco_de": 299.0,
-        "preco_por": 142.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2199596351",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-tommy-hilfiger-masculina-cotton-preta-original",
-        "MLB-2199596351"
-      ],
-      "msg": {
-        "id": 227118,
-        "canal": "lobaopromo",
-        "texto": "DE MARCA PAGANDO POUCO\n👕\nCamiseta Tommy Hilfiger Masculino\n💵\nDe R$ 299 por R$ 142 (-53%)\n🎟️\nCom saldo Mercado Pago\n👉\nhttps://meli.la/1aqKkZt",
-        "foto": "https://cdn1.telesco.pe/file/kFQT6UpFEbJ43TTRYHTZKfFwxtsRngS2OEgIKESnpiZ9eBYDicI1yS1z4YfiPDD41TGh4sH0nqjz-gYYWjxo0Es2GLY2kQZ49YzGtIx522819zCGG0F0j_6dO5QVSPA5XEAk38M5c_2A8SRkofzW8DtvkWm1Qz1wf6I59yTzqmo-X1xcHlzIvJ01k_NGctZH-nAevhMJjrYddG-Jvae-MIUm1BAQywMXOpFvCbeceRpHMOBRwxKzRHAS2WwwlHGFpeB0KU1UltZr3xyKp7vlBbKlIGsLBf6BF1RlP9t-AmiB9zsU54QAmtiRo32wb9TuAdLpEv5ovL0mOx7bYh--xw.jpg"
-      },
-      "quando": "2026-12-15T15:10:25.444091+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Short 2 Em 1 Academia Duplo Monster",
-        "preco_de": 69.0,
-        "preco_por": 34.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3933439373",
-      "loja": "mercadolivre",
-      "dado": [
-        "short-2-em-1-academia-duplo-bermuda-masculina-monster-treino",
-        "MLBU3933439373"
-      ],
-      "msg": {
-        "id": 202138,
-        "canal": "grupodepromocoes1",
-        "texto": "O BRABO PRO TREINO\nShort 2 Em 1 Academia Duplo Monster\n❌\nDe R$ 69\n🔥\nPor R$ 34\nLoja Verificada no ML:\nhttps://meli.la/26RUxMb\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/FNjzUA9nQsknJwVX_4kCh0B4st-SxvJ6m4XDOukQ-DjV6DdxZGGS7duHBZfE3-w3pI4nEnnTzdCPnbOMGXEjFMvsMh87mG5a-NEjZ0pKMmf1ORAtC5gtl5Uwf8IX5bLpV-AL_189ir_57FiwXp_haJUMCFX4no8jiKzcZcRusxGvxXOznTSgNQ9aolE38cQqMGX7yvg4e-xm5_QLN4WZv4VxU-Kqy0_LrZtLD8FrWhycDyKUbERRP1CYTpEawWR-sUos7gCVk9IZNQlN0wJfiXU5xFaBzbL9CUHQCg_W_yYXMDoLvshhInXpnpzAMiPqzSL3I5pmt_Qi3HttctFv8w.jpg"
-      },
-      "quando": "2026-12-15T15:20:17.688706+00:00"
     },
     {
       "dados": {
@@ -1699,6 +1659,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 4 Refletor Led 500w Holofote Ip67 Branco Frio Bivolt",
+        "preco_de": 156.0,
+        "preco_por": 84.0,
+        "desconto": 46,
+        "cupom": "SUPERPROMO35",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4350157616",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-4-refletor-led-500w-holofote-ip67-branco-frio-bivolt",
+        "MLBU4350157616"
+      ],
+      "msg": {
+        "id": 227378,
+        "canal": "lobaopromo",
+        "texto": "JÁ LEVA 4 PRA ILUMINAR TUDO\n💡\nKit 4 Refletor Led 500w Holofote Ip67 Branco Frio Bivolt\n💵\nDe R$ 156 por R$ 84 (-46%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/2tgg3v6",
+        "foto": "https://cdn1.telesco.pe/file/C_XRuVUSZ89ktHs9PT9kM9seDoFm5PalHWMam7PVhdkNNKX_T48JxbKoonXgUWvGHjrqrDJRCAMDhZawQMJXxaegsbr4gBF02R3MzfZ6ckfGcSDlGf0iz4ry-QbfRok2Wlw-sat_aorhlTGxPEEczgypGGsjcdz_GjQUyKAH6oPI1d7ySZ9xF7T-XwNZ00mHJVpLTMN593IbNvek7b-1F65Up-QNCG8wSZBXVkqwapr9lKL-YMUHcdtwf_asiw1vKDdI2vjb_CajVvwFeidKMw9NXzW7RtWC5eFr8jHlbHD1qta1xoOLYkNNNPpBQConpB6-Gv9cm5Wplx7eY49FIw.jpg"
+      },
+      "quando": "2026-12-15T21:20:22.369213+00:00"
+    },
+    {
+      "dados": {
         "nome": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
         "preco_de": null,
         "preco_por": 20.9,
@@ -1994,6 +1977,29 @@
         "foto": "https://cdn4.telesco.pe/file/lg_eQ2IbzcJPup7bP_yr3lNOsSDZEq84vXZ4SGwEbL3w8KVpaFVR6qJP3hapTdpYVFWKE_ZYZ0ybGJ3mQ-_xumlkW51KdDYj0b_r4K0qYgUfQBIniDTajJUKWiTlgs4hj9tAahOJb0q5uIRUkdKj2C5-tas0_MAwS7hrLXuVFxzMVNWtaNXt-2uKA8ZDGJ464n7_XYqhw3e6Ucngtrvh7GMXYlBEQeE-GtloEEIlizraJAyY3q9L7oPUYxP8lZou742hPF-Li3vYBUj1EvYOjQ5nGGUaxFJgFa7v3TWd4rO4QAjbpGj_g-B7-L3Lr4BgAP8KawAqlqxJTjKnLokj3w.jpg"
       },
       "quando": "2026-12-15T20:10:16.579514+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Top Lupo Loba Fitness (3 cores)",
+        "preco_de": 78.0,
+        "preco_por": 38.0,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5908228586",
+      "loja": "mercadolivre",
+      "dado": [
+        "top-lupo-loba-fitness-confortavel-otima-sustentaco-academia",
+        "MLB-5908228586"
+      ],
+      "msg": {
+        "id": 202276,
+        "canal": "grupodepromocoes1",
+        "texto": "O TOP QUERIDINHO DELAS\n🙋‍♀️\nTop Lupo Loba Fitness (3 cores)\n❌\nDe R$ 78\n🔥\nPor R$ 38 à vista\nLoja Oficial no ML:\nhttps://meli.la/1woZhRt\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/EfQEcGySClstAQjdlrQeCNmnO7rgSPcCQcbh9jv1NBJ1kDxqWASKYjCZ7iLEdGK_uty5bbjH4zCHZMmk7UpNb2yuEmx-I88gFWU1mBqQNpjs5_4aNyNDhA347UVQIa9-ARwsDD30jBtaMDTlIu0ySm5zvw-UgfCErioAWJegPjjywOctAb33XF-z6dKxwNgwi4cd8Er6L-xXfr-KQ3Q1cJfrZuFWEzOTND9weMHJGljSe1huoAcsWqoS0_4gkqaGrJRJyz2GARsd-47lmrOQhjZb8UMKCJ-iHGL18Tqhtr7sIott8oFdlUOcidG5RLUm2ifkKg3LHf19gFYvPwMYGA.jpg"
+      },
+      "quando": "2026-12-15T21:20:22.369213+00:00"
     },
     {
       "dados": {
@@ -2441,7 +2447,8 @@
     "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00",
     "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00",
     "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00",
-    "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00"
+    "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00",
+    "ml:MLBU3938350639": "2026-12-15T21:20:22.369213+00:00"
   },
   "threads_postadas": [
     "t01",
