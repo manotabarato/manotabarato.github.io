@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46724,
     "ofertasrelampago": 61938,
-    "ofertasdodia": 502599,
+    "ofertasdodia": 502604,
     "cupomorg": 612,
-    "tudonapromo": 114753,
-    "promodeal": 71775,
+    "tudonapromo": 114757,
+    "promodeal": 71778,
     "grupotempromo": 239688,
-    "grupodepromocoes1": 202007,
-    "lobaopromo": 226925
+    "grupodepromocoes1": 202017,
+    "lobaopromo": 226928
   },
   "postados": {
     "B0CKJNCZ8P": "2026-12-08T18:20:22.081364+00:00",
@@ -23,8 +23,6 @@
     "B0DB1753RZ": "2026-12-08T15:20:20.872413+00:00",
     "B074L9L5KZ": "2026-12-08T17:00:32.856060+00:00",
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B09GSRYL69": "2026-12-08T11:20:22.534627+00:00",
-    "B0CWB2H5JX": "2026-12-08T11:20:22.534627+00:00",
     "B0D84WRDBB": "2026-12-08T11:40:19.597165+00:00",
     "B0DV1JZFXS": "2026-12-08T11:40:19.597165+00:00",
     "B0BGJ5RB67": "2026-12-08T12:00:36.059156+00:00",
@@ -182,7 +180,7 @@
     "ml:MLB81754706": "2026-12-11T23:20:16.210789+00:00",
     "ml:MLB58012436": "2026-12-11T23:40:32.874200+00:00",
     "ml:MLB85063602": "2026-12-12T00:20:19.849830+00:00",
-    "ml:MLB74952764": "2026-12-12T00:40:16.761226+00:00",
+    "ml:MLB74952764": "2026-12-15T11:20:17.221291+00:00",
     "ml:MLB19533185": "2026-12-12T01:00:20.647634+00:00",
     "ml:MLBU5035563621": "2026-12-12T01:20:19.594078+00:00",
     "ml:MLB38650498": "2026-12-12T01:50:19.272042+00:00",
@@ -414,20 +412,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1614,
-      "aprovadas": 919,
+      "lidas": 1619,
+      "aprovadas": 924,
       "postadas": 53
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 966,
-      "aprovadas": 178,
+      "lidas": 970,
+      "aprovadas": 179,
       "postadas": 8
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2039,
-      "aprovadas": 1117,
+      "lidas": 2042,
+      "aprovadas": 1119,
       "postadas": 15
     },
     "grupotempromo": {
@@ -438,23 +436,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1887,
-      "aprovadas": 904,
-      "postadas": 32
+      "lidas": 1897,
+      "aprovadas": 909,
+      "postadas": 33
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3322,
-      "aprovadas": 1658,
+      "lidas": 3325,
+      "aprovadas": 1659,
       "postadas": 107
     }
   },
-  "ultimo_post": "2026-12-15T11:00:22.468168+00:00",
+  "ultimo_post": "2026-12-15T11:20:17.221291+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": null
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -462,6 +456,10 @@
     {
       "loja": "mercadolivre",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "ferramentas"
     }
   ],
   "reserva": [
@@ -487,6 +485,29 @@
         "foto": "https://cdn1.telesco.pe/file/MLggZThdQfDUPXhWezwwcwLtfp5OtL8EGkjqFZL1r_qV02KbZlfqPk_nh-AuJEy2f84ot0dY56_XLEBhs-JWS04r8oZevELGAWxdCEpTWMxwUytV60vntIkikvASqn502hrayAEKdYdfVTprDQmv1EHq6GuT-l6GE1PStgjpwc8iF_7kRpDp8vZiH1XDtU7VkUNkgjpu-Bhl3uNMynSRaiRyr5M9bvw6R2VIIv1RlZGbWW2n3CNxvTjFTWogRSSmORizqxcDO8xtUqNSGhzo5rR8ngJMQcSjK6y2GoS_Om9Jej6mrBpeztDcUD-ybtNz_Qk9jLThLZoPPcIg_NKssg.jpg"
       },
       "quando": "2026-12-15T10:50:29.434823+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de Som Bluetooth Inova com Relógio, Despertador e Luz RGB",
+        "preco_de": 125.0,
+        "preco_por": 63.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB77579125",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-bluetooth-sem-fio-inova-branco-com-despertador-radio-fm-relogio-led-luz-rgb",
+        "MLB77579125"
+      ],
+      "msg": {
+        "id": 202013,
+        "canal": "grupodepromocoes1",
+        "texto": "PRA ACORDAR IGUAL PROTAGONISTA DE FILME\nCaixa de Som Bluetooth Inova com Relógio, Despertador e Luz RGB\nDe R$ 125 Por R$ 63 à vista\n💥\nLoja Verificada no ML:\nhttps://meli.la/1J8sb7r\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Nz--oQANn_TMELuo8qwfutJ69Xbx4S-Xk0t8t7Jqp_64IfYsUaO0HobeddWLFx3C-diNiMTq-bTY4IvuO4cKQnEV6tmNMawMKn_o7BCKKX2ylXNz4PSQoxNXO7Ufk32stJSD8GsGBDA67V2F8hyHc6Xellcsz8DvK5N-BtT6MnxE-Q-fMC40X0jKb594p9oDXNytw-DeBfHp_bir_Pt77HzFxRD1AntEfh-qBRF5k5yKVmXm1wIlob4bVfeu39FgcGLfRjuZ9Os2mmu6jcJeZdSfhkj4RYuPX9ISp6jaaAfY2BILbh_TJ8XX7vqgBD3wyYofj0O5IKXziez-vsgcKA.jpg"
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
     },
     {
       "dados": {
@@ -559,6 +580,29 @@
     },
     {
       "dados": {
+        "nome": "Carregador Portátil 20000mAh Bahrein Power Bank Universal Power Bank Carga Rápida",
+        "preco_de": 108.0,
+        "preco_por": 65.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB24099360",
+      "loja": "mercadolivre",
+      "dado": [
+        "carregador-portatil-20000mah-bahrein-power-bank-universal-power-bank-carga-rapida-com-display-bahrein-compativel-com-todos-celulares-iphone-android-ios-apple-xiaomi-samsung-motorola",
+        "MLB24099360"
+      ],
+      "msg": {
+        "id": 202016,
+        "canal": "grupodepromocoes1",
+        "texto": "VÁRIAS CARGAS NO BOLSO\nCarregador Portátil 20000mAh Bahrein Power Bank Universal Power Bank Carga Rápida\n❌\nDe R$ 108\n🔥\nPor R$ 65 à vista\nLoja verificada no ML:\nhttps://meli.la/1SBYMAa\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/ptWxxl9XJoNl_IXmSNOZFyiNQcVkr9rhtyfxTMn1YXHS51LVxT3CXzzdMUKEFFiAxEo9a1geVB8-rmqvC9uXrV7b2Cxbo4jKMYAgKPsq6cGplFZ7aZjloPkvYN3P28CMK1xIvJTlrwc2MG8cpYie1EETw_ZeEP-AEg3X3YYCUy1REfm0Jks53JnNqJFiccV1WqWVJm8DYCUsXS82RATTVWh_y1PBkFx4N5ctduEkPL6hloeKLMPYVaMObor5GasjgAdSXVr8STcRijwP3CR3MWJn12mWa9PAmSatUR98AGZRURfKG_KFXx76rIfkVxBl87-M88JxCdQdfTwKHw7epw.jpg"
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
+    },
+    {
+      "dados": {
         "nome": "Water Cooler Montech PureFlow ARGB, 360mm, Intel-AMD, Preto",
         "preco_de": null,
         "preco_por": 299.0,
@@ -628,10 +672,56 @@
     },
     {
       "dados": {
-        "nome": "Refil para Escova Elétrica Colgate Philips Branqueadora (02 unidades)",
-        "preco_de": 118.47,
-        "preco_por": 61.94,
+        "nome": "Kit 2x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml",
+        "preco_de": 149.98,
+        "preco_por": 77.52,
         "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58221688546",
+      "loja": "shopee",
+      "dado": [
+        "1614205847",
+        "58221688546"
+      ],
+      "msg": {
+        "id": 502603,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 2x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml\n❌\nDe: R$149,98\n✅\nPor: R$77,52\n🔻\n48% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/W90qbDpqC?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B",
+        "preco_de": null,
+        "preco_por": 496.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22894954205",
+      "loja": "shopee",
+      "dado": [
+        "1293222703",
+        "22894954205"
+      ],
+      "msg": {
+        "id": 502604,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMonitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B\n✅\nPor: R$496,00\n🔴\nAcima do preço comum (R$438,00): se puder, espere\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/40ioYHJPLP?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/2qWvczJe8a?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/maiBPXTqYbUxtCq5QetNJ4QRMGvfatds7-ocJM0yTfMB8Qn0Y3Z3hts9GmPqrxdbUnTjwfPhY9emwKG38YY7UVx-tzXKodNKf4qtA3vxO7K8NmsyFSSumZXR6CkuDHiuaQCy9K2pEc5iaYoKnEobu2OswQoMor9ZlszefXllxYum-vuUQsADJH72E1EdqAEuFvDCt4urArQmF-Lree8q6EhuUyIjlEdpZwsRWj069-eLR-zzeORKZNBMv_HLfAatTMntOlDOd6tLvjhWPRwJThQs0zKqA54OG02eUIdt391JVqE7yTMDL3A3618iv4UkQXKbmlTwYAF1nzaJjVgcTA.jpg"
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Refil Escova de Dente Elétrica Philips Colgate Branqueadora 2 Un",
+        "preco_de": null,
+        "preco_por": 61.94,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -639,12 +729,12 @@
       "loja": "amazon",
       "dado": "B09DD1W8J9",
       "msg": {
-        "id": 226921,
-        "canal": "lobaopromo",
-        "texto": "TROCA A CABECINHA E O SORRISO AGRADECE\n🪥\nRefil para Escova Elétrica Colgate Philips Branqueadora (02 unidades)\n💵\nDe R$ 118,47 por R$ 61,94 (-48%) à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az0LBOrm6XBvo",
-        "foto": "https://cdn1.telesco.pe/file/Y38Noo89D-runcjF2tYooEQz-pMVjPYBkeL9QzrgHUq23RLnweRMOoxmcm0JGyXxOOh0viaHuFgv-BIiBfmPe6k0PDUu0uymzYn-GFktZuJzmXBXb7zmyhtbeE6QeGmr0rZO7wpzaN58DsugfoHRW8-GSUmJO0uhwbSlXw3XN7FyBesi2GZ7BOVRaFK4VGrgAilfuIY3v1I5rKUiHi9_osa6T2rxivJR3db9nvvN__jNzaC4qC8rTrqI28KggkZNOOgQSKNxvSyhMTI20KQenIxs4q8qCkqNNjgIjEPOr8yUNVLhaOK9KljjTmDbvpLXxrWm2QHvFRQfH20BWrGwRA.jpg"
+        "id": 71776,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nRefil Escova de Dente Elétrica Philips Colgate Branqueadora 2 Un\nR$ 61,94\nhttps://www.amazon.com.br/dp/B09DD1W8J9?tag=bsc034-20\nESCOVA NOVA, SORRISO NOVO\nTerçou com desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/afLXAw5ewwrQYfRtDMhxKz5Kr5hjIS8CqXVnaY_MypqHGXQNz0bGZl0ugbOx5JrImXUUSRnwmqyL1ObvnnmJfQhG19vG7R9VmDiIPgxPoau0UFp3JwAeTNl5R3N7pyDHi6wM9nFsB0LkU4nJ9zOZ19FElFo-1mIKSgg3nISzssifwjcrOzHYYJhMGXObQa7bHgvzjmYorPK_nh8zDAWHy4S7HI9rVUPLOIYpox4J0ooVBsuZuGc3aYy0fWhH--Rf8i9xuwhYzGKAFQ8b4ZPmqVIZNo2_wbDBvr0bUHVAWWeHKn73LA7GHUDVsj5jamTQqrx7w4FMUmlEYqTwmen3dg.jpg"
       },
-      "quando": "2026-12-15T11:00:22.468168+00:00"
+      "quando": "2026-12-15T11:20:17.221291+00:00"
     },
     {
       "dados": {
@@ -662,16 +752,16 @@
         "MLB67534408"
       ],
       "msg": {
-        "id": 226914,
-        "canal": "lobaopromo",
-        "texto": "O CAFÉ FICA QUENTE E A TEMPERATURA APARECE NA TAMPA\n🫙\nCopo Térmico Inox Café c/ Display Digital\n💵\nDe R$ 74,99 por R$ 32,26 (-57%)\n👉\nhttps://meli.la/1eBtS1F",
-        "foto": "https://cdn1.telesco.pe/file/tdZZ6Zh7RtWP05R4TPZGlBMU3bmVQclyELRumaokTNCgt5BH8pb4QbIHbI8lhfAgUJLn0_IDJWd8SosJn7-ReaedP0Cy8JM-8o37kSEcUkEs37V7T4WiQiMx0xoGKPGiwvnN41Nn3_6OPgVr3YmjSS95gYDxZ4eQH4mzSmIIdSi04m1CQU3xotqnADNWKWTOV5YmWMe1iO1GXxqiF3SszSUMd3S0srCToGQFl_iIb7_EGxx52E9ed2UX-192q_iO7-TG_l1QmNkefclLEqTcaWu99hrs7TC6SrEVGTFQOZcwkqqqqcpBaUVlC-UyO6lm8cwqUmEx18FbjoFUO84uWw.jpg"
+        "id": 502601,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCopo Térmico Inox Café c/ Display Digital\n❌\nDe: R$74,99\n✅\nPor: R$32,26\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1wZyFEW\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Scqrb2FsDza5f7Ojxgj3JC19PCiVy2bMLxbgZ_NwrROpxPDraQ_qKhNroe-Obe0lGDRfkw20CHWOdEMbnahZJjYsLa1WqgJYEWpGhLMwjHDt9CvIvvu_8ZQcPp3351AaGo8YOiQ0rMYfu3oe5SZxxrQyOAHv4tLgGO3yCK8bAlxhNwDA9sx_aExayAQqspbUX8cLJppOdeb8iNpCbjqXxjiGR2p3g9Tt51caqSRNLSJ1hbeHEleAl4KgcYawZcD43UOGXeRLIi-KKQ9VLzQph79xvuU98Ho2U8y24M7qqAGGuiiOzTiM58jafgXjoyeyMEpjNkFHiDHJdQKM6Pcd9A.jpg"
       },
-      "quando": "2026-12-15T10:50:29.434823+00:00"
+      "quando": "2026-12-15T11:20:17.221291+00:00"
     },
     {
       "dados": {
-        "nome": "Jogo de Panelas Brinox 4 Peças com Fundo de Indução Antiaderente",
+        "nome": "Jogo de Panelas Brinox Ceramic Life Sirius Vanilla 4 Peças",
         "preco_de": 941.0,
         "preco_por": 436.0,
         "desconto": 54,
@@ -682,12 +772,12 @@
       "loja": "amazon",
       "dado": "B0BWVPYM13",
       "msg": {
-        "id": 226910,
-        "canal": "lobaopromo",
-        "texto": "TROCA ESSAS PANELAS QUE ESTÃO GRUDANDO TUDO\n🍳\nJogo de Panelas Brinox 4 Peças com Fundo de Indução Antiaderente\n💵\nDe R$ 941 por R$ 436 (-54%) no Pix\n👉\nhttps://amzlink.to/az0Wy06H5ziNv",
-        "foto": "https://cdn1.telesco.pe/file/IxaEFzT7bUCgx4QIGB76ut80NAh8pjPSEdWbWQCTr9jogpq33RA9GejpM8gQ_sJRHYQovUwAQlmBwYUx_Mn8pGMfXvFybdYpBTcLMA0D5gAGmSKQQFZpehswlHxU_H426stSqqdG9UYM_cMzqB_8vkKq3WrLVa1l9TS_nvflpIdJibhm4SM3FO9tZ-c3gYd6lxgqq1Jf70wGXSq0o23hjT3Jys9Ltup2ti9-hvImImrCxSKn5zJ6QW8Ebtv_3AmpKzLP3fmvc93_g9avVRe_jUQCl3VumF6ai9yJVpahBvXd4ZG4EFswKnzcDlTtqFfLtqTNheXEGoIz4JUHw1Eu3w.jpg"
+        "id": 114756,
+        "canal": "tudonapromo",
+        "texto": "TÁ PODENDO PROMO DE ADULTO ANTES DAS 9?\nJogo de Panelas Brinox Ceramic Life Sirius Vanilla 4 Peças\n💵\nDe R$941 por R$436 pix\n🛒\nhttps://link.tudonapromo.com/CGncYf6D",
+        "foto": "https://cdn1.telesco.pe/file/LlkCg3aSgPG8CH8EdbVMFOZsCAt3drP106v0MGDfEwiJuOoMgFLeIprzdK0vp6xH3qE-toalp9F3EuY4Gk5q_HFmXmQ87HnFdcUrvNJvF1xRPpZTIkqMS1zZySz3LnTxz4fNjnrv1DXvQXJ8l5JWXHXkWwdgE-_C7TTHjOG9sFcwffpuHJtNXJ261btXcDFXC0f6GS-sGM4DwWUN0HBFgffBGr39rZVB-Za9KuNCvbyZ2MRYwGmPI-3r6zepDUGCksAtPu5MtynvSJznLjEOu6jydcBSUj5B4iDWJFInRymgdtrTVorteV8roSF_43uoZ6Jf5o9FGebDDX6o9pDB6g.jpg"
       },
-      "quando": "2026-12-15T10:40:32.586846+00:00"
+      "quando": "2026-12-15T11:20:17.221291+00:00"
     },
     {
       "dados": {
@@ -728,26 +818,6 @@
         "foto": "https://cdn1.telesco.pe/file/B1R7IhOzvKH615xARTHeEK7x9E9j-P2sbj2p19VUw_VZCcln-Busa8khZbPveEnIhWlmakQspUZ7GMtYQ_rzNlezi3lm0gvMd_uUcC6Y19Hi2cRRd3iC3jQbhAAnjDKcxaE1J48mlEDRw85ZJqa98cm0UacRe0N-lmvHVrPp7IeGB0u-9LWJFbtXNHvJ1t-OEXyuDYhlMtGy3kukGMd0lAEK6ewgmCRKxcCZwJVyPEaQfeHvE-lMtG8X5j78gvIQYn_DkdVbMZfR-knIqC_BQ51LPpbuQ1Y1dyI41dbtf_Ar1ZCvAQFxUSVWi4wWdTKs5xTPhDiuE4R4AZ5FtFKGnQ.jpg"
       },
       "quando": "2026-12-15T10:20:18.270984+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Panela de Pressão Elétrica Itatiaia 3L 220V 700W",
-        "preco_de": null,
-        "preco_por": 217.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CXFC8CYT",
-      "loja": "amazon",
-      "dado": "B0CXFC8CYT",
-      "msg": {
-        "id": 71773,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPanela de Pressão Elétrica Itatiaia 3L 220V 700W\nR$ 217,00\nhttps://www.amazon.com.br/dp/B0CXFC8CYT?tag=bsc034-20\nCOMIDA PRONTA NO TEMPO DE UM CAFÉ\nGarimpo do dia: cupom e precinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/SwttMBPq8w0vR6T6o6QI6gdkUzsyK1yH7f2ttUkNBaBSaiaIv8JeGhb1D3m3TwoJrDGEK4qvoaJIq3uMWk43Gutd5i05wpn6fEu035vZ-gTQtnH14xzrPw4LTRusc1C7yniLyHdxTctj1LLC17mZqo9Q57Wu_oSU3YXlEQR_grW9Ewjm8b-kINB-wV_oBcTAuuCmSoGtp6KSVds01z3jExv2YL36jke7iYK_aQSIBhquvTaO34x-MupQl06d0r8T7RNw55qqYJv72i3gp1TmQusmH09QN-qnoVAYTsi82RvJRH2g7DdISN34SmWx_zE7n_J8CoRijnT5HvgrTFyZFQ.jpg"
-      },
-      "quando": "2026-12-15T11:10:18.348020+00:00"
     },
     {
       "dados": {
@@ -840,6 +910,66 @@
     },
     {
       "dados": {
+        "nome": "Sabão em pó Brilhante Limpeza Total 2,2Kg",
+        "preco_de": 24.99,
+        "preco_por": 17.0,
+        "desconto": 32,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0B94SLNXK",
+      "loja": "amazon",
+      "dado": "B0B94SLNXK",
+      "msg": {
+        "id": 502600,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSabão em pó Brilhante Limpeza Total 2,2Kg\n❌\nDe: R$24,99\n✅\nPor: R$17,00\n🔻\n32% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/13DnhdoL\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/P0_kRxX7RChgiCDf0ItmAkfy2inA14185xdizPpQB8UySJtaCtU9BXAegYw6dMLHsXwxv-wQEEHt175ec5G2-L8EITpioPuuVOa5VwlBDFSx1s9XJK8ChVr1BUg2fTaMHo5b_vprwfXFVyntDnUIntMOJr9SnPlorKly-qizpy_mRt73pVmoGFZ0n35pvt4JpWrNip2P1phjRw7APAHSxFuH0COuOOMdJatgruCgp3TThpLKXmOUmfG4NvepOsR-IvAZ0j8WVCQohSnb5hW_czBWpbhTnpUVvgoTGYSrUcVC9Gy2tgFtBJCRmkVyjxqTR3GEhkUAq0co0jwN93Fxlg.jpg"
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
+    },
+    {
+      "dados": {
+        "nome": "KitKat Creme de Chocolate com Pedaços Crocantes de Wafer 330g",
+        "preco_de": 27.0,
+        "preco_por": 18.0,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FMLBQ136",
+      "loja": "amazon",
+      "dado": "B0FMLBQ136",
+      "msg": {
+        "id": 502602,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKitKat Creme de Chocolate com Pedaços Crocantes de Wafer 330g\n❌\nDe: R$27,00\n🟢\nMenor preço dos últimos 14 dias\n✅\nPor: R$18,00\n🔻\n33% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/IDwjY5m9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/pIXThHG5ioxM5Y6oTIE5Tpv3Qf0syn728_H9nNfYwGNeMl2UwcTnqu5sUKmmX-VUxv99AvUnRArmcw-FwxALoP6pxp2BfUDMOb_qXiBlFjqQnibI04AiJk_5Ao8T32eJ27xT39QJIJPhItKn4OwQcwQu-EyYhgayxdhxiMWEvTHus-mYBbsIVVRcP-aqH26J3pdzYd4hW2NQPetMLp-v_oEUQJGX0eZhfOpTFHJmUxfnBB0knDkMc2Cgi0et8pXtrMFjYWTJWr7uDfWUk_KGC4FFqFUCj3ypKQP8ESPtn3Vau47PFPDycVMUjt3NY0Ykpm8ktZSjAvfn8NOV6JDsqQ.jpg"
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Liquidificador Série 5000, RI2242 Philips Walita",
+        "preco_de": 359.0,
+        "preco_por": 249.0,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08TLM8GDQ",
+      "loja": "amazon",
+      "dado": "B08TLM8GDQ",
+      "msg": {
+        "id": 202007,
+        "canal": "grupodepromocoes1",
+        "texto": "ÉPOCA PERFEITA PARA TROCAR DE LIQUIFICADOR\nLiquidificador Série 5000, RI2242 Philips Walita\n❌\nDe R$ 359\n🔥\nPor R$ 249 no Pix\nCompre aqui:\nhttps://cacadordelinks.com.br/p/0v1981sp\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/m61Wm9dZ1CnLTDn0Rmcs2BER4DCnHc48I589JGNss8OkuNHy4ZiK2lq4E_HLazfeUcrXn8dUNbCjieSD7LMLE8ZmOmkbJ0WaZ0wbA2scMwLnIUqvvrUkSww8fN-ZBQsFoV0FZfafSt4quFbxW2bb7De_xRLXpvHNNh-zj-Eeit-QAYaxlDM_EndhdG4gGrN1l_3gkkI8W-_DUzRZOj4ZP2yLAztC-RmTxtM8cMU9R46fmL-KlK8aYh4FGpDfStIu4_Fa-5GYccvLGG8b_oclQko6PYpGgrSovHG1GJYR6iLJ-W81IjaV0XWnKNG81-2_DUcC7dXZQtkepMkbkZddzA.jpg"
+      },
+      "quando": "2026-12-15T11:10:18.348020+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smartwatch Xiaomi Redmi Watch 6 Active Tela Amoled Global Preto",
         "preco_de": null,
         "preco_por": 293.99,
@@ -860,6 +990,26 @@
         "foto": "https://cdn4.telesco.pe/file/jINdzlAGltC43cTLJJdvLrWabJJvlAFo-hXVRO2pT56q8HC2gdE_CtcQZIjfTG1UgXDbOUIIdM7ixdlI0AgTNELkspQ3TnW5bQjka-6rXinn_gJ_gBnhfEl_87G1UiX1WEpR7owcu4ew6WVjBnY3luZnXnvMrc-oyWp0z237IoY9-VZa8nomO97TxQPQnXpgURZy-fJxZnrYnCEdGCAqSfN7bpbOOy_-ty9DyTo65Sjpw9kSeF_K_s7BpdEom2l6c3gUj6gubnxQBEYqKEmzWqMtzR78sZAR5hKGt5k1FEzmKSyaCT7Cv6GNAHXV6j2Vp0ldYy4kF-78xj0nUWRefA.jpg"
       },
       "quando": "2026-12-15T09:40:17.170226+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone OPPO A5 Pro 5G 256GB 8GB RAM Rosa",
+        "preco_de": null,
+        "preco_por": 1889.11,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FTFVQ3SN",
+      "loja": "amazon",
+      "dado": "B0FTFVQ3SN",
+      "msg": {
+        "id": 71777,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartphone OPPO A5 Pro 5G 256GB 8GB RAM Rosa\nR$ 1.889,11\nhttps://link.amazon/B0482uXxF\nTELA GRANDE PARA ASSISTIR E ROLAR REDES SOCIAIS\nTerçou com desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/tBouWKtzIYe7sqnDMNBKdQNDJbVLl5dIH4c-kwlr-ynuOCDTpzrgBELnfHCiNYoNbs1DGPMM4tkahYHE5G59wRS1w6KgQ3B_owFpvumESjiUtqZDiVzkqv8c95rr3CsXfuw91RrGzPOCSve3ZmigPAWPqxfq21qiRFZWYCf3l4JsUZxTGZBI3Y0k8seL1Kqq4eyON-QkXZeriyDchdhBgmyA4QRhGDt1sfProdjrLiBYbCixvirl5a554EHwgmX2tAuOB8lhX1ssYD3yQDYh788vKW0pmT6WGOTElRqU0-rqM0YIaB82-xdhpprFKIjBtj2Te_t39kSaHhGWzM-oBw.jpg"
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
     },
     {
       "dados": {
@@ -969,6 +1119,26 @@
     },
     {
       "dados": {
+        "nome": "Panela de Pressão Elétrica Itatiaia 3L 220V 700W",
+        "preco_de": null,
+        "preco_por": 217.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CXFC8CYT",
+      "loja": "amazon",
+      "dado": "B0CXFC8CYT",
+      "msg": {
+        "id": 71773,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPanela de Pressão Elétrica Itatiaia 3L 220V 700W\nR$ 217,00\nhttps://www.amazon.com.br/dp/B0CXFC8CYT?tag=bsc034-20\nCOMIDA PRONTA NO TEMPO DE UM CAFÉ\nGarimpo do dia: cupom e precinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/SwttMBPq8w0vR6T6o6QI6gdkUzsyK1yH7f2ttUkNBaBSaiaIv8JeGhb1D3m3TwoJrDGEK4qvoaJIq3uMWk43Gutd5i05wpn6fEu035vZ-gTQtnH14xzrPw4LTRusc1C7yniLyHdxTctj1LLC17mZqo9Q57Wu_oSU3YXlEQR_grW9Ewjm8b-kINB-wV_oBcTAuuCmSoGtp6KSVds01z3jExv2YL36jke7iYK_aQSIBhquvTaO34x-MupQl06d0r8T7RNw55qqYJv72i3gp1TmQusmH09QN-qnoVAYTsi82RvJRH2g7DdISN34SmWx_zE7n_J8CoRijnT5HvgrTFyZFQ.jpg"
+      },
+      "quando": "2026-12-15T11:10:18.348020+00:00"
+    },
+    {
+      "dados": {
         "nome": "Bloco Sanitário Fresh Power 6 Lavanda 2 Unidades Harpic",
         "preco_de": null,
         "preco_por": 16.91,
@@ -1052,26 +1222,6 @@
     },
     {
       "dados": {
-        "nome": "Liquidificador Série 5000, RI2242 Philips Walita",
-        "preco_de": 359.0,
-        "preco_por": 249.0,
-        "desconto": 31,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08TLM8GDQ",
-      "loja": "amazon",
-      "dado": "B08TLM8GDQ",
-      "msg": {
-        "id": 202007,
-        "canal": "grupodepromocoes1",
-        "texto": "ÉPOCA PERFEITA PARA TROCAR DE LIQUIFICADOR\nLiquidificador Série 5000, RI2242 Philips Walita\n❌\nDe R$ 359\n🔥\nPor R$ 249 no Pix\nCompre aqui:\nhttps://cacadordelinks.com.br/p/0v1981sp\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/m61Wm9dZ1CnLTDn0Rmcs2BER4DCnHc48I589JGNss8OkuNHy4ZiK2lq4E_HLazfeUcrXn8dUNbCjieSD7LMLE8ZmOmkbJ0WaZ0wbA2scMwLnIUqvvrUkSww8fN-ZBQsFoV0FZfafSt4quFbxW2bb7De_xRLXpvHNNh-zj-Eeit-QAYaxlDM_EndhdG4gGrN1l_3gkkI8W-_DUzRZOj4ZP2yLAztC-RmTxtM8cMU9R46fmL-KlK8aYh4FGpDfStIu4_Fa-5GYccvLGG8b_oclQko6PYpGgrSovHG1GJYR6iLJ-W81IjaV0XWnKNG81-2_DUcC7dXZQtkepMkbkZddzA.jpg"
-      },
-      "quando": "2026-12-15T11:10:18.348020+00:00"
-    },
-    {
-      "dados": {
         "nome": "Travesseiro Cervical Ergonômico de Espuma Memory Abranuv PRO2.0",
         "preco_de": null,
         "preco_por": 157.98,
@@ -1112,6 +1262,29 @@
         "foto": "https://cdn1.telesco.pe/file/e569GcZsXrCUO63OzlkYNBn6kT1GTsPi4FPmXso3BaJCdNFOXE7UGX7YXYLQbKOULFrqZAlD9vtLiZgidzobwWM-YO4rmwYjkPqs2LkLz3oq5SasdfGMpPSSMQH5CAhLwEDpJEGgpJEOWCpR4ti2U9Pcd8tuZhneT9xFVnITa1ySNTNTAcrI5-n8iDH2IVnA_o4U7nPWydv6goWQ0NWgdn2bm_UlcO_BIyGZLTUuLc5EwEgRTN8nmyEynAowOW6kVukSd19Dek5_XGumnbGAsmt4Rj9Ghh40Pr6Bl51VL1nduwMr8NOLpLYQT5OZsGpK9ypLv6wtQOYaOZUdmyOt-g.jpg"
       },
       "quando": "2026-12-15T10:30:18.898623+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Régua Extensão Elétrica 6 Tomadas Filtro Linha 10a Cabo 1 Metro",
+        "preco_de": null,
+        "preco_por": 18.0,
+        "desconto": null,
+        "cupom": "OPAECONOMIZEI",
+        "descricao": null
+      },
+      "chave": "ml:MLB48564616",
+      "loja": "mercadolivre",
+      "dado": [
+        "regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro",
+        "MLB48564616"
+      ],
+      "msg": {
+        "id": 202008,
+        "canal": "grupodepromocoes1",
+        "texto": "Régua Extensão Elétrica 6 Tomadas Filtro Linha 10a Cabo 1 Metro\n🔥\nPor R$ 18 à vista\n🏷\nUse o cupom:\nOPAECONOMIZEI\nLoja Oficial ParosFlux no ML:\nhttps://meli.la/2dLd4HM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/FlXtJIA2EeR1trl6GVvpRUkMLqZ66U2-frQn1ekq07EFM8KcygBz-6UtCJT_aUzWlcp9KqMaF_S4DNX4s5tusKzgB9BEAYRyxvyHZmycIZPSwbdlP0x0ODj_XBSFkfRoMvMO3bFN4RqQvsKLHxNTY_lCvC98p5AibHlI29TY5_E8BAjNJrrgZD06FI1mok1yFmPzrXPpawb-GOE3Cf4p9mjxLPF6MLHs2Kt6QxBGotbDf7DX3Y1ZEiU78uIcWL8T_WivpGWBUMp2v_0uC7iU3IRrWpJepwkM3EWsbJNXaJlNJzVerLwKZ6FLGrQ9531L1eWF6VL_x2xJeqpDP-u0kg.jpg"
+      },
+      "quando": "2026-12-15T11:20:17.221291+00:00"
     },
     {
       "dados": {
@@ -1368,7 +1541,7 @@
     "ml:MLB81754706": "2026-12-11T23:20:16.210789+00:00",
     "ml:MLB58012436": "2026-12-11T23:40:32.874200+00:00",
     "ml:MLB85063602": "2026-12-12T00:20:19.849830+00:00",
-    "ml:MLB74952764": "2026-12-12T00:40:16.761226+00:00",
+    "ml:MLB74952764": "2026-12-15T11:20:17.221291+00:00",
     "ml:MLB19533185": "2026-12-12T01:00:20.647634+00:00",
     "ml:MLBU5035563621": "2026-12-12T01:20:19.594078+00:00",
     "ml:MLB38650498": "2026-12-12T01:50:19.272042+00:00",
