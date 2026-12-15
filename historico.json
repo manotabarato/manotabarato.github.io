@@ -9,17 +9,16 @@
     "achadinhos": 58483,
     "ninjaofertas": 46743,
     "ofertasrelampago": 61953,
-    "ofertasdodia": 502944,
+    "ofertasdodia": 502951,
     "cupomorg": 612,
     "tudonapromo": 114903,
-    "promodeal": 72007,
+    "promodeal": 72010,
     "grupotempromo": 239892,
-    "grupodepromocoes1": 202260,
-    "lobaopromo": 227332
+    "grupodepromocoes1": 202261,
+    "lobaopromo": 227337
   },
   "postados": {
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "6585168461": "2026-12-08T20:20:19.736587+00:00",
     "B0DKP797BX": "2026-12-08T20:40:20.973392+00:00",
     "B0H2FK4R5D": "2026-12-08T21:00:31.887401+00:00",
     "B0GMY6MCC4": "2026-12-08T21:20:19.290089+00:00",
@@ -339,7 +338,8 @@
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
     "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00",
     "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00",
-    "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00"
+    "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00",
+    "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -387,8 +387,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1807,
-      "aprovadas": 1016,
+      "lidas": 1812,
+      "aprovadas": 1020,
       "postadas": 60
     },
     "tudonapromo": {
@@ -399,8 +399,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2271,
-      "aprovadas": 1261,
+      "lidas": 2274,
+      "aprovadas": 1262,
       "postadas": 17
     },
     "grupotempromo": {
@@ -411,23 +411,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2140,
+      "lidas": 2141,
       "aprovadas": 1020,
       "postadas": 41
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3728,
-      "aprovadas": 1832,
-      "postadas": 113
+      "lidas": 3733,
+      "aprovadas": 1836,
+      "postadas": 114
     }
   },
-  "ultimo_post": "2026-12-15T20:00:29.628786+00:00",
+  "ultimo_post": "2026-12-15T20:20:18.043022+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
@@ -435,6 +431,10 @@
     {
       "loja": "shopee",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
@@ -578,6 +578,26 @@
     },
     {
       "dados": {
+        "nome": "Dove Sabonete em Barra Original 90g 6 Unidades",
+        "preco_de": 37.0,
+        "preco_por": 19.0,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07LFFGZ93",
+      "loja": "amazon",
+      "dado": "B07LFFGZ93",
+      "msg": {
+        "id": 114902,
+        "canal": "tudonapromo",
+        "texto": "3,30 CADA SABONETE DOVE\nDove Sabonete em Barra Original 90g 6 Unidades\n💵\nDe R$37 por R$19\n🛒\nhttps://link.tudonapromo.com/QJBuBr4N\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
+        "foto": "https://cdn1.telesco.pe/file/scFs4hDfa6Z8FcSiNT-VatRldCsZCURSBlUyDc86ted-f9es4AUI559bXbeAiN1mTACR54DydxxWYEu2SE6MrD-CgHkHOZolhZizC_oUu5yL7PwaxT1sqUbX6objYTJ0t01N3o49oNOYZMVYEHDjACDZ6WS8v6qhfw8U1r5e4Zxt7FR_Eq4JEboxGei8eO_PMFnYDPPkTR5lRCqdowpz31Yu4dJYVQ5B-7uwOFtj7Bb_1C1AU0wqJOIVpALDj88-dIxxDREZdrd9UrKm6_1S5JX13sm6r6X6Jn5IQPeTD7tEqouRWlXx9RQABZR8R1hX4ebeujVQxigDJo_3mkWdaw.jpg"
+      },
+      "quando": "2026-12-15T20:10:16.579514+00:00"
+    },
+    {
+      "dados": {
         "nome": "Headset Fnatic React Preto",
         "preco_de": 420.0,
         "preco_por": 240.07,
@@ -598,26 +618,6 @@
         "foto": "https://cdn1.telesco.pe/file/L1qqlUcfK0rgxpT2cxMTvEP4_IaIH_a-FIZ0c3W3KyOF7tZBiG1fue0VbagLLg-6RYp64mJmOifKq0V_kyUU7c-yFbS2eVZnXCKvhFY8ihZAlyqCMIRHrnVEz3WYpunnaWoHAh4f4s2_3i-veXWLVWJ7PWStFRykSJXdivalJ-BYDci-VOU9maN-xYkyRaIrAPC4WfR2gnKNjXaxYZ79pGsc3hDuSrW_8KqkRfc7Ev4JUGqnO4ESMtDSlhWAAQePzgjH7mrjr7-Ezxz7at15k9J-nJX7NHZMqgdYixs8nTOB-MWbgWqjhGA6XNZBMqwzlniChLk_h4X-f503-zxyPg.jpg"
       },
       "quando": "2026-12-15T19:30:37.482329+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Dove Sabonete em Barra Original 90g 6 Unidades",
-        "preco_de": 37.0,
-        "preco_por": 19.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07LFFGZ93",
-      "loja": "amazon",
-      "dado": "B07LFFGZ93",
-      "msg": {
-        "id": 114902,
-        "canal": "tudonapromo",
-        "texto": "3,30 CADA SABONETE DOVE\nDove Sabonete em Barra Original 90g 6 Unidades\n💵\nDe R$37 por R$19\n🛒\nhttps://link.tudonapromo.com/QJBuBr4N\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
-        "foto": "https://cdn1.telesco.pe/file/scFs4hDfa6Z8FcSiNT-VatRldCsZCURSBlUyDc86ted-f9es4AUI559bXbeAiN1mTACR54DydxxWYEu2SE6MrD-CgHkHOZolhZizC_oUu5yL7PwaxT1sqUbX6objYTJ0t01N3o49oNOYZMVYEHDjACDZ6WS8v6qhfw8U1r5e4Zxt7FR_Eq4JEboxGei8eO_PMFnYDPPkTR5lRCqdowpz31Yu4dJYVQ5B-7uwOFtj7Bb_1C1AU0wqJOIVpALDj88-dIxxDREZdrd9UrKm6_1S5JX13sm6r6X6Jn5IQPeTD7tEqouRWlXx9RQABZR8R1hX4ebeujVQxigDJo_3mkWdaw.jpg"
-      },
-      "quando": "2026-12-15T20:10:16.579514+00:00"
     },
     {
       "dados": {
@@ -983,6 +983,29 @@
     },
     {
       "dados": {
+        "nome": "Chinelo Smile Flip Flop Ortopédico Em Eva",
+        "preco_de": 195.7,
+        "preco_por": 76.8,
+        "desconto": 61,
+        "cupom": "DESCONTODOML30",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3662446185",
+      "loja": "mercadolivre",
+      "dado": [
+        "chinelo-smile-flip-flop-ortopedico-em-eva-frete-gratis",
+        "MLB-3662446185"
+      ],
+      "msg": {
+        "id": 227335,
+        "canal": "lobaopromo",
+        "texto": "ESSE AQUI É CONFORTÁVEL DEMAIS\n🩴\nChinelo Smile Flip Flop Ortopédico Em Eva\n💵\nDe R$ 195,70 por R$ 76,80 (-61%) ou R$86,80 em outros meios\n🎟️\nCupom:\nDESCONTODOML30\n👉\nhttps://meli.la/19Hijyq",
+        "foto": "https://cdn1.telesco.pe/file/AOhOMJ-BjCFE7kFurQyMTunb4VknaX9m_4y6A_5G8SbR_8UVFaozBE2OAOC_KNxWB6u-WxI9mQ3wHeOOnJeK_oAOF8W7JT0zfRGhgV4jA0agyAAdA05iSQ2U7nqAlORLvXAqJ9q-RsxC8iU70TxLY7vmkYMAAYH4ZzpPMM8SaLFZYJ2VaZwtAxhunDldCti8PYS0fY67CR93pLp1VVmdToHa9ixvlZpqv9BVqW0MID2c_GAX6wpo7BQhi8BveXULHXwOIazCGBnjtOJAX0MqJ-nOOwsMb_4hQYloXl0_F9XrLuBbsGLgrewG2cxOckotkNtK9t-hni0GnQ0zLu3z4g.jpg"
+      },
+      "quando": "2026-12-15T20:20:18.043022+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Masculino Eau de Parfum Azzaro The Most Wanted Intense 100 ml",
         "preco_de": 909.0,
         "preco_por": 527.53,
@@ -1210,6 +1233,29 @@
     },
     {
       "dados": {
+        "nome": "Capa Protetora de Colchão Elástico Impermeável",
+        "preco_de": 78.0,
+        "preco_por": 26.0,
+        "desconto": 67,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4002919471",
+      "loja": "mercadolivre",
+      "dado": [
+        "capa-protetora-colcho-box-casal-padro-matelado-impermeavel",
+        "MLB-4002919471"
+      ],
+      "msg": {
+        "id": 502945,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCapa Protetora de Colchão Elástico Impermeável\n❌\nDe: R$78,00\n🔴\nAcima do preço comum (R$26,00): se puder, espere\n✅\nPor: R$33,00\n🔻\n58% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1XYVQMX\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/NGma-Mj3uMWfQdpvK7Z5pWm1wWHcZGn2YL4xZHPINNkpVBG6kM3dUEuTqiOdaU8CBewuHVMCPSC-lFoCdqQAct4LC9aNnSoboQ_ZvtComDaXS12zN0qaQ8JuW4ADiArFMfyHjO2img7CNIJPim2YemVdkCTuCxwB1IjwM3_gF3vqO81K5Q3wxf1e7ivtBaa9Kwz95REA8WvxCi3rWAVdHUbcPX0RuypoN9cDLKISANnTG2d8UuevI2HoA9SO-qW822ecqY55GFqWkopVZHwVQXdNeKUGYrmT1urc4XYW5nC_cWUJWyD4ZeHbj8yhU4zaUZ7VBNl6G-mR6xTHOJ_jjQ.jpg"
+      },
+      "quando": "2026-12-15T20:20:18.043022+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smart Tv Monitor 43'' Samsung Fhd LS43F6000FGXZD Tizen - Preto",
         "preco_de": 2998.0,
         "preco_por": 1489.48,
@@ -1299,6 +1345,29 @@
         "foto": "https://cdn1.telesco.pe/file/krhIvkj9wIxpMzC5oIUaKoP550edBt32jxr6zPk-HdXOgEHnB5Vqkk50dOAKxMT2jh7m9qebaxvqZ47FwrZ_-TRQQQWllh0G9nw4wRRqzjC1NukhEoT5aF7370Rd4vvZ1CGWpNkHIs49_ubcCFQ3I67qghqoRo4EWSXWL4PgZmf42CKQ5tVKup2tiaPFM1C-713hBAkOa_rXxpIAsV9YOEfDZepjE1B1f4SpWsddiinVPeqBDfgh7ZXpqDTknZBDhLlEa46fg8FJc5SYzvOXATgX6EMB9lY1QxpQmPFSNZ86JV4intUxagdWUl8rPkt9KJaVNK0Llxrqe5DUttw8Iw.jpg"
       },
       "quando": "2026-12-15T20:10:16.579514+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit com 5 Pares De Meias Divertidas Sortido",
+        "preco_de": 109.0,
+        "preco_por": 47.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4435778346",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-pares-sortido-de-meias-divertidas-personagens-e-series",
+        "MLBU4435778346"
+      ],
+      "msg": {
+        "id": 502949,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 5 Pares De Meias Divertidas Sortido\n❌\nDe: R$109,00\n✅\nPor: R$47,00\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2VNhxvA\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/qFBNAIu9FYadUKw-6D8v5Oqcg6SFvnuZAPO2dQx-7H_6nlATZtX5j5CK9Tfem9nskeVVn0qbcT1YVBHaHGe5UsYOm6cRjhKJUSk0nYsKy2e9_PXtpjoFRMkt8GvZoLOowvOU4d7JcdiOfL-v7u4CgX70X6tJa_8opVlyCHEVrrTowM_wfs8L82LMD-5QW3ucCEPwxDM_JUFLLQ0dmVP-PrKxkZkKQ--X6aOED6cD_Og41kVihox6403Zse5hTqQGwwe_zbVIcYaxSleiqi-QWENmRhP75_9aSr-zWtxwZ0MrYl5D-1uq9KmqpTTeR5pE11q7Cq01ifq9kZbtwqCxdg.jpg"
+      },
+      "quando": "2026-12-15T20:20:18.043022+00:00"
     },
     {
       "dados": {
@@ -1904,6 +1973,26 @@
     },
     {
       "dados": {
+        "nome": "Carga Gillette Mach3 Sensitive com Aloe 8 un",
+        "preco_de": null,
+        "preco_por": 37.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07F3CJZJW",
+      "loja": "amazon",
+      "dado": "B07F3CJZJW",
+      "msg": {
+        "id": 72008,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCarga Gillette Mach3 Sensitive com Aloe 8 un\nR$ 37,99\nhttps://www.amazon.com.br/dp/B07F3CJZJW?tag=bsc034-20\nBARBA LISA SEM IRRITAÇÃO\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/eQu9ImFaiXbJ-BHfXbQy7qy7pGrtAfZXnljSrTB5o_579F7Fr0j31Qf8GrzF3ECFUH6jy0kQdsPz_XHH65XFcMpwZBFJILA1BbwcfUrhGxjB7Bcspaxt_VcF1gXrMMuqliqKSy8jUvYQ5kH7B0u421lw5VBbdhc90FRZtN2fNqcbK0TsYQShc7_5b8HOpgl24v623IK6-RjThC6ak5y02G7UwVAzWWzpLTcvpoyUdLFQiDQ2L7-B6NiDasiL6ZQ1v65zu0JmQmldX3jgM_gR6c38T0wP82-knkAbQpjvjLk_fx53qLwNKAz55ccue35gW7MW_iFlIdG83ID6nFkrqg.jpg"
+      },
+      "quando": "2026-12-15T20:20:18.043022+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
         "preco_de": null,
         "preco_por": 534.47,
@@ -1987,26 +2076,6 @@
         "foto": "https://cdn1.telesco.pe/file/vQmluxbHU6lj6znHGiCCJLNMZzPeIlD2Ue5-MYcQb3FgW_ridTSUkCCmRAHYh-H-N44-ELozo65Yl946rE4fxAV5smVKlPIhEG9W8NrdEPMKT3g5XW_B51DtIoIpSaHldODiGv8cSAoduKyxc97Er-Hn_DOAtmcKQ3hoDb-tgRARIWJGVVIq642Jn8vhFriVNPlQHfC2UL9FsEO8AFG12dGkU2P2hGRt39v7DQwi_ie92d3KmoMgp5UvenCVNsz7cfBvYTAg4SojJPO_0eVhbHYL8g5ng5KB_e2UvFZmMcb4sUpO6yFOR0-Sp_jTx_ufDq3ys5GNRhPzWyl_DfMecQ.jpg"
       },
       "quando": "2026-12-15T19:10:21.365080+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chinelo PLC 2.0 Masculino Polo London Club, Slide Nuvem Anatômico Confortável",
-        "preco_de": 229.0,
-        "preco_por": 85.0,
-        "desconto": 63,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FD914TYK",
-      "loja": "amazon",
-      "dado": "B0FD914TYK",
-      "msg": {
-        "id": 502709,
-        "canal": "ofertasdodia",
-        "texto": "💥\nChinelo PLC 2.0 Masculino Polo London Club, Slide Nuvem Anatômico Confortável\n❌\nDe: R$229,00\n✅\nPor: R$85,00\n[no pix]\n🔻\n63% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/dgRuOK9g\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/LN0XVVRAPPmTaE_nF3i9MjxWIjXCTrqFJ67Vx4TroNJAtTPX9TAYQDe_F5aAGcPQHwEQexFbDTQNuD7I53-jU3unHVDOx3ErHJGO9yQ_WWvZMXMKyEImsidxCM5FPs0KMGXQuN0_CT1OcT-ByXgIXhC85CjK-hjijvy80DAK_3HsNPfhhBQF7L03Flznijk1mK_oWMy1JL8Y05ldAlFrantaUdArL7P-e_lielR7cUi-eq7J4GzShl3TSxkfA2ek458P9iLOBtrOEdTqCpkQMNw7ppNtMJH_T6y4n1YbfzCUypTAeGOAXl-qllWJXe7uUWwoNPbVwp_A21jdwlHPRA.jpg"
-      },
-      "quando": "2026-12-15T14:10:19.175292+00:00"
     },
     {
       "dados": {
@@ -2127,66 +2196,6 @@
         "foto": "https://cdn1.telesco.pe/file/Myx3Asl5Cn-62i60R7Fe47inGI8A_716vrnjp-yl1bBN6xYU6YsLASnRCC4oblzByYI1VzH-kooIfM1jO_Hr395g7KdgUQI18lMHYbdmbDlb7EgxhrWIQ3ZSVBgUZqiZhYTOoBZfIIAjHu2vjv7JY_UIXKmQWXbIaEbWmhosZ8msC1OnDJT3T0UABVBO8g_zdHLRFCFq_soh0Pwu_BnRCRAMhMxExMIHJQyeHHaIaDZGPkLwZcTGjEclI0lWjDb5A1lGAtpYTJLoea9nrXNgnzaphuq0DKMEMr7CoXtq7bmOn9yGdfmT57fCdNtKyl6L9RJdEnJ13z4ZzwioGLHhUA.jpg"
       },
       "quando": "2026-12-15T18:10:18.108127+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cif Cremoso Limpeza Milagrosa 450ml Limão",
-        "preco_de": 22.44,
-        "preco_por": 12.34,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07DTVN39B",
-      "loja": "amazon",
-      "dado": "B07DTVN39B",
-      "msg": {
-        "id": 227273,
-        "canal": "lobaopromo",
-        "texto": "TIRA ATÉ A GORDURA DO FOGÃO SEM SUAR\n🧹\nCif Cremoso Limpeza Milagrosa 450ml Limão\n💵\nDe R$ 22,44 por R$ 12,34 (-45%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0fUQhWAwhMB",
-        "foto": "https://cdn1.telesco.pe/file/dX2anUxUH1uXwKaBH1teqEBh3sfN059Ic7xiIt79Yil1-hyQDed3XZJ6M3Q1bQrDH-SIxlgjMk2GRL6HVJXFM6ZMOO3ZCy0FtUwkuR3Z3rT_My9D_WLIvW9FB1Qzam3tAsxUFpwmvsd2xdeqzUGTRfwmie0J7IJnJbakAJmxNrwXYBy8_n3_1BObLwBNb-3v3xBxqyd_OzI_lj_a8jxDV1vGVQ0xPF-Dcw5RxkB_8cOQnS28E9TcgF6AEQXNTd3ScoxaB8O3kZ4Wjvmj-NkRFUAt5uZEkb0vGvotRgMxnga7MXKm-ywf8WsyTdJaxQUz5b8mQbt3q6NAM0ymm4CBZA.jpg"
-      },
-      "quando": "2026-12-15T19:10:21.365080+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gabinete Gamer Redragon Harry Potter Magic Trunk",
-        "preco_de": null,
-        "preco_por": 614.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H4NT25PN",
-      "loja": "amazon",
-      "dado": "B0H4NT25PN",
-      "msg": {
-        "id": 15304,
-        "canal": "achadosdotb",
-        "texto": "💻\nGabinete Gamer Redragon Harry Potter Magic Trunk\n📉\n25% OFF\nR$ 614,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/vwm\n✨\nColaboração oficial Warner Bros. e Redragon com tema Harry Potter\n✨\nDesign compacto que reduz altura ao posicionar fonte na frontal\n✨\nConectividade USB 3.0 de alta velocidade no painel frontal\n✖️\nPosicionamento frontal da fonte pode limitar comprimento máximo suportado\n✖️\nDesign compacto pode restringir espaço para placas de vídeo grandes",
-        "foto": "https://cdn1.telesco.pe/file/ikPDmGh2VSj2NO01m1q7vAuXHKO24aHXZ_pdRy1WghyXa9hN7uOqh5vtYRWpH5vDmSQbrowcYzNwuBDKwmH88BK4ajJ3e43McmcyfFexJbFkJQ2B1CqkYsTul7Rs5jgZ9h4B_H3jth1eGZI9vzwnBpiMLQJE-VgtMs4RpkDyLzDq1E3kDq8I7tlE9esrnFmG9_oHHepp_mA2ee1SpHWwI4IAbxEM0kUAhpFCZ6czI2yovdP3NXEA2XWZdrZt6Bn2vSpTHVL9gJj-He4IICtDhnV6Yh2GYUnjlu7ghRvvVsPwYgbGpwbYUu6k4dxXAy3pZn4YDjOc1FqTeVtnA1Aeqw.jpg"
-      },
-      "quando": "2026-12-15T17:50:17.599315+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gillette Vênus Aparelho Especial Para Área Íntima",
-        "preco_de": 44.35,
-        "preco_por": 26.6,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BZCGQSDZ",
-      "loja": "amazon",
-      "dado": "B0BZCGQSDZ",
-      "msg": {
-        "id": 227321,
-        "canal": "lobaopromo",
-        "texto": "PRA ELA NÃO SE IRRITAR NA HORA DE DEPILAR\n🧴\nGillette Vênus Aparelho Especial Para Área Íntima\n💵\nDe R$ 44,35 por R$ 26,60 (-40%) à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n↪️\nSelecione Programe e Poupe\n👉\nhttps://amzlink.to/az0BUUPJMIbqC",
-        "foto": "https://cdn1.telesco.pe/file/uxgM3IEw0dMOsfld-wB60qqYwgGRxDirUnuo-CwyHdiuyFfem87bqOks-HrW-A2WPPGaqJc80-YCHf8feMyvExlHHdH_hnzPPAV0eML7Gfi4ZC_iatoRgucGk4Q2CH9jeisOVgaHAtmt-gJBRsh8wAeG93noAS4D4uxIPSdJti8U2ANhsQtAeHq2F1EJkPSFUDHVJ5NQjhzzK6f2xs2m3diyd60-HTbiIN7-neIiAYhPi54KCrSaiDWTgDpoL78YPkDl9GQr03XQ1HGXMjSVxsBeObN3rCON-6LyGQu1-iOre9BkiJSjH3isbhFWTkuj9JGyWDkiptBE97nKkv7EdQ.jpg"
-      },
-      "quando": "2026-12-15T20:10:16.579514+00:00"
     }
   ],
   "fila_postados": [
@@ -2442,7 +2451,8 @@
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
     "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00",
     "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00",
-    "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00"
+    "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00",
+    "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00"
   },
   "threads_postadas": [
     "t01",
