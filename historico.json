@@ -1,25 +1,24 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15326,
+    "achadosdotb": 15329,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160229,
+    "nerdofertas": 160232,
     "achadinhos": 58483,
     "ninjaofertas": 46743,
     "ofertasrelampago": 61953,
-    "ofertasdodia": 502917,
+    "ofertasdodia": 502922,
     "cupomorg": 612,
     "tudonapromo": 114895,
-    "promodeal": 71990,
+    "promodeal": 71994,
     "grupotempromo": 239892,
-    "grupodepromocoes1": 202248,
-    "lobaopromo": 227294
+    "grupodepromocoes1": 202249,
+    "lobaopromo": 227303
   },
   "postados": {
     "B08HZHH47D": "2026-12-08T21:40:22.339387+00:00",
-    "B094S8TXCT": "2026-12-08T19:40:19.759859+00:00",
     "B0HFYP1X31": "2026-12-08T20:00:32.341348+00:00",
     "B0F9QV3M3N": "2026-12-08T20:00:32.341348+00:00",
     "6585168461": "2026-12-08T20:20:19.736587+00:00",
@@ -340,7 +339,8 @@
     "shopee:23693392051": "2026-12-15T18:00:23.138708+00:00",
     "ml:MLBU3933342996": "2026-12-15T18:20:16.574727+00:00",
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
-    "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00"
+    "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00",
+    "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -358,14 +358,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 908,
+      "lidas": 911,
       "aprovadas": 270,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 898,
-      "aprovadas": 457,
+      "lidas": 901,
+      "aprovadas": 459,
       "postadas": 2
     },
     "achadinhos": {
@@ -388,8 +388,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1786,
-      "aprovadas": 1008,
+      "lidas": 1789,
+      "aprovadas": 1010,
       "postadas": 59
     },
     "tudonapromo": {
@@ -400,8 +400,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2254,
-      "aprovadas": 1251,
+      "lidas": 2258,
+      "aprovadas": 1253,
       "postadas": 17
     },
     "grupotempromo": {
@@ -412,23 +412,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2128,
+      "lidas": 2129,
       "aprovadas": 1015,
       "postadas": 41
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3690,
-      "aprovadas": 1816,
-      "postadas": 112
+      "lidas": 3699,
+      "aprovadas": 1820,
+      "postadas": 113
     }
   },
-  "ultimo_post": "2026-12-15T19:20:18.175833+00:00",
+  "ultimo_post": "2026-12-15T19:40:21.932600+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -436,31 +432,32 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "ferramentas"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Furadeira De Impacto Maleta E Kit 16 Brocas 1010w Tc-id1000e",
-        "preco_de": 797.0,
-        "preco_por": 294.0,
-        "desconto": 63,
+        "nome": "Whisky Jack Daniel's Apple Tennessee 700ml",
+        "preco_de": 144.0,
+        "preco_por": 79.0,
+        "desconto": 45,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-5619491852",
-      "loja": "mercadolivre",
-      "dado": [
-        "furadeira-de-impacto-maleta-e-kit-16-brocas-1010w-tc-id1000e",
-        "MLB-5619491852"
-      ],
+      "chave": "amazon:B07T9LP2C3",
+      "loja": "amazon",
+      "dado": "B07T9LP2C3",
       "msg": {
-        "id": 227203,
-        "canal": "lobaopromo",
-        "texto": "ESSSA AQUI RESOLVE QUALQUER KO\n🔌\nFuradeira De Impacto Maleta E Kit 16 Brocas 1010w Tc-id1000e\n💵\nDe R$ 797 por R$ 294 (-63%)\n👉\nhttps://meli.la/1skyKor",
-        "foto": "https://cdn1.telesco.pe/file/VxQU4J6emegpgobDQ79rnlBhDUYZuvMDFVCDa1o7SXLLGQErwfA7gD2S9mWJt0V5Dfc7TdY4bHQAi-H3r0XgKoMl53YIZsfK04sP6r4fBCEBokqguSoTzXuX2jWa4kV2zI_cBQ9cCNTkXzpiqNrW0duNCiw-BWCTGrwQ0T9gvMAiXL1cWsR-TjworHVSJb-gZcF7yn8PIhKb3nWGT0Xu_1lju0-CgwzUq5NceQCJqkCHeu_rkPlPpo1Yp0_vBaubm5Zdho_7z4VrmDSpf8aXk4g3fktkW-glckbZwP2lshrVRMk6tz1SkCAKKKUjEeWgVCUBzRrMvMNtvg3q5QOIdA.jpg"
+        "id": 502922,
+        "canal": "ofertasdodia",
+        "texto": "💥\nWhisky Jack Daniel's Apple Tennessee 700ml\n❌\nDe: R$144,00\n🟢\nMenor preço dos últimos 14 dias\n✅\nPor: R$79,00\n[no pix]\n🔻\n45% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/IF6TFWnS\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/ZcrQENyX5TBGcpKeHZaMfrR0Jx7jya2Ih24vU1Y1cRz1OP1lIxntqbLVPZdvyyPF1ApIoax0s2q1mlfzjYj8bUkYAIByGxyjni7ecq8puhuDcdl_bhnUIysDi_2VPjIxqqwacMXgyQY0VWvdzq7Iwf2-eclPce3N_3rvrCM897u6AuAhv8QdJNraRGybdqSlvM3ngd_YgpkZLsiej-w4zFL_QkxUjF8eFmupBzBhp07losxipOVhzcOce_yKSHlHpfMB724mQskTjRok_aE-UlbF79_wQaPnFbF57o1U-JrcPHPXxuMrw9eUG8mN01jAIesfLCSbytJD4H9TrtS7vA.jpg"
       },
-      "quando": "2026-12-15T17:50:17.599315+00:00"
+      "quando": "2026-12-15T19:40:21.932600+00:00"
     },
     {
       "dados": {
@@ -694,6 +691,26 @@
     },
     {
       "dados": {
+        "nome": "Hidratante Labial NIVEA Melancia Shine 4,8g",
+        "preco_de": null,
+        "preco_por": 8.59,
+        "desconto": null,
+        "cupom": "TAVALENDO20",
+        "descricao": null
+      },
+      "chave": "amazon:B07F3823C1",
+      "loja": "amazon",
+      "dado": "B07F3823C1",
+      "msg": {
+        "id": 71993,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nHidratante Labial NIVEA Melancia Shine 4,8g\nR$ 8,59\nhttps://www.amazon.com.br/dp/B07F3823C1?tag=bsc034-20\nUse o código: TAVALENDO20\nLÁBIOS MACIOS COM SABOR DE VERÃO\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/pZvlY1KhV-CCY3JaJct7zwUETZR_hhIfcEVyzmSJXjl_GS6qzuVliufiuzqMVjlLf5gVkGESNsgQcnsZ3fPOG5OCKp4wOpjLqAmmPYwKu9DXlvXAuziIfHpk28Q_VHDSQ4pL1UIS3v8dC1Hvo-IlOeQA83ACzQc4c_fQdkydMmI7muNJE0IOQfCtHwemjU9p5if3KIoMWfr49PkEZxUhNt3X8baYLbEUmkpaBKO_QahqfUv0gr0D_j7OvtgjFpSrS9H6AJE9WmwRnfdWuBgE8vXj5N_wmzMj7pu33qmg16zS9PSrIrUSjTslAeAZEUUcLgMzPipE8Wp--z5DP9IPAg.jpg"
+      },
+      "quando": "2026-12-15T19:40:21.932600+00:00"
+    },
+    {
+      "dados": {
         "nome": "Bermuda Masculina Jeans Cargo Baggy Larga Streetwear Grafite",
         "preco_de": 119.9,
         "preco_por": 41.3,
@@ -714,29 +731,6 @@
         "foto": "https://cdn1.telesco.pe/file/hXA4eKclDbErS39oXJH0oLAcdufUOz7sr-2QzcDO_bxZEhp2SFGJ9scsGNYqLvogo2IBgupBXCV0-dNo5JLkEgDABfBmXRKhM4vbc3FwnDS_QsztN5meJRVB-LAsNXDqFxar-cKOuNQ8ewbN3GCu2-Te9e6pnkGIqf27eymVe4lEjl6Hl6iZtplC_mitBiUXgxsMpoGthchUdComcGgdpplax599tCEyc0vHY_N3OmLU8FhVw6CcG6DqMkaayaLiK2N7XYjw7gQi0wW7q9bk84is1g7mFJ-u3Rd9M-dWCJFi-xhyA5bAhci19tED1ehMmbtTSNfepUbqrqAx1SRCsQ.jpg"
       },
       "quando": "2026-12-15T15:20:17.688706+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatina Integralmédica Hardcore Sem Sabor 120 Cáps",
-        "preco_de": null,
-        "preco_por": 29.56,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB19540092",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un",
-        "MLB19540092"
-      ],
-      "msg": {
-        "id": 71988,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCreatina Integralmédica Hardcore Sem Sabor 120 Cáps\nR$ 29,56\nhttps://meli.la/2qqRBP1\nFORÇA NO TREINO, SEM SENTIR GOSTO\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/NDHn05G8jQQDlqnifNXXXW2-DslLtgZlpNaOa5nC24t55mNJgdbFGiU5TRb5xLpx8BMF1uPa-h6QPfvIdnmg2aE-V8xZ-XE8eoTmVr-peKylNRkorMKdfylic2W5HdR4j5_6MrJb8ewTh_rWL3Xr2yjV7up5_prUHwv27eCWfVZfSg2qiGFtkV3ew3F6oOpC40deUmIxXUKSNnXH3QDZ-iSl-guk8ww0xLRxAKe2Um8nzUXBJfsXnX4lbGp29R5i5MNtK5tUZqpetyNYHn8Kt-ZWmlgM9TnLEDd8bJiGczDQ5n_jGextRxl1_sxUriAG7SNTSmTYnuoO8j71TbvPmA.jpg"
-      },
-      "quando": "2026-12-15T19:30:37.482329+00:00"
     },
     {
       "dados": {
@@ -849,6 +843,29 @@
         "foto": "https://cdn1.telesco.pe/file/rQ9qS1kZIuktiEekl_AuD54jv1YYGGv3iO9zXGvwrIsB0tZGLztE0Xe9dVzOYEJNk19Abfp0kzxXIbr25506Cucb2siG166SaBC4d1OHSvxsg_X3HZoGFFGgZ4gXzQeqRBmPfOa_cHn5inLzWgNInRCup0s1MDG8Du05-FjQU7oq_ntsBHN86c9lq1xhtqUoU4B3T720ceTTmyHxASpZnQnBQBjF_XsTw8Y0qiUB5d0oth4xUwpUpDkLpbpQVyPaIKPV1txQ-A2z50NoKItdNHusIPvjVLvShiGcFjZVa2uSO4C-bl-oicoHwo_bseInxsDJroSoydmzXUwqMnG2Tw.jpg"
       },
       "quando": "2026-12-15T14:40:15.952711+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cuecas Boxer Pack X2 Calvin Klein Masculina Mas1843",
+        "preco_de": 169.0,
+        "preco_por": 68.0,
+        "desconto": 60,
+        "cupom": "DESCONTA",
+        "descricao": null
+      },
+      "chave": "ml:MLBU1649776275",
+      "loja": "mercadolivre",
+      "dado": [
+        "cuecas-boxer-pack-x2-calvin-klein-masculina-mas1843",
+        "MLBU1649776275"
+      ],
+      "msg": {
+        "id": 227298,
+        "canal": "lobaopromo",
+        "texto": "CUEQUINHA DE RESPEITO\n🩲\nCuecas Boxer Pack X2 Calvin Klein Masculina Mas1843\n💵\nDe R$ 169 por R$ 68 (-60%)\n🎟️\nCupom:\nDESCONTAÇO\n👉\nhttps://meli.la/15CrQs1",
+        "foto": "https://cdn1.telesco.pe/file/mGclmr5y1kDJfsKglbFjmI6DvI0dEoLtCOZRJQQKXP6lwDony67_INrCvm_EG-cDLh6x9raWu88CmpZgZqQxCwxnk1PRGDtEDhD52tuT_otZ2lXA4bPRUbsC87z_HROC8GQ1LSOboMndOAg7oe99Tgts9TBmt-SuiBfrJXdSE0BdLub18PjwPBC1GmS8SFiaxOTYEj0x7jEE6VOej6UB-r1c55ZHsByZFJimt4qOOTK2KM8uCX2uZ82NTjEVgJWoMWCoSiR4J6ilGBvEA39b0monG4EXPSg8O30RwfftHHCxOIWqX4G_5Me6R8XbAP_XSvDhksD5kPgKiMD93b6BPA.jpg"
+      },
+      "quando": "2026-12-15T19:40:21.932600+00:00"
     },
     {
       "dados": {
@@ -1090,6 +1107,29 @@
         "foto": "https://cdn1.telesco.pe/file/Z36pLIh975ZebmCGBEM6zfLCYotJTNClXeyXAXeLUfPgNKBqiAAhHGS8-pbKzgMD5Z9cexWJMKgPJIoUhD3wLHZHLr4wi_OefiYIRq20kd3HacdlTPhSAiYUQyXZJSvYD01yMRBMokLRCSaZ_2E9ka7h3Z52NAYauEuq3TAcWDQqygc_1yN8TzXKbT0E5-2gdK9RDL3TGBI4AVTb5HG4i047KVT3d9eHFts_AoGbEhtQ7OM5ywzruc3s_JQPZpwGtqVdCMvsr7VYLZB1hWN8kRA1GdXexLo5ty9-aa0u4nEi-AuD5OzcdzWTNd7ZVN3JSTmx2Uv3ky_4IymExyej9g.jpg"
       },
       "quando": "2026-12-15T17:30:21.894023+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone Samsung Galaxy A17 5G 128GB 4GB 6,7”",
+        "preco_de": 1427.0,
+        "preco_por": 1020.28,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:46519521632",
+      "loja": "shopee",
+      "dado": [
+        "564780452",
+        "46519521632"
+      ],
+      "msg": {
+        "id": 502921,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSmartphone Samsung Galaxy A17 5G 128GB 4GB 6,7”\n❌\nDe: R$1.427,00\n✅\nPor: R$1.020,28\n🔻\n29% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1W1Yad2K9i?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-15T19:40:21.932600+00:00"
     },
     {
       "dados": {
@@ -1612,29 +1652,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Fila Maxxi Lite (39 ao 44)",
-        "preco_de": 386.0,
-        "preco_por": 213.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4022805575",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-fila-maxxi-lite-masculino-esportivo-corrida-treino",
-        "MLBU4022805575"
-      ],
-      "msg": {
-        "id": 202089,
-        "canal": "grupodepromocoes1",
-        "texto": "O MAXXI TÁ LEVINHO PRA CORRER\nTênis Fila Maxxi Lite (39 ao 44)\n❌\nDe R$ 386\n🔥\nPor R$ 213 no Pix\nLoja Oficial no ML:\nhttps://meli.la/2G9b6eM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/gIB6c7MVSOYbmNf15utXcG-WvxZYu_GYTIa636TGnp1WQFPjRhDfnDxylnctPsNWT4nQsURdVx_jUyBEZZcd5WMRJvi8Z88pIAPqvR_fyKezPOniXL805rs0i2uesS3nHN4WaaqJD5uvZhH-LTsOqZB4PQKBkvEZ-OHaodpMlYJWoJgkVrqL3t4dN91p8KLToi3D2dWVsjy_SvyYwd_yfEis0XbgqldLFkRN0T4-dowdGHT5aowpZ2Dj5KKoPqE2Wnulrct-VcQ2U9jm4_gzVj_qudHWdn8kaKvg5j3w8GOGYgnPlYue88cPnLXh-KnnfPoO39PF6wP3R_bq7MyqMA.jpg"
-      },
-      "quando": "2026-12-15T13:40:15.625965+00:00"
-    },
-    {
-      "dados": {
         "nome": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L - Hidratação 48h",
         "preco_de": 205.9,
         "preco_por": 98.91,
@@ -1778,6 +1795,26 @@
         "foto": "https://cdn1.telesco.pe/file/dX2anUxUH1uXwKaBH1teqEBh3sfN059Ic7xiIt79Yil1-hyQDed3XZJ6M3Q1bQrDH-SIxlgjMk2GRL6HVJXFM6ZMOO3ZCy0FtUwkuR3Z3rT_My9D_WLIvW9FB1Qzam3tAsxUFpwmvsd2xdeqzUGTRfwmie0J7IJnJbakAJmxNrwXYBy8_n3_1BObLwBNb-3v3xBxqyd_OzI_lj_a8jxDV1vGVQ0xPF-Dcw5RxkB_8cOQnS28E9TcgF6AEQXNTd3ScoxaB8O3kZ4Wjvmj-NkRFUAt5uZEkb0vGvotRgMxnga7MXKm-ywf8WsyTdJaxQUz5b8mQbt3q6NAM0ymm4CBZA.jpg"
       },
       "quando": "2026-12-15T19:10:21.365080+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Maryaj Asrar, Eau de Parfum, 100ml",
+        "preco_de": null,
+        "preco_por": 89.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FPCNF4DL",
+      "loja": "amazon",
+      "dado": "B0FPCNF4DL",
+      "msg": {
+        "id": 160231,
+        "canal": "nerdofertas",
+        "texto": "➡️\nPerfume Maryaj Asrar, Eau de Parfum, 100ml\n✅\nR$ 89\n😱\n😱\n🛒\nhttps://link.amazon/B0bKVgaQr\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/KkBUuePV4Hvhdpme1PYjwBgI5HCuiG3SceOv-N09UekYIGBT6WXtWEfbmMF9naS-VbGsYUbxHT-dGCLm_O6odznVJFvgSpv5msb2KGXgexHCfcSpHtnIRGQ1XB-MoEEpK-7R2642y0lz4ls15IwweBAv7bkee_v8-V6FWXBnj4rXsQ91H8SVyrtJ_Te4nxZMS-8Gj29Ze8je8_IlT3hPn8xtD33us-IFVebilw8L6THahJAcGCuePVLVTUqr7TqLGpnTZ7J24b_UTLWB7zhygSu1O4JfJq_7rXVFaL3Zt27_c7twgSxHi0cKx7Ust7vjZ7NhK0HSMXBAShok8glRzw.jpg"
+      },
+      "quando": "2026-12-15T19:40:21.932600+00:00"
     },
     {
       "dados": {
@@ -2157,52 +2194,6 @@
         "foto": "https://cdn1.telesco.pe/file/LYtlaxd4oc9GCYfMSZYzobrS1loSX-Fq8fwRSHJZsY_si4-fo0tp6bBqvaAymOrtv8XQ_Cmb8NbPFkbd4ytZO8p2mW5CSb7StKD7QiDK-qXVTVULKXGXdMdVgyCKX24U6s-KVQnRUK9V6wo086VH8PfTu3F68gG_lOdX3LYxhdFqAm3cYuIb80HLa143-yHR-NG8JlSieJ0Mzno3fC171Ej74jQwvwI8DHc44RAMjWojUCHKqKbyhgkwgWEBrbxs-RThPdotcLgvx7ZRr4fbwEoy4CTqWebGUnEqiW2Huirne4XEVU5UAF-jYZfNZWzWQRsWySwvN_EnQgNAWPGmhg.jpg"
       },
       "quando": "2026-12-15T15:50:20.385145+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 9 Pares Meias Puma Algodão Sapatilha Invisível",
-        "preco_de": 199.0,
-        "preco_por": 60.0,
-        "desconto": 70,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3240424598",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original",
-        "MLB-3240424598"
-      ],
-      "msg": {
-        "id": 502738,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 9 Pares Meias Puma Algodão Sapatilha Invisível\n❌\nDe: R$199,00\n🔴\nAcima do preço comum (R$60,00): se puder, espere\n✅\nPor: R$69,00\n🔻\n65% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1fyfL5e\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/fWL8v4gaLKc8ojoL4kukF1phSfOPh3iLSxDt8EFuGq3S22daOZVxXBiaprbsrUpo4IU4RwFjN3BoQjrBbRUjWklDUPMZ-1Oq-eg4_QjnQ50D1ou7RF5VpFtg0HcIeAiu3UqK2GOhBvFfskaLMqAw8TyTRRByIh1FUR52iWVEx_NVo3i57mwRHtdArP-SFDGVP7_T3UQUln4iZl-DljE3JJqRSzzcYkMOF9Sdw6lASfbp1WUfjMNCgJP-t8gfGsOEiZMxCENl7a5cDWgCuyP5GPcXzeCTekA8txDe5tjTS_6bzMEzw1sApOd-HBL3NFNQ5I9GpRK3NYFVTPCCueT28g.jpg"
-      },
-      "quando": "2026-12-15T15:00:26.504089+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Fila Speed Lite Masculino",
-        "preco_de": null,
-        "preco_por": 149.99,
-        "desconto": null,
-        "cupom": "Z2MELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5937227400",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-fila-masculino-speed-lite-esportivo-treino-original",
-        "MLB-5937227400"
-      ],
-      "msg": {
-        "id": 71968,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nTênis Fila Speed Lite Masculino\nR$ 149,99\nhttps://meli.la/2wrNrPc\nUse o código: Z2MELI\nTREINO PESADO SEM DOR NOS PÉS\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/H5IDeCTI9Mnd044pCHl8msf0QK8Xp8jw7Y1xK62LjQAXWuD9nrND4kCFIYCXZI95fYky_Sc_tX-12tZ15QEHeDIayUvisrke4vUXkKDKcjsx_s6U4tzB_CC6m5SKs1bxNSs6uyf--RUnKYz6mfjrrwHM3X5yFXO7jtE4k0ciSz7tNaRYrpQbhGKnsJK_YtQDoDdleIZp5g6UY9MEPxhdIy8H1ABc_zhPCIdRLPHGfsuSpDInLhOAV6uUUmDbM7Pm-RwSAYCG-fbcpsiWYaxE7l4CBhJw99qT4VD8h6p8MOPbk6ADVG_AoVjGwEN7Apwa8GEvmIoW7tTl0rzB6Tzj6g.jpg"
-      },
-      "quando": "2026-12-15T18:30:18.726878+00:00"
     }
   ],
   "fila_postados": [
@@ -2456,7 +2447,8 @@
     "shopee:23693392051": "2026-12-15T18:00:23.138708+00:00",
     "ml:MLBU3933342996": "2026-12-15T18:20:16.574727+00:00",
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
-    "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00"
+    "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00",
+    "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00"
   },
   "threads_postadas": [
     "t01",
