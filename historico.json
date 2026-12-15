@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15270,
+    "achadosdotb": 15272,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160215,
+    "nerdofertas": 160217,
     "achadinhos": 58483,
-    "ninjaofertas": 46730,
+    "ninjaofertas": 46731,
     "ofertasrelampago": 61947,
-    "ofertasdodia": 502742,
+    "ofertasdodia": 502747,
     "cupomorg": 612,
-    "tudonapromo": 114846,
-    "promodeal": 71887,
-    "grupotempromo": 239795,
-    "grupodepromocoes1": 202131,
-    "lobaopromo": 227113
+    "tudonapromo": 114850,
+    "promodeal": 71892,
+    "grupotempromo": 239806,
+    "grupodepromocoes1": 202136,
+    "lobaopromo": 227121
   },
   "postados": {
     "B0CKJNCZ8P": "2026-12-08T18:20:22.081364+00:00",
@@ -373,13 +373,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 853,
-      "aprovadas": 240,
+      "lidas": 855,
+      "aprovadas": 241,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 887,
+      "lidas": 889,
       "aprovadas": 454,
       "postadas": 2
     },
@@ -391,7 +391,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 382,
+      "lidas": 383,
       "aprovadas": 138,
       "postadas": 1
     },
@@ -403,38 +403,38 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1688,
-      "aprovadas": 959,
+      "lidas": 1692,
+      "aprovadas": 960,
       "postadas": 55
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1059,
-      "aprovadas": 198,
+      "lidas": 1063,
+      "aprovadas": 199,
       "postadas": 8
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2151,
-      "aprovadas": 1184,
+      "lidas": 2156,
+      "aprovadas": 1185,
       "postadas": 16
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 945,
-      "aprovadas": 450,
+      "lidas": 956,
+      "aprovadas": 456,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2011,
-      "aprovadas": 957,
+      "lidas": 2016,
+      "aprovadas": 961,
       "postadas": 37
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3510,
-      "aprovadas": 1738,
+      "lidas": 3518,
+      "aprovadas": 1741,
       "postadas": 109
     }
   },
@@ -454,6 +454,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Camiseta Tommy Hilfiger Masculino",
+        "preco_de": 299.0,
+        "preco_por": 142.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-2199596351",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-tommy-hilfiger-masculina-cotton-preta-original",
+        "MLB-2199596351"
+      ],
+      "msg": {
+        "id": 227118,
+        "canal": "lobaopromo",
+        "texto": "DE MARCA PAGANDO POUCO\n👕\nCamiseta Tommy Hilfiger Masculino\n💵\nDe R$ 299 por R$ 142 (-53%)\n🎟️\nCom saldo Mercado Pago\n👉\nhttps://meli.la/1aqKkZt",
+        "foto": "https://cdn1.telesco.pe/file/kFQT6UpFEbJ43TTRYHTZKfFwxtsRngS2OEgIKESnpiZ9eBYDicI1yS1z4YfiPDD41TGh4sH0nqjz-gYYWjxo0Es2GLY2kQZ49YzGtIx522819zCGG0F0j_6dO5QVSPA5XEAk38M5c_2A8SRkofzW8DtvkWm1Qz1wf6I59yTzqmo-X1xcHlzIvJ01k_NGctZH-nAevhMJjrYddG-Jvae-MIUm1BAQywMXOpFvCbeceRpHMOBRwxKzRHAS2WwwlHGFpeB0KU1UltZr3xyKp7vlBbKlIGsLBf6BF1RlP9t-AmiB9zsU54QAmtiRo32wb9TuAdLpEv5ovL0mOx7bYh--xw.jpg"
+      },
+      "quando": "2026-12-15T15:10:25.444091+00:00"
+    },
     {
       "dados": {
         "nome": "Bermuda Jeans Cargo Baggy Streetwear",
@@ -591,6 +614,26 @@
         "foto": "https://cdn1.telesco.pe/file/gIB6c7MVSOYbmNf15utXcG-WvxZYu_GYTIa636TGnp1WQFPjRhDfnDxylnctPsNWT4nQsURdVx_jUyBEZZcd5WMRJvi8Z88pIAPqvR_fyKezPOniXL805rs0i2uesS3nHN4WaaqJD5uvZhH-LTsOqZB4PQKBkvEZ-OHaodpMlYJWoJgkVrqL3t4dN91p8KLToi3D2dWVsjy_SvyYwd_yfEis0XbgqldLFkRN0T4-dowdGHT5aowpZ2Dj5KKoPqE2Wnulrct-VcQ2U9jm4_gzVj_qudHWdn8kaKvg5j3w8GOGYgnPlYue88cPnLXh-KnnfPoO39PF6wP3R_bq7MyqMA.jpg"
       },
       "quando": "2026-12-15T13:40:15.625965+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Apple Earpods Fone de ouvido USB-C Cabo",
+        "preco_de": 339.0,
+        "preco_por": 146.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DDCWX1NX",
+      "loja": "amazon",
+      "dado": "B0DDCWX1NX",
+      "msg": {
+        "id": 502746,
+        "canal": "ofertasdodia",
+        "texto": "💥\nApple Earpods Fone de ouvido USB-C Cabo\n❌\nDe: R$339,00\n✅\nPor: R$146,00\n[no pix]\n🔻\n57% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/LL5JhuDd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/DCND3OYk5MVq0m7KFQpYFJAn7ZjzsYkFtOR8mk6yoFfcpyPlKci5JoqNTuZRj5tnMkq8LIDFk4EOpl4PU1rdw6uL89bxitZoIGTxynLkWfePos5Ep395a4VsCrebQUthElqXNb1yC8mARwZQff5bipiDeKxcnL6rvKVO1oTHqVVwjVkZsi1u0Qa0sQJ7bHAsYVlVmyRooxTQTqpEYX-BRxtmiwZl45_eE8pnckrZN1PWykNhvPMBMh7QXJrQp-dkEcPc5ioexo6oJGZ88Ql8Vm96j8TMJt_u2_nspADViY4WafK11SiEz49gTP49nzHhTYCwyZNX5OKanCAFl9Ppww.jpg"
+      },
+      "quando": "2026-12-15T15:10:25.444091+00:00"
     },
     {
       "dados": {
@@ -1600,6 +1643,29 @@
     },
     {
       "dados": {
+        "nome": "Top Basic New Horizon Alpha",
+        "preco_de": null,
+        "preco_por": 44.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4218586005",
+      "loja": "mercadolivre",
+      "dado": [
+        "top-basic-new-horizon-alpha",
+        "MLB-4218586005"
+      ],
+      "msg": {
+        "id": 71888,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTop Basic New Horizon Alpha\nR$ 44,99\nhttps://meli.la/25CLrTN\nTOP BÁSICO PARA O DIA A DIA\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/RJ0B0Pv7qfRMDSr8Dv_iNtOyp95OBLdAr6NViGZwaowu0gNpxTWElFKvC2MzBYjTgFvoTa00QZ-emcsA9AmsgiWWGfCsck52G_bhAcW3JZ7YwckHPqzU6p0HUj1g5r32kNVcYpAJ0-LfBGMAIbGKKcrd9H_KanbzwZHZT47OasIqPc-EHsU42q6rWiMhJHDI936MSgtDsGwqBe_JB7vdbi2rV0U0MV9w8FbYbh7Wf_nv1SEDyqaTrePszZJUUo0QduHg4NKEWE3coo-OR8V3F-yLRqKvgZ5ZEwrgH8jx7U3m_GfInHfXR3zy8rhrGmiaie40ltH6jPQaFJDz_FmnDg.jpg"
+      },
+      "quando": "2026-12-15T15:10:25.444091+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mala De Bordo Compacta 10 Kg",
         "preco_de": 299.0,
         "preco_por": 153.0,
@@ -1896,6 +1962,29 @@
     },
     {
       "dados": {
+        "nome": "Cerave Creme Renovador Para Os Pés 88g",
+        "preco_de": 131.0,
+        "preco_por": 81.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19434259",
+      "loja": "mercadolivre",
+      "dado": [
+        "cerave-creme-renovador-para-os-pes-88g",
+        "MLB19434259"
+      ],
+      "msg": {
+        "id": 227121,
+        "canal": "lobaopromo",
+        "texto": "PRA DEIXAR OS PÉS LISINHOS\n🧴\nCerave Creme Renovador Para Os Pés 88g\n💵\nDe R$ 131 por R$ 81 (-38%)\n👉\nhttps://meli.la/1MzrBmb",
+        "foto": "https://cdn1.telesco.pe/file/rw6cn5QiWUFPGESV_JIZTzWR-f8VAdxcMwLbHqWDoErq5le5JespEnZJwkGb4tyLa0fn9SXrPd4SsyBE_1cAEhi_PT9ZyhIZsu2hwj3aCLjJgx2Ri5ANl0KnHIordNx9gSGZjUYlfoEkDgTwLMAUrsAzO1y6QjzSxX71-r5bvzHk5hP9uQFRenEH4I6qsLeFM5sL0PgF-JC3f20qjC5xM1LP-LRw8LTBf3mjXVok7hiEqZfVJ0HDKKl7HeqF6g5jpHw9g4GesGeSkOO2VctlYokmoX8rjO535fmeh315txOFscLHdNdkj65_6h3zIqG_J6lCnJxKXD5hZ3leSFnqCw.jpg"
+      },
+      "quando": "2026-12-15T15:10:25.444091+00:00"
+    },
+    {
+      "dados": {
         "nome": "Caixa de Som JBL Boombox 4",
         "preco_de": 2848.0,
         "preco_por": 2096.0,
@@ -2062,6 +2151,29 @@
     },
     {
       "dados": {
+        "nome": "Avon 300 Km/h Power Deo Colonia 100 Ml",
+        "preco_de": 99.0,
+        "preco_por": 64.0,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB30965949",
+      "loja": "mercadolivre",
+      "dado": [
+        "avon-300-kmh-power-deo-colonia-100-ml",
+        "MLB30965949"
+      ],
+      "msg": {
+        "id": 202134,
+        "canal": "grupodepromocoes1",
+        "texto": "RADAR DE PROMO, 300KM/H PRA DEIXAR RASTRO\nAvon 300 Km/h Power Deo Colonia 100 Ml\nDe: R$ 99 por: R$ 64 À vista\n💥\nLoja Oficial no ML:\nhttps://meli.la/17E9x6s\n* Exclusivo Meli+\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/BkwzRtx5d07JVfSB184fPf9mdOlhoNkFlSbE8YYK6qUEThh32LqEWFtvs4pyXddXaGJHiuVFKwPyNUMQqyf0r-rNon_2ZaEoiuKMVC38DueOxVQ3_MrAvcIB9an3CU1vZzcU7tdWQ9ATTGZwVmY85e2_naMEnaqAiCQgcAIJbLhV8-sBjAxFV0M8r5l3Ga0NTXL_6xNDGzu4LRlzh0GtAvmsnL0e6EPvmW4C6uEAjLDmkgDoOYcvU-04Mv5tbPrbXsKomVASPwp72eG3uqE5agbjT5hOtDmK6wvIEtVt0BuWm1L863mU4F-RN3yenRr4QRb46AwtmLiJMFWtFnJUfw.jpg"
+      },
+      "quando": "2026-12-15T15:10:25.444091+00:00"
+    },
+    {
+      "dados": {
         "nome": "Water Cooler Montech PureFlow ARGB, 360mm, Intel-AMD, Preto",
         "preco_de": null,
         "preco_por": 299.0,
@@ -2128,26 +2240,6 @@
     },
     {
       "dados": {
-        "nome": "Monitor LG UltraGear 32\" Full HD VA",
-        "preco_de": null,
-        "preco_por": 938.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HB77TFGY",
-      "loja": "amazon",
-      "dado": "B0HB77TFGY",
-      "msg": {
-        "id": 71841,
-        "canal": "promodeal",
-        "texto": "🖥️\nMonitor LG UltraGear 32\" Full HD VA\n⚡\n144Hz nativo\n⚡\nResposta de 1ms (MBR)\n💰\nR$ 938\nem 10x sem juros\n👉\nCompre aqui:\nhttps://www.amazon.com.br/dp/B0HB77TFGY?tag=bsc034-20\n(ANÚNCIO)\n🏆\nAmazon Prime com 30 dias grátis\nhttps://www.amazon.com.br/prime?primeCampaignId=prime\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/RWdOjzJRPAvA_B3WDHSvgNjrrmnkXM2y0LP5CHbq_kmqhiaoUuS_coFjW0t08mTiZpG_t1D2mqy6YIcH--0Gz7eZU8kuVOJ3qWZldrPOl-b9Coct4y0FMdmEUaTtJsZG_ga2eQF0Jdw9GyLKmUfAO1w20Jz7OYfBz4mfysRw0W3PvWsK8lcWHVAmRycb-5fSqSL4CRRpu-bvNnQdalYEPIltfK84T4O3_7L0M7HkjQp7pi3lY6Z9BMkWyk8uDVee9wiwEpZ4HNKHt-2tiFxfwdg7RuSy4Dow6M-o6OKLE_bgndZ9hIZ0l8N0NuRPkw4FGAcejKuPZZq6juyXG78lWQ.jpg"
-      },
-      "quando": "2026-12-15T13:20:21.839504+00:00"
-    },
-    {
-      "dados": {
         "nome": "compra mínima 3 unidades",
         "preco_de": 32.0,
         "preco_por": 18.0,
@@ -2165,86 +2257,6 @@
         "foto": "https://cdn1.telesco.pe/file/oOs1eOP10z4Cz_My7b1HgIMQzFqGgLfXSvxXQt7p-bV1KMn1_BY5AXaiscSW2x4EWXeOlIxsdsYn9u7G1QQtT3SsMv6zdqyIQ3baHDltwsm9PxCHl-dPoVeQGMFQiR4lLm50blNLMDLSuSe7WRWankRMnxWCOLyyoZrdRhFT9beAfbMCcxkMoY17wdRaALh276Q2m_gQgGgTx5YAG8VKQcIt7xf5g4-e3VlaD3CpQD9EcHL5vkvBul7InWwwyu9kMJscblFzM5rZsGBThrAtmRzwoJ0UOnwr5c6ZBmtkW7JirbGlS0KnnZQJy7viD6yMc82umSfde47zoI0AxpKLGg.jpg"
       },
       "quando": "2026-12-15T15:00:26.504089+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de Som INAVA Bluetooth 5.4 - 12h, IPX6, RGB",
-        "preco_de": null,
-        "preco_por": 112.06,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G2H43MQF",
-      "loja": "amazon",
-      "dado": "B0G2H43MQF",
-      "msg": {
-        "id": 15269,
-        "canal": "achadosdotb",
-        "texto": "🔊\nCaixa de Som INAVA Bluetooth 5.4 - 12h, IPX6, RGB\n📉\n26% OFF\nR$ 112,06\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/s70\n✨\nBluetooth 5.4 com conexão estável\n✨\nBateria de 12 horas de reprodução\n✨\nResistente à água IPX6",
-        "foto": "https://cdn1.telesco.pe/file/dzBx--8mZSeuNzhuLTu-j4X-TZyWNikTEajdOgjm7NIjn4FTMkfYcNkcREBGZNiAC68UiMHrVv6zwxFXUPxjy6C79ZfrfQkHqvAYBYYvI0MV6-WL1uLH9u9nk2XI_0RFDQ3JNjEU-XmMprmmcwFGzGo8fDcLLKArTM8N35ZQA6qBt18L_HpskBp1LdNh3sbiyizKZjnnmUUS9IvZXwkkemKbAOQhUCsweG7USlIfiSAfMWGF3ql8cq61tfz6rr9QmdPlKnsurv6YjOVGNBFkRqTlztqjrRs-agKUTj9I5bqmvuNnO9XhAaUxaI7MrA9Kd04wXHGp8VTa7zHhF_pnsw.jpg"
-      },
-      "quando": "2026-12-15T15:00:26.504089+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Saponáceo Cremoso Cif, 450ml",
-        "preco_de": 22.0,
-        "preco_por": 11.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07DTNB6SY",
-      "loja": "amazon",
-      "dado": "B07DTNB6SY",
-      "msg": {
-        "id": 502616,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSaponáceo Cremoso Cif, 450ml\n❌\nDe: R$22,00\n🟡\nPreço comum. Já esteve R$11,00 em nov\n✅\nPor: R$12,00\n🔻\n45% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/5f5OMmVd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/PVubkSSDNmAmP-6p42PW6TJGROImBXeb7jKXq4GFzCMwQkBTDT14RA7vS0cBL9jI5Sp2ybxnJl3qtbjv-EknCzIwygJbzO60jUfwn0swyqjuTkUXIjPTXUD1bdb1bRskX84_fhoJ8xnc-qm6CJ6G0o7Sx8pnMwkMLKPQTO7CfRlCUvt8C4BGXvibNoMR1pRHxHqe71x5K72Rr0QWocvK4CHI3mFnArWYU__QiLeqFRK8N1MjiECLJ86CLllZHUt-e08Gt8NWswXViawtAXMYIeyHxUxAxh7kXSz_ISWHYby2hR83gkWeU1YYWa_4MIgYjKhOn1-Fg0HC7cGP7l01VA.jpg"
-      },
-      "quando": "2026-12-15T11:50:17.618633+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creme Crocante KitKat 330g",
-        "preco_de": 31.0,
-        "preco_por": 18.0,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FMLBQ136",
-      "loja": "amazon",
-      "dado": "B0FMLBQ136",
-      "msg": {
-        "id": 114846,
-        "canal": "tudonapromo",
-        "texto": "ACABO COM O POTE NA MESMA HORA\nCreme Crocante KitKat 330g\n💵\nDe R$31 por R$18\n🛒\nhttps://link.tudonapromo.com/divPz5m8\n🏷️\nSelecione \"programe e poupe\" +\nDesconto aparece SOMENTE na finalização do pedido",
-        "foto": "https://cdn1.telesco.pe/file/DcHHoMKlOfPHmK-ML4zB5SY7E7loR43TKNzfb40j9AfBODKLkU6fPH1DwzRxMs4XUM3GeEKIVgAmGucfqFej0DpKx_O9biHmun0O08khYE3STaRPNM3zCVX-RDqOhAofe8fLOC8aRSWiQnDTBhp0JIT9uyK8kzcHt5ljG74efhY4EF-RiRfc_r1Dv0lszE6bfOHt8YZwIpdk_rlPePtcqay9Amd_598LrKxN5sF_lmfXsyauueuwRX25omE-pSZaIlpiz1X3xBT0XXz1yrSu9e7PxI68iqfYkXYKLGO9xkHTfTo6DBw-cOja4O6ZUgqGRFzTB1KdyZhzq1Oap_jLyw.jpg"
-      },
-      "quando": "2026-12-15T15:00:26.504089+00:00"
-    },
-    {
-      "dados": {
-        "nome": "SEU QUARTO IGUAL A VIA LACTEA, cuidado intolerantes a lactose",
-        "preco_de": 59.0,
-        "preco_por": 34.0,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09K5GKHSK",
-      "loja": "amazon",
-      "dado": "B09K5GKHSK",
-      "msg": {
-        "id": 202116,
-        "canal": "grupodepromocoes1",
-        "texto": "SEU QUARTO IGUAL A VIA LACTEA, cuidado intolerantes a lactose\nAstronauta Para Quarto Com Luz Nebulosa E Galáxia Tedy\n❌\nDe R$ 59\n🔥\nPor R$ 34\nCompre aqui:\nhttps://cacadordelinks.com.br/p/tqdqtgzl\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Vah8-ellvFwj9A9GElKfEmK_9Oxyoe5VW3iAcrbKRBoibWAdpqjVhnsc5N0sMq35C1AfJN1bdwDG25zZXMFYz2CE3c2d4_j0kt_PN5MZuLY_xRQl2_Fyp4JE4jPv6T8M3_lZhUOEF5kbpHl-cd2B5uf5LzqKWTFMXAE1ONRyKefKEKeyVnHmo4xKl8vHdcRR_6MXVnSta4eaCWlZ2ZWSJqRVEEv0oyTdi3vmlGOr9L5CYpuSOcUPyBbFSXC5tm2cA8Stb9Z6bFr1AwSvdqxA0KDem5O2hX6bKpNKZyc0ODjUacvz-SleDwct56hq7F_A50fSAXIp-tmRqW9R58qMRg.jpg"
-      },
-      "quando": "2026-12-15T14:30:23.170709+00:00"
     }
   ],
   "fila_postados": [
