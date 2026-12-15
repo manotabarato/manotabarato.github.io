@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15250,
+    "achadosdotb": 15252,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46728,
     "ofertasrelampago": 61945,
-    "ofertasdodia": 502688,
+    "ofertasdodia": 502698,
     "cupomorg": 612,
-    "tudonapromo": 114811,
-    "promodeal": 71853,
-    "grupotempromo": 239758,
-    "grupodepromocoes1": 202095,
-    "lobaopromo": 227055
+    "tudonapromo": 114815,
+    "promodeal": 71858,
+    "grupotempromo": 239762,
+    "grupodepromocoes1": 202102,
+    "lobaopromo": 227061
   },
   "postados": {
     "B0CKJNCZ8P": "2026-12-08T18:20:22.081364+00:00",
@@ -378,7 +378,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 833,
+      "lidas": 835,
       "aprovadas": 233,
       "postadas": 6
     },
@@ -408,38 +408,38 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1659,
-      "aprovadas": 945,
+      "lidas": 1662,
+      "aprovadas": 947,
       "postadas": 54
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1024,
-      "aprovadas": 190,
+      "lidas": 1028,
+      "aprovadas": 191,
       "postadas": 8
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2117,
-      "aprovadas": 1161,
+      "lidas": 2122,
+      "aprovadas": 1164,
       "postadas": 16
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 908,
-      "aprovadas": 438,
+      "lidas": 912,
+      "aprovadas": 442,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1975,
-      "aprovadas": 942,
+      "lidas": 1982,
+      "aprovadas": 946,
       "postadas": 35
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3452,
-      "aprovadas": 1712,
+      "lidas": 3458,
+      "aprovadas": 1713,
       "postadas": 109
     }
   },
@@ -459,6 +459,49 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "8 Unidades Cargas Gillette Mach3 Carbono",
+        "preco_de": 103.0,
+        "preco_por": 37.0,
+        "desconto": 64,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D84WRDBB",
+      "loja": "amazon",
+      "dado": "B0D84WRDBB",
+      "msg": {
+        "id": 114813,
+        "canal": "tudonapromo",
+        "texto": "SÓ A CABECINHA PRA SUA MACH3\n8 Unidades Cargas Gillette Mach3 Carbono\n💵\nDe R$103 por R$37\n🛒\nhttps://link.tudonapromo.com/27wj1Tjw\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
+        "foto": "https://cdn1.telesco.pe/file/Oa76Q4CJKcIR1V4T_dGNAoGkfsaw8bpLf54A8Gt3geG5HFpmysm4AOG1ThxpzzqMAAz0-8oRfeO0ouhYXoVb2yXE7f-OvZT9t5dX-tMbrQJVImfiJOBOAW8L94h_keTzKfWGfCVO2LBWdYqmuWp1HXmlLL57Sj103IEXD2T6-i3F6iCHBW_osLZfSLq7WU8plyjOxfxNWsr7fEc4vPXo0qk8TKNSCXSWsabNAvCBUi0LCXkwG2URGt1zuYU66ekoScffhWxNDW6dsHdfcA0O0KzICrYa4rBwNEW5cR6DRG347RLIz8uqLXnvAOaZDszxEgzwj8IYjF-xdIPRRfVGSQ.jpg"
+      },
+      "quando": "2026-12-15T13:50:16.564392+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Americana Canelada (9 cores)",
+        "preco_de": 62.0,
+        "preco_por": 23.0,
+        "desconto": 63,
+        "cupom": "SUPERPROMO15",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4993070394",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-americana-canelada-ribana-algodo-justa-premium",
+        "MLB-4993070394"
+      ],
+      "msg": {
+        "id": 202101,
+        "canal": "grupodepromocoes1",
+        "texto": "ESSA NÃO DEIXA O SHAPE PASSAR DESPERCEBIDO\nCamiseta Americana Canelada (9 cores)\nDe: R$ 62 Por: R$ 23 À vista\n💥\nUse o cupom:\nSUPERPROMO15\n⚠️\nLoja verificada no ML:\nhttps://meli.la/1kXqA3U\noutra opção\nhttps://meli.la/1zSFyoN\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/THN_J8_pqscUmotnejmOItNkM8hdM_zJSkVA8RxMbom66qizQAIFQ_XLjQ8MIUWAdkWbemDR7MaCSyBU-mtW3R6wiU12IzLTUrYZ23xkkJoeyI-xCL_wqyqZwALPINx1YhVdVl72nvnAMIEBCcg0CRjffeFmK_n155gwRlfrePoMxuEv1IItGJpPgvUptIwiVtJgsKLOvdYDWVKI8cJJd6ca1D6wIpSyBGtVT0M9dTs7k2movHyWk_la91Ap4qPkUp65uq0sSkHjkzm88eaicvYefam0WHLCgjq1EN3W4j0lWACkcBDFF9GpZ_HNPGje4Pn8OMDir6-kuVJINhqIdQ.jpg"
+      },
+      "quando": "2026-12-15T13:50:16.564392+00:00"
+    },
     {
       "dados": {
         "nome": "Caixa De Som Boombox Bluetooth 60W RGB Com Rádio FM (4 cores)",
@@ -481,6 +524,29 @@
         "foto": "https://cdn1.telesco.pe/file/vJt_FPj2yOH5fy0PIXA4Y6sznH2eeKZhAUTPItiXxR4nvldFHce-roEmb48PdTl2OLbJLlxsg4aRP0fYdV24uCx5lXGDsx9nj0boyFgnrRrq63x9sZDT3RK5KKlnLxIpu3DaDNaPACDJEJs45dE7R0rwtUlo9FC0svDMf4ATVhAn1wZL_o7pJ9Z1URAZTODiLC462vhFFdTPvid16WclVtGcG-Wt7FRZcIqo7lGZatMx2ifM3NsXqfM52Z1gKT8vDkDwBrNGUnyx1qV4Vvfz21X7iMysxXTm9SleH67hMebN4MdyCfpyKy7d-p_Sm0IdL7cgo6PnCj18lxtUFpPBDQ.jpg"
       },
       "quando": "2026-12-15T13:00:21.548399+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Reserva Est Tricolor Paulista",
+        "preco_de": 169.0,
+        "preco_por": 83.0,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5435236327",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-est-tricolor-paulista-reserva",
+        "MLBU5435236327"
+      ],
+      "msg": {
+        "id": 202097,
+        "canal": "grupodepromocoes1",
+        "texto": "CADÊ OS TRICOLORES?\nCamiseta Reserva Est Tricolor Paulista\n❌\nDe R$ 169\n🔥\nPor R$ 83 no Pix\nLoja Oficial Reserva no ML:\nhttps://meli.la/24Z39qm\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/CZEjZvt3O5jZm2HlPZ5vPxvBXvLXbhPJbTKJIUro9wnAYCP25d7KJK-zfdaSau87An7C1Akwe70HMhq0_Sl1p2kzGOpP_D1uap7lZoKJjchJu1enPInWaedpWwQC-sAMKQl8lNVuPhO0QKLKQWjidF_C9gtVpiCviSUZdhVuQxr-4UBNOaI6tUwv0HU5t-B9ESEdaQr-MPWbmyuIUFAnwyNX1YgpgJB1iCwDnwGQjlADIoqK-WR2tySREEzV4Ns4m8sQsfFNfWnb5IxwNndKN92M5jWjVqakQOS41_LCBxQ9onTB6Q7XyYjPDT7R1TlxquI4lncW_AtzEBUirZTcLw.jpg"
+      },
+      "quando": "2026-12-15T13:50:16.564392+00:00"
     },
     {
       "dados": {
@@ -507,10 +573,10 @@
     },
     {
       "dados": {
-        "nome": "Carregador Portátil 20000mAh Bahrein Power Bank Universal Power Bank Carga Rápida",
-        "preco_de": 108.0,
-        "preco_por": 65.0,
-        "desconto": 40,
+        "nome": "Carregador Portátil Bahrein 20000mAh Power Bank",
+        "preco_de": null,
+        "preco_por": 65.34,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -521,12 +587,12 @@
         "MLB24099360"
       ],
       "msg": {
-        "id": 202016,
-        "canal": "grupodepromocoes1",
-        "texto": "VÁRIAS CARGAS NO BOLSO\nCarregador Portátil 20000mAh Bahrein Power Bank Universal Power Bank Carga Rápida\n❌\nDe R$ 108\n🔥\nPor R$ 65 à vista\nLoja verificada no ML:\nhttps://meli.la/1SBYMAa\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/ptWxxl9XJoNl_IXmSNOZFyiNQcVkr9rhtyfxTMn1YXHS51LVxT3CXzzdMUKEFFiAxEo9a1geVB8-rmqvC9uXrV7b2Cxbo4jKMYAgKPsq6cGplFZ7aZjloPkvYN3P28CMK1xIvJTlrwc2MG8cpYie1EETw_ZeEP-AEg3X3YYCUy1REfm0Jks53JnNqJFiccV1WqWVJm8DYCUsXS82RATTVWh_y1PBkFx4N5ctduEkPL6hloeKLMPYVaMObor5GasjgAdSXVr8STcRijwP3CR3MWJn12mWa9PAmSatUR98AGZRURfKG_KFXx76rIfkVxBl87-M88JxCdQdfTwKHw7epw.jpg"
+        "id": 71856,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCarregador Portátil Bahrein 20000mAh Power Bank\nR$ 65,34\nhttps://meli.la/2N3ZSkR\nBATERIA NA PALMA DA MÃO\nBora garimpar? Confira cupom e achadinhos na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/QaMURk1l5L3OMv40JPxnMfPqd3BwWsq3EJXdNMabRu9rgW-bx31a8J4mcSA9pRXdS7VYJSBCOq0lIN8iDeEPAQ4Hj-sv3DZVHaclwDptg9jyA2vtN1DSPNrtcaEWpsaX7RgC_aFfWCF_Y49hWdx55G_qhWHVUGgw9ko5sJEwwDzgOY1AI-gV13TnbthaQm7aJpWPbLUBF7rUm30gtIO33b6pAf2bwFHFN4RXqWQD3M2YH-jb9B-MrMXfhceGR70h4w5KdN0IfOsok7OWn4dWWPfx6dChBruEA2iXlGF9F-9qbJ-lBjzNwT0_flVaGZLdH_ICzCAhjOtHH_ME7ZqDDQ.jpg"
       },
-      "quando": "2026-12-15T11:20:17.221291+00:00"
+      "quando": "2026-12-15T13:50:16.564392+00:00"
     },
     {
       "dados": {
@@ -550,6 +616,26 @@
         "foto": "https://cdn1.telesco.pe/file/gIB6c7MVSOYbmNf15utXcG-WvxZYu_GYTIa636TGnp1WQFPjRhDfnDxylnctPsNWT4nQsURdVx_jUyBEZZcd5WMRJvi8Z88pIAPqvR_fyKezPOniXL805rs0i2uesS3nHN4WaaqJD5uvZhH-LTsOqZB4PQKBkvEZ-OHaodpMlYJWoJgkVrqL3t4dN91p8KLToi3D2dWVsjy_SvyYwd_yfEis0XbgqldLFkRN0T4-dowdGHT5aowpZ2Dj5KKoPqE2Wnulrct-VcQ2U9jm4_gzVj_qudHWdn8kaKvg5j3w8GOGYgnPlYue88cPnLXh-KnnfPoO39PF6wP3R_bq7MyqMA.jpg"
       },
       "quando": "2026-12-15T13:40:15.625965+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Gloss Franboesa By Franciny Ehlke",
+        "preco_de": 69.0,
+        "preco_por": 18.0,
+        "desconto": 74,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GQCHRKP2",
+      "loja": "amazon",
+      "dado": "B0GQCHRKP2",
+      "msg": {
+        "id": 502693,
+        "canal": "ofertasdodia",
+        "texto": "💥\nGloss Franboesa By Franciny Ehlke\n❌\nDe: R$69,00\n✅\nPor: R$18,00\n🔻\n74% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/S4xtT5Fl\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/cMVmdbsCd64C2x2hWFIceSw2qLCFYKXVy_KlVQXVGGlN--udW7YmFv_kK2nOW-O-GbZcn1v-r38CgE4TRdAZlRP4kG3XrksFWFqb1n31s8tKbkMu_c0DbjjaK_C8gGOYa-_rhTCLmMx__cbp1mmK72X4NjeFrIbf-yoG8gTcZEIgd2jbNmu2cTtGHq980IkUDcMayQdBUyUWNuGckeok_eYYHjRy0iJLAiHhKCn6XsYKm_9-Dyv5_4cJtcu9baiKd8H4zBCk8l-cENjhr17HY2ifkqXo4R7paFUUAuUYC9xW110W0dZIlUlC6_XK_kiDWsybRtbrs5Lcc1LKYIsVvA.jpg"
+      },
+      "quando": "2026-12-15T13:50:16.564392+00:00"
     },
     {
       "dados": {
@@ -665,29 +751,6 @@
     },
     {
       "dados": {
-        "nome": "Loja Oficial Ralph Lauren no ML",
-        "preco_de": 949.0,
-        "preco_por": 565.0,
-        "desconto": 40,
-        "cupom": "BOASFESTAS",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3322129892",
-      "loja": "mercadolivre",
-      "dado": [
-        "ralph-lauren-polo-blue-parfum-perfume-masculino-125ml",
-        "MLBU3322129892"
-      ],
-      "msg": {
-        "id": 114808,
-        "canal": "tudonapromo",
-        "texto": "POLO BLUE DO RAFAEL LAURENCIO\nLoja Oficial Ralph Lauren no ML\nPerfume RaIph Lauren Polo Blue Parfum 125ml\n💵\nDe R$949 por R$565 pix\n🛒\nhttps://link.tudonapromo.com/PrEhef6o\n🏷️\nUse o cupom\nBOASFESTAS\n+ Selecione PIX",
-        "foto": "https://cdn1.telesco.pe/file/f56kQTNmPJ2N0_UbX4aPNsUv1F5JHkUApVoPaQ91T6W4yAI7CenRsXGeNeC41CukFCSfpdkAh6KZLdVh7ZBmoYrKJJCEGqwosJ2u5-KnYZ1_SnwAca46U7UqbCrynoBFpqx0t26ayfbzptFMzvVamOSfxL7tQCOzkLhiH3X3xc8Vq1FceL5uJG6rPV866sWxmxk3AlcvBky4EqfijCGVOhs_hyl3n1MYC_nvHrnAxYyxxgcm0UShcsDwtFnC7S0pMR-4cgTeCKfvTEssx0ekciLYnxCDpknryBO-KTWa4WE9nnm51y85j1AUlKs4rje5Sfl6vuAUf2Q61VpgRIXs7g.jpg"
-      },
-      "quando": "2026-12-15T13:40:15.625965+00:00"
-    },
-    {
-      "dados": {
         "nome": "Assento Ergonômico Gel Para Moto",
         "preco_de": 61.33,
         "preco_por": 44.0,
@@ -711,23 +774,26 @@
     },
     {
       "dados": {
-        "nome": "Moedor de Café Elétrico Oster Inox 150W 127V",
-        "preco_de": null,
-        "preco_por": 111.05,
-        "desconto": null,
+        "nome": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
+        "preco_de": 119.9,
+        "preco_por": 73.0,
+        "desconto": 39,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0FLZPJYYR",
-      "loja": "amazon",
-      "dado": "B0FLZPJYYR",
+      "chave": "ml:MLB-5755197830",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato",
+        "MLB-5755197830"
+      ],
       "msg": {
-        "id": 71852,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMoedor de Café Elétrico Oster Inox 150W 127V\nR$ 111,05\nhttps://www.amazon.com.br/dp/B0FLZPJYYR?tag=bsc034-20\nPARA QUEM NÃO VIVE SEM CAFÉ FRESCO\nBora garimpar? Confira cupom e achadinhos na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/v7TvL7IkSzSP3vpWpxYslZpWMVt40QFzuyHn4p6JiWlqwv4O5nV1hUIa1CKH_Oa20-A3Oy74ijqryemNv-r5J8h1-nZ2II24iRgKEqKYImUaGj7cuDJbwZm3N0Nz5bBD80llodjKmRfAwycpLDFz3rg6OmlzgUwv7qpg0Dzt6VZrkoYpi8v3oC4bTjeVctFJAMwd-nVHm7GkX1ssfkEO_fA2OtyGMzpqEnGjYufnOueRDtdRpwFIPcXn3kDuLzM7I9Hutvv8HE4c6P7CyAWtowKU122DZnm1sDgkko4hgy-N6DEwbjHdT_LKchefakubWaNdidP-tJohZMUKa32AfQ.jpg"
+        "id": 227033,
+        "canal": "lobaopromo",
+        "texto": "PRA PASSAR A VIRADA NO ESTILO\n🩳\nKit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato\n💵\nDe R$ 119,90 por R$ 73 (-39%)\n🎟️\nCupom por seguir a loja\n👉\nhttps://meli.la/2CLWWuw",
+        "foto": "https://cdn1.telesco.pe/file/IIGB7DQey7QjOr6OL7NwC-rdsRsljy69Hq6V1PsBwFUhFsWJzUnfhXjdQB4RjE3sYf31EP4BTx8GBN8Tya6ptN4Fxv8mjST0ANkLnynLgvBiZy8i137j9CwDaQ3UAg2wW0j1w16YXvMxoDcQc2NlDGh58H7YIZgKHlEwn-Hb2gZLqecsiIwdkfwPx5sv4xZKDRiu8smcrWp2p-Pp9cO4MzD_nUtId3sjFW-9TZytO3EoZxziuW2D7pR86TXXQZfgOQCnSEfHCCBi2rEdYs0GzhzJNp-mKndbgPXXY6wDHHOu1C1ccgtnEta1lR_AcOx14aBT_0ACk-HoO8CXJ4UdVw.jpg"
       },
-      "quando": "2026-12-15T13:40:15.625965+00:00"
+      "quando": "2026-12-15T13:20:21.839504+00:00"
     },
     {
       "dados": {
@@ -751,29 +817,6 @@
         "foto": "https://cdn1.telesco.pe/file/e9UN_cx9y6mAg8x2my41zcHmemAho12o6ZbnELx-0VE-ym7VIKBz3Wj1zmC9Ylqrrs2sP67VDICn79sTgP9bmWNmrgQ_zh6CEfVaMs5nnLkGZ2wyxoLZIYmI8tn0RpvfMtu3b1W4c7YukGHyqR6tutDSgNZaItD-RGRBWomEumVeljn5aYHh5GDbkKDc0MuWEv58ZKMRcxRDzwNBvqmDow3D7p7fAjuXp3yz9u7l8Nh3mxeKT9pic1dZUCwOMPmwFNuWAOlpeeTmaSc_5Ssy_cvD__NpzlwbjZLn3rwB9ZBdUtPTm7VEmeQ2V-B5nm66VEUrdN89cjxwROXi5KjVdQ.jpg"
       },
       "quando": "2026-12-15T12:30:22.699201+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
-        "preco_de": 119.9,
-        "preco_por": 73.0,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5755197830",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato",
-        "MLB-5755197830"
-      ],
-      "msg": {
-        "id": 227033,
-        "canal": "lobaopromo",
-        "texto": "PRA PASSAR A VIRADA NO ESTILO\n🩳\nKit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato\n💵\nDe R$ 119,90 por R$ 73 (-39%)\n🎟️\nCupom por seguir a loja\n👉\nhttps://meli.la/2CLWWuw",
-        "foto": "https://cdn1.telesco.pe/file/IIGB7DQey7QjOr6OL7NwC-rdsRsljy69Hq6V1PsBwFUhFsWJzUnfhXjdQB4RjE3sYf31EP4BTx8GBN8Tya6ptN4Fxv8mjST0ANkLnynLgvBiZy8i137j9CwDaQ3UAg2wW0j1w16YXvMxoDcQc2NlDGh58H7YIZgKHlEwn-Hb2gZLqecsiIwdkfwPx5sv4xZKDRiu8smcrWp2p-Pp9cO4MzD_nUtId3sjFW-9TZytO3EoZxziuW2D7pR86TXXQZfgOQCnSEfHCCBi2rEdYs0GzhzJNp-mKndbgPXXY6wDHHOu1C1ccgtnEta1lR_AcOx14aBT_0ACk-HoO8CXJ4UdVw.jpg"
-      },
-      "quando": "2026-12-15T13:20:21.839504+00:00"
     },
     {
       "dados": {
@@ -1084,6 +1127,26 @@
     },
     {
       "dados": {
+        "nome": "Monitor LG UltraGear 32\" Full HD VA",
+        "preco_de": null,
+        "preco_por": 938.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HB77TFGY",
+      "loja": "amazon",
+      "dado": "B0HB77TFGY",
+      "msg": {
+        "id": 71841,
+        "canal": "promodeal",
+        "texto": "🖥️\nMonitor LG UltraGear 32\" Full HD VA\n⚡\n144Hz nativo\n⚡\nResposta de 1ms (MBR)\n💰\nR$ 938\nem 10x sem juros\n👉\nCompre aqui:\nhttps://www.amazon.com.br/dp/B0HB77TFGY?tag=bsc034-20\n(ANÚNCIO)\n🏆\nAmazon Prime com 30 dias grátis\nhttps://www.amazon.com.br/prime?primeCampaignId=prime\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/RWdOjzJRPAvA_B3WDHSvgNjrrmnkXM2y0LP5CHbq_kmqhiaoUuS_coFjW0t08mTiZpG_t1D2mqy6YIcH--0Gz7eZU8kuVOJ3qWZldrPOl-b9Coct4y0FMdmEUaTtJsZG_ga2eQF0Jdw9GyLKmUfAO1w20Jz7OYfBz4mfysRw0W3PvWsK8lcWHVAmRycb-5fSqSL4CRRpu-bvNnQdalYEPIltfK84T4O3_7L0M7HkjQp7pi3lY6Z9BMkWyk8uDVee9wiwEpZ4HNKHt-2tiFxfwdg7RuSy4Dow6M-o6OKLE_bgndZ9hIZ0l8N0NuRPkw4FGAcejKuPZZq6juyXG78lWQ.jpg"
+      },
+      "quando": "2026-12-15T13:20:21.839504+00:00"
+    },
+    {
+      "dados": {
         "nome": "Aspirador Removedor de Ácaros Colchão Sofá Elétrico Esterilizador UV 5V 100W Potência Portátil",
         "preco_de": 329.0,
         "preco_por": 163.91,
@@ -1104,26 +1167,6 @@
         "foto": null
       },
       "quando": "2026-12-15T12:30:22.699201+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor LG UltraGear 32\" Full HD VA",
-        "preco_de": null,
-        "preco_por": 938.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HB77TFGY",
-      "loja": "amazon",
-      "dado": "B0HB77TFGY",
-      "msg": {
-        "id": 71841,
-        "canal": "promodeal",
-        "texto": "🖥️\nMonitor LG UltraGear 32\" Full HD VA\n⚡\n144Hz nativo\n⚡\nResposta de 1ms (MBR)\n💰\nR$ 938\nem 10x sem juros\n👉\nCompre aqui:\nhttps://www.amazon.com.br/dp/B0HB77TFGY?tag=bsc034-20\n(ANÚNCIO)\n🏆\nAmazon Prime com 30 dias grátis\nhttps://www.amazon.com.br/prime?primeCampaignId=prime\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/RWdOjzJRPAvA_B3WDHSvgNjrrmnkXM2y0LP5CHbq_kmqhiaoUuS_coFjW0t08mTiZpG_t1D2mqy6YIcH--0Gz7eZU8kuVOJ3qWZldrPOl-b9Coct4y0FMdmEUaTtJsZG_ga2eQF0Jdw9GyLKmUfAO1w20Jz7OYfBz4mfysRw0W3PvWsK8lcWHVAmRycb-5fSqSL4CRRpu-bvNnQdalYEPIltfK84T4O3_7L0M7HkjQp7pi3lY6Z9BMkWyk8uDVee9wiwEpZ4HNKHt-2tiFxfwdg7RuSy4Dow6M-o6OKLE_bgndZ9hIZ0l8N0NuRPkw4FGAcejKuPZZq6juyXG78lWQ.jpg"
-      },
-      "quando": "2026-12-15T13:20:21.839504+00:00"
     },
     {
       "dados": {
@@ -1414,6 +1457,29 @@
         "foto": "https://cdn1.telesco.pe/file/maiBPXTqYbUxtCq5QetNJ4QRMGvfatds7-ocJM0yTfMB8Qn0Y3Z3hts9GmPqrxdbUnTjwfPhY9emwKG38YY7UVx-tzXKodNKf4qtA3vxO7K8NmsyFSSumZXR6CkuDHiuaQCy9K2pEc5iaYoKnEobu2OswQoMor9ZlszefXllxYum-vuUQsADJH72E1EdqAEuFvDCt4urArQmF-Lree8q6EhuUyIjlEdpZwsRWj069-eLR-zzeORKZNBMv_HLfAatTMntOlDOd6tLvjhWPRwJThQs0zKqA54OG02eUIdt391JVqE7yTMDL3A3618iv4UkQXKbmlTwYAF1nzaJjVgcTA.jpg"
       },
       "quando": "2026-12-15T11:20:17.221291+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Masculino Eau de Toilette Azzaro - Azzaro Pour Homme 50 ml",
+        "preco_de": null,
+        "preco_por": 137.0,
+        "desconto": null,
+        "cupom": "BOASFESTAS",
+        "descricao": null
+      },
+      "chave": "ml:MLB6093921",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-masculino-eau-de-toilette-azzaro-azzaro-pour-homme-50-ml",
+        "MLB6093921"
+      ],
+      "msg": {
+        "id": 239759,
+        "canal": "grupotempromo",
+        "texto": "O clássico da Azzaro!\nPerfume Masculino Eau de Toilette Azzaro - Azzaro Pour Homme 50 ml\n🔥\nR$ 137,00 no pix\n🎯\nUse o cupom: BOASFESTAS\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/QiFe5Fzi2z?r=1\n✅\nVendido pela Loja Oficial Azzaro",
+        "foto": "https://cdn1.telesco.pe/file/b7aKCcYeWo150eV8v0LoAZVvwY-CB2kAIy7KEQfrBQR5BbW7YiTgxUTqatggpYGDTu1PWFA6UZUcb6JPc0SWJA3WxuxoIIXdgIQ0EAY4-bXRO7IGEV7Q-bg_PeU4eH4miJ8142dw6YiRccHcZ7NdsZuQ7qMQEYhxP8sQpB7yu8HrcGyvCGA8qHAeHW-oFDc4Alrl5E08y_7pI1KqQOQrO-imOP_qBFn0I1lyaxspE4QvSe3AiO12oFL9NuT9JtsbQVmTIPYt-2Id67LZI7kXg3TrDBDb7vT6s-kQK9ML7qUciEWqRejs0QemIU9o1vhj8uhrFBnq29QtUp9vVwa-xg.jpg"
+      },
+      "quando": "2026-12-15T13:50:16.564392+00:00"
     },
     {
       "dados": {
@@ -1813,6 +1879,29 @@
     },
     {
       "dados": {
+        "nome": "Refil Perfume Feminino Eau De Parfum, Fragrância Floral Gourmand Inebriante Com Íris Nobre E Baunilha, Aroma De Felicidade E Feminilidade, La Vie Est ...",
+        "preco_de": null,
+        "preco_por": 443.22,
+        "desconto": null,
+        "cupom": "BOASFESTAS",
+        "descricao": null
+      },
+      "chave": "ml:MLB34729362",
+      "loja": "mercadolivre",
+      "dado": [
+        "refil-perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-100ml",
+        "MLB34729362"
+      ],
+      "msg": {
+        "id": 239761,
+        "canal": "grupotempromo",
+        "texto": "Refil do La Vie, de 100ml!\nRefil Perfume Feminino Eau De Parfum, Fragrância Floral Gourmand Inebriante Com Íris Nobre E Baunilha, Aroma De Felicidade E Feminilidade, La Vie Est ...\n🔥\nR$ 443,22 no pix\n🎯\nUse o cupom: BOASFESTAS\n⚠️\nPreço exclusivo para Assinantes Meli+\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/H3jgYPrTrF?r=1\n✅\nVendido pela Loja Oficial Lancôme",
+        "foto": "https://cdn1.telesco.pe/file/lPwabSDuWTLMBsXznRru21X22mpv3ndPc1fUrDocTrM4wMiTyfRZm0p1sV6__Xp2wyoylCsWnbhP3H3nAWySIfvTsUnbBpbZdphP5t3kxZduxmGRQLcVB9WJZikLzMPCxUeB6b7EWQGUjc7vHJtq4WvmJO9KzqKM5OKXa53bRieIYTjtJ84dOIEqiauaEhvB4S8v1L_brwfvOpUAyxAboSrh5BTrLV7PW7IuvGOAVm3nKEzIXnd4CoZGi97OZy61kBWZSSmRLZUxag3Q6sYy73EdPPPDuZ2AVi9TXBUXxhifdx5ZK6vkTOgasZX8z4sOEg0fmgAMyApMrMrcJB6o4g.jpg"
+      },
+      "quando": "2026-12-15T13:50:16.564392+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
         "preco_de": 199.99,
         "preco_por": 124.45,
@@ -2146,95 +2235,6 @@
         "foto": "https://cdn4.telesco.pe/file/vyeAS1fCw_8TyaMEhyZA09Gw2xPOcIZKh_vLvXiukAvmESMa5LJQGbrmJKskMI0bX6y0zLRz22Tw9RQMgA3cAdJO99Tqq68WLfp3gLnadxsXqdIYDHogwFZAW8xwPO6mf27aZBLBnpAiYegQCIq3H1MwzcP7LGKmzJjyDzQDO8wqAqTi50TLdRyPHws6-gT95NqAcUyS4TeLZvFGailvZ3STToqWw4XMNbkQTTYXNMEDjt06FSJBc4DMtE0g8okUlIvboRSg8gUS5nAyxDn4gfNIRGPiaxAjiycIas1I1qW08QpdK2CV6uKHWtn_9phhsQEljrmZNhueofh7xInzcg.jpg"
       },
       "quando": "2026-12-15T12:30:22.699201+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bicicleta Ergométrica Bike Spinning",
-        "preco_de": 1094.0,
-        "preco_por": 481.0,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB53188213",
-      "loja": "mercadolivre",
-      "dado": [
-        "bicicleta-ergometrica-bike-spinning-garrafa-6kg-sensacao-inercia-com-medidor-cardiaco-fitness-preto-e-rosa-sevenfit-para-cardio-e-musculacao",
-        "MLB53188213"
-      ],
-      "msg": {
-        "id": 226908,
-        "canal": "lobaopromo",
-        "texto": "PEDALA SEM SAIR DO LUGAR E SEM PEGAR CHUVA\n🚴\nBicicleta Ergométrica Bike Spinning\n💵\nDe R$ 1.094 por R$ 481 (-56%)\n👉\nhttps://meli.la/1zK8Avo",
-        "foto": "https://cdn1.telesco.pe/file/mv-c9aWtg4JJWc0kHXbypaanLnms8g3l92aPZauJeJOXlWa-sGggs3H97pz2e8dvagw-0gf8V9V6d38KJzrtqvpJau1nLt4rv3gssNcOMxTOxN_KmaQIurUOsC6xx-dHpZb4OVqXJAJbptxPN_KVI_aS_81_D-d7_PXVrPC6hjSK2mM698VIaZDlOZJ34SibeW_zy0POuz7WT1Yox1aps5324Mff7NOD7UuWgPi3wmtAx4TPYaFJz38W5ShhmVouRcOrwJIxVYlkE4bKINsqK8jSxP6C-Ixs656aMB9TUpY3uVa_JQ1YBnuHFckla-oLgGzbL8wdqXhu8YsZ8WgxrQ.jpg"
-      },
-      "quando": "2026-12-15T10:30:18.898623+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Conjunto Trikini 3 pçs",
-        "preco_de": 99.9,
-        "preco_por": 54.94,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3843979055",
-      "loja": "mercadolivre",
-      "dado": [
-        "biquini-conjunto-trikini-3-pecas-short-moda-praia-tendencia",
-        "MLBU3843979055"
-      ],
-      "msg": {
-        "id": 226934,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE JÁ ESTÁ PENSANDO NO VERÃO\n👕\nConjunto Trikini 3 pçs\n💵\nDe R$ 99,90 por R$ 54,94 (-45%) à vista\n👉\nhttps://meli.la/1j79762",
-        "foto": "https://cdn1.telesco.pe/file/omh61H3qp7g0ghRIKkgXYdr7okLrMTlp_OUx04IncZBQ_O2BGQi3Y6DtUM3iOAd9dGyuptOIGsz78L4YMiX-cfQsH-aaU41eFnCcXspRXK5_gCJNVdqbpPfv1bUs_WIqZQ2uvzghH-c_oiYpvv8d0-eYPoh1bpO6ce2WPnDZ-8KlbtARS2ak6q9yYNzz6FrdMytUbG-pUGQkZETTADFdL0UhUuSMPfAMdefVBaOXGgvvovRSpFFH9ivjgPX-Yul6tNlgEqeS3V_p0v56rZywibIzTT8kqp6m1yFALiS9AkBURz1Qtq8bcgz-OAYh61o0nIDMS4mQDVb6CT4zXOoKqg.jpg"
-      },
-      "quando": "2026-12-15T11:50:17.618633+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bicicleta Aro 29 Sutton Mtb 24v Freio E Disco Suspensão",
-        "preco_de": 1200.0,
-        "preco_por": 709.0,
-        "desconto": 41,
-        "cupom": "5RMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4148794725",
-      "loja": "mercadolivre",
-      "dado": [
-        "bicicleta-aro-29-sutton-mtb-24v-freio-e-disco-suspenso",
-        "MLB-4148794725"
-      ],
-      "msg": {
-        "id": 227036,
-        "canal": "lobaopromo",
-        "texto": "BORA COMEÇAR NO PEDAL\n🚴\nBicicleta Aro 29 Sutton Mtb 24v Freio E Disco Suspensão\n💵\nDe R$ 1.200 por R$ 709 (-41%) ou R$719 em 10x\n🎟️\nCupom:\n5RMELI\n👉\nhttps://meli.la/2zwK9Gz",
-        "foto": "https://cdn1.telesco.pe/file/QfHsfD-0qSleLpVdOTJ49gUHxXKTTMIlvhPNOEmQ7MmUzQupHzEZApHKZzWq7f7W8QLGtqbaJWSeaijuF3IPseUoHVVq2Hxavrw_5X8OjtS5xk2ybePl2o9NXi2FcxLdwzdaLwbybg0xf40H9ZMusJ5NxAQYTo1NscQbFHSIRCl0wWiOo9-B-3_uG4_v8l_01vDsc9VaB15xXCkpvTYzqS0pTYbynpcDNtrmkgbXkbZiFw-BDZoiqIX5-3LYYbNGgAqqig8tMIyVNDLW_FYVw2zhcjd64DmaOCV2xLSGYquDVaE5khKWK1b42HSAlOq_IjtAw9KwTLBSCeKNZswg2Q.jpg"
-      },
-      "quando": "2026-12-15T13:20:21.839504+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Webcam Full HD Intelbras WCI1080P 60 FPS",
-        "preco_de": null,
-        "preco_por": 189.05,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DZXW5XJ3",
-      "loja": "amazon",
-      "dado": "B0DZXW5XJ3",
-      "msg": {
-        "id": 15249,
-        "canal": "achadosdotb",
-        "texto": "💻\nWebcam Full HD Intelbras WCI1080P 60 FPS\n📉\n42% OFF\nR$ 189,05\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/91l\n✨\nImagem Full HD 1080p a 60fps para vídeos suaves\n✨\nMicrofone duplo com cancelamento de ruído\n✨\nFoco automático e correção de luz\n✖️\nCampo de visão limitado a 70,6°\n✖️\nPreço pode ser considerado alto para webcam básica",
-        "foto": "https://cdn1.telesco.pe/file/PmyYiBqDavaNbG48ax1A8jH9dvStTwvUXPmWf-fyeRrqDbn5p9XfO5_RuB-VPff2u3kG9FJyyW7wdxmOomELjjcrfrchp29e0P8XCEL_C_-mPdU6JL70ifGbZf3_yoDSkjie7tVTgsDpwKg9c0rSFcIIC-fdt76bfjVkVpWIdDHSs32GMDBfuu2vFDeK0BnF_jWnsAg38yUAsIdDDaSV3OBga38v1lAX8EfMMvIUMmMLDGoEUBK7ZGnkwklZibTw6RzAHTGLlEy-kRU-9dcEOGKrMxgUiWxq1cXM748N0MghaO8LoEtIPLMJADU5Wi7wcpsFt1xvrUHwVrPMRiXZpw.jpg"
-      },
-      "quando": "2026-12-15T13:40:15.625965+00:00"
     }
   ],
   "fila_postados": [
