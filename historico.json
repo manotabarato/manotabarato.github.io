@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15221,
+    "achadosdotb": 15223,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 502559,
     "cupomorg": 612,
     "tudonapromo": 114751,
-    "promodeal": 71744,
+    "promodeal": 71745,
     "grupotempromo": 239688,
-    "grupodepromocoes1": 201981,
-    "lobaopromo": 226832
+    "grupodepromocoes1": 201983,
+    "lobaopromo": 226838
   },
   "postados": {
     "B0CKJNCZ8P": "2026-12-08T18:20:22.081364+00:00",
@@ -356,7 +356,8 @@
     "ml:MLB-4268160593": "2026-12-15T01:20:19.442461+00:00",
     "ml:MLBU3897276020": "2026-12-15T01:40:21.660643+00:00",
     "ml:MLB52156055": "2026-12-15T02:00:18.865035+00:00",
-    "ml:MLB79105879": "2026-12-15T02:20:17.713504+00:00"
+    "ml:MLB79105879": "2026-12-15T02:20:17.713504+00:00",
+    "amazon:B0GWCCBDRR": "2026-12-15T02:40:16.959735+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -374,8 +375,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 804,
-      "aprovadas": 223,
+      "lidas": 806,
+      "aprovadas": 225,
       "postadas": 6
     },
     "nerdofertas": {
@@ -416,7 +417,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2008,
+      "lidas": 2009,
       "aprovadas": 1102,
       "postadas": 15
     },
@@ -428,23 +429,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1861,
-      "aprovadas": 889,
+      "lidas": 1863,
+      "aprovadas": 890,
       "postadas": 31
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3229,
-      "aprovadas": 1603,
-      "postadas": 95
+      "lidas": 3235,
+      "aprovadas": 1607,
+      "postadas": 96
     }
   },
-  "ultimo_post": "2026-12-15T02:20:17.713504+00:00",
+  "ultimo_post": "2026-12-15T02:40:16.959735+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -452,29 +449,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Jogo Marvel's Wolverine PlayStation 5",
-        "preco_de": 399.0,
-        "preco_por": 179.9,
-        "desconto": 55,
-        "cupom": "15MARVEL",
-        "descricao": null
-      },
-      "chave": "amazon:B0GWCCBDRR",
-      "loja": "amazon",
-      "dado": "B0GWCCBDRR",
-      "msg": {
-        "id": 226822,
-        "canal": "lobaopromo",
-        "texto": "ENQUANTO O GTA VI NÃO CHEGA NO SEU PS5, VAI DE WOLVERINE\n🎮\nJogo Marvel's Wolverine PlayStation 5\n💵\nDe R$ 399 por R$ 179,90 (-55%) em 5x\n🎟️\nResgate o cupom:\n15MARVEL\n🎟️\nCupom exclusivo no app Amazon\n👉\nhttps://amzlink.to/az0kav13jBBpT",
-        "foto": "https://cdn1.telesco.pe/file/U26woMQBa_huXuBWbvUm24kz48VrCzlfuxtkmRSgjNmoMosq-Yfqr6XymeH337x2W1b3wThF8IVV7wjON4BkLVySID9u_2i9vV_3aRN691IG7oVokpQutjjouBIA47xUEyoBI-0H8Lzg_Y0TOlQmzHaj47mRpFbvQRq23DgxuSZf03YjP6mR2W6qT_uFqaAwxiTvVwTY6rmKTc-rBRe9-oWONI7f80khxQnlvIvUflc_PoI2j78tl63lAFDD5JrJX36KwesJdlDZjAdULTxWkFKyP4DJBH3xaZxp0NrDV3vjn_jmo_AtPmiwtoCPrlgzQ3flUpUunW6CY-j7dUKxYA.jpg"
-      },
-      "quando": "2026-12-15T02:10:16.134266+00:00"
-    },
     {
       "dados": {
         "nome": "Opk Relógio Masculino Original Prata À Prova D'água",
@@ -497,6 +478,29 @@
         "foto": "https://cdn1.telesco.pe/file/soJRLXGKdb-9FcQELqaiheoEWQSSFFPI44yS452Li8i9iT-akpdESyoaq-DA4ymgCxAf1zQXaIgz5a7QUqpwX0Ll_9j5K0XK5b6s1BrouFuW6818GMhQD3mhiMHFFRYvVlrjyer8taMjMwFSRNV2Cmb4qdQVj4Z6FoJqE75dOtGk9iqWzLQYpgEJ29BsTpSSvsG-RHFx6kYW6sesmUPybkwEkZhc45guoHwnaoTdMy4dI64VlqOtJvZVgvc66TJtCtAsvUOjm_NjvZhYdwavQ9DlBRXx8h6gs_5Ug1ir9_mlUtzKHoUgTy0sAHchOmrsmzcaa9ZrENsfbvrKW_fMZg.jpg"
       },
       "quando": "2026-12-15T02:30:18.806661+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Masculino New Balance 520v9 Esportivo Fresh Foam Run",
+        "preco_de": 666.0,
+        "preco_por": 281.0,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5324186464",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-masculino-new-balance-520v9-esportivo-fresh-foam-run",
+        "MLB-5324186464"
+      ],
+      "msg": {
+        "id": 226837,
+        "canal": "lobaopromo",
+        "texto": "NOVO BALANÇO DO ESTILO PRA VOCÊ\n👟\nTênis Masculino New Balance 520v9 Esportivo Fresh Foam Run\n💵\nDe R$ 666 por R$ 281 (-58%)\n👉\nhttps://meli.la/1f3Me37",
+        "foto": "https://cdn1.telesco.pe/file/dpcYJtXjduLQ9hJ0GhN0bRvDnWAx0ExFo2h48rm_xUxUSO_R2r70Md43LP7rqJg6m56mJs-DCdFFP1-Vbm0UmG3lpLsjvhqCFwsslVMp_U6aCCqqMRQecsZueohgKHzz5bfK3UuXVXv2uxLNzE7FpzFRnl2MiO1W0XF7uMVSYvDGtWP5Fx5OVH-05O1HFvV3dQUPPJOQ66wzoWseXBCP7T40hpO-KVhdd4dglxSzjmQBOoJA6Ba_dl3wyKjE1rgOSympPx6oLrEDGeT8Ptt9GYSt4aqocWSUVtrCQj9g6ImDzgGNWfGmbPibEJH1Ry5KyRKJccZQ7R7BJNRQK3ZmQg.jpg"
+      },
+      "quando": "2026-12-15T02:40:16.959735+00:00"
     },
     {
       "dados": {
@@ -902,29 +906,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 6 Pares Meias Lupo Cano Médio Esportivas Academia",
-        "preco_de": 103.1,
-        "preco_por": 55.65,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-990629441",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-pares-meias-lupo-cano-medio-esportivas-academia",
-        "MLB-990629441"
-      ],
-      "msg": {
-        "id": 226614,
-        "canal": "lobaopromo",
-        "texto": "MEIA NOVA É SEMPRE BOM\n🧦\nKit 6 Pares Meias Lupo Cano Médio Esportivas Academia\n💵\nDe R$ 103,10 por R$ 55,65 (-46%)\n👉\nhttps://meli.la/2QYweR3",
-        "foto": "https://cdn1.telesco.pe/file/FTTzKZrqueU9uufBsK2630Q8Wiato60EgrpkqFtZycWiD6YHLm8t0LGDz1w4xoqY2a83RI9C65opKPJxE5xRpheVWgTQfpDBbkvogQ6lOBUvmLfcgf5LexRJi448IKw-f5G_L8E7ZML4vbmU83O_9vo8s9dYLGPiE_0fWQEt6W8pZ9F4AdcVOlH1u17xrjkogcsui2FLl5Au3dkfiuqAHSalOqij_IdLzVp3pXcKs2vqxrtPhsxD8kCznR5OPo5zgDehwzJteaC7Gz5nI2qpoHW8xDkIOhsYQNa5G1se89iXo1IuPpPSi0-PfKLF_oxZSDIZJpSuz3pcCg3Jvt4BkQ.jpg"
-      },
-      "quando": "2026-12-14T20:30:20.908973+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pasta de Amendoim Dr. Peanut Leite em Pó com Whey 250g",
         "preco_de": 38.0,
         "preco_por": 21.0,
@@ -1244,6 +1225,26 @@
     },
     {
       "dados": {
+        "nome": "só se for pro chimarrão",
+        "preco_de": 93.0,
+        "preco_por": 44.9,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BPYNYVZY",
+      "loja": "amazon",
+      "dado": "B0BPYNYVZY",
+      "msg": {
+        "id": 226835,
+        "canal": "lobaopromo",
+        "texto": "ÁGUA QUENTE NÃO TEM QUE ENGOLIR\n🫙\nsó se for pro chimarrão\nLyor Garrafa Térmica de Aço Inox Explorer 650ml\n💵\nDe R$ 93 por R$ 44,90 (-52%) no Pix\n👉\nhttps://amzlink.to/az0cSOX2qqOET",
+        "foto": "https://cdn1.telesco.pe/file/B5Kek5aU3CJgwibuZ_Lo4dCb-ayL8BtGPdc5dKfERgEaFxHqZPsa4Fuqllz02XQlHmIUtru8MVEYOZ5isikDFjxctVDw8UUT_mWg6DUzRMOnBizKrf2fwGefUELn-nL1113ae0BYNxNkqINVOuW730wXkNjP1Op5ZapMk2Jf7l_U1RbdGbhTEsw27OjyyzZmXZ4KclPVHF1E5n-y6Sf6N_oQIjAMqSDWx4N0-WXn9IOOD0dnV90SI8U5-zMwBdfm_I0AdMZS9T8U41Uk8aaYPUQigZfLa9nhDTqWv77POpYMjreQJ8FWGo9OkZ-eLQu5D7o4UPowJ7bgarSowfVtLw.jpg"
+      },
+      "quando": "2026-12-15T02:40:16.959735+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Arabe Fakhar Platin Masculino 100ML Com Nf",
         "preco_de": 299.0,
         "preco_por": 179.0,
@@ -1399,6 +1400,26 @@
     },
     {
       "dados": {
+        "nome": "Mouse Sem Fio Logitech M170 - Compacto e Ambidestro",
+        "preco_de": 59.9,
+        "preco_por": 44.91,
+        "desconto": 25,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B074L9L5KZ",
+      "loja": "amazon",
+      "dado": "B074L9L5KZ",
+      "msg": {
+        "id": 15223,
+        "canal": "achadosdotb",
+        "texto": "💻\nMouse Sem Fio Logitech M170 - Compacto e Ambidestro\n📉\n25% OFF\nDe R$ 59,90\nR$ 44,91\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/h1x\n✨\nDesign ambidestro que se adapta a qualquer mão\n✨\nConexão sem fio confiável de 2,4 GHz com receptor USB\n✨\nBateria com duração de até 12 meses e suspensão automática\n✖️\nSem informações sobre a precisão do sensor ou DPI\n✖️\nProduto básico, pode não atender a gamers ou usuários avançados",
+        "foto": "https://cdn1.telesco.pe/file/BqedCu7i017DlnK227GrraFcpATqwV7-jwot6uwTW-zd8DCycd3t1yglYvebVKy_9nA6VVtKskAHj7hLssfquGd9u4xuvPtqvvdvYckBy-xdEh6Ylmr1wk4EmHohW0BTOdJlUfIwvj01qxUvu67IgOHMZEh3ZsuxeAqJiUy-om1BhNCmznY6UZmsFiuvhHkrZEmKYg6oeqc6ZmIklvy3bdS-t_1K8tbpIyopRCyJt80JwWh9BO_pPz7WWJqxNKfsJW8VFH0KEo59FPq27KxY3sIa3MJE7ddHJnTUHSWEs-AYYn3tXbqKNXnYFxo4_OTZgaU5AbYIBC_5a4OfjoKJRA.jpg"
+      },
+      "quando": "2026-12-15T02:40:16.959735+00:00"
+    },
+    {
+      "dados": {
         "nome": "Power Bank Imenso 60000mAh e 100W",
         "preco_de": null,
         "preco_por": 246.0,
@@ -1465,6 +1486,29 @@
         "foto": "https://cdn1.telesco.pe/file/V-MsDyl4nSpXComAg1wrD04VTHD66lGNJewYPws1LN7gNf-ruW4NY5FFFtbuRh2mrk5VrekwbxDvxlhj1OzV9rzzSuhgOF69PkklRGmfGB-G79cqXTi3uDVXJ1l75eK8Km3-ssuV21PrTAuETJWXrBt0Vx3hxqkGYbwzF13iJ9m2wN3yDeHlMR6EoMzuGtWyW5ek21einCBctePpJIh950S9oMAQWmpd6uopY0voPf1DYv8sVLqLoqNnjSvPGhvQztyqLGciP2mnEffk7T_E3mjh5z-lBAvzHWTmZWEc2nWPNznOdgzpL9JdxcOcC8PegMGIQcAm_PRi7rba420aZg.jpg"
       },
       "quando": "2026-12-14T23:50:19.177095+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Balança Digital Corporal Bioimpedância Aplicativo Bluetooth Relaxmedic",
+        "preco_de": 279.0,
+        "preco_por": 90.0,
+        "desconto": 68,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB21814751",
+      "loja": "mercadolivre",
+      "dado": [
+        "balanca-digital-corporal-bioimpedancia-aplicativo-bluetooth-relaxmedic",
+        "MLB21814751"
+      ],
+      "msg": {
+        "id": 226834,
+        "canal": "lobaopromo",
+        "texto": "TEM QUE SABER DO PREJUÍZO\n♎️\nBalança Digital Corporal Bioimpedância Aplicativo Bluetooth Relaxmedic\n💵\nDe R$ 279 por R$ 90 (-68%)\n👉\nhttps://meli.la/1bv9bDe",
+        "foto": "https://cdn1.telesco.pe/file/iDWoKj1eWQV8JP_-M2CW2sQ7oVKmxZFSt4w_3AMMeFj7aDArLv8-BgDTMdFTPOc0EnPqT0JTGVHbBGmb1UTN0sl9C4Ct4uMASA2yBN9Xw-yYDsNrukkFfRfxMPcFScfb9HUATaado4IJT0_o7VRVg3DKrN7zEugFayDVyRAV_DKOZjkEeTUW0PDBUAOboPh5LGFpl6t1KBVSQwIiJm9eW4q5mPm56YHwlYZKsP8F-0DS53cDiXk1IkM-bJNNDO9um_TJvh7k3gKVECpaEVfjSawq8VbNEfmFt0EXK_9diIsqnVBWliYAkQWvW0jIAN-AQ7MF6FsjLqTviLVIgeP6gg.jpg"
+      },
+      "quando": "2026-12-15T02:40:16.959735+00:00"
     },
     {
       "dados": {
@@ -1709,6 +1753,29 @@
         "foto": "https://cdn1.telesco.pe/file/YC-i-p1Dq2CoSm2MEhYfHM1YJocvNAt9SH6p7sDayHm059VXEbo5j0Kb7YODIp329hV9BXnot99hYAkk4te0wfUSrxNxU8U8GHxzyYWtaXg-0IuHGIO-7I8l8_6FYWLe8lTLwb5mww35DaNUrHg1U5s-7KI02sqUS2cR6Xs-TRvp569rWyWrrNX7XCMiM_Z0pkg6WcIzQSA82X84t_3neMJ1XWYcWepEvxiRuwmn6THsB9FK3LEK0ZaBOOuyHnR_C7gXw8cSEO5TE4HXKyNxNyhYa0gLIdwpRunbUcm-qZpdPnIedXwCNT8WfGbSfGqLVhdZgdA9OXCkip7sVvvO4g.jpg"
       },
       "quando": "2026-12-14T22:20:18.874297+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carregador Super Rápido 25W Para Samsung Galaxy S24 S23 S22 S21 S20 FE",
+        "preco_de": null,
+        "preco_por": 29.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB47889235",
+      "loja": "mercadolivre",
+      "dado": [
+        "carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-dtimp",
+        "MLB47889235"
+      ],
+      "msg": {
+        "id": 201983,
+        "canal": "grupodepromocoes1",
+        "texto": "Sei que você ta precisando de um carregador novo!!\n🔌\nCarregador Super Rápido 25W Para Samsung Galaxy S24 S23 S22 S21 S20 FE\n💰\nR$ 29\n🔌\nCompre aqui:\nhttps://meli.la/2GrbUGe\n⏰\nPreço visto às 23:34 na nossa conta. Na sua, pode mudar conforme região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/FnjXx4cQvSyvhF43qLQlugzKYbdtjIJJlEYh675cAluSFXUCt2Zm74MjDT811pUmECqzYAYgdKhjfsI0Hs6zYKaje_t3N9YcHsI1kKaK_LIkmCZFsG3rU3ztEdQoF0Rycbqu3z08vba2Jdh-VWMRUKh8WUk9FgBRQOtO7x2NbMdifxtA1Qd9tltgfqgLfhSmvwK78vesKcX6H6yozECZVZtjyvABGy80tz0GjxZXRfdH35rlttpPdSP38PuFdmf_Vy-mCY25Fct0yaTRgECIwIY5P_N_m8PTfyXs-XrHQpWGPQkKDJ_l_PuwqmVer6rmOLN6SkJ822RhGZ1IbOULTg.jpg"
+      },
+      "quando": "2026-12-15T02:40:16.959735+00:00"
     },
     {
       "dados": {
@@ -2177,69 +2244,6 @@
         "foto": "https://cdn4.telesco.pe/file/hu_EWqOiwDj3ebnUHRjckNfXVUY6DJSeJ8ahL4FL5hbiLDK1u-HqqCC4pBPG1TM5SfZCdVkEroOy_WmoSfidlNPGVQyS6-MHkNfHbbjaFRa81NQ3tLGu9-FvHTSAVsBEo-PAlTvrzuZ4s5l7uaaxqKBU5eLTJj6qCIz_IHg7G51QiYBJq8Pep6rol7AYhllCSWci_Wo2mIvyO1wG6CvrTJfybwWu-tFRg7oqkFEBcWGQIo0hsqzd2b4-qg8kBp-FcVDVQO6PF15hNn4s3i5QdYwYIQbfXJWpe7tNZCsyNB-U3ChVukKvBeRHHFliFpJJ5aH3JXPxtQeJdzXxauX2Jw.jpg"
       },
       "quando": "2026-12-15T02:00:18.865035+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Havit Fuxi-H6: Headset Gamer Wireless 2.4GHz/Bluetooth",
-        "preco_de": null,
-        "preco_por": 170.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FM4D1HQG",
-      "loja": "amazon",
-      "dado": "B0FM4D1HQG",
-      "msg": {
-        "id": 15208,
-        "canal": "achadosdotb",
-        "texto": "🔊\nHavit Fuxi-H6: Headset Gamer Wireless 2.4GHz/Bluetooth\n📉\n27% OFF\nR$ 170,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/kop\n✨\nConectividade tripla (2.4GHz, Bluetooth e USB-C) para versatilidade\n✨\nEarpads em malha respirável garantem conforto em longas sessões\n✨\nMicrofone removível e ajustável para maior praticidade\n✖️\nQualidade do som surround 7.1 virtual pode não ser tão imersiva quanto a real\n✖️\nAutonomia da bateria não informada detalhadamente",
-        "foto": "https://cdn1.telesco.pe/file/bGHGRZGA63SfI5U1UBr66ZK4_eaUPqffKz_zo2mmf7b2lAfJ_BuDOz3_6QOGFJxjK0arMhX6Mud1V69SRd9SvcbjXvbmEKoMwi_Pu3udy5VPQUzQ88zde-FJTVtC6ikv7tZsd3x95e62LvBg3cTRE0xrSrQNzpalxz7QdGGvBUlMMecPRa7w0EsjnX4Ggdne_G29fI1AFZm_ew8X4HnnOkTRAyIAMQeMF15Au5OECCxXAsqKOX0rZgG810SuUu2-Uz9OEdfm7ucHQ2wix0rgFC5wjw9SC0jnk4MsATcwekF5QF4aC-VmQLNWaYSi0-VnT4KzEfBE1Fb2JqSlslmh9w.jpg"
-      },
-      "quando": "2026-12-15T00:40:18.280752+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lavadora De Alta Pressão Lava Jato Uws2250 Lava Car Electrolux 2250psi",
-        "preco_de": 819.0,
-        "preco_por": 567.0,
-        "desconto": 31,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU600150136",
-      "loja": "mercadolivre",
-      "dado": [
-        "lavadora-de-alta-pressao-lava-jato-uws2250-lava-car-electrolux-2250psi-com-1800w-potencia-ultrawash-com-dispenser-detergente-integrado-alca-retratil-cabo-eletrico-5-metros-creme-220v-60-hz",
-        "MLBU600150136"
-      ],
-      "msg": {
-        "id": 226748,
-        "canal": "lobaopromo",
-        "texto": "LAVA COM PRESSÃO\n🧽\nLavadora De Alta Pressão Lava Jato Uws2250 Lava Car Electrolux 2250psi\n💵\nDe R$ 819 por R$ 567 (-31%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/1Yotwrf",
-        "foto": "https://cdn1.telesco.pe/file/jNY2YDo7Tx3km_MlLd5cwDTvH8H0uvmELks8bw7rpzKfBGnPrLZhKh2o4l4rdgvG2Iw93PrmQX6Xxk_1lvFK0aObTmZEtgYQwIdHvJgkO6WymF2ncaWA02N0538Z6D3phGyzwtNmGJVY5WkOJl9NZBv2Qey82MhsxEqHkInwD_6K8UJv-s71697VnuRYD3c2T9GxDqUVk4rJUK62SgwJQDIb8mq0yO0i8c34D0ddvxk3HBzEGo2opVUVhSgSf9JVRhHwYPeZFEauyQEjwqRIw0rhJF5Vkt-hbqXg9pYTZYoA7qKc07Ylu1yLauHVFeRIg2g5ApD8wXPTEsR3ikfAHQ.jpg"
-      },
-      "quando": "2026-12-14T23:20:19.026773+00:00"
-    },
-    {
-      "dados": {
-        "nome": "EA Sports FC 27 - Edição Física (PS5)",
-        "preco_de": null,
-        "preco_por": 249.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HGGNZY3Y",
-      "loja": "amazon",
-      "dado": "B0HGGNZY3Y",
-      "msg": {
-        "id": 15202,
-        "canal": "achadosdotb",
-        "texto": "🎮\nEA Sports FC 27 - Edição Física (PS5)\n📉\n34% OFF\nR$ 249,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/qiv\n✨\nNovo modo The Grounds com atividades variadas\n✨\nPersonalização de atletas com Amps e Maestrias\n✨\nTrês distritos inspirados na cultura do futebol",
-        "foto": "https://cdn1.telesco.pe/file/RMmufK8UDa7O3SlojvGoA2HaxR61KKbimPW1s7mVylAehUHd3faTxz1C0ozNMIK3iFuJg9kx-DFIRS_A0lhDgc03pDztseZ1hy5siZXOZ_c789MFKKjKA-4iUrQXYyZbvVuGiBRwcXAPi879ejUEavh9y5HAd_7c7G4ByUAZkNte0zND3P3snlYOwl3EbZOszudpEhPCseoPAkzvo3RkMubpDHI6sz6r8lFqo5hiSN5zGvFp-t_YmjUPMPVNhsyrMH0FZbYPyocvYvIrgzVk34nzCXK2VIiX-G78xY7v9JmXc233H_VOS6mQISjBIyeOxa9ufF270wUo45-CrAzhWg.jpg"
-      },
-      "quando": "2026-12-15T00:10:17.150805+00:00"
     }
   ],
   "fila_postados": [
@@ -2460,7 +2464,8 @@
     "ml:MLB-4268160593": "2026-12-15T01:20:19.442461+00:00",
     "ml:MLBU3897276020": "2026-12-15T01:40:21.660643+00:00",
     "ml:MLB52156055": "2026-12-15T02:00:18.865035+00:00",
-    "ml:MLB79105879": "2026-12-15T02:20:17.713504+00:00"
+    "ml:MLB79105879": "2026-12-15T02:20:17.713504+00:00",
+    "amazon:B0GWCCBDRR": "2026-12-15T02:40:16.959735+00:00"
   },
   "threads_postadas": [
     "t01",
