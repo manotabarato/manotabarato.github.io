@@ -12,7 +12,7 @@
     "ofertasdodia": 502559,
     "cupomorg": 612,
     "tudonapromo": 114751,
-    "promodeal": 71756,
+    "promodeal": 71757,
     "grupotempromo": 239688,
     "grupodepromocoes1": 201987,
     "lobaopromo": 226901
@@ -362,7 +362,8 @@
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00",
     "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
-    "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00"
+    "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00",
+    "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -422,7 +423,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2020,
+      "lidas": 2021,
       "aprovadas": 1109,
       "postadas": 15
     },
@@ -442,15 +443,11 @@
       "desde": "2026-12-10",
       "lidas": 3298,
       "aprovadas": 1648,
-      "postadas": 101
+      "postadas": 102
     }
   },
-  "ultimo_post": "2026-12-15T04:20:49.219219+00:00",
+  "ultimo_post": "2026-12-15T04:40:15.906371+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -458,32 +455,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Ventoinha Gamer Nzxt F140RGB Core, Kit Com 2 Preto",
-        "preco_de": 359.0,
-        "preco_por": 191.0,
-        "desconto": 47,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLB32569916",
-      "loja": "mercadolivre",
-      "dado": [
-        "ventoinha-gamer-nzxt-f140rgb-core-kit-com-2-preto",
-        "MLB32569916"
-      ],
-      "msg": {
-        "id": 226878,
-        "canal": "lobaopromo",
-        "texto": "VENTOINHA NO PRECIN\n💨\nVentoinha Gamer Nzxt F140RGB Core, Kit Com 2 Preto\n💵\nDe R$ 359 por R$ 191 (-47%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/2BfwdTy",
-        "foto": "https://cdn1.telesco.pe/file/pZwY5nhQ7Zge_KJGgkTqHdjEZuH87euvawoo3VWOzXkqk0k7JSyI4LmilLSd5b7Tt5-yVEVStcsNkvwa7Vem5vjZr3-KdEj5R3A3zcjw0GG_sOA-_VytirbKfw-jkULzXrxSsz4TwtiPATeX-K0I1yXU0jZ6oTSkaH0Td4kLqWFlVEO5oVoQU9AipteVl5AXlFL6LKP2IuMKqez_0-fZn_teC8IMZrKFvBy9vMmOUNlEEdFLLdvN5V5L8yNoWTMN7o9EixtqvBMN-JvjTSc4A_tKcgbJfmzjNxh7PDyEUFmXpLvh-eVh1920VCYr6PukSm1qwqtfQ_QkuQjl1UFqlg.jpg"
-      },
-      "quando": "2026-12-15T03:50:18.443373+00:00"
-    },
     {
       "dados": {
         "nome": "Fone de Ouvido Headset HyperX Cloud Mini Sem Fio Branco para Crianças",
@@ -1844,29 +1822,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 2 Travesseiros Fibra Siliconada Toque de Pluma de Ganso",
-        "preco_de": 63.0,
-        "preco_por": 23.39,
-        "desconto": 63,
-        "cupom": "LEVEAGORA35",
-        "descricao": null
-      },
-      "chave": "ml:MLB43954645",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-travesseiros-70x50-antialergico-lavavel-fibra-siliconada-toque-de-pluma-de-ganso-oaktex-cor-branco",
-        "MLB43954645"
-      ],
-      "msg": {
-        "id": 226709,
-        "canal": "lobaopromo",
-        "texto": "🔥\nTRAVESSEIRO ACHATADO NUNCA MAIS NA SUA CAMA\n🛏️\nKit 2 Travesseiros Fibra Siliconada Toque de Pluma de Ganso\n💵\nDe R$ 63 por R$ 23,39 (-63%) à vista\n🎟️\nResgate o cupom:\nLEVEAGORA35\nLoja Oficial Barão das Toalhas no ML\n👉\nhttps://meli.la/25k14Ng",
-        "foto": "https://cdn1.telesco.pe/file/aFKXsAp_wAn_7rBY2zKiFZeiDoVTl7dtLOOFjBD6dJMHREl2jGJHx8HILRy5jCZvKoiz9tAi41968QEYpgcRW3SK6UkI4K5525olrrDcDW1xFVPQpRaVS50AhT8NFWu0lfLd043wxTKF1JxihKY6KRGkepFONpweGrR3JFEn7FNOyXMhzjZ9GBDU5Cyz9quBwc-xE1EonaAnz7GvQNPnNIrSLihIJDvJkH-ri7hgpcm1BPFAkSKKenmUXaFbdlJYLjoc82Fgsdky4mj-y57EU61oSvB1lJwcWUmZarTUHqJQ6P0LXFIRyzNT_Muzj2q3WJwjcx1kEEjHdwjou5mOdg.jpg"
-      },
-      "quando": "2026-12-14T22:30:21.488241+00:00"
-    },
-    {
-      "dados": {
         "nome": "Serra Sabre Eletrica Bateria Portátil Profissional 48v",
         "preco_de": null,
         "preco_por": 188.1,
@@ -2209,29 +2164,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Qix Combat Original",
-        "preco_de": 239.99,
-        "preco_por": 154.22,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5035563621",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-qix-combat-3-rts-vulcan-original-todas-as-cores-nf",
-        "MLBU5035563621"
-      ],
-      "msg": {
-        "id": 502431,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Qix Combat Original\n❌\nDe: R$239,99\n✅\nPor: R$154,22\n🔻\n36% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2MVKuiM\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Bh0J6dEcbpg1UxC0CYHGvP8t5XnsRu9y4wjeCwN63s60yq0NdJz92VAR9BkN4-TBXGHsZr6bV8CE0KlHk-R8MQ2MBhbntmiGBiVREsuaPQo0yKA9SV7Px8R2mgZgsAtuZs-5gas3v6CPWxDEiWe_YL9rwyUfRNjnRYNF19jPdGXECJVhVMf2BkWWq4VabAkgh-EBU-fwHjfdbcVPlhYKK5QBoe1Wn1fW8m2d3Rac-6Ur4iFrilZlKLuPi_qDU59mLG6idoTHZdMXfZZpnUD2hD6lxKgtww_-JH0LBgy6puCjdmEuC5c-K0oNDhwSO0ygLVvuQmKO-TjGY1Uy6SDskQ.jpg"
-      },
-      "quando": "2026-12-14T22:30:21.488241+00:00"
-    },
-    {
-      "dados": {
         "nome": "Apple iPhone 17 de 256 GB — Preto",
         "preco_de": null,
         "preco_por": 5698.99,
@@ -2475,7 +2407,8 @@
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00",
     "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
-    "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00"
+    "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00",
+    "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00"
   },
   "threads_postadas": [
     "t01",
