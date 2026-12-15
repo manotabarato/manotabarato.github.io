@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46724,
     "ofertasrelampago": 61938,
-    "ofertasdodia": 502559,
+    "ofertasdodia": 502566,
     "cupomorg": 612,
     "tudonapromo": 114751,
-    "promodeal": 71767,
+    "promodeal": 71768,
     "grupotempromo": 239688,
-    "grupodepromocoes1": 201987,
-    "lobaopromo": 226901
+    "grupodepromocoes1": 201992,
+    "lobaopromo": 226905
   },
   "postados": {
     "B0CKJNCZ8P": "2026-12-08T18:20:22.081364+00:00",
@@ -366,7 +366,8 @@
     "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-15T09:00:21.076377+00:00",
     "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
-    "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00"
+    "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00",
+    "ml:MLB56961557": "2026-12-15T10:20:18.270984+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -414,8 +415,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 1579,
-      "aprovadas": 897,
+      "lidas": 1585,
+      "aprovadas": 902,
       "postadas": 53
     },
     "tudonapromo": {
@@ -426,8 +427,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2031,
-      "aprovadas": 1112,
+      "lidas": 2032,
+      "aprovadas": 1113,
       "postadas": 15
     },
     "grupotempromo": {
@@ -438,23 +439,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 1867,
-      "aprovadas": 891,
-      "postadas": 31
+      "lidas": 1872,
+      "aprovadas": 894,
+      "postadas": 32
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3298,
-      "aprovadas": 1648,
+      "lidas": 3302,
+      "aprovadas": 1649,
       "postadas": 106
     }
   },
-  "ultimo_post": "2026-12-15T10:00:33.602620+00:00",
+  "ultimo_post": "2026-12-15T10:20:18.270984+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -462,9 +459,36 @@
     {
       "loja": "amazon",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Sérum Corporal Dove Niacinamida",
+        "preco_de": 57.0,
+        "preco_por": 19.46,
+        "desconto": 66,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB39321766",
+      "loja": "mercadolivre",
+      "dado": [
+        "serum-corporal-dove-niacinamida-uniformizador-hidrat-regenerativa-380ml",
+        "MLB39321766"
+      ],
+      "msg": {
+        "id": 226903,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE SÓ PASSA CREME NO ROSTO\n🧴\nSérum Corporal Dove Niacinamida\n💵\nDe R$ 57 por R$ 19,46 (-66%) no Pix\n↪️\nSelecione Pix no pagamento\n👉\nhttps://meli.la/2qwfcBZ",
+        "foto": "https://cdn1.telesco.pe/file/sRxwpY7GCCngjGLKelqLTADz-UIJPTrH9tSA_rCrqENgWs3cgF3a6o4YlsWpfBYM4nhcOxGXMZHlTUDS2xbjnONC9LfhIIjxu7JXMqmQnbawxC2sg77MQl9h2QtujT4XhhkvyHaBjs6C5hQ1xzkL9WxJolBVnRztTZil0cI2i0V_X1WP2B2KMR1zMGx1xa-vHAoSacUi5FmX6TIDqVHI2AgKSgbwEpekx5m1-cZ0DMsT7-mNg-feyy881DPQ5I6uxyL5m-lVSjR4B90HrByWkbEFCwFaUn-RzuCvyd1L_nou6BXd4_f_kZiGllXgbXHTq4MZ9MhHs2HDubOCKztckQ.jpg"
+      },
+      "quando": "2026-12-15T10:20:18.270984+00:00"
+    },
     {
       "dados": {
         "nome": "Smartwatch Xiaomi Redmi Watch 6 Active Tela Amoled Global Preto",
@@ -490,26 +514,26 @@
     },
     {
       "dados": {
-        "nome": "Relógio Inteligente GPS Smartwatch Amoled IP68 5ATM",
-        "preco_de": null,
-        "preco_por": 249.34,
-        "desconto": null,
+        "nome": "Kit com 6 Pote Vidro Porta Temperos Hermético",
+        "preco_de": 74.0,
+        "preco_por": 39.0,
+        "desconto": 47,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU6033431500",
+      "chave": "ml:MLBU3259870167",
       "loja": "mercadolivre",
       "dado": [
-        "relogio-inteligente-gps-smartwatch-amoled-digital-ip68-5atm",
-        "MLBU6033431500"
+        "kit-6-pote-vidro-porta-temperos-hermetico-cozinha-organiza",
+        "MLBU3259870167"
       ],
       "msg": {
-        "id": 71754,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nRelógio Inteligente GPS Smartwatch Amoled IP68 5ATM\nR$ 249,34\nhttps://meli.la/1rP6pCN\nRELÓGIO NO PULSO COM GPS PARA SUA CORRIDA\nGarimpo do dia: cupom e precinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/fmFmH-ikE0-G2fcDawzwBpVI3BOEvLz5HAdUqduxcdWQ5XM0Ffstb76cZreqlVDaDEAaslkvHCge0HP4vHPOSlfpCml_MBP7nFsttyhfRa-uWXnXib_UwPRrrsWoj1kJbr7tHQiBmo8L9-QallXQ03nodPn9JJtRct27TTDZzrgNX8MWdyzCJ5SonwAXZ63cL6YL5ucDDDpqw-fjc0LBA8HHguPo5JtT7bYKDBQNks0JG31xxSb4HHFv1sIsn7SKjyatxlFLSdkWZFKa0RGw79BNChdFuc5GXHkT4c9UolO-rIyFm0IiwowKRQgEC1ZmYmzzD8-Q8iy0NEpeilJLqA.jpg"
+        "id": 502563,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 6 Pote Vidro Porta Temperos Hermético\n❌\nDe: R$74,00\n✅\nPor: R$39,00\n🔻\n47% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2cUhq9V\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/s-MHD7frvLMLwDmhAupfhtDITe7kJT-46ZjDooiir4Q5zbW9Cv04jr3gbEJeKMdv8p-RI_EF7S6rSjGTcLcUBr_mGmSWzFMPBcx0XJUdtI_eSsmu_g4pe7v11ySUjlxh-D03sPnKwci2r4zAg-Y-B7FCWCsM5K1XtKwv-hrb0rkk1vCBew5-jwuxwITmtn6-49OBoJNAB5BdLLrfwOWZOUUGXqQEMEL70xzGoo6B8jRxJGiFOjgBHIkvaoaYeEcDnbBTvOWhyyhPbHzDGdjbInrIA412k9GxRg3eoG1XccG3CVX4TEd5WAIv68uV_bwwVBVtsKQE4oUuF7KXNO9fnA.jpg"
       },
-      "quando": "2026-12-15T04:10:20.219180+00:00"
+      "quando": "2026-12-15T10:20:18.270984+00:00"
     },
     {
       "dados": {
@@ -536,26 +560,43 @@
     },
     {
       "dados": {
-        "nome": "Tapete Sala 2,00x1,50 Peludo Shaggy - Cor Aleatória",
-        "preco_de": 119.0,
-        "preco_por": 59.89,
-        "desconto": 50,
+        "nome": "NESCAFEDLCGST Nescau 10Cap 3x170g N1 BR",
+        "preco_de": 26.0,
+        "preco_por": 14.0,
+        "desconto": 46,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:3175146832",
-      "loja": "shopee",
-      "dado": [
-        "346235717",
-        "3175146832"
-      ],
+      "chave": "amazon:B08951F8JT",
+      "loja": "amazon",
+      "dado": "B08951F8JT",
       "msg": {
-        "id": 226899,
-        "canal": "lobaopromo",
-        "texto": "PISO FRIO NÃO PERDOA NO PÉ DE NINGUÉM\n🛋️\nTapete Sala 2,00x1,50 Peludo Shaggy - Cor Aleatória\n💵\nDe R$ 119 por R$ 59,89 (-50%)\n👉\nhttps://s.shopee.com.br/907YUUr3q4",
-        "foto": "https://cdn1.telesco.pe/file/HnPe78QaTV_MU1iCSYj1DoCVBV83qIk7YayO8xFEc7vqgiK5r-wEMJLC4nzTSGNKXERRhs-Z1SQSzTqsVemK2IzcdFOxXIu2tmddkbgX0yY6OdlZxgRGdYrnJ65mIYhJN5RIWP5twLWOsotaO7na29c3jmJvAkWVOMytfiVBmWFf3akkxL2Qmn-iAOKQ5AVdpLTwBIAZjatxCE-Mo3AFbwoEI_E7mP3qzWu5_qcAz03z64SRzn6GeEwp6BKCBaqwrGW0WTwbFOFTh348KpjUtqfSnjpVPkR5Pr1WrsaFVJJ-Zswm4BWiG_S3ykoJEPa3nIVmCK02YYazuP8AcycqWw.jpg"
+        "id": 502565,
+        "canal": "ofertasdodia",
+        "texto": "💥\nNESCAFEDLCGST Nescau 10Cap 3x170g N1 BR\n❌\nDe: R$26,00\n✅\nPor: R$14,00\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/dMVVb9Nt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/lasC83JMi7bzWQNsq9_gJgsSY4gpUXZZiRlq9wrMag0LVzqtwWonLAhjyKcBkkZ1kjusFV_AoTaQgEWs0Kuogrd0YIcwVMN9a4CtFnelxwtaCJmEREZE9RKch9Zuqd1MSCsOiulvRTjLHGkv7EBum4zbd8VZ_LBTdBcsCyA_m-IAevw3IPXJxDO_DYxrZVwnvJchuRXeoAJixrXUgv3bR3NM7yrPPNRQYdT8Pz1J7FIrdABm0bI3R53Upbc-kVI2aPbIfQdj0iitRRdm0ovw79T7qZq1PnMKd6kCJrqCWT9HBX4J-Y121mKLjax05bBK4_V48mRgG0Gms1Ij9I--OQ.jpg"
       },
-      "quando": "2026-12-15T04:10:20.219180+00:00"
+      "quando": "2026-12-15T10:20:18.270984+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jogo Com 8 Panelas Antiaderentes De Ceramica Terrara Bege - Oikos",
+        "preco_de": 659.0,
+        "preco_por": 317.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DLY6SLL2",
+      "loja": "amazon",
+      "dado": "B0DLY6SLL2",
+      "msg": {
+        "id": 502562,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo Com 8 Panelas Antiaderentes De Ceramica Terrara Bege - Oikos\n❌\nDe: R$659,00\n✅\nPor: R$317,00\n[no pix]\n🔻\n52% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/c9ehah3m\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/B1R7IhOzvKH615xARTHeEK7x9E9j-P2sbj2p19VUw_VZCcln-Busa8khZbPveEnIhWlmakQspUZ7GMtYQ_rzNlezi3lm0gvMd_uUcC6Y19Hi2cRRd3iC3jQbhAAnjDKcxaE1J48mlEDRw85ZJqa98cm0UacRe0N-lmvHVrPp7IeGB0u-9LWJFbtXNHvJ1t-OEXyuDYhlMtGy3kukGMd0lAEK6ewgmCRKxcCZwJVyPEaQfeHvE-lMtG8X5j78gvIQYn_DkdVbMZfR-knIqC_BQ51LPpbuQ1Y1dyI41dbtf_Ar1ZCvAQFxUSVWi4wWdTKs5xTPhDiuE4R4AZ5FtFKGnQ.jpg"
+      },
+      "quando": "2026-12-15T10:20:18.270984+00:00"
     },
     {
       "dados": {
@@ -599,6 +640,72 @@
         "foto": "https://cdn4.telesco.pe/file/ZOLqZnNumzeOg_p6WyVzMsj9rHqIzi37SX546RxLfOjcanP_S1v1qhh4Kr4PWfgeILyeIxuMux64ClGzCrCqRPbiJTecF4G7jtgiHAciFm2og45VkV1THdtLzrjCxuCywodBTi3wtax63NnxuXQ0h9XuDKFVYbZ9mn7tULwxvqirz_yUyKL--o9twZ3lsHwhmof7Ke2ZyGGPAlhj52yF6cHXyMeZ89k3mLrwmZyn357mf-Z3bKuj5Q5_irjcAoZWcFRZLFkSSiKbRkmKyZGS-BMpDe33rmBNxh499n4nYcXzDNliOsU0QbAPKOaLELskrMmhx9MMnzUu6lMM7iXaZQ.jpg"
       },
       "quando": "2026-12-15T04:30:15.914729+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit de Construção LEGO City Lava-rápido com Drive-thru, 583 Peças",
+        "preco_de": 449.0,
+        "preco_por": 280.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G2T1X4SB",
+      "loja": "amazon",
+      "dado": "B0G2T1X4SB",
+      "msg": {
+        "id": 502561,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit de Construção LEGO City Lava-rápido com Drive-thru, 583 Peças\n❌\nDe: R$449,00\n✅\nPor: R$280,00\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/AtQ93X1O\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/iIVJc0gRFFoq9KGjcDLRqn_nFURCMofszPLwG-PShHlX-4J83K01tUdB2vikNCrEKb8jckg-DFpieIliTZwAskRfL2LLnrOvntPHjqzqRq2-8OTkUf1Bld_jhABhpTaHbdV-7fFgqsfPp7A8Se2GEbjx1a25Bquv9qu4DBf1zsGXps_DLGaBsdQn5WKNgWgpJvyNE2VjP9X7riUVFcSP7Gl_zHfTgbgkgtdpL69dsnfr4ekSJDueCHMQZ6_Y0fGKGB7fWPsXP2nJMotLlp7ebftH8R3Uf_0GsZX5buftnbKoNm0DcqaNrXsaJv9XicQUnuw0fQvTK1ipL51Mu608AQ.jpg"
+      },
+      "quando": "2026-12-15T10:20:18.270984+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Eucerin Protetor Solar Facial Ultra FPS 70 50ml",
+        "preco_de": null,
+        "preco_por": 61.12,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB51970328",
+      "loja": "mercadolivre",
+      "dado": [
+        "eucerin-protetor-solar-facial-ultra-fluido-fps-70-50ml-hydro-fluid-antioleosidade-antioxidante-rosto-protecao-uva-uvb-e-luz-visivel",
+        "MLB51970328"
+      ],
+      "msg": {
+        "id": 502564,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEucerin Protetor Solar Facial Ultra FPS 70 50ml\n✅\nPor: R$61,12\n[no pix]\n🤏🏽\n[em até 3x sem juros]\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1EQN2kg\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ZG3WMWpyf4sieLHY3v9t530yBhYEqVwGYnfu2xzdjna5kBkmSdjjSnbDhus69PnUO-RsSk_8Q-HAJkPoPFsU_sH0kDvw3XAAeQ1ugV1yoM7kDCPE5BK1GhMddxf3k3w5uXq5wDseJiqWTLeRqWDFlvTM7Lz2eRsJVekUIqBUUe1YpRAYEzkFcX21GxdgYRxfCOlyvjg5V3fo9Iy3uOMqDgGV_-sb6wRktDEzcy9VtLAmJqvYZkUAEQ94rKJSyOSIhccGbejj4VXl0t6IiJ-OYw8B6y5JvQBS0zEQeRXTOAwKBYvmk6mzK0QFOXU-emuJC4-PkkPklviGlY7uqUDLAQ.jpg"
+      },
+      "quando": "2026-12-15T10:20:18.270984+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Alektos 450ml Loção Hidratante Corpo E Rosto - Sem Fragância",
+        "preco_de": null,
+        "preco_por": 127.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB61887495",
+      "loja": "mercadolivre",
+      "dado": [
+        "alektos-450ml-locao-hidratante-corpo-e-rosto-sem-fragancia",
+        "MLB61887495"
+      ],
+      "msg": {
+        "id": 71768,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nAlektos 450ml Loção Hidratante Corpo E Rosto - Sem Fragância\nR$ 127,99\nhttps://meli.la/1UKP3oC\nHIDRATANTE PARA CORPO E ROSTO NO BANHO DE TODO DIA\nGarimpo do dia: cupom e precinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/nGOaA8Kd49y_Y-xOnAN9wRWEFp37cGGzpIu18D2ruXeWB-Q5aJHb4iHSSuvQiQ6mSWsKa9uP_st8BuT_ZlPbASOb-V9ETfF1Odypf-qbGTaXuh3Su8uLo3JkC14Dh9EMDXenT6oUTD1Sxhzkx4C1RiBgwsTXsK3Jkzd4j9jZUVYOgGoH9p4kjuJ8s6HC6SO5njTt2QhMFn61ru0QL5vvw1MsXbZTz0pMBZgAL-wUym8M6-_G2npYNOG-GDRwc9DlvL8MfDaWY5DmqCyVUbVoV5FjadRPWnW4IKCVgExDIWIPyyzZwjFNEJ1d2ZepZLqZxEOUsUybNRp0yBfi0SoEZg.jpg"
+      },
+      "quando": "2026-12-15T10:20:18.270984+00:00"
     },
     {
       "dados": {
@@ -849,7 +956,8 @@
     "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-15T09:00:21.076377+00:00",
     "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
-    "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00"
+    "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00",
+    "ml:MLB56961557": "2026-12-15T10:20:18.270984+00:00"
   },
   "threads_postadas": [
     "t01",
