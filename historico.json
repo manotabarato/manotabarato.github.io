@@ -12,7 +12,7 @@
     "ofertasdodia": 502559,
     "cupomorg": 612,
     "tudonapromo": 114751,
-    "promodeal": 71754,
+    "promodeal": 71755,
     "grupotempromo": 239688,
     "grupodepromocoes1": 201987,
     "lobaopromo": 226901
@@ -361,7 +361,8 @@
     "ml:MLB-7898237028": "2026-12-15T03:00:19.739638+00:00",
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00",
-    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00"
+    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
+    "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -421,8 +422,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2018,
-      "aprovadas": 1107,
+      "lidas": 2019,
+      "aprovadas": 1108,
       "postadas": 15
     },
     "grupotempromo": {
@@ -441,15 +442,11 @@
       "desde": "2026-12-10",
       "lidas": 3298,
       "aprovadas": 1648,
-      "postadas": 100
+      "postadas": 101
     }
   },
-  "ultimo_post": "2026-12-15T04:00:22.015393+00:00",
+  "ultimo_post": "2026-12-15T04:20:49.219219+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -457,32 +454,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Opk Relógio Masculino Original Prata À Prova D'água",
-        "preco_de": 240.0,
-        "preco_por": 76.0,
-        "desconto": 68,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5225236028",
-      "loja": "mercadolivre",
-      "dado": [
-        "opk-relogio-masculino-original-prata-prova-dagua-6010",
-        "MLB-5225236028"
-      ],
-      "msg": {
-        "id": 226829,
-        "canal": "lobaopromo",
-        "texto": "PRA CHEGAR NA HORA\n⌚\nOpk Relógio Masculino Original Prata À Prova D'água\n💵\nDe R$ 240 por R$ 76 (-68%)\n👉\nhttps://meli.la/1iK3T6i",
-        "foto": "https://cdn1.telesco.pe/file/soJRLXGKdb-9FcQELqaiheoEWQSSFFPI44yS452Li8i9iT-akpdESyoaq-DA4ymgCxAf1zQXaIgz5a7QUqpwX0Ll_9j5K0XK5b6s1BrouFuW6818GMhQD3mhiMHFFRYvVlrjyer8taMjMwFSRNV2Cmb4qdQVj4Z6FoJqE75dOtGk9iqWzLQYpgEJ29BsTpSSvsG-RHFx6kYW6sesmUPybkwEkZhc45guoHwnaoTdMy4dI64VlqOtJvZVgvc66TJtCtAsvUOjm_NjvZhYdwavQ9DlBRXx8h6gs_5Ug1ir9_mlUtzKHoUgTy0sAHchOmrsmzcaa9ZrENsfbvrKW_fMZg.jpg"
-      },
-      "quando": "2026-12-15T02:30:18.806661+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Masculino New Balance 520v9 Esportivo Fresh Foam Run",
@@ -1961,26 +1939,6 @@
     },
     {
       "dados": {
-        "nome": "Downy Amaciante Concentrado Brisa de Verão 3L",
-        "preco_de": 73.75,
-        "preco_por": 32.27,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07MBXDB51",
-      "loja": "amazon",
-      "dado": "B07MBXDB51",
-      "msg": {
-        "id": 226705,
-        "canal": "lobaopromo",
-        "texto": "PRA SUA ROUPA NÃO TER CHEIRO DE GUARDADO\n🧹\nDowny Amaciante Concentrado Brisa de Verão 3L\n💵\nDe R$ 73,75 por R$ 32,27 (-56%) por un.\n🎟️\nResgate o cupom de 25% OFF no anúncio\n↩️\nPrograme e Poupe (cancele quando quiser)\n↪️\nAdicione 2 unidades ao carrinho\n👉\nhttps://amzlink.to/az08UK2qcV1X4",
-        "foto": "https://cdn1.telesco.pe/file/YC-i-p1Dq2CoSm2MEhYfHM1YJocvNAt9SH6p7sDayHm059VXEbo5j0Kb7YODIp329hV9BXnot99hYAkk4te0wfUSrxNxU8U8GHxzyYWtaXg-0IuHGIO-7I8l8_6FYWLe8lTLwb5mww35DaNUrHg1U5s-7KI02sqUS2cR6Xs-TRvp569rWyWrrNX7XCMiM_Z0pkg6WcIzQSA82X84t_3neMJ1XWYcWepEvxiRuwmn6THsB9FK3LEK0ZaBOOuyHnR_C7gXw8cSEO5TE4HXKyNxNyhYa0gLIdwpRunbUcm-qZpdPnIedXwCNT8WfGbSfGqLVhdZgdA9OXCkip7sVvvO4g.jpg"
-      },
-      "quando": "2026-12-14T22:20:18.874297+00:00"
-    },
-    {
-      "dados": {
         "nome": "Carregador Super Rápido 25W Para Samsung Galaxy S24 S23 S22 S21 S20 FE",
         "preco_de": null,
         "preco_por": 29.0,
@@ -2248,6 +2206,26 @@
         "foto": "https://cdn1.telesco.pe/file/Ys-6W72xrEAZSf3Obznwi4reBFsy3cNErv3czGRqYeg3xHawToYkTFdbc5EEGbirOHWvVQ8a-GuMxLh_qQp-Zn4l2-xuLLR95A_PaT_rMgSfwStSwIiV5thnB-bnA50-byFWcHPLWAFsfOR3sBVstA5Hf23XTRLrP1J0tDjtTW8EGJVz92j5WmeLrUJi7zBnAdrC3rDTxkc0_wGXc3xkJorvBTGIBHwmfOP6REvG98337YtalRFggRdn0JamziFEw4BqVRk7XAqVapfOuQbyWSKjeKwGEoNmB-PyIOr9tAvZzeFXThDUZ0SA2i3vlXLRGF5dK2DEeYGI2s7ainotOg.jpg"
       },
       "quando": "2026-12-15T01:30:23.265017+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Apple iPhone 17 de 256 GB — Preto",
+        "preco_de": null,
+        "preco_por": 5698.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GQW2J4SK",
+      "loja": "amazon",
+      "dado": "B0GQW2J4SK",
+      "msg": {
+        "id": 71755,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nApple iPhone 17 de 256 GB — Preto\nR$ 5.698,99\nhttps://link.amazon/B09ldTscV\nIPHONE NOVO PARA LEVAR NO BOLSO E NA MÃO\nGarimpo do dia: cupom e precinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/KcROe7LbEqZJJBrHHnEDRvUGb7c-gWQYl650RqAQsj7zQEC7ENTw9yUCkeFSpc2OZn45fTjDLMUSbhCCmpDmg_4iWahR5XHgPphZ_AfQxbcP5BaYUMTeop7oH4XIHHb6kAzRIQDJHVQ2I1G_b3zyR-pdJCy9DF-b9YelqcZYB-MrcM5xwF53IVFvsuASCxPiHqY9sVCqBZcZqIcteaZC3TNdQM_tDY7ZovoGSe0iwaYGTUMJs8zdEnAp4ubuXHVFNjQSMBfqtD8qwsp90IuBulJqFHu-MwlsWayFh7pysMr3dgrUAnTe4KCTHHsxvzoWIx_mprmPA1G7_aXhOW_eUA.jpg"
+      },
+      "quando": "2026-12-15T04:20:49.219219+00:00"
     }
   ],
   "fila_postados": [
@@ -2473,7 +2451,8 @@
     "ml:MLB-7898237028": "2026-12-15T03:00:19.739638+00:00",
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-15T03:40:31.127857+00:00",
-    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00"
+    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
+    "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00"
   },
   "threads_postadas": [
     "t01",
