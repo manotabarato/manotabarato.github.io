@@ -12,7 +12,7 @@
     "ofertasdodia": 502559,
     "cupomorg": 612,
     "tudonapromo": 114751,
-    "promodeal": 71765,
+    "promodeal": 71766,
     "grupotempromo": 239688,
     "grupodepromocoes1": 201987,
     "lobaopromo": 226901
@@ -365,7 +365,8 @@
     "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00",
     "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-15T09:00:21.076377+00:00",
-    "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00"
+    "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
+    "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -425,8 +426,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2029,
-      "aprovadas": 1111,
+      "lidas": 2030,
+      "aprovadas": 1112,
       "postadas": 15
     },
     "grupotempromo": {
@@ -445,15 +446,11 @@
       "desde": "2026-12-10",
       "lidas": 3298,
       "aprovadas": 1648,
-      "postadas": 105
+      "postadas": 106
     }
   },
-  "ultimo_post": "2026-12-15T09:40:17.170226+00:00",
+  "ultimo_post": "2026-12-15T10:00:33.602620+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "ferramentas"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -461,29 +458,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "amazon",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Hipoglós Creme Preventivo de Assaduras 120g",
-        "preco_de": 77.99,
-        "preco_por": 34.1,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CHZCWLV6",
-      "loja": "amazon",
-      "dado": "B0CHZCWLV6",
-      "msg": {
-        "id": 226893,
-        "canal": "lobaopromo",
-        "texto": "BUNDA FELIZ NÃO RECLAMA DE NADA\n🧴\nHipoglós Creme Preventivo de Assaduras 120g\n💵\nDe R$ 77,99 por R$ 34,10 (-56%)\n↪️\nSelecione \"Programe e Poupe\". Cancele quando quiser.\n👉\nhttps://amzlink.to/az0FSS5arpkGF",
-        "foto": "https://cdn1.telesco.pe/file/PFx6MEYA2t2RRvjIrgVBtkqUgkV6hls71pS4UqV2pK_Y5olsLaeko8qG-JcIGGe59ictx3ORgJ07T14mVhPDC9vbq5l0sxfpbOrsmnt5W-OOuLupHtk8wy4j6rzhQaNvLJnU4v3nVXwWPPx0JwDzJCxIflHBANQVNRrcNGCdsu8LfvsAN01aXq6dxtbeq4vmvXdDvIwP2F7M6Txr_t_vowcCVPY1GkaCMvAc4e419PWRU4wHI63J4tNzkpqOCbnffZj23kiiFklBEQEti0LsN74JeWXO18kIqjAyRpc13V2Z8rPdUG-c6TyugLj1Mecyv_U67F_NnL2yqDdkF2cBGw.jpg"
-      },
-      "quando": "2026-12-15T04:00:22.015393+00:00"
-    },
     {
       "dados": {
         "nome": "Tapete Sala 2,00x1,50 Peludo Shaggy - Cor Aleatória",
@@ -532,26 +513,23 @@
     },
     {
       "dados": {
-        "nome": "Fone De Ouvido Bluetooth JBL Wave Buds 2 Tws",
-        "preco_de": 370.0,
-        "preco_por": 250.0,
-        "desconto": 32,
+        "nome": "Celular Samsung Galaxy A57 5G 128GB 8GB RAM Recursos AI (Cinza)",
+        "preco_de": null,
+        "preco_por": 1998.9,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB44895127",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-bluetooth-wave-buds-2-tws-azul-jblwbuds2blu",
-        "MLB44895127"
-      ],
+      "chave": "amazon:B0GVT1T3PB",
+      "loja": "amazon",
+      "dado": "B0GVT1T3PB",
       "msg": {
-        "id": 226895,
-        "canal": "lobaopromo",
-        "texto": "JBL É ELITE DEMAISSS\n🎧\nFone De Ouvido Bluetooth JBL Wave Buds 2 Tws\n💵\nDe R$ 370 por R$ 250 (-32%)\n👉\nhttps://meli.la/2vhb3yC",
-        "foto": "https://cdn1.telesco.pe/file/mePYPauIFkvJDkTsf3fIHKflBua-fpcCUudzcSiWovB17Zfsp5tFNMY_OEMVNZQ2913KImrIrTPtyvgTSaEGNAzxgh2jZGQLF3GBiB0cfd9FvlJAsjoJpXk_OhBg9c378gm-ZEYSTjsp3OV9iHzR_ODJRJCEAEi4RArvfSN2FrA_MCpwJY7o5-3cahg6p2NMChODb1cPcxxGvjWWaj3Wku8jAESAGAHz_1ktfFizgBDmKourArlg856acaIkw8pUa6hlX0YA1vosuC5X37xsTSfryXNrLZTYJy8U1IwfUVv6WqaHo0i7n5C9StIkl5ivG1DLn5Ixi54PPtpqbC6pKw.jpg"
+        "id": 71766,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCelular Samsung Galaxy A57 5G 128GB 8GB RAM Recursos AI (Cinza)\nR$ 1.998,90\nhttps://link.amazon/B0ab4Hj8J\nCELULAR COM IA PARA USAR NO DIA A DIA\nGarimpo do dia: cupom e precinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Vq1Z-MPmyNUHdF7CSPTFp0xlyYN8h2ZqydnADJu1c5_4eNYMS3tvx4V11toEq27WtKxgkvAM9PxuDH4GqjxZpBs9G3aTTEZHruMEkcnjQAjM6T2h0U8P2w00cb_ZoZd9yYGACB7AjHiPHXuF8Z0cyuX6CFT9p02B2MSaJfxYTHQLRAw_AfLFIqEXG4p1qUfBVazn3VAU07t9pAHELuBCMo-DLvsPIkgENLWilaUtaN8lAITWW_H3sIjnagtTiwHlRRCHKvVytmXZ7ShX3ytfFMYQmCa9vWESJrudC8AL4XATwncxqVn0ANRyCJrIVsl6I36ghkvRqReWbGx9YnoiQA.jpg"
       },
-      "quando": "2026-12-15T04:00:22.015393+00:00"
+      "quando": "2026-12-15T10:00:33.602620+00:00"
     },
     {
       "dados": {
@@ -870,7 +848,8 @@
     "ml:MLB-5225236028": "2026-12-15T04:20:49.219219+00:00",
     "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-15T09:00:21.076377+00:00",
-    "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00"
+    "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
+    "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00"
   },
   "threads_postadas": [
     "t01",
