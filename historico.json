@@ -12,10 +12,10 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72127,
+    "promodeal": 72128,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202338,
-    "lobaopromo": 227589
+    "lobaopromo": 227594
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -344,7 +344,8 @@
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
-    "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00"
+    "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00",
+    "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -404,7 +405,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2391,
+      "lidas": 2392,
       "aprovadas": 1329,
       "postadas": 18
     },
@@ -422,17 +423,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3985,
-      "aprovadas": 1977,
-      "postadas": 120
+      "lidas": 3990,
+      "aprovadas": 1980,
+      "postadas": 121
     }
   },
-  "ultimo_post": "2026-12-16T03:40:26.628446+00:00",
+  "ultimo_post": "2026-12-16T04:00:34.074435+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -440,78 +437,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Growth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva",
-        "preco_de": 115.0,
-        "preco_por": 69.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB54353527",
-      "loja": "mercadolivre",
-      "dado": [
-        "growth-pre-treino-300g-haze-mais-energia-no-treino-sabor-uva",
-        "MLB54353527"
-      ],
-      "msg": {
-        "id": 227488,
-        "canal": "lobaopromo",
-        "texto": "PRA TER PIQUE PRA LANÇAR AQUELE TREINO\n💪\nGrowth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva\n💵\nDe R$ 115 por R$ 69 (-40%)\n👉\nhttps://meli.la/1Sv3oGF",
-        "foto": "https://cdn1.telesco.pe/file/YPdf60wgcsRT5VuEcFNdcIz6hOiMoLGON0GconZOLgDvHhCobDpli6UxbHVY-7Wq5TdhaevRrgJwTnOYKn779C3tiBzsOTN5aiuNOVmdeo9G7pCqfISS_hwpMK21zWTYCb4DGI37YFk9fMAK_ojKtBIXm3PlKnrPUx4cHE8m_q9Lu2rYKNFol_ErGjeOkssyV2jDK1J30hkCG1xuKJBWdrvnCYQiXSGx8wBVK4KppsLpvwBzi-Vo14OnuyzieJQq50oafluMKDr6KCethhweIP2cEDcrEOXOs4vTM7tWkY1B8FO2vRXLemNNgCj7hvnuj0CAKWAynmQenLUcOcCs3A.jpg"
-      },
-      "quando": "2026-12-16T00:10:30.928900+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha",
-        "preco_de": 289.0,
-        "preco_por": 109.0,
-        "desconto": 62,
-        "cupom": "MELISUPERCLUB",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4113794445",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-tapetes-passadeira-3-pecas-linea-luxo-tear-para-cozinha",
-        "MLB-4113794445"
-      ],
-      "msg": {
-        "id": 227563,
-        "canal": "lobaopromo",
-        "texto": "OS TOPS PRA SUA COZINHA\n🧶\nKit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha\n💵\nDe R$ 289 por R$ 109 (-62%)\n🎟️\nCupom:\nMELISUPERCLUB\n👉\nhttps://meli.la/1v5Y5xy",
-        "foto": "https://cdn1.telesco.pe/file/px9aCrCdOWyRxW5xKw4KsVAP_iSdkl0_xHaTtjXU6nTFoGvyvDySl297rpP85Bmh5Rt4w61Nt26RwAsGEPaIkIsCXrmnfLsQPG3GjQQKM9bYuMtQZYRyDQzY-V2S-lZmls3aSAANlxG4f2hJUKr1SYK-4w8tO-fjTnrL3kd-eJMiLFBDoZbzZ9NZ7lRFw347RPDSmo926NIbGrVDkam6A1_kwMgLsZwRSTmXX2TXKHk47P5f8UmzSLfd8AZWQlwMT_AW5nrInCFpUjSxJTTvuUEPOHWX20qLPcAvRPyMMRT92CW0rY3mR7XIxLAuEDeqtBoLZ81m1y5rnZ8zR42i7g.jpg"
-      },
-      "quando": "2026-12-16T03:10:27.095764+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Alto-falante portátil Jbl Partybox Encore Essential 2 preto",
-        "preco_de": 2400.0,
-        "preco_por": 1369.0,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB60939484",
-      "loja": "mercadolivre",
-      "dado": [
-        "alto-falante-portatil-jbl-partybox-encore-essential-2-preto",
-        "MLB60939484"
-      ],
-      "msg": {
-        "id": 227585,
-        "canal": "lobaopromo",
-        "texto": "MÚSICA NA RESENHA DE NATAL VAI SER COM ESSA\n🔊\nAlto-falante portátil Jbl Partybox Encore Essential 2 preto\n💵\nDe R$ 2.400 por R$ 1.369 (-43%)\n👉\nhttps://meli.la/1XncHHm",
-        "foto": "https://cdn1.telesco.pe/file/K9hny1op7F3aRoRu38VRgrxmFUBhxfVjRIQyih-VZBG4Z4JWFky4xL5dkpj7YpuaxjH575TOU-3oqm-yC0e3U7EXTzOI6fFvjssTf6VPwOd1SKvZQQc9D9DZBS3EJXVqrvJOyEzz0dsj4wqoNpVQSZgS3H8ECe8lyATqGRObYmQdHPBpJVnqWjzhav58wFiuWE1DagpLdaqW6rM_gmo8gz86xyNGj_KN4amhUC7KbAdUXxgXUPjkGzt75z6wvLAV22-a5iET6yKnIsTBGs5LqG8S4r2m12zx2LQK31_7z8CVEPmlCX2Cm017JZbwHWxYvJk7dATCmg5FQxtY2NqGNw.jpg"
-      },
-      "quando": "2026-12-16T03:50:20.499059+00:00"
-    },
     {
       "dados": {
         "nome": "Perfume Árabe Masculino Fakhar Black Lattafa Edp 100ml",
@@ -899,6 +831,26 @@
         "foto": "https://cdn1.telesco.pe/file/v065ICmVT9zpb7aH0KUlGSLps_WL15SjkB3ikWD8pyhDcMpEPpnqIyzgNTlazLu_hE3Me902wqUMCNXtaq8gGjmq0M2A7dnmcKaefaSwdcGn1oiLmq4J3UYg47mMiG8c-RR8AxPFROnaEpRlzOjPC9SnwmrwrpmlzlLyMV9QouH1_HMV0N0AIU7X3iXceBYQKnIVXgY3ijYEAJl9HKqvKQnrtVR_32lKtNxbJNsp1qPk6oyo_bdHp6N6KnqepjE0uFA9hNib_KEidHzir8l6W7y6dhmUFzyILtTudk4jywzbIYhaGsLQf6PfO1Jr9u3CJllxZNr-cO1tsFkBIwpzUQ.jpg"
       },
       "quando": "2026-12-15T22:20:31.649139+00:00"
+    },
+    {
+      "dados": {
+        "nome": "tira ela do seu rosto",
+        "preco_de": 109.0,
+        "preco_por": 51.42,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DSJYW1HW",
+      "loja": "amazon",
+      "dado": "B0DSJYW1HW",
+      "msg": {
+        "id": 227594,
+        "canal": "lobaopromo",
+        "texto": "ESPINHA NÃO PEDIU PRA FICAR\n🧴\ntira ela do seu rosto\nEucerin Dermopure Clinical Gel de Limpeza Gentil 400ml\n💵\nDe R$ 109 por R$ 51,42 (-53%) no Pix\n👉\nhttps://amzlink.to/az0DmLF3duIJo",
+        "foto": "https://cdn1.telesco.pe/file/X42tLFXoNQ1mEk0ZJ6vZZ7IWObqry87gsKWhPpEsGZA-QDXw-lTV4i2VBS_eBANwQcqaC2Eha7ngSwr1Bxkv_py5etjvEizwrRrhA8c0m6BeDNsHeArXePkTUB0BgeK7aSLb7Y8DjIj2OYDRLQQSX1Y2ioB9qOZ_XNEUj4siCNb84TrY7ajMi4ICRcqgtHx5wcDY0rSRILN-WeIjQJKhbTr1h4mhWH_lWYAxZG5wrrQuOvbXSr_daYjFksvzfYqDrdD6GLIjRRerHku39A5h644kRdEyWQgwXi4K2eAwvvPRyrMHvXha52wzXDKyKs1eDT9r_5u9k0xwv3tByYynJA.jpg"
+      },
+      "quando": "2026-12-16T04:00:34.074435+00:00"
     },
     {
       "dados": {
@@ -1556,29 +1508,6 @@
     },
     {
       "dados": {
-        "nome": "Sandália Kenner Orak",
-        "preco_de": 180.0,
-        "preco_por": 75.0,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4446883097",
-      "loja": "mercadolivre",
-      "dado": [
-        "sandalia-kenner-orak",
-        "MLBU4446883097"
-      ],
-      "msg": {
-        "id": 227408,
-        "canal": "lobaopromo",
-        "texto": "SANDÁLIA NOVA PRA ABANDONAR A QUE TA COM PREGO\n🩴\nSandália Kenner Orak\n💵\nDe R$ 180 por R$ 75 (-58%)\n👉\nhttps://meli.la/1X2dQEs",
-        "foto": "https://cdn1.telesco.pe/file/F7Xf5ut9qI-_LshdBash6iZcYLMl1EY1Z7m9XOUK3d2HbW-rI_SxxOkVn6pAKf7r4TuplfY79k1ZC4W-e98pJ5rfNTTQH8X4FwBQ9nDuFi8vgs4O2-6Eo17x92WFhZjCcGl8EKz54W6kGTENQ_AWj70Q7pD48zSEo9NGk2fwOeeYqp2ARi8IxkDUlBp5ATfkBMFnf8XM6qqV03DS_nFoyI0FWtpb_EXGCXRwOPNnoQkiZwExtkNRiZCPYoH0dOki_W9WlG_y2WB7Qpks28-c6Lz29MndsnJuvJYlcrKW_7vw70crkMECe-5kLxAibbJA8BWGQT8imo9zKe-CD6XSZg.jpg"
-      },
-      "quando": "2026-12-15T22:00:24.522290+00:00"
-    },
-    {
-      "dados": {
         "nome": "Balança Digital Corporal Bioimpedância 180kg App Ios Android",
         "preco_de": 123.0,
         "preco_por": 69.0,
@@ -2195,6 +2124,46 @@
         "foto": "https://cdn4.telesco.pe/file/TbDM3sqsQfMvMaYrdj7_PPL9jUhYn2vQ-I1vGDwgrSSNnL8ru7LHHrVioFkey69SJBut3XTrC7lITxvsioN6gqYCWG9NCf-faEEcN-dAU5gkZjyr2ffmVlx7jfiX2Dtq8VFTod3RiAFJf5yiYuw09CgVY0YGau4CUwwL3Xci5ol2x7oIIYJw5CzRu07bzqyRlf4sXuO4JJtUXyyDB6pjvUdQrp1hJmuoHcw20wCXIzHgbOZwEM-EowhcST4l6d2WwZ_-YQ7OIcJvwYOu5iLiAlH04zfX8kplV7S5__zoz2agjXM1zEVl0wlwMZCbaMnstuHabV9fO1DuYWdPMplnQA.jpg"
       },
       "quando": "2026-12-15T22:30:18.394505+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Máscara para Cílios Peel Off Selfie Melu Rubyrose",
+        "preco_de": null,
+        "preco_por": 18.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CGXQ1YY9",
+      "loja": "amazon",
+      "dado": "B0CGXQ1YY9",
+      "msg": {
+        "id": 227590,
+        "canal": "lobaopromo",
+        "texto": "CÍLIOS DE DIVA SEM DEITAR NA MACA\n🧴\nMáscara para Cílios Peel Off Selfie Melu Rubyrose\n💵\nR$ 18,99\n👉\nhttps://amzlink.to/az0lXDEYQpkv2",
+        "foto": "https://cdn1.telesco.pe/file/qOKznSIJx9j87RTiPgBn5VHoIU0KrZuL5d3hUEkwgQx18H2tBcn64uf0tfPe3Vbus37UOOa6KRuJ6ibXKmVLSp_nFswkYXlHrue9ZfWjgjLi767Qdvsid4UMqIKXciq-97sedKOLpcHSpmAYVoDFYyM54Bo3K_Bz-NsyH1eSKBCsOnnnOFznAcUrVbkN5sS1Q_QuPFL8OcaLv3auxi0aA2_4SEwzqrwwb2Kcr5K-wt87Sg02UIH7tY4vKy_F6XWU9JYBlwxDh67ak5IYaSXcf2dPRw8PrFBfHcaDgqOiR3yyoxaSazWy_bMOqn3XpG68mfalHpOEt1o2GRqhSMrckA.jpg"
+      },
+      "quando": "2026-12-16T04:00:34.074435+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pote de Cotonetes Hastes Flexíveis 150 unidades",
+        "preco_de": null,
+        "preco_por": 9.97,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00EIMPZ1A",
+      "loja": "amazon",
+      "dado": "B00EIMPZ1A",
+      "msg": {
+        "id": 227593,
+        "canal": "lobaopromo",
+        "texto": "POTE DE COTONETES ASSIM NÃO APARECE TODO DIA\n🧺\nPote de Cotonetes Hastes Flexíveis 150 unidades\n💵\nR$ 9,97 (mínimo 2 un.)\n↪️\nSelecione \"programe e poupe\". Cancele quando quiser.\n👉\nhttps://amzlink.to/az0fmfDMwn66p",
+        "foto": "https://cdn1.telesco.pe/file/M8QjZxwf_A0xjGDnocajlqILit_hx0IX1_IBJ7eNk9GuUGn0DMy_EePBGoyJq0ZbUZXliYR4unDe4J5w-XS-u6WsYz1AkRkxoiK2kSW-Y-Oc_QDSpID6YqXt7s1HBSAcmVqL76hQF6DHEmSZz995UVzZShmtSKXVzXWFVjtgOpxIj_DGxKoyKlhAbZ_XC6InyKegVH3yTkgEQTDOLld2knMVaViUcpK3_X8oL1nz5YEiAl6nCLGi5xcoCsnWqu9VClYa3hnw20zytCjjRxKhuYvPisUicMdC6ZekVv45b4jc3woUnZlAp0CyiXd_tH1rlqBBIjTuPsgvhSiB9xa3hA.jpg"
+      },
+      "quando": "2026-12-16T04:00:34.074435+00:00"
     }
   ],
   "fila_postados": [
@@ -2472,7 +2441,8 @@
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
-    "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00"
+    "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00",
+    "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00"
   },
   "threads_postadas": [
     "t01",
