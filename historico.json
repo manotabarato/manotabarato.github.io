@@ -12,7 +12,7 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72139,
+    "promodeal": 72140,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202338,
     "lobaopromo": 227597
@@ -350,7 +350,8 @@
     "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00",
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
     "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
-    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00"
+    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
+    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -410,9 +411,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2403,
+      "lidas": 2404,
       "aprovadas": 1335,
-      "postadas": 18
+      "postadas": 19
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -433,12 +434,8 @@
       "postadas": 126
     }
   },
-  "ultimo_post": "2026-12-16T09:40:18.049058+00:00",
+  "ultimo_post": "2026-12-16T10:00:23.120156+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "ferramentas"
-    },
     {
       "loja": "amazon",
       "categoria": "eletronicos"
@@ -446,92 +443,13 @@
     {
       "loja": "mercadolivre",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "tira ela do seu rosto",
-        "preco_de": 109.0,
-        "preco_por": 51.42,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DSJYW1HW",
-      "loja": "amazon",
-      "dado": "B0DSJYW1HW",
-      "msg": {
-        "id": 227594,
-        "canal": "lobaopromo",
-        "texto": "ESPINHA NÃO PEDIU PRA FICAR\n🧴\ntira ela do seu rosto\nEucerin Dermopure Clinical Gel de Limpeza Gentil 400ml\n💵\nDe R$ 109 por R$ 51,42 (-53%) no Pix\n👉\nhttps://amzlink.to/az0DmLF3duIJo",
-        "foto": "https://cdn1.telesco.pe/file/X42tLFXoNQ1mEk0ZJ6vZZ7IWObqry87gsKWhPpEsGZA-QDXw-lTV4i2VBS_eBANwQcqaC2Eha7ngSwr1Bxkv_py5etjvEizwrRrhA8c0m6BeDNsHeArXePkTUB0BgeK7aSLb7Y8DjIj2OYDRLQQSX1Y2ioB9qOZ_XNEUj4siCNb84TrY7ajMi4ICRcqgtHx5wcDY0rSRILN-WeIjQJKhbTr1h4mhWH_lWYAxZG5wrrQuOvbXSr_daYjFksvzfYqDrdD6GLIjRRerHku39A5h644kRdEyWQgwXi4K2eAwvvPRyrMHvXha52wzXDKyKs1eDT9r_5u9k0xwv3tByYynJA.jpg"
-      },
-      "quando": "2026-12-16T04:00:34.074435+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Nivea Desodorante Stick Derma Control Uniformiza 54g",
-        "preco_de": 29.0,
-        "preco_por": 18.69,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GX2YGQF3",
-      "loja": "amazon",
-      "dado": "B0GX2YGQF3",
-      "msg": {
-        "id": 227595,
-        "canal": "lobaopromo",
-        "texto": "PRA SUA AXILA NÃO PASSAR VERGONHA\n🧴\nNivea Desodorante Stick Derma Control Uniformiza 54g\n💵\nDe R$ 29 por R$ 18,69 (-36%)\n🎟️\nResgate o cupom no anúncio\n👉\nhttps://amzlink.to/az0to2TwXhNW8",
-        "foto": "https://cdn1.telesco.pe/file/D8efi7eGMiltfJH7pTh_fA5EsIqDYyX0eOn4iO-Q-lT90VfGIhD0P-oXi_BwkPp0LQWRtC8q2nB49AtSSCZhESJ8L6bfffDXcimIIC07j5pK857nPEuncHGMzGJCBl51bUel0LnySQ9n07MwIYMHPEPlO_ufF6kn_P9-9UC3nXT3Jh6niXSJ4O_lr9GaJ3ZAr9vDggdr6x0-gYe-exRzFZPFYNKGplS9qwf4cronSfyBtvmUaFYuDW6RN291Drc8CWSSrL3DFYX5sie1iVpjsMZMBb5kNJLf4oJExBDsMht8RJJS8F236I8mimK7SerjueVqfjjgKlX7tO4oBJjjPg.jpg"
-      },
-      "quando": "2026-12-16T04:10:18.667884+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Dell 15 Intel Core i5-1334U 8GB DDR5 512GB SSD",
-        "preco_de": null,
-        "preco_por": 3849.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GYFRGPZY",
-      "loja": "amazon",
-      "dado": "B0GYFRGPZY",
-      "msg": {
-        "id": 72139,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNotebook Dell 15 Intel Core i5-1334U 8GB DDR5 512GB SSD\nR$ 3.849,90\nhttps://link.amazon/B0gmZItdy\nTELA ANTIRREFLEXO PARA USAR NOTEBOOK LONGE DA JANELA\nSeu carrinho merece desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/FGSyhoUOCoX2wJ2qGqURPDWZN5srj-2OdC0wHKYjDPBZv3szzDeC0xiSOEYR7i9SuwYvUFIMbrvB3wP0mFuDh7195oeLBo_Svate--c8JSOjc3r_ECRmJ5LK_dXyQTlT0RdyzO7OZl7vTXc9ltpuNyEI1l5KE-yYuME_zP6HiZIa4S4f2fm3ol3NTM6mIscoOcFa-7KrW8GK9MaCty-F4PswsBKEeYyZEA5S5EdcKaTYZNxOHaXCPz7BsrGnB8b-puzLar3_STiDVw_DeG64Bm8cmrNHwbF3PAHshznBSDio1wt-NKMHZ6axRnADfwq994EsNLF9Re58dPDSHi7EZw.jpg"
-      },
-      "quando": "2026-12-16T09:50:20.724128+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartphone Motorola Moto G06 128gb Azul-marinho",
-        "preco_de": null,
-        "preco_por": 804.28,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB58353028",
-      "loja": "mercadolivre",
-      "dado": [
-        "smartphone-moto-g06-128gb-4gb-ram-8gb-ram-boost-camera-50mpbateria-5200mah-azul",
-        "MLB58353028"
-      ],
-      "msg": {
-        "id": 72132,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmartphone Motorola Moto G06 128gb Azul-marinho\nR$ 804,28\nhttps://meli.la/2m5v5Gf\nCELULAR MOTOROLA PARA TIRAR E RECEBER MENSAGENS NO DIA A DIA\nSeu carrinho merece desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/i-Qpje8bwys2ddcXAjfysl-ddZ71VsPSQaZgcBz8MWpBEKZyLGRkoQRXc5CRjr3orKC1T6FVRQnuJYMOHnxQrbojYWlBtJx10QEEClfncLUJ5ATcxSqERGjc8QMy1M0R_gdxZAuIxBQ3-yvfcc-qVIODrrtg_1vfNXqLH9da4ig_el1V5YE4LOeq6jrIovJ0Jj_KPTlIu0j85eA9o_FNBox7NLBnOq8haYprarjNOO4wL7maRfOMgxGl0gjBPENQ4jVp9H_R1P99O_6yMgu-mRto4Pqzgr1NvXLmp2-cohfxyKZRNUSnd9CSAemqEwDISGiL3ka6kyF9n0AJ-_VuWg.jpg"
-      },
-      "quando": "2026-12-16T04:40:20.882269+00:00"
-    },
     {
       "dados": {
         "nome": "Fritadeira Air Fryer Philco 4L Redstone 1500W Paf40A",
@@ -946,7 +864,8 @@
     "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00",
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
     "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
-    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00"
+    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
+    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00"
   },
   "threads_postadas": [
     "t01",
