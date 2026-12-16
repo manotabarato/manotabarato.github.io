@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15370,
+    "achadosdotb": 15372,
     "canaltechofertas": 14559,
     "cuponomia": 13061,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46751,
     "ofertasrelampago": 61973,
-    "ofertasdodia": 503309,
+    "ofertasdodia": 503317,
     "cupomorg": 612,
     "tudonapromo": 115000,
-    "promodeal": 72255,
-    "grupotempromo": 240007,
-    "grupodepromocoes1": 202468,
-    "lobaopromo": 227765
+    "promodeal": 72263,
+    "grupotempromo": 240014,
+    "grupodepromocoes1": 202474,
+    "lobaopromo": 227777
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -370,8 +370,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 952,
-      "aprovadas": 282,
+      "lidas": 954,
+      "aprovadas": 283,
       "postadas": 6
     },
     "nerdofertas": {
@@ -400,8 +400,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2073,
-      "aprovadas": 1162,
+      "lidas": 2077,
+      "aprovadas": 1163,
       "postadas": 72
     },
     "tudonapromo": {
@@ -412,26 +412,26 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2519,
-      "aprovadas": 1413,
+      "lidas": 2527,
+      "aprovadas": 1420,
       "postadas": 19
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 1156,
-      "aprovadas": 552,
+      "lidas": 1163,
+      "aprovadas": 554,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2348,
-      "aprovadas": 1119,
+      "lidas": 2354,
+      "aprovadas": 1121,
       "postadas": 46
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4160,
-      "aprovadas": 2053,
+      "lidas": 4172,
+      "aprovadas": 2058,
       "postadas": 132
     }
   },
@@ -451,6 +451,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Creatina Dark Lab Premium Pure em pó Sem sabor x 300g",
+        "preco_de": 78.0,
+        "preco_por": 32.0,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19506691",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-dark-lab-premium-pure-em-po-sem-sabor-x-300g",
+        "MLB19506691"
+      ],
+      "msg": {
+        "id": 227775,
+        "canal": "lobaopromo",
+        "texto": "PRA FAZER AQUELA ULTIMA REPETIÇÃO\n💪\nCreatina Dark Lab Premium Pure em pó Sem sabor x 300g\n💵\nDe R$ 78 por R$ 32 (-59%)\n👉\nhttps://meli.la/1JvVJx6",
+        "foto": "https://cdn1.telesco.pe/file/bW970dzPr9_m1pnB-s9bU-e8Fm7DKbOKyMDdglrudSW_CUuJuXxYhpzzD3JLMiMYjHOQPr5RZwB5Rxh1u2LbduWqT2nZUipAX_7KYgdUU0LflHOJBinCT9wapnqv6_W2asCwKG1Ox4Mn4c-Neypu5X6F512uf_zpGwdguTlvUHK8Msxgov8rLwECdCsgrzJbz0hRc4z6VjFQhZDg0lBFukx5yyVs1pRYJ-eBW4BtoMQib-CGACSGW8QkCGkF0os9BkEiBhP2em4n2pSZjm9SiZEkGC9is-GxRtm2UWyCTJn7TWVAl0MHeKgeBVUioII10es3zVYm9alYCXggGF-p-g.jpg"
+      },
+      "quando": "2026-12-16T14:10:23.273899+00:00"
+    },
     {
       "dados": {
         "nome": "Aparador de Pelos Philco Multigroom 8 Em 1",
@@ -499,29 +522,6 @@
     },
     {
       "dados": {
-        "nome": "Smartwatch Aurafit G12 GPS 3ATM Preto Mesh",
-        "preco_de": null,
-        "preco_por": 228.77,
-        "desconto": null,
-        "cupom": "MELIGARANTE35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4199778997",
-      "loja": "mercadolivre",
-      "dado": [
-        "smartwatch-aurafit-g12-gps-resistencia-agua-3atm-preto",
-        "MLBU4199778997"
-      ],
-      "msg": {
-        "id": 72254,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmartwatch Aurafit G12 GPS 3ATM Preto Mesh\nR$ 228,77\nhttps://meli.la/1LMJkUV\nUse o código: MELIGARANTE35 ou ECONOMIZEI ou DESCONTOAQUI\nPULSEIRA PARA TREINO SEM PARAR\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Tedz1ShRt4PhrqcoKh7onEpg0GyJn5ZgqryzI3Y7EGBFHsLWDQ104PFL1tYZEKTtIQ84IoVDaUOQ80iL2BNq6CNwA_t1-U5njOcotS5cASpKPA-3BKTOhyYMhgZd09KMBTceLzBh8FeXGmlygoLxb_kJTzlgcT_n437w_YwmCchD5-XXdBDdOh8_sZtWIpS7WG4z7plQZG4jOJOnzD1ewrmVkiRrAAgnuk3VIMXy6tCNCiS1sWjBKx_8qfFyh1PIneqmO422VfPmva0zxMDAG4N_Fg8HDdi5Ecc-81vaxkub-br7lHe84YqB9OKnxboMHOHqlgY_U4mIpBsne_JucA.jpg"
-      },
-      "quando": "2026-12-16T14:00:22.023043+00:00"
-    },
-    {
-      "dados": {
         "nome": "Camiseta adidas Feminina Big Logo",
         "preco_de": 149.0,
         "preco_por": 71.0,
@@ -545,10 +545,10 @@
     },
     {
       "dados": {
-        "nome": "Tênis Kappa Pulse (4 cores)",
-        "preco_de": 229.0,
-        "preco_por": 108.0,
-        "desconto": 53,
+        "nome": "Tênis Kappa Pulse Unissex",
+        "preco_de": null,
+        "preco_por": 108.6,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -559,12 +559,12 @@
         "MLB-5325422870"
       ],
       "msg": {
-        "id": 202442,
-        "canal": "grupodepromocoes1",
-        "texto": "KAPPA DE CORRIDA NO PRECINHO\nTênis Kappa Pulse (4 cores)\n❌\nDe R$ 229\n🔥\nPor R$ 108\nLoja Oficial Kappa no ML:\nhttps://meli.la/11vJ1P5\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/i6lVuniGZz6svmZ4snvrK8iQaugkqYcTHdtlNlhW8SbfDAPc_fHYIoVJXlacRiImoTGCrXHDVri2IiHKveFexBAMvIGXZQjevz0ontPhJtEUwNO8CoENHXl90TaS4jycW8eEi7wbsz9MiYgaaV6LfbnQ_3q-YD15jN_Ve910jm9wggkIXSncnmHullnja_Uded9IZi4RSAThcEfgji_AvpyJoOmcZi96FAhkcox0to47fQGT22gqVtRKTYBJLhmqcAyZMoD-2LnDVvqbBy3Ff4cKZqIgfaNdzWkBpTQGUeuoCHbtPrgJH6TxDJQ3MSt318xg674v9hqbV5-rjd9-Hg.jpg"
+        "id": 72256,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTênis Kappa Pulse Unissex\nR$ 108,60\nhttps://meli.la/2HAREYA\nCAMINHADA SEM CANSAR OS PÉS\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/QDWoqLYqBwoLk29-cqaK3BoCc_AhNzGHZGnv5iypm20tetJLAbvyRUvxlmbfrn1QKnnlO0ZfdSjazqqVPahYX_l5PMvoE9cXOPtrLmB-jENOaTV6mT-nJHo8TDVd0UQ4PDT2ZCcRS6jTJveM_g63-2OYbA8tWiEe37Q19Cn0L1XcpiAONAPqEbGDvIlT-9TkvYDJxqCFwwyRvd78L4yi3wiXQRq46KWlmRUdH8Yv6lVxg7WjKf_IwpAPdP85nJRh4wIwxpgKXXKcoM4i4HGWie1iMXuvadMsJjDsy3qi8m3gCT6hPW3sorM75qpsjg0AvEenaJidrqs_0LR5L9LiHQ.jpg"
       },
-      "quando": "2026-12-16T13:20:19.871154+00:00"
+      "quando": "2026-12-16T14:10:23.273899+00:00"
     },
     {
       "dados": {
@@ -611,6 +611,29 @@
         "foto": "https://cdn1.telesco.pe/file/vISdNzUGpOpckVIYLp2yghnSNGUgy5yYrcNjYBjT_0Y4HNM_y6UlrPZJiAbQjOayx-lCpuAgdNU2FRJPn_vLKYCi9F7LGMY0l2Ynu3cvTAegU9izVEfOK0kD9KJUx6vMuOH71iZBFYAT_7UAjmeDovrgqLFt7K3t7O7arO-Yb0UoRCZ8eInbeZWMjb8zZEV8kx1pgsHxVhWVlRU5oxu9Oh6CGM1v1-RKCuh-oEbJXfs69cngs8WpQTW5ITxRafXxdzY0KuuWPe9Fl4mNCysw-vE9fQbsZYzw8oVjsWiINidaRoBkBgHx73pWLOwLgE3WcvMg5jSeSQ5g49iLHeNcAg.jpg"
       },
       "quando": "2026-12-16T13:00:26.272105+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa De Som Bluetooth",
+        "preco_de": 1128.0,
+        "preco_por": 624.03,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB81525907",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-bluetooth-basike-alto-falante-portatil-com-potencia-de-pico-de-200w-para-som-alto-ao-ar-livre-caixa-acustica-bluetooth-sem-fio-prova-dagua-ipx6-12h-tf-aux-eq-camouflage",
+        "MLB81525907"
+      ],
+      "msg": {
+        "id": 227739,
+        "canal": "lobaopromo",
+        "texto": "BORA COMPRAR SUA CAIXINHA NOVA\n🔊\nCaixa De Som Bluetooth\n💵\nDe R$ 1.128 por R$ 624,03 (-45%) no pix ou R$678,29 em 10x\nLoja oficial Basike no ML\n👉\nhttps://meli.la/23rspnb",
+        "foto": "https://cdn1.telesco.pe/file/SyI7GKGO1A7D0CfYiWV4IcOHpMIN0she7N8JEV6xKRkJMveTrO7MXME0w2h0ESBnT_5chUz9_54GgIu_-Iesw8fqkR9GPVWJm_umG49CmiXi7h0_vq1jhwGHQcAQvXxJzQM9-Ik9m7kl9vVjO3yyWPOsTtwCiT4hl4gnPDg9gLS7oBZbLjiVgeaV6cHJGy-IbELlJ3wkYyFP8dfUpFqpWAbkkVmp3xyr9Q3cLtX2sPwsE3QXCTepRSKzFZXqxdIsihX_n_qpSDVdCi_4wIxFo9E-nE7bQCliD3tV4jqCllL6MPF_lZAVL1NkKmpNdh3gop8ZyTPIVpiM3tZ00K1BPg.jpg"
+      },
+      "quando": "2026-12-16T13:40:29.133844+00:00"
     },
     {
       "dados": {
@@ -706,6 +729,29 @@
     },
     {
       "dados": {
+        "nome": "Smart TV PRO LG 55'' 4K Ultra HD AI",
+        "preco_de": 4999.0,
+        "preco_por": 2689.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB75681377",
+      "loja": "mercadolivre",
+      "dado": [
+        "smart-tv-pro-lg-55-4k-ultra-hd-ai-55un85c",
+        "MLB75681377"
+      ],
+      "msg": {
+        "id": 227743,
+        "canal": "lobaopromo",
+        "texto": "55 POLEGADAS PRA SUA SALA\n📺\nSmart TV PRO LG 55'' 4K Ultra HD AI\n💵\nDe R$ 4.999 por R$ 2.689 (-46%) no pix ou R$2.699 em 10x\n👉\nhttps://meli.la/1Dm8Dok",
+        "foto": "https://cdn1.telesco.pe/file/hJRbwY7N9GnDMnobQ4dntPZ97-ZxtiadckjoasGn61Ot_zfeyXirH8XrfYTy3ByLIrgDL2gSSqWX71cYlHPMFTIXSJH2u1wr-jj3DC4yPcbYoeE-kdQStdEqU8KPyxIa78DKdCrXpqt1DJyZqbe--Mo-j9QSe5Cu4aT72NljNdoDlqZbPUa1IQZrGj_d8dR94g_tdVsV8k9lh1L1x6lyKVXWamUAZFd0Cbzv9OCNvwMZWyW2vIHl1rJ53LSloWb3cqJGQ6F-ABya7LPqlYJrB_26qQSsWgvb4Mc_F40MAXELxKigVtmoPJUvmngLe2XUkWN_2Iv2yw0WCS793VD3xg.jpg"
+      },
+      "quando": "2026-12-16T13:40:29.133844+00:00"
+    },
+    {
+      "dados": {
         "nome": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
         "preco_de": 120.0,
         "preco_por": 30.0,
@@ -723,6 +769,26 @@
         "foto": "https://cdn1.telesco.pe/file/mHnah077_VHKvzmwLQmMFIq4PLRajwomre4pvNBsFlsF36Ogmo2KDv8Wz-pw9ZIEYW9iT62fVDNQYjRcNghAspG4EAh0mhdiLeQ8IKAEO2nEWoEESYUbWRClEgCyH0hhCo4Lo4zsQCtSSTrcp7vF9XGCJFnh9T2CJhiSAf_bc9MckYS88JMBP78lW-6NYx-PiISa_80ws_EsIwShOEgYWR1pM8FHVy637NNaPKiyF2X5-vZqJzvV3kcGSNz9nGmOiMWpg45Oa4V-tFXC8Sfcvtmf00S-yhJdNRezg_-zOi51iueUMboukGvp_-lJM3FaIu8AJ-3cCt-ivv3np-NHVg.jpg"
       },
       "quando": "2026-12-16T12:40:20.390500+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone Esportivo Bluetooth 80h com Cancelamento de Ruído ENC",
+        "preco_de": null,
+        "preco_por": 89.57,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0F6LGHM75",
+      "loja": "amazon",
+      "dado": "B0F6LGHM75",
+      "msg": {
+        "id": 15372,
+        "canal": "achadosdotb",
+        "texto": "🔊\nFone Esportivo Bluetooth 80h com Cancelamento de Ruído ENC\n📉\n47% OFF\nR$ 89,57\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/4r7\n✨\nBateria de longa duração (80h)\n✨\nCancelamento de ruído passivo ENC\n✨\nConexão Bluetooth 5.3 estável",
+        "foto": "https://cdn1.telesco.pe/file/Qz0hwrmD9pogH7NC2V8vV9PWVX70JAf9JWL0GrtQJ3CbxfrxeWL7fMIPniPSIvI2zK_HxLCD-HduLbOgp18cD-JCPM9RspEIgkSrw1j7M_iTJCQCKaONclpfT8m1eTkKMBk6set1MUgesDEon6YOzrM6KjQ0koYrPHRYM95voVKJnw1qEw1SfJj7-XlpBcXw2N626rRv3C1CPkFFCeweXxzevEHNcR-lsyUfL3Mc2tYFRvOYlpyL_Wr6rlWoWxXgdxbS4aN4Iwh2GPHamwPsp6nve9xkJ8RJAIKszOMhfvCK__7FdVC7kSyh1LE5VINzXDZFGKrfn8MjAw8cYfCr9A.jpg"
+      },
+      "quando": "2026-12-16T14:10:23.273899+00:00"
     },
     {
       "dados": {
@@ -878,6 +944,29 @@
     },
     {
       "dados": {
+        "nome": "Smartwatch Aurafit G12 GPS 3ATM Preto Mesh",
+        "preco_de": null,
+        "preco_por": 228.77,
+        "desconto": null,
+        "cupom": "MELIGARANTE35",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4199778997",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartwatch-aurafit-g12-gps-resistencia-agua-3atm-preto",
+        "MLBU4199778997"
+      ],
+      "msg": {
+        "id": 72254,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartwatch Aurafit G12 GPS 3ATM Preto Mesh\nR$ 228,77\nhttps://meli.la/1LMJkUV\nUse o código: MELIGARANTE35 ou ECONOMIZEI ou DESCONTOAQUI\nPULSEIRA PARA TREINO SEM PARAR\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Tedz1ShRt4PhrqcoKh7onEpg0GyJn5ZgqryzI3Y7EGBFHsLWDQ104PFL1tYZEKTtIQ84IoVDaUOQ80iL2BNq6CNwA_t1-U5njOcotS5cASpKPA-3BKTOhyYMhgZd09KMBTceLzBh8FeXGmlygoLxb_kJTzlgcT_n437w_YwmCchD5-XXdBDdOh8_sZtWIpS7WG4z7plQZG4jOJOnzD1ewrmVkiRrAAgnuk3VIMXy6tCNCiS1sWjBKx_8qfFyh1PIneqmO422VfPmva0zxMDAG4N_Fg8HDdi5Ecc-81vaxkub-br7lHe84YqB9OKnxboMHOHqlgY_U4mIpBsne_JucA.jpg"
+      },
+      "quando": "2026-12-16T14:00:22.023043+00:00"
+    },
+    {
+      "dados": {
         "nome": "Máscara de Cílios à Prova D'água Maybelline Cílios Sensacionais 9,5ml",
         "preco_de": 87.0,
         "preco_por": 19.9,
@@ -895,29 +984,6 @@
         "foto": "https://cdn1.telesco.pe/file/FyfrtIdiqRovjevNPz-MfUt2SUgFa63CiHBTrRkzJm6-9Ra2qMGvicCA_Cz8YD6IxlCxy0dxFzsr_-JSrXdVSnI38ChY1XU1NzzRXconucMzdJMi2hgsJA3H1Yyv_1IlJHPEcYoruss4d0cDZL6FRrtI8iFd36gteVcgOD7bcGv4Gk8U7W33oZnNsFhmXQfhSWajUQ2x2wMiLeSfhCAGqg9vlHJqFpnSNxnJpadXEznXRflOPIyq682tgJdkVfDlHUcT_1WBQKSag3O7Zxg5qNR4tFNVtlsSJpQ5I43v-iWAIWuGKe_vLkE8K33pFr6MHpzPJ00-FvHk_0xyYKW7KQ.jpg"
       },
       "quando": "2026-12-16T11:00:35.335794+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa De Som Bluetooth",
-        "preco_de": 1128.0,
-        "preco_por": 624.03,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB81525907",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-bluetooth-basike-alto-falante-portatil-com-potencia-de-pico-de-200w-para-som-alto-ao-ar-livre-caixa-acustica-bluetooth-sem-fio-prova-dagua-ipx6-12h-tf-aux-eq-camouflage",
-        "MLB81525907"
-      ],
-      "msg": {
-        "id": 227739,
-        "canal": "lobaopromo",
-        "texto": "BORA COMPRAR SUA CAIXINHA NOVA\n🔊\nCaixa De Som Bluetooth\n💵\nDe R$ 1.128 por R$ 624,03 (-45%) no pix ou R$678,29 em 10x\nLoja oficial Basike no ML\n👉\nhttps://meli.la/23rspnb",
-        "foto": "https://cdn1.telesco.pe/file/SyI7GKGO1A7D0CfYiWV4IcOHpMIN0she7N8JEV6xKRkJMveTrO7MXME0w2h0ESBnT_5chUz9_54GgIu_-Iesw8fqkR9GPVWJm_umG49CmiXi7h0_vq1jhwGHQcAQvXxJzQM9-Ik9m7kl9vVjO3yyWPOsTtwCiT4hl4gnPDg9gLS7oBZbLjiVgeaV6cHJGy-IbELlJ3wkYyFP8dfUpFqpWAbkkVmp3xyr9Q3cLtX2sPwsE3QXCTepRSKzFZXqxdIsihX_n_qpSDVdCi_4wIxFo9E-nE7bQCliD3tV4jqCllL6MPF_lZAVL1NkKmpNdh3gop8ZyTPIVpiM3tZ00K1BPg.jpg"
-      },
-      "quando": "2026-12-16T13:40:29.133844+00:00"
     },
     {
       "dados": {
@@ -981,6 +1047,52 @@
     },
     {
       "dados": {
+        "nome": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
+        "preco_de": 309.0,
+        "preco_por": 67.0,
+        "desconto": 78,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB51908441",
+      "loja": "mercadolivre",
+      "dado": [
+        "caminhao-dinossauro-pista-com-carrinhos-maleta-transporte-cor-azul",
+        "MLB51908441"
+      ],
+      "msg": {
+        "id": 227770,
+        "canal": "lobaopromo",
+        "texto": "POR APENAS SIX SEVEN\n🚙\nCaminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul\n💵\nDe R$ 309 por R$ 67 (-78%)\n👉\nhttps://meli.la/2vBkcYA",
+        "foto": "https://cdn1.telesco.pe/file/glyymZjR6-bZ2iwnx5G5D4L6CsOnhzi-Zk0P0V-8YO_-23b2xpFhywDMEMFwtoqps3c5z2ETYbODEWEd8mO7JJs0-YOiQ2_H3pGU3bOJ4I4Z0NPpRS_Rz0LyxRHUKo7S8yOe7mIqZLH9gOCLu2LceqexxCY-kMoPrImIFohGJSWV1ntDOGQDrwkpzbwxEKoUxvYu4q2DJuoCxfIxYjLAm1FRJTdqKIGlgdePEQQqvTSE_Hdi5Q6tPO53gRs3ktM3ID282d-4A4I6Bn9FdoXjdzP6KAyn-gOh5YXbW2bVJNdnyrUJrm06uT4sb-9xarA_G8mA1NQU5cs4Ha0qGwHDCA.jpg"
+      },
+      "quando": "2026-12-16T14:10:23.273899+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone Bluetooth Samsung Galaxy Buds Core Preto",
+        "preco_de": null,
+        "preco_por": 179.0,
+        "desconto": null,
+        "cupom": "JMELIL18",
+        "descricao": null
+      },
+      "chave": "ml:MLB52845211",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-bluetooth-samsung-galaxy-buds-core-preto",
+        "MLB52845211"
+      ],
+      "msg": {
+        "id": 72212,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone Bluetooth Samsung Galaxy Buds Core Preto\nR$ 179,00\nhttps://meli.la/24VSUqM\nUse o código: JMELIL18\nMÚSICA NO OUVIDO O DIA INTEIRO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/fCmWxQHymIXbKDUDhbrjHbUYAAhn87bczzeJWhrQ75NBJZX4guaWaUWwYZzSW7zVKO3z_4LoefYzG3JxuAqgKSvZjRpi5gf0Q1l9umn_3CuJvLpaFf8fG43VKLaqNkbQGjPRTSefmv7ciSCXvDYn2IwW_trIi2dxyeDg40AvkN0AeC4SpiscyRx-eqWQTFXgGCkRBmQOUXaox0glCfXrl8cy5PZRsb0Hr3i-UIQo6D-91eSaSsMItPPv4SbrME7LwHe_heHJLkdNJ71ZHlpqP29nZ7rWaAZ78Y0SrdSMsUug2nBzrT4Hny01hFtGyxrzSpkUjHI2ieg6IAH-CxVXiw.jpg"
+      },
+      "quando": "2026-12-16T12:50:16.868478+00:00"
+    },
+    {
+      "dados": {
         "nome": "Conjunto Short Saia Com Top Sustentação",
         "preco_de": 129.9,
         "preco_por": 40.79,
@@ -1022,6 +1134,26 @@
         "canal": "ofertasdodia",
         "texto": "💥\n⏰\nMouse Gamer Sem Fio Attack Shark V6 Preto 25000 DPI RGB\n✅\nPor: R$126,66\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1W1ZeHHMaq?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/dnfL35glAwPlQCd0oB4DGErk_9kF210sEH5hzCuHzbBifF9UN5OWHrFxuAxVrvjAz5iBSL8SkmX2wlBgByBqNMfMk8O4IX09kHprooRSylVelQQn_hRnJRM8J8WBz3J09W8qoZvngKnYLwxyTOc9KTefxVELvi5DVWC7ZNzOrYF1BCO-XKJq8ioNtUQnYsMQZMMJKkHDh1xQ7jvrHWSevR-t94zkDZYciNctq3aUg8RX2Vp4N2IE61HikdsXkdoKceVT74dtPZbn5xLMqCPWgnRlR0KBSkfFcBecG58eqXjA7EkAYN1SvYXWIPs5TXinKmBs_00goUBTjYKlwEM3AA.jpg"
+      },
+      "quando": "2026-12-16T11:30:19.519617+00:00"
+    },
+    {
+      "dados": {
+        "nome": "I2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto",
+        "preco_de": null,
+        "preco_por": 79.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B085YDLGFR",
+      "loja": "amazon",
+      "dado": "B085YDLGFR",
+      "msg": {
+        "id": 503212,
+        "canal": "ofertasdodia",
+        "texto": "💥\nI2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto\n✅\nPor: R$79,00\n[no pix]\n🟢\nMenor preço dos últimos 15 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/9V11mWz2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/WP7at-doLFV95OadhzA3B9jp1Lcv4qXUOVj3uoqh4cC_7KwXSFAG-SRK3r8P3iiVTpGI_5yzTQaEuqkWUVsPBi1LqEG4Kf4cbeF_JBXnqRYhmkfjbXjPVpZf9QKjFYzgnq7upBxnAKx2Jq7ToQRWx5myuvDZCuL50GFMadIS2GzMFYW-A-YY5MeGIk6O1g3Z1-tVjSdd_-mt6pcacm6pH9tt1Xyr2Dk0GzgtoQPNWo1xcftT-PIt0dtEZQNr7YpCEGyfwBrCCXRcZR1sIxQ-Vw5swgVnlnlVhwodj-qwiS0947BWG-99LYOlJ4VAP5zw8MqLxUuPPJJdiQuOyCkjxw.jpg"
       },
       "quando": "2026-12-16T11:30:19.519617+00:00"
     },
@@ -1222,29 +1354,6 @@
     },
     {
       "dados": {
-        "nome": "Smart TV PRO LG 55'' 4K Ultra HD AI",
-        "preco_de": 4999.0,
-        "preco_por": 2689.0,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB75681377",
-      "loja": "mercadolivre",
-      "dado": [
-        "smart-tv-pro-lg-55-4k-ultra-hd-ai-55un85c",
-        "MLB75681377"
-      ],
-      "msg": {
-        "id": 227743,
-        "canal": "lobaopromo",
-        "texto": "55 POLEGADAS PRA SUA SALA\n📺\nSmart TV PRO LG 55'' 4K Ultra HD AI\n💵\nDe R$ 4.999 por R$ 2.689 (-46%) no pix ou R$2.699 em 10x\n👉\nhttps://meli.la/1Dm8Dok",
-        "foto": "https://cdn1.telesco.pe/file/hJRbwY7N9GnDMnobQ4dntPZ97-ZxtiadckjoasGn61Ot_zfeyXirH8XrfYTy3ByLIrgDL2gSSqWX71cYlHPMFTIXSJH2u1wr-jj3DC4yPcbYoeE-kdQStdEqU8KPyxIa78DKdCrXpqt1DJyZqbe--Mo-j9QSe5Cu4aT72NljNdoDlqZbPUa1IQZrGj_d8dR94g_tdVsV8k9lh1L1x6lyKVXWamUAZFd0Cbzv9OCNvwMZWyW2vIHl1rJ53LSloWb3cqJGQ6F-ABya7LPqlYJrB_26qQSsWgvb4Mc_F40MAXELxKigVtmoPJUvmngLe2XUkWN_2Iv2yw0WCS793VD3xg.jpg"
-      },
-      "quando": "2026-12-16T13:40:29.133844+00:00"
-    },
-    {
-      "dados": {
         "nome": "Controle sem fio PlayStation DualSense",
         "preco_de": null,
         "preco_por": 372.0,
@@ -1391,6 +1500,29 @@
     },
     {
       "dados": {
+        "nome": "Fone Samsung Galaxy Buds3 FE Cinza",
+        "preco_de": null,
+        "preco_por": 562.0,
+        "desconto": null,
+        "cupom": "M26ELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4867967241",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-samsung-buds3-fe-intra-auricular-cinza-ruido",
+        "MLBU4867967241"
+      ],
+      "msg": {
+        "id": 72235,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone Samsung Galaxy Buds3 FE Cinza\nR$ 562,00\nhttps://meli.la/1ifus4S\nUse o código: M26ELI\nMÚSICA SEM INTERRUPÇÃO NO TREINO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/JJEp8KBAsvdgxcPzWniqznD_Qmd1HGzM2tbjw07CzA6W6LgXa5m1sPEetF3dZhhReIR8Sse2mp6qWXcYEp2I7oV5P6oKFgE_ttFPlLAOuwjQDC9ahmHFxdrilFFAIcNkZicw1k4ddIc7IvaM7KtXQTiTQz9k3Pg7mVkDAK--mz73HryC0yVIlNxdZs8g2wmkM3nbEI4vSdkc16rImoY7UjMOiO62UC0nPawDLQgQbF6tQc2MmvVzOWoj6XNhsr9WVHpj2W30rkro-ikP7mSuVpjnHXQPU3lIhsJkpnyttS7-aL6L5NOmGSQqxLjVv7snGOPZAEQ3o1QYMzFyE1TerA.jpg"
+      },
+      "quando": "2026-12-16T13:10:28.149941+00:00"
+    },
+    {
+      "dados": {
         "nome": "Lancôme La Vie Est Belle Eau de Parfum, Perfume Feminino Refilável, Fragrância Floral Gourmand Icônica com Íris, Baunilha e Patchouli, Alta Projeção, ...",
         "preco_de": null,
         "preco_por": 286.5,
@@ -1457,6 +1589,29 @@
     },
     {
       "dados": {
+        "nome": "Tablet Positivo Vision TAB 7 3GB 64GB Preto",
+        "preco_de": null,
+        "preco_por": 395.1,
+        "desconto": null,
+        "cupom": "M26ELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB39201871",
+      "loja": "mercadolivre",
+      "dado": [
+        "tablet-positivo-vision-tab-7-processador-octa-core-3gb-ram-64gb-armazenamento-tela-7-ips-bateria-3100mah-android-14-go-wi-fi-preto",
+        "MLB39201871"
+      ],
+      "msg": {
+        "id": 72218,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTablet Positivo Vision TAB 7 3GB 64GB Preto\nR$ 395,10\nhttps://meli.la/1abEEYX\nUse o código: M26ELI\nESTUDAR EM QUALQUER LUGAR\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/NVoNyLAwosp5NN9pFLucZ_2ACPJKwBjibtYQAJRisk8DP4GeZEAzbZdt9RIuVeoZV0jefk2btfk_4APSHEcc4M31trv3Ce2-giwaGG4mGuWkkUmKNs5d10iOXqeAKa_Yu6KeqqYehEIHdhOj_kbLpGGECp37qnq_6T9dOW2lhV914SowAsZn82sw-yblSnBNQyx8pGW_POIADULMuWAvQj-6fo6butiAqKFSxrsLGe0g2q9NdNqGsmyoW1cLkZHGGFYhlX7fHIHGL7F7hR4Q_9Wc4gx90kKEDnK9z6Lrv_rTbPor7ts335HqNckOraZKaROEoqWau9LKi9gcGH1MrQ.jpg"
+      },
+      "quando": "2026-12-16T12:50:16.868478+00:00"
+    },
+    {
+      "dados": {
         "nome": "Downy Amaciante Concentrado Lirios Do Campo 3L Rende 12L",
         "preco_de": 75.61,
         "preco_por": 41.41,
@@ -1495,6 +1650,29 @@
         "canal": "promodeal",
         "texto": "-Anúncio\nMonitor Gamer Samsung 27 165Hz QHD+ Preto\nR$ 897,00\nhttps://meli.la/1DkrsvA\nUse o código: M26ELI\nFLUIDEZ PRA TRABALHAR MELHOR\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
         "foto": "https://cdn4.telesco.pe/file/uxrOYghnbyOQQE5zL_KUe50aFpsPXCilg5Hce3LM9JR9iwDgw5VbMnIL8G_ejTreDHueVxl1597GXJUKz9wMLB9XC6um_jYr57sayf8SefhW0iQ7tHXOsSgJuY73C32tpkIJ2MTr0DWg-LPJ9KV0N2ls4CFhhMlzUOsgcJzwmW-teK8l4ukC-N_Lrg7AHq_XUWWnHy4HFjpqW9GDD-7CZY8z1B59Oz6s7cvnbhp_Vgpm4zMuAQdCC847xu9BsT-N5KqRp064ZBJMV-Ge7hep-D7GZimk9KYDjlSw6uaEey_x1ccsgXu4QKutaLf9tvHjjU0gZoZAncoaMALd-iy1zg.jpg"
+      },
+      "quando": "2026-12-16T12:40:20.390500+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone Samsung Galaxy Buds3 FE Cinza",
+        "preco_de": null,
+        "preco_por": 560.0,
+        "desconto": null,
+        "cupom": "M26ELI",
+        "descricao": null
+      },
+      "chave": "ml:MLB57497806",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-samsung-galaxy-buds3-fe-sem-fio-com-cancelamento-de-ruido-e-galaxy-ai-cinza",
+        "MLB57497806"
+      ],
+      "msg": {
+        "id": 72211,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone Samsung Galaxy Buds3 FE Cinza\nR$ 560,00\nhttps://meli.la/2x7w3nN\nUse o código: M26ELI\nSEU PODCAST SEM O BARULHO DO MUNDO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/UoQ-qlFae1PER5PCWraL9RvLy6kM_iLL67cf_eRPFxGoOQD8GvkdNHwDdsbdjzglDSXfzjhtWGrjr3UaSyYcVwvHZnMhzWPYoiNL6xYuzUwbRxTCxAFgZilVoVEzOgClE21pRdFX-UGa31kvH2fAyHa4QyRYNZ-P_Icqq9WtjUbgG239Sf_L3mPD77g86naBnoj1h6i3nLQPY_8GnzgHNSSC4EkEeuc4Ds1UTfILcExwmvqA6u-5F7yuR8MKLppOyhObcrsaDHKX77pPRb7v7vllratpmXLXuIAgCRoLFH6FLbVGA94MrqfSeJ8leB9y7iU6Z36eHu37Gr4UOm-JgA.jpg"
       },
       "quando": "2026-12-16T12:40:20.390500+00:00"
     },
@@ -1612,6 +1790,49 @@
     },
     {
       "dados": {
+        "nome": "Caixa de Som Britânia Bluetooth 350W RMS BCX4601",
+        "preco_de": null,
+        "preco_por": 296.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB42868543",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-britania-bluetooth-350w-rms-bcx4601",
+        "MLB42868543"
+      ],
+      "msg": {
+        "id": 72189,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa de Som Britânia Bluetooth 350W RMS BCX4601\nR$ 296,00\nhttps://meli.la/2GhtbXw\nSOM QUE ENCHE A FESTA INTEIRA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/c1amu7mmheyGGAOUUfylFAf_pUBNPSxfQFi2un4j6fOF7w5A4igOnf6LPQEYiy-VvqWufVWjL7RvHr0_uqP1N89nH1e58XqnAr1yQNPdarIRzhBHNaDlNae7pceJqgl2EaBUls1cZzq_rHoJpbaVitFgWkbh5Cap2D7pgGgxhUyWadARykX7t2vEouQIzg6e9wQRUgxcJcg9maNDSbTgd6ra9jYFAqsRr5HSYjZc6_oua1O1zNrugiNCaIh8ibi08EYO0ooCR4HV21r6WROxTgIAWWw8f-LBVvZi7NhRbJ5RQpvy3I19XMRvuUlEUEkyJWDQK1ECTnsRvH9Xmd58Ag.jpg"
+      },
+      "quando": "2026-12-16T12:20:20.174710+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart Tv Neo Vizzion 65'' Uhd 4k Google Tv",
+        "preco_de": null,
+        "preco_por": 2944.05,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HK5XGDS2",
+      "loja": "amazon",
+      "dado": "B0HK5XGDS2",
+      "msg": {
+        "id": 202466,
+        "canal": "grupodepromocoes1",
+        "texto": "PREÇÃO TOP NA DE 65\" POLEGADAS\n😱\nSmart Tv Neo Vizzion 65'' Uhd 4k Google Tv\n🔥\nPor R$ 2.944,05 no Pix\nCompre aqui:\nhttps://cacadordelinks.com.br/p/kzdka551\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/qtVh1MZHfTWuK-q7YVsxl9OUkFiKRK-DSRdtidy9fBbfd0MgNDTDjSHhC9bVARsNghxP-vjECXZ-Zqa5o39QIDoIQP2wL1LUAOMzxapQL4ZGSHcZKVpzsqkuOIxcWCl8TePdZUaga9YlAAfqULUmhcD649SA1Y3Ww5daHqukDEMqkiXINsNpOsvTFU75QBQ1skKHSp9DoxNIw3sbp2CosV6PI92i8XdfX8M32tv53Qu3IGjuwCYF0nIxWnumovMeKKo5YMEGC77nbEA_e5D4vL0zyLqQXg2tb93pua8C0Ww1syEI3eLGqtSZ-xBfhjIjpP1rycgZaVhwcGU4rIWQQA.jpg"
+      },
+      "quando": "2026-12-16T14:00:22.023043+00:00"
+    },
+    {
+      "dados": {
         "nome": "NIVEA Sabonete Vegetal Nutrição Da Natureza Manteiga De Karité & Lima Da Pérsia 80g (6 un.)",
         "preco_de": 24.0,
         "preco_por": 14.0,
@@ -1632,10 +1853,10 @@
     },
     {
       "dados": {
-        "nome": "Camisa Slim Fit Social Masculina Gola Padre (6 cores)",
-        "preco_de": 78.0,
+        "nome": "Camisa Gola Padre Masculina Manga Curta Social",
+        "preco_de": null,
         "preco_por": 39.0,
-        "desconto": 50,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1646,12 +1867,35 @@
         "MLB-4367314557"
       ],
       "msg": {
-        "id": 202459,
-        "canal": "grupodepromocoes1",
-        "texto": "CAMISA SLIM SOCIAL PRA FICAR TIPO GALÃ DE NOVELA\nCamisa Slim Fit Social Masculina Gola Padre (6 cores)\nDe: R$ 78 Por: R$ 39 À vista\n💥\nLoja verificada no ML:\nhttps://meli.la/2QYekUm\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/I0k960v5II78RB3GGy7wbqk4azJ_NmMDZr6K7DMc-VdUtOv3KvQhIqRGSc_vorV07iWTdI1oHosZoeW3x0g2FoJh-TqeBHewI-zfVURhlnUmmeK_w-30ct04QHizt9XvhuWtuVTbUsDLXfQgsTK_CXl5qjVsExl9w8qX1ecFSoKu6mfhnmha7lAzTJhg70rDRhMppEN0xsp2cBkK9m3_V-t1HGMLY8JgU6fR98TRHF9uaZh2MH-tYD7Ur_nIX6WRjn6sCW3Z9sAAMFrzlBgHxIEnjf9h-GpIeDNF4yJ1T1582tSAPARo9_eVIazENRu4k-Y7y-ukSKXcH2A6yYR2Xg.jpg"
+        "id": 72258,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamisa Gola Padre Masculina Manga Curta Social\nR$ 39,00\nhttps://meli.la/1n61CK5\nVERÃO ELEGANTE SEM SUAR\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/vqAHJgz3lcGQGDr4g--ZSPgeMyXIDF2UeUlZ5TJVlisB1YpG7jlupBi8uLuDgHyNFCwcFNlPWuZI3npWwcYMemMOwVNk-eKi-cWX0XMLabZNTVSEiB40heFxNM09T37iCddBzZBybJfaFNwZDM5uZrNkOCUxAYe9Q6_0E73IARpThJ_RjI5xuT3qJZzNbQTsocGRu2V2-YLSejxbR9WVMeOhpbfOXtQUq1d-R5EmZaFki6c2Ds9OA0Q1A6p-FCiYNb01tmsIL2uLIY6YKOGkbz_LjoMv1IB6jc6XyzB1WGQ93_DOT1LNsp4G1LtvyyHypbSd_e0FRqlo6md3XwzfVg.jpg"
       },
-      "quando": "2026-12-16T13:50:23.455385+00:00"
+      "quando": "2026-12-16T14:10:23.273899+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa De Som Bluetooth Amplificada Hz-2000 + 2 Microfones Sem Fio",
+        "preco_de": null,
+        "preco_por": 854.05,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB52363992",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-bluetooth-amplificada-grande-potencia-hz-2000-2-microfones-sem-fio-limpo",
+        "MLB52363992"
+      ],
+      "msg": {
+        "id": 72259,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa De Som Bluetooth Amplificada Hz-2000 + 2 Microfones Sem Fio\nR$ 854,05\nhttps://meli.la/27dRf1h\nCAIXA DE SOM PARA ANIMAR A FESTA NO QUINTAL\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/GfnG8v--gxHCDmUM-DgrxHx75nnvOflGSnkyF2Lh2oxPoONNJOKux_SWKoL-MZ4BTqzTa9r1K5k6opujwS3JhtwDYMpdU0-MF0dkWZD7gDZQ5dy7ANXNZJYKLt9KDt47mDBlwdedJv1GmFKg7Y4M7Ep2DcDqYFo1nCH0czc_pqtMjzkRCcCOItwpUVlMQUhoW6NvTLGymjRlWarrmc5iL0tVle3c3MqZFAnKE2CsUXJQEO__nurDJOv-yndXwvNsxjCaShJZyovzXtr0lRZIKP4JArrBOi49Igzd5bMJPuQxQ-8gGgfF9mQ5dd-mJU6W1rrpGYoFL2dNLii3I-LXZA.jpg"
+      },
+      "quando": "2026-12-16T14:10:23.273899+00:00"
     },
     {
       "dados": {
@@ -1675,29 +1919,6 @@
         "foto": "https://cdn1.telesco.pe/file/u6kYmoeowYIf5sM0hM66A3dZMcM6sj5YxweX87VyKEG0wxBxCL0JEaskaGnIhPuyijP6A2eWQKTxI8koK7AamkalvABCu3yXIULFvXUgQNK1X7ihUtV1f5baGh0Dk5IaNaVQKImiBM3hpF1P8vXDXjgPmdIedCLgS7eC7cBZQBN7cYcd1UjDq_V5PrvIyMDMzjqCmRUYHiSPTiTPz6mSKnDNuTwJlj89_iOPhLBpTcCln7Keb1Yld_o2e2CcZGUFcwzC9Ovvttaw-L4CLpueoFq682x0LNJaETG9Ay3NXD6G1LC6lILkDFnxfrAmoSKGoSWGOnLsA5DViozk6pe6eQ.jpg"
       },
       "quando": "2026-12-16T11:20:20.262703+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone Bluetooth Samsung Galaxy Buds Core Preto",
-        "preco_de": null,
-        "preco_por": 179.0,
-        "desconto": null,
-        "cupom": "JMELIL18",
-        "descricao": null
-      },
-      "chave": "ml:MLB52845211",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-bluetooth-samsung-galaxy-buds-core-preto",
-        "MLB52845211"
-      ],
-      "msg": {
-        "id": 72212,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone Bluetooth Samsung Galaxy Buds Core Preto\nR$ 179,00\nhttps://meli.la/24VSUqM\nUse o código: JMELIL18\nMÚSICA NO OUVIDO O DIA INTEIRO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/fCmWxQHymIXbKDUDhbrjHbUYAAhn87bczzeJWhrQ75NBJZX4guaWaUWwYZzSW7zVKO3z_4LoefYzG3JxuAqgKSvZjRpi5gf0Q1l9umn_3CuJvLpaFf8fG43VKLaqNkbQGjPRTSefmv7ciSCXvDYn2IwW_trIi2dxyeDg40AvkN0AeC4SpiscyRx-eqWQTFXgGCkRBmQOUXaox0glCfXrl8cy5PZRsb0Hr3i-UIQo6D-91eSaSsMItPPv4SbrME7LwHe_heHJLkdNJ71ZHlpqP29nZ7rWaAZ78Y0SrdSMsUug2nBzrT4Hny01hFtGyxrzSpkUjHI2ieg6IAH-CxVXiw.jpg"
-      },
-      "quando": "2026-12-16T12:50:16.868478+00:00"
     },
     {
       "dados": {
@@ -1767,26 +1988,6 @@
     },
     {
       "dados": {
-        "nome": "I2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto",
-        "preco_de": null,
-        "preco_por": 79.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B085YDLGFR",
-      "loja": "amazon",
-      "dado": "B085YDLGFR",
-      "msg": {
-        "id": 503212,
-        "canal": "ofertasdodia",
-        "texto": "💥\nI2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto\n✅\nPor: R$79,00\n[no pix]\n🟢\nMenor preço dos últimos 15 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/9V11mWz2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/WP7at-doLFV95OadhzA3B9jp1Lcv4qXUOVj3uoqh4cC_7KwXSFAG-SRK3r8P3iiVTpGI_5yzTQaEuqkWUVsPBi1LqEG4Kf4cbeF_JBXnqRYhmkfjbXjPVpZf9QKjFYzgnq7upBxnAKx2Jq7ToQRWx5myuvDZCuL50GFMadIS2GzMFYW-A-YY5MeGIk6O1g3Z1-tVjSdd_-mt6pcacm6pH9tt1Xyr2Dk0GzgtoQPNWo1xcftT-PIt0dtEZQNr7YpCEGyfwBrCCXRcZR1sIxQ-Vw5swgVnlnlVhwodj-qwiS0947BWG-99LYOlJ4VAP5zw8MqLxUuPPJJdiQuOyCkjxw.jpg"
-      },
-      "quando": "2026-12-16T11:30:19.519617+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis Masculino New Balance 520v9 Fresh Foam Run",
         "preco_de": null,
         "preco_por": 261.0,
@@ -1850,6 +2051,29 @@
         "foto": "https://cdn1.telesco.pe/file/booyA2EXh3XtBQ_2N9nmhA1ax0l1aZZ2YtclMCXy7bD5L5sybF9ufeLBN9be6E2OStCneUOyLFLVoUgnc6OKPPkhAn_8rW-Pc22bBvRXb0KiFK_QMvJHHthgCIxH7V2oOzz1eN-JuDKYjPM2mlFQhrjDay689O5fZ40Q2o7S2qJZqWb0HsQ-50tX9wpuvPT99hPi54ZQhMGfT5bXNTetKtNN0E7OzDfwmWz1f93vuQBCo6tJvxDaIPRvMc3zDYOyPPOOPOV18FN_QOZn5EEK4NawGqEEF1G7h345JWX-eKz25LSGnpTv8Wbhj48JPh6XHmrVt6pcJTfmf09QSNKDTA.jpg"
       },
       "quando": "2026-12-16T11:30:19.519617+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Cobre Leito Colcha Queen Bouti 3 Peças Dupla Face Estampada Porta Travesseiro Aba Americana",
+        "preco_de": 141.87,
+        "preco_por": 93.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22597684996",
+      "loja": "shopee",
+      "dado": [
+        "740101023",
+        "22597684996"
+      ],
+      "msg": {
+        "id": 503313,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Cobre Leito Colcha Queen Bouti 3 Peças Dupla Face Estampada Porta Travesseiro Aba Americana\n❌\nDe: R$141,87\n✅\nPor: R$93,00\n[no pix]\n🔻\n34% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8fUkLz3YOH?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/hYPKI9pqgohtj-AYby2nbB79E0ZOHt9GKZAkfkOWZ-ybT1DbojFVxfHwzEqJ_4DrpZfwS7mTEH2LFivp7PLl-wfCYbubHezqJIBGtZEqjUqT_0F90GWzDDucMtS_ttuteUM55qPkQY_ef9XYkKllJYhL_ntmX1GjvNRmeccXCophGJlotT6j8jwz58ggYgUAcKkgwrE-SgFtKgTuTUXHWjDbmfI54gvKECKmO1S8095MS0y8wWmLFjMnEKBF2diqAvEKOjQvH7HOXwBQahLG3qNGjyj5SchGEsrMFOsQufu4HmCDR-N06eLa30916xsVuKmeWqJ1IAdR6_2TUdZraw.jpg"
+      },
+      "quando": "2026-12-16T14:10:23.273899+00:00"
     },
     {
       "dados": {
@@ -1962,29 +2186,9 @@
     },
     {
       "dados": {
-        "nome": "Nescafe Dolce Gusto, Espresso, 10 Cápsulas",
-        "preco_de": 21.99,
-        "preco_por": 14.0,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07H45XJ2D",
-      "loja": "amazon",
-      "dado": "B07H45XJ2D",
-      "msg": {
-        "id": 503247,
-        "canal": "ofertasdodia",
-        "texto": "💥\nNescafe Dolce Gusto, Espresso, 10 Cápsulas\n❌\nDe: R$21,99\n🟡\nPreço comum. Já esteve R$14,00 em nov\n✅\nPor: R$15,90\n🔻\n28% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/GrAZBqRZ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/OC_C3maBUzdteKHS5ZqAxzE5aqJ3AqjWii-mQfzmvfZdCnseJzrCB9JjFiRL7HURxhdjFYzO6ToGmX_72r_Xiib5y5-ESnx9Uduj62kLD23Lwo4Pw1mTwK6zCmBbiDRLIDU7x3y9SN_58Ro-6ui9VigiCvLFj_0rlz1B65XcWi8Iagt607uL-38hNQNZJwcAoTdEMBtv_oDt8V49NGctAqeFJaH5TXFG_nGP-yRRAKFyhZqQtoPDDswDye8sQABgHg7Lbb_72IFe7KcFBIBJCDN6z3kh9yo1E56bqlbntEmrFLP7NurVCMbZIKkZbk3o2K4ja0tL_SectDRu4P4sZA.jpg"
-      },
-      "quando": "2026-12-16T12:30:19.528562+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Console PlayStation 5 Slim Digital 825GB",
+        "nome": "￼e o PS5 aproveitaaaaa",
         "preco_de": null,
-        "preco_por": 4139.0,
+        "preco_por": 4139.08,
         "desconto": null,
         "cupom": null,
         "descricao": null
@@ -1996,216 +2200,12 @@
         "40873387489"
       ],
       "msg": {
-        "id": 503296,
-        "canal": "ofertasdodia",
-        "texto": "💥\nConsole PlayStation 5 Slim Digital 825GB\n✅\nPor: R$4.139,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/30qKz3CIIy?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/OZD9naoJK5SlL0SkFb4aON626yagdLJBu0gLr7B8h_Y3bWdGy1nNZXz6KQj-d41MzgRHv7JT8IWw8wLaZ7mVVx9-4M41VKqMHWSUgCVHAvFelSBgiJG9X9tCD4lX9TaHOSj_gF0SpvREmqbpDPAniWqjHZV4d4I-iNBcUGIjoONaVlATzY8DCYmxqSr3L_e4eAOdQ4xOcapY6DMAe28160Nx0_nZgtwxRueY2WG1QIVFLRd2omRgHLcqTVodKyKmwOz2wNM8jbCeDdDnKIG-gq406D1AtbvNhR-HM3ncUCwdBDksMIgEHCKhq9eU2hyQo30soazlRXzEqiMrcVdWQg.jpg"
-      },
-      "quando": "2026-12-16T13:40:29.133844+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Nike Air Max Excee Masculino",
-        "preco_de": null,
-        "preco_por": 412.0,
-        "desconto": null,
-        "cupom": "M26ELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB-3485046513",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-nike-air-max-excee-masculino",
-        "MLB-3485046513"
-      ],
-      "msg": {
-        "id": 72242,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nTênis Nike Air Max Excee Masculino\nR$ 412,00\nhttps://meli.la/2G82Zot\nUse o código: M26ELI\nCONFORTO PARA CAMINHAR O DIA TODO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/axvvhuxiKzzQMueo70O7uGSPswtSiohj6Ep_kBxWqsOd0zEVKATZUNv4kn4NIFfP_ZpiY8QKmuV8ZWVgqYYWYJefBm-tvHOPz6WaVOpQMHXc8GHBTA7IiIis87BeZv_vxgaczEt8VViNxZg7qlsxDQY5AMOiMHCBYy1FSpmLpcmSzmy8mv-vU6Pgo5zmPRkR_Mmmo2xzqsCrRzloSPTN2gVg9OghRT8GJliZfd4Cb7ZQ30hFy2F3iQq97CDp7uTT0htXmbst4lkCLsUSVC7Z56e8ssZRvnJGGKXDdwsKVgvNe2VDw6d8NImGDEBgSieHWUkPiI-er5tgVfNizWB9WA.jpg"
-      },
-      "quando": "2026-12-16T13:30:34.609720+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Masculino Sport Edt 100ml Azzaro",
-        "preco_de": null,
-        "preco_por": 199.82,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB25646210",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-masculino-sport-edt-100ml-azzaro",
-        "MLB25646210"
-      ],
-      "msg": {
-        "id": 239987,
-        "canal": "grupotempromo",
-        "texto": "Fragrância Fresca da Azarro, pro dia a dia!\nPerfume Masculino Sport Edt 100ml Azzaro\n🔥\nR$ 199,82\n🎯\nUse o cupom: abaixo do preço\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/wGsjwnAnZi?r=1\n✅\nVendido pela Loja Oficial Sieno",
-        "foto": "https://cdn1.telesco.pe/file/dlO72GLy0AMSA1JyHVxDArDmk0utNmcpgW6_T7MfE5AMnsyE1woy_dnFs1X8pGpmhvP-8-ieaZbdqH60I-YiN6tfwXXXilkomog9_Z4q39hOWrEQRxn6yff61tblLlxWKJwQ_t4u8_SOZoXrczxbGU-dzfo8dvRouyGhnvEBLtPBeYPmKHVjLrsSpyonaYCfA6en-JOSOTcZn26gFv-TC5skIYEm4EyfXULS7oVw0GcueZLNipd4QrpA8UH4HS4HHbjlK9lFBAwgqkSUU1l9Os4SKnxAYdiFv5XVL4VXUFbffmfYcDzzEHHqidjT-dvtlWVsMzuTL_ce5PvFbUfQLQ.jpg"
-      },
-      "quando": "2026-12-16T13:30:34.609720+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis New Balance Fuelcell Rebel V5 Masculino",
-        "preco_de": null,
-        "preco_por": 642.9,
-        "desconto": null,
-        "cupom": "M26ELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4826297130",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino",
-        "MLB-4826297130"
-      ],
-      "msg": {
-        "id": 72236,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nTênis New Balance Fuelcell Rebel V5 Masculino\nR$ 642,90\nhttps://meli.la/2STvx7Z\nUse o código: M26ELI\nCORRIDA LEVE PARA TODO DIA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/fGf1ZOJpYyKaQ8yNLsdbzRyBEJCqDbuyR1KU_ptyMiS5qyq6jnIS2S7Buc4zBe7GSvyah9e1Tq5Rw-aEHy3MNdn-idIqDszXp8zQ65eHEaxR3Ud7bGXAYH2aMJIxUM6MDGa8MlI0I8kfmiGvA1y-IMRFPtJsIYTDSNa5De75wpZzUIyZ704XMR15cAowgO79E0R0wgIttFwVRjCQdap55GLuoBrR8lSGaH5-LIjCi2drfCTIbrUADpN3ZB1dJ7lGIrMCJJM2mp5tXxeCiuS2wi0DI6GW5x_ZrUS7kA_1hV5IClcqLDIZHmmqchfhhz_raYXmM14-xKknz167_WRRnQ.jpg"
-      },
-      "quando": "2026-12-16T13:10:28.149941+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone Samsung Galaxy Buds3 FE Cinza",
-        "preco_de": null,
-        "preco_por": 562.0,
-        "desconto": null,
-        "cupom": "M26ELI",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4867967241",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-de-ouvido-samsung-buds3-fe-intra-auricular-cinza-ruido",
-        "MLBU4867967241"
-      ],
-      "msg": {
-        "id": 72235,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone Samsung Galaxy Buds3 FE Cinza\nR$ 562,00\nhttps://meli.la/1ifus4S\nUse o código: M26ELI\nMÚSICA SEM INTERRUPÇÃO NO TREINO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/JJEp8KBAsvdgxcPzWniqznD_Qmd1HGzM2tbjw07CzA6W6LgXa5m1sPEetF3dZhhReIR8Sse2mp6qWXcYEp2I7oV5P6oKFgE_ttFPlLAOuwjQDC9ahmHFxdrilFFAIcNkZicw1k4ddIc7IvaM7KtXQTiTQz9k3Pg7mVkDAK--mz73HryC0yVIlNxdZs8g2wmkM3nbEI4vSdkc16rImoY7UjMOiO62UC0nPawDLQgQbF6tQc2MmvVzOWoj6XNhsr9WVHpj2W30rkro-ikP7mSuVpjnHXQPU3lIhsJkpnyttS7-aL6L5NOmGSQqxLjVv7snGOPZAEQ3o1QYMzFyE1TerA.jpg"
-      },
-      "quando": "2026-12-16T13:10:28.149941+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Versace Eau Fraiche Extreme Edp 200ml Masculino",
-        "preco_de": null,
-        "preco_por": 567.99,
-        "desconto": null,
-        "cupom": "M26ELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB69842261",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-versace-eau-fraiche-extreme-edp-200ml-masculino",
-        "MLB69842261"
-      ],
-      "msg": {
-        "id": 239975,
-        "canal": "grupotempromo",
-        "texto": "Versace de 200ml!\nPerfume Versace Eau Fraiche Extreme Edp 200ml Masculino\n🔥\nR$ 567,99 no pix\n🎯\nUse o cupom: M26ELI\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/oHmYKg0x3f?r=1\n✅\nVendido pela Loja Oficial Auma Perfumaria",
-        "foto": "https://cdn1.telesco.pe/file/cSNoz-yJnLkturnHf1FnbCpJSiXP9L2556mTtsB114QT_-_HPd4tXHqd-bJxsRRwlgyu_F3oY0RgwXvlOfSmiA7kl3f0SRgVLHlSCVakxoe19SMMJi1HA6osfHiQ89XcfoJcIgX2S-7ntBvaMZs_re5L1Tx_vfs_ssdbS3vxqg_WqwHBHn3_YDgKx7j-DTCNpbQLMk6F_aFCa9cLzNwqPo1jV55swYCZKA5BV9NS22awWhJLl4Q51vPyaMBVBcw1V08Gtnf0JVoKaMybj9O0ozsiA6VRPTrwOq1DKYsLEgzk5KPOSS1RV2kjDfoZ2aB7Ob2CYn74FSP7YdTzkYPDGQ.jpg"
-      },
-      "quando": "2026-12-16T13:10:28.149941+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tablet Positivo Vision TAB 7 3GB 64GB Preto",
-        "preco_de": null,
-        "preco_por": 395.1,
-        "desconto": null,
-        "cupom": "M26ELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB39201871",
-      "loja": "mercadolivre",
-      "dado": [
-        "tablet-positivo-vision-tab-7-processador-octa-core-3gb-ram-64gb-armazenamento-tela-7-ips-bateria-3100mah-android-14-go-wi-fi-preto",
-        "MLB39201871"
-      ],
-      "msg": {
-        "id": 72218,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nTablet Positivo Vision TAB 7 3GB 64GB Preto\nR$ 395,10\nhttps://meli.la/1abEEYX\nUse o código: M26ELI\nESTUDAR EM QUALQUER LUGAR\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/NVoNyLAwosp5NN9pFLucZ_2ACPJKwBjibtYQAJRisk8DP4GeZEAzbZdt9RIuVeoZV0jefk2btfk_4APSHEcc4M31trv3Ce2-giwaGG4mGuWkkUmKNs5d10iOXqeAKa_Yu6KeqqYehEIHdhOj_kbLpGGECp37qnq_6T9dOW2lhV914SowAsZn82sw-yblSnBNQyx8pGW_POIADULMuWAvQj-6fo6butiAqKFSxrsLGe0g2q9NdNqGsmyoW1cLkZHGGFYhlX7fHIHGL7F7hR4Q_9Wc4gx90kKEDnK9z6Lrv_rTbPor7ts335HqNckOraZKaROEoqWau9LKi9gcGH1MrQ.jpg"
-      },
-      "quando": "2026-12-16T12:50:16.868478+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone Samsung Galaxy Buds3 FE Cinza",
-        "preco_de": null,
-        "preco_por": 560.0,
-        "desconto": null,
-        "cupom": "M26ELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB57497806",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-de-ouvido-samsung-galaxy-buds3-fe-sem-fio-com-cancelamento-de-ruido-e-galaxy-ai-cinza",
-        "MLB57497806"
-      ],
-      "msg": {
-        "id": 72211,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone Samsung Galaxy Buds3 FE Cinza\nR$ 560,00\nhttps://meli.la/2x7w3nN\nUse o código: M26ELI\nSEU PODCAST SEM O BARULHO DO MUNDO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/UoQ-qlFae1PER5PCWraL9RvLy6kM_iLL67cf_eRPFxGoOQD8GvkdNHwDdsbdjzglDSXfzjhtWGrjr3UaSyYcVwvHZnMhzWPYoiNL6xYuzUwbRxTCxAFgZilVoVEzOgClE21pRdFX-UGa31kvH2fAyHa4QyRYNZ-P_Icqq9WtjUbgG239Sf_L3mPD77g86naBnoj1h6i3nLQPY_8GnzgHNSSC4EkEeuc4Ds1UTfILcExwmvqA6u-5F7yuR8MKLppOyhObcrsaDHKX77pPRb7v7vllratpmXLXuIAgCRoLFH6FLbVGA94MrqfSeJ8leB9y7iU6Z36eHu37Gr4UOm-JgA.jpg"
-      },
-      "quando": "2026-12-16T12:40:20.390500+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de Som Britânia Bluetooth 350W RMS BCX4601",
-        "preco_de": null,
-        "preco_por": 296.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB42868543",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-britania-bluetooth-350w-rms-bcx4601",
-        "MLB42868543"
-      ],
-      "msg": {
-        "id": 72189,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCaixa de Som Britânia Bluetooth 350W RMS BCX4601\nR$ 296,00\nhttps://meli.la/2GhtbXw\nSOM QUE ENCHE A FESTA INTEIRA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/c1amu7mmheyGGAOUUfylFAf_pUBNPSxfQFi2un4j6fOF7w5A4igOnf6LPQEYiy-VvqWufVWjL7RvHr0_uqP1N89nH1e58XqnAr1yQNPdarIRzhBHNaDlNae7pceJqgl2EaBUls1cZzq_rHoJpbaVitFgWkbh5Cap2D7pgGgxhUyWadARykX7t2vEouQIzg6e9wQRUgxcJcg9maNDSbTgd6ra9jYFAqsRr5HSYjZc6_oua1O1zNrugiNCaIh8ibi08EYO0ooCR4HV21r6WROxTgIAWWw8f-LBVvZi7NhRbJ5RQpvy3I19XMRvuUlEUEkyJWDQK1ECTnsRvH9Xmd58Ag.jpg"
-      },
-      "quando": "2026-12-16T12:20:20.174710+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart Tv Neo Vizzion 65'' Uhd 4k Google Tv",
-        "preco_de": null,
-        "preco_por": 2944.05,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HK5XGDS2",
-      "loja": "amazon",
-      "dado": "B0HK5XGDS2",
-      "msg": {
-        "id": 202466,
+        "id": 202470,
         "canal": "grupodepromocoes1",
-        "texto": "PREÇÃO TOP NA DE 65\" POLEGADAS\n😱\nSmart Tv Neo Vizzion 65'' Uhd 4k Google Tv\n🔥\nPor R$ 2.944,05 no Pix\nCompre aqui:\nhttps://cacadordelinks.com.br/p/kzdka551\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/qtVh1MZHfTWuK-q7YVsxl9OUkFiKRK-DSRdtidy9fBbfd0MgNDTDjSHhC9bVARsNghxP-vjECXZ-Zqa5o39QIDoIQP2wL1LUAOMzxapQL4ZGSHcZKVpzsqkuOIxcWCl8TePdZUaga9YlAAfqULUmhcD649SA1Y3Ww5daHqukDEMqkiXINsNpOsvTFU75QBQ1skKHSp9DoxNIw3sbp2CosV6PI92i8XdfX8M32tv53Qu3IGjuwCYF0nIxWnumovMeKKo5YMEGC77nbEA_e5D4vL0zyLqQXg2tb93pua8C0Ww1syEI3eLGqtSZ-xBfhjIjpP1rycgZaVhwcGU4rIWQQA.jpg"
+        "texto": "￼e o PS5 aproveitaaaaa\nConsole PlayStation 5 Slim Digital 825GB\n🔥\nR$ 4.139,08 no PIX\n⚠️\nAplique o cupom de 5% OFF no carrinho\n￼PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony\n🔥\nR$ 4.599,08 no PIX\nCompre aqui:\nhttps://s.shopee.com.br/3g64Oh2wdI?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/CfsKD-nRg8FqgcgiYhshpeTXnFQQ4H2zUwLAmUCTt34k6GGrxtYYJf3_LsjV4WhMk11CgmKOxyIhPqpDR5-xWBMPvn6qdWI4gWtsveMvaHSdmzdh9o37wk0NWflyBkiwABvqCndEgyNpGWSS9GB8y5UmO_ifC9khOXTmjSt6LQahLSlPqX4cGO36aqhZP10d4x50BEkLVZQhop4vwY_9wiz9KrgcYJjqZxfRlZjKTcunLDOt5AD5xDLHllp3D89FUDCC85uNrdRtDo5HQzMfzLJpaHSCXXjK0RAsGOkn3agIN-pMf0D0qrpd2SYI_9DyyS6dSFr_mm-mGtWouVwjEA.jpg"
       },
-      "quando": "2026-12-16T14:00:22.023043+00:00"
+      "quando": "2026-12-16T14:10:23.273899+00:00"
     }
   ],
   "fila_postados": [
