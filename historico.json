@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15443,
+    "achadosdotb": 15446,
     "canaltechofertas": 14559,
     "cuponomia": 13061,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46767,
     "ofertasrelampago": 61977,
-    "ofertasdodia": 503671,
+    "ofertasdodia": 503678,
     "cupomorg": 612,
-    "tudonapromo": 115125,
-    "promodeal": 72496,
+    "tudonapromo": 115127,
+    "promodeal": 72498,
     "grupotempromo": 240148,
-    "grupodepromocoes1": 202786,
-    "lobaopromo": 228143
+    "grupodepromocoes1": 202787,
+    "lobaopromo": 228148
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -367,7 +367,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1023,
+      "lidas": 1026,
       "aprovadas": 303,
       "postadas": 6
     },
@@ -397,20 +397,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2272,
+      "lidas": 2274,
       "aprovadas": 1271,
       "postadas": 78
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1338,
+      "lidas": 1340,
       "aprovadas": 241,
       "postadas": 8
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2760,
-      "aprovadas": 1563,
+      "lidas": 2762,
+      "aprovadas": 1564,
       "postadas": 20
     },
     "grupotempromo": {
@@ -421,14 +421,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2666,
-      "aprovadas": 1296,
+      "lidas": 2667,
+      "aprovadas": 1297,
       "postadas": 51
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4537,
-      "aprovadas": 2220,
+      "lidas": 4542,
+      "aprovadas": 2223,
       "postadas": 144
     }
   },
@@ -448,6 +448,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Relógio Smartwatch Aurafit Am05 Tela Amoled Aço Inoxidável",
+        "preco_de": 319.0,
+        "preco_por": 141.0,
+        "desconto": 56,
+        "cupom": "ECONOMIZEI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4191441821",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-smartwatch-aurafit-am05-tela-amoled-aco-inoxidavel",
+        "MLBU4191441821"
+      ],
+      "msg": {
+        "id": 228145,
+        "canal": "lobaopromo",
+        "texto": "AURAFIT DE AÇO INOX É A BOA\n⏰\nRelógio Smartwatch Aurafit Am05 Tela Amoled Aço Inoxidável\n💵\nDe R$ 319 por R$ 141 (-56%)\n🎟️\nCupom:\nECONOMIZEI\n👉\nhttps://meli.la/2CkZ45q",
+        "foto": "https://cdn1.telesco.pe/file/BvJt9gt2qkuNn9XmVI1vJFe-7fn_t_SEVoBIexRh6dPi_yhSfA6y0IO6C1asPe3iBcYOxdFYXaWAm3aZxJDaXLRRWXkRdad-z_8AkG5C1UJxx2vm2riH8j5Nx28pvwpCjmImIC2_YkzWLkADmTJJ7cVEnzqnrqZDI3AhTSUABUUQt1PGihWyWF-gge90F14FmareybklADKuBjCxD_Cu2u0iSzsEyMcqCUW4Tp65vTMvU9D2677hN1WQB1PwdQ2XD70uCY1baYuJqfy7UBmlGUT_ghgIhPFkpzaWa6NCowCABiREzc_XWISjDb-0FZTgAmwcIQAtaTnPSSr56o-3-w.jpg"
+      },
+      "quando": "2026-12-16T23:10:14.965470+00:00"
+    },
     {
       "dados": {
         "nome": "Ventilador De Teto Com Luz Led Silencioso Controle Remoto 86 Cm",
@@ -700,26 +723,6 @@
     },
     {
       "dados": {
-        "nome": "Lubrificante Íntimo 2 em 1 K-Med",
-        "preco_de": null,
-        "preco_por": 18.0,
-        "desconto": null,
-        "cupom": "BR5OFF",
-        "descricao": null
-      },
-      "chave": "amazon:B07GG1FBCX",
-      "loja": "amazon",
-      "dado": "B07GG1FBCX",
-      "msg": {
-        "id": 72496,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nLubrificante Íntimo 2 em 1 K-Med\nR$ 18,00\nhttps://www.amazon.com.br/dp/B07GG1FBCX?tag=bsc034-20\nUse o código: BR5OFF\nDESLIZE COM CONFORTO A CADA MOMENTO\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/QSzYxY-YyFQ7Uui8lqD6e-XJWEiSnDrSCieVcBUP9zBrIbD7bSOGotcbZ-dBNSF82v5KJAkWmqQlGZOEJ9pz4foXqm45VMxIBs3tmyQemO1R6e_UuR7sVOizeONbr0soevQ-ur_L8Uub53gl9TSYM1zE6gtiEAsExnqEzmx1srhEUhmk_6NYSWC12Fc3hTeH3uFrIr_7UdJqZB-zcShhMdNLloP31F2nBr7naUQog3Mb2y_DcwqMkw2Q2jBXBSNtPLipdFbNoXzqGEg4pk8Vdjnbqd_GQD5ylqvCT-BX8CS4ZS377ho6KAmqUyPUZ_mqJSRW5F9en9UFHP9Ef2Yv_g.jpg"
-      },
-      "quando": "2026-12-16T23:00:18.491504+00:00"
-    },
-    {
-      "dados": {
         "nome": "Escorredor de Talheres para Pia com Saída de Água Porta Talheres Organizador de Cozinha Design Canelado",
         "preco_de": 45.98,
         "preco_por": 18.39,
@@ -964,6 +967,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 2 Mesas Laterais Decorativas Sala de Estar Multiuso Botanic",
+        "preco_de": 549.0,
+        "preco_por": 255.0,
+        "desconto": 54,
+        "cupom": "ECONOMIZEI",
+        "descricao": null
+      },
+      "chave": "ml:MLB65135693",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-mesas-laterais-decorativas-sala-de-estar-multiuso-botanic-canella-champanhe",
+        "MLB65135693"
+      ],
+      "msg": {
+        "id": 228144,
+        "canal": "lobaopromo",
+        "texto": "VAI FICAR TOP NA SUA SALA\n🪑\nKit 2 Mesas Laterais Decorativas Sala de Estar Multiuso Botanic\n💵\nDe R$ 549 por R$ 255 (-54%)\n🎟️\nCupom:\nECONOMIZEI\n👉\nhttps://meli.la/1sUtPKJ",
+        "foto": "https://cdn1.telesco.pe/file/n1oWeECxX_Qf5IjplfU-UsEYV0u-6OzVjwKwHL4HSvm8N0BpAala4m0Q-PjdE67McX1uuOcnXg7qLg4QSh43Cl_iQrOQH8tdCDOmadQ4gi6aL3jI8pTgzMSmbxBf6ylwceKBbJMrvNNB6fXmPbaDAXKK5hq5dOZLWZJGr3IJtX3HePPZhomaVLsP8Amd3t3aR6cmIYJIe_ZnZVCMcYKxCg-Nl-7C8-VlJAC0DgVRYnZOiBAKeWuGVzGnOQWDxA-Nmus3A5071stL4uvtRtIM2tAFWFbawDEeiPzktQa3xoOSLmpmNFlRXARzcNYCFuoYie7x4MVOsK7Gqd6bEAN2gg.jpg"
+      },
+      "quando": "2026-12-16T23:10:14.965470+00:00"
+    },
+    {
+      "dados": {
         "nome": "Teclado Gamer Redragon Shiva 98 Membrana RGB ABNT2 com Apoio de Pulso",
         "preco_de": null,
         "preco_por": 149.0,
@@ -1205,6 +1231,26 @@
     },
     {
       "dados": {
+        "nome": "Combo MK295: Mouse e Teclado Silencioso",
+        "preco_de": null,
+        "preco_por": 149.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08JD18BD3",
+      "loja": "amazon",
+      "dado": "B08JD18BD3",
+      "msg": {
+        "id": 15425,
+        "canal": "achadosdotb",
+        "texto": "💻\nCombo MK295: Mouse e Teclado Silencioso\n📉\n34% OFF\nR$ 149,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/r25\n✨\nTecnologia SilentTouch com 90% menos ruído\n✨\nLayout ABNT2 e teclas de mídia dedicadas\n✨\nDesign à prova de derramamento\n✖️\nSem iluminação nas teclas\n✖️\nNão recarregável, usa pilhas AA",
+        "foto": "https://cdn1.telesco.pe/file/AX-WQc1Ec0qeW_46GhSsTpPRVKYudaL37FxBvnPIz8wa_L3y4al7OXFR69ZFoL2dJ1W6J_6vHx23NU3r8GULziOIs0m8Iz-NmxsTjEv5e66ce7-n75Qr8e4stqv05ED8DVJ3KksFWhX9mZM0T409k6KCTYJf1_BKSCigkygkUtuIYd2w5hRcAtlzO3MXu5JoGd_RkF6_Q_J8BkvVxik3S-rgFAERU_m83uPlPgSpWWmwd6SsVp4x8POiRnmzfVyZHaZPw6KWyqYLYJFk88wsH40-iPE3SV97Q4ktBJ3lnt-VDV_mMO6BH9hWZM10HUCBMw21SJvIb1FMRJWg7HHCXg.jpg"
+      },
+      "quando": "2026-12-16T19:50:34.496470+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 10 Pares Meias Mash Invisível Esportiva Algodão Original",
         "preco_de": 121.0,
         "preco_por": 51.0,
@@ -1248,26 +1294,6 @@
         "foto": "https://cdn1.telesco.pe/file/hpoPK1Ex_jNA0cGF7ptMSk8jyCaP2MyKjnBgRjyKdiaNc9O5uSnajGe6127_xSRP-iS1sEvrkWhy3D8tHV3yrVS7aaMzoNTrI7V711RK79Gyw7DY6lGCTA7y49kN69aeR9rti40v2PmN41zgUJ0yrECdSiNtfJQGd5NCsWDUtpWuze6t_5Cr1TycdA_9rPMN7lxGkDe0vTpRdmq-tpCfYCJQ7-5-dHw8NvCHldrlbf59z9uUNfU8PiGrQCtWGEtoRUtr82JS9pKxTj1SMNKzx_TC5P4WuxRcBpxFHmwwZQ5NDiMNSAklfEZq6iVbw8OhMpaEoGNICieqsg5EbD6OZw.jpg"
       },
       "quando": "2026-12-16T22:50:19.224466+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Combo MK295: Mouse e Teclado Silencioso",
-        "preco_de": null,
-        "preco_por": 149.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08JD18BD3",
-      "loja": "amazon",
-      "dado": "B08JD18BD3",
-      "msg": {
-        "id": 15425,
-        "canal": "achadosdotb",
-        "texto": "💻\nCombo MK295: Mouse e Teclado Silencioso\n📉\n34% OFF\nR$ 149,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/r25\n✨\nTecnologia SilentTouch com 90% menos ruído\n✨\nLayout ABNT2 e teclas de mídia dedicadas\n✨\nDesign à prova de derramamento\n✖️\nSem iluminação nas teclas\n✖️\nNão recarregável, usa pilhas AA",
-        "foto": "https://cdn1.telesco.pe/file/AX-WQc1Ec0qeW_46GhSsTpPRVKYudaL37FxBvnPIz8wa_L3y4al7OXFR69ZFoL2dJ1W6J_6vHx23NU3r8GULziOIs0m8Iz-NmxsTjEv5e66ce7-n75Qr8e4stqv05ED8DVJ3KksFWhX9mZM0T409k6KCTYJf1_BKSCigkygkUtuIYd2w5hRcAtlzO3MXu5JoGd_RkF6_Q_J8BkvVxik3S-rgFAERU_m83uPlPgSpWWmwd6SsVp4x8POiRnmzfVyZHaZPw6KWyqYLYJFk88wsH40-iPE3SV97Q4ktBJ3lnt-VDV_mMO6BH9hWZM10HUCBMw21SJvIb1FMRJWg7HHCXg.jpg"
-      },
-      "quando": "2026-12-16T19:50:34.496470+00:00"
     },
     {
       "dados": {
@@ -2195,29 +2221,6 @@
         "foto": "https://cdn4.telesco.pe/file/As6wNxFIXhYzk7YpBWHsNGm02v_WXzskHiWt4EeIs8I8ck_lgqw2scEypgu59OPQ4VP3XQJGZK8CWFWK666Ev_3SDITRgQ2YAVEbhZdJZC6GDLobp1jJyq-c10KtrcHuua03AboT5cCZnKsJdYzTNpwt7GzGVWWjMobJDTxG6zZGmSWINvKuEQeFX5Hq8h1ZaIGNrWgUYRlbVW-xkMGrW2FanFrKAL8s7TTUocCyGtBK8iLtlEf8D_yuniInbgIXbd4p7K0yx1sCUhw5ZvAJX1fbtkKg09MBIYwEmrDKQu_k2RcaTaKdrcmjYrbTU-yMlSLWVeTIKxFUbYCsk4-AjA.jpg"
       },
       "quando": "2026-12-16T22:40:16.237295+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 10 Cuecas Espartanos Boxer Microfibra",
-        "preco_de": 138.0,
-        "preco_por": 55.0,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-1837525408",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-com-10-cuecas-boxer-masculina-microfibra-original",
-        "MLB-1837525408"
-      ],
-      "msg": {
-        "id": 503448,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 10 Cuecas Espartanos Boxer Microfibra\n❌\nDe: R$138,00\n🔴\nAcima do preço comum (R$55,00): se puder, espere\n✅\nPor: R$77,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2eHUb9Y\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/eJ91FPPmb9bnCW_F8OPTHtkcTMnxtdHLnt4mrbtheTRrOIeXtw-hV8KbEjE7CZnzBf9PPix-RioPqpObDCdNQ9lIuLxjx2yeFMdqQfnokuAE9dK_wcPzWHWXR70fu3SfjqwvwgNnLZCJrwgSw8hdTVqE9_d0Eq8aan7y4cRkfjVlEIaTBX3qLkdzuiFNPrsI_7rVIhte3r55NdBz55sS4SSdRLPoxibryWG6dLyK1w_WDKcF7k32Yk3XdKoQyPy83y9Bvhetq-j5Zm0YpUXhNWiIJWnf_jynREGdzLan5N1OtSwcHm99PsmBiZ6X5ZnvAubolq20MHGFPZUPjFp18A.jpg"
-      },
-      "quando": "2026-12-16T17:40:17.760602+00:00"
     }
   ],
   "fila_postados": [
