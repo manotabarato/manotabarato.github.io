@@ -1,26 +1,25 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15384,
+    "achadosdotb": 15385,
     "canaltechofertas": 14559,
     "cuponomia": 13061,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160263,
+    "nerdofertas": 160267,
     "achadinhos": 58483,
     "ninjaofertas": 46755,
     "ofertasrelampago": 61973,
-    "ofertasdodia": 503355,
+    "ofertasdodia": 503362,
     "cupomorg": 612,
-    "tudonapromo": 115022,
-    "promodeal": 72300,
+    "tudonapromo": 115025,
+    "promodeal": 72303,
     "grupotempromo": 240026,
-    "grupodepromocoes1": 202508,
-    "lobaopromo": 227826
+    "grupodepromocoes1": 202514,
+    "lobaopromo": 227837
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
     "amazon:B0CRTYZG5C": "2026-12-14T23:40:31.530797+00:00",
-    "amazon:B0044BW6U8": "2026-12-09T15:20:20.625384+00:00",
     "amazon:B08VBXJY7P": "2026-12-14T22:40:30.285441+00:00",
     "amazon:B0DXR1M87B": "2026-12-09T16:00:36.702490+00:00",
     "amazon:B08ZFKKPDS": "2026-12-09T16:20:21.034047+00:00",
@@ -350,7 +349,8 @@
     "ml:MLB78182407": "2026-12-16T13:20:19.871154+00:00",
     "ml:MLBU3934465368": "2026-12-16T13:40:29.133844+00:00",
     "ml:MLBU3886008449": "2026-12-16T14:00:22.023043+00:00",
-    "ml:MLB64847467": "2026-12-16T14:40:19.644798+00:00"
+    "ml:MLB64847467": "2026-12-16T14:40:19.644798+00:00",
+    "ml:MLB23546113": "2026-12-16T15:20:20.825176+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -368,14 +368,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 965,
+      "lidas": 966,
       "aprovadas": 285,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 931,
-      "aprovadas": 470,
+      "lidas": 935,
+      "aprovadas": 472,
       "postadas": 2
     },
     "achadinhos": {
@@ -398,20 +398,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2097,
-      "aprovadas": 1171,
+      "lidas": 2100,
+      "aprovadas": 1173,
       "postadas": 73
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1235,
-      "aprovadas": 226,
+      "lidas": 1238,
+      "aprovadas": 227,
       "postadas": 8
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2564,
-      "aprovadas": 1443,
+      "lidas": 2567,
+      "aprovadas": 1444,
       "postadas": 19
     },
     "grupotempromo": {
@@ -422,23 +422,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2388,
-      "aprovadas": 1143,
-      "postadas": 46
+      "lidas": 2394,
+      "aprovadas": 1145,
+      "postadas": 47
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4221,
-      "aprovadas": 2076,
+      "lidas": 4232,
+      "aprovadas": 2084,
       "postadas": 133
     }
   },
-  "ultimo_post": "2026-12-16T15:00:20.557433+00:00",
+  "ultimo_post": "2026-12-16T15:20:20.825176+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "barbearia"
@@ -446,9 +442,36 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Whey Protein Concentrado 1kg Dark Lab Sabor Paçoca",
+        "preco_de": 349.9,
+        "preco_por": 125.0,
+        "desconto": 64,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB40291031",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-protein-concentrado-1kg-dark-lab-sabor-pacoca",
+        "MLB40291031"
+      ],
+      "msg": {
+        "id": 227831,
+        "canal": "lobaopromo",
+        "texto": "PAÇOQUINHA FIT PROCÊ\n💪\nWhey Protein Concentrado 1kg Dark Lab Sabor Paçoca\n💵\nDe R$ 349,90 por R$ 125 (-64%)\n🎟️\nCupom por seguir a loja\n👉\nhttps://meli.la/2bkPJuB",
+        "foto": "https://cdn1.telesco.pe/file/imNncLh-2ALgHXb4cWkgFpiZfvUHOkXBpcjIrCbC5yssixyvXtw7zWgyt4F5B6kPGVMLWxydf6fXxmsyOmjERvcbP4BZudPdcb18x1OuLJfEHouMhlr4apEMtDYhcpRqLyySQYkQFVYOocq9BNFPt0BwWTDkRxyftRH69l-ZeYYtbrMGydUzPIyZPaWOq-dw7yzKufwnex0a-IMNl1VnuOx9eCaMl2jU0EG8zlXF0vX4YPOF45aYkCwVT1LXqosH6DAr076XQEga-1wh4-r3WbCubpHbgNZZtyXQFyCEuPJlh_Kh_OfoKqOb7pU0Lgd7yXfM2lN05BkUJMq7fTEtPg.jpg"
+      },
+      "quando": "2026-12-16T15:20:20.825176+00:00"
+    },
     {
       "dados": {
         "nome": "Relógio Casio G-Shock Masculino Digital DW-5600UHR-1DR",
@@ -517,6 +540,29 @@
         "foto": "https://cdn1.telesco.pe/file/c3DK4JxMj-MvGA5f4X4JLSPTgBSeMsTtP0EEFScWuXDToeZ8Esdcz80M_hueBBKQ9K0PHf7X0auvJtS-TozbJ4aevjqAdm-o36JLrIN4YvxP4e92vDrV1hABFpWSILMSVwuz-0Oy4bVPBaL7bqkjjsbjAB5h3wWHbfYCH7HZuThMv8doy94PV5xlLj-QuC-u7p0JeYPUV2EfIRKzXARxPxnHsJcEAZ2AjgeCKahP3lies_UskhO1sSiB_uFZMMLe257LbDjRkEtoHp_cjqPVFQm3ucatMPUdc_GKdEc6XMOTWdh4wYrumVamPXdRoJF2oHM8N5igkyVw8s2TJAf6Iw.jpg"
       },
       "quando": "2026-12-16T13:50:23.455385+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Asad Lataffa 100ml Eau De Parfum Original Edp",
+        "preco_de": 299.0,
+        "preco_por": 182.99,
+        "desconto": 39,
+        "cupom": "NBKP10",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3063059862",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-asad-lataffa-100ml-eau-de-parfum-original-edp",
+        "MLBU3063059862"
+      ],
+      "msg": {
+        "id": 227828,
+        "canal": "lobaopromo",
+        "texto": "JÁ FAZ A BOA E LEVA SEU PERFUME NOVO\n🧴\nPerfume Asad Lataffa 100ml Eau De Parfum Original Edp\n💵\nDe R$ 299 por R$ 182,99 (-39%) em 12x\n🎟️\nCupom:\nNBKP10\n👉\nhttps://meli.la/2MKCXXU",
+        "foto": "https://cdn1.telesco.pe/file/WTEZ6WWjlEwu6JVDS4wdUOYNpxQx5WBjuUA72JHh017yqvN7Sj3Guwh4pcsGyUf5fq9y2bbQvdLC7pkdXjFiui-5kaHC5I174Fcs55vDOZHiKf89OzLRdOp9kp8_NBU2pvpstKRnIXxxNyeG8N79NIhuhdwv3Yep4wg4-zKgIw9dXuBvsnDV09YrGynlV5odyNCN2a6tRKyLvOptrY9vEGbsMyqgqjjZ1zzZMxyC5_cUQvpltQGljiXQZa3VRJf8O1j-MHgUHoLuntFw6_ksbQ8m3lcqi3YRtivdn7y-ZHxr6eqgYeeOtxsQ1NvfYH31_s22lNscsIl9y0TpOnzzXQ.jpg"
+      },
+      "quando": "2026-12-16T15:20:20.825176+00:00"
     },
     {
       "dados": {
@@ -655,6 +701,29 @@
         "foto": "https://cdn1.telesco.pe/file/mdQik_sA8SBO1oNLJgRmJdMBjW513_7TzIKja9UhDcvcf7Jh-Fs2-Z7JZeLqpoA13GUesrdEQ7XhF7lrPeZ5ft-wZIx6QPhhC_SH_zsbYjRr4blmH-heKFRxT8Nb2Kk9MeDBvUgwm93P5eqqsSGW4Hh_llHB9gfqAc47Wt-oCl5m-gp0l8NuX_zzdj7dZKBTnn05yttXLAxi-KFzH9CFJmQsXpYXh48H7bWU6k0MzFM2MU3cain2pIfr7SMI3YKZZ8Gr20jnN_vpzRd9tOSytb5oZbus_17xdzJgA-KebUt54KVj87IXYmxFw1K2OmhnPlnnlii3Wy3ZPA3wRPY-gw.jpg"
       },
       "quando": "2026-12-16T13:00:26.272105+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Arabe Feminino Al Wataniah Sabah Al Ward Edp 100ml",
+        "preco_de": 199.9,
+        "preco_por": 135.92,
+        "desconto": 32,
+        "cupom": "NBKP10",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3402023514",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-arabe-feminino-al-wataniah-sabah-al-ward-edp-100ml",
+        "MLBU3402023514"
+      ],
+      "msg": {
+        "id": 227832,
+        "canal": "lobaopromo",
+        "texto": "NO PRECINHO QUE ELA GOSTA\n🧴\nPerfume Arabe Feminino Al Wataniah Sabah Al Ward Edp 100ml\n💵\nDe R$ 199,90 por R$ 135,92 (-32%) em 12x\n🎟️\nCupom:\nNBKP10\n👉\nhttps://meli.la/15UAJ5M",
+        "foto": "https://cdn1.telesco.pe/file/Kjz4Dipc53mOZs4Tyw0T-hBgG_FBOGYydKsEvQe3kQ2br0zE4bhrN2b_Jmce1DAbOqEBfqWpgDoYtfnsn7HspXYiaiOzUxkdbn-UiZ0GLC0VjahuWzO-WlK_xTPLmSm3THMSd3qWBpMKo5UGZwnZ3o7MtpaWuvzWURPaIJPDuMPVX56LN212Hm07ahhd4PGKZebd2PPDgF_lBMjXy94Yrl6AgiAQ81P_YkEgWdm5t39HdH2I-dDlvPNq-wqSQ2Uks4glsdrje6PsNmx77la0J-_k_QoEkRFOyXucKF8Rsehjl-ZCEuz20H9KdpW7z27t_fU2CKemOO-JMPSAj-sRVg.jpg"
+      },
+      "quando": "2026-12-16T15:20:20.825176+00:00"
     },
     {
       "dados": {
@@ -859,6 +928,29 @@
         "foto": "https://cdn1.telesco.pe/file/HPekeIrjJI404XqDAHYzVhH5MzJQm2YCl9iQrqN7zHjLWR63Y9xhpCsyhqZb6rkOW3Xn3Oa6cZxmLx0zTKi23KJ8Ua4iRMF_AsfKX3ytSwSROWj7p4ULlRnqv6In_pN3rD0hT_lBAxE8n5LJ0k5u2HWOcFTYpbhP_8-uMaKNodot5QyWVVZfTVx3MWHmBpZIZwWk8aeUnBE-4KCJylzJB7NUHZ9pv6Trz-VkW2i6cT_nwjbzeu-LZxZrJ9iyDIyomVWxKl0Np6AVmD1FtzSmeD9Js1Z1sE8mNZ3awx6de0W-ZOlPtgWOtj2mve7-BGHRoXhSIxdc5_JIOvdE5H6c0g.jpg"
       },
       "quando": "2026-12-16T14:40:19.644798+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Árvore De Natal Pinheiro 1.2m/1.5m/1.8m/2.1m 577 Galhos Verde Pontas Nevada Luxo Decoração LuvinCo",
+        "preco_de": 444.22,
+        "preco_por": 199.9,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23694189901",
+      "loja": "shopee",
+      "dado": [
+        "1495626487",
+        "23694189901"
+      ],
+      "msg": {
+        "id": 503360,
+        "canal": "ofertasdodia",
+        "texto": "💥\nÁrvore De Natal Pinheiro 1.2m/1.5m/1.8m/2.1m 577 Galhos Verde Pontas Nevada Luxo Decoração LuvinCo\n❌\nDe: R$444,22\n✅\nPor: R$199,90\n🔻\n55% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/4qI1rnk0r0?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/oqlVEI7ZUXUP7YYNROqDe-Xqgo_WcOjMaf8-5V3Tea6d9JdehUyisX0lRXqcJLjDHEx2lexoKCT2OLRykR4pbCzYupmoTt5ycvTFDeO02oFcvRSfL5KVXkmrdcSCcenrMfggJdNS4zoSa9HZJtmu7456LPQptUoFwXyiS2WceZiIFuFEqWvYwGkdaTmu00jjq_wUAXSq0f86HMxAK4AuHJx9XBa8G0G_wgcLWLlavkf9aHl_7yOKmC8J1XvQP42nPN9U4sUGkpcCe2doacb06MVDPS7_F-ysf3D9v4pzy23KwcUTfeAp06ak08ANR7fT1o_EVcgs0djlURCQhbNcxQ.jpg"
+      },
+      "quando": "2026-12-16T15:20:20.825176+00:00"
     },
     {
       "dados": {
@@ -1794,29 +1886,6 @@
     },
     {
       "dados": {
-        "nome": "Aparador De Pelos Philco Bivolt 7 Acessórios USB",
-        "preco_de": null,
-        "preco_por": 113.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB62142828",
-      "loja": "mercadolivre",
-      "dado": [
-        "aparador-de-pelos-philco-bivolt-7-acessorios-usb-pap02-cinza-com-azul",
-        "MLB62142828"
-      ],
-      "msg": {
-        "id": 72295,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nAparador De Pelos Philco Bivolt 7 Acessórios USB\nR$ 113,00\nhttps://meli.la/2mFnjrn\nCONFIRA ESTA OFERTA\nDe olho nos precinhos! Confira cupom e promoções na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/FdCJ_qSQaXq8QmDkKppKsnzuOntKMmyHeAruQ1LywNty0BQ8d6gXQ7i-Vhog4RJZrwa6jwc5XedqDhdoFa7bRSXXmWoDYrZTtNTab0D8NgPi64tLQggYAR491vdRKt7MIk-piiO6p1NfJy1FWw-loxedtfHgDeMJzo6fI1sQhi56OeMOMPljBadggsxBz7vLmkYPbw06JaSqEnn8A5vvjxmcXt7snTljsHqfK9hAYtAG5EIujnuCwrrPKsTDY2R9wKW5jcCRkninc334dXBlfVP9QcBjTCsidq4dLwKA3UlQQYXYJ1kQueEApYbamVteycUNfJC9cXj6XZURdr9s4Q.jpg"
-      },
-      "quando": "2026-12-16T15:10:20.351882+00:00"
-    },
-    {
-      "dados": {
         "nome": "Celular Samsung Galaxy A17 128GB 4GB 50MP Tela 6.7\" IP54 - Preto",
         "preco_de": null,
         "preco_por": 1139.06,
@@ -2144,72 +2213,6 @@
         "foto": "https://cdn1.telesco.pe/file/oL2mflb-L9plUs_96jK9KMuFcgU_kCA6BTUeR-M2sT3wLP8H0faljB0D2GVpuFH32iMGT8h2-4z6vCn57jdiQrrmiG-l1dD3dbAO-imG767QAfLkuvQZrzQw2P84JRW17OS4Nxdb0P_dqHb6PHeMgxiUZv-j1-NuLK3e-zDhnpR1c6ZkpkfjiZqy_Mbrp0Sj4z0HMmY38_z5lsPoOQO4F39fJBStz8lQF8XZnZHUz2e20lUICBFe0OnuRLhqc2XRWmzGHHkoyWe-gfJjJB557LrXYlnjPu5UxcMMv32dYS_fAttqDPKBJMxX81DQYUJfwXuhFuKnA9UUyp9pj1z1iQ.jpg"
       },
       "quando": "2026-12-16T13:10:28.149941+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Positivo Vision C14 Lumina BAR Celeron 8GB RAM 128GB eMMC Windows 11 Tela 14\" HD Antirreflexo Tecla Link",
-        "preco_de": null,
-        "preco_por": 1799.0,
-        "desconto": null,
-        "cupom": "MELIMAISTECH",
-        "descricao": null
-      },
-      "chave": "ml:MLB56724643",
-      "loja": "mercadolivre",
-      "dado": [
-        "notebook-positivo-vision-c14-lumina-bar-celeron-8gb-ram-128gb-emmc-windows-11-tela-14-polegadas-hd-antirreflexo-tecla-link-cinza",
-        "MLB56724643"
-      ],
-      "msg": {
-        "id": 202496,
-        "canal": "grupodepromocoes1",
-        "texto": "Notebook Positivo Vision C14 Lumina BAR Celeron 8GB RAM 128GB eMMC Windows 11 Tela 14\" HD Antirreflexo Tecla Link\n🔥\nPor R$ 1.799 à vista (Exclusivo Meli+)\n🏷\nUse o cupom:\nMELIMAISTECH\nLoja Oficial Positivo no ML:\nhttps://meli.la/1hs9vwL\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/lEyXMUv2NrFKLexj1pO2kllSxm9CApnfzfkbt60rv10w-Fwrv07cd3Uu2-NgeGZfd8UdL0Dr3h84f_VoVJzOZysLsLWJS3_YIBMmO-b8wXBQj9Ks41RdgpNIYJGF7FSa5cRQ3nrtJDzk_37FfVHckXMGleA4KEYGxtJHwoUKLWOaTYSIzP-uoagXSDMWNDaEZKJ44o2oTflAfa6CAtaCm4bFlydkiZtoNB0aK4tqjdsR5H7Ik0WhQe8YPSs4xYK9oiTCf_nl7UKkWMeNrAbnyLIIlfWgghObNS3dKwEVOBA724utJe-haMka3VzDWimNav8Q3B4JVdAw0-SsPKFznQ.jpg"
-      },
-      "quando": "2026-12-16T14:50:50.246323+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 02 UNIDADES Nivea Creme Facial Uniformizador Beleza Radiante 7 em 1 100g + Frete Grátis",
-        "preco_de": 60.14,
-        "preco_por": 37.92,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H3C2M3NX",
-      "loja": "amazon",
-      "dado": "B0H3C2M3NX",
-      "msg": {
-        "id": 503326,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 02 UNIDADES Nivea Creme Facial Uniformizador Beleza Radiante 7 em 1 100g + Frete Grátis\n⛔️\nDe R$60,14 Por R$37,92 (desconto aplicado na finalização)\n❌\nDe: R$60,14\n✅\nPor: R$37,92\n🔻\n37% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02czNTvL\n🔗\nMais na Amazon\nhttps://link.amazon/A0empGgzt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GU5FLBnKuj_0c4-qCfDnIc34l0J-uDtSJAcJy7nXIuhdiWpCW_KrCojRtVonTCMdXy6IZduBe0CgWVFuzC_bafQmk8fRo9AEUsEOCYdK2V_xaLSUV_4T9ieEaxLk-siCfE2960M4HhrQts2P2zCUqHpOQVXBySOsqDcjLMPey_TY7P9rtczvfYmO8qixGPczcr6aVA2hjmKMoPa2v2TBj0oK7ffZ9rfU_rh75g9HmE_VUSsAzYW0cmShGCHyJWh7_Ox4sFo5yDHuSWb0exK-fhz2J56j8mQLyZj-9xh84PjLFM0HHEFpQWeS9nZ2XJW3UMewxataGOk2-3IJGPbLWQ.jpg"
-      },
-      "quando": "2026-12-16T14:30:24.601919+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa De Som Bluetooth Amplificada Hz-2000 + 2 Microfones Sem Fio",
-        "preco_de": null,
-        "preco_por": 854.05,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB52363992",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-bluetooth-amplificada-grande-potencia-hz-2000-2-microfones-sem-fio-limpo",
-        "MLB52363992"
-      ],
-      "msg": {
-        "id": 72259,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCaixa De Som Bluetooth Amplificada Hz-2000 + 2 Microfones Sem Fio\nR$ 854,05\nhttps://meli.la/27dRf1h\nCAIXA DE SOM PARA ANIMAR A FESTA NO QUINTAL\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/GfnG8v--gxHCDmUM-DgrxHx75nnvOflGSnkyF2Lh2oxPoONNJOKux_SWKoL-MZ4BTqzTa9r1K5k6opujwS3JhtwDYMpdU0-MF0dkWZD7gDZQ5dy7ANXNZJYKLt9KDt47mDBlwdedJv1GmFKg7Y4M7Ep2DcDqYFo1nCH0czc_pqtMjzkRCcCOItwpUVlMQUhoW6NvTLGymjRlWarrmc5iL0tVle3c3MqZFAnKE2CsUXJQEO__nurDJOv-yndXwvNsxjCaShJZyovzXtr0lRZIKP4JArrBOi49Igzd5bMJPuQxQ-8gGgfF9mQ5dd-mJU6W1rrpGYoFL2dNLii3I-LXZA.jpg"
-      },
-      "quando": "2026-12-16T14:10:23.273899+00:00"
     }
   ],
   "fila_postados": [
@@ -2504,7 +2507,8 @@
     "ml:MLB75638608": "2026-12-16T13:00:26.272105+00:00",
     "ml:MLBU3934465368": "2026-12-16T13:40:29.133844+00:00",
     "ml:MLBU3886008449": "2026-12-16T14:00:22.023043+00:00",
-    "ml:MLB64847467": "2026-12-16T14:40:19.644798+00:00"
+    "ml:MLB64847467": "2026-12-16T14:40:19.644798+00:00",
+    "ml:MLB23546113": "2026-12-16T15:20:20.825176+00:00"
   },
   "threads_postadas": [
     "t01",
