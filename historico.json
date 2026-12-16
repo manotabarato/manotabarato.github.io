@@ -12,10 +12,10 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72117,
+    "promodeal": 72118,
     "grupotempromo": 239916,
-    "grupodepromocoes1": 202333,
-    "lobaopromo": 227544
+    "grupodepromocoes1": 202334,
+    "lobaopromo": 227548
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -339,7 +339,8 @@
     "ml:MLB80498647": "2026-12-16T00:40:18.931708+00:00",
     "ml:MLB18628781": "2026-12-16T01:20:19.714902+00:00",
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
-    "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00"
+    "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
+    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -389,7 +390,7 @@
       "desde": "2026-12-10",
       "lidas": 1996,
       "aprovadas": 1112,
-      "postadas": 70
+      "postadas": 71
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -399,8 +400,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2381,
-      "aprovadas": 1325,
+      "lidas": 2382,
+      "aprovadas": 1326,
       "postadas": 17
     },
     "grupotempromo": {
@@ -411,23 +412,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2213,
-      "aprovadas": 1057,
+      "lidas": 2214,
+      "aprovadas": 1058,
       "postadas": 43
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3940,
-      "aprovadas": 1944,
+      "lidas": 3944,
+      "aprovadas": 1948,
       "postadas": 117
     }
   },
-  "ultimo_post": "2026-12-16T02:00:20.233840+00:00",
+  "ultimo_post": "2026-12-16T02:20:16.766452+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -435,32 +432,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Carrinho Controle Remoto Rally Jipe Max Off Road Com Amortecedores 4x4 Kizumba",
-        "preco_de": 149.0,
-        "preco_por": 69.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB61884199",
-      "loja": "mercadolivre",
-      "dado": [
-        "carrinho-controle-remoto-rally-jipe-max-carro-grande-bateria-recarregavel-off-road-com-amortecedores-4x4-brinquedo-kizumba",
-        "MLB61884199"
-      ],
-      "msg": {
-        "id": 503162,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCarrinho Controle Remoto Rally Jipe Max Off Road Com Amortecedores 4x4 Kizumba\n❗\n❌\nDe: R$149,00\n✅\nPor: R$69,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/141VYGt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rOfdXHUgCKEuiTP6b8YfbKsBeqiD0w7--39h6_H514fF0EZuwX2QyOC3PSxF62pBZlHPIAuXlaRZOwbAbHRv1411GLHeIbWpSMsrLqR8dHLCc9-gDAoSiArWU4ggE5ZFy99lRd9rf1mTvMBHIwlwIAutF-J-18-6111882KcomcTECFuNeMBFlWrCGeTvg9WojbsSlvSqaBBqpFlKJb6G6BbrtVQX8HYrsParzfpIHZvpRHX-nAPW5tr1McXD-TKksaDkH0hSSDND76OpEiOAyqcbpKzRor7cYlt8yLiVCYei_olAPyZ3PZGM16vtCFMLfDVugJ59KYXvAQjtbKJRQ.jpg"
-      },
-      "quando": "2026-12-16T01:40:22.165142+00:00"
-    },
     {
       "dados": {
         "nome": "Growth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva",
@@ -483,6 +461,29 @@
         "foto": "https://cdn1.telesco.pe/file/YPdf60wgcsRT5VuEcFNdcIz6hOiMoLGON0GconZOLgDvHhCobDpli6UxbHVY-7Wq5TdhaevRrgJwTnOYKn779C3tiBzsOTN5aiuNOVmdeo9G7pCqfISS_hwpMK21zWTYCb4DGI37YFk9fMAK_ojKtBIXm3PlKnrPUx4cHE8m_q9Lu2rYKNFol_ErGjeOkssyV2jDK1J30hkCG1xuKJBWdrvnCYQiXSGx8wBVK4KppsLpvwBzi-Vo14OnuyzieJQq50oafluMKDr6KCethhweIP2cEDcrEOXOs4vTM7tWkY1B8FO2vRXLemNNgCj7hvnuj0CAKWAynmQenLUcOcCs3A.jpg"
       },
       "quando": "2026-12-16T00:10:30.928900+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cadeira De Escritorio Gamer Ergonômica Dunamis Preta Marqs Home",
+        "preco_de": 900.0,
+        "preco_por": 522.0,
+        "desconto": 42,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB52893896",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-de-escritorio-gamer-ergonomica-dunamis-preta-marqs-home-reclinavel-180kg-resistente-giratoria-confortavel-computador",
+        "MLB52893896"
+      ],
+      "msg": {
+        "id": 227546,
+        "canal": "lobaopromo",
+        "texto": "MAIS CONFORTO PRA HORA SAGRADA\n🪑\nCadeira De Escritorio Gamer Ergonômica Dunamis Preta Marqs Home\n💵\nDe R$ 900 por R$ 522 (-42%)\n👉\nhttps://meli.la/2qs3Ay1",
+        "foto": "https://cdn1.telesco.pe/file/UgN_dDHq6umjYvfnxoOQRIX22ytAZRx3ibAZAE_2skGHnuvQnxD6kv0bxtKi8xAYA_f3WS9KaOGS2MNtb_LP_XIqVFfFieo1f275WoIEpNWcMOm7xVWElux7zuKU1HAxu1ES-DpcAoBPNaRjGdzw_wVsySXrO8loXZLqC3mO4aGlx51TpaKvUmNHSf-w4I4PT5K0lQ-_HWsITVQ7njk2Zi7GSbNwjMP7USLNFF_URX30ZfXwqe7uJpMxTXN6jWfOteJpFHWxXJmhqz2lbT97ZiVTz_-9yYOqHcv9GTJVrvbqzlH-qpZoJxJdEqLe3DsyHUXGxKvqOwPHLHsL8UTvhg.jpg"
+      },
+      "quando": "2026-12-16T02:20:16.766452+00:00"
     },
     {
       "dados": {
@@ -1183,6 +1184,26 @@
     },
     {
       "dados": {
+        "nome": "e você nem percebeu",
+        "preco_de": 159.0,
+        "preco_por": 89.91,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00T5AVD0C",
+      "loja": "amazon",
+      "dado": "B00T5AVD0C",
+      "msg": {
+        "id": 227547,
+        "canal": "lobaopromo",
+        "texto": "A SUA ONEBLADE JÁ PEDIU ARREGO\n🪒\ne você nem percebeu\nPhilips OneBlade 2 Lâminas de Reposição\n💵\nDe R$ 159 por R$ 89,91 (-43%)\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az0ZHuHdku5f5",
+        "foto": "https://cdn1.telesco.pe/file/UKGcjBWk9VOXiXrLdxCM2LP7FWu3CH6ZqSNzS4dxmu3-w_VTHc4s-LIJ5f4HInKDyghRvY3bO4zpk7DD19uh5oWj5KrpDGpMk8a8JImRp-Z9ux0sOR6NJnFWEcSdXGSop5e5LnPAwisEweVP42U1ONuBdBdh_ZagFceqjzoXNzXVjjytFwWnPFjjirKgyOnYgVkLtxr-o7uDO0c0644UqPj-mVkJW6XMXGcDJLnvcEnjbamhADYGrB5ECyf2J09AwBku6z7wKK5E95rVAJQNCG6xivF6-WDUDNRQf0dmSHN1mYpQYu6OTUKwacnKOb6xPvUWFRkaznClNy6uSR-g0w.jpg"
+      },
+      "quando": "2026-12-16T02:20:16.766452+00:00"
+    },
+    {
+      "dados": {
         "nome": "YESOP Torneira Gourmet Cozinha Bancada Monocomando Premium Extensível Bica Tipo Cisne Inox Prata Escovada",
         "preco_de": 494.87,
         "preco_por": 183.65,
@@ -1203,26 +1224,6 @@
         "foto": "https://cdn1.telesco.pe/file/TIhBL2lDhq76oduUUfOM9dvCUbCI1qxaW7tOzX-MJsFktQziNmZ2pvWkfj3IVTrrddx6Hf5zBwA1x4nHGoyvE-LVOKE2yaPqysfzEijOPO2WF4UY1bS_UJ1S6JThl81acKct1Ks4HYD437kySnmyHLnhAoEjJjcrsHUn--SPH0VA1Pij6in60Fin3gMNgPYlTHePWPMUN-OH-fJVXVesM2XFqJiF2iJS9XZBG0uFyLZWa5smGJs4KhVKqle3T7MPDfXg278WMF_LLJgTKFpVmA8omi6UJNB202Orm0URo-fPrOoGYfw66iY341rUswFLwKRtkf8jtsWdzCDixpuI4w.jpg"
       },
       "quando": "2026-12-15T21:20:22.369213+00:00"
-    },
-    {
-      "dados": {
-        "nome": "2 Lâminas de Reposição Philips OneBlade",
-        "preco_de": 179.0,
-        "preco_por": 80.1,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B00T5AVD0C",
-      "loja": "amazon",
-      "dado": "B00T5AVD0C",
-      "msg": {
-        "id": 503068,
-        "canal": "ofertasdodia",
-        "texto": "💥\n2 Lâminas de Reposição Philips OneBlade\n❌\nDe: R$179,00\n🔴\nAcima do preço comum (R$80,10): se puder, espere\n✅\nPor: R$89,00\n🔻\n50% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/siFLTRAB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/eUxjewB46nlIuZClCgk5QWOR-Kp7HkkJ5ACtLuKqO8Xs6T-mf9Sl-7PtfNs1cdoOe6z0DMPQd-KliT3mBJ0a3Dq3mB7FgS-4qynyhD5OXGOuZZLPAKsVdJZcYTzw-TP1PEZYpVGkZ113Rdyoz9kprLE87k802P29k8QvaPADpsU01Wrybrj3VaM8Y-mL_bg8hqvU0q7Il-Dim0ulO5ZptIfkHI-2MhpvhnFZwddhS1QIXVzCVFeDqQ8cP8YwbWhd3hHjvLxHlEsWuXnb_tbLeooCs1SjCkd6bGeD50zfAcOB4LBiWsNhjGja7HuFgZ6laIw0J6-zg1wSppedMiiMfA.jpg"
-      },
-      "quando": "2026-12-15T23:20:19.335739+00:00"
     },
     {
       "dados": {
@@ -1375,6 +1376,26 @@
         "foto": "https://cdn4.telesco.pe/file/A8C9wiWvra84aD73q1PAUj9ry8twY_1gwaW6MrgdlWUlrUHJN8SJ9yzl6ihm93h-49Hfsg_I3BbozoJy6RHxnjiRZbcf3q_Oe5oU0yPC7tvXS2TD8Qd4LMn7AThO8Rb9Rb6Uth7srmQ8v0qPmBrwg5eL-XP3ZaM_hUUPwhVB8VOTeKTwNrGGRR59ltGGznsidXCscbMDdPx2uGidiXv6lZqY6PuczNGXAlpYVqnksLcSAOyFoEoUiCzhSdTx8WCc7AyA_6YJQMlKeZDsWi8PBfE79aN9Zimao4fei1h5WzVl3ybNLGQ_RusV42yMfJmyitQuxW2SEz7nc_gaI8MLcw.jpg"
       },
       "quando": "2026-12-15T22:10:18.121393+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone De Ouvido TWS Go 2.0 i2GO PRO",
+        "preco_de": null,
+        "preco_por": 89.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BBXPR65R",
+      "loja": "amazon",
+      "dado": "B0BBXPR65R",
+      "msg": {
+        "id": 202334,
+        "canal": "grupodepromocoes1",
+        "texto": "🎧\nFone De Ouvido TWS Go 2.0 i2GO PRO\n💰\nR$ 89\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🎧\nCompre aqui:\nhttps://cacadordelinks.com.br/p/j85iqu4j\n⏰\nVimos esse preço às 23:17. Pode variar na sua conta ou região\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/jgVkKlCkwtNtU4PfYx0iMx90KSXpzxX2B3FRoIhghBayAs6Mfv9P0r2UiG1vxR4_d_3E96gkBJOw0jrHdaXhYmKaDMX8-jSaYbcX96U4lQskjPdY5Pnc2Bh7o5mice036a9cGW1kPD51thoxvu6S1XKI_qP1UijQ-phB5K5lDe3DCPxA-qCxjjZmEGys-Av4AyaHlZUFNtsuucuMA75VIEw1J1HX7bpBY6XSERPCq2ov8Tq2dfb2qTYzZdMID-Q5Opy_CBHY6N8-sFIQlusqyNhe32mnRyLGj9dn0wNXPHUQrrRNrNn1_iu0zbBuDVoeiqJZr-xqVhImkranfUL85g.jpg"
+      },
+      "quando": "2026-12-16T02:20:16.766452+00:00"
     },
     {
       "dados": {
@@ -1553,52 +1574,6 @@
         "foto": "https://cdn1.telesco.pe/file/b1b82eNNYadjmpTTZgCCrNikTkQ8h2BsW1EFgv0yRTjDvMUESbe_F9jSYeV2TUdFzyjXe4o3XyNDhSSbZerPBGK7t-l5P5W8DY2WwHFtBEcAw-ymISsvInh22SL-WJs93A5k4UHF4o_5VI11-fgw59Y6ZFiZNqtX6d81J_jGbeUbXlTgEu351XlL_Hmc77UTM7ksZUdllA8HbvDmMB9U_4bUwLZ2FBbgNLfwWfVGMkdO_WKm_2TJOdqEC0XQsoJ0Q3HDUBf3_boxi1lFWtZC_58OFex8m3EU9vSaSICB8s0E952a43hdt5CYJg7fSr48k7KMwoGCJiJbP_nFxs-qFg.jpg"
       },
       "quando": "2026-12-16T01:00:16.785457+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Heemli Torneira Cozinha Flexível Parede Chuveirinho Trompete",
-        "preco_de": 112.0,
-        "preco_por": 28.0,
-        "desconto": 75,
-        "cupom": "ECONOMIZEI30",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3134582877",
-      "loja": "mercadolivre",
-      "dado": [
-        "heemli-torneira-cozinha-flexivel-parede-chuveirinho-trompete",
-        "MLBU3134582877"
-      ],
-      "msg": {
-        "id": 227323,
-        "canal": "lobaopromo",
-        "texto": "DEIXA A COZINHA COM CARA DE CHIQUE\n🚰\nHeemli Torneira Cozinha Flexível Parede Chuveirinho Trompete\n💵\nDe R$ 112 por R$ 28 (-75%)\n🎟️\nCupom:\nECONOMIZEI30\n+ cupom por seguir a loja\n👉\nhttps://meli.la/12wrtt2",
-        "foto": "https://cdn1.telesco.pe/file/W004vKyyHkn_U22p6_YdfAOce6P8tFTzXy7Zt5Tv0iVK2k034Va87ng2lPCZ2HFJo6l63MpPax_nW0iwYmS98fdclA6QY9onIeUP7c4BSNsUCI2HhzF0a9qNcecwC0YkiiQ5Ui7VRk8zJSe3ddFFLzxRacU3Q2xo0WaeSs_hmqW8LZYSJHWjBH7eE1hrb0lkl3M38Idwbca5TqmwBMLfNPcuv6khv9Bmhotwxb-n41pvaKnTJPciVucazkl0-bmG87gC4WmGXprG6-uSXn6M0dMIFnyXAMsI8JeJLotw0rgBEir6fOACBTvDgpO9aOUJhTMEdW9EKDxFf2O4b6gv9Q.jpg"
-      },
-      "quando": "2026-12-15T20:10:16.579514+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Regata Masculina Fila F-box Racer",
-        "preco_de": 219.99,
-        "preco_por": 73.99,
-        "desconto": 66,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3829919034",
-      "loja": "mercadolivre",
-      "dado": [
-        "regata-masculina-fila-f-box-racer",
-        "MLBU3829919034"
-      ],
-      "msg": {
-        "id": 227325,
-        "canal": "lobaopromo",
-        "texto": "REGATA DE QUALIDADE E NO PRECINHO PRO SEU TREINO\n👕\nRegata Masculina Fila F-box Racer\n💵\nDe R$ 219,99 por R$ 73,99 (-66%)\n🎟️\nCupom:\nDESCONTAÇO\n👉\nhttps://meli.la/2MTAFQN",
-        "foto": "https://cdn1.telesco.pe/file/Gg8SyUZjtbdRUTkudEKtPAB3Gfvl3QAyZX2KHNF_8PTe9tCadqA7KpQvdo3HbIOpMLTJPGTVE-B-QNUzBZeraQ9fpebDNXFkXO4wua-YQ9fm7AGkto6c6pvJDjdYpnfyUp6Ekr_9gpntJ2xgXV_IqCxwp4xO04qwvBqUFfqE8l0KdF-tR-Lgg0vsGD2blpIgQVxPCgoXTuF14JqAIhXxii-ynDLF7a1NjvIEhYO2EQhGVCDwDj74cMBBBqQTTmcysLJHYGFRP8CfTCnSMN2NrNt_6y5Xr9zDsPFGn5CxFAYgdjUJK2QMb4FjMZ7YWmkWEDhWaJmXkB2GXKwTt4gpsg.jpg"
-      },
-      "quando": "2026-12-15T20:10:16.579514+00:00"
     },
     {
       "dados": {
@@ -2116,6 +2091,29 @@
     },
     {
       "dados": {
+        "nome": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível",
+        "preco_de": 135.0,
+        "preco_por": 74.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB20772474",
+      "loja": "mercadolivre",
+      "dado": [
+        "cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-473ml-hidratacao-48h",
+        "MLB20772474"
+      ],
+      "msg": {
+        "id": 227548,
+        "canal": "lobaopromo",
+        "texto": "HIDRATANTE QUE TODO MUNDO INDICA\n🧴\nCetaphil Loção Hidratante Corporal e Facial para Pele Sensível\n💵\nDe R$ 135 por R$ 74 (-45%)\n👉\nhttps://meli.la/2o9fys6",
+        "foto": "https://cdn1.telesco.pe/file/B767WREKOftl-d-XTA6SYn721y5O5r7BiKSyd42L0OA2a6U7Dwv4Qew8cPpPPqMdtv4xVvqhnMzG_2HB4Lxj-oqfy2BnjJBmRuQdJ-JiZSeZ8AZEFIlWuZ_68QQVyNRDPKMWFSc_3BopexD2TQZtcXMHBdZDRvf1EqLG2ND6_9_nKYgiI8m154NsBNogkfNYRRbA1UbqvjJOmpNndCUg_yQVJ5ZbK_u5k3CpCobVb4LgaQ7N3Uu24qzum8RmbBlpQ2JBnvdMqGT2DXiJOZ7rCNiEKLHr94KJngz1DYvjiQYbq5jCo2iA4B-u0CV1ET2KJlCwE54xXpaS3ycKWj0Wtw.jpg"
+      },
+      "quando": "2026-12-16T02:20:16.766452+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo de Panelas 8 Peças Antiaderente Tampa Vidro",
         "preco_de": 198.0,
         "preco_por": 102.56,
@@ -2136,29 +2134,6 @@
         "foto": "https://cdn1.telesco.pe/file/EiSqcHdRpMMXoaqc2FXQTnOXnQA6h0uhJ2oG_vATDgXS8NUcy9VO5iuQZ1vz-oIgydWA2Q6lalvI8KWXz7H9pxNAejZKGT2T5UChKULnoWkm6VEs7jIJBNyGEfPI06WMOs5LEMZLq1yB3ETkYm4O-jUTIiuez_FJ7IXcKh8synlZa46TEsP8bxCOtt5vKhyRnPIq4Q5ISYGIM8IRnjy3PiRkK5C8Kj3DSZZWBjwY3bxnzci5lBWFZnZ4Xav4lRG7gLyGGatyHpuGoS3KH7f8ryomQ84cLSG0jW0J1c5Ha0D0FnryG0Wvzqa4-Ph-oE9qEWxx6AZ_aPKei5JQVsp3bw.jpg"
       },
       "quando": "2026-12-16T00:40:18.931708+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 473ml - Hidratação 48h",
-        "preco_de": 134.9,
-        "preco_por": 74.49,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB20772474",
-      "loja": "mercadolivre",
-      "dado": [
-        "cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-473ml-hidratacao-48h",
-        "MLB20772474"
-      ],
-      "msg": {
-        "id": 503167,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 473ml - Hidratação 48h\n❌\nDe: R$134,90\n✅\nPor: R$74,49\n🔻\n45% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1yGcBLC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/jvNk9t5mIBeLuAKV8PaNQJrkQ-rr1RhMlaZ-fCT9sjRdmtZyjIZxu8WsGrHyMkQZX7TtvCvDtEISxUe1LbeyM52Fzf_sVPrqarXhgScDo4CBjJ4CKaCtH3tabuxyX1VHCzkYbHguuEbLhiuzeg17GtwVTaH5DzYpTR4fSMRS74qV0Dh99hj6GwTCBltM69h3siQyupcURFB1AxdIAZYrnxnWxSLy6fJUSJHZxGDhUTPRmq4H5DzVtNBhmZ1bd_NOkEVihyZ0VKFfXuBDKn-8VTl3Bj330B7pcQM2IMuOLIDc2IJHWtlZVdBJkEr5aCLQydI__PHhJQ0O4pl9M9QsmA.jpg"
-      },
-      "quando": "2026-12-16T01:50:20.863879+00:00"
     },
     {
       "dados": {
@@ -2199,6 +2174,26 @@
         "foto": "https://cdn1.telesco.pe/file/trJWqx9a6_i8KSx5UUiFYkqB4e4vJBpXUX0HesMBgyZQUBv5pYQjp2vlHwKUuYYo9_Kx8eSmGrHBbsxqGNBgUcxt4GU0e1ll74JyjiUkF1oq5fYBDeOUnpWYTqfUoJOtQ8M6yw_lqM3H1USCexCvlMbKbnIhIs_ypfwzI8GhW6HqSaxPAyjcA6XL_JlLN6Um-eDCHpQsjKFZmiVZXxStXKxoaxUF7pdLHwYj26tWidQbU-CAkALCk_W118nemZzToyP--jN322SmljZ8nqGwjzcragonMW_vc--1csmzYXvGA6txWUi1SGX0DjwsMGxX8m7dLP2AiCQH6Lukv4ubpg.jpg"
       },
       "quando": "2026-12-15T22:10:18.121393+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cif Limpador Especialista Derrete Gordura 500ml",
+        "preco_de": 21.0,
+        "preco_por": 14.44,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0C2R9DDPJ",
+      "loja": "amazon",
+      "dado": "B0C2R9DDPJ",
+      "msg": {
+        "id": 227545,
+        "canal": "lobaopromo",
+        "texto": "FOGÃO LIMPO SEM PASSAR A TARDE ESFREGANDO\n🧽\nCif Limpador Especialista Derrete Gordura 500ml\n💵\nDe R$ 21 por R$ 14,44 (-31%)\n↪️\nSelecione \"Programe e Poupe\" para assinar. Cancele quando quiser.\n👉\nhttps://amzlink.to/az0V5I1dDcMj0",
+        "foto": "https://cdn1.telesco.pe/file/PujD4TcADHfLOp5i_ZqN8eLr5RanZulxzwXbNqm2JcY2Uqb2v0lfDXW3qVKynIkiVN6YwbYxteoZe1F3laIL3O197gHL9xO1WMOXrArmb9T_yj5i9ufhw7KdoKAAejWOfUhgzcP5vtEjJ1yzcUYbK_7l8KDaMIzixIKw1zkoG_-lpMIAOPjfTz-Qju3bIL-h--lF_FVCBhYl2MN-lQAYzCh6D5EncXVhZVL7OuIe8bUO0fyk7XL6m2FwudTF-O0PcDUDJrAjeVD0Tg4x52NdF_Yq03OTfznyNkkoCrTo1ot38z69U-JQaXlOPBy_RkUQYtQzWiac-a26hCKo472Isw.jpg"
+      },
+      "quando": "2026-12-16T02:20:16.766452+00:00"
     }
   ],
   "fila_postados": [
@@ -2471,7 +2466,8 @@
     "ml:MLB80498647": "2026-12-16T00:40:18.931708+00:00",
     "ml:MLB18628781": "2026-12-16T01:20:19.714902+00:00",
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
-    "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00"
+    "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
+    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00"
   },
   "threads_postadas": [
     "t01",
