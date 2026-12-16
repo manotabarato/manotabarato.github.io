@@ -1,18 +1,18 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15350,
+    "achadosdotb": 15351,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160238,
+    "nerdofertas": 160239,
     "achadinhos": 58483,
     "ninjaofertas": 46743,
     "ofertasrelampago": 61973,
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72129,
+    "promodeal": 72130,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202338,
     "lobaopromo": 227596
@@ -345,7 +345,8 @@
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
     "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00",
-    "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00"
+    "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00",
+    "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -363,13 +364,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 932,
+      "lidas": 933,
       "aprovadas": 275,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 906,
+      "lidas": 907,
       "aprovadas": 460,
       "postadas": 2
     },
@@ -405,7 +406,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2393,
+      "lidas": 2394,
       "aprovadas": 1330,
       "postadas": 18
     },
@@ -425,15 +426,11 @@
       "desde": "2026-12-10",
       "lidas": 3992,
       "aprovadas": 1981,
-      "postadas": 121
+      "postadas": 122
     }
   },
-  "ultimo_post": "2026-12-16T04:00:34.074435+00:00",
+  "ultimo_post": "2026-12-16T04:20:22.836074+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "gamer"
@@ -441,32 +438,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Perfume Árabe Masculino Fakhar Black Lattafa Edp 100ml",
-        "preco_de": 310.0,
-        "preco_por": 189.0,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3767635392",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-arabe-masculino-fakhar-black-lattafa-edp-100ml",
-        "MLBU3767635392"
-      ],
-      "msg": {
-        "id": 227566,
-        "canal": "lobaopromo",
-        "texto": "NINGUÉM VAI RESISTIR\n🧴\nPerfume Árabe Masculino Fakhar Black Lattafa Edp 100ml\n💵\nDe R$ 310 por R$ 189 (-39%)\n👉\nhttps://meli.la/2DNghmR",
-        "foto": "https://cdn1.telesco.pe/file/QtHBZokpoWtmKKf3ZHAgadg7Dm9PotT2KB6_EwfeCc8vae_sggvJxKD5HNuvsMd2pajnD3OnVNJWeoQvGpD8QfgF6KlAoQI_KJ4cxKLmP5EfL8JybCGFQitbclleYCA1xIPVY1VisyB93bCyS9SBhqKilEXYVVzB4NLmGc5Q-EW2AK7uVeSr7UIglU5hxMeNRRSC3OVUUG1H_5Ukm8gIvsLvAVcGxeG8nvnqi9CTyMQ6_Z0jepC9MSqc85OBuo0U8w4UK_nUVSsg3iVGhbTkLN6RmvWDrIFftyPDUm7MwNJdWfPL61jh5EnzrruYNoPOvAffP4mZzQcVBKlXm91MZg.jpg"
-      },
-      "quando": "2026-12-16T03:20:21.955231+00:00"
-    },
     {
       "dados": {
         "nome": "Perfume Nautica Midnight Voyage Eau De Toilette 50 Ml",
@@ -1662,6 +1640,26 @@
     },
     {
       "dados": {
+        "nome": "Edição Standard - PlayStation 5",
+        "preco_de": null,
+        "preco_por": 159.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G6FS95NY",
+      "loja": "amazon",
+      "dado": "B0G6FS95NY",
+      "msg": {
+        "id": 72105,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSAROS\n™\nEdição Standard - PlayStation 5\nR$ 159,90\nhttps://link.amazon/B0irdH1pb\nO CONSOLE GANHA UM JOGO NOVO PARA JOGAR HOJE\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/jQ63GVjRN9Uk_tuEoYK-PZHmj7lj1jyp5cfcMLXcknScmbKcV1IHN_d9nVM8KlnoRgDlSi4_FillgLDI4H8vaDX4SIXIVadxkrZcZdDrgJCcDRVU1Fy4S6vfCTLNfpurBXpNG_S64oFW0bd_ZUC8OAlE0i1Uz5XUnsgftWcblql2_nAkj63JGw7x7_gsBSBagaruE3hXO5L0i1TpcxaKFXELaDreRHKDLT1Fzj4yVVMjKcTflMCGP8xvVN6SAHSe6cxHGVHS8fN-Dddnb7xshGo1z1GhAcphVKmaQhMbg8FN7ZrDQVHOYZvUdL-IRFVVLXWN0cdxwzJO8yhDH2cqcQ.jpg"
+      },
+      "quando": "2026-12-16T00:10:30.928900+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smartwatch Amazfit BIP 6 GPS Preto com Pulseira de Silicone",
         "preco_de": 831.0,
         "preco_por": 556.0,
@@ -1682,26 +1680,6 @@
         "foto": "https://cdn1.telesco.pe/file/TIg3IZGlgr6ThQxIY8aR8Oh2n0JWV7-dx7MJzIpDsRwX-bDS6t0hiusWIPwlp-JvxOSOXqzV6GM3Mlg5QC-XMQiRt3ltylvSXZqPbILcMdmRTMV5umwVVirtWQaCcklYKEryYMI5YQUowMjW9PGJ1m35oVvSOYBGVy3wR_49_EHcMGda8rr2hb_oQ8qYySkzeybWVDKNzkKITgB2SZ7snqHZAKgC8eQs7cmfqlyV8Oki4ZUYz9sUNwUR5SDiLk6T36eaG8LMkOxPOCdEXrsU96IFusHD-uqavrlVlH-ZCVbE7Fj3mgNEu7WQ8fznxJ-IUwZDViGFlnBhky2LymS3Ow.jpg"
       },
       "quando": "2026-12-16T01:20:19.714902+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Edição Standard - PlayStation 5",
-        "preco_de": null,
-        "preco_por": 159.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G6FS95NY",
-      "loja": "amazon",
-      "dado": "B0G6FS95NY",
-      "msg": {
-        "id": 72105,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSAROS\n™\nEdição Standard - PlayStation 5\nR$ 159,90\nhttps://link.amazon/B0irdH1pb\nO CONSOLE GANHA UM JOGO NOVO PARA JOGAR HOJE\nPresente de Natal mais barato? Tem cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/jQ63GVjRN9Uk_tuEoYK-PZHmj7lj1jyp5cfcMLXcknScmbKcV1IHN_d9nVM8KlnoRgDlSi4_FillgLDI4H8vaDX4SIXIVadxkrZcZdDrgJCcDRVU1Fy4S6vfCTLNfpurBXpNG_S64oFW0bd_ZUC8OAlE0i1Uz5XUnsgftWcblql2_nAkj63JGw7x7_gsBSBagaruE3hXO5L0i1TpcxaKFXELaDreRHKDLT1Fzj4yVVMjKcTflMCGP8xvVN6SAHSe6cxHGVHS8fN-Dddnb7xshGo1z1GhAcphVKmaQhMbg8FN7ZrDQVHOYZvUdL-IRFVVLXWN0cdxwzJO8yhDH2cqcQ.jpg"
-      },
-      "quando": "2026-12-16T00:10:30.928900+00:00"
     },
     {
       "dados": {
@@ -2445,7 +2423,8 @@
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
     "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00",
-    "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00"
+    "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00",
+    "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00"
   },
   "threads_postadas": [
     "t01",
