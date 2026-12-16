@@ -12,10 +12,10 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72141,
+    "promodeal": 72142,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202338,
-    "lobaopromo": 227598
+    "lobaopromo": 227603
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -351,7 +351,8 @@
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
     "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
-    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00"
+    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
+    "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -411,8 +412,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2405,
-      "aprovadas": 1336,
+      "lidas": 2406,
+      "aprovadas": 1337,
       "postadas": 19
     },
     "grupotempromo": {
@@ -429,17 +430,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3994,
-      "aprovadas": 1981,
-      "postadas": 126
+      "lidas": 3999,
+      "aprovadas": 1984,
+      "postadas": 127
     }
   },
-  "ultimo_post": "2026-12-16T10:00:23.120156+00:00",
+  "ultimo_post": "2026-12-16T10:20:17.461595+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": null
@@ -447,9 +444,76 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Creme Crocante KitKat 330g",
+        "preco_de": 27.99,
+        "preco_por": 18.74,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FMLBQ136",
+      "loja": "amazon",
+      "dado": "B0FMLBQ136",
+      "msg": {
+        "id": 227602,
+        "canal": "lobaopromo",
+        "texto": "CHOCOLATE NA COLHER É OUTRO NÍVEL\n🍫\nCreme Crocante KitKat 330g\n💵\nDe R$ 27,99 por R$ 18,74 (-33%) à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n↪️\nDesconto de 15% na finalização da compra\n👉\nhttps://amzlink.to/az0rNWydGO0Ms",
+        "foto": "https://cdn1.telesco.pe/file/kIU_GqUNjcRvWt6mTCYD9SauRZaCtqk1DfSYiCJQM0_RtPhAk9rCtlDGiksFOX8lSNqqhulvS8pcPfX2ZyvPkf2QVUN_xfsZa0hnjzyvr1leWhyeS7t0sXITxcHOO4xO828ZOrmtDgRmZHBCFymtmPjCN4e8fdMfT0dOMJG6P2oPUkaSz6oaR25VjmguDHA9H3gkSaXk4SwlyAoiRMEYDOf5zIh4gDn6KlkFamOmjwu64doAa14qrL-rTIf0R7JGGzTa_bGoFxHHb1-khW2fiER3g6BimweCR8XSq_7h87oKxi2501rY9_zPH4aZ8peiN6qeN6f29Sd7n08hzT6NMQ.jpg"
+      },
+      "quando": "2026-12-16T10:20:17.461595+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Finish Detergente em Pó para Lava Louças 2,5kg",
+        "preco_de": 126.49,
+        "preco_por": 89.91,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07VRYJWPB",
+      "loja": "amazon",
+      "dado": "B07VRYJWPB",
+      "msg": {
+        "id": 227603,
+        "canal": "lobaopromo",
+        "texto": "SABÃO DE COCO NÃO É LAVA LOUÇAS\n🧽\nFinish Detergente em Pó para Lava Louças 2,5kg\n💵\nDe R$ 126,49 por R$ 89,91 (-29%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0nlMiDHBpgn",
+        "foto": "https://cdn1.telesco.pe/file/nsQbFh_U1NcF8HKZUCREGpEPHyULKLO9bpf3-G7Xb3VlLdFZbKdH4RtcYDE8N8Ojajq5z6t7jpy0Ev8Fv4OSF5zzUdTRLwM6xLCPdkklovE-iWdWsVchL91cnTqvluIdQDjMkdRjb3uSiSI9vjtGYLvdreo5Eht9jeMwHRjlECWoVyl7HZHpiwGDDUPlSHfyIWTal6f4bK-7JCkd3_daHX4l_tioylumeL1KFHiVMupKlXRamMm-Lpu284pojVulft1DuAsfPhCofpMuIUSki_WDEFummt7DN0IQmqpiHGI7RznyculW2d7QW7tzrRJE2bzOUvm_inT-k_KbHnE06g.jpg"
+      },
+      "quando": "2026-12-16T10:20:17.461595+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fones De Ouvido Baseus Cancelamento De Ruído Sem Fio Eh10 Nc Branco",
+        "preco_de": null,
+        "preco_por": 184.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB82870760",
+      "loja": "mercadolivre",
+      "dado": [
+        "fones-de-ouvido-baseus-cancelamento-de-ruido-sem-fio-eh10-nc-branco",
+        "MLB82870760"
+      ],
+      "msg": {
+        "id": 72142,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFones De Ouvido Baseus Cancelamento De Ruído Sem Fio Eh10 Nc Branco\nR$ 184,99\nhttps://meli.la/2hkzxsv\nFONE SEM FIO QUE ISOLA O BARULHO DA RUA\nSeu carrinho merece desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/sEQ-QIC2jKGs8EvhzE-Td4OxQ2_yprnkkPgqiZo_b3j4xI3rPLEJFdm0ZS6LHdLI90-uQhVDCrUTa9O4Uk5WHdc8rcPSBrt-TqMTvv0BoLMobftJ4upd5zRurafAbrYk006h9T6ef150sOue5LXcxA_rqzgNAHfXLVzlkAj2r8LeovdSMOS2llFXFfUJSARU5J7GZumhxojYngBkVTe9P7zVT3zhPOw7RdkTAheCymQuIunq9V5UylDAvlgjrQUn3cNEAAn35Np8YBS0sYYFNgwfNf0LPL_yTuDc1NwWv8j_LGgGuEt08wr6Hock1Z8up5aJTmtYuXhgD2ikX3jvsg.jpg"
+      },
+      "quando": "2026-12-16T10:20:17.461595+00:00"
+    },
     {
       "dados": {
         "nome": "Kit Cetaphil Loção Hidratante 473ml + Loção De Limpeza 100ml Neutra",
@@ -825,7 +889,8 @@
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
     "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
-    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00"
+    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
+    "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00"
   },
   "threads_postadas": [
     "t01",
