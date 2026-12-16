@@ -12,7 +12,7 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72131,
+    "promodeal": 72132,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202338,
     "lobaopromo": 227596
@@ -346,7 +346,8 @@
     "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
     "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00",
     "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00",
-    "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00"
+    "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00",
+    "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -406,8 +407,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2395,
-      "aprovadas": 1331,
+      "lidas": 2396,
+      "aprovadas": 1332,
       "postadas": 18
     },
     "grupotempromo": {
@@ -426,15 +427,11 @@
       "desde": "2026-12-10",
       "lidas": 3992,
       "aprovadas": 1981,
-      "postadas": 122
+      "postadas": 123
     }
   },
-  "ultimo_post": "2026-12-16T04:20:22.836074+00:00",
+  "ultimo_post": "2026-12-16T04:40:20.882269+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -442,32 +439,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Cadeira De Escritorio Gamer Ergonômica Dunamis Preta Marqs Home",
-        "preco_de": 900.0,
-        "preco_por": 522.0,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB52893896",
-      "loja": "mercadolivre",
-      "dado": [
-        "cadeira-de-escritorio-gamer-ergonomica-dunamis-preta-marqs-home-reclinavel-180kg-resistente-giratoria-confortavel-computador",
-        "MLB52893896"
-      ],
-      "msg": {
-        "id": 227546,
-        "canal": "lobaopromo",
-        "texto": "MAIS CONFORTO PRA HORA SAGRADA\n🪑\nCadeira De Escritorio Gamer Ergonômica Dunamis Preta Marqs Home\n💵\nDe R$ 900 por R$ 522 (-42%)\n👉\nhttps://meli.la/2qs3Ay1",
-        "foto": "https://cdn1.telesco.pe/file/UgN_dDHq6umjYvfnxoOQRIX22ytAZRx3ibAZAE_2skGHnuvQnxD6kv0bxtKi8xAYA_f3WS9KaOGS2MNtb_LP_XIqVFfFieo1f275WoIEpNWcMOm7xVWElux7zuKU1HAxu1ES-DpcAoBPNaRjGdzw_wVsySXrO8loXZLqC3mO4aGlx51TpaKvUmNHSf-w4I4PT5K0lQ-_HWsITVQ7njk2Zi7GSbNwjMP7USLNFF_URX30ZfXwqe7uJpMxTXN6jWfOteJpFHWxXJmhqz2lbT97ZiVTz_-9yYOqHcv9GTJVrvbqzlH-qpZoJxJdEqLe3DsyHUXGxKvqOwPHLHsL8UTvhg.jpg"
-      },
-      "quando": "2026-12-16T02:20:16.766452+00:00"
-    },
     {
       "dados": {
         "nome": "tira ela do seu rosto",
@@ -954,29 +932,6 @@
         "foto": "https://cdn1.telesco.pe/file/eBAQ1DBaCqHeNRwPpZZU4NcV9jrJbSawcC1-CMRe9pmFobR-oFb7mQe8Gl2o3FF_dzH14r5K5oGVdm9IfR702gfxKA9km0avjq8Qw2HYDKBEow6DRfHjrIMvWyhsifaFZTIYYJE9wKYzw04qtbYN9EtZg0KPDQiK9xfBmyWpf-gt6rCKneJZKKNlv1k9chyXwW9_ZxiSISM8bq-WWnTWD0TogzrqmIE7eCWJtHXY9AL9pKlgaY2PCr2JME6TW8GPScEnj6gDkzLgpGQEAJmXs40EcdUud8E82iOyqTiZRyhYfV16X3irkIX9dxKdgVGnYp5YTuvjnLlgekjax_M8bA.jpg"
       },
       "quando": "2026-12-16T03:40:26.628446+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatina Soldiers Nutrition Em Pó Sem Sabor X 1kg",
-        "preco_de": 100.0,
-        "preco_por": 68.0,
-        "desconto": 32,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB18725310",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-soldiers-nutrition-em-po-sem-sabor-x-1kg",
-        "MLB18725310"
-      ],
-      "msg": {
-        "id": 227428,
-        "canal": "lobaopromo",
-        "texto": "VAI FICAR FÁCIL TREINAR\n💪\nCreatina Soldiers Nutrition Em Pó Sem Sabor X 1kg\n💵\nDe R$ 100 por R$ 68 (-32%)\n👉\nhttps://meli.la/17wj9HU",
-        "foto": "https://cdn1.telesco.pe/file/hggRLgFFHE6dwfKOyom2YssuS2hihrNJ6a_G7Cls84WNTkiEEGdnqUEBdtGatnOd55YAcUrKS3Ujl6vGr1UYvo0nDYkSsO7X9UXQK1hxu9uB81ZceFQ2AN-Fg8NVJkjTDKUzAzJfFfmjARtVy3zKqzD9J1S46uu_B4ghvrAWEubcOrhu9K_oT07c8wF5XmM2gJTe9r43AhDjDt9EKI9J8CGVYhdisOyEqqpn5-P8H-v4J65V9S6ey8tZj3FbuW6jIsLw5rbCq4f-Pfy6PPkF8icW26RDfUUGJRKoS_CbxBjlu6aywBj8g_EgKbAZXjekPw82C04K0tHxFueMsrgU4Q.jpg"
-      },
-      "quando": "2026-12-15T22:40:17.144266+00:00"
     },
     {
       "dados": {
@@ -1663,29 +1618,6 @@
     },
     {
       "dados": {
-        "nome": "Jogo De Lençol Casal 3 Peças Percal 400 Fios Acetinado",
-        "preco_de": 39.0,
-        "preco_por": 20.0,
-        "desconto": 49,
-        "cupom": "SUPERPROMO35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3876626394",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-de-lencol-casal-3-pecas-percal-400-fios-acetinado",
-        "MLBU3876626394"
-      ],
-      "msg": {
-        "id": 227426,
-        "canal": "lobaopromo",
-        "texto": "ROUPA NOVA PRA SUA CAMA\n🛏️\nJogo De Lençol Casal 3 Peças Percal 400 Fios Acetinado\n💵\nDe R$ 39 por R$ 20 (-49%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/22B5beQ",
-        "foto": "https://cdn1.telesco.pe/file/HUB5p8BAmn5uwhOZk1XH_7MKgyj3d8PcvgNK48wWvmym5JjiINc4dNmZobo2A6n8I71l8PurpmNLHlP8FEIOgLZeONk4ZgCTJqe9L4nMfeIVO2S1OYWsajA8SthE-1PF23E6Dr24exNID2l41MQmf5RAifPvmhdaHP_aVEm65BqaUeR-NCYEpda5mL615agjYFC_TCTJIbj6V0V0tTecqcmESCHWZhh1WieGXHomjMUE4bA5QBKlj3ltJpwAZm2vZKCl2z_vBCor5vmg3gxMDaulcjJWQCOUDBqhroJUMmlXxs0xBztw-NtE_Qn97uRuHiSloEU8cR9NzPRKNiu2cw.jpg"
-      },
-      "quando": "2026-12-15T22:40:17.144266+00:00"
-    },
-    {
-      "dados": {
         "nome": "Caixa de Som Sound Bar Home Theater Bluetooth 80W Bivolt Boyu",
         "preco_de": null,
         "preco_por": 261.89,
@@ -1996,6 +1928,29 @@
         "foto": "https://cdn1.telesco.pe/file/kUKS89lWcaTyEhxCmu70VOmTgL1gufBzZTo0F0h4Qbon_7OdkysARTVIHDEbA0mt3ploBVOwhOsP86Esmq7GTDEA_wEkSF1yRdnQaN6jwI6y5p8eomxKnU1Icfn5ZuEK_BZcTdQ5DbY8Y0MWLN5N_GBDU6BhJEayWgldCvEQcElkR-y7hIA27Mag9mFN8WEBOfK4OUu2j-d8YfhsSpHfHD5xPEY3G56a8PoQsz_cpu5ijngYuqpZpSlYlURHKgr90ORxRA0HAq-XsYcK6ti332EBbcBebjLAGKpDFSB8t30MsXe43E8rl_irZ48h7hlkkqtAaIhOuSpndjLNgZDntw.jpg"
       },
       "quando": "2026-12-16T03:20:21.955231+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone Motorola Moto G06 128gb Azul-marinho",
+        "preco_de": null,
+        "preco_por": 804.28,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB58353028",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartphone-moto-g06-128gb-4gb-ram-8gb-ram-boost-camera-50mpbateria-5200mah-azul",
+        "MLB58353028"
+      ],
+      "msg": {
+        "id": 72132,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartphone Motorola Moto G06 128gb Azul-marinho\nR$ 804,28\nhttps://meli.la/2m5v5Gf\nCELULAR MOTOROLA PARA TIRAR E RECEBER MENSAGENS NO DIA A DIA\nSeu carrinho merece desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/i-Qpje8bwys2ddcXAjfysl-ddZ71VsPSQaZgcBz8MWpBEKZyLGRkoQRXc5CRjr3orKC1T6FVRQnuJYMOHnxQrbojYWlBtJx10QEEClfncLUJ5ATcxSqERGjc8QMy1M0R_gdxZAuIxBQ3-yvfcc-qVIODrrtg_1vfNXqLH9da4ig_el1V5YE4LOeq6jrIovJ0Jj_KPTlIu0j85eA9o_FNBox7NLBnOq8haYprarjNOO4wL7maRfOMgxGl0gjBPENQ4jVp9H_R1P99O_6yMgu-mRto4Pqzgr1NvXLmp2-cohfxyKZRNUSnd9CSAemqEwDISGiL3ka6kyF9n0AJ-_VuWg.jpg"
+      },
+      "quando": "2026-12-16T04:40:20.882269+00:00"
     },
     {
       "dados": {
@@ -2361,7 +2316,8 @@
     "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
     "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00",
     "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00",
-    "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00"
+    "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00",
+    "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00"
   },
   "threads_postadas": [
     "t01",
