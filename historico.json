@@ -12,10 +12,10 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72119,
+    "promodeal": 72120,
     "grupotempromo": 239916,
-    "grupodepromocoes1": 202335,
-    "lobaopromo": 227550
+    "grupodepromocoes1": 202336,
+    "lobaopromo": 227552
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -340,7 +340,8 @@
     "ml:MLB18628781": "2026-12-16T01:20:19.714902+00:00",
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
-    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00"
+    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
+    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -400,9 +401,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2383,
+      "lidas": 2384,
       "aprovadas": 1327,
-      "postadas": 17
+      "postadas": 18
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -412,23 +413,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2215,
-      "aprovadas": 1059,
+      "lidas": 2216,
+      "aprovadas": 1060,
       "postadas": 43
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3946,
-      "aprovadas": 1949,
+      "lidas": 3948,
+      "aprovadas": 1950,
       "postadas": 117
     }
   },
-  "ultimo_post": "2026-12-16T02:20:16.766452+00:00",
+  "ultimo_post": "2026-12-16T02:40:17.798127+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -436,29 +433,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
-        "preco_de": 299.0,
-        "preco_por": 175.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GM19N68Z",
-      "loja": "amazon",
-      "dado": "B0GM19N68Z",
-      "msg": {
-        "id": 72078,
-        "canal": "promodeal",
-        "texto": "🎧\nJBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege\n🎧\nAté 76h de bateria, drivers de 33 mm, JBL Pure Bass, carga rápida e 2 microfones!\n❌\nDE\nDe R$ 299,00\n✅\nPOR\nR$ 175,00\nCompre aqui:\nhttps://www.amazon.com.br/dp/B0GM19N68Z?tag=bsc034-20\n📢\nAnúncio\n🏆\nAmazon Prime com 30 dias grátis:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/lA3JNyMfwl6zhvSdbPjJeN04W9CGuez3ZcaerhDw00mtIC755L3bA8zT3ygtC5oFp2-nZ1xDg_qMI-yliFqSYK9r14nAHRgYaTdXJFCCLnpW_wsb-33Tc0Cet8mP-cGEuREOR_D2SOJ98Z2bUCic45IGsjKCOGhXK5QAwEVZevPjGTS2VFz1hdS1zbWfz7IyP3MGD2m_DcBPLUB6jwnk_c_B-wr7ZZwN0bHEEIODwQWDfecEBvMzOYCRcmJOVx2kDXYh8Tu9UE9sWLr31B2mHoHJE6rYaCav5gZYu9n9q7v9uDwP4aJd_BDLobdakaKBiLO0w0paDuN3h6LBjgZMwg.jpg"
-      },
-      "quando": "2026-12-15T22:50:15.400402+00:00"
-    },
     {
       "dados": {
         "nome": "Growth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva",
@@ -613,6 +594,26 @@
         "foto": "https://cdn1.telesco.pe/file/g2YPHBWnTyotLTZl_2II-uuOI1hAhp8Ikb_DtGAjWLvN80ACEG6dI37d45E0XzJ1l8BU_SaMR6o_kNtnvLmBaTWJ9eZpj7zyjV77YzAnbEHavqRB6MOa68kRmjG_Yf2SRTWjQT6odnVlfQ4c4QUUal_v-zIHPBKKDAHmFDy5yi01_ltLaEVwCBALmAsrV3BF_ENysn67HSdpGdbnt2k98mkWu2tXZ87ZjScwvTqGIWWM7LzHh_ryWwKyBPv39MlcXPb15B8IgWMdFhU02B3Hy2OO0FtAz7vkYm6Ec0WvjYufSZTlaOpTRVCjj6kHMtlJ6rpbEHKFF8iBkdQeMdYW-A.jpg"
       },
       "quando": "2026-12-16T01:20:19.714902+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pokémon TCG: Mega Evolution Reinado Delta 3-Pack Blister - Português",
+        "preco_de": 42.99,
+        "preco_por": 23.12,
+        "desconto": 46,
+        "cupom": "COLLECT20",
+        "descricao": null
+      },
+      "chave": "amazon:B0HK1CGPFT",
+      "loja": "amazon",
+      "dado": "B0HK1CGPFT",
+      "msg": {
+        "id": 227552,
+        "canal": "lobaopromo",
+        "texto": "ABRE O PACOTE E TORCE PRA VIR A RARA\n🎴\nPokémon TCG: Mega Evolution Reinado Delta 3-Pack Blister - Português\n💵\nDe R$ 42,99 por R$ 23,12 (-46%)\n🎟️\nResgate o cupom:\nCOLLECT20\n👉\nhttps://amzlink.to/az0DE7OHWeDQD",
+        "foto": "https://cdn1.telesco.pe/file/Rc9rBttRw4u-WsEx-WX9e3VOas-rnGwbELBJUd7Ae8YtMPnCOPJTqJV8axND5JOOtdy3VV2YI3BNsftUZXIdFiRmVl8X3jDUfdd5UuzX4re7fZPWw1sIehyW-cOUE3XJoY14M8PFRq_sZYiXQ-pG1dv76vwt9D51SFxsRdDrbDElc9FTbDZh9k3UcHbRv6z_GDQoE9DuMk9xQHWBwpoouagf0kA-5iebuc_mDP8vntrO3hkUbOtcUrgTD58AdYgYFWqtkpxvHkGEc_dyt62Qhz-92OyBLTPnxOiDjLb3NkFWEa-X-D4qfvdDGqQQoJnZnzTk25BZPVsvUoafpJQ8iA.jpg"
+      },
+      "quando": "2026-12-16T02:40:17.798127+00:00"
     },
     {
       "dados": {
@@ -1107,6 +1108,26 @@
     },
     {
       "dados": {
+        "nome": "INAVA Caixa de Som Bluetooth 5.4 com Música 12 Horas por Dia - Som Estéreo Explosivo",
+        "preco_de": null,
+        "preco_por": 112.06,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G2H43MQF",
+      "loja": "amazon",
+      "dado": "B0G2H43MQF",
+      "msg": {
+        "id": 202303,
+        "canal": "grupodepromocoes1",
+        "texto": "🔈\nINAVA Caixa de Som Bluetooth 5.4 com Música 12 Horas por Dia - Som Estéreo Explosivo\n💰\nR$ 112,06\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔈\nCompre aqui:\nhttps://cacadordelinks.com.br/p/etxr0gj0\n⏰\nÀs 20:00 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/h6Z_aoUn0-l8fQDr85Yk-J6rsmmGJfGDzFXZi43B-45hFejPWapQ_DrEsR6c_n_PPPknEACInlLJdhKWbS4N7aYMPPxTa8W79vMZ9DihSqJ6tKf4N8kGC32CpNIheBrhgcuvbEwIMdjfDEoZ_ha-Fxd779myGlRIAcuujx3BNxZZ9GXMAhkhlsl7I8qVTOABy0xQCFBtPueAPi7t4OSROwvHy8znmIgDVdlf4tYN0GyfS65i2g1B3ZmL7EijzlKLy2Yq6XcPVJl3xlkPvN1A9Ob8tRNTQYt6xMbo6tRO5S7vnAO1PtmCB04N2PL4f7ykKUJZAmBvjed4Q0VFf2RqQA.jpg"
+      },
+      "quando": "2026-12-15T23:10:18.865659+00:00"
+    },
+    {
+      "dados": {
         "nome": "YESOP Torneira Gourmet Cozinha Bancada Monocomando Premium Extensível Bica Tipo Cisne Inox Prata Escovada",
         "preco_de": 494.87,
         "preco_por": 183.65,
@@ -1127,26 +1148,6 @@
         "foto": "https://cdn1.telesco.pe/file/TIhBL2lDhq76oduUUfOM9dvCUbCI1qxaW7tOzX-MJsFktQziNmZ2pvWkfj3IVTrrddx6Hf5zBwA1x4nHGoyvE-LVOKE2yaPqysfzEijOPO2WF4UY1bS_UJ1S6JThl81acKct1Ks4HYD437kySnmyHLnhAoEjJjcrsHUn--SPH0VA1Pij6in60Fin3gMNgPYlTHePWPMUN-OH-fJVXVesM2XFqJiF2iJS9XZBG0uFyLZWa5smGJs4KhVKqle3T7MPDfXg278WMF_LLJgTKFpVmA8omi6UJNB202Orm0URo-fPrOoGYfw66iY341rUswFLwKRtkf8jtsWdzCDixpuI4w.jpg"
       },
       "quando": "2026-12-15T21:20:22.369213+00:00"
-    },
-    {
-      "dados": {
-        "nome": "INAVA Caixa de Som Bluetooth 5.4 com Música 12 Horas por Dia - Som Estéreo Explosivo",
-        "preco_de": null,
-        "preco_por": 112.06,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G2H43MQF",
-      "loja": "amazon",
-      "dado": "B0G2H43MQF",
-      "msg": {
-        "id": 202303,
-        "canal": "grupodepromocoes1",
-        "texto": "🔈\nINAVA Caixa de Som Bluetooth 5.4 com Música 12 Horas por Dia - Som Estéreo Explosivo\n💰\nR$ 112,06\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔈\nCompre aqui:\nhttps://cacadordelinks.com.br/p/etxr0gj0\n⏰\nÀs 20:00 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/h6Z_aoUn0-l8fQDr85Yk-J6rsmmGJfGDzFXZi43B-45hFejPWapQ_DrEsR6c_n_PPPknEACInlLJdhKWbS4N7aYMPPxTa8W79vMZ9DihSqJ6tKf4N8kGC32CpNIheBrhgcuvbEwIMdjfDEoZ_ha-Fxd779myGlRIAcuujx3BNxZZ9GXMAhkhlsl7I8qVTOABy0xQCFBtPueAPi7t4OSROwvHy8znmIgDVdlf4tYN0GyfS65i2g1B3ZmL7EijzlKLy2Yq6XcPVJl3xlkPvN1A9Ob8tRNTQYt6xMbo6tRO5S7vnAO1PtmCB04N2PL4f7ykKUJZAmBvjed4Q0VFf2RqQA.jpg"
-      },
-      "quando": "2026-12-15T23:10:18.865659+00:00"
     },
     {
       "dados": {
@@ -2125,6 +2126,26 @@
     },
     {
       "dados": {
+        "nome": "Smartband Inteligente Prova D'Água e Natação, FB057",
+        "preco_de": null,
+        "preco_por": 119.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GR6BDL76",
+      "loja": "amazon",
+      "dado": "B0GR6BDL76",
+      "msg": {
+        "id": 202336,
+        "canal": "grupodepromocoes1",
+        "texto": "⌚\nSmartband Inteligente Prova D'Água e Natação, FB057\n💰\nR$ 119 no pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n⌚\nCompre aqui:\nhttps://cacadordelinks.com.br/p/m2kfk7x4\n⏰\nÀs 23:33 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Y8wSTZ6XCdfaQIC1N75JYuI1UXBK3LwaWlzg9wD5uOKkY4vMFrKTNVCx0Rl4wcbQ8EJtzKsaUJz1Xdxc04i9mQjQrsCuoCV65jaTgJwuteTTeDXxwGSP82niMVNAClmO4pItKo3nVZZ7Rp-xhkCu4QRlFh7URsA-d5jW_UozUdf36h06y8unraN6IoK_iWv2XLHB41BW_ceV9TjCQ4J92uhtc3HILmkh1XOFi_tXlLgrCS1kuf3AJx8cyymhn2V1y94U9a5vy4Za1A2_ffx18gt6L1vTHSfN0xEacg_1rEHW530tY1Y4frFjGkg6-Xf0bWU4sQ9eeFfGlFce54yseQ.jpg"
+      },
+      "quando": "2026-12-16T02:40:17.798127+00:00"
+    },
+    {
+      "dados": {
         "nome": "Notebook Gamer Acer Nitro V15 Intel Core i5-13420H 8GB 512GB SSD RTX",
         "preco_de": null,
         "preco_por": 5699.0,
@@ -2441,7 +2462,8 @@
     "ml:MLB18628781": "2026-12-16T01:20:19.714902+00:00",
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
-    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00"
+    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
+    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00"
   },
   "threads_postadas": [
     "t01",
