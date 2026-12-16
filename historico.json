@@ -12,7 +12,7 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72137,
+    "promodeal": 72138,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202338,
     "lobaopromo": 227597
@@ -349,7 +349,8 @@
     "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00",
     "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00",
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
-    "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00"
+    "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
+    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -409,7 +410,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2401,
+      "lidas": 2402,
       "aprovadas": 1334,
       "postadas": 18
     },
@@ -429,15 +430,11 @@
       "desde": "2026-12-10",
       "lidas": 3993,
       "aprovadas": 1981,
-      "postadas": 125
+      "postadas": 126
     }
   },
-  "ultimo_post": "2026-12-16T09:20:21.160694+00:00",
+  "ultimo_post": "2026-12-16T09:40:18.049058+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
@@ -445,32 +442,13 @@
     {
       "loja": "amazon",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Massageador Pescoço Mãozinha 3D Aquecimento Elétrico",
-        "preco_de": 175.0,
-        "preco_por": 75.0,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB75495153",
-      "loja": "mercadolivre",
-      "dado": [
-        "massageador-pescoco-maozinha-3d-aquecimento-eletrico-masajeador-massageador-corporal-pes-lombar-panturrilha-mao-pescoco-cabeca-costas-coluna-pernas-ombros-cervical-aparelho-massagem-portatil-davely",
-        "MLB75495153"
-      ],
-      "msg": {
-        "id": 227579,
-        "canal": "lobaopromo",
-        "texto": "NEM PRECISA DE LOBA MAIS\n💆‍♀️\nMassageador Pescoço Mãozinha 3D Aquecimento Elétrico\n💵\nDe R$ 175 por R$ 75 (-57%)\n👉\nhttps://meli.la/1BPEuNh",
-        "foto": "https://cdn1.telesco.pe/file/eBAQ1DBaCqHeNRwPpZZU4NcV9jrJbSawcC1-CMRe9pmFobR-oFb7mQe8Gl2o3FF_dzH14r5K5oGVdm9IfR702gfxKA9km0avjq8Qw2HYDKBEow6DRfHjrIMvWyhsifaFZTIYYJE9wKYzw04qtbYN9EtZg0KPDQiK9xfBmyWpf-gt6rCKneJZKKNlv1k9chyXwW9_ZxiSISM8bq-WWnTWD0TogzrqmIE7eCWJtHXY9AL9pKlgaY2PCr2JME6TW8GPScEnj6gDkzLgpGQEAJmXs40EcdUud8E82iOyqTiZRyhYfV16X3irkIX9dxKdgVGnYp5YTuvjnLlgekjax_M8bA.jpg"
-      },
-      "quando": "2026-12-16T03:40:26.628446+00:00"
-    },
     {
       "dados": {
         "nome": "Kit Floratta Red Passion Presente O Boticário",
@@ -1079,7 +1057,8 @@
     "ml:MLBU3767635392": "2026-12-16T04:20:22.836074+00:00",
     "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00",
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
-    "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00"
+    "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
+    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00"
   },
   "threads_postadas": [
     "t01",
