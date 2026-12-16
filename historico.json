@@ -9,17 +9,16 @@
     "achadinhos": 58483,
     "ninjaofertas": 46743,
     "ofertasrelampago": 61973,
-    "ofertasdodia": 503216,
+    "ofertasdodia": 503222,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72164,
+    "promodeal": 72167,
     "grupotempromo": 239929,
     "grupodepromocoes1": 202374,
-    "lobaopromo": 227636
+    "lobaopromo": 227637
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
-    "amazon:B0FJSF5MP2": "2026-12-09T11:40:19.888200+00:00",
     "amazon:B0CFSDVHFR": "2026-12-09T12:00:35.699834+00:00",
     "amazon:B0CRTYZG5C": "2026-12-14T23:40:31.530797+00:00",
     "amazon:B0HB6GK6CK": "2026-12-09T12:40:21.203279+00:00",
@@ -351,7 +350,8 @@
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
     "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
-    "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00"
+    "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
+    "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -399,8 +399,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2029,
-      "aprovadas": 1133,
+      "lidas": 2035,
+      "aprovadas": 1136,
       "postadas": 71
     },
     "tudonapromo": {
@@ -411,8 +411,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2428,
-      "aprovadas": 1353,
+      "lidas": 2431,
+      "aprovadas": 1354,
       "postadas": 19
     },
     "grupotempromo": {
@@ -429,17 +429,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4032,
+      "lidas": 4033,
       "aprovadas": 2003,
-      "postadas": 129
+      "postadas": 130
     }
   },
-  "ultimo_post": "2026-12-16T11:20:20.262703+00:00",
+  "ultimo_post": "2026-12-16T11:40:19.004674+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -447,29 +443,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Samsung Galaxy Buds Core Fone de Ouvido Sem Fio",
-        "preco_de": 399.0,
-        "preco_por": 199.4,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FP8KDP36",
-      "loja": "amazon",
-      "dado": "B0FP8KDP36",
-      "msg": {
-        "id": 227626,
-        "canal": "lobaopromo",
-        "texto": "FONE DE MARCA SEM PAGAR PREÇO DE MARCA\n🎧\nSamsung Galaxy Buds Core Fone de Ouvido Sem Fio\n💵\nDe R$ 399 por R$ 199,40 (-50%) no Pix\n👉\nhttps://amzlink.to/az03KSWntSC3c",
-        "foto": "https://cdn1.telesco.pe/file/v_7HQuU_j2w1eJdmG2EUu7tJ2-O-Ssovp-mjLFnGZaDrMFlNnBzTcfx_rl7DDtVmSojsbFhNNbs77r0MVAqTkzwAM5FQ2CnyV1PAlgiS-H84kiPxDD_LJ7fZllWkuy3-mcb8DT1pmbteQ55_Yy8WTw3JGLVFVYV62o85gxni8jp81Wz1Ex_6U1ue7ZPVgenhUSFjlD_NdlJMcGWACE0_d0xYuFar-3skUJq-W-JW-MMazCyRECoOLAOrCrROjB8O60CnWFXB19HPBQB72Xw9QYFst8mB0-Z6cvSvpo0i1cIeWGzOeXVSC3MoMQ3EhlaJRKxhtJ0UX7h97gPPRXQg9w.jpg"
-      },
-      "quando": "2026-12-16T11:20:20.262703+00:00"
-    },
     {
       "dados": {
         "nome": "Perfume Árabe Jean Lowe Vibe 100ml",
@@ -538,26 +518,6 @@
     },
     {
       "dados": {
-        "nome": "Anúncio | Publi",
-        "preco_de": null,
-        "preco_por": 42.75,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DLXX54KT",
-      "loja": "amazon",
-      "dado": "B0DLXX54KT",
-      "msg": {
-        "id": 72159,
-        "canal": "promodeal",
-        "texto": "-Anúncio | Publi\nFrigideira Oikos Terrara Antiaderente Cerâmica 22cm\nR$ 42,75\nhttps://www.amazon.com.br/dp/B0DLXX54KT?tag=bsc034-20\nOVO FRITO SEM GRUDAR NO FUNDO\nTerçou com desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/AVrDd5sf0Ffni0RYxm2BMB5BzQFBHSy960Q4ID1OGRjQD17OfhuXuXRGSli2u6nZL1YNM6r27eEBc4k25niliGwdrF76pU9Z8WNhqbj4AsjwEaZBTgOphRMjJ1RkSmglwFRDZr4iTnfkx2ZFnRzT-bz0tFyNlKEGCq7RoVCo0dmmkL7GJb8xs1kdTkmPhMgqV3XZj99R5-s7v01-3mucKNe2DX52TfvIblKOMSXITQpsWRhIeEPaNayeiPaNIq3dyQbPxtREdeDsfDzl7TA9kD6e67jrKtn4kcN0H7y5OvFo6Uqott33vG9rxgYAcwtVkWSpB7dbdxy2OLKCGgwxSw.jpg"
-      },
-      "quando": "2026-12-16T11:30:19.519617+00:00"
-    },
-    {
-      "dados": {
         "nome": "Conjunto Short Saia Com Top Sustentação",
         "preco_de": 129.9,
         "preco_por": 40.79,
@@ -599,6 +559,26 @@
         "canal": "ofertasdodia",
         "texto": "💥\n⏰\nMouse Gamer Sem Fio Attack Shark V6 Preto 25000 DPI RGB\n✅\nPor: R$126,66\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1W1ZeHHMaq?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/dnfL35glAwPlQCd0oB4DGErk_9kF210sEH5hzCuHzbBifF9UN5OWHrFxuAxVrvjAz5iBSL8SkmX2wlBgByBqNMfMk8O4IX09kHprooRSylVelQQn_hRnJRM8J8WBz3J09W8qoZvngKnYLwxyTOc9KTefxVELvi5DVWC7ZNzOrYF1BCO-XKJq8ioNtUQnYsMQZMMJKkHDh1xQ7jvrHWSevR-t94zkDZYciNctq3aUg8RX2Vp4N2IE61HikdsXkdoKceVT74dtPZbn5xLMqCPWgnRlR0KBSkfFcBecG58eqXjA7EkAYN1SvYXWIPs5TXinKmBs_00goUBTjYKlwEM3AA.jpg"
+      },
+      "quando": "2026-12-16T11:30:19.519617+00:00"
+    },
+    {
+      "dados": {
+        "nome": "I2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto",
+        "preco_de": null,
+        "preco_por": 79.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B085YDLGFR",
+      "loja": "amazon",
+      "dado": "B085YDLGFR",
+      "msg": {
+        "id": 503212,
+        "canal": "ofertasdodia",
+        "texto": "💥\nI2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto\n✅\nPor: R$79,00\n[no pix]\n🟢\nMenor preço dos últimos 15 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/9V11mWz2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/WP7at-doLFV95OadhzA3B9jp1Lcv4qXUOVj3uoqh4cC_7KwXSFAG-SRK3r8P3iiVTpGI_5yzTQaEuqkWUVsPBi1LqEG4Kf4cbeF_JBXnqRYhmkfjbXjPVpZf9QKjFYzgnq7upBxnAKx2Jq7ToQRWx5myuvDZCuL50GFMadIS2GzMFYW-A-YY5MeGIk6O1g3Z1-tVjSdd_-mt6pcacm6pH9tt1Xyr2Dk0GzgtoQPNWo1xcftT-PIt0dtEZQNr7YpCEGyfwBrCCXRcZR1sIxQ-Vw5swgVnlnlVhwodj-qwiS0947BWG-99LYOlJ4VAP5zw8MqLxUuPPJJdiQuOyCkjxw.jpg"
       },
       "quando": "2026-12-16T11:30:19.519617+00:00"
     },
@@ -667,23 +647,46 @@
     },
     {
       "dados": {
-        "nome": "Anúncio | Publi",
-        "preco_de": null,
-        "preco_por": 51.42,
-        "desconto": null,
+        "nome": "Jogo De Panelas Turim em Alumínio com Revestimento em Antiaderente Starflon Max Vermelho 5 Peças Tramontina",
+        "preco_de": 399.8,
+        "preco_por": 189.91,
+        "desconto": 52,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0DSJYW1HW",
-      "loja": "amazon",
-      "dado": "B0DSJYW1HW",
+      "chave": "shopee:40683108740",
+      "loja": "shopee",
+      "dado": [
+        "652030844",
+        "40683108740"
+      ],
       "msg": {
-        "id": 72162,
-        "canal": "promodeal",
-        "texto": "-Anúncio | Publi\nEucerin Dermopure Clinical Gel de Limpeza Gentil 400ml\nR$ 51,42\nhttps://www.amazon.com.br/dp/B0DSJYW1HW?tag=bsc034-20\nROSTO SEM BRILHO O DIA TODO\nTerçou com desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/fHgg0-WOngtN62suBwi2aI-bhMl51kkF3TGi2XeIBAVFKXf6fHi1hb3wnWqeQ-NIDryKyIuMK6ShSeBrzc7Qpu055cWSGGkYRrfLjN70Hc__tiJwmBVxJkvYLHLB6ILaRl2gaOPJOENA22DqkOjIFHMYfjqAeXmjxFDeXf0uKHckokdYtcNcA0LAaKAv3tfJ3sfYC0qQkbEaKRDKaEJUl6R0crqo2Wkbc5gthdCUTg4lNNdigL91JbpUi7iA3mlOCj8aqNOWN9P3hjK3_WCShuxrnL1DOnwMIu2LsrZQEhsMFK1bxGgUpokw-SumKo5-ILmSR9YZhOIJUovPJbrCwQ.jpg"
+        "id": 503222,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo De Panelas Turim em Alumínio com Revestimento em Antiaderente Starflon Max Vermelho 5 Peças Tramontina\n❌\nDe: R$399,80\n✅\nPor: R$189,91\n[no pix]\n🔻\n52% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/30qNRcjVXn?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/NPscJdBPm4Zh3UjUsFiKv1GMxzST2rUYG3js6pMvTiS9DNn7tOrXInWczwdiZOkxON69lxsb-JkfqEXYk_ka8fyYsPjLdABTI-JwtzCSoHA6HFbj0M34H9eRT4oxs7N7d5YfXP1WW86rqBa3Yqy5QVuYZ_WOJHgRNzuBkMWqc3UVXUsa5bgFOFw-ELuqF5WUt5YhFanApfqQ5oLGNwrqWbC_jntddq6pSvKgDlALpTtUAheB8El57NKUAYyF5dLIs-jKCcmVNfKg9mO5vqhqc1E7Jk_juGC7olFeFl0SpVUXf3t0ffdMMS6z0BTu687D5qS78LOj2M-Td9uBegmLag.jpg"
       },
-      "quando": "2026-12-16T11:30:19.519617+00:00"
+      "quando": "2026-12-16T11:40:19.004674+00:00"
+    },
+    {
+      "dados": {
+        "nome": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Karité",
+        "preco_de": 24.1,
+        "preco_por": 12.33,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07LFLRQXP",
+      "loja": "amazon",
+      "dado": "B07LFLRQXP",
+      "msg": {
+        "id": 503218,
+        "canal": "ofertasdodia",
+        "texto": "💥\nNIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Karité\n❌\nDe: R$24,10\n✅\nPor: R$12,33\n🔻\n49% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/xU4jTs1g\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/MUSHtWsCti--UzBLtAHT03schB7RIw1Y3kHKA-s-vcGZ17coQgac3dyiBNl4clR5nNjcMJ1EQk9N4Go-DplNb3E0SFcwxUwpHa0xp22d-espZl6UCt-nkwvR6KKYwCFrDyFnVxcnN4UTdFs6zCZR_tms3h9EHKcFK8x6EsecWprShC8ZTim3ClOQnSFqifbX-mFgyz2afaRKT-tNhyzrNWJXTvrGixfdCXXYw-yPqyQrrpSegRTLn6tZVU5psnCTxgJXwGqEfprjB9pA4q8Tn6H5EDbEtuMBTHXr2jTkzQ77WPkp1d0z2WnWLYJguUj7QcVlkk3PVSz1ijhiqBY9nQ.jpg"
+      },
+      "quando": "2026-12-16T11:40:19.004674+00:00"
     },
     {
       "dados": {
@@ -1097,21 +1100,41 @@
     },
     {
       "dados": {
-        "nome": "I2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto",
+        "nome": "Anúncio | Publi",
         "preco_de": null,
-        "preco_por": 79.0,
+        "preco_por": 42.75,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B085YDLGFR",
+      "chave": "amazon:B0DLXX54KT",
       "loja": "amazon",
-      "dado": "B085YDLGFR",
+      "dado": "B0DLXX54KT",
       "msg": {
-        "id": 503212,
-        "canal": "ofertasdodia",
-        "texto": "💥\nI2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto\n✅\nPor: R$79,00\n[no pix]\n🟢\nMenor preço dos últimos 15 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://cupom.cc/9V11mWz2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/WP7at-doLFV95OadhzA3B9jp1Lcv4qXUOVj3uoqh4cC_7KwXSFAG-SRK3r8P3iiVTpGI_5yzTQaEuqkWUVsPBi1LqEG4Kf4cbeF_JBXnqRYhmkfjbXjPVpZf9QKjFYzgnq7upBxnAKx2Jq7ToQRWx5myuvDZCuL50GFMadIS2GzMFYW-A-YY5MeGIk6O1g3Z1-tVjSdd_-mt6pcacm6pH9tt1Xyr2Dk0GzgtoQPNWo1xcftT-PIt0dtEZQNr7YpCEGyfwBrCCXRcZR1sIxQ-Vw5swgVnlnlVhwodj-qwiS0947BWG-99LYOlJ4VAP5zw8MqLxUuPPJJdiQuOyCkjxw.jpg"
+        "id": 72159,
+        "canal": "promodeal",
+        "texto": "-Anúncio | Publi\nFrigideira Oikos Terrara Antiaderente Cerâmica 22cm\nR$ 42,75\nhttps://www.amazon.com.br/dp/B0DLXX54KT?tag=bsc034-20\nOVO FRITO SEM GRUDAR NO FUNDO\nTerçou com desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/AVrDd5sf0Ffni0RYxm2BMB5BzQFBHSy960Q4ID1OGRjQD17OfhuXuXRGSli2u6nZL1YNM6r27eEBc4k25niliGwdrF76pU9Z8WNhqbj4AsjwEaZBTgOphRMjJ1RkSmglwFRDZr4iTnfkx2ZFnRzT-bz0tFyNlKEGCq7RoVCo0dmmkL7GJb8xs1kdTkmPhMgqV3XZj99R5-s7v01-3mucKNe2DX52TfvIblKOMSXITQpsWRhIeEPaNayeiPaNIq3dyQbPxtREdeDsfDzl7TA9kD6e67jrKtn4kcN0H7y5OvFo6Uqott33vG9rxgYAcwtVkWSpB7dbdxy2OLKCGgwxSw.jpg"
+      },
+      "quando": "2026-12-16T11:30:19.519617+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Anúncio | Publi",
+        "preco_de": null,
+        "preco_por": 51.42,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DSJYW1HW",
+      "loja": "amazon",
+      "dado": "B0DSJYW1HW",
+      "msg": {
+        "id": 72162,
+        "canal": "promodeal",
+        "texto": "-Anúncio | Publi\nEucerin Dermopure Clinical Gel de Limpeza Gentil 400ml\nR$ 51,42\nhttps://www.amazon.com.br/dp/B0DSJYW1HW?tag=bsc034-20\nROSTO SEM BRILHO O DIA TODO\nTerçou com desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/fHgg0-WOngtN62suBwi2aI-bhMl51kkF3TGi2XeIBAVFKXf6fHi1hb3wnWqeQ-NIDryKyIuMK6ShSeBrzc7Qpu055cWSGGkYRrfLjN70Hc__tiJwmBVxJkvYLHLB6ILaRl2gaOPJOENA22DqkOjIFHMYfjqAeXmjxFDeXf0uKHckokdYtcNcA0LAaKAv3tfJ3sfYC0qQkbEaKRDKaEJUl6R0crqo2Wkbc5gthdCUTg4lNNdigL91JbpUi7iA3mlOCj8aqNOWN9P3hjK3_WCShuxrnL1DOnwMIu2LsrZQEhsMFK1bxGgUpokw-SumKo5-ILmSR9YZhOIJUovPJbrCwQ.jpg"
       },
       "quando": "2026-12-16T11:30:19.519617+00:00"
     },
@@ -1405,6 +1428,26 @@
       "dados": {
         "nome": "Anúncio | Publi",
         "preco_de": null,
+        "preco_por": 885.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HB6MPF6C",
+      "loja": "amazon",
+      "dado": "B0HB6MPF6C",
+      "msg": {
+        "id": 72167,
+        "canal": "promodeal",
+        "texto": "-Anúncio | Publi\nMonitor Gamer LG UltraGear 27\" IPS 200Hz Full HD\nR$ 885,00\nhttps://www.amazon.com.br/dp/B0HB6MPF6C?tag=bsc034-20\nJOGOS MAIS FLUIDOS, SEM RASGOS NA TELA\nTerçou com desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/m_owI6hbJ1WDsiKOKQlHMEs9X1hZtb7LIgNDPUf-lbzENZG35RNi3yoL9jiEomyRQT5_qlOFZtCxnjS-ZnDmvBCQDxsd6GaxtcBB0qPzObitkoG7Hk2Cir1FP6uEi-0Da-0CXqgKjvGVXiqH7dJdRvvC2TyMaT8t6dttlXJSoob9ujMoAi6glpd-THDMlHXVXtiEFeTs7gjAIpjzbGnVaLVI0T_nD3EM9nKlNuweuI03PqoRXoNQXLyabtJex_xa0mM-23_tc1FHnKrjFT0_nTmO3GBod5S5g-qesHHPf0QEe_5JuQZv-kNm2rTIi-PavZMBKX8wubuWvUsuNJPx1Q.jpg"
+      },
+      "quando": "2026-12-16T11:40:19.004674+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Anúncio | Publi",
+        "preco_de": null,
         "preco_por": 419.9,
         "desconto": null,
         "cupom": null,
@@ -1460,6 +1503,29 @@
         "foto": "https://cdn1.telesco.pe/file/ZxtmcK9RUEdh3RYNDT6jQ7FDlbPmsVjIqgrmxvwb5PpHwYHW2qqx8sWkmv8aU-Az321Bg-NYx6Bu_AG0h3afalWs2fWwsm9sMw8ufJmh0N3R1YtaXkC41TSDHt8lSRmEC65m_Nf0H8D_n1vqJ0qaU5LaGqKLovt5SRmuDUsRTvcsnlxGDtqVFgnTdgfRhTl-y6rhNEOeZ2PjKXdmrCzQNIpCTE6amk_WyeAeymD8qB-iCejbB3GKW8voDgLkwd9Vvwt4S_t8jEYdmzeqBIEKwHxdLqj19-iMasTTDAIvRGN62RYDH3e_WuAAf2TU6i_LfB0ucZ8TdnrmaSuMinzgjA.jpg"
       },
       "quando": "2026-12-16T10:30:26.541350+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caminhão Dinossauro Pista com Carrinhos",
+        "preco_de": null,
+        "preco_por": 74.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB51908441",
+      "loja": "mercadolivre",
+      "dado": [
+        "caminhao-dinossauro-pista-com-carrinhos-maleta-transporte-cor-azul",
+        "MLB51908441"
+      ],
+      "msg": {
+        "id": 503221,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCaminhão Dinossauro Pista com Carrinhos\n✅\nPor: R$74,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/16imP1k\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/KeD1X2jPlJUPJ3ynpd3egqbkTHOpd_FGkcGWAhFtbGBzqdpmFArxVH5kfHcVr35b4fyuO_W0PwWPY3QxMuD1G5QEQQwwZGOmQxCqQFVsoOL66ltjlTK7RNNqhAOh5bMIjd9eXd63I03QVMGRTiHZr2q2vITl1ont-UdbIcQn7thM8hHZ16tVVPumbAFUZD2hcmIWEIu8EAUhjQ7x8fyJ1cNtrmtYs_-1RFlgpMYZlFzP6pQAZnibaXfKq33f3aCXHnZJkNYoyJ3F_gL8prU-zGBoO9lH1PiQtw-SP1Fq_wdlJBFXYwkTSRN6sQCRV-h85dx3D3zrIyPzYItf4Q6bTg.jpg"
+      },
+      "quando": "2026-12-16T11:40:19.004674+00:00"
     },
     {
       "dados": {
@@ -2092,7 +2158,8 @@
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
     "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
-    "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00"
+    "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
+    "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00"
   },
   "threads_postadas": [
     "t01",
