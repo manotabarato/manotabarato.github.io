@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15347,
+    "achadosdotb": 15348,
     "canaltechofertas": 14559,
     "cuponomia": 13057,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72125,
+    "promodeal": 72126,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202338,
-    "lobaopromo": 227577
+    "lobaopromo": 227584
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -343,7 +343,8 @@
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
-    "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00"
+    "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
+    "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -361,7 +362,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 929,
+      "lidas": 930,
       "aprovadas": 275,
       "postadas": 6
     },
@@ -403,7 +404,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2389,
+      "lidas": 2390,
       "aprovadas": 1328,
       "postadas": 18
     },
@@ -421,50 +422,27 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3973,
-      "aprovadas": 1967,
-      "postadas": 119
+      "lidas": 3980,
+      "aprovadas": 1973,
+      "postadas": 120
     }
   },
-  "ultimo_post": "2026-12-16T03:20:21.955231+00:00",
+  "ultimo_post": "2026-12-16T03:40:26.628446+00:00",
   "recentes": [
     {
-      "loja": "amazon",
-      "categoria": "eletronicos"
-    },
-    {
       "loja": "mercadolivre",
       "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",
-        "preco_de": 41.98,
-        "preco_por": 24.99,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:18999661228",
-      "loja": "shopee",
-      "dado": [
-        "1285432434",
-        "18999661228"
-      ],
-      "msg": {
-        "id": 227571,
-        "canal": "lobaopromo",
-        "texto": "SEU MOUSE ANDA PELO MUNDO TODO\n🖱️\nMousepad Gamer Estampa Mapa Mundi 70x35cm\n💵\nDe R$ 41,98 por R$ 24,99 (-40%)\n👉\nhttps://s.shopee.com.br/1W1Z6mFwpD",
-        "foto": "https://cdn1.telesco.pe/file/obhOTjMQ8lOD5rI9zNeu9a6IEbwMSZuXWak7fe_zMet16p8FEMvwuDMwzBAPJEKTQeRaWCuzMrYqymfFMxQTA0h46TdggzdHwl_WBvGnpIvGFwkt_7vvnSp6oLlnKn-A1SdC7YOHnVQO69An_90TPYx6elBLYQ1L6cEj1JxS89oXYpzQws_DP2zO0HwNzSBNaVhgw5dFzMgAvVD7sAq8KJUhFqkX9DQ8LPFrKwQmReA3d3RM791VAaKOhbNsBaLKoMqPnYUepsltz5Lx2WNaRZkQSPn_Jeg4EIJYgd3Upvje_TJAzkLWcEtwWRn4O6P-dk_p1v82EbCitSQlZVXBfg.jpg"
-      },
-      "quando": "2026-12-16T03:30:17.519018+00:00"
-    },
     {
       "dados": {
         "nome": "Growth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva",
@@ -1046,6 +1024,26 @@
     },
     {
       "dados": {
+        "nome": "NIVEA SUN Protetor Solar Facial Antissinais FPS 70 40ml",
+        "preco_de": 42.0,
+        "preco_por": 22.31,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BD6755LC",
+      "loja": "amazon",
+      "dado": "B0BD6755LC",
+      "msg": {
+        "id": 227582,
+        "canal": "lobaopromo",
+        "texto": "PROTETOR NÃO É SÓ PRA PRAIA, ROSTO TAMBÉM QUEIMA\n🧴\nNIVEA SUN Protetor Solar Facial Antissinais FPS 70 40ml\n💵\nDe R$ 42 por R$ 22,31 (-47%)\n🎟️\nResgate o cupom de R$ 9,06 OFF no anúncio\n↪️\nSelecione \"Programe e poupe\". Cancele quando quiser\n👉\nhttps://amzlink.to/az0SXXF46pBdI",
+        "foto": "https://cdn1.telesco.pe/file/jukL10jkCXgaEaxvjjYepVqX0UUWQc1frGskxdvJg4BdWQZ2JVTHobB93LqKuyNN2jVPy8b9y06Pnd14JtNqfySwoBDNJZE-cvCnROBwlS1aEGLlMmCBPArUhpJykHWjGfYEfAry1AxRHVEJYDCU3xsXl5OWyAZJ3hB9K9Dicttxz8Os-2OzL0EhW9nCLMfd4H03wRaqyyiXdQ3_uyvnY_RFh5g8kUv3_k1_w05o0mREi8O29r4-XcX4DXch1xYzidRoT5OGtdQAi8FgBsu5dKNbBGTsz8Tl6ikiFnmFI9k2k-fIjl8jiI0upRkSFZgAohsc679P2a2-fRhhk1glMQ.jpg"
+      },
+      "quando": "2026-12-16T03:40:26.628446+00:00"
+    },
+    {
+      "dados": {
         "nome": "Torneira Gourmet Monocomando Para Cozinha Em Aço Inox 304",
         "preco_de": 228.0,
         "preco_por": 83.0,
@@ -1132,6 +1130,29 @@
         "foto": "https://cdn1.telesco.pe/file/TIg3IZGlgr6ThQxIY8aR8Oh2n0JWV7-dx7MJzIpDsRwX-bDS6t0hiusWIPwlp-JvxOSOXqzV6GM3Mlg5QC-XMQiRt3ltylvSXZqPbILcMdmRTMV5umwVVirtWQaCcklYKEryYMI5YQUowMjW9PGJ1m35oVvSOYBGVy3wR_49_EHcMGda8rr2hb_oQ8qYySkzeybWVDKNzkKITgB2SZ7snqHZAKgC8eQs7cmfqlyV8Oki4ZUYz9sUNwUR5SDiLk6T36eaG8LMkOxPOCdEXrsU96IFusHD-uqavrlVlH-ZCVbE7Fj3mgNEu7WQ8fznxJ-IUwZDViGFlnBhky2LymS3Ow.jpg"
       },
       "quando": "2026-12-16T01:20:19.714902+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Massageador Pescoço Mãozinha 3D Aquecimento Elétrico",
+        "preco_de": 175.0,
+        "preco_por": 75.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB75495153",
+      "loja": "mercadolivre",
+      "dado": [
+        "massageador-pescoco-maozinha-3d-aquecimento-eletrico-masajeador-massageador-corporal-pes-lombar-panturrilha-mao-pescoco-cabeca-costas-coluna-pernas-ombros-cervical-aparelho-massagem-portatil-davely",
+        "MLB75495153"
+      ],
+      "msg": {
+        "id": 227579,
+        "canal": "lobaopromo",
+        "texto": "NEM PRECISA DE LOBA MAIS\n💆‍♀️\nMassageador Pescoço Mãozinha 3D Aquecimento Elétrico\n💵\nDe R$ 175 por R$ 75 (-57%)\n👉\nhttps://meli.la/1BPEuNh",
+        "foto": "https://cdn1.telesco.pe/file/eBAQ1DBaCqHeNRwPpZZU4NcV9jrJbSawcC1-CMRe9pmFobR-oFb7mQe8Gl2o3FF_dzH14r5K5oGVdm9IfR702gfxKA9km0avjq8Qw2HYDKBEow6DRfHjrIMvWyhsifaFZTIYYJE9wKYzw04qtbYN9EtZg0KPDQiK9xfBmyWpf-gt6rCKneJZKKNlv1k9chyXwW9_ZxiSISM8bq-WWnTWD0TogzrqmIE7eCWJtHXY9AL9pKlgaY2PCr2JME6TW8GPScEnj6gDkzLgpGQEAJmXs40EcdUud8E82iOyqTiZRyhYfV16X3irkIX9dxKdgVGnYp5YTuvjnLlgekjax_M8bA.jpg"
+      },
+      "quando": "2026-12-16T03:40:26.628446+00:00"
     },
     {
       "dados": {
@@ -1766,6 +1787,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Floratta Red Passion Presente O Boticário",
+        "preco_de": 391.0,
+        "preco_por": 212.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3248052879",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-floratta-red-passion-presente-o-boticario",
+        "MLBU3248052879"
+      ],
+      "msg": {
+        "id": 227584,
+        "canal": "lobaopromo",
+        "texto": "PRESENTE GARANTIDO PRA LOBA NO NATAL\n🧴\nKit Floratta Red Passion Presente O Boticário\n💵\nDe R$ 391 por R$ 212 (-46%)\n🎟️\nCupom do anuncio\n👉\nhttps://meli.la/1u6LsB3",
+        "foto": "https://cdn1.telesco.pe/file/F2mp0_zr3utiZuHqn3o9ZH21Zomqs0qvNea5Bj25VvOKOsgQIrhi5ZlnnIbVmUj6QPcQzf75CmrYZxyOPA6eSLcjIhLFDrRpF0zKGiEfDS-27_25Vlr8qr90dcf-6uth320OncEk4-rLLB-aAR2J1c7Yc7mFmxBvks7jWYMqRuOBWRTMyVEf-iH63sWVHEji-UgsqNpqIzV7kqQZwW8TuW5i0OhZ1XdexqhVPbDNEjW28hg2ULi51VmToYc-5Es90irLyoIkGntamAoc1DtZq1MyIXmSLcP09d3FZUBJfpUMtd-b6_9tlZfFf1_AbkbEnaMpRQMmi3LmoHcZ9DlHJQ.jpg"
+      },
+      "quando": "2026-12-16T03:40:26.628446+00:00"
+    },
+    {
+      "dados": {
         "nome": "Chiclete Trident X Gamers Citrus Mix - Caixa com 6 unid de 48,3g",
         "preco_de": 83.0,
         "preco_por": 44.0,
@@ -1832,26 +1876,49 @@
     },
     {
       "dados": {
-        "nome": "Cadeira Escritório Ergonômica Giratória Oficial Begonia Mesh",
-        "preco_de": 299.0,
-        "preco_por": 99.0,
-        "desconto": 67,
+        "nome": "Campainha Sem Fio Com Bateria CIB 101s Intelbras",
+        "preco_de": 80.0,
+        "preco_por": 44.39,
+        "desconto": 45,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU4322516317",
+      "chave": "ml:MLB64911296",
       "loja": "mercadolivre",
       "dado": [
-        "cadeira-escritorio-ergonomica-giratoria-oficial-begonia-mesh",
-        "MLBU4322516317"
+        "campainha-sem-fio-com-bateria-cib-101s-branca",
+        "MLB64911296"
       ],
       "msg": {
-        "id": 227399,
+        "id": 227578,
         "canal": "lobaopromo",
-        "texto": "SEM MAIS PROBLEMAS COM CADEIRAS\n🪑\nCadeira Escritório Ergonômica Giratória Oficial Begonia Mesh\n💵\nDe R$ 299 por R$ 99 (-67%)\n👉\nhttps://meli.la/2YjWuqe",
-        "foto": "https://cdn1.telesco.pe/file/MvE17UreXlW9D0xFOAh-TYy3oFmnqOWQnllZfEtTj_zKX-TvMBAj0whA7BcRsNEjOosSGdkrPXApRRtk2325U6UxmpMc-CRyw9POtOkmGXpCl_wAdAXLp3OPscMLGiqNBJhCEEkD2FBLAJLgQgdjZFw7ed3RRRljZBp9BIctq61wxPdumEY1EAMO3mc6HuZeG2LB-4yJf4mVpsnBC1NFG1K8afEK7GP-YV49-nFLS4bWjKQDw0wIT6--wNVaBNsYwwyIzp_R8ZpF8hu4IPrjKUnCE9RvI5ytHChpBUltYzIWwXVrQiRteGU0vpNwz9cDMlZ3Q2ReC8K7U2QBDcL80g.jpg"
+        "texto": "ACABOU O \"NINGUÉM ME AVISOU QUE CHEGOU\n🔔\nCampainha Sem Fio Com Bateria CIB 101s Intelbras\n💵\nDe R$ 80 por R$ 44,39 (-45%) no Pix\n↪️\nSelecione Pix no pagamento\n👉\nhttps://meli.la/1E8CgvY",
+        "foto": "https://cdn1.telesco.pe/file/dKV35XwzKAWoo4OKLtWFYCmjWH3e0b9L6eZtctAXp5uh4d21lgChEzna0OFb8XQtgQZqcRTS4K9xuThGjeUH_eb891MuFPM-5C_whvuB_lHfZr_MjGCAjRxOCtsQVFIR9DtqGDJI2J9OP9OFnXTtmpr0Lc9zpL-3Ijirjdki-mgNHwhIPPshRqhW4Q6CzRKBPaHXDRUj5WEm4h4AlpWaj6hwN_veDGdMdxHCHWMIbkVpkdl-9Ycqz6YduzDiXhcdc9Jm2wc1maz9gcNdUa3pU5VmTL_H3G1qDD6leOkGINQRT7IOclIa4fWlenLSCZAB8I12mjhkT2TPRugTbgixxg.jpg"
       },
-      "quando": "2026-12-15T21:40:22.191790+00:00"
+      "quando": "2026-12-16T03:40:26.628446+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Cuecas Zorba Boxer Sem Costura Algodão 781",
+        "preco_de": 295.0,
+        "preco_por": 165.0,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4392809170",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-cuecas-zorba-boxer-sem-costura-algodo-781",
+        "MLB-4392809170"
+      ],
+      "msg": {
+        "id": 227580,
+        "canal": "lobaopromo",
+        "texto": "CUEQUINHA NOVA NO LUXO\n🩲\nKit 10 Cuecas Zorba Boxer Sem Costura Algodão 781\n💵\nDe R$ 295 por R$ 165 (-44%)\n👉\nhttps://meli.la/2hqAVNC",
+        "foto": "https://cdn1.telesco.pe/file/rHa3gJvsEtHSb8agSabWD6nWGCoHN2XUuCT6dGZXLMS4EdfHDd_qTS5SELJHGAgTxSj3wuroeBpEFmqEnrqIW5FPplXg08Takj16_Pucty90VT-6HYpg234yjzcRLtlfZSSP8C2QqJPoRBj9ImKoCclboJDfcjeRu5lFb2Uwfv6KV2UMWzZ7UtJ2fD0z4Ay9m-wEEr7PJo-lznrx9BTLPro7Nz83iN4ACIs24_n3NhEVA4Or4NhGnXVgerKwEd7KsUFQqOBj7er6XkgH5dBa7L_OmOWmrxeSxTOQX1Ef4gb-KyaKmVPLUX17km26_kwPrNYzeDzGj93g5aSMjXuyxA.jpg"
+      },
+      "quando": "2026-12-16T03:40:26.628446+00:00"
     },
     {
       "dados": {
@@ -2128,69 +2195,6 @@
         "foto": "https://cdn1.telesco.pe/file/kUKS89lWcaTyEhxCmu70VOmTgL1gufBzZTo0F0h4Qbon_7OdkysARTVIHDEbA0mt3ploBVOwhOsP86Esmq7GTDEA_wEkSF1yRdnQaN6jwI6y5p8eomxKnU1Icfn5ZuEK_BZcTdQ5DbY8Y0MWLN5N_GBDU6BhJEayWgldCvEQcElkR-y7hIA27Mag9mFN8WEBOfK4OUu2j-d8YfhsSpHfHD5xPEY3G56a8PoQsz_cpu5ijngYuqpZpSlYlURHKgr90ORxRA0HAq-XsYcK6ti332EBbcBebjLAGKpDFSB8t30MsXe43E8rl_irZ48h7hlkkqtAaIhOuSpndjLNgZDntw.jpg"
       },
       "quando": "2026-12-16T03:20:21.955231+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo de Panelas 8 Peças Antiaderente Tampa Vidro",
-        "preco_de": 198.0,
-        "preco_por": 102.56,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-1376105143",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-de-panelas-teflon-antiaderente-8-pecas-tampa-de-vidro",
-        "MLB-1376105143"
-      ],
-      "msg": {
-        "id": 227503,
-        "canal": "lobaopromo",
-        "texto": "ADULTO DE VERDADE TEM PANELA QUE NÃO GRUDA\n🍳\nJogo de Panelas 8 Peças Antiaderente Tampa Vidro\n💵\nDe R$ 198 por R$ 102,56 (-48%) à vista\nLoja Oficial Panovate no ML\n👉\nhttps://meli.la/1oNNj1e",
-        "foto": "https://cdn1.telesco.pe/file/EiSqcHdRpMMXoaqc2FXQTnOXnQA6h0uhJ2oG_vATDgXS8NUcy9VO5iuQZ1vz-oIgydWA2Q6lalvI8KWXz7H9pxNAejZKGT2T5UChKULnoWkm6VEs7jIJBNyGEfPI06WMOs5LEMZLq1yB3ETkYm4O-jUTIiuez_FJ7IXcKh8synlZa46TEsP8bxCOtt5vKhyRnPIq4Q5ISYGIM8IRnjy3PiRkK5C8Kj3DSZZWBjwY3bxnzci5lBWFZnZ4Xav4lRG7gLyGGatyHpuGoS3KH7f8ryomQ84cLSG0jW0J1c5Ha0D0FnryG0Wvzqa4-Ph-oE9qEWxx6AZ_aPKei5JQVsp3bw.jpg"
-      },
-      "quando": "2026-12-16T00:40:18.931708+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cif Limpador Especialista Derrete Gordura 500ml",
-        "preco_de": 21.0,
-        "preco_por": 14.44,
-        "desconto": 31,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0C2R9DDPJ",
-      "loja": "amazon",
-      "dado": "B0C2R9DDPJ",
-      "msg": {
-        "id": 227545,
-        "canal": "lobaopromo",
-        "texto": "FOGÃO LIMPO SEM PASSAR A TARDE ESFREGANDO\n🧽\nCif Limpador Especialista Derrete Gordura 500ml\n💵\nDe R$ 21 por R$ 14,44 (-31%)\n↪️\nSelecione \"Programe e Poupe\" para assinar. Cancele quando quiser.\n👉\nhttps://amzlink.to/az0V5I1dDcMj0",
-        "foto": "https://cdn1.telesco.pe/file/PujD4TcADHfLOp5i_ZqN8eLr5RanZulxzwXbNqm2JcY2Uqb2v0lfDXW3qVKynIkiVN6YwbYxteoZe1F3laIL3O197gHL9xO1WMOXrArmb9T_yj5i9ufhw7KdoKAAejWOfUhgzcP5vtEjJ1yzcUYbK_7l8KDaMIzixIKw1zkoG_-lpMIAOPjfTz-Qju3bIL-h--lF_FVCBhYl2MN-lQAYzCh6D5EncXVhZVL7OuIe8bUO0fyk7XL6m2FwudTF-O0PcDUDJrAjeVD0Tg4x52NdF_Yq03OTfznyNkkoCrTo1ot38z69U-JQaXlOPBy_RkUQYtQzWiac-a26hCKo472Isw.jpg"
-      },
-      "quando": "2026-12-16T02:20:16.766452+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Finish Advanced Detergente para Lava Louças em Pó 2,5kg",
-        "preco_de": 126.0,
-        "preco_por": 89.91,
-        "desconto": 29,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07VRYJWPB",
-      "loja": "amazon",
-      "dado": "B07VRYJWPB",
-      "msg": {
-        "id": 227553,
-        "canal": "lobaopromo",
-        "texto": "CORRE QUE ESSE PREÇO NÃO DURA\n🧼\nFinish Advanced Detergente para Lava Louças em Pó 2,5kg\n💵\nDe R$ 126 por R$ 89,91 (-29%)\n↪️\nSelecione \"programe e poupe\" e cancele quando quiser\n👉\nhttps://amzlink.to/az0ocCA7zJQom",
-        "foto": "https://cdn1.telesco.pe/file/WzIBZijhWJ7TuJs00FV6m4LD2wk61GZH80ZuTW2AxaeWjZXyrbqpqLJFUQGk4wOjySva1QLXnjDCGurPFV_fr_GT9loEYiY4V7FY3cTTzKHDwQdyaaxSZWYp9T6Q0esEYq5JGZ1Jb80mZH29z6ZYHyGrNqLZVtELLs28L3jujRfLllKuXSwetV1K8VY4hZUryzl1qKAs0omfOXEG5-rHcGJKD2aNfji9432xoZyILT8pFk3bfnzpj6imTnCbPsb5UxxGIy_uWHpyo9J38JX2VPKBxwHJZyHFIVtTv3x0HjPrHCuC_N4WlpbaJhAh_2tbulTnBhZN-1Rp8qK0i-g5Vw.jpg"
-      },
-      "quando": "2026-12-16T02:50:20.325807+00:00"
     }
   ],
   "fila_postados": [
@@ -2467,7 +2471,8 @@
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
-    "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00"
+    "ml:MLBU3950218996": "2026-12-16T03:20:21.955231+00:00",
+    "shopee:18999661228": "2026-12-16T03:40:26.628446+00:00"
   },
   "threads_postadas": [
     "t01",
