@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15401,
+    "achadosdotb": 15403,
     "canaltechofertas": 14559,
     "cuponomia": 13061,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160275,
+    "nerdofertas": 160276,
     "achadinhos": 58483,
-    "ninjaofertas": 46758,
+    "ninjaofertas": 46759,
     "ofertasrelampago": 61973,
-    "ofertasdodia": 503465,
+    "ofertasdodia": 503471,
     "cupomorg": 612,
-    "tudonapromo": 115074,
-    "promodeal": 72372,
+    "tudonapromo": 115077,
+    "promodeal": 72380,
     "grupotempromo": 240053,
-    "grupodepromocoes1": 202613,
-    "lobaopromo": 227932
+    "grupodepromocoes1": 202627,
+    "lobaopromo": 227936
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -369,13 +369,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 982,
+      "lidas": 984,
       "aprovadas": 290,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 942,
+      "lidas": 943,
       "aprovadas": 473,
       "postadas": 2
     },
@@ -387,7 +387,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 408,
+      "lidas": 409,
       "aprovadas": 142,
       "postadas": 1
     },
@@ -399,20 +399,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2162,
-      "aprovadas": 1212,
+      "lidas": 2164,
+      "aprovadas": 1214,
       "postadas": 74
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1287,
+      "lidas": 1290,
       "aprovadas": 235,
       "postadas": 8
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2636,
-      "aprovadas": 1489,
+      "lidas": 2644,
+      "aprovadas": 1490,
       "postadas": 20
     },
     "grupotempromo": {
@@ -423,14 +423,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2493,
-      "aprovadas": 1208,
+      "lidas": 2507,
+      "aprovadas": 1214,
       "postadas": 49
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4326,
-      "aprovadas": 2134,
+      "lidas": 4330,
+      "aprovadas": 2135,
       "postadas": 137
     }
   },
@@ -452,9 +452,32 @@
   "reserva": [
     {
       "dados": {
-        "nome": "Perfume Gabriela Sabatini EDT 60ml",
-        "preco_de": 189.99,
-        "preco_por": 81.62,
+        "nome": "Tênis Puma Club II (35 ao 39)",
+        "preco_de": 449.0,
+        "preco_por": 146.87,
+        "desconto": 67,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3841848633",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-feminino-club-ii-puma",
+        "MLBU3841848633"
+      ],
+      "msg": {
+        "id": 227936,
+        "canal": "lobaopromo",
+        "texto": "PRA ELAS PISAREM NA PUMA SEM PESAR NO BOLSO\n👟\nTênis Puma Club II (35 ao 39)\n💵\nDe R$ 449 por R$ 146,87 (-67%) no Pix\n🎟️\nResgate o cupom de 20% OFF no anúncio\n👉\nhttps://meli.la/26mp8Bt",
+        "foto": "https://cdn1.telesco.pe/file/Njc54ssoaxWZzQugrBjJuQcqYjwm4jaHbvO1R6jKh3aiBuLcR5Yveba6V0GdZEN-qj0jsxyPxTLz5qSryG6JJKCKMDK0tn7r4OJ-sF5rxpdkHv8gKOKD8HyTW13Y1EnHHbMOF2Mud60WyT9SnQ8NWWc1b-zP7nLT-ZNIC_c-PUUZjUxkCWC0ZO6bfiMimhNKYsT0hQ6QHzqhQh5kIt77Fn9TYXOTlz3Pn0vjcznMjd11GqhYYDLM75wfEi8Uw2qo8pLUPflM4V5F82WIT6pIwzuQqI6tq-kHyDObUWKHByUldq6SBrmbZd9QSHnmBgz8LsSNq2EpRFu-ScHGG5GfRQ.jpg"
+      },
+      "quando": "2026-12-16T18:10:40.099017+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Gabriela Sabatini Feminino Edt 60ml",
+        "preco_de": 189.0,
+        "preco_por": 81.0,
         "desconto": 57,
         "cupom": null,
         "descricao": null
@@ -466,12 +489,12 @@
         "MLB6141503"
       ],
       "msg": {
-        "id": 227924,
-        "canal": "lobaopromo",
-        "texto": "COM ESSE DESCONTO ATÉ O PERFUME CHEIRA A PROMOÇÃO\n🧴\nPerfume Gabriela Sabatini EDT 60ml\n💵\nDe R$ 189,99 por R$ 81,62 (-57%) no Pix\nGabriela Sabatini\n👉\nhttps://meli.la/1chTYCJ",
-        "foto": "https://cdn1.telesco.pe/file/LyRYbIVefWpbVvd0qIBWyTDvrSbFu9jk-C5FwJEHIigu-vJ2oSKWw_TO6YPg3MtAkcNSUHgNOe85dDbgH-MGSseyJWtS7gGbgK1OvEcGh65MCMsGUKyRbeJPl8LYzJpTVakhgVnN5SrT6Mv0Fz5qx9r_Du-7-J3X0xD1kBuAnWytfb-8mXWBeksTQf8mnpEHZXaErnhRXfGEHlsaMLz70wMUwXjsEiGN6sKwfFgHeWmvxHcQim-8ve9Oc1AAwcvGTGvpFfjlbEtdozPzJGHt77Wj8fe8S9MzARLKYzObgDVtnkr7NFa4uqKaw6BDgerVjsIyYCyxMG64nb4LAcgcVQ.jpg"
+        "id": 202616,
+        "canal": "grupodepromocoes1",
+        "texto": "UM CLÁSSICO DA PERFUMARIA FEMININA\nPerfume Gabriela Sabatini Feminino Edt 60ml\nDe R$ 189 Por R$ 81 no pix\n💥\nLoja oficial no ML:\nhttps://meli.la/1u2Kewb\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/FYOKsxbP8nUnZANRIofT-S2hb8TN4FYEoS2zPVoJ88GDt4boPh-2BevkYtAfA1KlQmR9CkaiWKwykR8h-K1T8ZBIXdJVNjxKXLzSVB57c7JgEvL-tyr9MYJwPiqafT7lsbD01Fz6JJRNnMdMc2C-BWRel_mDZGNgk9nqzXxorm9ueIP2-xUSJm15wOq7il_3H3DytjedCqdfyE5VG_XWmsqnxci_1dVcBXzDAyjwjnbq0IdTCLwz7MAumm5dthGkCtWwPZCE-EFKV0IEaKITdqnFzO_2x33dIn9VkpqV2QdsggsUKxc9u3qHVbQzYqUu0_5cMH9e8t3dJtB3Q5pW3A.jpg"
       },
-      "quando": "2026-12-16T17:50:25.331069+00:00"
+      "quando": "2026-12-16T18:10:40.099017+00:00"
     },
     {
       "dados": {
@@ -564,6 +587,29 @@
     },
     {
       "dados": {
+        "nome": "Whey Protein Grego Bar Nutrata 12 Unidades",
+        "preco_de": 95.0,
+        "preco_por": 57.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB44005009",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-grego-bar-protein-12-unidades-nutrata-sabor-cookies-and-cream",
+        "MLB44005009"
+      ],
+      "msg": {
+        "id": 202625,
+        "canal": "grupodepromocoes1",
+        "texto": "Whey Protein Grego Bar Nutrata 12 Unidades\n❌\nDe R$ 95\n🔥\nPor R$ 57\nDisponível no ML:\nhttps://meli.la/2Mmgsw3\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn4.telesco.pe/file/EyQ41cDi3-eG_zOq5BUnbM_zIG5KtLSVJz3Z9vg1S_Dy54iFk39tibgamBpPP8EfeRMSBPuW1m83MvtStVxtpV_63zQUgksTwDA4bsmyr646BC6GI2WvPDe0FEcLl5s7obVVQk22f3-h5V6EsvZLXcDldwVDIg-gTBq9RoV55MpVZtWCgQmd_bi634-Q8Gca__Dx9xUdy3fwI904VqHR44Gzg1Dh7SdeiP4_OEhdK8NSQknn3s19b1c3oHlj58r3rHgEcYzDlTshbPng8ZVfL_rfE0_voMd4v4oO1Qhn0EqpbnAMJdN86yTYQWyVNjzo35EhoL_dv4-Z6QWhSe0CUw.jpg"
+      },
+      "quando": "2026-12-16T18:10:40.099017+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Casual Masculino Rebound V6 Low Puma",
         "preco_de": 399.99,
         "preco_por": 179.99,
@@ -584,6 +630,29 @@
         "foto": "https://cdn4.telesco.pe/file/h1KO6NShT9LLRWAGMZ8yJcJqV2Bx0egwaEpGZDuHp-2qK9tDCtqrjU2CqyNoavEimU6xRIKwBd4ApDrtzb_zNhGvGN3VOsk3DgqaG46XyRnP534w63DuqnOKeIIS5b_ZrAmCU-Oz6Owjj81tFmi1BT8nmdK6lebmza8CY-F3qhGe1EtX00JS5oplnPWgcg2vbfbKkd2E-6hpn7mRSN2PBzPuLVWlFFKIjRQeLL_F7JyDtWdLvfUA2ZnmuOIQRADAcCKC4WJcuRWnsIJO9yZjuO4ygnZvUySjPCGBpswh-aQgj_NejmLsYbtbRLW6L0eKoX1uUIqc50-ncJnivs_wrg.jpg"
       },
       "quando": "2026-12-16T16:30:21.916585+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina Growth Supplements 120 Cápsulas",
+        "preco_de": 119.0,
+        "preco_por": 74.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB23930598",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-growth-supplements-em-comprimidos-sem-sabor-de-120-un",
+        "MLB23930598"
+      ],
+      "msg": {
+        "id": 202611,
+        "canal": "grupodepromocoes1",
+        "texto": "PRA QUEM NÃO CURTE PÓ\nCreatina Growth Supplements 120 Cápsulas\n❌\nDe R$ 119\n🔥\nPor R$ 74\nLoja Oficial Growth no ML:\nhttps://meli.la/25Sh8h7\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/YULYYT0QI71JSrbRVI4HVucSZwcXN35J6LZg7ihfzNKSQoMD_iYAbCTQ0-TIPFVS7Ew0uD6JwYRESR8pfYQE4padvCyI_w6klph2XJR35lodn3N4FL1IjtwwjroOUohgwSLGINOYWw3BHOel1HZVEje_Zv9C70CbWhCadb_Fo734_XS9Erk9FcXiibgewKWpnpUS0Mb1MRamMLgEmHl5IxucwOBLM-lX3rl4eo2eJsvYSickECQr2BZD85UhyYfnNtLpE70QRIF8y2GEjfsKWZLFpz7qRjpgjSQQ7wmImzLp29KOuRuQnPnQ6EgD3L1yCIkvV2EUYgXypq8DDobJwQ.jpg"
+      },
+      "quando": "2026-12-16T18:00:34.553981+00:00"
     },
     {
       "dados": {
@@ -679,6 +748,29 @@
     },
     {
       "dados": {
+        "nome": "Pasta de Amendoim com Whey Protein Dr. Peanut 250g - Bueníssimo",
+        "preco_de": 38.0,
+        "preco_por": 21.9,
+        "desconto": 42,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB28052040",
+      "loja": "mercadolivre",
+      "dado": [
+        "pasta-de-amendoim-com-whey-protein-dr-peanut-250g-buenissimo",
+        "MLB28052040"
+      ],
+      "msg": {
+        "id": 227818,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM JURA QUE VAI COMER SÓ UMA COLHERADA\n💪\nPasta de Amendoim com Whey Protein Dr. Peanut 250g - Bueníssimo\n💵\nDe R$ 38 por R$ 21,90 (-42%)\n👉\nhttps://meli.la/1knTQ35",
+        "foto": "https://cdn1.telesco.pe/file/MNkp8oIA7FjRr3m30uSWznqHwyd1ownI5qSwg-ybwOvQbb52ezB8y9vJu0gj-9lQk4YGJsxNHRZfMzg0gFe0eUVavB4DVGXxkwGcVkmRIUZmKqfElSNYytBboAAVNVgUJBEoY-e5Dw7xN3B7f7GSg2WQK4zlTSKNo4DCq17Zir3Z8dgQNByJ3mjiSxZgAtTjmq3NfTU0-CNVj05bPPZTwulLO8E702XOpS-i-GVJrhjZMz7pWfwVoxOJOBf7_f0ITcXwFLlkY8Disr3kAzBRHH2fAFUTdJAu2Qq2QkMqyktGhqMSVLjLZtJRa2bH7di_PzazbMjErkYp2kUO2vdWLQ.jpg"
+      },
+      "quando": "2026-12-16T15:00:20.557433+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cofre Desafio 10Mil Woodbox Cofrinho Caixa De Dinheiro Poupança - MDF Premium presente natal",
         "preco_de": 49.42,
         "preco_por": 12.85,
@@ -742,29 +834,6 @@
     },
     {
       "dados": {
-        "nome": "Armani Beauty Perfume Masculino Stronger With You Intensely Eau De Parfum 100ml",
-        "preco_de": null,
-        "preco_por": 423.22,
-        "desconto": null,
-        "cupom": "BOASFESTAS",
-        "descricao": null
-      },
-      "chave": "ml:MLB19312692",
-      "loja": "mercadolivre",
-      "dado": [
-        "armani-beauty-perfume-masculino-stronger-with-you-intensely-eau-de-parfum-100ml",
-        "MLB19312692"
-      ],
-      "msg": {
-        "id": 240053,
-        "canal": "grupotempromo",
-        "texto": "BAIXOU, PREÇÃOO! O melhor da linha, de 100ml!\nArmani Beauty Perfume Masculino Stronger With You Intensely Eau De Parfum 100ml\n🔥\nR$ 423,22 no pix\n🎯\nUse o cupom: BOASFESTAS\n⚠️\nPreço exclusivo para Assinantes Meli+\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/qgzFdPykAl?r=1\n✅\nVendido pela Loja Oficial Armani",
-        "foto": "https://cdn1.telesco.pe/file/BDKEX_gmWEtL2WZ-2L78_XuJu7bYBh2TMOa-jjRIZOL63PZJfvQfSbOg49E0dFImL7JFWgCvcWdGnfeWpXhlUJTOVx4LF76dfgd19mWfp8Ern77Z8vBuGA33lokTR_bBTAcGPLPe17m5VWjSMcXr3ln909x4RALX2EpjPp84Z5zBY9UN6y_p0zmtExLCU6xPtBq9074bo1RyTX057qp2eaFCTMgto5JSRMYEEH4Y6mW0oGaOBGeLfhghZkZlfm4vqyrom_4E-vR3nevuRhk3JTaH11eT41F0kt6qVXcrNWyFkxXrjyS0Bhe4cM9rK5DD94eGGmVon1o7hyYjKNmFzA.jpg"
-      },
-      "quando": "2026-12-16T18:00:34.553981+00:00"
-    },
-    {
-      "dados": {
         "nome": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm",
         "preco_de": 121.0,
         "preco_por": 42.0,
@@ -782,6 +851,52 @@
         "foto": "https://cdn1.telesco.pe/file/XvZrTTVm8jpWAy8mwrMLaRBnT6dERr7n-OGI0qfC0_q7HRf2ZvCLNHF0X28UIYnTvGsZoIkwpxb2cUZKGt0JHG1c_oha_bATIN-xzcW0osaY2-CAV7mFjFpx5YfzFHUvjzgdOb0j-kaDaFMzscTTcIAE548LNk2q2uBxwGnizobIet01Bl2F9cQ6kG4j2XaV7plwBF2Z5O8NShhy3CANvUTPgD-uhhUjQD8hal1DhlAE2vkCyibWySQDpKJePTbiGp1AJBfee1z1g_3hQV7ekEDU517oFpAHO9QmT_4GflMVZY3RdsfHb6W0unah_I9As6r9Yfmg2kkTn8FArpWDzA.jpg"
       },
       "quando": "2026-12-16T17:10:20.847830+00:00"
+    },
+    {
+      "dados": {
+        "nome": "TESTO ESSENCIAL - Fórmula 60 cápsulas",
+        "preco_de": 91.0,
+        "preco_por": 36.0,
+        "desconto": 60,
+        "cupom": "LEVEAGORA35",
+        "descricao": null
+      },
+      "chave": "ml:MLB58582424",
+      "loja": "mercadolivre",
+      "dado": [
+        "testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas",
+        "MLB58582424"
+      ],
+      "msg": {
+        "id": 202614,
+        "canal": "grupodepromocoes1",
+        "texto": "PRA TURBINAR A SUA ROTINA\nTESTO ESSENCIAL - Fórmula 60 cápsulas\nDe R$ 91 Por R$ 36 à vista\n💥\nUse o cupom:\nLEVEAGORA35\n⚠️\nLoja oficial no ML:\nhttps://meli.la/28Wb9ia\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/P6Hg3DGthxCgnmrP5GGCYwaG90tB1tJhvaPdYVdzn1w3Xx33JpficpFLWCDldxeRv-PaBiL_SN_holUbGK3QupURep5VgtE0Jj2HbB9fHL1Mk9rjpxTSr12gvDfCZrpJwPRf1yT-_zPlHvQsJMzB_KFFh17MWT4v2YwlOGh4nwl2XNy2ifdBW2r-hIkT8Gp8OajQ8M3X34zXC_Vl1oKezArnBmQZAq9X5JAtEuFhE0Wq9u9j2BuJaAKxvlOD6L4Pi6GCypPAbxvQdAmmJ_cLpoykotbL2fcfMWYYALgxidHf1Oa5zThCTk299sGVNhByb2-1KCEKytHlgAngTlw3YQ.jpg"
+      },
+      "quando": "2026-12-16T18:10:40.099017+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+        "preco_de": 59.0,
+        "preco_por": 20.0,
+        "desconto": 66,
+        "cupom": "LEVEAGORA",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4240314159",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-legging-fitness-zero-transparncia-cintura-alta-koenig",
+        "MLB-4240314159"
+      ],
+      "msg": {
+        "id": 202622,
+        "canal": "grupodepromocoes1",
+        "texto": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig\n❌\nDe R$ 59\n🔥\nPor R$ 20\n🏷\nAplique o cupom de 5% OFF no anúncio + use o cupom:\nLEVEAGORA\nou VOLTAAQUI ou VEJAESSAPROMO\nLoja Oficial Koenig no ML:\nhttps://meli.la/1zFegAY\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/hWyJ6xtUM1tK4saRbKmk7KhW-JOwqUEDD35r8I4S43yWhyZIMz3C0Q-26Nv2GrWQKzpxQycuyh4qPgB-uUIhkNxiyeIQO1FNBvYDrW1Mk5oxIPbFtd_qegU9vhfdox0t9LID2wr8jfTApp8Oh9JmVn640Q_ivjXT1Msl8eTiF5R5RWYYClzc5YDFAbOHsC7og3INWE5eTdBqCddewD-8i8j8BIN5wupCs9Hj6l8ceYiMMSAOCuCiA-pk3bHXK-gARm87M8cl4TxACTnI-2CXByK7NkFNvXQJNxVx4AevgL-9LjU-MR8ucZsWvVyxvdoN0OmYVuHmedeVtlr9isJmMA.jpg"
+      },
+      "quando": "2026-12-16T18:10:40.099017+00:00"
     },
     {
       "dados": {
@@ -915,6 +1030,26 @@
         "canal": "promodeal",
         "texto": "-Anúncio\nColeção NIOH - PlayStation 5\nR$ 108,43\nhttps://link.amazon/B0gO4Iezg\nJOGO NIOH DE AÇÃO PARA O SEU PLAYSTATION\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
         "foto": "https://cdn4.telesco.pe/file/jrRRSZNtOUpB_dQj6f9oOTI3DiCEmgOUMqOjnM3zyUKCsyOTFWNCyZteUaPROP7sdiTNT-SGzlF_EP2YXSPVFIsN6vsaHgoKMxeOUl-ieQbfnN6AqdUcvjF1KKl2YD4toNV3P3Zz7K_hYgc2IlroS_C4JHnPM8lv54krJtRu1Jn9FVov1_nX-lX3gAv_bJdH8r6n6skRAYXofbStPIZtVbpgFUOI4syg1tDeeHYAgdL2LUrATxn8Lcmxfk6b7a-LBnoklfCzBWZ71675QFmrBCo49jZia6_PijAqR_WyvOrAa24WGhAAJkT95yR_p05bUalg33vwlk3PHELr5pdNQg.jpg"
+      },
+      "quando": "2026-12-16T17:50:25.331069+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Barra de Proteína BOLD Wafer Chocolate ao Leite",
+        "preco_de": null,
+        "preco_por": 70.12,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GSSDWRZJ",
+      "loja": "amazon",
+      "dado": "B0GSSDWRZJ",
+      "msg": {
+        "id": 72365,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBarra de Proteína BOLD Wafer Chocolate ao Leite\nR$ 70,12\nhttps://www.amazon.com.br/dp/B0GSSDWRZJ?tag=bsc034-20\nPROTEÍNA QUE VAI COM VOCÊ\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/OvedrGES7uHypMgoxAJA3EKls_sCv4pkJovQIv9fcOy6dU02RRc7tHTn8RY6HUiEflqLWOWiDMsIt0fRf3DrYRySJSd40QlZzYo16f9NwdGcylAFkzuYp4c2LJ6_9s9cIVQV0R26qefMF8OulQCiS4xc5HTuivcQ3uxw8C9ZkP3mvb_s5sooqyRnS92ajlrHQvRTte7alFSVOld-jZaGeFyM_ZihPZXgDQ5mNKJpZYzkMoc4BH8aTD91tUNJ2EjGJ3SCy6ckLqIawmqXMGhnjoLDz7gLrP8s8K2SOJiqYWTSDmo0q0gz0ketDf22NsS6RNpBzEExbTSv06oTiRFN0A.jpg"
       },
       "quando": "2026-12-16T17:50:25.331069+00:00"
     },
@@ -1095,29 +1230,6 @@
         "foto": "https://cdn4.telesco.pe/file/T-PnkBZ-WvBkz0Kvq5rwiO5ZHnpdOlhCijs1fKKtociH-A9Cyc9lkM6-RviMX2pug90cSeYlCack0HU6g6BOzbCfgQ6_aj4s516jE1cS9D0MxjleErlhYE_6IpOACWWJI4XUmDo9UqL1kwFiCBmbP0duf8M2gpq2FD5Y5ycqbGyvwOnq--RMmAyWSyl_mOV8N9Sp9ZxskZmoAILcJT35ZT5h9FTYZfRkJqQUCjf9t3dYmwakpo-YWYTFd8vxRt1JLwm2f5-UuBobSm6J28vL6GvYpZmnEzEPXn-Zpf1Wv-SyL3ORDhKznCthTaMtPz0WvurUMZfM6fY75s9E5cbzig.jpg"
       },
       "quando": "2026-12-16T17:10:20.847830+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatina Growth Supplements 120 Cápsulas",
-        "preco_de": 119.0,
-        "preco_por": 74.0,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB23930598",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-growth-supplements-em-comprimidos-sem-sabor-de-120-un",
-        "MLB23930598"
-      ],
-      "msg": {
-        "id": 202611,
-        "canal": "grupodepromocoes1",
-        "texto": "PRA QUEM NÃO CURTE PÓ\nCreatina Growth Supplements 120 Cápsulas\n❌\nDe R$ 119\n🔥\nPor R$ 74\nLoja Oficial Growth no ML:\nhttps://meli.la/25Sh8h7\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/YULYYT0QI71JSrbRVI4HVucSZwcXN35J6LZg7ihfzNKSQoMD_iYAbCTQ0-TIPFVS7Ew0uD6JwYRESR8pfYQE4padvCyI_w6klph2XJR35lodn3N4FL1IjtwwjroOUohgwSLGINOYWw3BHOel1HZVEje_Zv9C70CbWhCadb_Fo734_XS9Erk9FcXiibgewKWpnpUS0Mb1MRamMLgEmHl5IxucwOBLM-lX3rl4eo2eJsvYSickECQr2BZD85UhyYfnNtLpE70QRIF8y2GEjfsKWZLFpz7qRjpgjSQQ7wmImzLp29KOuRuQnPnQ6EgD3L1yCIkvV2EUYgXypq8DDobJwQ.jpg"
-      },
-      "quando": "2026-12-16T18:00:34.553981+00:00"
     },
     {
       "dados": {
@@ -1531,29 +1643,6 @@
         "foto": "https://cdn1.telesco.pe/file/Wj7hJw2i0cZOqV1Bfw2a9R4fyMVQJRNDOmFc6udikgve5RCxI5pWR-12YaO-azq_v2cqMQEmTa1IHjAUD--NjKS7I_Ei842JohNaRxWXTxn-ZoMSFXI2Weu0EZpMllOGmPod_ZByZvPlJO5xb4aymjt1lLnv2hs4RB0-Z29PrGsfIenEXLio6DfoFd_SKWYfXFnWHuRnli6sxwHPc7i9GLNWwr9xT5eaGCIS4epX26a-pnBAdl78szm9bzlSugAGJ_VZ8g53uGUYuGPZlfl99uPsEuiQCPDY4DX2rUcwz0ywLldhsHXb5VzyZ7qNvwDr0_hacdDgAeb2JzSiAgX1qQ.jpg"
       },
       "quando": "2026-12-16T18:00:34.553981+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pasta de Amendoim com Whey Protein Dr. Peanut 250g - Bueníssimo",
-        "preco_de": 38.0,
-        "preco_por": 21.9,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB28052040",
-      "loja": "mercadolivre",
-      "dado": [
-        "pasta-de-amendoim-com-whey-protein-dr-peanut-250g-buenissimo",
-        "MLB28052040"
-      ],
-      "msg": {
-        "id": 227818,
-        "canal": "lobaopromo",
-        "texto": "PRA QUEM JURA QUE VAI COMER SÓ UMA COLHERADA\n💪\nPasta de Amendoim com Whey Protein Dr. Peanut 250g - Bueníssimo\n💵\nDe R$ 38 por R$ 21,90 (-42%)\n👉\nhttps://meli.la/1knTQ35",
-        "foto": "https://cdn1.telesco.pe/file/MNkp8oIA7FjRr3m30uSWznqHwyd1ownI5qSwg-ybwOvQbb52ezB8y9vJu0gj-9lQk4YGJsxNHRZfMzg0gFe0eUVavB4DVGXxkwGcVkmRIUZmKqfElSNYytBboAAVNVgUJBEoY-e5Dw7xN3B7f7GSg2WQK4zlTSKNo4DCq17Zir3Z8dgQNByJ3mjiSxZgAtTjmq3NfTU0-CNVj05bPPZTwulLO8E702XOpS-i-GVJrhjZMz7pWfwVoxOJOBf7_f0ITcXwFLlkY8Disr3kAzBRHH2fAFUTdJAu2Qq2QkMqyktGhqMSVLjLZtJRa2bH7di_PzazbMjErkYp2kUO2vdWLQ.jpg"
-      },
-      "quando": "2026-12-16T15:00:20.557433+00:00"
     },
     {
       "dados": {
@@ -1979,6 +2068,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Gloss - Franciny Ehlke - Glosslicious - Trio De Gloss",
+        "preco_de": 99.0,
+        "preco_por": 44.0,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5656688662",
+      "loja": "mercadolivre",
+      "dado": [
+        "glosslicious-kit-fran-by-franciny-elkhe-franciny-ehlke-glosslicious",
+        "MLB-5656688662"
+      ],
+      "msg": {
+        "id": 503471,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Gloss - Franciny Ehlke - Glosslicious - Trio De Gloss\n❌\nDe: R$99,00\n✅\nPor: R$44,00\n🔻\n56% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1C7tJ3F\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HJ9TjLTXTUSTp0nLyIqiM132iwaTQOVM3qpvSmv9MCr__7rmzMoOxe-d1GfmfqmAF2kJMYDMBzy-a_p7uJyGDEAzQFVTzvqO9THDqa-9FJMfnfkwwgtG9YgGylxLbt9UdS_54DoAu6Omuk72EGP5u3lv9ImvxrfIzIgckNzw4eqwQnVulaF71BaOQu-BMx1QwoaKBv5-bl86aKBGK3ZCMyaqHAYYF7IVxfWWgFQMk6FfgNAnFS4rTrj0CTQs2lt6TJZ58mPUhFiz2a3rVsLp8gnp8gkIzrFUfN9IDP2tMk3VtB3KyMx95koEEo26nbBRp6iBFu0XVtB4MF8_zRDgnA.jpg"
+      },
+      "quando": "2026-12-16T18:10:40.099017+00:00"
+    },
+    {
+      "dados": {
         "nome": "Pulse Explore: Áudio Imersivo PS5 sem Fios",
         "preco_de": null,
         "preco_por": 724.84,
@@ -2111,118 +2223,6 @@
         "foto": "https://cdn4.telesco.pe/file/TpIHzBALfq8j278xi7zZYJAZpGAWljmQ-o4s2P1gv_DIKZPa7dEk2ux68aqRLs2ZBdUr80xTlsF-EVOFBMd2r2UcvWEJrsxjeXMN1Zc1RDWJhlI4wtels6588hKGdqqaLX7Eia7MuBTvqR126LJI7vfGxxIu7Lk_6YJi-P7v__QzZ32Xln2b7Y-8E7m3BXONQjQX_crytbHfJBGKJBIgr1_M5ycGqWKM8zeARhzNf3jcapozLFkRg30TghfRhUT3ZsYFBaa9OoX_fJ-4XMKM5SC9UmuCOeLR96g8AbMaaksLJsJsTA4_K-F2HYvZMxZh7B14tL_tgAeZE_fLVrKezA.jpg"
       },
       "quando": "2026-12-16T18:00:34.553981+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Club De Nuit Intense Da Armaf Edt 105ml Masculino",
-        "preco_de": 299.0,
-        "preco_por": 213.49,
-        "desconto": 29,
-        "cupom": "NBKP10",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4793518944",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-club-de-nuit-intense-da-armaf-edt-105ml-masculino",
-        "MLBU4793518944"
-      ],
-      "msg": {
-        "id": 227826,
-        "canal": "lobaopromo",
-        "texto": "PERFUME BRABO, COM DESCONTO E PARCELADO\n🧴\nPerfume Club De Nuit Intense Da Armaf Edt 105ml Masculino\n💵\nDe R$ 299 por R$ 213,49 (-29%) em 12x\n🎟️\nCupom:\nNBKP10\n👉\nhttps://meli.la/2K18hwL",
-        "foto": "https://cdn1.telesco.pe/file/v9Jm_srgMHLGIbkpNrC9vPSEl1Yp-FzIPtAuHN7DXnPdvIk05OmLaP6uXURoGvqmXukrSYq6SMNIv-TH2ou9C0BNojyJ9a8oWw6OZBMeF0p3jLqEzeT72WyVG_D8CpcOdC87akk80wZVkjwpVkbp7pmD2Dx-n0o_kfQQKab99wgXGjjXxHnCVAPKKWpQOQ8hpl7x8K141J-8WYeQOLnfBRhO3jELkFJf3I4iZG0BRLcz9xLaWyKt0Bxwm4E4g4SPOvQVtu-nV24shzDBdvAFRuYX8m5l6ZpPU4yNSsC6ZfaMjWIuQYEfXb96KRlQggEOOgzQWDQaRM1VjS97dv7xHw.jpg"
-      },
-      "quando": "2026-12-16T15:10:20.351882+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 165 Hz 1ms Ultrawide Preto",
-        "preco_de": 2799.0,
-        "preco_por": 1582.39,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB37944478",
-      "loja": "mercadolivre",
-      "dado": [
-        "monitor-gamer-curvo-samsung-odyssey-34-g5-165-hz-1ms-ultrawide-preto",
-        "MLB37944478"
-      ],
-      "msg": {
-        "id": 227740,
-        "canal": "lobaopromo",
-        "texto": "ESSE AQUI É PRA QUEM PODE\n🖥️\nMonitor Gamer Curvo Samsung Odyssey 34\" G5 165 Hz 1ms Ultrawide Preto\n💵\nDe R$ 2.799 por R$ 1.582,39 (-43%) no pix ou R$1.683,39 em outros meios\n👉\nhttps://meli.la/2yEgQdA",
-        "foto": "https://cdn1.telesco.pe/file/eRSE1smcvRL0-W4rfcnYkeBuCtR5FP5cTrpY0sk5BiBKWliZTc-mqV3yxagQAF2kMo7VdQDUcXYpuAag_IO_3BXu2tjUoLPJm-T8N-zKjryAcuMKy46PU5b3N3yHCbUnm4R53S5S52wgRtUi9jj3LXnJo0TaylBywesvFj6WAOrTN6aweEiDi4Xtb7AJhcwUDABDbYvCH12Hxm_ucX2s-ivmEw_2OgzHs5KIpTogSzqE4nSoN2o2uSABpZpyu6YEEDYV2yxqZWW1qX-02DcCtGFIMyRj8Twlvr3I2nrSsaRXCl9AAdjP-yGC-Yl8SvDRzPFXBVS-KeHjmsHZL4MeoA.jpg"
-      },
-      "quando": "2026-12-16T13:40:29.133844+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Barra de Proteína BOLD Wafer Chocolate ao Leite",
-        "preco_de": null,
-        "preco_por": 70.12,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GSSDWRZJ",
-      "loja": "amazon",
-      "dado": "B0GSSDWRZJ",
-      "msg": {
-        "id": 72365,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nBarra de Proteína BOLD Wafer Chocolate ao Leite\nR$ 70,12\nhttps://www.amazon.com.br/dp/B0GSSDWRZJ?tag=bsc034-20\nPROTEÍNA QUE VAI COM VOCÊ\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/OvedrGES7uHypMgoxAJA3EKls_sCv4pkJovQIv9fcOy6dU02RRc7tHTn8RY6HUiEflqLWOWiDMsIt0fRf3DrYRySJSd40QlZzYo16f9NwdGcylAFkzuYp4c2LJ6_9s9cIVQV0R26qefMF8OulQCiS4xc5HTuivcQ3uxw8C9ZkP3mvb_s5sooqyRnS92ajlrHQvRTte7alFSVOld-jZaGeFyM_ZihPZXgDQ5mNKJpZYzkMoc4BH8aTD91tUNJ2EjGJ3SCy6ckLqIawmqXMGhnjoLDz7gLrP8s8K2SOJiqYWTSDmo0q0gz0ketDf22NsS6RNpBzEExbTSv06oTiRFN0A.jpg"
-      },
-      "quando": "2026-12-16T17:50:25.331069+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Al wataniah Attar Al Wesal Gold EDP",
-        "preco_de": 419.0,
-        "preco_por": 158.0,
-        "desconto": 62,
-        "cupom": "JMELIL18",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4051432970",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-al-wataniah-attar-al-wesal-gold-edp-masculino-100ml",
-        "MLBU4051432970"
-      ],
-      "msg": {
-        "id": 202400,
-        "canal": "grupodepromocoes1",
-        "texto": "VOLTOU O DUPE DO SOSPIRO VIBRATO\nAl wataniah Attar Al Wesal Gold EDP\nDe R$419 Por R$ 158 À vista\n💥\nUse o cupom:\nJMELIL18\n⚠️\nLoja oficial no ML:\nhttps://meli.la/1NosHhs\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/FMoVa0RE0yFWxYE8cNw7brAs64UTd1ALyUWM0WeH9Dinh_UKyuMW1NYDFPjJi-3vP0q940U4lHyxm5ZoV6JG3N12qnEMHFxsFSRmYB7-wR6WQm0nywF70gDiqcNe7VDojSNcFlnEyf7NBq_6kLHDhKz46JRIQFBkzVE0RN-vrKjUDVv28XmQAL49OfSj6ycc6_NjVxDHnsGwR1dFJerZhByVU-Y0cMrom0LSHirKJwMOdAjvxpW1J0mzV1FSXPZfdoq2Bi6ihdCta89cZltlnpEXrE0m5QIEVLFZRHHf-LGpF2b5biHJeIB8XRcoFPtGck5OG40hjp4sy1vhCyITzg.jpg"
-      },
-      "quando": "2026-12-16T12:20:20.174710+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila Impermeável Com Usb Carregador Reforçada Cor Azul - Miran",
-        "preco_de": null,
-        "preco_por": 31.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB25196714",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-impermeavel-com-usb-carregador-reforcada-cor-azul-miran",
-        "MLB25196714"
-      ],
-      "msg": {
-        "id": 202573,
-        "canal": "grupodepromocoes1",
-        "texto": "MAIS PRATICIDADE PRA CARREGAR O ESSENCIAL\nMochila Impermeável Com Usb Carregador Reforçada Cor Azul - Miran\nPor: R$ 31 À vista\n💥\nLoja Oficial no ML:\nhttps://meli.la/29rC4we\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/dt72D6KiCaXAlwD3LHe5EkAQkVKP9aaD_172V2YhelAcxXFqQ0MhhWo5nSKKyjavQPPBmUokYltoS9J9K16nc9QQzc9Pma2TqbxtJkuAwLexO4vitiKvGF6x1sgqux9k3F_ZJmKj7gdaJjqzFDh8aCpNmSuBohwxOxqCdACiuURxK_sBrzpKDubKjaMOLXJthLlmZU7eBeV9D2_c6mywAV_MJHPcQxBTouuAa9S9mmQyCIb3NZiehZXw0GI0_KhEBjTwrVYZJwDV0cNokjaQV2-R4CXeb5vm2rLEps6Vqo8p1Y-IsbtbMZhZb5bgEM3vQJzRWvESqf_rUvYaeY4Ltg.jpg"
-      },
-      "quando": "2026-12-16T17:00:26.677222+00:00"
     }
   ],
   "fila_postados": [
