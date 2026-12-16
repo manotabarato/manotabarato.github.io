@@ -12,10 +12,10 @@
     "ofertasdodia": 503177,
     "cupomorg": 612,
     "tudonapromo": 114953,
-    "promodeal": 72121,
+    "promodeal": 72122,
     "grupotempromo": 239916,
     "grupodepromocoes1": 202337,
-    "lobaopromo": 227555
+    "lobaopromo": 227557
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -341,7 +341,8 @@
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
-    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00"
+    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
+    "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -401,8 +402,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2385,
-      "aprovadas": 1327,
+      "lidas": 2386,
+      "aprovadas": 1328,
       "postadas": 18
     },
     "grupotempromo": {
@@ -419,17 +420,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 3951,
+      "lidas": 3953,
       "aprovadas": 1951,
-      "postadas": 117
+      "postadas": 118
     }
   },
-  "ultimo_post": "2026-12-16T02:40:17.798127+00:00",
+  "ultimo_post": "2026-12-16T03:00:17.109350+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -437,101 +434,13 @@
     {
       "loja": "amazon",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Puma Flyer Flex",
-        "preco_de": 219.0,
-        "preco_por": 116.95,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU778879534",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-esportivo-masculino-flyer-flex-bdp-puma",
-        "MLBU778879534"
-      ],
-      "msg": {
-        "id": 227524,
-        "canal": "lobaopromo",
-        "texto": "ESSE AQUI EU PEGAVA AGORA\n👟\nTênis Puma Flyer Flex\n💵\nDe R$ 219 por R$ 116,95 (-47%) no Pix\n🎟️\nResgate o cupom no anúncio\n↪️\nSelecione Pix no pagamento\nLoja Oficial Puma no ML\n👉\nhttps://meli.la/1fMPber",
-        "foto": "https://cdn1.telesco.pe/file/tm_Bsp0_RR-8azpa7Urz0LP2TX2rhmEQmv8FFTDr77yW36BC-i91sZ6MXL06UhFhYYQA00DewT-7kB95R0juaqIsfUYoz2_6Gn59XQfb61CnKmkm6qtF_H2wpm1jPHPLpzOWPlmQ-ZvydgqbvV208YdWT-Cn2lr6hutahnmgwoUTHbckGqDCBUff-EjCvaTIjwFLYl6OpUGuO4FAQR7Po0bvzXmqq9XSkpmYkt1i6kJx3k90q4VDPCIjYNhoNRrR8lvkxfwBwvMu0JrVuUXBNDn3VzzdRP-fukuv8kIntja0HG5nVbyw13aLaP0cA8hphw9ydxaRufn-2Y1x-_jxlA.jpg"
-      },
-      "quando": "2026-12-16T01:20:19.714902+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Feminino Bb80 New Balance Azul Claro Liso",
-        "preco_de": 379.99,
-        "preco_por": 214.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4406674360",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-feminino-bb80-new-balance",
-        "MLBU4406674360"
-      ],
-      "msg": {
-        "id": 503137,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Feminino Bb80 New Balance Azul Claro Liso\n❌\nDe: R$379,99\n✅\nPor: R$214,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2HRs3p2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/MFBssrA9D78oaz1kiEzsRLJXjUY4Gk0jPkb-qEFIn-w2tsSBlOz--4JJj2QLTGgbH0Nm_Nw8ZAd9SoxBhs8PGxBE6Gv1JRe90DQPHLDRD3ZcGUsHDzxXrCqItogQy1i2TL7hxahKmnK2npbuBw1rbg-6a2Tjl6L14wq5iMUrG6ZYa3T7ERs8cCE9J8JZkxCuanqGTb0IQwSSekp4AFoxvvKQjcuSELv_tKWmJZvjv1YZ6RktZRm5tsCDWZ7LwGq_ZDaSifEqit2LQxQOcgm8HSFSzOLmxp2ygm3Rvdj2_FDy5Yc6lRal_AAQtGmfWjasaiO2gaItSPz7No4Ci1QuOA.jpg"
-      },
-      "quando": "2026-12-16T01:00:16.785457+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Break Start Adidas",
-        "preco_de": 399.0,
-        "preco_por": 200.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3938379169",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-break-start-adidas",
-        "MLBU3938379169"
-      ],
-      "msg": {
-        "id": 202278,
-        "canal": "grupodepromocoes1",
-        "texto": "ESTILO DE SOBRA NESSE ADIDAS\n🧙🏼‍♂️\nTênis Break Start Adidas\n❌\nDe R$ 399\n🔥\nPor R$ 200 no Pix\n🏷\nResgate o cupom de 10% OFF\nDisponível no ML:\nhttps://meli.la/2X2KduL\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/kfShVJrwAaVtXRd8q7KOYAyjX2a2HqEwk3nC2FdiO75S83kATLxGenq4EKA-lb6Y-CSYSheF5t2jWpGPBMQD2LDVDhY5_VLBo51desV8S7qIePalQjw-Tly1u9TbwrFenxo2RidU_vpsNuCMPaXD4gnCQosGKfDg6QiYmwe7KPS2kEFcPE5AD1wwsw7qrZ0pyublMQp3x1xL2MwEdgd0kZlI_NNuBhyqh5VgIp2puD8lk-sCbd5kAyepAX_i33iWKIlWUCAXY_3bDlWFIz80Q4t389WkXQB7qHzWpNGK-U7W9g2w2pH64O9_7qEhEcQvrsFMb1h7s_7Uq-rxtw6hjw.jpg"
-      },
-      "quando": "2026-12-15T21:20:22.369213+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Malha Peruana Algodão",
-        "preco_de": 69.0,
-        "preco_por": 40.71,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4020676149",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-basica-masculina-algodo-lisa-malha-peruana-premium",
-        "MLB-4020676149"
-      ],
-      "msg": {
-        "id": 227507,
-        "canal": "lobaopromo",
-        "texto": "CAMISETA VELHA NÃO TEM MAIS DESCULPA\n👕\nCamiseta Malha Peruana Algodão\n💵\nDe R$ 69 por R$ 40,71 (-41%)\n👉\nhttps://meli.la/1ZMCq1E",
-        "foto": "https://cdn1.telesco.pe/file/l2sokB420jTWgas7hfcS12eeMNZOAmrjo0wcPnZurNh3rAKgCHvbQo6V2j1Fti64KkNly66yU3oxKnNo0CJ7cRz94_MU3uqDwVAKXPa9XiPgP8Uky2e1XiEqeNvN_ALne7M-Tc48E_U2h2TB8Vy53HLCOmwTPZJOEdS9RQ-DHPXvUzEqmGIGC7JPBZWz8Q0OfE5u9E_ELhFd5O2St3EfY5sm6iScp__m4Rg0qI4KAQtDXI7KDrJxmf0CWOoA9783yfeKMY5L0Pj_Gys4td8RRzmFnLD7SaqIa6Mz22HKE5d5a5qTVWiItO0jJO9idfju_XvCJR2JzJ0REUQQ1l1u4Q.jpg"
-      },
-      "quando": "2026-12-16T00:50:26.527393+00:00"
-    },
     {
       "dados": {
         "nome": "Perfume Nautica Midnight Voyage Eau De Toilette 50 Ml",
@@ -669,6 +578,29 @@
         "foto": "https://cdn1.telesco.pe/file/g2YPHBWnTyotLTZl_2II-uuOI1hAhp8Ikb_DtGAjWLvN80ACEG6dI37d45E0XzJ1l8BU_SaMR6o_kNtnvLmBaTWJ9eZpj7zyjV77YzAnbEHavqRB6MOa68kRmjG_Yf2SRTWjQT6odnVlfQ4c4QUUal_v-zIHPBKKDAHmFDy5yi01_ltLaEVwCBALmAsrV3BF_ENysn67HSdpGdbnt2k98mkWu2tXZ87ZjScwvTqGIWWM7LzHh_ryWwKyBPv39MlcXPb15B8IgWMdFhU02B3Hy2OO0FtAz7vkYm6Ec0WvjYufSZTlaOpTRVCjj6kHMtlJ6rpbEHKFF8iBkdQeMdYW-A.jpg"
       },
       "quando": "2026-12-16T01:20:19.714902+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Masculino Notável Eau De Toilette 50ml",
+        "preco_de": null,
+        "preco_por": 124.74,
+        "desconto": null,
+        "cupom": "AQUITEMCUPOM30",
+        "descricao": null
+      },
+      "chave": "ml:MLB80073075",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-masculino-notavel-eau-de-toilette-50ml-amadeirado-sedutor-assinatura-fe-alves",
+        "MLB80073075"
+      ],
+      "msg": {
+        "id": 72122,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Masculino Notável Eau De Toilette 50ml\nR$ 124,74\nhttps://meli.la/1yGfuGC\nUse o código: AQUITEMCUPOM30\nPERFUME AMADEIRADO PARA USAR NO DIA A DIA\nSeu carrinho merece desconto! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ToIiTT6kn6oM5fei4jExsyferSxZw5lVdfoiU7_N2pOSHyORQKNcq_xB2ZKXGQtHgd6NmJC836omYxukQK_M4_yLMr5l-gxkCG8AZZ8m07fiN0etYddjjQg6KXD3nEgfyXKQxWBJCIFQhs_TrKSkDETzkakYZJOAhVoj2WTT88gqWsQp16-xMBC4ClyDWNoqJajNf6yDe8jYkWDhrIwSnK6WTBCVaP_CmPArHoM3PFsvf-cZ04C3k2d8ljWSX_MHVKn7HLRl0Hn6WLJxHe15O_18Z9InE7UPNP5pQnHpoJxZpyfGCYyFerPIKz4TxlF_JypxlmCV9O5bSQt3IX2k5A.jpg"
+      },
+      "quando": "2026-12-16T03:00:17.109350+00:00"
     },
     {
       "dados": {
@@ -2460,7 +2392,8 @@
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
-    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00"
+    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
+    "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00"
   },
   "threads_postadas": [
     "t01",
