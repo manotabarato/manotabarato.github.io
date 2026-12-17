@@ -12,10 +12,10 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72545,
+    "promodeal": 72546,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202850,
-    "lobaopromo": 228316
+    "lobaopromo": 228319
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -353,7 +353,8 @@
     "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00",
     "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00",
     "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
-    "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00"
+    "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
+    "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -413,7 +414,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2809,
+      "lidas": 2810,
       "aprovadas": 1598,
       "postadas": 20
     },
@@ -431,17 +432,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4710,
-      "aprovadas": 2323,
-      "postadas": 154
+      "lidas": 4713,
+      "aprovadas": 2324,
+      "postadas": 155
     }
   },
-  "ultimo_post": "2026-12-17T04:00:30.011790+00:00",
+  "ultimo_post": "2026-12-17T04:20:16.137783+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -449,32 +446,13 @@
     {
       "loja": "amazon",
       "categoria": "barbearia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Camiseta Masculina Segunda Pele Warm Crew The North Face",
-        "preco_de": 499.0,
-        "preco_por": 169.0,
-        "desconto": 66,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU2740668803",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-masculina-segunda-pele-warm-crew-the-north-face",
-        "MLBU2740668803"
-      ],
-      "msg": {
-        "id": 228299,
-        "canal": "lobaopromo",
-        "texto": "THE NORTH FACE É ELITE\n👕\nCamiseta Masculina Segunda Pele Warm Crew The North Face\n💵\nDe R$ 499 por R$ 169 (-66%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/1Gmh6b6",
-        "foto": "https://cdn1.telesco.pe/file/OKu2l5_c-GQSWL1oqR3ozuO6nSUHCrK9tEV9PXvlrVuObpWRRqhQEMwUhfMyBBUMdtNW-_Wq36rGdexpZmM6f4gZ0j2KNslgd9jZ2OMXGeX3uqbB6dAHurd5f-4qE7EYelVvB0yN-ijDPWfZyMPdbVzxK1PipWiqJSJV0Il_PuaXQJxEDWWMpbVr17NQeprYEOly65uU8X1AmX51lNN12bRASrEN5ntemLhpET5fYieo3KKodFnaWWuE5GPZDfpck7UpAfC1NKaaHQdQQdwAgeXwXUirWN4q8WZRGqmgGnQLj8-Ctfp9_yvqWNIg3rXPKmivenaKWSHmgkENSwLVkg.jpg"
-      },
-      "quando": "2026-12-17T03:40:17.651947+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Masculino Hooper Under Armour",
@@ -1095,6 +1073,29 @@
         "foto": "https://cdn1.telesco.pe/file/mvWsG4Y5PVNPGtrgH93Bs0kD_P2beKSEl_FXR6lsacGEPbaGGNvPod76nsklstvCjdGlugibgCU-C9RBfogkXxxBdrtWkGx1UvSmI2s-Gd9ePp6R-qcsrMt0yPzsObIcw823gdfwl_u5qwCxJ_vnLkn15fq2iYENvaH71EnObAgKv6_F_C5impMGIfoJyNDCjzJ1dm9tuiM05J25zMusW-bM0lED1fU_g6Z-NagSNU-7RU9-vKAlvpebSRQD7fhqkhTgsRaglEtQfkSrfleTzuoKfufJpUVhsmAgoSzf5Yv6Lczgo3EVGDnFwg_UbCz6O87JzMrKyiPm0MFxGG_bpw.jpg"
       },
       "quando": "2026-12-16T22:40:16.237295+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Espumante Branco Brut Casa Perini 750 ml",
+        "preco_de": 84.0,
+        "preco_por": 40.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB18308304",
+      "loja": "mercadolivre",
+      "dado": [
+        "espumante-branco-brut-casa-perini-750-ml",
+        "MLB18308304"
+      ],
+      "msg": {
+        "id": 228319,
+        "canal": "lobaopromo",
+        "texto": "PRA COMEÇARO ANO COM ESTILO\n🥂\nEspumante Branco Brut Casa Perini 750 ml\n💵\nDe R$ 84 por R$ 40 (-52%)\n👉\nhttps://meli.la/2jN8JQF",
+        "foto": "https://cdn1.telesco.pe/file/eTKrPPliRI2VZU0jC3GpLr9-woP4QA99K4QXOpfekJ9YpOhlDyIHg8sz9hATIZGit5dW0V6iyzXrLiO7s2ZWZrpZsqpBAcjabyv9qWn_NArdSCBLa3dybICg6WnAsqFZQSjxhCX33-fbgwvapcK8sc3uHH0FQyPvlu485yw6X0Bc4CVYkZwvAk3KsNwG51Wirt8qCFRmm-tqcspx4Nc-9z_lSGy9GEDzBo0c_S_nIig4tBDMfJzGQMK8j2gPKKEn6jTQGch_GRTrkLq9TspykGx8te18g3Sbz-kkJRG7cEe-M2r3gKEVutxfq8DPSp4yUlAAxJCPt5PW4rehfEPFAg.jpg"
+      },
+      "quando": "2026-12-17T04:20:16.137783+00:00"
     },
     {
       "dados": {
@@ -2555,7 +2556,8 @@
     "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00",
     "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00",
     "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
-    "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00"
+    "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
+    "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00"
   },
   "threads_postadas": [
     "t01",
