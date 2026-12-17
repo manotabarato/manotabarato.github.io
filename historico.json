@@ -12,7 +12,7 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72552,
+    "promodeal": 72553,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202850,
     "lobaopromo": 228320
@@ -353,7 +353,8 @@
     "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00",
     "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
     "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
-    "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00"
+    "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00",
+    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -413,8 +414,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2816,
-      "aprovadas": 1600,
+      "lidas": 2817,
+      "aprovadas": 1601,
       "postadas": 20
     },
     "grupotempromo": {
@@ -433,10 +434,10 @@
       "desde": "2026-12-10",
       "lidas": 4714,
       "aprovadas": 2325,
-      "postadas": 157
+      "postadas": 158
     }
   },
-  "ultimo_post": "2026-12-17T09:00:19.110065+00:00",
+  "ultimo_post": "2026-12-17T09:20:14.795353+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
@@ -448,33 +449,10 @@
     },
     {
       "loja": "mercadolivre",
-      "categoria": "estilo"
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Monitor Gamer 24 Led 180hz 1ms Alto Falante Freesyng Curvo",
-        "preco_de": 1167.0,
-        "preco_por": 585.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3927911443",
-      "loja": "mercadolivre",
-      "dado": [
-        "monitor-gamer-24-led-180hz-1ms-alto-falante-freesyng-curvo",
-        "MLBU3927911443"
-      ],
-      "msg": {
-        "id": 228314,
-        "canal": "lobaopromo",
-        "texto": "TELA NOVA PRO SEU SETUP\n🖥️\nMonitor Gamer 24 Led 180hz 1ms Alto Falante Freesyng Curvo\n💵\nDe R$ 1.167 por R$ 585 (-50%)\n🎟️\nResgate o cupom por seguir a loja\n👉\nhttps://meli.la/17Mr9Ze",
-        "foto": "https://cdn1.telesco.pe/file/FLJ7I89haB9gMA7-ARto50P-uVXy6C0qKZdeyGNQ6M70DBGJFGT-NiU_G83BmQybwruYOhPatdczq82yLhkJp22xYzDOa5XAFJ7_D4Fk1p_tRbMOUulvmDdjEB05OQQ6u0QUIuIfG3LK0mq_kJKZXqZ0H-NTcEUckCt-MGPEI_zjzKAqqkG1H6YUwcOS1yiq2H3rYBhYgPIKOh6enFRtoJPpYJ6A8jYt1Oaa-SGCP-JF8T7gEfHGlAGzK9TMC-IZ3QHtEPyJ0CJwKGZqRns8uMqE-pqjY69kjrCV0teny4A49P43OZ3KzhY8DFo6pJuBoH19ZylNv204-h_yQdfgXA.jpg"
-      },
-      "quando": "2026-12-17T04:10:21.922294+00:00"
-    },
     {
       "dados": {
         "nome": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio",
@@ -887,6 +865,26 @@
     },
     {
       "dados": {
+        "nome": "Apple iPhone 17 de 256 GB — Preto",
+        "preco_de": null,
+        "preco_por": 5899.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GQW2J4SK",
+      "loja": "amazon",
+      "dado": "B0GQW2J4SK",
+      "msg": {
+        "id": 72553,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nApple iPhone 17 de 256 GB — Preto\nR$ 5.899,00\nhttps://link.amazon/B09ldTscV\nCELULAR PRETO PARA FOTOS E APPS SEM APERTO DE ESPAÇO\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/tbQ5K5gWK_X9f-u_L3eTaU19UU_xgKTJso5k6dpg8oF0qcUnOTHR0KUw_mBRKghiO0qkLdMwIS6LWKZMpxzxqs86eKRyYq0F3A-SCAeJcyLdlQQtqT37nSkZYO0RAE6pdfjzWCvIeQHHfJXb0PheBSnpjKKhcP-FI65G3TArx1oUqOgjl_Psg-W5VZAeHxjVZbFANXOYc5Z2YFi7bE7ZufBp7kCt3KDEkxPKJmLx9Byn7pusIN1arLZTrSuI8fR73_9mFDpftyAjX9tGRk6e9D7DPPk2HEc80RnXdDTbsuUmP0QqvxGDc7asTcRUQ00IIR3MShtdpOumYj7RJdN4kg.jpg"
+      },
+      "quando": "2026-12-17T09:20:14.795353+00:00"
+    },
+    {
+      "dados": {
         "nome": "Geladeira Electrolux Frost Free Inverter 484L 3 Portas IM7S",
         "preco_de": null,
         "preco_por": 4999.0,
@@ -1235,7 +1233,8 @@
     "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00",
     "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
     "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
-    "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00"
+    "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00",
+    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00"
   },
   "threads_postadas": [
     "t01",
