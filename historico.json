@@ -12,7 +12,7 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72554,
+    "promodeal": 72555,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202850,
     "lobaopromo": 228320
@@ -354,7 +354,8 @@
     "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
     "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
     "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00",
-    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00"
+    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00",
+    "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -414,9 +415,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2818,
-      "aprovadas": 1602,
-      "postadas": 20
+      "lidas": 2819,
+      "aprovadas": 1603,
+      "postadas": 21
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -437,7 +438,7 @@
       "postadas": 158
     }
   },
-  "ultimo_post": "2026-12-17T09:20:14.795353+00:00",
+  "ultimo_post": "2026-12-17T09:40:16.968282+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
@@ -445,34 +446,14 @@
     },
     {
       "loja": "mercadolivre",
-      "categoria": "estilo"
+      "categoria": "gamer"
     },
     {
-      "loja": "mercadolivre",
+      "loja": "amazon",
       "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio",
-        "preco_de": null,
-        "preco_por": 178.94,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CHJXCJTW",
-      "loja": "amazon",
-      "dado": "B0CHJXCJTW",
-      "msg": {
-        "id": 72551,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nHavit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio\nR$ 178,94\nhttps://link.amazon/B04fdvRsu\nHEADSET QUE CONECTA NO PC E NO CELULAR VIA BLUETOOTH\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/CBqJdYY8YgHJjO8Axjtpif9AIXQQ40RblhwQ3Y4Cf2mbs_1TWT9kWba-jhlrJLHsHHK8oXJdbQJfyEpUUo6EPARnuNvicf0vZjTK9ZD712oWC3ys9mbs5mZhYEcBNiB1fnrXHsrUylUV0uy7xk3UB41Bou5pDE8JWHHF_wf062MGiyvkZ1A2MNdOLuU1PT-3j4T0RDkFV-K1n3Yl2WFPhg-maDRw0yy42hE6iZaOyluZMOs0XsOYYOn01okbfFkdyYZkmwZlwv8meTmevJH0tLjw4PouVLdx3RlDy4od_s5l97XL8jKk3kGXBQC39eUZohtw6CgCqFjDobDL8qP2Gg.jpg"
-      },
-      "quando": "2026-12-17T09:00:19.110065+00:00"
-    },
     {
       "dados": {
         "nome": "Fone de Ouvido Bluetooth 5.3 soundcore R50i da Anker",
@@ -750,6 +731,26 @@
         "foto": "https://cdn4.telesco.pe/file/rlvkPZRASQHc93gXCK0A0kHNHB44zib28s1pgJlyVTBnS3fTfnjFjLfssru5YBn4-_YylEJu6fGg-a5gQyDn30VyFIdqTETd0pWaYYqt_KySNX5kVMbmmdZ9U4nKx_RuR6xGs-NX7P-SkSArpPjIK0qP_CIWSPIy5GI8WIJU9NHH-bROmnKXnJ8y2HeBjpBlCUHjsAYiDgLfTf1BAGEHFzLhNQEAFKyq9ad_vCTeyn6WBtzB5_ez9CgW_mZeCfE4fRf7PxnqAtx6QSPabck4ts3H4-F6uV_nG9xehJ3-3zx0u5Ch9ZUW81EPQK6ifZ2P0fukkvctJxA8mQTzfamdgQ.jpg"
       },
       "quando": "2026-12-17T09:30:32.693566+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Geladeira Hisense Frost Free Inverse 417L Bottom Freezer RB422 Inox 127V",
+        "preco_de": null,
+        "preco_por": 2796.7,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HCPBRCTT",
+      "loja": "amazon",
+      "dado": "B0HCPBRCTT",
+      "msg": {
+        "id": 72555,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nGeladeira Hisense Frost Free Inverse 417L Bottom Freezer RB422 Inox 127V\nR$ 2.796,70\nhttps://link.amazon/B08S0IEUu\nGELADEIRA INOX QUE GUARDA A COMPRA DA SEMANA\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Ex01m_8A_Gvkzcgl0k6tFodhHhfCZUDL4tYPrSRRfLt2MtORjXJ1JbzpMs5EZyAGvdi6eOWeeMQejuT8Z9UsCV8Eb7T9vfL40-c3C5yQ5neIFR8Ln4jY9WimqR4Pxk6LQAtK4U_yNCNhjwUpNKlVuFk4q6WN25Q3bfeJBYsWopA7Rbel2kIn95cl25TnmQ0Ipq_5mdPHjsn92xKmR1S26T1okMH9sqYSXHlHFou_WijOs6mdalwPLE6CVp1n1xXtytAGhVT1HJTVYdbmFvQo8TUbaV27xnPZB3CTKRIbOlgwMwMAPtVGpk5FDPdpZBD4COid_31FKPx85y62kHNhAg.jpg"
+      },
+      "quando": "2026-12-17T09:40:16.968282+00:00"
     },
     {
       "dados": {
@@ -1122,7 +1123,8 @@
     "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
     "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
     "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00",
-    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00"
+    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00",
+    "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00"
   },
   "threads_postadas": [
     "t01",
