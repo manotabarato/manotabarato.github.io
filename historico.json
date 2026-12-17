@@ -12,10 +12,10 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72537,
+    "promodeal": 72538,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202849,
-    "lobaopromo": 228262
+    "lobaopromo": 228265
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -350,7 +350,8 @@
     "ml:MLB54396974": "2026-12-17T01:40:17.639611+00:00",
     "ml:MLB21993307": "2026-12-17T02:00:18.602190+00:00",
     "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00",
-    "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00"
+    "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00",
+    "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -410,7 +411,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2801,
+      "lidas": 2802,
       "aprovadas": 1593,
       "postadas": 20
     },
@@ -424,21 +425,17 @@
       "desde": "2026-12-10",
       "lidas": 2729,
       "aprovadas": 1330,
-      "postadas": 51
+      "postadas": 52
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4656,
-      "aprovadas": 2285,
+      "lidas": 4659,
+      "aprovadas": 2287,
       "postadas": 152
     }
   },
-  "ultimo_post": "2026-12-17T02:40:19.511958+00:00",
+  "ultimo_post": "2026-12-17T03:00:30.661993+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -446,32 +443,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "churrasco"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tábua de Queijos e Frios com 04 Espátulas Madeira Presenteável",
-        "preco_de": 90.61,
-        "preco_por": 57.99,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:19798296471",
-      "loja": "shopee",
-      "dado": [
-        "1298416721",
-        "19798296471"
-      ],
-      "msg": {
-        "id": 202835,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nTábua de Queijos e Frios com 04 Espátulas Madeira Presenteável\n💵\nde:\nDe R$ 90,61\n🔥\nPor:\nR$ 57,99\n> COMPRE AQUI  ↓\nhttps://s.shopee.com.br/6q36v8FOQ4?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/QZr56qOI_aKmmVkTYmi3hDcg5jw03NL9gPzAtoGubypz39r8ONgq7jUsfn3Kb2Fm9_Kg1sbrWmntO7cQo65zzBgOd-Ki1JFXW0rK6KMJDJdNeBQyLufvnxy83tI8fyyxuxyR6kyLHx4rg9SOOIxhXqPeX_7XCJ8pglH0mdK-usVMdPdLw1BkEMgQQkgNwgl9H0LmEJlaf4AIwKxvak4YxR2yxhqHesai05jtzWe_kbxTIaZDlyRBf6s5cNFUTMhkfwz3Dv5ZOIGpFrXSawZO7M1VJHH9Nd0nDnYpLGbi1HnUppnQOkHbBWFVLNIul6yuX6P0pGY2R6kfNCEvG8be4g.jpg"
-      },
-      "quando": "2026-12-17T01:20:18.694874+00:00"
-    },
     {
       "dados": {
         "nome": "Top Whey 3w Mais Sabor Pote 900g Max Titanium Whey Protein 3w Sabor Brigadeiro",
@@ -1958,6 +1936,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 6 Pares Meias Lupo Cano Médio",
+        "preco_de": 103.0,
+        "preco_por": 55.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-990629441",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-6-pares-meias-lupo-cano-medio-esportivas-academia",
+        "MLB-990629441"
+      ],
+      "msg": {
+        "id": 228263,
+        "canal": "lobaopromo",
+        "texto": "A BOA PRO SEU TREINO\n🧦\nKit 6 Pares Meias Lupo Cano Médio\n💵\nDe R$ 103 por R$ 55 (-47%)\n👉\nhttps://meli.la/1dLMWT7",
+        "foto": "https://cdn1.telesco.pe/file/MToshv07g-Da_kzsiq5dC6L_N5WV2cecIep2GzH-bGvxOYpTO_gfhwhDJUNnvXl1peNZSErQmdbxsVtvCAxNEHpvqmAogF5Ws9nNAx_iX2RGGk0Bd91UBwB3fBgfsRCRslglm1KfQfqynnC8nKO7y2ZJSbmQPnunCT0hdhD6dRimPGaMrV1Vz2bay_7KcM7lIgviikdxDfGdvAbJp66_cp9K4u2sGoA_742Eddmd6VUcWpYvL1S1dMnxJs98BrwwwFueF1CNrluxOVypiZWE3km_HRV-WZ-Z4gZpfSis53lADAWX97RIF4ZS1VwQNnHBN6FbTLG71p1XhbTFRjTAOg.jpg"
+      },
+      "quando": "2026-12-17T03:00:30.661993+00:00"
+    },
+    {
+      "dados": {
         "nome": "Polo Piquet com Botão Polo Wear",
         "preco_de": 159.0,
         "preco_por": 69.0,
@@ -2199,26 +2200,23 @@
     },
     {
       "dados": {
-        "nome": "Kit 3 Camisetas Básicas Premium Algodão Masculina Lisa Slim",
-        "preco_de": 64.0,
-        "preco_por": 48.0,
-        "desconto": 25,
+        "nome": "Cotonetes Hastes Flexíveis Pote 150un",
+        "preco_de": null,
+        "preco_por": 9.97,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-5119953035",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-camisetas-basicas-premium-algodo-masculina-lisa-slim",
-        "MLB-5119953035"
-      ],
+      "chave": "amazon:B00EIMPZ1A",
+      "loja": "amazon",
+      "dado": "B00EIMPZ1A",
       "msg": {
-        "id": 228260,
+        "id": 228265,
         "canal": "lobaopromo",
-        "texto": "PRETINHA BÁSICA TEM QUE TER\n👕\nKit 3 Camisetas Básicas Premium Algodão Masculina Lisa Slim\n💵\nDe R$ 64 por R$ 48 (-25%)\n👉\nhttps://meli.la/1fTvfMe",
-        "foto": "https://cdn1.telesco.pe/file/Sy15zeOiCwl-sKTGew45eU0oFYj_UNF0IRa90VHEIXJCidxYJnDw3GlTkywrv0ag1RKgDXYG4rGRGvyk30tznynRXcTimDqSnis6WYcuiSxlwsdNqe2lYAUoxnRRuj3xIQQqPMv-N6S7zT8IHDe2Pc8jFNKN2wjCVNu954Ggp1Ng8UeMGNWVGqvqB2TMIZoi9lN-mHSnS5OybrMkolmDlVMHgxKeX181nbwH2Fmm20kc_mBOOiW4YJqfOc74ocNb0If_dROJU3KlTxOAAmIoQIEtOSWDcjkzsEqc73y4sNNfGJH2zHuCoXfDVmi9WgTyAmDtABa23p9CN0UaAWQzkg.jpg"
+        "texto": "LIMPA ESSA OREIA QUE TÁ PRECISANDO\n🧹\nCotonetes Hastes Flexíveis Pote 150un\n💵\nR$ 9,97 (mínimo 2un.)\n↩️\nSelecione \"programe e poupe\". Cancele quando quiser\n👉\nhttps://amzlink.to/az0kE5iKoKh38",
+        "foto": "https://cdn1.telesco.pe/file/ChulOp_PM-ng4385it8vDHt2dhOhaAwZ5rTLnD3vPPMNVQBZSDaO6uOWMJ-JncCNpznrmGJrUAJiNWz4d_zVloIxHhDiiTg7dQSUZFU9eYhSGYdUsEphmp6_rniU38XkZespHG-cBfGbhqld9UerojHqs1tcPPMIt6TZRwXLO3sxANPptD8x2VpCh2urTO3ku8Fea32sNEjAlBFW24uIhqwh-KuJeR-E2pFjCEjzqhec8M_NG6S0jMp5uy84YhD18HQ-Ue5EDr2fTRTjd8dUBTwKy_e-VAoHACQZH7pwWLC6baA6ci7h4RJcRkLLFnLVrnzE_3ibWKxHIxPtIOHcRA.jpg"
       },
-      "quando": "2026-12-17T02:50:19.750246+00:00"
+      "quando": "2026-12-17T03:00:30.661993+00:00"
     }
   ],
   "fila_postados": [
@@ -2543,7 +2541,8 @@
     "ml:MLB54396974": "2026-12-17T01:40:17.639611+00:00",
     "ml:MLB21993307": "2026-12-17T02:00:18.602190+00:00",
     "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00",
-    "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00"
+    "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00",
+    "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00"
   },
   "threads_postadas": [
     "t01",
