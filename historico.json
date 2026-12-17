@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15448,
+    "achadosdotb": 15450,
     "canaltechofertas": 14559,
     "cuponomia": 13061,
     "promocoesamazon": 555,
@@ -9,20 +9,19 @@
     "achadinhos": 58483,
     "ninjaofertas": 46769,
     "ofertasrelampago": 61977,
-    "ofertasdodia": 503719,
+    "ofertasdodia": 503722,
     "cupomorg": 612,
     "tudonapromo": 115131,
-    "promodeal": 72522,
+    "promodeal": 72523,
     "grupotempromo": 240148,
-    "grupodepromocoes1": 202804,
-    "lobaopromo": 228173
+    "grupodepromocoes1": 202810,
+    "lobaopromo": 228180
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
     "amazon:B0CRTYZG5C": "2026-12-14T23:40:31.530797+00:00",
     "amazon:B08VBXJY7P": "2026-12-14T22:40:30.285441+00:00",
     "amazon:B08C7VX6Q6": "2026-12-13T18:40:31.210445+00:00",
-    "amazon:B0G6QNXFG8": "2026-12-10T00:20:21.820263+00:00",
     "amazon:B004FGFB2W": "2026-12-10T00:40:21.089661+00:00",
     "amazon:B0GMYQN74L": "2026-12-10T01:00:26.804195+00:00",
     "amazon:B07FYNMF8B": "2026-12-10T01:20:20.416678+00:00",
@@ -348,7 +347,8 @@
     "amazon:B0D6NLHV8N": "2026-12-16T23:00:18.491504+00:00",
     "amazon:B0DCK1M2G2": "2026-12-16T23:00:18.491504+00:00",
     "ml:MLB66772165": "2026-12-16T23:20:17.527758+00:00",
-    "amazon:B09RFZ7DC7": "2026-12-16T23:40:16.672066+00:00"
+    "amazon:B09RFZ7DC7": "2026-12-16T23:40:16.672066+00:00",
+    "ml:MLB-4672569081": "2026-12-17T00:20:20.439715+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -366,8 +366,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1028,
-      "aprovadas": 304,
+      "lidas": 1030,
+      "aprovadas": 305,
       "postadas": 6
     },
     "nerdofertas": {
@@ -396,8 +396,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2296,
-      "aprovadas": 1280,
+      "lidas": 2297,
+      "aprovadas": 1281,
       "postadas": 78
     },
     "tudonapromo": {
@@ -408,8 +408,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2786,
-      "aprovadas": 1581,
+      "lidas": 2787,
+      "aprovadas": 1582,
       "postadas": 20
     },
     "grupotempromo": {
@@ -420,23 +420,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2684,
-      "aprovadas": 1304,
+      "lidas": 2690,
+      "aprovadas": 1309,
       "postadas": 51
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4567,
-      "aprovadas": 2233,
-      "postadas": 146
+      "lidas": 4574,
+      "aprovadas": 2235,
+      "postadas": 147
     }
   },
-  "ultimo_post": "2026-12-17T00:00:21.080188+00:00",
+  "ultimo_post": "2026-12-17T00:20:20.439715+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "barbearia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -444,6 +440,10 @@
     {
       "loja": "amazon",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
@@ -771,6 +771,29 @@
     },
     {
       "dados": {
+        "nome": "Serra Alternativa Elétrica Portátil 48v Com 2 Baterias 6500mah 3600RPM",
+        "preco_de": null,
+        "preco_por": 153.45,
+        "desconto": null,
+        "cupom": "DESCONTODOML30",
+        "descricao": null
+      },
+      "chave": "ml:MLB75726025",
+      "loja": "mercadolivre",
+      "dado": [
+        "serra-alternativa-eletrica-portatil-48v-com-2-baterias-6500mah-3600rpm",
+        "MLB75726025"
+      ],
+      "msg": {
+        "id": 72523,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSerra Alternativa Elétrica Portátil 48v Com 2 Baterias 6500mah 3600RPM\nR$ 153,45\nhttps://meli.la/2DqfcAA\nUse o código: DESCONTODOML30\nCORTE MADEIRA NO QUINTAL SEM LIGAR NA TOMADA\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/h4a6cQFs_XXfbnzP29XGoXa4Cc1pNignWNXoXW-peONUx662Gu-QIPZhXCtuKO0Kp4C-boiaaxykCsCAvo3ODTH_NNkGE7PjqgdTT0O286rQfoGY7SavUh_nzjWz6_q7f2pBM25LyU-aXMJapzbYC8_5DzN3cDjMCZWWvxxEGh3GJqn-YjDrryBX3rR9dqLaq2XYf1lEVN3pcVvtqkVa_MHwZZLTIJLb7NPI6xcfjxjAQ6Khu_BESKS5GQA97TQAEZlO0AfQV-ZIF9ov9MEzU-aBqBSjC6y3ZKucXeY3BbQMTyS1_MU7eM7jrpTgmfKYTcsaLYkGmMijLsoNREfHBQ.jpg"
+      },
+      "quando": "2026-12-17T00:20:20.439715+00:00"
+    },
+    {
+      "dados": {
         "nome": "Escova Rotativa Mondial Ceramica Tourmaline Ion 3x1 Erb-01 Rosa",
         "preco_de": 299.0,
         "preco_por": 123.0,
@@ -998,6 +1021,29 @@
         "foto": "https://cdn1.telesco.pe/file/CR_nzNFcoUDCYd1ZGICI671bRr1bUoitWci3hbZY26OhaRvbpej1VQCfFGbcWwUxT4ijLlgoES2bMR499SvxHx9jQz52K04uMkXPrO7Ss9-_pAg0BqZYOKc8OS38OtcfO3pqjvK24fhgKtlcqDseeTjfVriCAqSJnDbNVTnN7R3XDF4IxuJviXTh0rQg4vSEqxlmPzgofoqCS8Ipi190fMWFzDwabeNaGiwZ25tt038WyISF2ZsfSu8hRqKi8rFavTXMlKhePIWWsfh0_q-_g43EU8uvJXBUW2l-RcFwWVDpbUcNreQc-jwJ3PHsulM0vp5UIWBuoHeutbtKkGNM_g.jpg"
       },
       "quando": "2026-12-17T00:10:39.105822+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Relógio Inteligente Smartwatch Alexa Chamadas Bluetooth Novante",
+        "preco_de": null,
+        "preco_por": 184.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB66770755",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartwatch-novante-1284-sport-com-alexa-chamadas-e-gps",
+        "MLB66770755"
+      ],
+      "msg": {
+        "id": 202807,
+        "canal": "grupodepromocoes1",
+        "texto": "⌚\nRelógio Inteligente Smartwatch Alexa Chamadas Bluetooth Novante\n💰\nR$ 184\n⌚\nCompre aqui:\nhttps://meli.la/2XmMS7D\n⏰\nVimos esse preço às 21:10. Pode variar na sua conta ou região\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/ACeT3LFMsFRu8ZNNFybAf9gJ9W2O7kFfQcG1pHyL2ZwWTYhHukNScu6l17slQFzuXyHU8Zm4tel2K-34M9T0-wN2D3fcLB7idSaH9t67p_qmrVXewfPTUiE89Trv7nFVGHU5vPMPu2MigVkobJIFcF34vEABGL10VCkjoA5j2Uh779sh8x6spVJSPY6gJJmhO6EzkOpW7rkaoKNI-CHNRJUDDhpcn7WsOIWXEUO5HEHMvVrqDsZzdk1zSw18-KAZokoxSC46XfqzwynrwysUQrOX2xzUeRdSocnbODEP9pEuZqO1dP8wkFwNoP_OCcQOKnbAPHlKObSjdMhDHD4JCw.jpg"
+      },
+      "quando": "2026-12-17T00:20:20.439715+00:00"
     },
     {
       "dados": {
@@ -1254,52 +1300,6 @@
     },
     {
       "dados": {
-        "nome": "TESTO ESSENCIAL - Fórmula 60 cápsulas",
-        "preco_de": 91.0,
-        "preco_por": 36.0,
-        "desconto": 60,
-        "cupom": "LEVEAGORA35",
-        "descricao": null
-      },
-      "chave": "ml:MLB58582424",
-      "loja": "mercadolivre",
-      "dado": [
-        "testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas",
-        "MLB58582424"
-      ],
-      "msg": {
-        "id": 202614,
-        "canal": "grupodepromocoes1",
-        "texto": "PRA TURBINAR A SUA ROTINA\nTESTO ESSENCIAL - Fórmula 60 cápsulas\nDe R$ 91 Por R$ 36 à vista\n💥\nUse o cupom:\nLEVEAGORA35\n⚠️\nLoja oficial no ML:\nhttps://meli.la/28Wb9ia\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/P6Hg3DGthxCgnmrP5GGCYwaG90tB1tJhvaPdYVdzn1w3Xx33JpficpFLWCDldxeRv-PaBiL_SN_holUbGK3QupURep5VgtE0Jj2HbB9fHL1Mk9rjpxTSr12gvDfCZrpJwPRf1yT-_zPlHvQsJMzB_KFFh17MWT4v2YwlOGh4nwl2XNy2ifdBW2r-hIkT8Gp8OajQ8M3X34zXC_Vl1oKezArnBmQZAq9X5JAtEuFhE0Wq9u9j2BuJaAKxvlOD6L4Pi6GCypPAbxvQdAmmJ_cLpoykotbL2fcfMWYYALgxidHf1Oa5zThCTk299sGVNhByb2-1KCEKytHlgAngTlw3YQ.jpg"
-      },
-      "quando": "2026-12-16T18:10:40.099017+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
-        "preco_de": 59.0,
-        "preco_por": 20.0,
-        "desconto": 66,
-        "cupom": "LEVEAGORA",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4240314159",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-legging-fitness-zero-transparncia-cintura-alta-koenig",
-        "MLB-4240314159"
-      ],
-      "msg": {
-        "id": 202622,
-        "canal": "grupodepromocoes1",
-        "texto": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig\n❌\nDe R$ 59\n🔥\nPor R$ 20\n🏷\nAplique o cupom de 5% OFF no anúncio + use o cupom:\nLEVEAGORA\nou VOLTAAQUI ou VEJAESSAPROMO\nLoja Oficial Koenig no ML:\nhttps://meli.la/1zFegAY\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/hWyJ6xtUM1tK4saRbKmk7KhW-JOwqUEDD35r8I4S43yWhyZIMz3C0Q-26Nv2GrWQKzpxQycuyh4qPgB-uUIhkNxiyeIQO1FNBvYDrW1Mk5oxIPbFtd_qegU9vhfdox0t9LID2wr8jfTApp8Oh9JmVn640Q_ivjXT1Msl8eTiF5R5RWYYClzc5YDFAbOHsC7og3INWE5eTdBqCddewD-8i8j8BIN5wupCs9Hj6l8ceYiMMSAOCuCiA-pk3bHXK-gARm87M8cl4TxACTnI-2CXByK7NkFNvXQJNxVx4AevgL-9LjU-MR8ucZsWvVyxvdoN0OmYVuHmedeVtlr9isJmMA.jpg"
-      },
-      "quando": "2026-12-16T18:10:40.099017+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit com 5 Camisetas Dry All Black Alpha",
         "preco_de": 249.0,
         "preco_por": 108.0,
@@ -1432,6 +1432,29 @@
         "foto": "https://cdn1.telesco.pe/file/rtC8Nqv7z2xTD55vJ31PW5SoazJPO0fdd5viEz7mf66Q4jzEjfs6BISnI1q8sWst3jBGeiQscy9-nM4wF7AbdKzyfyJZIVPEdskJ9hpLP-jZl6CIS-5Zd1ZeiBxTtA0e-DHIPDSYzkn2n1zom2KdwLQ3Hljx61BRxkf3XrSpuJcrgibJUnOP_-34LIwBpCqVCIFmEM5vhhEpBspQd5TYHsBZ-9pn5AIS7mf615Wf2d8IyLjDvHKZms70jpsUHQtW3RrqJQNf1qEUNl8O3VYFkgQIPJGE2t0WHY4Fi3BabjNUCM-j34M1j352I_ryO9jjHBFKBAMSvKjpplQ0kZBymQ.jpg"
       },
       "quando": "2026-12-16T20:30:21.675677+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bandeja Folha 49,3CM Dourada  Centro De Mesa Decorativa MDF Casa Decoração Luxo Presente Elegante",
+        "preco_de": 55.8,
+        "preco_por": 27.9,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58219119071",
+      "loja": "shopee",
+      "dado": [
+        "766187556",
+        "58219119071"
+      ],
+      "msg": {
+        "id": 202808,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nBandeja Folha 49,3CM Dourada  Centro De Mesa Decorativa MDF Casa Decoração Luxo Presente Elegante\n💵\nde:\nDe R$ 55,80\n🔥\nPor:\nR$ 27,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/3VmesT1HWQ?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/FCh60sFOQ7Bo5rtC-gs9OciZfMdVd7EhEO1_hm_uRmdoL9BmBwJc3QhMxp99nEWwQLd63XTnE6FoowT8BaimxF7eLq-saxr_O-1ejPpas6QcOsdZdAUKbvA_aR670G1fr6Dp3o0YaKEjQ-va-VC5YfOJMUvfWbaajVvSkgT2TJqzM2yh1kI89a8X8eDm6cLGmp3eq8JN33tuVuQxRRFuQ3dc8XnIl347bZlzwlApJd6Bl3Gj0SXmB2wcVu_4yHR9ypmrRXQuWwrSosE0TM9-hAjnnLQb2r1vMKfW8gA8dqqUd7ELgvVfvsml_R1AlhYRxUXvFgHD3EdzFOuFdcjV6A.jpg"
+      },
+      "quando": "2026-12-17T00:20:20.439715+00:00"
     },
     {
       "dados": {
@@ -1955,6 +1978,29 @@
     },
     {
       "dados": {
+        "nome": "Jogo De Panelas 8 Peças Teflon Antiaderente  C Tampa De Vidro",
+        "preco_de": 226.68,
+        "preco_por": 140.54,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5295729524",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-panelas-8-pecas-teflon-antiaderente-c-tampa-de-vidro",
+        "MLB-5295729524"
+      ],
+      "msg": {
+        "id": 202809,
+        "canal": "grupodepromocoes1",
+        "texto": "Jogo De Panelas 8 Peças Teflon Antiaderente  C Tampa De Vidro\n💵\nDE:\nDe R$ 226,68\n🔥\nPor:\nR$ 140,54\nhttps://meli.la/1pecNif\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Kc4Cvm00R_uOZQreFXTOFYOQIqPIxFHcyx3tA9F4K2QbZALGqxYdY5dNkh4xmb2zPiatuoTUXm3xJe5pEL52nQBx3KhjqaopbwQthk35K2OKBSWlHfKSFtNE_CVaY2yx2TUyWFbTqr_bhSlJR4tNagyzka2H_I0CWo8n5TCqYjpmlll7phyi2FMbPo-u__kl4MirCMDDYf-qktGFnW1odozOBkTqCYn7Xyy200al_UBuWkNj5RyfR1Jo1Gr-AlpgNxij64Yu8k0f1FDGGtvXn0Jhj2ij6ZW-f_s1jJVdwYEatBnoRF2--UVgUmtD4zm6xF0JGqrtIIWfzaU4sAPaXQ.jpg"
+      },
+      "quando": "2026-12-17T00:20:20.439715+00:00"
+    },
+    {
+      "dados": {
         "nome": "Escorredor de  Louças Inox 2 Andares com Bandeja Grande para Pia Cozinha Pratos Copos Talheres Organizador",
         "preco_de": 178.52,
         "preco_por": 108.9,
@@ -2018,6 +2064,26 @@
     },
     {
       "dados": {
+        "nome": "Gillette Mach3 Sensitive 08 Cargas",
+        "preco_de": 69.99,
+        "preco_por": 37.99,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07F3CJZJW",
+      "loja": "amazon",
+      "dado": "B07F3CJZJW",
+      "msg": {
+        "id": 228175,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM TEM PELE SENSÍVEL E BARBA TEIMOSA\n🪒\nGillette Mach3 Sensitive 08 Cargas\n💵\nDe R$ 69,99 por R$ 37,99 (-46%) à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az0eTFe9SXMvL",
+        "foto": "https://cdn1.telesco.pe/file/R_9CSp0E07VSsed_l49oWZCz_LfXkdlBKA8ej91jSeClnXKKhhVRnr56Ay17RN3S-myM79qgR35IpUFtlr1lDrUizFQly_e_FiQjYzjn6XDzBuJRmK9ypWjhJaYpa05H1iUhNE4b0O_uCdUBoRM9VDWfwtusxbcmuuUM4JCL2cvFTfD-HLNTS3ToATBYQnlDycZfiuHSbO5moma80TgDO9yReh6F3hVE7kuJYw_TRCKWH9Ojwti8SYs0NYjHBq0cexGjy65aoRj4QEzRVe7Fdhbx2GjEigB8EwfM2K7Wwf47agAVuBBLAyxI4Ln-ZtiK03AkSy2djmGjjf7nzrYd_g.jpg"
+      },
+      "quando": "2026-12-17T00:20:20.439715+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor LG 24 FHD 24U411B IPS 144Hz",
         "preco_de": null,
         "preco_por": 476.0,
@@ -2061,6 +2127,52 @@
         "foto": "https://cdn4.telesco.pe/file/dsmG2qnYl996dlx8u6ggXhuKQE2gJtYXa4CEeJML4uQCvFr6IktMfIyR_lRRuFvzxBYOrVhitqDX0TqnF9A4RVFPn103w1HoWTPGIfbf0GVt06sQ59ybJ_RRHFZBb4lIJeA-Z2YBtbYuyBMr6LT6_K3N-RRuvNKBIwfK4oETNBwLd0kQxV74G8MWDXfc1dYXaU0YZoO2ufc58cMT0QdjL-W3Sps4hcj-_3NcHwKn-tLOtbXRPExg_vIKhsuPcrnCBtr1p61CmJaxx1jQrjX3KpSjm3xvP6o74rNnafu8iKAosNPPS1ZbDa9Mo7OZGUtox0v857YBPndiRKQ8WUCmpQ.jpg"
       },
       "quando": "2026-12-17T00:00:21.080188+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Macaco Hidráulico Garrafa 3 Toneladas Sparta",
+        "preco_de": 99.0,
+        "preco_por": 65.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB26838093",
+      "loja": "mercadolivre",
+      "dado": [
+        "macaco-hidraulico-garrafa-3-toneladas-sparta",
+        "MLB26838093"
+      ],
+      "msg": {
+        "id": 503722,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMacaco Hidráulico Garrafa 3 Toneladas Sparta\n❌\nDe: R$99,00\n✅\nPor: R$65,00\n🔻\n34% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1KmaR7o\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/klmq_LtwY0g51IgF4VNPwPKepGOIGWYbV9cpHwS8P-eTFhMeGC-SXYJQLhL26uykq630kmAVg4jQXWMYC8Eg_KiJ61amSstaMIrLlmDjUMiUifd2MYNJ81KG4cT6I81pLQNLscODo2rlp3b0GoikoWQY59N66UDjKj82_0Awo4RN5uRUtw30fQnUiaCeTOoCOz9REkSxYt9wtztJL2id2aH7ps--xwIUEueg2ZPdyTeUCn0kxb_lHFac1v3Fsmh3AK02xVXmNWJV3mTkcU-DFvl3syNEkpnaOK0R-Mir3EWzqzw3TWCCPMZ4Nn0_AG3UM4aI46Hn9iBLY8emT6NoQA.jpg"
+      },
+      "quando": "2026-12-17T00:20:20.439715+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Câmera Segurança  Prova D'água Infravermelho Lâmpada Externa 360 Sem Fio Wifi 2.4G",
+        "preco_de": 89.54,
+        "preco_por": 59.99,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23194236443",
+      "loja": "shopee",
+      "dado": [
+        "1284751573",
+        "23194236443"
+      ],
+      "msg": {
+        "id": 202806,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nCâmera Segurança  Prova D'água Infravermelho Lâmpada Externa 360 Sem Fio Wifi 2.4G\n💵\nde:\nDe R$ 89,54\n🔥\nPor:\nR$ 59,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/70MX2iaJxX?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/IUWBJ7CUjxYp_YJ8aYm1yxtAPs7K4X8IBVUDB9wmagMk-XafqHN_jPZjOpCi5vgq7VSGde58FBT2iAeMziORdMrE47q-3FA9frUCuoHSq-oYRl_kc6g32Xfn-hQL8hXPj6s9dL5wwCP4kL7qc-nNWbSpS_5KZ4q_clWoSeFMzQMA_UY_YrcIJ26obukA_pjF9vsXZD-oOfSunpvxD37Lm4W2jG69qmb7SV1rzcVuEEO1DsPT9N4mkyeSRreBF_J3UAx-zfi1-bkkN6Psj4DsIzYFQirD3PsQKF3qDzp4GLJoV3Uw_PliSU3MluqyjDOupUwtfivhbDYLBxuCX3KJUg.jpg"
+      },
+      "quando": "2026-12-17T00:20:20.439715+00:00"
     },
     {
       "dados": {
@@ -2144,106 +2256,6 @@
         "foto": "https://cdn1.telesco.pe/file/qwDrHVUVooLu8EDWKtGKtRbEV9f9nhe_eRsD3kbCqPShY40hwZBu5aKoS0Frk0i9PE-NHwyoViCvtfyZsCvK_eYMwVXm9Yo7OcAQWpYRqdN_-FtUR598y9DPy0CV_ADxeP5wv_nKkD63h7cuwoGg_kBpUKJnSFSuhxYmCFf4wOzcoQZGNdPFWc47wvkKkuv3uhcCSkTHVlxiVEUexz4WoKXjNbRuXTb9T8q3feJBOkIu4ngM4mRtQ92xQWN7pEu82SQBYEvmX-WL2i_zOScWCkiRJFKLKf4wg4wdzxH-9tnQQWlsC2Hcw3ItoG8pDlAAxhfJOi-2pW9pNnFXqdsIzw.jpg"
       },
       "quando": "2026-12-16T22:10:17.880923+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Refil Loção Hidratante Corporal 3 Ceramidas CeraVe 237ml",
-        "preco_de": 84.0,
-        "preco_por": 43.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CYVJYTDL",
-      "loja": "amazon",
-      "dado": "B0CYVJYTDL",
-      "msg": {
-        "id": 115103,
-        "canal": "tudonapromo",
-        "texto": "REFIL PRO SEU CERAVE\nRefil Loção Hidratante Corporal 3 Ceramidas CeraVe 237ml\n💵\nDe R$84 por R$43\n🛒\nhttps://link.tudonapromo.com/EUMGguZ9\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
-        "foto": "https://cdn1.telesco.pe/file/cTkSBAL3GqRZQzMBgWx08aTSaMvQtK68I46UNXZWXs1zlVjLlI9kt_e-p3vN41xTxLhk0cIh_Bg834qEuFYcnR58UofRKnTIqNhfgxSMv4Pm8luUEAVdachuY7_8Kn3j1Ci2oTx-3tNN1HWZBTuV6fJ4uU0osg4wRrYsrjXLwiPz4DTvRFxY7QE1JGsq6eq4Q68IwTGSssakgRy6Cq22wo030Ur1yYRulslPtofeL3USdTh5THvq6Do3q-Xl6b6xTUl_jslJaa8PRSKjviSvlnXY2bSx1B5R4xEa0Tl1p4mSEPqrYK8gWoIy1FvFONfbBZYJKBJXCPX_OCsDC8qJ1A.jpg"
-      },
-      "quando": "2026-12-16T20:10:21.788922+00:00"
-    },
-    {
-      "dados": {
-        "nome": "EA Sports FC 27 - PlayStation 5",
-        "preco_de": null,
-        "preco_por": 249.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HGGNZY3Y",
-      "loja": "amazon",
-      "dado": "B0HGGNZY3Y",
-      "msg": {
-        "id": 72470,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nEA Sports FC 27 - PlayStation 5\nR$ 249,90\nhttps://link.amazon/B04RJLGnN\nJOGO DE FUTEBOL PARA DOMINGAR NO SOFÁ DE CASA\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/No2O46K8OYRDmA-o_jNmAz_DZZL3r8GqkVrU482wWXmvIDB2_gxPsc79mJvI2LgRbrh38HJwtRN8FJWF6Zss6d83sRlzVMa8p3rV_AdJRvtnUW2RqKze7aRgCjuBjV0bIbT-SmUHQmzvX5a3UNfTvoyKCnR2NMjjtChtgC1Tap13NHYwXUkDeHG3Mch4FXE4_fNeAR6XJCI8GQFAamrk1qgUHGi2O1qrYzgsGaRqwD70TrGQqV26U428TiTFbUqacyufV8f7nNQpQPrl80xkE065VXctdtFbiAK9sTFnyYI3A8P3lZ1t8WNVO2__iQMX9olM6m-ZOOFis1cMcHH7dg.jpg"
-      },
-      "quando": "2026-12-16T21:50:25.268400+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Teclado Gamer Redragon Shiva 98 Membrana RGB ABNT2 com Apoio de Pulso",
-        "preco_de": null,
-        "preco_por": 149.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FKNL7Z2Y",
-      "loja": "amazon",
-      "dado": "B0FKNL7Z2Y",
-      "msg": {
-        "id": 202739,
-        "canal": "grupodepromocoes1",
-        "texto": "Teclado Gamer Redragon Shiva 98 Membrana RGB ABNT2 com Apoio de Pulso\n🔥\nPor R$ 149 no Pix\nLoja oficial da Amazon:\nhttps://cacadordelinks.com.br/p/2damulop\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/JQHDkg36CMlV6cyNNvtXcSQQcIl_ACcdpXCn7iTBLJDsRwR0MyQ46JHD5gXoUTRZCIEURAW_vJoY9jZY_44HsRpJs4c2r5s6Vqz0aSqO7_uzOa5IHbUt2V7g1r8Hmu60uOHZt7RQ55LK2QvxeW7ST8Ke3eZEHhv4p5_v5g8iaFJD5169Xah_zsKxpjgeqTtpfCxwY9jzJp7tuzswCm4YcQcRu1QjeeFb-sm1Kpq68mucmQmlnDYO-KNs-2Tp-_4sXnbJlnoG4ySK3a4r6dCKDRMGfNMbLTFDFK5fm0fvMrJG5AUM4kXTAexZE74DUlxDmXa2-gwMcH5SowseqQgNSA.jpg"
-      },
-      "quando": "2026-12-16T21:10:16.053348+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Gamer Redragon Griffin Preto RGB 7200 DPI M607",
-        "preco_de": null,
-        "preco_por": 73.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07GTTRBLV",
-      "loja": "amazon",
-      "dado": "B07GTTRBLV",
-      "msg": {
-        "id": 202740,
-        "canal": "grupodepromocoes1",
-        "texto": "🖱️\nMouse Gamer Redragon Griffin Preto RGB 7200 DPI M607\n💰\nR$ 73,90 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🖱️\nCompre aqui:\nhttps://cacadordelinks.com.br/p/4tvthrax\n⏰\nPreço visto às 18:01 na nossa conta. Na sua, pode mudar conforme região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/SHUoGSBpl3CLTAEO8wcztLL1CHsVaqvlQ8vdM347gIeJO-M0a-8rX1gvSSWDJV7bu-a6-_W1HSGt9MWvcyvvAspUuEWqA9zVYA-bnFCxUQxpng9N7vhtUvUNLtjH_M0GwfzdpRJ4wKhWaUOk1ijsI4LcJAK22Ww6WM1nqhV0Orcwdoxc2cp9lyaE5vGL11LkuJFAuHdM2y4JSGN6TINzDkgyjRi-VsEK6asiUSeaIsOgk8q6YxxlLHPj6bRc8TQyXQ78n94pD7F3GvhKU-iyy3pp6m3IWsFofFIKifqfRa97xvgq-qBK2stWzFTwuGmCGwSXYQ_caM97HjjP3mxlRw.jpg"
-      },
-      "quando": "2026-12-16T21:10:16.053348+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg",
-        "preco_de": 35.0,
-        "preco_por": 22.0,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HD2DR2YP",
-      "loja": "amazon",
-      "dado": "B0HD2DR2YP",
-      "msg": {
-        "id": 503698,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLava-Roupas em Pó Omo Puro Cuidado, 2kg\n❌\nDe: R$35,00\n🟡\nPreço comum. Já esteve R$22,00 em dez\n✅\nPor: R$23,00\n🔻\n34% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03QVO48m\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/N6j09_lT9Yrx-XD56gBAGxqQBZsTbln1-jcVbBg3XZAlRLGU2MXDlnGkutmPxTHNdNIVca6Gtz2dzSBh7sd-5x_xB1PnIZpYWHPICOCRvh19kmPIUt_n-pSruv2irpAMArRt3t9sZHXQal7yOyliI84CVKWSvZ8jXty5ZBt_zgfdbMkKM-91k1sLrszDoRTEzsqT2V7hV94XfTlE-jDBFV1N_PnSOrHQySNuInEWDCJvz8XnJembL86ZK5Nc1EGUNJ1RoxI81a3-H5Nw1HBO9U28ObY6XdCZ9OJSARzv3fYEQ60IxcRID9Gg3R3ukJJPbDCYTUzPf7rF7njfCYXmUw.jpg"
-      },
-      "quando": "2026-12-16T23:40:16.672066+00:00"
     }
   ],
   "fila_postados": [
@@ -2561,7 +2573,8 @@
     "shopee:48568273832": "2026-12-16T22:00:27.118407+00:00",
     "ml:MLB57473901": "2026-12-16T22:40:16.237295+00:00",
     "ml:MLB66772165": "2026-12-16T23:20:17.527758+00:00",
-    "amazon:B09RFZ7DC7": "2026-12-16T23:40:16.672066+00:00"
+    "amazon:B09RFZ7DC7": "2026-12-16T23:40:16.672066+00:00",
+    "ml:MLB-4672569081": "2026-12-17T00:20:20.439715+00:00"
   },
   "threads_postadas": [
     "t01",
