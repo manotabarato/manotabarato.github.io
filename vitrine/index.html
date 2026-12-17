@@ -130,6 +130,19 @@ let ofertas = [], lista = [], mostradas = 0, gerado = null, carregadoEm = 0;
 let filtro = "Tudo", busca = "";
 try { filtro = localStorage.getItem("mtb-filtro") || "Tudo"; if (!CHIPS.includes(filtro)) filtro = "Tudo"; } catch(e) {}
 
+// visitante que veio do anúncio (utm_source=meta ou fbclid) usa a tag de anúncio na Amazon por 24 h
+const TAG_ADS = "manotabarato-ads-20";
+let doAnuncio = false;
+try {
+  const u = new URLSearchParams(location.search);
+  if (u.get("utm_source") === "meta" || u.has("fbclid")) localStorage.setItem("mtb-ads", Date.now());
+  doAnuncio = Date.now() - Number(localStorage.getItem("mtb-ads") || 0) < 864e5;
+} catch(e) {}
+const linkCompra = o => {
+  if (!doAnuncio || o.loja !== "amazon") return o.link;
+  try { const u = new URL(o.link); u.searchParams.set("tag", TAG_ADS); return u.href; } catch(e) { return o.link; }
+};
+
 function card(o, destaque) {
   const zap = "https://api.whatsapp.com/send?text=" + encodeURIComponent(`Olha isso, mano: ${o.nome} por R$ ${brl(o.por)}\n${o.link}`);
   return `<article class="card">
@@ -142,7 +155,7 @@ function card(o, destaque) {
   <div>${o.de ? `<div class="de">R$ ${brl(o.de)}</div>` : ""}<div class="por">R$ ${brl(o.por)}</div></div>
   ${o.cupom ? `<button class="cupom" data-c="${esc(o.cupom)}" type="button">Cupom: ${esc(o.cupom)}</button>` : ""}
   <div class="ha">${o.conferido ? "conferido " + ha(o.conferido) : "visto " + ha(o.visto)}</div>
-  <div class="acoes"><a class="btn" href="${esc(o.link)}" data-n="${esc(o.nome)}" data-l="${esc(o.loja)}" data-v="${esc(o.por)}" rel="noopener sponsored nofollow">Comprar</a>
+  <div class="acoes"><a class="btn" href="${esc(linkCompra(o))}" data-n="${esc(o.nome)}" data-l="${esc(o.loja)}" data-v="${esc(o.por)}" rel="noopener sponsored nofollow">Comprar</a>
   <a class="share" href="${zap}" aria-label="Mandar pro grupo no WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a></div>
   </div></article>`;
 }
