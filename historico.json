@@ -12,10 +12,10 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72543,
+    "promodeal": 72544,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202850,
-    "lobaopromo": 228304
+    "lobaopromo": 228312
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -352,7 +352,8 @@
     "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00",
     "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00",
     "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00",
-    "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00"
+    "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
+    "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -412,8 +413,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2807,
-      "aprovadas": 1597,
+      "lidas": 2808,
+      "aprovadas": 1598,
       "postadas": 20
     },
     "grupotempromo": {
@@ -430,17 +431,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4698,
-      "aprovadas": 2314,
-      "postadas": 153
+      "lidas": 4706,
+      "aprovadas": 2320,
+      "postadas": 154
     }
   },
-  "ultimo_post": "2026-12-17T03:40:17.651947+00:00",
+  "ultimo_post": "2026-12-17T04:00:30.011790+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "churrasco"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -448,29 +445,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "barbearia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Aparador de Pelos Mondial Super Groom 06, 6W, Bivolt",
-        "preco_de": 169.0,
-        "preco_por": 89.9,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07G56XF47",
-      "loja": "amazon",
-      "dado": "B07G56XF47",
-      "msg": {
-        "id": 228293,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE JÁ SE CORTOU COM LÂMINA\n💈\nAparador de Pelos Mondial Super Groom 06, 6W, Bivolt\n💵\nDe R$ 169 por R$ 89,90 (-47%)\n👉\nhttps://amzlink.to/az0y65b0wXJqB",
-        "foto": "https://cdn1.telesco.pe/file/Wd7kH5FRB25B7uIRFXRu_nnBAxApnlMFWCx4EPCEznZXIA7NfJ5ZQjGPzjapHCnSib0QsiQfqbfvKiAoHWCeTVdlm3PT2DHhwpt_GnaLfGD491imqDQRDNf4048rIEMQtJWCIfVxCbPOT2Xd_I4lp0nwMAUIrCEaMgl7mWnAznITgBuqottRJymHAQGyPWqNU1f8JezgR__KrYjblSiwlAQWot2H0A2Ss7QcZK6VrjEJvX5C3AgjHVd9riyVTynSv5xJeIUD0NMDevsrPT0LMb3f2GeA8W5H5x7N3vp2VJcv_2B3d6olstdAKvNn2ieEmsh7Sv1cEedjN5tSxmHVhw.jpg"
-      },
-      "quando": "2026-12-17T03:40:17.651947+00:00"
-    },
     {
       "dados": {
         "nome": "Camiseta Masculina Segunda Pele Warm Crew The North Face",
@@ -585,6 +566,26 @@
         "foto": "https://cdn1.telesco.pe/file/gW8KMvoc_jyuUgJHAlgC9eEt3epym9MRCEGa08-CJLwxvMomFVySBrd6GEivBqkJrkvsy-ve_iTvpvhrcnOP8keZJVvnnJdYdBWu7cSb0k2owjMeNsq79HDquRqatDThfs5hBgyZ4cN3LRBunqGSaMEbod9O-2dweJWUq4hGFfrkcaeflZcbPHEHxx0o_3IW-v7EXrMhxhNMSrF01CzCQX3pOP6Yp_GbQkrdzOF40sMazn74iILvatw-EWqjvbLzOKb2iWSw6DGUJ3IT2ZRAzClp2LOmQHmur2TmLZE-wWp9SALFLv4xMb0SQ4f12Lr_L-B4_NSt-Kn4abEDxNjF0g.jpg"
       },
       "quando": "2026-12-17T01:50:20.680419+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone de Ouvido Bluetooth 5.3 soundcore R50i da Anker",
+        "preco_de": null,
+        "preco_por": 139.65,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0C7CQT9ZS",
+      "loja": "amazon",
+      "dado": "B0C7CQT9ZS",
+      "msg": {
+        "id": 228306,
+        "canal": "lobaopromo",
+        "texto": "ESSE AQUI NÃO TEM ERRO PRA OUVIR SUA MÚSICA\n🎧\nFone de Ouvido Bluetooth 5.3 soundcore R50i da Anker\n💵\nR$ 139,65 no Pix\n👉\nhttps://amzlink.to/az0QZs2612EAe",
+        "foto": "https://cdn1.telesco.pe/file/bpil9GOjzS_BmGFSejZ6LvgA0AXPdU9uMrYzsZOkjA67uiles5wcbRlGa8g3kqks32I0LEH-_jyFdsCcOfxsvY53LqEt-H9nR5KrtSRHJyZsIzh16kHF2hJTyzi2V9vuAwnv6XNE3w8J3I4ZsDs83zGWxIQ6Q2tmed-zaZQILgF1sA_zXVYlQlFR-OaAGriLh18ziur3QCbgcGbIfEL3_44NnlpiBxiSOLi54s0ecNG8_ptY0zqbUOg87erzmIEVY8o4QnxWACEEqSQx7_QyGa-GtSym5EVU5y5X3AHBqgFFqMMtBKdup4sAGye5sFHNvZFz1bo_o3JFzlNMc33phQ.jpg"
+      },
+      "quando": "2026-12-17T04:00:30.011790+00:00"
     },
     {
       "dados": {
@@ -878,6 +879,49 @@
     },
     {
       "dados": {
+        "nome": "Kit 10 Cuecas Boxer Lupo Poliamida Sem Costura Box Original",
+        "preco_de": 600.0,
+        "preco_por": 221.0,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3140941476",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-cuecas-boxer-lupo-poliamida-sem-costura-box-original",
+        "MLB-3140941476"
+      ],
+      "msg": {
+        "id": 228305,
+        "canal": "lobaopromo",
+        "texto": "PRA SE LIVRAR DAS VELHAS\n🩲\nKit 10 Cuecas Boxer Lupo Poliamida Sem Costura Box Original\n💵\nDe R$ 600 R$ 221\n👉\nhttps://meli.la/2AdjvPQ",
+        "foto": "https://cdn1.telesco.pe/file/SavX0gu6Pyf75UST_ldpfaHsGXGeLcSpvhgJdkArohxtHL5PXl_OnPQaXFVk1m5qIBmaXTzIT5oiszYcebzcoUnNPnT4Cmi6tDT_PQDUXkfIXoUZMBLOvBZbY3LGm6u0Dpcv6slznSFRcpBkwkEE4k9dFTF02qnMoIc2xcbRz8ciE_98aqyca6MYCp4adHTdHotfvchG2J1VkNBHSueTst119S081y_jlMWIHMBO0IaetgpZ7pP1CNTuEJ8I4PybXjPXysW9-vglc1DTUjyLlV4Z8rO6Ti1ZMKRJd9-oFhpeljYvBWiTi26hdYKdNCl6jnyn0Pk53jKPK4wkZeUNwQ.jpg"
+      },
+      "quando": "2026-12-17T04:00:30.011790+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Espátula para Confeitar Mimo Style 15x12 cm com Régua Medidora",
+        "preco_de": 29.0,
+        "preco_por": 14.8,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B076JLCYFR",
+      "loja": "amazon",
+      "dado": "B076JLCYFR",
+      "msg": {
+        "id": 228309,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE QUER BOLO COM CARA DE CONFEITARIA\n🍳\nEspátula para Confeitar Mimo Style 15x12 cm com Régua Medidora\n💵\nDe R$ 29 por R$ 14,80 (-49%)\n👉\nhttps://amzlink.to/az0qC1dEwpYIc",
+        "foto": "https://cdn1.telesco.pe/file/gXqnS-6PLLqt5mPFCwV3ywIQcBtRhX2A9S6Im7kvhe3_ahC46kMvkNNrvIUCU-wj5dzxnnqHdRY86JdpBFItCZqHWfBV5NSpliOQQse_bGMIxRcuxDK3PO5iw_qbN4WWnmzXBvETuF82eoTJax78fZdygouURKRmI3x_r_-WzclN8pPN0CJDUDx4JcpIJqcZNM2QEPC7JDlKXJof_wEeIYNX7jvA0ftUIFnxJbD-oqUhok0QjXtscDSDefy62a-gR6zsQkZ5fmBUYzT8nlqEQSkfBkak5_FEsmAjNDpcqeE5GAi8TEz0NZUCiZWqqpF_CxNaZktd4NJgUKe4WLKKxA.jpg"
+      },
+      "quando": "2026-12-17T04:00:30.011790+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cuecas Boxer Pack X2 Calvin Klein Masculina Mas1843",
         "preco_de": 169.0,
         "preco_por": 71.0,
@@ -1142,6 +1186,29 @@
         "foto": "https://cdn1.telesco.pe/file/CR_nzNFcoUDCYd1ZGICI671bRr1bUoitWci3hbZY26OhaRvbpej1VQCfFGbcWwUxT4ijLlgoES2bMR499SvxHx9jQz52K04uMkXPrO7Ss9-_pAg0BqZYOKc8OS38OtcfO3pqjvK24fhgKtlcqDseeTjfVriCAqSJnDbNVTnN7R3XDF4IxuJviXTh0rQg4vSEqxlmPzgofoqCS8Ipi190fMWFzDwabeNaGiwZ25tt038WyISF2ZsfSu8hRqKi8rFavTXMlKhePIWWsfh0_q-_g43EU8uvJXBUW2l-RcFwWVDpbUcNreQc-jwJ3PHsulM0vp5UIWBuoHeutbtKkGNM_g.jpg"
       },
       "quando": "2026-12-17T00:10:39.105822+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis De Corrida New Balance Fuelcell Rebel V5 Masculino",
+        "preco_de": 1100.0,
+        "preco_por": 682.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4826297130",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino",
+        "MLB-4826297130"
+      ],
+      "msg": {
+        "id": 228312,
+        "canal": "lobaopromo",
+        "texto": "NOVO BALANÇO É O MELHOR QUE TEM\n👟\nTênis De Corrida New Balance Fuelcell Rebel V5 Masculino\n💵\nDe R$ 1.100 por R$ 682 (-38%)\n👉\nhttps://meli.la/2HVjFme",
+        "foto": "https://cdn1.telesco.pe/file/UiX5IhWWbYvnPsR-ICFKdivZj26ApQfF3VMC90PNVJTaxKr3JfRQQXrioEFY4eI-o6c-QhnML6T_JLr70zE-T9_h3XGI1Ujh7VOrq-EcAXM1wwvmJFbT3lWNdAoN_5fl70UVwH_WfWTB_rmMoR46L4TDx8Q6xsWMPW74-j-MoV-gL5iJk_J3X39i5vKqHep1bZg_0sWFWEnB0OBI4vMmfIZdNNdLJykrTqCAfnZfrE2DycyXnaNaRyOpDYdSoEDSRgjW1Y0IzcWSugfpYiJWeXQSywQj0aw0b_UsHDNApDXtfgjLGaj3cD0C-W_7rVHwtT2T1ZAeiBRE2a5W_FRNWQ.jpg"
+      },
+      "quando": "2026-12-17T04:00:30.011790+00:00"
     },
     {
       "dados": {
@@ -1541,26 +1608,6 @@
         "foto": "https://cdn1.telesco.pe/file/TtsleGatL9fQAR1c_fE70GyLi38mcPckOuyS5x4s6X3QXML01sdRZRbYYQ-KzqyCxnLoEin87VBeTZDUFZN_vJohxZQ-vQLOwELcaEPHsEg2_-vJ6LJowPz8-lwsWYv9IMljyi2QnXSVGLGAtHazkZ4yiI5bcJsPJGGYXi1RTi7vDfTLmWNdXwUUNEfRQJVM0R-7gZ8QFCy1D7z9ii7PcTI7tgISr9bsXK03ylaCRCaKz_2UKNf3dMFnNRQFNM8db5Cq52WPv6D5dQT00YI1FmltTaEZAPr-hVJVm_pAetQr4z6I3IEGfdfHM5e_HLyescfLLVMAmUUpx0S5BdJGOw.jpg"
       },
       "quando": "2026-12-17T01:20:18.694874+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Rexona Sabonete Em Barra Multivitaminas 84G 6 Barras",
-        "preco_de": null,
-        "preco_por": 11.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BBSTXV9X",
-      "loja": "amazon",
-      "dado": "B0BBSTXV9X",
-      "msg": {
-        "id": 240141,
-        "canal": "grupotempromo",
-        "texto": "Precinho!\nRexona Sabonete Em Barra Multivitaminas 84G 6 Barras\n🔥\nR$ 11,99\n🔥\nR$ 11,39\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/XwmXfLhAGi",
-        "foto": "https://cdn1.telesco.pe/file/F2snEEPuRZGvxusw5XAUOIvZHSyP5tlm7PnHvlGv7mbD9I64NHzYyvJjf9QpFE0P5yNG0DKIZAgxQjPM8rLrzM1t5Wn-AMU3NpHOYLhHt00Stzciabx2Ml2HYgMjETqJCqtwpgPY8Jx_PNc0ZRDzFgTqLHFE21JzGJVkFJIZpF0Mr3dfk9NrsfbOKcuD2yWcF4_IsqfABit9MgTrHVBCv5eo7ZAPrxqpVUcwMxYmQXBiSuAgP4oTVgDaMCY1a117FX-BNfH46ei9k68RE3heUHRsbtZQeUWpEc4B8pkhdwgiH88Z6k_NuyFhaMXR72u1za0fQWiIQ8QPf0c9z8lUPw.jpg"
-      },
-      "quando": "2026-12-16T21:50:25.268400+00:00"
     },
     {
       "dados": {
@@ -2175,46 +2222,6 @@
         "foto": "https://cdn1.telesco.pe/file/TdlFOlQN2TiTmeAYEpk96knISoVZzy96bf1GqJ3oVbrUw4uV5h7r_pSLb068jp8vHCxOmuXPjHKsqqkl8UAhYUdoRj0X-pwFdj3orpLFmN_4MElvb86ciWgjAknxHtk-iO_PPvWmnc4qsxuovs106zMJGT38Ie0zsbCxKoqXVYWd7onn8dIIqJ07OmzSONEga7hWDxqPGJu10F9Igtg8fsfhN-yjPL9XcyAgQAX5sp1MP9A2ULwH5cPrt9lBOTt6UINMyoGXmICpZTkwW1nuIGTVGOfEFr983YdMJ8l-nT00G3e88Qdhl5c50_Q6hF_wWTcQJXkOoqcUMG3oBP4yhg.jpg"
       },
       "quando": "2026-12-16T23:00:18.491504+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cápsulas Dolce Gusto Achocolatado Kopenhagen Língua de Gato",
-        "preco_de": 26.0,
-        "preco_por": 16.26,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FDCLCBZB",
-      "loja": "amazon",
-      "dado": "B0FDCLCBZB",
-      "msg": {
-        "id": 228258,
-        "canal": "lobaopromo",
-        "texto": "CHOCOLATE QUENTE SEM SAIR DO SOFÁ\n☕\nCápsulas Dolce Gusto Achocolatado Kopenhagen Língua de Gato\n💵\nDe R$ 26 por R$ 16,26 (-37%) (mínimo 2un.)\n↪️\nDesconto de 15% na finalização\n↪️\nSelecione \"programe e poupe\"\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az03voT2MYF37",
-        "foto": "https://cdn1.telesco.pe/file/coAOb4CoUrQusKeHn67wXddTR_qrMx3jTgd4s78Ef5wIhTFm4_f3ozlhH0YvZsJKpVYmJi8oBH_PbhdJ81jmliLv4Wg99Rd0pVzSQxD-85aJ1olHB9i7ogufIhUm4FwCj2OnbDlcGEAWBBgI2AkIuaD1O4cNarbi7YyFvc702dIUmMvZbM2k-tutjeVBy7d0m2joOUvVFepzLvQ2AE1yFrM0ZdT0Q_XPnJGgyKhwZT2jmZJjvbFxGTovVt5r6zRs6kQakkVbxcNjwH_GR-YSFdgkbWjviaw6LFAUAYXBqwDdcSxexcSVhszRHuOygeko-Rf5ha4eJOA0DxjM_EalNw.jpg"
-      },
-      "quando": "2026-12-17T02:40:19.511958+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Selecione Programe e Poupe (cancele quando quiser)",
-        "preco_de": 34.89,
-        "preco_por": 20.23,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0043E2UW0",
-      "loja": "amazon",
-      "dado": "B0043E2UW0",
-      "msg": {
-        "id": 228185,
-        "canal": "lobaopromo",
-        "texto": "ACHOU QUE NÃO TINHA CHOCOLATE DE ADULTO NÉ?\n🍫\nNestlé Chocolate em Pó 50% Cacau Dois Frades 200g\n💵\nDe R$ 34,89 por R$ 20,23 (-42%) à vista\n🎟️\nResgate o cupom de 15% OFF no anúncio\n↪️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0qzUm2JwaGO",
-        "foto": "https://cdn1.telesco.pe/file/CDp8yF5w8aBxPeLqkjh8TiZ0AUYjq5Lxq-oxwHDVF802LqIDyqJu32CH1leZ0kNXGVq4SlpKU7QgvRwp0oiK4tTtHkVC6KuNeBWnvlCvS1-rOr4gOvb6xZK5_1XH6XMx3sb-59SPsFGwe3bj10amCM6FO7ZEzaSz53NOKsUQ99q_dVIktJuOMpwk9RcQ_olgz2rFeZKViq7t2eZpUPb0RLCnelT6rVuIbKOlvxR31GwAPtLlAnObsfWJ1TdVPs7iamlHnO5m2y2iEsTte0WW3tqIrX-uwsZ6YLDKhCeLd6eBPFxgIVwdbaa1-LUCVEQ1bQgOWZy4_CAN8UWWfy0UHw.jpg"
-      },
-      "quando": "2026-12-17T00:30:17.214275+00:00"
     }
   ],
   "fila_postados": [
@@ -2541,7 +2548,8 @@
     "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00",
     "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00",
     "shopee:19798296471": "2026-12-17T03:00:30.661993+00:00",
-    "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00"
+    "ml:MLBU5267725556": "2026-12-17T03:20:34.074458+00:00",
+    "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00"
   },
   "threads_postadas": [
     "t01",
