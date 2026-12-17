@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15491,
+    "achadosdotb": 15493,
     "canaltechofertas": 14559,
     "cuponomia": 13061,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160343,
+    "nerdofertas": 160344,
     "achadinhos": 58483,
     "ninjaofertas": 46775,
     "ofertasrelampago": 61988,
-    "ofertasdodia": 503949,
+    "ofertasdodia": 503957,
     "cupomorg": 612,
-    "tudonapromo": 115230,
-    "promodeal": 72684,
-    "grupotempromo": 240237,
-    "grupodepromocoes1": 203034,
-    "lobaopromo": 228514
+    "tudonapromo": 115234,
+    "promodeal": 72688,
+    "grupotempromo": 240240,
+    "grupodepromocoes1": 203043,
+    "lobaopromo": 228518
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -363,7 +363,8 @@
     "ml:MLB57490795": "2026-12-17T13:20:22.183649+00:00",
     "ml:MLB1023553420": "2026-12-17T13:40:17.031634+00:00",
     "shopee:23797127405": "2026-12-17T14:00:22.662622+00:00",
-    "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00"
+    "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00",
+    "ml:MLB36497174": "2026-12-17T14:40:19.921569+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -381,13 +382,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1071,
-      "aprovadas": 318,
+      "lidas": 1073,
+      "aprovadas": 320,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1007,
+      "lidas": 1008,
       "aprovadas": 505,
       "postadas": 2
     },
@@ -411,47 +412,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2432,
-      "aprovadas": 1363,
+      "lidas": 2436,
+      "aprovadas": 1365,
       "postadas": 83
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1443,
-      "aprovadas": 260,
+      "lidas": 1447,
+      "aprovadas": 262,
       "postadas": 9
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2948,
-      "aprovadas": 1673,
+      "lidas": 2952,
+      "aprovadas": 1676,
       "postadas": 21
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 1384,
-      "aprovadas": 662,
+      "lidas": 1387,
+      "aprovadas": 663,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2914,
-      "aprovadas": 1443,
+      "lidas": 2923,
+      "aprovadas": 1447,
       "postadas": 59
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4908,
-      "aprovadas": 2397,
-      "postadas": 160
+      "lidas": 4912,
+      "aprovadas": 2399,
+      "postadas": 161
     }
   },
-  "ultimo_post": "2026-12-17T14:20:22.867401+00:00",
+  "ultimo_post": "2026-12-17T14:40:19.921569+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "carro_moto"
@@ -459,55 +456,13 @@
     {
       "loja": "amazon",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis New Balance Flash V7 Preto Treino",
-        "preco_de": 600.0,
-        "preco_por": 269.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4149333934",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-new-balance-flash-v7-masculino-preto-treino",
-        "MLB-4149333934"
-      ],
-      "msg": {
-        "id": 228510,
-        "canal": "lobaopromo",
-        "texto": "DESCONTO INSANOOOOOO\n👟\nTênis New Balance Flash V7 Preto Treino\n💵\nDe R$ 600 por R$ 269 (-55%)\n🎟️\nCupom no anúncio\n👉\nhttps://meli.la/1Cqnnp7",
-        "foto": "https://cdn1.telesco.pe/file/qQOavZekBQYFeSKF-TOZI45UkEtFQK8AyX7MINcucW3NgO5fl6HIaEKzpxLLm-lZgqRJ_f0OqpMbXeTiofUk_rhT66p83v-6lppQBgiQp7eK9ZsAwkNG3IqJydkwr2gI_USZ5Q_QhPDhlbXdCLBFwYa-oimfKTwWTYH-F0iMaDJVW9pcfGAgTzvJ0uKIRhRYQSKXb25GMf0ID9MzyKWOLbuhHcTG2_YVxD-chKY2Q_0jtvHqS9w0WjAF6omudF8Y6UUwIfxMOvzX2cDL3eHuIkou-kcbN-yZnK__M7P_Q30d7MZpRt0VucNEHsWDSMIEzkWOAybpTqJXX-x3H5UGDQ.jpg"
-      },
-      "quando": "2026-12-17T14:30:25.249427+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Teclado Gamer Mecânico Royal Score Preto Warrior - Tc313",
-        "preco_de": 299.9,
-        "preco_por": 151.92,
-        "desconto": 49,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLB36497174",
-      "loja": "mercadolivre",
-      "dado": [
-        "teclado-gamer-mecanico-royal-score-preto-warrior-tc313",
-        "MLB36497174"
-      ],
-      "msg": {
-        "id": 228465,
-        "canal": "lobaopromo",
-        "texto": "BORA TROCAR O TECLADO VELHO\n⌨️\nTeclado Gamer Mecânico Royal Score Preto Warrior - Tc313\n💵\nDe R$ 299,90 por R$ 151,92 (-49%)\n🎟️\nCupom:\nDESCONTAÇO\n👉\nhttps://meli.la/1TcHL8K",
-        "foto": "https://cdn1.telesco.pe/file/Qvk4ngFfTqdVkPGlFU4FJLjnfKFb-w4z6SMDvMymfAVKksCXMurvlV763lNGBav6_AjuBvQUFmM6rug-PtT0BfoAWpEA-HLuKxT7SGi421CsuBNHM4prXtBEPJaiGHp8fV_qNPKwKwAKas_mKBw0C2gVREuct0130a80IumWW7pSPxufhfuA_HW713Td2w7JgC4hjDmAxBWtpNsYL4VffpEnX6ycqszfIlvF3pJG5T4Ng2z48kfqv7D5SSbhRRwbX6PftxtUd-bKSqv2AdZJg6WM0QbMQE-SlJtQ6peW6E644UzTI5d71j1BGGDqmpewo7u58IJyNosSn0abmqq3mQ.jpg"
-      },
-      "quando": "2026-12-17T13:50:15.992570+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Sandrini Aero Run (4 Cores)",
@@ -852,6 +807,26 @@
     },
     {
       "dados": {
+        "nome": "Kit com 6 Sabonetes Dove em Barra Original 90g",
+        "preco_de": 37.0,
+        "preco_por": 19.0,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07LFFGZ93",
+      "loja": "amazon",
+      "dado": "B07LFFGZ93",
+      "msg": {
+        "id": 503956,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 6 Sabonetes Dove em Barra Original 90g\n❌\nDe: R$37,00\n🟢\nMenor preço dos últimos 16 dias\n✅\nPor: R$19,00\n🔻\n49% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B04CnyFvR\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/h38xHTOo9R0e6a35qtc7xNzV5yDXtq9cr7lkYNEsY16COfyX0m_cNE2Tj3Lnd0OhkTByjsQOkraVskA5YMGf2KsRvPg7srwsi41r0v3_CVCEdognP6AgRcq5Xj6StO07Qwy9pE9hcdxJrSJ0888c702s8lbczAiyKAQFZYCD2ZH4iPcbYQ6pD2Hjad0K4U9im4hzNlbbE84F6akgxDwAPNHP-Ws0mfQlh2sUwc_JETLfwl0WqpDPk2P8awyIdqqoE7aX3zrfmilU9bdQkrUS7DrK28m9eqWbH0HKhoLSL3MMA75t3HvyUSpJIkuLy8nBPr7Ny1fjNiHGLJ4JrVrUbQ.jpg"
+      },
+      "quando": "2026-12-17T14:40:19.921569+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 5 Cuecas Boxer De Algodão Cordoba Masculino",
         "preco_de": 120.0,
         "preco_por": 31.58,
@@ -964,6 +939,29 @@
         "foto": "https://cdn1.telesco.pe/file/q5U7ptuQBo-7YipVJStm0ne9KyVP7qdY59F5bsb5FITfpJoV-pIc7g7u2x2oNUH2vxKrapiOcDd9LjUrPPVMePzduJik9kp5PFNs7nqcAczjhEuVAUuiMJQ1Zlc6467grvugQnWaf9-vB2V5S2mkw2nLukv4J9WPCzoDcoJLlDuiRcNhApnidmVPAUkVJDOUNP-Y_EmLeATeIqHOo2NfPx8APWhfw9AS6Owk_dsNLkxuraTxFtEn4e70DHzhZCPL7MbIEkuBlceyfsYC5RkrhxRAezx190c6HkcuC1JUe392TbK9xqJmqUdbx3NKeVsh-Z7gDsOMWCkMKkXZIkVNjA.jpg"
       },
       "quando": "2026-12-17T13:30:21.409096+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L",
+        "preco_de": 209.99,
+        "preco_por": 98.91,
+        "desconto": 53,
+        "cupom": "NATALCETAPHIL",
+        "descricao": null
+      },
+      "chave": "ml:MLB55232692",
+      "loja": "mercadolivre",
+      "dado": [
+        "cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-1l-hidratacao-48h",
+        "MLB55232692"
+      ],
+      "msg": {
+        "id": 203039,
+        "canal": "grupodepromocoes1",
+        "texto": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L\n❌\nDe R$ 209,99\n🔥\nPor R$ 98,91 em até 4x\n🏷\nUse o cupom:\nNATALCETAPHIL\nDisponível no ML:\nhttps://meli.la/31VzMzQ\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/WxFWaAadSe-U5zjAZySGEFilpg7HZf8HUAIvO9g2K3O1sIOhXF7dFHMNoGlejpaqrX-XsPOVr4bRfzTeRwRPdrs_BmRGRIqDZqGKgdqUctjzWF_KpN3Pc6l5TgV-uqC5k-TOQzPL2iveuMrRqW0l5oV1QBU63Hsr24PyAjMUM8rnA-5eXIH9B8Y1oky_3sKCqZTfWXHvVwk4AXm1QH7McmZEXGR6Rjy618iIj3FwackDQs-lz5uaRQzuhVF_pZ7s_2qSsw1ltseKmuhRE9j5hv7kbZ98Ng5NhCpSMPb_CI5Q2H-_YRLCWY02JqUjjwA0KWJgMVAHpr1jLeYJm0tMIQ.jpg"
+      },
+      "quando": "2026-12-17T14:40:19.921569+00:00"
     },
     {
       "dados": {
@@ -1128,10 +1126,10 @@
     },
     {
       "dados": {
-        "nome": "Sapato Loafer Masculino Couro (2 cores)",
+        "nome": "Sapato Loafer Mocassim Couro Comfort Luxo",
         "preco_de": 149.0,
-        "preco_por": 61.0,
-        "desconto": 59,
+        "preco_por": 71.0,
+        "desconto": 52,
         "cupom": null,
         "descricao": null
       },
@@ -1142,12 +1140,12 @@
         "MLB-4134976789"
       ],
       "msg": {
-        "id": 503906,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSapato Loafer Masculino Couro (2 cores)\n❌\nDe: R$149,00\n🟡\nPreço comum. Já esteve R$61,00 em nov\n✅\nPor: R$71,00\n🔻\n52% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1BByf9a\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/kCBtmZk4h_G81qYTJYOKZ1mlGv7NY0K3vlSEJdQanZDR7yelnH-IPMZxdMyacVrEppAZpR4_uwUOkbU1pColW-AkV4YMy1VL7BP1ETgIdYfZvxArnaXxZ41woaaad-0SFPO4bQIOnFmlxZYpxIBWRadfFWLb7w0VZC39x8yyzEQClqwY-ODtXvQohb1BpnT9vkaQPQhW1VooM9yGYBKmgNsRXWy3zaJac9AspqD6Z4gXhSUxomjj19U0K2O4tpVTlG0B81-WTvUrC1eW4s8fSafpQN1_b_EdRZsgiOitZWNtCV64lAslZvDoGyaBpZ8Ifr7hAonL7d-jmNi0zFAmGA.jpg"
+        "id": 203036,
+        "canal": "grupodepromocoes1",
+        "texto": "SAPATO PARA HOMENS SÉRIOS\n🧐\nSapato Loafer Mocassim Couro Comfort Luxo\n2 cores disponíveis\n❌\nDe R$ 149\n🔥\nPor R$ 71 no Pix\nCompre aqui:\nhttps://meli.la/2YY7VDg\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/cAHVLQpQxXTsPIZRFDFFvML_mKEuB66OZG7ZhgBVeUWFGtactoRtgjUdDynUrYOJL3BbWdtD0hw4ddiwrTIz5oGUeIpDOPPvnVHMJ21OMk-scObGR0Qk-CptF9T7Pt2UyCdCnLFwVbpJLjyaaLr02bQ-O1AUY6imO4kPyUWLQmJ5yG967wiPTQX7FBKtIv4MejBsqWxkDxA1e0Kh1P0C3Mm77zbDbzdtkxXs3qzVFiJUz4pXUH2dXX4IX_ko3cMJ_uyigiO4QaS6a4XnlGzc2ynzBigF-WQOcsPfuf4YfTA3CSDqxKvR3d-r2PhjGwU0qcIrDJKd6RuYrZnA6MrIfQ.jpg"
       },
-      "quando": "2026-12-17T13:30:21.409096+00:00"
+      "quando": "2026-12-17T14:40:19.921569+00:00"
     },
     {
       "dados": {
@@ -1197,6 +1195,52 @@
     },
     {
       "dados": {
+        "nome": "Jogo De Ferramentas 200 Peças Completo Com Maleta Soquetes",
+        "preco_de": null,
+        "preco_por": 70.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB35153376",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-ferramentas-200-pecas-completo-com-maleta-soquetes",
+        "MLB35153376"
+      ],
+      "msg": {
+        "id": 240239,
+        "canal": "grupotempromo",
+        "texto": "Kit essencial pra toda casa!\nJogo De Ferramentas 200 Peças Completo Com Maleta Soquetes\n🔥\nR$ 70,00\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/Ra83fqOyUp?r=1",
+        "foto": "https://cdn1.telesco.pe/file/QpthGWMEMNwMSc9G4bnG-hI6DatpW_NKiyJxWjOB-BxUg9XqfsV2qE84I3yMqmFqjC5MKr5R6R4xH1p6loTE5ytXXrFxFq67jtnY3AFHqMUS4pbY58f7xK1mwBv-bugVct2Yb1WNQBC5QWqaPrIrkbXVdGiMia9BJOxCVbuScjyKEYNIztDGEqkdo7xxXhGXBeljVaD4Eigmdk_uIXudi3oOG3oSU5zVg_Gt7l1Zmmyi0YN4gWNnyPP2CMkMRnmp0dqkOsl1CqyJB1--tBUksauzGLXCqw3JF3wvIOL3hLWyLPqz3pJCjQzlxZu8x5jOZUObRcOpDIL_hhMu5OU9xQ.jpg"
+      },
+      "quando": "2026-12-17T14:40:19.921569+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Response Runner 2",
+        "preco_de": 399.0,
+        "preco_por": 226.0,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5211249878",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-response-runner-2-adidas",
+        "MLBU5211249878"
+      ],
+      "msg": {
+        "id": 203040,
+        "canal": "grupodepromocoes1",
+        "texto": "Tênis Response Runner 2\n❌\nDe R$ 399\n🔥\nPor R$ 226\nDisponível no ML:\nhttps://meli.la/16vwbd4\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/EmGv4E5chNHkXjBkv6mAGIIq3ZDzCpFpLPYRSKRDpwHW5xUPjg2blvg6Z31SwA--CsOC5RDRJuZGxr3yMgUEhYC0VGWzN2OQ3n515_3MRcDp372_U5RaUCjeeyg_RCphxwdXQLpP-23DeTTxmvhGWGvNm4W-sGeT9WMRwdYM5DarTJW1GcNs62_i9xKj_3eY4qBJmU_RO_T52_Y6i78tfS7GmHmKFduk30TZ3LQTtaaSMWM90TC2JcTgPp2RidvU8fDXlxshv2ZkkdssJ6Qy6I4d1RLlWXn33fkMqybCGpjUPWWtO_4gEvPzrMD9KlDFo1H9f61AOQqqCoiBVgJIqA.jpg"
+      },
+      "quando": "2026-12-17T14:40:19.921569+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Masculino Banderas The Icon Eau de Toilette 200 ml",
         "preco_de": null,
         "preco_por": 162.22,
@@ -1215,29 +1259,6 @@
         "canal": "grupotempromo",
         "texto": "200ML!\nPerfume Masculino Banderas The Icon Eau de Toilette 200 ml\n🔥\nR$ 162,22 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/fTvzsknuTH?r=1",
         "foto": "https://cdn1.telesco.pe/file/i0Mhutm0ddvyyyBuZq_08UWf5J_RDYbZFnudK6ZTIss1W2dzxep3M8p7dd-9ae1IVvAputgr00oWpyhIN7-Gh4VjCerPotSIhSXK_JoQBSA4O-p-4Gz4jRBniGSWd8mVYvc-cUqIoWzlyJdtazKoOQ6eH76N2n506vt2oiC3U__AA97WIZZaST5-ZB3v27CBQJoZLrXmj5CqIUnjHTJhk9e9WOP2ed6YyvJ_dRADaIvF4SS8-N88JxueKggLRz1uJxBqcdOpoXIpq1vxhX3QUUeMaHy3yys5iNrGjjqVoiMJamaY59dqvCSKYRF1tRCbpqwp3GduAbiMe_Kzd9Qy4g.jpg"
-      },
-      "quando": "2026-12-17T14:30:25.249427+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Masculino Response Runner 2 adidas",
-        "preco_de": null,
-        "preco_por": 226.67,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5211249878",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-response-runner-2-adidas",
-        "MLBU5211249878"
-      ],
-      "msg": {
-        "id": 240236,
-        "canal": "grupotempromo",
-        "texto": "Adidas para os treinos! Do 39 ao 41!\nTênis Masculino Response Runner 2 adidas\n🔥\nR$ 226,67 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/JldfUKgxPQ?r=1",
-        "foto": "https://cdn1.telesco.pe/file/FMVegtkO8vuTZ0v8x0mLr7U3ngPyaXJlvutmTKVdP1GD7URff3-5lwgKcWPxJ3Q1ObOQzLF5GCCCIxOL78D7Nksm657XjCRzm6slCXpLrsT1NcgwhveH6qdg6BvV8GKFBLPm9kbJw6wr9O8ZekBANA1cCTNvc1e7WwSHvgVlWbmx7BFsXfp2tEqLtu4CtTF7y7V-FiXO_h5rI_QjGQYENM5ZHLkMxz-hvSzGIedUpJXD3C_HDyYdnPQQlEsjZ60RAZRAF9qdbLJWjLNJKyn29pYO2dyzbttBTiO8tUfr8virGGDkUoWVXCdmLbPFfXBt6l1FkIiXLnv-aJ8nbGtTMg.jpg"
       },
       "quando": "2026-12-17T14:30:25.249427+00:00"
     },
@@ -1812,26 +1833,6 @@
     },
     {
       "dados": {
-        "nome": "Pilha Alcalina AA com 4 Unidades, Elgin, Alcalina, 1.5V",
-        "preco_de": null,
-        "preco_por": 4.01,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0754KGXV2",
-      "loja": "amazon",
-      "dado": "B0754KGXV2",
-      "msg": {
-        "id": 240232,
-        "canal": "grupotempromo",
-        "texto": "Essas são alcalinas!\nPilha Alcalina AA com 4 Unidades, Elgin, Alcalina, 1.5V\n🔥\nR$ 4,01 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/7Myx99KfMJ",
-        "foto": "https://cdn1.telesco.pe/file/I4h28WGJAApwMa0nSO1VM4rJ09eX4pSdls2IqzakqDM_1np5uOgGJ-TqUoRplTMamoatKeitfmvuzA6RNGBI-PAPjXLNB_vcUZhFjTtnnb-kgUmBJYL8gdbATnCFQM5oPZ_80hZ2NkQgEa4KvjJ-0sUUvF0BEmb_FaG2RSbCPUunak2AQNClA3h8qTDFzg5l3JoIl-0TJIP6VXQtcT3HFotcfFcKEYpB5-ekgvyyK7deQPrDW-TyZsRqKuc3qo0mgtDlen6ip4Q1TxIoRnO3bnar6A_-Ve_ddrzaJagOz9hzugc1S_uouA-Kw4ZRJD610xyu8Pc14Ui-_k17rGyWJQ.jpg"
-      },
-      "quando": "2026-12-17T14:30:25.249427+00:00"
-    },
-    {
-      "dados": {
         "nome": "Detergente em Pó Finish Advanced para Lava Louças 1Kg",
         "preco_de": 83.0,
         "preco_por": 22.0,
@@ -1872,6 +1873,29 @@
         "foto": "https://cdn4.telesco.pe/file/E8Wq05uosdadV8f9PzplcJjL1tpInCJMGbUOxCurQ4SGtFaGds0S-tWf6i4irGYmOM5B5NRrmq4CZgY5hQzJVs_MU6xulQWT-vcBt6FybxHwId3EDSoVOS52U7d6E_BWqRSCGDFDN5CjbEWP3dLr5vkgAVoymHMb8ga6LqcDh3BpvRKjq4Yu5-BnM3p0d8mU-HiEqmynAL0eH_2FWYolUc8CSJUv7dfUOLD-wefia4HOAWT1zi4a1ntK0SVqG2cMXEDW8E-b2Ud2DmIS1lwEKzSyhchfWcmyhdkMQBhYAlMFVkz-ik4gi161nwrpnJdlTVatXP7c5ZxDsmTcnc8W6g.jpg"
       },
       "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 12 Pendentes Tambor Decoração de Pendurar na Árvore De Natal Guirlanda Tamborzinho Natalino Vermelho UD Enfeites Premium Luxo Agave",
+        "preco_de": 29.9,
+        "preco_por": 15.92,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB80592587",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-12-pendentes-tambor-decoracao-de-pendurar-na-arvore-de-natal-guirlanda-tamborzinho-natalino-vermelho-ud-enfeites-premium-luxo-agave",
+        "MLB80592587"
+      ],
+      "msg": {
+        "id": 203038,
+        "canal": "grupodepromocoes1",
+        "texto": "Kit 12 Pendentes Tambor Decoração de Pendurar na Árvore De Natal Guirlanda Tamborzinho Natalino Vermelho UD Enfeites Premium Luxo Agave\n💰\nDe R$29,90\n✅\nR$ 15,92\n🔗\nhttps://meli.la/2RGrXQM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/GUo7EEbbHuRXlR7tFI3Y_39_-3ffq2weKxebqTusDQW_Z8XI5mCuEH68lIM90tjAc4g2_t4-rmeKaStX3X_COEbMb397K1bZ-Oq3p5hMF0SB_GLFFnnIbW2zTrrfM-kLJIR4_c2v6tDPlv7P5t6_nnu1Cp4zqqWx53-NEp386k7V5PdA6j58f1JQOYfNuTivyfjwIexz5MgP_N4awOmrURDHsvV9-BfWYflVf5ucvTC-C_4W7LDQ-dZa_gzTpfj-k9NRC4Bbzw4-qTSqmBiHjk6AjhUNuCKd22dAy-HE4kdQDTbPI5-1eW2KaSp1Mhu1tlt_tiBImDW5axW5kwwNuQ.jpg"
+      },
+      "quando": "2026-12-17T14:40:19.921569+00:00"
     },
     {
       "dados": {
@@ -1967,6 +1991,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Com 3 Pares Meias New Balance Cano Longo",
+        "preco_de": 74.0,
+        "preco_por": 41.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4983153156",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto",
+        "MLB-4983153156"
+      ],
+      "msg": {
+        "id": 203027,
+        "canal": "grupodepromocoes1",
+        "texto": "PARE DE ANDAR COM O DEDÃO PRA FORA\nKit Com 3 Pares Meias New Balance Cano Longo\n❌\nDe R$ 74\n🔥\nPor R$ 41\nLoja Oficial:\nhttps://meli.la/14wyc6t\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/doN2u1pcFhENUDq3ZuS_Vxb8a7CFqw5wlJYXyh5hkgZcfJwOZQ6t86jKvFGOP0fZbJr0sz-7Gg1osDON4UFpuIVH_UpMDvNa28Xy9Wk8KTiivHvyIHTJPAGGErLNS6tbh_HwPF3JTSlkbIsu71MQfI5OV5bApdK6IuOmun-3rj6445D1_zUwfmJ3TzIC3tVCuCWLyxfaprUMRnq10oTILsZ6SDwKWHBA-CkNtsoxPK96M7pCU63Ya-TaGa6XeZMS-XvDD_v8orAZQ5o5If5Ud8VEiMF7zir271__zVRrUb2n3ix2mGKgtoKbD99LOnCGDJ1nXLRry4ZaXb1u6yjqXA.jpg"
+      },
+      "quando": "2026-12-17T14:30:25.249427+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ghost of Tsushima: Aventura Épica no PS5",
         "preco_de": null,
         "preco_por": 126.9,
@@ -2010,29 +2057,6 @@
     },
     {
       "dados": {
-        "nome": "Kit Com 3 Pares Meias New Balance Cano Longo",
-        "preco_de": 74.0,
-        "preco_por": 41.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4983153156",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto",
-        "MLB-4983153156"
-      ],
-      "msg": {
-        "id": 203027,
-        "canal": "grupodepromocoes1",
-        "texto": "PARE DE ANDAR COM O DEDÃO PRA FORA\nKit Com 3 Pares Meias New Balance Cano Longo\n❌\nDe R$ 74\n🔥\nPor R$ 41\nLoja Oficial:\nhttps://meli.la/14wyc6t\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/doN2u1pcFhENUDq3ZuS_Vxb8a7CFqw5wlJYXyh5hkgZcfJwOZQ6t86jKvFGOP0fZbJr0sz-7Gg1osDON4UFpuIVH_UpMDvNa28Xy9Wk8KTiivHvyIHTJPAGGErLNS6tbh_HwPF3JTSlkbIsu71MQfI5OV5bApdK6IuOmun-3rj6445D1_zUwfmJ3TzIC3tVCuCWLyxfaprUMRnq10oTILsZ6SDwKWHBA-CkNtsoxPK96M7pCU63Ya-TaGa6XeZMS-XvDD_v8orAZQ5o5If5Ud8VEiMF7zir271__zVRrUb2n3ix2mGKgtoKbD99LOnCGDJ1nXLRry4ZaXb1u6yjqXA.jpg"
-      },
-      "quando": "2026-12-17T14:30:25.249427+00:00"
-    },
-    {
-      "dados": {
         "nome": "Mouse Gamer Logitech G305 LIGHTSPEED Sem Fio Branco",
         "preco_de": null,
         "preco_por": 161.0,
@@ -2050,29 +2074,6 @@
         "foto": "https://cdn4.telesco.pe/file/O47gVSaPI4wZ5OgmU8Nizvo3SdglSH7bkH7TFd-KxWXsJg580wzLNytKxVsuvvMasNgoDwD6IbbfYfSEuvgfNsqkhuLbJo1sWgrvmKBxy0BuXEkoA0ZA_mMHZaGVtK0IYmMxlPlSSTdAWBPRabns-eiSLQ-j0onI_Imd017HymqA9-q-vUfKd_tveZ4Kgp_XQy5w7aEvjBFKvvg3d4eXI-ymlP2IUU2DF4Ggq3FkcKmYK_aXPPm1KoOsprRyYPYN8xf8x4V-Ue4ZOr3XWLw_25KvENxjovK2CHXZzCc_3tQWgFhmd-kwGyNtdUWkvnf6Gpv6VxUrBbBV9r8dU-zneQ.jpg"
       },
       "quando": "2026-12-17T14:10:21.381313+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2 Calças Jogger Tactel com Elastano Impulse",
-        "preco_de": null,
-        "preco_por": 60.86,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5044170500",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-calcas-jogger-tactel-com-elastano-impulse",
-        "MLB-5044170500"
-      ],
-      "msg": {
-        "id": 72679,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit 2 Calças Jogger Tactel com Elastano Impulse\nR$ 60,86\nhttps://meli.la/1m4gTHB\nCALÇA QUE ACOMPANHA SEU TREINO\nFalta pouco pro Natal! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/XN4DigFOhxrO3yipphrpxSRpczi6pcD7PomzmwRbrlIEuetQznWPM2QpmRv6guKfPPrx-DnYVtAROTosS1DQVIPn-fuqAXSxLz1YlEDDv1t5v4C96by8jd-6fKqVZVtUt4bQM_mD2XhvWkD7xmRDIig8LKcBh43NU0hSX1EDxFBhrjuNqvgfZCbwct6CX-98K4GqBgHX2xtnEcTblJpJFX9eL7Ja2z67_ALO1BiJ_h9kON0sRciBUsfmB_FAGWbMN9igY075y-9V9Geixn1IUdjPXT6q0WUidRDBVPRtzeL_VHthjwQ8yw9bEOAqCWrCNI14ckP30FXI0vkdr2Nn7w.jpg"
-      },
-      "quando": "2026-12-17T14:30:25.249427+00:00"
     },
     {
       "dados": {
@@ -2601,7 +2602,8 @@
     "shopee:52768536168": "2026-12-17T13:00:28.396619+00:00",
     "ml:MLB1023553420": "2026-12-17T13:40:17.031634+00:00",
     "shopee:23797127405": "2026-12-17T14:00:22.662622+00:00",
-    "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00"
+    "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00",
+    "ml:MLB36497174": "2026-12-17T14:40:19.921569+00:00"
   },
   "threads_postadas": [
     "t01",
