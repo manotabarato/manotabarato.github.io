@@ -12,9 +12,9 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72556,
+    "promodeal": 72557,
     "grupotempromo": 240148,
-    "grupodepromocoes1": 202850,
+    "grupodepromocoes1": 202851,
     "lobaopromo": 228320
   },
   "postados": {
@@ -22,7 +22,6 @@
     "amazon:B0CRTYZG5C": "2026-12-14T23:40:31.530797+00:00",
     "amazon:B08VBXJY7P": "2026-12-14T22:40:30.285441+00:00",
     "amazon:B08C7VX6Q6": "2026-12-13T18:40:31.210445+00:00",
-    "amazon:B0CPXZHF8F": "2026-12-10T10:00:31.680792+00:00",
     "ml:MLB44701480": "2026-12-10T12:00:27.901864+00:00",
     "amazon:B076N2S8FV": "2026-12-12T18:00:20.665526+00:00",
     "ml:MLB1019713876": "2026-12-15T16:00:22.274459+00:00",
@@ -141,7 +140,7 @@
     "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
-    "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
+    "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
     "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
     "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00",
     "amazon:B07LFFGZ93": "2026-12-13T10:40:20.111786+00:00",
@@ -415,7 +414,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2820,
+      "lidas": 2821,
       "aprovadas": 1603,
       "postadas": 21
     },
@@ -427,23 +426,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2730,
-      "aprovadas": 1331,
+      "lidas": 2731,
+      "aprovadas": 1332,
       "postadas": 52
     },
     "lobaopromo": {
       "desde": "2026-12-10",
       "lidas": 4714,
       "aprovadas": 2325,
-      "postadas": 158
+      "postadas": 159
     }
   },
-  "ultimo_post": "2026-12-17T09:40:16.968282+00:00",
+  "ultimo_post": "2026-12-17T10:00:22.231005+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -451,32 +446,13 @@
     {
       "loja": "amazon",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis De Corrida New Balance Fuelcell Rebel V5 Masculino",
-        "preco_de": 1100.0,
-        "preco_por": 682.0,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4826297130",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino",
-        "MLB-4826297130"
-      ],
-      "msg": {
-        "id": 228312,
-        "canal": "lobaopromo",
-        "texto": "NOVO BALANÇO É O MELHOR QUE TEM\n👟\nTênis De Corrida New Balance Fuelcell Rebel V5 Masculino\n💵\nDe R$ 1.100 por R$ 682 (-38%)\n👉\nhttps://meli.la/2HVjFme",
-        "foto": "https://cdn1.telesco.pe/file/UiX5IhWWbYvnPsR-ICFKdivZj26ApQfF3VMC90PNVJTaxKr3JfRQQXrioEFY4eI-o6c-QhnML6T_JLr70zE-T9_h3XGI1Ujh7VOrq-EcAXM1wwvmJFbT3lWNdAoN_5fl70UVwH_WfWTB_rmMoR46L4TDx8Q6xsWMPW74-j-MoV-gL5iJk_J3X39i5vKqHep1bZg_0sWFWEnB0OBI4vMmfIZdNNdLJykrTqCAfnZfrE2DycyXnaNaRyOpDYdSoEDSRgjW1Y0IzcWSugfpYiJWeXQSywQj0aw0b_UsHDNApDXtfgjLGaj3cD0C-W_7rVHwtT2T1ZAeiBRE2a5W_FRNWQ.jpg"
-      },
-      "quando": "2026-12-17T04:00:30.011790+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 10 Cuecas Boxer Lupo Poliamida Sem Costura Box Original",
@@ -545,6 +521,29 @@
         "foto": "https://cdn1.telesco.pe/file/TXkN1PFE3cuXEWFqtDSNY2hgNqCNuRCRUAgWnYH9bfoT4KKYXA2_rOtmzzGbBUnQFCQVjFM812iBhEdNpVFaSoq6lrW4A3QFkvR_uP3TcTPcX694K38s93CSO5cT9EraJVuAtbiSmDz2uKL9mfLqZ2inUTCSnX4AVyNw-XM6q3xn4-k4vtg5b5v0ILFsEpKtDU0OY_kjlRg5fNiSS46ATAK-ZmQc24buq61NFgFAhOx5fDn2flIbJrWbiJeWiHUZfK3KlK22Ucy-LpXebqunc32ADzD5wZa15jlbUgATk2iTEKZ4fRLoEvhZyzJ0E4G45Iw7rDCT_-I20aWmzxyjlA.jpg"
       },
       "quando": "2026-12-17T04:10:21.922294+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Luminária de mesa de vidro regulável vintage, luz noturna retrô ajustável para  quarto e escritório",
+        "preco_de": 260.9,
+        "preco_por": 173.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:51321252239",
+      "loja": "shopee",
+      "dado": [
+        "1006215031",
+        "51321252239"
+      ],
+      "msg": {
+        "id": 202851,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nLuminária de mesa de vidro regulável vintage, luz noturna retrô ajustável para  quarto e escritório\n💵\nde:\nDe R$ 260,90\n🔥\nPor:\nR$ 173,00\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/4qI36YWl9k?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Aaplr5sCv1m5Hm4ETfVsXFCc6XZJYG__JEn6SPx5c6qBdOKcCoN9rpAUPM6aYq_rZhy1sCq0NJyel-R0irfJkBAmXvMPfAcAywqK5tQFHu_Gd6hSjVddb8W5fyCkRljwfEgQWmzH0TT2uzdAsTmPq9wjWsUStGKYtdax8DBCxerXHm7w5PTf7QKyC2VI8WP58BSG5qUUCdI52yaCn7BLS37DcyzzbpR5RGKBKGVKQFcdtxkm4A5HOy9fh9VSJNHzaf1vq_Mdq9PdilU8GUjHEouTFgQQlScJrTMYbtNlHBVhpwh8A8PvovZW415h5-6BI_vYQkwdGIKpQ8Y2g3o3xw.jpg"
+      },
+      "quando": "2026-12-17T10:00:22.231005+00:00"
     },
     {
       "dados": {
@@ -824,7 +823,7 @@
     "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
-    "ml:MLB-4826297130": "2026-12-13T09:40:19.210677+00:00",
+    "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
     "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
     "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00",
     "amazon:B07LFFGZ93": "2026-12-13T10:40:20.111786+00:00",
