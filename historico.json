@@ -12,10 +12,10 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72541,
+    "promodeal": 72542,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202850,
-    "lobaopromo": 228292
+    "lobaopromo": 228300
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -226,7 +226,7 @@
     "amazon:B07G7KBWBW": "2026-12-14T19:20:18.643069+00:00",
     "ml:MLBU2977606495": "2026-12-14T19:40:31.396717+00:00",
     "ml:MLBU2977604675": "2026-12-14T20:00:24.896359+00:00",
-    "ml:MLB45863489": "2026-12-14T20:20:19.789709+00:00",
+    "ml:MLB45863489": "2026-12-17T03:40:17.651947+00:00",
     "ml:MLB40182826": "2026-12-14T20:40:19.884072+00:00",
     "ml:MLB-3872187252": "2026-12-14T21:20:14.478610+00:00",
     "ml:MLB50518142": "2026-12-14T21:40:14.554224+00:00",
@@ -412,8 +412,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2805,
-      "aprovadas": 1595,
+      "lidas": 2806,
+      "aprovadas": 1596,
       "postadas": 20
     },
     "grupotempromo": {
@@ -430,17 +430,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4686,
-      "aprovadas": 2305,
-      "postadas": 152
+      "lidas": 4694,
+      "aprovadas": 2311,
+      "postadas": 153
     }
   },
-  "ultimo_post": "2026-12-17T03:20:34.074458+00:00",
+  "ultimo_post": "2026-12-17T03:40:17.651947+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "shopee",
       "categoria": "churrasco"
@@ -448,31 +444,55 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Mouse Acer Sem Fio Amr100 Compacto Ergonômico 1600 Dpi Cor Preto",
-        "preco_de": 99.0,
-        "preco_por": 29.0,
-        "desconto": 71,
+        "nome": "Aparador de Pelos Mondial Super Groom 06, 6W, Bivolt",
+        "preco_de": 169.0,
+        "preco_por": 89.9,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07G56XF47",
+      "loja": "amazon",
+      "dado": "B07G56XF47",
+      "msg": {
+        "id": 228293,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE JÁ SE CORTOU COM LÂMINA\n💈\nAparador de Pelos Mondial Super Groom 06, 6W, Bivolt\n💵\nDe R$ 169 por R$ 89,90 (-47%)\n👉\nhttps://amzlink.to/az0y65b0wXJqB",
+        "foto": "https://cdn1.telesco.pe/file/Wd7kH5FRB25B7uIRFXRu_nnBAxApnlMFWCx4EPCEznZXIA7NfJ5ZQjGPzjapHCnSib0QsiQfqbfvKiAoHWCeTVdlm3PT2DHhwpt_GnaLfGD491imqDQRDNf4048rIEMQtJWCIfVxCbPOT2Xd_I4lp0nwMAUIrCEaMgl7mWnAznITgBuqottRJymHAQGyPWqNU1f8JezgR__KrYjblSiwlAQWot2H0A2Ss7QcZK6VrjEJvX5C3AgjHVd9riyVTynSv5xJeIUD0NMDevsrPT0LMb3f2GeA8W5H5x7N3vp2VJcv_2B3d6olstdAKvNn2ieEmsh7Sv1cEedjN5tSxmHVhw.jpg"
+      },
+      "quando": "2026-12-17T03:40:17.651947+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Masculina Segunda Pele Warm Crew The North Face",
+        "preco_de": 499.0,
+        "preco_por": 169.0,
+        "desconto": 66,
         "cupom": "DESCONTA",
         "descricao": null
       },
-      "chave": "ml:MLB45863489",
+      "chave": "ml:MLBU2740668803",
       "loja": "mercadolivre",
       "dado": [
-        "mouse-acer-sem-fio-amr100-compacto-ergonomico-1600-dpi-cor-preto",
-        "MLB45863489"
+        "camiseta-masculina-segunda-pele-warm-crew-the-north-face",
+        "MLBU2740668803"
       ],
       "msg": {
-        "id": 228287,
+        "id": 228299,
         "canal": "lobaopromo",
-        "texto": "SEM FIO É O MELHOR QUE TEM\n🖱️\nMouse Acer Sem Fio Amr100 Compacto Ergonômico 1600 Dpi Cor Preto\n💵\nDe R$ 99 por R$ 29 (-71%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/2uUJBSo",
-        "foto": "https://cdn1.telesco.pe/file/ZFH_w6MLNJlthjTudqWQ5IemYW_kBeeVgpm6oQUiBkagtBwREKUBaxhp-O3Gpeg00ja0WaNHu2eBcpAnRVPi1Vdp6Ogq50feyCXech5AC0DQl3_SOoaArGuLOuvbb92sbgz_Pw0-109xa8iaiE4q0RpTd7FuVpuK1-uRIUa268dYU_eY9SxzCi62GlikC8osE7i98ZoRd0I4VNg-WG-HYP6conBcfuR0XT3vdKzMtbwLVolK7QICmC9BmFd2Ghw3qEEg6Bk43nSjR7G0NRfC2OAfdZLfKT4JfycAhbLPzOBgK4ejRsRO9eoEmjxxdd7ncdcvcLR6AgHY-CsBU04VhQ.jpg"
+        "texto": "THE NORTH FACE É ELITE\n👕\nCamiseta Masculina Segunda Pele Warm Crew The North Face\n💵\nDe R$ 499 por R$ 169 (-66%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/1Gmh6b6",
+        "foto": "https://cdn1.telesco.pe/file/OKu2l5_c-GQSWL1oqR3ozuO6nSUHCrK9tEV9PXvlrVuObpWRRqhQEMwUhfMyBBUMdtNW-_Wq36rGdexpZmM6f4gZ0j2KNslgd9jZ2OMXGeX3uqbB6dAHurd5f-4qE7EYelVvB0yN-ijDPWfZyMPdbVzxK1PipWiqJSJV0Il_PuaXQJxEDWWMpbVr17NQeprYEOly65uU8X1AmX51lNN12bRASrEN5ntemLhpET5fYieo3KKodFnaWWuE5GPZDfpck7UpAfC1NKaaHQdQQdwAgeXwXUirWN4q8WZRGqmgGnQLj8-Ctfp9_yvqWNIg3rXPKmivenaKWSHmgkENSwLVkg.jpg"
       },
-      "quando": "2026-12-17T03:30:24.182518+00:00"
+      "quando": "2026-12-17T03:40:17.651947+00:00"
     },
     {
       "dados": {
@@ -743,6 +763,29 @@
         "foto": "https://cdn1.telesco.pe/file/Nc9hRrw5cIEFhJTBc2XKm_bYcEhA5P3yT3jSTN7dei0qWdR1zJZZAojyoXLpbZ2zCWV08E70jsPeTNGXnvHzefYqle610DytXEFS3nX3g24cFK8MlUbcBViKWiePDGuD4S9K4dUlLkVnyu3NRaZ_bQtHG9XXuN8YrI5sIWS_d4yf9Ya2AxvBL4ODqE--fh4SHtWaKHv01JrMBa6D7DdakL89FouWQso-H-AeAb2v_aLcC-qu9tPMnuoqxScocahNs8hnEjAqjS1v2btEaASXpp4d8Xe4zQwjMBEF0k4o5fcp8FVzizPM4DA-owT-u3GS8yrIiSW-yuiHXMZjYUMU2g.jpg"
       },
       "quando": "2026-12-17T03:20:34.074458+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mixer Bmx360 2 Em 1 350w Com Lâminas Pro Maxx Preto Britânia",
+        "preco_de": 187.0,
+        "preco_por": 85.0,
+        "desconto": 55,
+        "cupom": "DESCONTA",
+        "descricao": null
+      },
+      "chave": "ml:MLBU1158449916",
+      "loja": "mercadolivre",
+      "dado": [
+        "mixer-bmx360-2-em-1-350w-com-laminas-pro-maxx-preto-britania",
+        "MLBU1158449916"
+      ],
+      "msg": {
+        "id": 228296,
+        "canal": "lobaopromo",
+        "texto": "FACILITA A VIDA NA COZINHA\n🌀\nMixer Bmx360 2 Em 1 350w Com Lâminas Pro Maxx Preto Britânia\n💵\nDe R$ 187 por R$ 85 (-55%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/27Mz9sj",
+        "foto": "https://cdn1.telesco.pe/file/EByrWZKRiCUJFEnDFg9auxqW0CUrTubOTzkc0bIZgPulke1dvbB-X3KunxYq0L4HpbRdebO_5Q85z_MVSHByOqsMcy2Z2pCj00pd2T33n1DKXeBWgcRfhvLZoKSy7WXoLx-3ACXIQ0U4FwNRDPO9ZQayEeBqTwo8OWjw6hYFoiP-AaVx6zkRJU7EquFPjnvcwnYbidO3XnwPjprSvhA4YHHyMW75wVK3nUO_R84IZHUPWwTpYGW_0J1TqtKcsIp4G68WDwxDY6dp_p0NnLvtXeuow9Rkwt9y-CXK1NXpEL-quouvyXkRmk33afKNxG0u9DzX4rXkeLNtTZ5RRrIABA.jpg"
+      },
+      "quando": "2026-12-17T03:40:17.651947+00:00"
     },
     {
       "dados": {
@@ -1320,6 +1363,26 @@
     },
     {
       "dados": {
+        "nome": "LEGO Creator 3 em 1 Câmera Retrô",
+        "preco_de": 199.99,
+        "preco_por": 112.99,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CGY3FHDR",
+      "loja": "amazon",
+      "dado": "B0CGY3FHDR",
+      "msg": {
+        "id": 228295,
+        "canal": "lobaopromo",
+        "texto": "PRESENTE DE NATAL QUE ADULTO TAMBÉM QUER\n📷\nLEGO Creator 3 em 1 Câmera Retrô\n💵\nDe R$ 199,99 por R$ 112,99 (-44%) em 3x\n👉\nhttps://amzlink.to/az08AtxgFkzNs",
+        "foto": "https://cdn1.telesco.pe/file/kli0vFzzyZz22znJVKSRZ0NV9vy2G7CFE2ji-ZWPrLPjaYEepPbXGsN0pYMjc5FfGT4gT0kywJvvyRD__EzWThu5nYh023qBoMpctuwVy-SOgLFUQ2sfqMcwh7wbghnOU6PsHo-l8oe1CJ1LhHelYMmXG4olSq8U6vG4_Mzw0bilkY0IlAuCJkdKDoNvJJGN9W_2jtDjux-BS9H7hFPBmuU86aE0wZ8LW-iwGGq9Wzpi73GngpfPAOoQ7WqafcU42-k-FmnoehCymhziIrLYDKOJbAnXXCf-xf_KCNLvRZ8N3EmcfDLrFZy_6UuKvHcDE4rj0ErXaTrmdA7DMQLonA.jpg"
+      },
+      "quando": "2026-12-17T03:40:17.651947+00:00"
+    },
+    {
+      "dados": {
         "nome": "Bola de Futebol de Campo Penalty Storm N4 Xxiii",
         "preco_de": 175.0,
         "preco_por": 84.0,
@@ -1584,6 +1647,26 @@
         "foto": "https://cdn4.telesco.pe/file/U15PyF28wYLHTia8Asy0MfoLbQtIMqiIz_041jyFU8IBsKwYSP1nNX4erLnMs1VYD-fJ5OPJalYvgZD5fzWGWiGkTT0wkMBLWmGzexmsL6Lk4a0It1okl3sYchjynY0iXPv-i7-usu3g70Ne8evVaZLtsjCWRrBg-YbPFi04OViLQVmiB_8XyCKevpD80n5VeBEff7kfu4VPqCE48zEu7D-I8SXJVxOYzzpe-GwDl0HbWuNe4_2wKxKQHwP5Hf9VpRTG32VSpIJb_A9LQ07FDqjrmsPbgYwHiFTagEMHNiRrCMwcXBnjXaQl0vOdwcvleukhUxFa4cY1CLoDHIitVw.jpg"
       },
       "quando": "2026-12-17T02:00:18.602190+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone OPPO A5 256GB 6GB Ram Bateria 6000mAh 45W 50MP Roxo",
+        "preco_de": null,
+        "preco_por": 1107.28,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FTGDNGRL",
+      "loja": "amazon",
+      "dado": "B0FTGDNGRL",
+      "msg": {
+        "id": 72542,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartphone OPPO A5 256GB 6GB Ram Bateria 6000mAh 45W 50MP Roxo\nR$ 1.107,28\nhttps://link.amazon/B0bT1hBXq\nCELULAR ROXO COM ESPAÇO DE SOBRA PARA TODAS AS FOTOS\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/WIsvE5bYw2w9tGCQcqlRD6Acn7W_RWINj3di7EJrv_meBd2dS16L5RVYNOYne6UcpapnRqb6LjJq9ngM_Ooc6Y0lOLx15rJN7845izshMqe86cTwDudJyA4W1D2IZWkdCqjUbXqaJrGBrRg24eUCMOGU7455rfWhKpfqMK9RboHeKKLBIo6aE2aF65bfHofbFixZoRh4IIvx0HlkK-aQY_SBrRa30gF_exPnuPI8NPybDYR9KI266l-f24m8i_DTgawwquxYIXNU-svWVJnIah37Vd6zEDXujCcbD_IKV8O0W7oedM6RlpN2OUXTiIC6LXiZUxupWK-4N989bfimzg.jpg"
+      },
+      "quando": "2026-12-17T03:40:17.651947+00:00"
     },
     {
       "dados": {
@@ -2138,95 +2221,6 @@
         "foto": "https://cdn1.telesco.pe/file/CDp8yF5w8aBxPeLqkjh8TiZ0AUYjq5Lxq-oxwHDVF802LqIDyqJu32CH1leZ0kNXGVq4SlpKU7QgvRwp0oiK4tTtHkVC6KuNeBWnvlCvS1-rOr4gOvb6xZK5_1XH6XMx3sb-59SPsFGwe3bj10amCM6FO7ZEzaSz53NOKsUQ99q_dVIktJuOMpwk9RcQ_olgz2rFeZKViq7t2eZpUPb0RLCnelT6rVuIbKOlvxR31GwAPtLlAnObsfWJ1TdVPs7iamlHnO5m2y2iEsTte0WW3tqIrX-uwsZ6YLDKhCeLd6eBPFxgIVwdbaa1-LUCVEQ1bQgOWZy4_CAN8UWWfy0UHw.jpg"
       },
       "quando": "2026-12-17T00:30:17.214275+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whisky Johnnie Walker Red Label 1L",
-        "preco_de": null,
-        "preco_por": 74.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B004Q47N5G",
-      "loja": "amazon",
-      "dado": "B004Q47N5G",
-      "msg": {
-        "id": 503702,
-        "canal": "ofertasdodia",
-        "texto": "💥\nWhisky Johnnie Walker Red Label 1L\n✅\nPor: R$74,00\n🔴\nAcima do preço comum (R$66,78): se puder, espere\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0htbLsVP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Y8lDU_n_zDA5G3IFPhOuFUlMVxfEJWNP94NE-G5-BgjTzahHvzxJ5k6P_rpr3SHfcsMTx4P8Ul92BwE3PIw0R1UQw7e0cvbwseSjgIllSJ8jm5Yw6MSU2AofYEEyQLCqIsQQL_LN-DYMYSuwF3Ku0v9ItLsEgASC8CcaiO_oW9RRpmQy1l3mEeDLXQLqu_pfMl2we9ou6P06LSUK3tD3UKUqtwym_n4iAj9V2qarjww2pNF5HS1LUBnsTNztctL1PDJDgqFWRfMec0V5IFM7tmqYASI89yF_OYtq48eTSTN7YI-gA1j6Nw8oAP7BRjUP-DGwTEPSAl28lxsLKEilqg.jpg"
-      },
-      "quando": "2026-12-16T23:50:18.361788+00:00"
-    },
-    {
-      "dados": {
-        "nome": "etaphil Loção Hidratante Corporal e Facial para Pele Sensível",
-        "preco_de": 134.0,
-        "preco_por": 74.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB20772474",
-      "loja": "mercadolivre",
-      "dado": [
-        "cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-473ml-hidratacao-48h",
-        "MLB20772474"
-      ],
-      "msg": {
-        "id": 228238,
-        "canal": "lobaopromo",
-        "texto": "PRA MANTER A PELE SAUDÁVEL\n🧴\netaphil Loção Hidratante Corporal e Facial para Pele Sensível\n💵\nDe R$ 134 por R$ 74 (-45%)\n👉\nhttps://meli.la/2D3w3zM",
-        "foto": "https://cdn1.telesco.pe/file/hHZGWQsJS2IjLrxqIIOczMqyI5fuvjwwRswiXnIno2cc_4Bw_jRYp1G95xqj6C-IPiV32zCB04hCUhWYjJRI4XuEnV8jA55PDQ_8Z3l5nNwuPWMZ-bfVTDRraIteUd0uJDNIxaOlYYlCAS9IBRcG3cFvtssFb_reySNExJOliO4oG1Zk9lKzE8KX5WiUK8QgV_lBqvn5eP0kqJwxxvGa6NDVT6vUYxCjVZEe0_eTCQfDFyXz-1LlVtefa9Y9wA2N45ApxaOkfs8T43Kyqgvqn586knPgIQ3nlRPVer8KVKilLteN2CbpBrF1A0cAUsB3vW5X0FcLmx0KR2m3HTGa1Q.jpg"
-      },
-      "quando": "2026-12-17T02:10:30.682701+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-        "preco_de": 110.0,
-        "preco_por": 62.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5396883034",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger",
-        "MLB-5396883034"
-      ],
-      "msg": {
-        "id": 228252,
-        "canal": "lobaopromo",
-        "texto": "A FAMOSA CALÇA DE SHOPPING\n👖\nCalça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger\n💵\nDe R$ 110 por R$ 62 (-44%)\n👉\nhttps://meli.la/271GZ6U",
-        "foto": "https://cdn1.telesco.pe/file/gzDt1Ktg7Lala87E1jawTnBEOJC1PSXcSsJ2SMJC1z2LQMba250CiKEYxYu39Z3MOufyfMAf8XhUmajm-n32w9s7jdBXAimp0iXQRFUHABPZio_KeUJ6V-kWd7o0Lm8ih-Ibez0_WDshVNc7Vl8zLLLuavC_SCFPVHKSP3gBRaw2eVag5Ky2V4Q8Kdl5R1pv5RfS6r0_7t6mGePIXvg3o30w2p8qB-S_51q8Sc67X_-H90fteSQeYDRYU1pzTf5g7CINrDEnqyLKNsAqQaIyIjtFOm3sTX5gzj14htsO3Q-xd8TbjOX9JV2oBA7Q9hiTfedA3SJ8YeiAWjd7bLknng.jpg"
-      },
-      "quando": "2026-12-17T02:20:17.305401+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Emporio Armani Stronger With You Parfum 100ml",
-        "preco_de": null,
-        "preco_por": 488.95,
-        "desconto": null,
-        "cupom": "BOASFESTAS",
-        "descricao": null
-      },
-      "chave": "ml:MLB46401428",
-      "loja": "mercadolivre",
-      "dado": [
-        "armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml",
-        "MLB46401428"
-      ],
-      "msg": {
-        "id": 202845,
-        "canal": "grupodepromocoes1",
-        "texto": "esse é lançamento!!\n🌬\nPerfume Emporio Armani Stronger With You Parfum 100ml\n💰\nR$ 488,95 em 10x\n🤑\nUse o cupom\nBOASFESTAS\n🌬\nCompre aqui:\nhttps://meli.la/2kaLmBJ\n⏰\nPreço visto às 22:45 na nossa conta. Na sua, pode mudar conforme região ou cupom\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/UJHntlLgZLzJ8VshyzJA9LW8gldV2P5lMXU2WbAR4nDc2WHbc5AYB1zgQ1BYJzIau5QXfC7Zs34y4jNQUwEDwipcpZOZtIGHu81HMtHlEkmv1jVpZzjYUmGAYdU3QO4LWNxvAPxRDHBJXbKFRqGSGHhy9d91LFi0Q-hniZY8GYM60qECi5hodO4HVYCCY798zTQvENUSZNnmqGmaoArln6WpYO3J673okMNg4KAXmKzcEZOi9g0O9l_4M07OKAvX-UuZi5rOROP5Gb0b_LuFNvU72Oz1-3_8cCfQz7mT0X6hnqXJPPGmqrxgDaEmbzRWsi-0abmf290nJI-7bjkSTQ.jpg"
-      },
-      "quando": "2026-12-17T02:00:18.602190+00:00"
     }
   ],
   "fila_postados": [
@@ -2441,7 +2435,7 @@
     "amazon:B07G7KBWBW": "2026-12-14T19:20:18.643069+00:00",
     "ml:MLBU2977606495": "2026-12-14T19:40:31.396717+00:00",
     "ml:MLBU2977604675": "2026-12-14T20:00:24.896359+00:00",
-    "ml:MLB45863489": "2026-12-14T20:20:19.789709+00:00",
+    "ml:MLB45863489": "2026-12-17T03:40:17.651947+00:00",
     "ml:MLB40182826": "2026-12-14T20:40:19.884072+00:00",
     "ml:MLB-3872187252": "2026-12-14T21:20:14.478610+00:00",
     "ml:MLB50518142": "2026-12-14T21:40:14.554224+00:00",
