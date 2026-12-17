@@ -12,7 +12,7 @@
     "ofertasdodia": 503791,
     "cupomorg": 612,
     "tudonapromo": 115141,
-    "promodeal": 72547,
+    "promodeal": 72548,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202850,
     "lobaopromo": 228320
@@ -237,7 +237,7 @@
     "amazon:B0HJ7DMJ5Q": "2026-12-14T23:40:31.530797+00:00",
     "ml:MLB61060326": "2026-12-14T23:40:31.530797+00:00",
     "ml:MLB70295753": "2026-12-15T00:20:21.510131+00:00",
-    "ml:MLBU3864288994": "2026-12-15T00:40:18.280752+00:00",
+    "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB21971953": "2026-12-15T01:00:23.231646+00:00",
     "ml:MLB-4268160593": "2026-12-15T01:20:19.442461+00:00",
     "ml:MLBU3897276020": "2026-12-15T01:40:21.660643+00:00",
@@ -414,7 +414,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2811,
+      "lidas": 2812,
       "aprovadas": 1599,
       "postadas": 20
     },
@@ -434,15 +434,11 @@
       "desde": "2026-12-10",
       "lidas": 4714,
       "aprovadas": 2325,
-      "postadas": 155
+      "postadas": 156
     }
   },
-  "ultimo_post": "2026-12-17T04:20:16.137783+00:00",
+  "ultimo_post": "2026-12-17T04:40:31.951804+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "amazon",
       "categoria": "barbearia"
@@ -450,32 +446,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Masculino Hooper Under Armour",
-        "preco_de": 599.0,
-        "preco_por": 223.0,
-        "desconto": 63,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3864288994",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-hooper-under-armour",
-        "MLBU3864288994"
-      ],
-      "msg": {
-        "id": 228285,
-        "canal": "lobaopromo",
-        "texto": "ESSE TÁ BONITÃO\n👟\nTênis Masculino Hooper Under Armour\n💵\nDe R$ 599 por R$ 223 (-63%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/2TQkV7T",
-        "foto": "https://cdn1.telesco.pe/file/PLQFtXT5DHnO63_i5if1QHZutF5TEDpS8tkUlN7c1oUtxKHNsdEsWZJiAlma-3B0tDsc0l1JTLtnif5DqPQt-n4ZMnPkPnHtxGdJV44mLGgZfAL2_d0Rw0DQoSJGf9aGVmvmC2y9zK-bf6TH-gmMAwnfmmSFeoCFuTF-UFD2SKdrTgIbKgtuo3Ms8ULzcyDgYW6bOIgGZcwNzIUYO2OtjatNDU_dxGLtEiaxMZwEh2i2wcUg_Wg9jVj4cZBABVerwSI-lGFydOrHN_zATQ0SOcF62_-Csh1Xuk67vkau-T8Ya3Y1ggLuuAkxYfWlu9S4BVYvjQ5HClPkvLdFGDSBEA.jpg"
-      },
-      "quando": "2026-12-17T03:30:24.182518+00:00"
-    },
     {
       "dados": {
         "nome": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
@@ -1477,26 +1454,26 @@
     },
     {
       "dados": {
-        "nome": "Escova Rotativa Mondial Ceramica Tourmaline Ion 3x1 Erb-01 Rosa",
-        "preco_de": 299.0,
-        "preco_por": 123.0,
-        "desconto": 59,
-        "cupom": "DATA",
+        "nome": "Kit 2 Trava Porta Magnético Fixador Adesivo Prendedor Imã",
+        "preco_de": 59.99,
+        "preco_por": 21.99,
+        "desconto": 63,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB22871761",
+      "chave": "ml:MLB-4114130169",
       "loja": "mercadolivre",
       "dado": [
-        "escova-rotativa-mondial-ceramica-tourmaline-ion-3x1-erb-01-rosa-127220v",
-        "MLB22871761"
+        "kit-2-trava-porta-magnetico-fixador-adesivo-prendedor-im",
+        "MLB-4114130169"
       ],
       "msg": {
-        "id": 228122,
-        "canal": "lobaopromo",
-        "texto": "DE CERÂMICA ELA GOSTA\n🪮\nEscova Rotativa Mondial Ceramica Tourmaline Ion 3x1 Erb-01 Rosa\n💵\nDe R$ 299 por R$ 123 (-59%)\n🎟️\nCupom:\nDATA-DUPLA\nresgate 20%off\n👉\nhttps://meli.la/2WjzYvX",
-        "foto": "https://cdn1.telesco.pe/file/mvWsG4Y5PVNPGtrgH93Bs0kD_P2beKSEl_FXR6lsacGEPbaGGNvPod76nsklstvCjdGlugibgCU-C9RBfogkXxxBdrtWkGx1UvSmI2s-Gd9ePp6R-qcsrMt0yPzsObIcw823gdfwl_u5qwCxJ_vnLkn15fq2iYENvaH71EnObAgKv6_F_C5impMGIfoJyNDCjzJ1dm9tuiM05J25zMusW-bM0lED1fU_g6Z-NagSNU-7RU9-vKAlvpebSRQD7fhqkhTgsRaglEtQfkSrfleTzuoKfufJpUVhsmAgoSzf5Yv6Lczgo3EVGDnFwg_UbCz6O87JzMrKyiPm0MFxGG_bpw.jpg"
+        "id": 503755,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 2 Trava Porta Magnético Fixador Adesivo Prendedor Imã\n❌\nDe: R$59,99\n✅\nPor: R$21,99\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1E2r3xY\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/aJ2DYw61d8Tss8h_BOqkbU0X2ly-bh56D_vjSn2Jqb7nnV4t79cLNVCBTEXehQWUZg0ebU_ONZFrzfD5pQmyfl1L-fKICcE8ib_i38MA1mv-ggm7V5HoCex-xXHr3JTA8mJCPQEi_WKCoxiyJees5Ok-jniHf0-dN7NZ7v5km-_IUjquZxIjCd87rpGGIFYJZ_Thq214bylQg5J3qAu7VlK7vy9zqrCZSYFbcDty_viRdcc1nKU94ayWeq4RXo4D54WZ9yFH06F4tCZmGJfIK7S-ZO1jlu1IxLVYutmb8ZqU8lEf1MueoLSd5Yxt5-ZKvWxuEaYb7qnqeJkvjzKjbg.jpg"
       },
-      "quando": "2026-12-16T22:40:16.237295+00:00"
+      "quando": "2026-12-17T01:10:20.780330+00:00"
     },
     {
       "dados": {
@@ -1520,29 +1497,6 @@
         "foto": "https://cdn1.telesco.pe/file/eTKrPPliRI2VZU0jC3GpLr9-woP4QA99K4QXOpfekJ9YpOhlDyIHg8sz9hATIZGit5dW0V6iyzXrLiO7s2ZWZrpZsqpBAcjabyv9qWn_NArdSCBLa3dybICg6WnAsqFZQSjxhCX33-fbgwvapcK8sc3uHH0FQyPvlu485yw6X0Bc4CVYkZwvAk3KsNwG51Wirt8qCFRmm-tqcspx4Nc-9z_lSGy9GEDzBo0c_S_nIig4tBDMfJzGQMK8j2gPKKEn6jTQGch_GRTrkLq9TspykGx8te18g3Sbz-kkJRG7cEe-M2r3gKEVutxfq8DPSp4yUlAAxJCPt5PW4rehfEPFAg.jpg"
       },
       "quando": "2026-12-17T04:20:16.137783+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2 Trava Porta Magnético Fixador Adesivo Prendedor Imã",
-        "preco_de": 59.99,
-        "preco_por": 21.99,
-        "desconto": 63,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4114130169",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-trava-porta-magnetico-fixador-adesivo-prendedor-im",
-        "MLB-4114130169"
-      ],
-      "msg": {
-        "id": 503755,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 2 Trava Porta Magnético Fixador Adesivo Prendedor Imã\n❌\nDe: R$59,99\n✅\nPor: R$21,99\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1E2r3xY\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/aJ2DYw61d8Tss8h_BOqkbU0X2ly-bh56D_vjSn2Jqb7nnV4t79cLNVCBTEXehQWUZg0ebU_ONZFrzfD5pQmyfl1L-fKICcE8ib_i38MA1mv-ggm7V5HoCex-xXHr3JTA8mJCPQEi_WKCoxiyJees5Ok-jniHf0-dN7NZ7v5km-_IUjquZxIjCd87rpGGIFYJZ_Thq214bylQg5J3qAu7VlK7vy9zqrCZSYFbcDty_viRdcc1nKU94ayWeq4RXo4D54WZ9yFH06F4tCZmGJfIK7S-ZO1jlu1IxLVYutmb8ZqU8lEf1MueoLSd5Yxt5-ZKvWxuEaYb7qnqeJkvjzKjbg.jpg"
-      },
-      "quando": "2026-12-17T01:10:20.780330+00:00"
     },
     {
       "dados": {
@@ -1807,29 +1761,6 @@
     },
     {
       "dados": {
-        "nome": "Gabinete Suspenso com Cuba de Apoio Retangular Armário de  Banheiro Moderno Porta e Nicho - Blue Moby",
-        "preco_de": 399.98,
-        "preco_por": 188.1,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:56114193067",
-      "loja": "shopee",
-      "dado": [
-        "1650267515",
-        "56114193067"
-      ],
-      "msg": {
-        "id": 202775,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nGabinete Suspenso com Cuba de Apoio Retangular Armário de  Banheiro Moderno Porta e Nicho - Blue Moby\n💵\nde:\nDe R$ 399,98\n🔥\nPor:\nR$ 188,10\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/30qOAGVdqG?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/CHzLow4HKnALq4PS-4kZ4GxT7TzFHbX94yuVVs6ecXoQRc924hv28ln4bBTlWNZ5RoKfVNLuraCzMvu-ujKT9gbiCsvuKs18uDzhBWfohbBjHAFGLvRflkloj7JD2jouibPRqcpuDCyxntFkvXmoGTWFm1V6m3Pf79kbPnHWKRUHT68EjAnEIlSve-dRp-2fI_YH6Gob6r_z9wUlOk8ktwWHyQ-X_MR4K2dhYZMc6-kc_prga8rp4cXuCBVH3ietsDYDaVCQmqzlYVViwjsTGd9CswDWhO-yz3JZiLM5Sm5Sj96u6Tuwun2wCBwzaqUmUrDaYJskCUqYSefGq7HOEg.jpg"
-      },
-      "quando": "2026-12-16T22:30:19.329528+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 2 Mesas Laterais Decorativas Sala de Estar Multiuso Botanic",
         "preco_de": 549.0,
         "preco_por": 255.0,
@@ -1876,6 +1807,26 @@
     },
     {
       "dados": {
+        "nome": "Gillette Mach3 Sensitive Carga 8 Unidades",
+        "preco_de": 69.0,
+        "preco_por": 37.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07F3CJZJW",
+      "loja": "amazon",
+      "dado": "B07F3CJZJW",
+      "msg": {
+        "id": 503751,
+        "canal": "ofertasdodia",
+        "texto": "💥\nGillette Mach3 Sensitive Carga 8 Unidades\n❌\nDe: R$69,00\n✅\nPor: R$37,00\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08JL49op\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/GFgXVZHFSPIn4TTljH-PId04vWRQ_8_i3ZhZPW8akPbSd7a83-p3LbrcGM8QJReQtDzBNeb1XzUNLYpmiWriZhXIq9Jrhu42JhK7lFQj0YZemOqSWvCXEV1M8qB31g9lV-M4sVyAeWP0jdZOIC672NQSFbOnsXwnALZTLRIN_MOk0d_1Dl6mefJMqvLGPuZrjOzpYkYc9aPMAZON7-dgoIDoaVfqe46iHpZRCcPBGORwx_0OB8eP7-EZlMweb5moDwXwvSswPrUTqkdMkviOD8pkmz7zMbfWXIwD6muV923LhcoBAxsAGyO561rWgy_vfdkjs4J8gYWgffdqUSrX_g.jpg"
+      },
+      "quando": "2026-12-17T01:00:21.076072+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smart TV Hisense 50\" Hi-QLED 4K UHD Q6Q Dolby Vision Alexa e VIDAA",
         "preco_de": null,
         "preco_por": 1950.0,
@@ -1919,26 +1870,6 @@
         "foto": "https://cdn1.telesco.pe/file/vXsy4tUxj6pm5s2DIcwDW2rjHboNut8VwtF-Y4LxQx6PYY1MKnvNb2icVFcDDmDfXO7PovUabjzeJcujRA7ttYsJ5l8yRtTSXnQ95HJKdhjfmqPzayhF8KybEnNvNDz-Ed64RGJyPly5Y5Ra4o9n8VMabPUmVqlRQhDLjewjkWH0hrByDEzDJ8VjYfzmhh0qIg1Dte-cJEtyB-eyEkVHE8qQKQY9BcSvSWV337y1LtKZO6VHdGdjOp_SQ1U1hdQbkkFTk5w4U8Now1Sr5D0JIzdZaI8GLX2v4DoSg3Uy7cxBRIAzXY5Y4rr8Qs5V6PtKo0lFvfYi4BYGhYud3O3rAA.jpg"
       },
       "quando": "2026-12-17T03:10:17.583509+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gillette Mach3 Sensitive Carga 8 Unidades",
-        "preco_de": 69.0,
-        "preco_por": 37.0,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07F3CJZJW",
-      "loja": "amazon",
-      "dado": "B07F3CJZJW",
-      "msg": {
-        "id": 503751,
-        "canal": "ofertasdodia",
-        "texto": "💥\nGillette Mach3 Sensitive Carga 8 Unidades\n❌\nDe: R$69,00\n✅\nPor: R$37,00\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08JL49op\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GFgXVZHFSPIn4TTljH-PId04vWRQ_8_i3ZhZPW8akPbSd7a83-p3LbrcGM8QJReQtDzBNeb1XzUNLYpmiWriZhXIq9Jrhu42JhK7lFQj0YZemOqSWvCXEV1M8qB31g9lV-M4sVyAeWP0jdZOIC672NQSFbOnsXwnALZTLRIN_MOk0d_1Dl6mefJMqvLGPuZrjOzpYkYc9aPMAZON7-dgoIDoaVfqe46iHpZRCcPBGORwx_0OB8eP7-EZlMweb5moDwXwvSswPrUTqkdMkviOD8pkmz7zMbfWXIwD6muV923LhcoBAxsAGyO561rWgy_vfdkjs4J8gYWgffdqUSrX_g.jpg"
-      },
-      "quando": "2026-12-17T01:00:21.076072+00:00"
     },
     {
       "dados": {
@@ -2455,7 +2386,7 @@
     "ml:MLBU4697742702": "2026-12-14T23:00:20.749838+00:00",
     "ml:MLB69329294": "2026-12-14T23:20:19.026773+00:00",
     "ml:MLB70295753": "2026-12-15T00:20:21.510131+00:00",
-    "ml:MLBU3864288994": "2026-12-15T00:40:18.280752+00:00",
+    "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB21971953": "2026-12-15T01:00:23.231646+00:00",
     "ml:MLB-4268160593": "2026-12-15T01:20:19.442461+00:00",
     "ml:MLBU3897276020": "2026-12-15T01:40:21.660643+00:00",
