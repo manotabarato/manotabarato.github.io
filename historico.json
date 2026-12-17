@@ -15,7 +15,7 @@
     "promodeal": 72536,
     "grupotempromo": 240148,
     "grupodepromocoes1": 202848,
-    "lobaopromo": 228255
+    "lobaopromo": 228258
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -349,7 +349,8 @@
     "ml:MLBU3974568588": "2026-12-17T01:00:21.076072+00:00",
     "ml:MLB54396974": "2026-12-17T01:40:17.639611+00:00",
     "ml:MLB21993307": "2026-12-17T02:00:18.602190+00:00",
-    "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00"
+    "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00",
+    "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -427,17 +428,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4649,
-      "aprovadas": 2281,
-      "postadas": 151
+      "lidas": 4652,
+      "aprovadas": 2282,
+      "postadas": 152
     }
   },
-  "ultimo_post": "2026-12-17T02:20:17.305401+00:00",
+  "ultimo_post": "2026-12-17T02:40:19.511958+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -445,32 +442,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Combo Teclado E Mouse Recarregável Sem Fio Multi - Tc404 Preto",
-        "preco_de": 249.0,
-        "preco_por": 119.0,
-        "desconto": 52,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLB64648111",
-      "loja": "mercadolivre",
-      "dado": [
-        "combo-teclado-e-mouse-recarregavel-sem-fio-multi-tc404-preto",
-        "MLB64648111"
-      ],
-      "msg": {
-        "id": 228240,
-        "canal": "lobaopromo",
-        "texto": "KIT SEM FIO PRA TE FACILITAR\n🖱️\nCombo Teclado E Mouse Recarregável Sem Fio Multi - Tc404 Preto\n💵\nDe R$ 249 por R$ 119 (-52%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/2Dt97ND",
-        "foto": "https://cdn1.telesco.pe/file/vJsTAtFFqdtXjOUSX-ZIf6sXh9LuLCd_ZoN27SXhup1GfjSWdVnSTzqmDJhurYA0l9iXtFGn-0ljH7VDK3EMq2pLX1p8UJeNeAXpOaW-m9i6CjpqxydQY60sHiwCxbSvcn1ILtzQzPjT8qldvbi8qkSx4DJieGXtyz-Co3RTnmZ68R4f8LP4m5wk0JOysumrhVoinF0BtMhARUbOjfQr4BwzTru_c_bfuRaOFrQq2IvLtBuaWPKqME9T0kXOHaw4AvYq-_rX0f3RNNT8LQ8-9G9uQTB15ZY8Erw3p7Jz_iVo_fNlTo5sw2KMHpkknG41PEdZ_WVlwNl8VVwhkHgr1Q.jpg"
-      },
-      "quando": "2026-12-17T02:10:30.682701+00:00"
-    },
     {
       "dados": {
         "nome": "Tábua de Queijos e Frios com 04 Espátulas Madeira Presenteável",
@@ -1475,26 +1453,6 @@
     },
     {
       "dados": {
-        "nome": "A hora da estrela: Edição comemorativa",
-        "preco_de": 44.9,
-        "preco_por": 19.0,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:6555320354",
-      "loja": "amazon",
-      "dado": "6555320354",
-      "msg": {
-        "id": 503568,
-        "canal": "ofertasdodia",
-        "texto": "💥\nA hora da estrela: Edição comemorativa\n❌\nDe: R$44,90\n✅\nPor: R$19,00\n🔻\n58% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03fNtBtd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rMKX04fy5zOEPsRUZqpWdrRY-3j7z80xAyf8GaBhgr2iGXlGQ3Xq0E9_V6Fzsrpz2M9ELAbcDk9GZCMr22a03pRe-o9Sso7BBfY7rbSWbXc2tXAhnNte3BZ-dhT75x9rmoLhOtVKWmSs6Y___b5-F2Rm7zGd8sLoPkAUi9bNtYF2gvEpyr9Ie_705xtu7AfBrYh7nU3Su_7CFARvpBvmjoKfH0WRIggZOTvNFlR8qOdmjMaP056CsTT8ML4c67bJ2zchZgTsJ5CtBggOwKDetnF8x2jpys23o84wRXiYd2-tCr2gekC_nzgMrQx9GP4koSwN1ZjmU7jWLPB3vd7ANA.jpg"
-      },
-      "quando": "2026-12-16T20:40:18.236999+00:00"
-    },
-    {
-      "dados": {
         "nome": "Sal de Parrilla Clássico BR Spices 500g",
         "preco_de": 20.3,
         "preco_por": 10.79,
@@ -1894,6 +1852,26 @@
         "foto": "https://cdn1.telesco.pe/file/TdlFOlQN2TiTmeAYEpk96knISoVZzy96bf1GqJ3oVbrUw4uV5h7r_pSLb068jp8vHCxOmuXPjHKsqqkl8UAhYUdoRj0X-pwFdj3orpLFmN_4MElvb86ciWgjAknxHtk-iO_PPvWmnc4qsxuovs106zMJGT38Ie0zsbCxKoqXVYWd7onn8dIIqJ07OmzSONEga7hWDxqPGJu10F9Igtg8fsfhN-yjPL9XcyAgQAX5sp1MP9A2ULwH5cPrt9lBOTt6UINMyoGXmICpZTkwW1nuIGTVGOfEFr983YdMJ8l-nT00G3e88Qdhl5c50_Q6hF_wWTcQJXkOoqcUMG3oBP4yhg.jpg"
       },
       "quando": "2026-12-16T23:00:18.491504+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cápsulas Dolce Gusto Achocolatado Kopenhagen Língua de Gato",
+        "preco_de": 26.0,
+        "preco_por": 16.26,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FDCLCBZB",
+      "loja": "amazon",
+      "dado": "B0FDCLCBZB",
+      "msg": {
+        "id": 228258,
+        "canal": "lobaopromo",
+        "texto": "CHOCOLATE QUENTE SEM SAIR DO SOFÁ\n☕\nCápsulas Dolce Gusto Achocolatado Kopenhagen Língua de Gato\n💵\nDe R$ 26 por R$ 16,26 (-37%) (mínimo 2un.)\n↪️\nDesconto de 15% na finalização\n↪️\nSelecione \"programe e poupe\"\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az03voT2MYF37",
+        "foto": "https://cdn1.telesco.pe/file/coAOb4CoUrQusKeHn67wXddTR_qrMx3jTgd4s78Ef5wIhTFm4_f3ozlhH0YvZsJKpVYmJi8oBH_PbhdJ81jmliLv4Wg99Rd0pVzSQxD-85aJ1olHB9i7ogufIhUm4FwCj2OnbDlcGEAWBBgI2AkIuaD1O4cNarbi7YyFvc702dIUmMvZbM2k-tutjeVBy7d0m2joOUvVFepzLvQ2AE1yFrM0ZdT0Q_XPnJGgyKhwZT2jmZJjvbFxGTovVt5r6zRs6kQakkVbxcNjwH_GR-YSFdgkbWjviaw6LFAUAYXBqwDdcSxexcSVhszRHuOygeko-Rf5ha4eJOA0DxjM_EalNw.jpg"
+      },
+      "quando": "2026-12-17T02:40:19.511958+00:00"
     },
     {
       "dados": {
@@ -2544,7 +2522,8 @@
     "ml:MLBU3974568588": "2026-12-17T01:00:21.076072+00:00",
     "ml:MLB54396974": "2026-12-17T01:40:17.639611+00:00",
     "ml:MLB21993307": "2026-12-17T02:00:18.602190+00:00",
-    "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00"
+    "ml:MLB-5133145434": "2026-12-17T02:20:17.305401+00:00",
+    "ml:MLB64648111": "2026-12-17T02:40:19.511958+00:00"
   },
   "threads_postadas": [
     "t01",
