@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46771,
     "ofertasrelampago": 61977,
-    "ofertasdodia": 503820,
+    "ofertasdodia": 503827,
     "cupomorg": 612,
-    "tudonapromo": 115141,
-    "promodeal": 72566,
+    "tudonapromo": 115142,
+    "promodeal": 72570,
     "grupotempromo": 240148,
-    "grupodepromocoes1": 202878,
-    "lobaopromo": 228347
+    "grupodepromocoes1": 202886,
+    "lobaopromo": 228351
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -354,7 +354,8 @@
     "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
     "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00",
     "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00",
-    "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00"
+    "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00",
+    "ml:MLB46419856": "2026-12-17T11:20:24.412492+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -402,20 +403,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2372,
-      "aprovadas": 1323,
-      "postadas": 81
+      "lidas": 2378,
+      "aprovadas": 1328,
+      "postadas": 82
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1354,
+      "lidas": 1355,
       "aprovadas": 244,
       "postadas": 8
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2830,
-      "aprovadas": 1607,
+      "lidas": 2834,
+      "aprovadas": 1611,
       "postadas": 21
     },
     "grupotempromo": {
@@ -426,33 +427,125 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2758,
-      "aprovadas": 1345,
+      "lidas": 2766,
+      "aprovadas": 1350,
       "postadas": 53
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4741,
-      "aprovadas": 2334,
+      "lidas": 4745,
+      "aprovadas": 2336,
       "postadas": 160
     }
   },
-  "ultimo_post": "2026-12-17T11:00:23.802705+00:00",
+  "ultimo_post": "2026-12-17T11:20:24.412492+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
+      "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
       "categoria": "estilo"
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": null
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": null
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Camiseta Raglan Dry Fit Proteção Uv",
+        "preco_de": 69.0,
+        "preco_por": 32.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5219595450",
+      "loja": "mercadolivre",
+      "dado": [
+        "camisetas-raglan-proteco-uv-termica-camisas-dry-fit",
+        "MLB-5219595450"
+      ],
+      "msg": {
+        "id": 202884,
+        "canal": "grupodepromocoes1",
+        "texto": "DRY FIT POR 30 PILA\nCamiseta Raglan Dry Fit Proteção Uv\n❌\nDe R$ 69\n🔥\nPor R$ 32\nCompre aqui:\nhttps://meli.la/16PrRmF\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/g2OzC1fc3kFQQBwQmuzpZRUFOqFlYVq6Ln2j3-svB2F8j8hMLZdOcMJxpjTf8oAvEg4r5VQR2gkpiVdUD9rKnDJ6Rcf_kqodtHNKmVBYCmz3hzoa5nKlo9HeEpGkaERLuYTtG-aP41NB5aQ95X1plMbGRslOnjDFNc6iywAeBOvAXBCoYXijpAMQwQGzu2XbgU_dz3aw0WvlkjdPggNQZWk7NPyFYoCld-Fgekddik7QYULD8PYApSbKFl7oBBR7_70MHr4SQv9WsI29jIco4T4LKx1GWNbZVhYwnBiWfi8hjzH2tBN7KldDcQHz7DfdAmNrPhHayCsz8wjA1j2DFQ.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Rock! By Shakira Eau de Toilette 50 ml para Mulher",
+        "preco_de": 169.0,
+        "preco_por": 79.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB1019754627",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-rock-by-shakira-eau-de-toilette-50-ml-para-mulher",
+        "MLB1019754627"
+      ],
+      "msg": {
+        "id": 202881,
+        "canal": "grupodepromocoes1",
+        "texto": "ROCK! BY SHAKIRA PELA METADE DO PREÇO\n🔥\nPerfume Rock! By Shakira Eau de Toilette 50 ml para Mulher\n❌\nDe R$ 169\n🔥\nPor R$ 79\nLoja Verificada no ML:\nhttps://meli.la/269L5We\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/BVRDzhNV8tYC13tkkdXqK1dzVCqA0UzcxvTCRJCfRTsqBb9xie8NgYFFJgB2vNDbkXKkuRkYtp3u1VWq4NjpqWYSadxiLWHltqKPiMpjZvspt_aAhLpLA07JcN7mI5YMZfJ8b9kHZTHd890sYAha59mtCu_JSHDYKfySsQPRlXvvEVD6uRPvmEQS_MBFJWuLRaH4tBQ9r7gcjqWtUQFF9h8LaqTJ5y9mKvYXs3fMS7-Chl1nSkc9EBqSnBmKiGo8IFJpKQkMSJyubpoN45W1cUhH23amf7UWgd7OEk7MAzaWXes3ffHlZMY8T_mwgWC3M-cVF0DJsXdYLTAmi-zyEw.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
+        "nome": "4 Short Tactel Masculino Bermuda Praia Casual Academia Bolso",
+        "preco_de": 88.0,
+        "preco_por": 56.0,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3966273439",
+      "loja": "mercadolivre",
+      "dado": [
+        "4-short-tactel-masculino-bermuda-praia-casual-academia-bolso",
+        "MLB-3966273439"
+      ],
+      "msg": {
+        "id": 503823,
+        "canal": "ofertasdodia",
+        "texto": "💥\n4 Short Tactel Masculino Bermuda Praia Casual Academia Bolso\n❌\nDe: R$88,00\n✅\nPor: R$56,00\n[no pix]\n🔻\n36% de desconto\n🎟\nAplique o cupom abaixo do valor\n⚠️\n:\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1BYw64A\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/u7KBblAyCyjgAhvc6UYZgaJu9PfoNkbRuROPPXJKcHZd1NvsJdiGMpm6H3PrR08i8f_Y2fgw50g7EOMr483fF60OPLLm3oYBsCoN5zdwiOSZUsEdgBjmnERXXS0xsIqh2BdhiFUvtYc2Lx1RBnQ8pxkwVryNkQCnI9kA4D6n3pO_7y72XrR2w5vM3X_QhWMQz0pE4cZ75p-Vo7iDvAzkaTavHOoQKSCC35z7fzB5J1i1sq_IafyfvdFsU8BhtQJ3nrH-_Iq_AMFeeTc2ZS5H0liObVm-1Nm-GUYI9pmvz7Oao-LMzSBqBAzacaKfAuPdHlD0-LQ9vlaesAj1MvwPEg.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Lâmpadas Led 9w 6500k Bivolt Certificadas Inmetro Bf",
+        "preco_de": 99.0,
+        "preco_por": 28.0,
+        "desconto": 72,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5911016457",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-lampadas-led-9w-6500k-bivolt-certificadas-inmetro-bf",
+        "MLBU5911016457"
+      ],
+      "msg": {
+        "id": 503827,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 10 Lâmpadas Led 9w 6500k Bivolt Certificadas Inmetro Bf\n❌\nDe: R$99,00\n✅\nPor: R$28,00\n🔻\n72% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2TeWPQd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/pjgoAdS7sl5zUBSLktzWhD9kuDIdFyBpLxYmKuH3IiUqzw0UHTMODtVwmqKte2Vws0bVJ3M7NQ8UZdcL0lNqjEVW1_PfgsON4tygcQTIAkzBavT_a_wpF-fKaEUKFwR8cGyyQXZ8TkrcTVPwoa9jNKux2mh-ewgwJ2cuh8K7i0m1XvJTy6VMANTQ3eYE5kCQK5ENWHRF19KM0mnA5QZEyZDipperYy1ElRSka6lJ80sDrQcskJT2av1qtdLOpvRqa6TlA9HNvSLuPT0dvJSkD661krzfcc_lC3njwxTpAyK6Xd8UjGCxfFRfq3CPC-LYDNwLranjm3fIHucHT9f3-w.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
     {
       "dados": {
         "nome": "Espumante Brut Almadén Chardonnay Chenin Blanc Semillon 750ml",
@@ -495,6 +588,29 @@
         "foto": "https://cdn1.telesco.pe/file/L7owvETLygQt9620ExKWeweqRSg_bN46U5_F83x578L0DRAMJwfZqFETJPTc8EgOh0_cHo1O9lvwJ-jx6_xK0V7m2emBXRiiIc2pjD0DIEGCQZKKDwNFbh6yOTTVEJBUxrO81b3u426AFqRYsUFBM_5mSUbFCUhQvfUQKWg9laVwBX293QFewbtAfLeCHIqgTWME-pDAgVYmAmtTUa4C3JFVrUxjKeqN8snUA9I-2r8Sspt9nfsRzzAXsNkykU5wpGER4brCstHS-IDeOFc-IM3ItNPlRHgFhbhCjKrERmPwuA9rhH9lwgltDtlHJ01KJc9F-OqnobJ-uQMikDQNZw.jpg"
       },
       "quando": "2026-12-17T11:00:23.802705+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Calça Jeans Masculina Grossa Para Trabalho Boca Larga Balão",
+        "preco_de": 104.91,
+        "preco_por": 43.59,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3684074391",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-jeans-masculina-grossa-para-trabalho-boca-larga-balo",
+        "MLB-3684074391"
+      ],
+      "msg": {
+        "id": 202883,
+        "canal": "grupodepromocoes1",
+        "texto": "Calça Jeans Masculina Grossa Para Trabalho Boca Larga Balão\n❌\nDe R$ 104,91\n🔥\nPor R$ 43,59\nCompre aqui:\nhttps://meli.la/2fdUpWr\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/idffL0iPB-7xBmaIW836n28AraY-QTftWhl1PhOThxZoK4FdY_5px2uGs2N3F2TjzifsjfIYMZqfkiCPUSeI_UjQ5OJrw77De2BuuD9Z4I2wkXS-PtTv__vu0Yr3cxfE1cZ6JSolbj_qD31p9VKQ5vz8tUdcFz96b08U1K-gaPZUBPY1Bu7fOjLDcWKoisFk8XD8sDhLSHsWF-F1FA_6p8_eDxA49doFB-FE02IznExW5dyJWfiCTPkuGkYliG-ybwRGEJ9HVTZAWfnPcQbzevHCz0Am6MeiQRBBLnxzWZbWhZx5aqyS_7D8kPUCHRLnfMtpc-fCGBoDV44s287fdA.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
     },
     {
       "dados": {
@@ -584,6 +700,29 @@
     },
     {
       "dados": {
+        "nome": "Caixa De Som Gamer Adamantiun Nirvan S10a RGB",
+        "preco_de": null,
+        "preco_por": 129.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19927243",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-gamer-adamantiun-nirvan-s10a-para-pc-computador-notebook-tv-led-rgb",
+        "MLB19927243"
+      ],
+      "msg": {
+        "id": 72569,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa De Som Gamer Adamantiun Nirvan S10a RGB\nR$ 129,99\nhttps://meli.la/2t5UUGm\nSOM DO JOGO COM LUZ RGB NA MESA DO SETUP\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/E8Wq05uosdadV8f9PzplcJjL1tpInCJMGbUOxCurQ4SGtFaGds0S-tWf6i4irGYmOM5B5NRrmq4CZgY5hQzJVs_MU6xulQWT-vcBt6FybxHwId3EDSoVOS52U7d6E_BWqRSCGDFDN5CjbEWP3dLr5vkgAVoymHMb8ga6LqcDh3BpvRKjq4Yu5-BnM3p0d8mU-HiEqmynAL0eH_2FWYolUc8CSJUv7dfUOLD-wefia4HOAWT1zi4a1ntK0SVqG2cMXEDW8E-b2Ud2DmIS1lwEKzSyhchfWcmyhdkMQBhYAlMFVkz-ik4gi161nwrpnJdlTVatXP7c5ZxDsmTcnc8W6g.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mixer Master Mix 5 em 1 Elgin – Mistura, Tritura, Bate, Rala e Fatia 1.000W 127V",
         "preco_de": 359.0,
         "preco_por": 199.0,
@@ -650,6 +789,26 @@
     },
     {
       "dados": {
+        "nome": "Chinelo Under Armour Ansa Light",
+        "preco_de": null,
+        "preco_por": 79.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DYBFRTCC",
+      "loja": "amazon",
+      "dado": "B0DYBFRTCC",
+      "msg": {
+        "id": 72570,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nChinelo Under Armour Ansa Light\nR$ 79,90\nhttps://www.amazon.com.br/dp/B0DYBFRTCC?tag=bsc034-20\nCONFORTO PARA O DIA TODO\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/UHAl6vLV_6ohr783K-zO5MVumf3SsGCHsKAvJvxnyGnu5p9mgfAIcxa4uKEKKXXwXrA1sjo24PLwouqugXb-TIeYI6yXJ-FI1kSEU0LDSjoVk-R3Isoqoq_15a9TvtBURfavpHS30tpmNtXdGoIBZOfEiYYQmLkH-Rs5ZCqPmhfNjqLnuoQjoZH9963ws6h86luHJ3lGnQ6WfZO8ppBaw6_Js59jpMRRJDgR3QJm4JTDsCsd2F9BIzB2Jq2u3MUtG9XdFjm0dRBli7FZ328Pa1oj_NVj69W3pV9SJz8gzJ4o5n17gDURQXnfKhvpirCPk6-6JHtBBQQgtEOlPurpDA.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo De Ferramentas 169 Peças E Furadeira Parafusadeira 12v",
         "preco_de": null,
         "preco_por": 239.9,
@@ -696,6 +855,49 @@
     },
     {
       "dados": {
+        "nome": "Tira Manchas Líquido Vanish Oxi Action Pink refil 500ml para Roupas Coloridas. Sem Cloro, Remove Manchas sem Danificar o Tecido, Preserva as Cores e Deixa as Roupas com Aparência de Novas",
+        "preco_de": 18.63,
+        "preco_por": 10.99,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00DX0FJXW",
+      "loja": "amazon",
+      "dado": "B00DX0FJXW",
+      "msg": {
+        "id": 503826,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTira Manchas Líquido Vanish Oxi Action Pink refil 500ml para Roupas Coloridas. Sem Cloro, Remove Manchas sem Danificar o Tecido, Preserva as Cores e Deixa as Roupas com Aparência de Novas\n❌\nDe: R$18,63\n✅\nPor: R$10,99\n🔻\n41% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B09dmN0Xg\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/cgRoUdHqg13kd7uFsDRq13ZPv1RP6NhY9d5JvWf4EyhlikHXx9k4Cl8W3TPlQR9QflIuifRYWObQK4__WAe2tFPD1LZkmPEdm8BSWoEZYS5ldo7gjSq2J06cBNhlmUIVBlWUX9L1eeBwSy4vAPaPoijxCe-_gA4YPw1AI3NsegLWRk_YMCjcAcoo68Oh5VQ8EAZoJWY7_AL2J1ioT7XYQcgcGYCZTTyy95uK2LtP8X8LrTxocPmZGkO4zxXGYMFCbR2YMoXc_vyCvgrRZaIUMTWwD-0tQWpFh1IdKnjr2JFvvD22JYSmfpn1SLmrZnIJ1RK566rvFj0nEfLO2izh3Q.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122",
+        "preco_de": null,
+        "preco_por": 1388.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58270550521",
+      "loja": "shopee",
+      "dado": [
+        "1930141978",
+        "58270550521"
+      ],
+      "msg": {
+        "id": 503822,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVolante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122\n✅\nPor: R$1.388,00\n🟡\nPreço comum. Já esteve R$920,00 em dez\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9V3sDRZlFF?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/PprK40y_5fLoW5NObVHNTK9qPB7UOAVuaMSVhl6kHqFC2Y03lP7nPpjmx1FFo8OKHbq7BTH8oACHHf2Wum9Q6hu7iHDbPRXRlMxiJKUvxwXaWMnqXSFsRNe5axNGX7CDi7vk9PcpU1gZgtFKBI3W2PDVcqiqvdrAzdEj_5oy4NnwZYCTA_o4MlTmiTkP9TUKUwGqB3B_N0dkL1QfH_4v8pjDeDTHJFIOpBPD7pc5wgX26upp_jp9SlXkTbTlQt1zDmuutlTYdvc7U--MXGtuMWYuRBMh2V_XUlTnAPLUuq07gMGKaEffnyyhJ_4hrZ10mIngweyqyy96vlKo4AqTCQ.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 25 Organizador Modular Multiuso   Acrilico Rebirth Cor Cristal",
         "preco_de": 155.11,
         "preco_por": 72.9,
@@ -739,10 +941,10 @@
     },
     {
       "dados": {
-        "nome": "Copo Térmico Stanley Stacking Dried Pine 354ml",
-        "preco_de": 109.0,
+        "nome": "Stanley Copo Térmico Stacking Dried Pine 354ml",
+        "preco_de": null,
         "preco_por": 68.75,
-        "desconto": 37,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -750,12 +952,12 @@
       "loja": "amazon",
       "dado": "B0G3RVSWLH",
       "msg": {
-        "id": 228347,
-        "canal": "lobaopromo",
-        "texto": "SUA BEBIDA GELADA DO COMEÇO AO FIM\n🫙\nCopo Térmico Stanley Stacking Dried Pine 354ml\n💵\nDe R$ 109 por R$ 68,75 (-37%) em 3x\n👉\nhttps://amzlink.to/az0u27VKBFjN1",
-        "foto": "https://cdn1.telesco.pe/file/OyKNT_xFaxrp4WMFuCOH1YWXxYtL8AFYnmDGEHgB7Sm_ioc--zSMh6X3myld_hYmdKGPutAM_VuLpeamKKhgt0_ZSGQB7NaI7jehTR2-SBs1gEwpoEuI48-zgylYC6nxZ0Vj8iuChtStGpayrXjZaCInVmuhfBeufryAzx0W7X50I5hgiI_f1dEXHFOAJBx8djQcBYlEyVkx15gFysZTHlqtka0UBt-e9tDAiQThbMmcyo4Gv5CiqlXSMLYKZquiZPApFpWboUniRidzkTJmjNmS2bAEnzC3QOFylBDFjqaXJf5w92CKtPcRMQxzkxYuEq6UA0K7JptdxIstFIXF1A.jpg"
+        "id": 72567,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nStanley Copo Térmico Stacking Dried Pine 354ml\nR$ 68,75\nhttps://www.amazon.com.br/dp/B0G3RVSWLH?tag=bsc034-20\nBEBIDA GELADA ATÉ A VIRADA\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/KO4UvaWB-Q1DvwvCXNFNR5X_s6qGujJGCmsGgWNvNEuu4tv7tf-uF3Zn4KfKjnwHuELgy4OWWYkpzMbSwWVObsmpTZlslRbvzWkWBtMooEJ3qVManhNeR_DM_xJIecMW6FRuzTM72f3nuSiHBQIorSQAoxBkZr0Pr2H--QRS8lS4dyqnKi5s6kPfW4dkodeFbVnoB_uISN5oNvBi0QL3CqpdxnWr8R73ztp4ylPnmWaJDnd0rmpcNMskwPPVhBUSdTF3uKPptsl7HPaI51UEXZ3xKkG0i9kPPtBvL7Dz_QNhCEncHgfQXZvM6DBF_186_g6R9q4e1WWTrdrLM2kI2w.jpg"
       },
-      "quando": "2026-12-17T11:10:29.747423+00:00"
+      "quando": "2026-12-17T11:20:24.412492+00:00"
     },
     {
       "dados": {
@@ -1017,6 +1219,26 @@
         "foto": "https://cdn1.telesco.pe/file/KYewRiTRv732N9G-LOsqPNshAZOKVBXRs8pu33_yxOIcAhOe1so9K_eNtjmDRkT8wQF15k6aP4aum1gErYAxkmgjJpi41KjLDuXpePhe9Ep8MaDke_0d5nI9JUYMdS0yRQQCCUHG8zohjP8MaI5fq7mnWQT6pgwmW9vf4BQ5igsNODM0M2deJj4fGMYnxgIt8h7Yf57BTy3VVpHbUq9zYn5AYg9b_gBDKNMsbUS3ZSVO5a6i0DewdvawxvMLP-WSz9T2ihCLK3ZGFAkDKXf6SqBlow39gRwvfrH9JkKyaVKeOUYsQwk8wZaQsi4NL2OmnO1iSP-tnaO0bqjBM4TROQ.jpg"
       },
       "quando": "2026-12-17T10:50:21.911639+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Panela Pressão Elétrica Electrolux 3L Inox Rita Lobo 127V",
+        "preco_de": null,
+        "preco_por": 299.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BZ8WKG61",
+      "loja": "amazon",
+      "dado": "B0BZ8WKG61",
+      "msg": {
+        "id": 72568,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPanela Pressão Elétrica Electrolux 3L Inox Rita Lobo 127V\nR$ 299,90\nhttps://www.amazon.com.br/dp/B0BZ8WKG61?tag=bsc034-20\nPANELA DE PRESSÃO SEM MEDO DE EXPLODIR\nNatal sem gastar muito! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/U7fdTJ__GU7AG99WmfQCYMxeCmlgvSisiV9ZfRYi-iVWFGgp5ZM7jRVO3yDg4Cs-KRzAypGXV0mqvYidUyoKrn53egX-DFJvaDy34Lmd9gEOJLl0NY4Mc_sqXVbUP2y88jkBXliCy9-IGRlq-aS4-aJ-fHh2XtVTg7FljBO6kio66Uso_vFtIpzbApkwTd_tSE1E73EO9yee6iiZSii4dA0LP7r8N3nI5T24l8Ktks61L5ifCyIuLPz9ynJwByq1OJEPao31FrIm16N4rCN_z8P516rxtofMGAjO47XWMqNqxNLxyGwUpo7YdlOqE8Ln-LBTcZq8NWYp2EGY6OdF5Q.jpg"
+      },
+      "quando": "2026-12-17T11:20:24.412492+00:00"
     },
     {
       "dados": {
@@ -1629,7 +1851,8 @@
     "amazon:B07G56XF47": "2026-12-17T04:00:30.011790+00:00",
     "ml:MLBU2740668803": "2026-12-17T04:20:16.137783+00:00",
     "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00",
-    "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00"
+    "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00",
+    "ml:MLB46419856": "2026-12-17T11:20:24.412492+00:00"
   },
   "threads_postadas": [
     "t01",
