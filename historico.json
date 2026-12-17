@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15509,
+    "achadosdotb": 15510,
     "canaltechofertas": 14559,
     "cuponomia": 13061,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46778,
     "ofertasrelampago": 61988,
-    "ofertasdodia": 503999,
+    "ofertasdodia": 504011,
     "cupomorg": 612,
-    "tudonapromo": 115260,
-    "promodeal": 72714,
+    "tudonapromo": 115262,
+    "promodeal": 72717,
     "grupotempromo": 240257,
-    "grupodepromocoes1": 203112,
-    "lobaopromo": 228557
+    "grupodepromocoes1": 203117,
+    "lobaopromo": 228563
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -24,7 +24,6 @@
     "amazon:B08C7VX6Q6": "2026-12-13T18:40:31.210445+00:00",
     "amazon:B076N2S8FV": "2026-12-12T18:00:20.665526+00:00",
     "ml:MLB1019713876": "2026-12-15T16:00:22.274459+00:00",
-    "ml:MLB48808857": "2026-12-10T16:00:29.619488+00:00",
     "shopee:23793847911": "2026-12-10T16:45:20.947660+00:00",
     "ml:MLBU3821535670": "2026-12-10T17:30:27.991328+00:00",
     "amazon:B0BVGPWVYL": "2026-12-14T09:00:23.202100+00:00",
@@ -366,7 +365,8 @@
     "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00",
     "ml:MLB36497174": "2026-12-17T14:40:19.921569+00:00",
     "shopee:58270705886": "2026-12-17T15:20:17.266586+00:00",
-    "ml:MLBU3584842699": "2026-12-17T15:40:19.005989+00:00"
+    "ml:MLBU3584842699": "2026-12-17T15:40:19.005989+00:00",
+    "shopee:21698780136": "2026-12-17T16:01:16.045700+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -384,7 +384,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1089,
+      "lidas": 1090,
       "aprovadas": 321,
       "postadas": 6
     },
@@ -414,20 +414,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2457,
-      "aprovadas": 1376,
-      "postadas": 84
+      "lidas": 2462,
+      "aprovadas": 1379,
+      "postadas": 85
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1473,
-      "aprovadas": 266,
+      "lidas": 1475,
+      "aprovadas": 267,
       "postadas": 9
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 2978,
-      "aprovadas": 1690,
+      "lidas": 2981,
+      "aprovadas": 1692,
       "postadas": 21
     },
     "grupotempromo": {
@@ -438,23 +438,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 2992,
-      "aprovadas": 1483,
+      "lidas": 2997,
+      "aprovadas": 1486,
       "postadas": 59
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 4951,
-      "aprovadas": 2417,
+      "lidas": 4957,
+      "aprovadas": 2419,
       "postadas": 162
     }
   },
-  "ultimo_post": "2026-12-17T15:40:19.005989+00:00",
+  "ultimo_post": "2026-12-17T16:01:16.045700+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "shopee",
       "categoria": "barbearia"
@@ -462,9 +458,36 @@
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "carro_moto"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Tênis Masculino Fresh Foam 410v9 New Balance",
+        "preco_de": 599.99,
+        "preco_por": 256.0,
+        "desconto": 57,
+        "cupom": "DESCONTA",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3780420675",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-fresh-foam-410v9-new-balance",
+        "MLBU3780420675"
+      ],
+      "msg": {
+        "id": 228563,
+        "canal": "lobaopromo",
+        "texto": "NEW BALANCE COM ESSE DESCONTO É BRABO DEMAIS\n👟\nTênis Masculino Fresh Foam 410v9 New Balance\n💵\nDe R$ 599,99 por R$ 256 (-57%)\n🎟️\nCupom:\nDESCONTAÇO\n👉\nhttps://meli.la/1sZXFfh",
+        "foto": "https://cdn1.telesco.pe/file/u6S6HzkOrW8h03uBfejlNqXJuRm0KoiPrV8CHptok8VwAHORIhInB_AeV08_w5X37QMDqDnn5dE1INWsDU5F4Gz9qClPrbW4QnTGyTaR3fzioRuN3qmZ6rI_00GHf-Ld0gH1fOCJXRS_V6-o3syX-o9lQJ_6Gc0fJ-xwl2bG7liH-NvbblONgxZO0ucyDJ2ygTWsfRQI3mCMkA0MVt5rSDoiiX-YdTOlxLiLXBcxI9_GeIybdAeGxg5q3C4s0jJdhMLjO8JPrt53taNLYtSvzx6XdkX4Pv2O_QNZb6gR0GupD3paW0NmjQ9KZsLZRO8t-qTvttrwZBSdjh0pdMOECA.jpg"
+      },
+      "quando": "2026-12-17T16:01:16.045700+00:00"
+    },
     {
       "dados": {
         "nome": "Calça Masculina Tactel Jogger Esportiva Academia Slim Treino",
@@ -625,6 +648,29 @@
     },
     {
       "dados": {
+        "nome": "Carregador de Bateria 12V 6A Inteligente Bivolt com Display LCD",
+        "preco_de": 78.0,
+        "preco_por": 37.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB81600900",
+      "loja": "mercadolivre",
+      "dado": [
+        "carregador-de-bateria-12v-6a-inteligente-bivolt-com-display-lcd-reparo-por-pulso-e-mantenedor-automotivo-para-carro-moto-agm-gel-wet-e-mf-chumbo-acido-de-2-a-100ah-com-garras-e-modos-automaticos",
+        "MLB81600900"
+      ],
+      "msg": {
+        "id": 503998,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCarregador de Bateria 12V 6A Inteligente Bivolt com Display LCD\n❌\nDe: R$78,00\n✅\nPor: R$37,00\n🔻\n53% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2vUJh9K\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/mJ9-LW8re-I8q82UDpYbqNTzMHMx3CC0Dthr3zUdbRSGGwdpHwX4YCrWhh2uRj6m8w--AzJ9nRkE4MubM9vdISl-7WIx9FNucbHuM6LvNfL9miGZ7b_yjev0QlSDa7h1nZnPNVuCsOUMrXpVX-8zut7FKo01bd-vEXZbp4ysv5jjuhQOAiYaVBjNL7lmvbmXYZNQ1nYzdQ3KV_CSttFvaWPkkMO95NH2Wh9IctyyLEY-PUxADpkoZ4U6Upaq6wAE8bqMLWX1sJVv38Lo5PLhBimDF-wkPHP1zZzdTRkP_HOQ45CHczDaCe_gIgvm1zZAM-9y3WiEgAxSyQNlEPkzvw.jpg"
+      },
+      "quando": "2026-12-17T15:50:18.842908+00:00"
+    },
+    {
+      "dados": {
         "nome": "Camiseta New Era New York Yankees",
         "preco_de": 129.0,
         "preco_por": 59.0,
@@ -691,29 +737,6 @@
         "foto": "https://cdn1.telesco.pe/file/fgMR94NPCXqCZ1RpigcCKApNg7RE1DruKSfjyLW3KWdidw-v1b1M84Pq6DnDxPNkOkZq5Fxfs1CICJqyy8KslPiApG6sqYAF9-la3iAb5XU-yM7ZddS_WvIWTdDjgFKFyVxx7zfSwhXgeQg3zBSjFPWuzNr6h2aWre3SePjW7B1ewUipZ0wBsjnPhSvHyuUF4aEiFFVjt6Vnhm0R6McJhsP5Wo_vd8yagOwIpAITTj-6oT66iekTPQIFwGREUTnVThxRn3CSVAhzviRQL4ZQqSJH40DgaguWIracoI6mvv95flaPXd1ECmmH7wx5R6Ut-WBXRlAXSD-9lJuUE83bDQ.jpg"
       },
       "quando": "2026-12-17T15:10:28.485548+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Carregador de Bateria 12V 6A Inteligente Bivolt com Display LCD",
-        "preco_de": 78.0,
-        "preco_por": 37.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB81600900",
-      "loja": "mercadolivre",
-      "dado": [
-        "carregador-de-bateria-12v-6a-inteligente-bivolt-com-display-lcd-reparo-por-pulso-e-mantenedor-automotivo-para-carro-moto-agm-gel-wet-e-mf-chumbo-acido-de-2-a-100ah-com-garras-e-modos-automaticos",
-        "MLB81600900"
-      ],
-      "msg": {
-        "id": 503998,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCarregador de Bateria 12V 6A Inteligente Bivolt com Display LCD\n❌\nDe: R$78,00\n✅\nPor: R$37,00\n🔻\n53% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2vUJh9K\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/mJ9-LW8re-I8q82UDpYbqNTzMHMx3CC0Dthr3zUdbRSGGwdpHwX4YCrWhh2uRj6m8w--AzJ9nRkE4MubM9vdISl-7WIx9FNucbHuM6LvNfL9miGZ7b_yjev0QlSDa7h1nZnPNVuCsOUMrXpVX-8zut7FKo01bd-vEXZbp4ysv5jjuhQOAiYaVBjNL7lmvbmXYZNQ1nYzdQ3KV_CSttFvaWPkkMO95NH2Wh9IctyyLEY-PUxADpkoZ4U6Upaq6wAE8bqMLWX1sJVv38Lo5PLhBimDF-wkPHP1zZzdTRkP_HOQ45CHczDaCe_gIgvm1zZAM-9y3WiEgAxSyQNlEPkzvw.jpg"
-      },
-      "quando": "2026-12-17T15:50:18.842908+00:00"
     },
     {
       "dados": {
@@ -947,6 +970,29 @@
     },
     {
       "dados": {
+        "nome": "Liquidificador Portátil Blender Elgin Daily Blend 350w 750ml 2 Copos Preto",
+        "preco_de": 499.97,
+        "preco_por": 144.99,
+        "desconto": 71,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:53312814680",
+      "loja": "shopee",
+      "dado": [
+        "342086228",
+        "53312814680"
+      ],
+      "msg": {
+        "id": 504006,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLiquidificador Portátil Blender Elgin Daily Blend 350w 750ml 2 Copos Preto\n❌\nDe: R$499,97\n✅\nPor: R$144,99\n🔻\n71% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5VXkIXDGgE?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/dBhCMzou-7YyBBlTIp2D8LuYVzqP7d8SRoz7TEqdiUfEMoBAoviI-QVEVWZy1zhJN74IaN5uju2eqeCfPRNhLHwlGdE7cAC0FZxYojuZ7BCOxkTyVfI8fF-EOCwRLI13O9SG-2_SshmDmi2k2l01D-T68anTI9ccGM1h0tAiw-owTKuK71aVR5BDxj5pTnp_OLQ9PWeHftUaDSGz6bI6a5gOOqyhD54jTR3d7lV_b60-LoGU7gxAd4bnhRQDP874JNIXspJQlfjQ8gexRRmqgwUSDhxlhWiZ_EktXldC0oqOFJtDyofUw9hQtiQQ6dtt4wNRz-LxxC4LbEtu-BNZOQ.jpg"
+      },
+      "quando": "2026-12-17T16:01:16.045700+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo De  Talheres 24 Peças Aço Inox Garfo Faca E Colheres Prateado Pacotinho Decor",
         "preco_de": 49.98,
         "preco_por": 31.99,
@@ -967,6 +1013,29 @@
         "foto": "https://cdn1.telesco.pe/file/r4GlhA5A2-gc6C7Fapo79djJzCxcl8FE5681a4HEnZXvI60KrmjiSXGdtye6Yrfb7wkAm4VL36N7IGUoNJ7F6D6TuaHhKIZ8mNfjPqpzal2_Jc7Yu_sF11TaTGOZEzEw-JUhnsJG4L5gIid--Lhs5GVyCd0lgEDbgejZghD75DvawWxaGQmMRmPU-Fc0q4-uVMvTyDRzMPXm_FNbYFHRC3HR_fnTAVCoSkYI1z6wf4pCvkl8O9gu0Bieborujagb9S3ou5_cL__9CvTiqmzuwRAf6by3-V763l7-iGNjWwjatgGMvDWgEeaa9K8s_LMmoKQcJFfgGdBY4TfOBKi8jw.jpg"
       },
       "quando": "2026-12-17T14:00:22.662622+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Cuecas Boxer Lisa Sem Costura Logo Mash",
+        "preco_de": 316.9,
+        "preco_por": 112.0,
+        "desconto": 65,
+        "cupom": "DESCONTA",
+        "descricao": null
+      },
+      "chave": "ml:MLBU772148657",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-cueca-boxer-lisa-sem-costura-logo-mash",
+        "MLBU772148657"
+      ],
+      "msg": {
+        "id": 228560,
+        "canal": "lobaopromo",
+        "texto": "CHEGA DE USAR CUECA VELHA\n🩲\nKit 10 Cuecas Boxer Lisa Sem Costura Logo Mash\n💵\nDe R$ 316,90 por R$ 112 (-65%)\n🎟️\nCupom:\nDESCONTAÇO\n👉\nhttps://meli.la/1PM6WYA",
+        "foto": "https://cdn1.telesco.pe/file/HN_Q66PgKxCzfIpYjSN1nzzAlACLKzaR0lvzJyZHZYou3F0DT515kcTatHxI3LTzQGH71U7AgDaFsuV1zJwYLhrp17Q9AalI5ZfEBRBVaaUeMAlHy0axvaWGfTF5mY0X01Uc6f2N2uG0Oh0jLT2dpemlXRjEOep-twSZu44iuU9upqXpqZq47wRgfChC4LuQxPm_jcFkD7IUqLMk2Wy3_EWwV5PNyRO34d-ofKKwfi88YrKdOsHESUSWgluFvOEc-qGj4QbFRhxaiAFIIU_J-w2r9bhGSnRX7PsCgzazcY5zHfd1cSUufcbGPg13-1XFRYD8jaYX8zs99X0ZpV6DMQ.jpg"
+      },
+      "quando": "2026-12-17T16:01:16.045700+00:00"
     },
     {
       "dados": {
@@ -1558,6 +1627,29 @@
         "foto": "https://cdn1.telesco.pe/file/uHucb608EvVUxZlGjP2qKpCDaj6TQ3Fei3UnJ79qdwbpoyz2GLUNmMf8Yyto7tc-3v49bkT1w3gJ8UFlGP5Pcuw28DvW4TyQv6xh0BVQcv1t6M0_v6UIXE-hjj1SEP47BvIqJ0rnCQbkcnIhctSLkPJn3PP61X9CAQ8RK1Qb_VSxirL03J8xLc-REojHXEvjy8kXxM6DP0H4BphfHsRNO5BCVMLpp57TmJUZqCEf1eODJeKAMLxaYsBDCGc3tlJvmq-CqiDIzFc_1OhB7AuwWD6pZ-z_CPHiV-hkcTqJT01Szow38kpEKbgP8vNymApRm3ALqRNXTjL5YgGv8RinMw.jpg"
       },
       "quando": "2026-12-17T15:20:17.266586+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Conjunto 3 Peças Biquíni e Short",
+        "preco_de": 99.0,
+        "preco_por": 44.0,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5715807752",
+      "loja": "mercadolivre",
+      "dado": [
+        "biquini-3-pecas-conjunto-trikini-short-praia-tendncia-moda",
+        "MLB-5715807752"
+      ],
+      "msg": {
+        "id": 504009,
+        "canal": "ofertasdodia",
+        "texto": "💥\nConjunto 3 Peças Biquíni e Short\n❌\nDe: R$99,00\n✅\nPor: R$44,00\n🔻\n56% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/26hrvdv\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/XiMhv7bk1ATVzagBmoYhzx9kLRnVISRnxiDwxJ5chn3qk8-I8CZpQcoFaODAxTnglE4urLNUdxRQtFU1agA5yu8cJz5SGWBac7HpaiGCkNJZE-YIJa3a91wILsZXnmlv0p2kPEPFK0SrQjQxivQk5F36DCJjvSCjZaSy90dYy7GGjN4qXQ5nMU3DvoImTaQtUR8oMdLxrHy3-iG-gGUpTqaWLPgElr-HTOiyQ0YQXPcMwbvUZYcjiIsqgqg2tlG6GAls-c2FjGBrhlHOGE9-jS4F7f0Ure9YcOWShxwoS19cSBHZOklFVKUCfGNdLV-2ecxFpNxRp-rkx9UHQhEfWA.jpg"
+      },
+      "quando": "2026-12-17T16:01:16.045700+00:00"
     },
     {
       "dados": {
@@ -2176,98 +2268,6 @@
         "foto": "https://cdn1.telesco.pe/file/kDJxpSXk4IrS4M7RcxS0n4Tx4qluYEfpB903uA6zLaXG1M2Pr6hL7-oRdD_TQyCLnfa73vog-WncINasQ2mttp8Kw9Jhh-G4ujvYKCw0Iuem7igVv5mKt4IHSoZ39EWhpdvCj3VKpaCn0kLNr04dOxVo8uZyr4XA_ongS0GzO8EjKQAonvDZxG9TuHNbdyg-O8bEC5LYUAjSQD07q9-hcVidncdcB1ev-RhtmSyef0auEJtTj8GqTMHzprr-9nA6fZa66bHAov40PZu74Fw-31MXAbKX62kQ4k63uwpT6bVlvpPcZ2u_QhW5xJaws6SjJJYYD9wfALNmH1eUltrScw.jpg"
       },
       "quando": "2026-12-17T13:00:28.396619+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 2 Shorts Vôlei Liso Polo Wear",
-        "preco_de": 169.0,
-        "preco_por": 83.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3934175616",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-shorts-volei-liso-polo-wear-sortido",
-        "MLBU3934175616"
-      ],
-      "msg": {
-        "id": 503949,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 2 Shorts Vôlei Liso Polo Wear\n❌\nDe: R$169,00\n✅\nPor: R$83,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2pRcbpX\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/S2D11q0J3ZopDKEVHKVRntMRTmPro_OV0UrtH1extNY9h9dY1ltupi4l0QS6Ngi5SqywLNlsQQDV2JDDB_w7SrH511uyvHGBRC6oUENSvVuTw1QeeFL8F3pzfEU1i8hPzTyTtJE2l2O_xYxdlF0CeXzzSuElMX061g0xr4ogMMgxbaRw_6gbrFxi2SDuVgAkW5FaNedAeeWc73uzaAJcGoo6jUVqwWECp09i9HGrfeOlbWuC_PveyysW258rN5Zzv84UsYd0DxjZhppkwFLeBu3cX1AOhg1ZtR9PqZisvqVXa6OITdj8dLRvAgx6kPTdydCNKhtgb-f5jNyAXqmgLg.jpg"
-      },
-      "quando": "2026-12-17T14:30:25.249427+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camisa Polo Piquet Slim",
-        "preco_de": 79.0,
-        "preco_por": 35.0,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5088763342",
-      "loja": "mercadolivre",
-      "dado": [
-        "camisa-polo-masculina-piquet-slim-manga-curta",
-        "MLBU5088763342"
-      ],
-      "msg": {
-        "id": 202923,
-        "canal": "grupodepromocoes1",
-        "texto": "Camisa Polo Piquet Slim\n❌\nDe R$ 79\n🔥\nPor R$ 35\n🏷\nAtive 21% OFF na página\nDisponível no ML:\nhttps://meli.la/1hdEke9\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/SLNsJySFr0iqcccWY0BVqr1AevH8GRzoVn4Ox-Wv42b0Wqz9J648uqgJJhZVStO6jQ7OGeOL6wsO8sCiZL-OTnjw3yqRwwrsw6NvjwXOIoRaQZPWbBZj4XSilayxv6F9T6W6ndduxX3VuKBxk4CPMTLobjJEaoD-m2mVkTirwxVqGoe2UaqVrk4nWb9456CkqKlvUQonyAqE_aX1zUtyBdZeWIWsBQVIV33aoK9X0okmvL9fzsQStNR0vZPAlC-TpzRgSRnWZwK7Z1BfSGgtuYF4ncXJ3T51iFql4lrjaSnwQwFca-GubcfbZgtKaKZ5_NQ-DfHNhJP81l1FuHu25A.jpg"
-      },
-      "quando": "2026-12-17T12:30:19.559103+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Espumante Brut Almadén Chardonnay Chenin Blanc Semillon 750ml",
-        "preco_de": 69.9,
-        "preco_por": 27.9,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB18308534",
-      "loja": "mercadolivre",
-      "dado": [
-        "espumante-brasileiro-branco-brut-almaden-chardonnay-chenin-blanc-semillon-garrafa-750ml",
-        "MLB18308534"
-      ],
-      "msg": {
-        "id": 228336,
-        "canal": "lobaopromo",
-        "texto": "ESTOURA A ROLHA E NÃO O ORÇAMENTO\n🍾\nEspumante Brut Almadén Chardonnay Chenin Blanc Semillon 750ml\n💵\nDe R$ 69,90 por R$ 27,90 (-60%)\n👉\nhttps://meli.la/1yom2Eb",
-        "foto": "https://cdn1.telesco.pe/file/YZdWQG3O8UkNtPNdxnEmNb0ZP2yRJGgUiNUZdkWEAlYFAJ_NggxuNI5hRoJevUxQUfJDESUzLCz4g6ou0HIYGixEUVfOlRpRek3EapUaEgeFIW4Nh9PYlSDV6xuCXAJVdHCj6QtzvhULhgPHVHYY4wSX8ZvXdgUmFa79H5Yi16YfFckvqAn97oWKzd49cOP-v5Nb-JRvyGVSul1k6szUhE77hH_djcx2Ef-g8Kc_J4CwGmtmBjI4JQjkkPVku-cEGmt4DUye6RtHK3vm4LqZubmViXhmNe-_b78p293KAZL6Yuln4LsLwEfB_fN-De42VPrxON9JnBCNhvr-W7-T6w.jpg"
-      },
-      "quando": "2026-12-17T10:50:21.911639+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone de Ouvido Basike OWS Bluetooth Esporte Sem Fio 30 Horas",
-        "preco_de": null,
-        "preco_por": 169.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB75527037",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-de-ouvido-basike-ows-bluetooth-esporte-sem-fio-c-microfone-e-clipe-30-horas-de-bateria-e-ipx5-rosa",
-        "MLB75527037"
-      ],
-      "msg": {
-        "id": 72616,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone de Ouvido Basike OWS Bluetooth Esporte Sem Fio 30 Horas\nR$ 169,00\nhttps://meli.la/2bk674d\n🎟️\nCUPOM DA LOJA\nResgate o cupom na página do produto.\nFONE ESPORTIVO SEM FIO PARA TREINAR SEM CABO\nQuintou com preço baixo! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/OsdjYSUVmHN4QRqqvMs0aeNEZZ0wrzdBwGApNzo_bpmAcKZg2toVIK7g5qzTFdIOvrAr40DtpdvGdvb95ruZrxCBRRB06Xxv4KEIHcLMext9XMCEEJhI-WT9ATdorbmc6HP0YkLuEZVgdWx1CIUwdC3tyPH87BAWo-_LpDXedzFLJWWnVzHnnLW72LoKa-hucMeqesblhpP9x95tzqWUthpJUDKl9R8duagFBRqggtBUGO9rXPs8S996WLc2ag4O6mMGusi9nd2wwFLD5wpZ7AFaXr5SxqJAhJ4fEaebq-XV9jmd2d8zswHr4tzp3jAruFtusLco3r0ZEb3qWUQ1QQ.jpg"
-      },
-      "quando": "2026-12-17T12:30:19.559103+00:00"
     }
   ],
   "fila_postados": [
@@ -2611,7 +2611,8 @@
     "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00",
     "ml:MLB36497174": "2026-12-17T14:40:19.921569+00:00",
     "shopee:58270705886": "2026-12-17T15:20:17.266586+00:00",
-    "ml:MLBU3584842699": "2026-12-17T15:40:19.005989+00:00"
+    "ml:MLBU3584842699": "2026-12-17T15:40:19.005989+00:00",
+    "shopee:21698780136": "2026-12-17T16:01:16.045700+00:00"
   },
   "threads_postadas": [
     "t01",
