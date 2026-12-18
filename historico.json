@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46791,
     "ofertasrelampago": 62001,
-    "ofertasdodia": 504392,
+    "ofertasdodia": 504399,
     "cupomorg": 612,
-    "tudonapromo": 115361,
-    "promodeal": 72910,
+    "tudonapromo": 115362,
+    "promodeal": 72911,
     "grupotempromo": 240345,
-    "grupodepromocoes1": 203411,
-    "lobaopromo": 228884
+    "grupodepromocoes1": 203413,
+    "lobaopromo": 228888
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -372,7 +372,8 @@
     "amazon:B0FC2ZWTYH": "2026-12-18T00:20:38.138324+00:00",
     "ml:MLB1032847477": "2026-12-18T00:40:15.798334+00:00",
     "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00",
-    "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00"
+    "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00",
+    "ml:MLBU5617795363": "2026-12-18T01:40:19.178950+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -420,19 +421,19 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2694,
-      "aprovadas": 1514,
-      "postadas": 88
+      "lidas": 2698,
+      "aprovadas": 1516,
+      "postadas": 89
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1574,
-      "aprovadas": 283,
+      "lidas": 1575,
+      "aprovadas": 284,
       "postadas": 10
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3174,
+      "lidas": 3175,
       "aprovadas": 1815,
       "postadas": 22
     },
@@ -444,23 +445,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3291,
-      "aprovadas": 1652,
+      "lidas": 3293,
+      "aprovadas": 1653,
       "postadas": 69
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5278,
+      "lidas": 5282,
       "aprovadas": 2555,
       "postadas": 173
     }
   },
-  "ultimo_post": "2026-12-18T01:20:15.322416+00:00",
+  "ultimo_post": "2026-12-18T01:40:19.178950+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "churrasco"
@@ -468,32 +465,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Sandrini Aero Bolt (9 cores)",
-        "preco_de": 299.0,
-        "preco_por": 139.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5617795363",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-sandrini-aero-bolt-corrida-academia-caminhada-leve",
-        "MLBU5617795363"
-      ],
-      "msg": {
-        "id": 504376,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Sandrini Aero Bolt (9 cores)\n❌\nDe: R$299,00\n✅\nPor: R$139,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1TiikTG\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/VIENCq8BH7KOHHpA26VI__F-R0sRE2nEO85gK39OLAYf3dlfNLUGlKpHJFXsXeSODtzNzZ-L0H0yDb1aUHYOAzH3Ep5c37F2d069H5JPjlyeo4o_2lu5JTkbfGgwrh8Jd1glFFIlx_ailfBwK_m--HdAErZ6IUndQiZHlWevk9s7PMZgE-8XCB6ny-5uiUzPEBNABoijxRE2HXxXFBuSx8Zok3Sj6thC4saRn6gba7eSHPGaibqaSE4rikBAnQktYvEYMfKa7qjC7jxPwka5ybWGUb-iDJCftOQGmHgcP9OXXYWFH_R7z-1Z2Ks5yLYtBdWlM4Of_vCB2cs2OH1p3A.jpg"
-      },
-      "quando": "2026-12-18T01:10:16.104151+00:00"
-    },
     {
       "dados": {
         "nome": "Camiseta Básica Reserva",
@@ -944,6 +922,26 @@
     },
     {
       "dados": {
+        "nome": "Tampas do console PlayStation",
+        "preco_de": 399.9,
+        "preco_por": 319.9,
+        "desconto": 20,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CSF244P6",
+      "loja": "amazon",
+      "dado": "B0CSF244P6",
+      "msg": {
+        "id": 504394,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTampas do console PlayStation\n®\n5 Slim - Midnight Black + Frete Grátis\n❌\nDe: R$399,90\n✅\nPor: R$319,90\n🔻\n20% de desconto\n🤏🏽\n[em até 6x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B04gp3pGK\n🔗\nMais na Amazon\nhttps://link.amazon/A0empGgzt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/h0z66CQmKmh6HcLFSYJyASDTQox44UyFSc_E7Q4xnTpZMUspQXTu1Hf7SuJNU2UTA0GI8uKV8J1pcY4SjsXeiRirpXC0boKWLum6_u6LLgVzFi19XeehC9jTXGip8STnX-j4lXR5SJrVX_JUm6ExX2ToiLKS9bg5b8A6gjpDabYQ4mT_-xzZ4mkkxn3bzgHG7bPyi8tFQnPK6g8tIrA_x-wCaZZG_ZzHe9iG4lfSLlPDmCJeWyzz1_QGnh9GS5STTOwzPH4UFivIxcGjU7YHPE2J-cLkrS5JK2qe9kcL0Cku2GXQB9NnmpbcehRuLJ23FN9d9J3zcEZe8MRs_oblTg.jpg"
+      },
+      "quando": "2026-12-18T01:40:19.178950+00:00"
+    },
+    {
+      "dados": {
         "nome": "Percarbonato de Sodio Liquido Tira Manchas Remove Manchas Vinho Cafe Suor 2l 1l",
         "preco_de": 49.94,
         "preco_por": 24.97,
@@ -1007,6 +1005,29 @@
         "foto": "https://cdn1.telesco.pe/file/BIdr6RJpkJyr5MYo2gi-A8kfiSVyEbocEAfZt75uw1PGGtXegm8ievhKXnxYix3fTNY-Bm2jkEPk5CpVQ4VzYkP9aFoJhEGHYHjx_UrW3Z5wTZDd7_gLYoynKnuUqU8limLLUJFXDRx_GpjiX2LZlgtt3BND1B3CUKQxV1Dyc1sOs4l3ZjyiyIT9mwY8NscTgtn2pkq8mjWSWvyHO69fwf9ytl2Jy-453LAYcbCzfyLu2axFnWBP6Fh4dtMDROvJVR2WiC0139jCJSH77bAUKoZZ0ztzPEReW8jVCJM7raW6WAupGc94s5-OZhxJsbLct6UcN6mzv2_9Man5PNP8nw.jpg"
       },
       "quando": "2026-12-17T23:10:20.856112+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cesto de Roupa Bambu 60L com Tampa e Forro",
+        "preco_de": 129.9,
+        "preco_por": 44.16,
+        "desconto": 66,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB60396629",
+      "loja": "mercadolivre",
+      "dado": [
+        "cesto-roupa-bambu-retangular-dobravel-eps-3903-com-tampa-alcas-60l-bege",
+        "MLB60396629"
+      ],
+      "msg": {
+        "id": 228882,
+        "canal": "lobaopromo",
+        "texto": "A MONTANHA DE ROUPA SUJA AGORA TEM CASA\n🧺\nCesto de Roupa Bambu 60L com Tampa e Forro\n💵\nDe R$ 129,90 por R$ 44,16 (-66%)\n👉\nhttps://meli.la/1HipmXP",
+        "foto": "https://cdn1.telesco.pe/file/OrZEs0E5TsYRfMN_ZwL4-EWxgukmem1xJaVYDXYXRkS_QO1UNdwQwGIvOtL_Z67UuV4gb6VK9rNsfVj2Tu8jhPXzLb6G1teqZopD89SxPH6TS1h0pW0_PczYPN47EREDEfFT2Z0pMdrgvWIdiocBXSxTvRu9EnB7gjbIVEAR5fE0fINxqtNiwtd8-BQXmwx9xo8MqzCuUsiTBnhuv2hHHRhJz9cXnG01ZCcXv49XIoalm51u7LK90VTuup3c4I26jVBoNsfN4tEnPP6c9zgAVel8m5tVkgSu8HC5zbePg3JLCsjFVW5rJ6zrnE7KE9L0Z4H-Db6B_CkCV-GxrBjpxA.jpg"
+      },
+      "quando": "2026-12-18T01:30:40.285720+00:00"
     },
     {
       "dados": {
@@ -1868,29 +1889,6 @@
     },
     {
       "dados": {
-        "nome": "Cesto de Roupa Bambu 60L com Tampa e Forro",
-        "preco_de": 129.9,
-        "preco_por": 44.16,
-        "desconto": 66,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB60396629",
-      "loja": "mercadolivre",
-      "dado": [
-        "cesto-roupa-bambu-retangular-dobravel-eps-3903-com-tampa-alcas-60l-bege",
-        "MLB60396629"
-      ],
-      "msg": {
-        "id": 228882,
-        "canal": "lobaopromo",
-        "texto": "A MONTANHA DE ROUPA SUJA AGORA TEM CASA\n🧺\nCesto de Roupa Bambu 60L com Tampa e Forro\n💵\nDe R$ 129,90 por R$ 44,16 (-66%)\n👉\nhttps://meli.la/1HipmXP",
-        "foto": "https://cdn1.telesco.pe/file/OrZEs0E5TsYRfMN_ZwL4-EWxgukmem1xJaVYDXYXRkS_QO1UNdwQwGIvOtL_Z67UuV4gb6VK9rNsfVj2Tu8jhPXzLb6G1teqZopD89SxPH6TS1h0pW0_PczYPN47EREDEfFT2Z0pMdrgvWIdiocBXSxTvRu9EnB7gjbIVEAR5fE0fINxqtNiwtd8-BQXmwx9xo8MqzCuUsiTBnhuv2hHHRhJz9cXnG01ZCcXv49XIoalm51u7LK90VTuup3c4I26jVBoNsfN4tEnPP6c9zgAVel8m5tVkgSu8HC5zbePg3JLCsjFVW5rJ6zrnE7KE9L0Z4H-Db6B_CkCV-GxrBjpxA.jpg"
-      },
-      "quando": "2026-12-18T01:30:40.285720+00:00"
-    },
-    {
-      "dados": {
         "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
         "preco_de": 181.0,
         "preco_por": 75.0,
@@ -2143,8 +2141,8 @@
       "dados": {
         "nome": "Pack com 4 Latas Red Bull Pomelo Edition Sem Açúcar 250ml",
         "preco_de": 41.0,
-        "preco_por": 25.79,
-        "desconto": 37,
+        "preco_por": 28.0,
+        "desconto": 32,
         "cupom": null,
         "descricao": null
       },
@@ -2152,12 +2150,12 @@
       "loja": "amazon",
       "dado": "B0DWB39C6R",
       "msg": {
-        "id": 504363,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPack com 4 Latas Red Bull Pomelo Edition Sem Açúcar 250ml\n❌\nDe: R$41,00\n🟡\nPreço comum. Já esteve R$25,79 em nov\n✅\nPor: R$28,00\n🔻\n32% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0bvWSsNC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/BYtfeHMdN7A-VMrmICHPj4DlAvwNwrVA4mxQlPeCEQwqSDfMKeIKTPbgzRdmgk7OaWR657UH7k0CjLs9OTqvk2yrsosEavlrOaNW46xWnlAtZoSrWPBR0ygf2-udMAGYOxMb6xItuWyNe95N3Z7nChzvHAdoxG3xbdk-3Ucv1dPy6L-sX0wJ44qFqdqhpL3YoPek4CC47uabYYYPnvzt3GtgGDKQ71tEG66x74ImsZkpQtUyLiQKNemBQTyj03IfIWtN1H6pYFLyIB1rcc5Lr8I6JmeDEaPqQMjhG-HtODvSPW-XNuAoncQz6gszkq7G0bTNapGMOHe7jSFbcfHefw.jpg"
+        "id": 115362,
+        "canal": "tudonapromo",
+        "texto": "RED BULL DE POMELO\nPack com 4 Latas Red Bull Pomelo Edition Sem Açúcar 250ml\n💵\nDe R$41 por R$28\n🛒\nhttps://link.tudonapromo.com/sQbME2vF\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
+        "foto": "https://cdn1.telesco.pe/file/DaYMK0o-Xv9LV5D62bRJc-WUzp_0ifd1J1ptCSFfWyfsjvLqIiu7fs_CXNrsOyk3KWbnYYx_diSmplqQlm_Alm2gvVJBCU7TPBt95iUQj4uzMFLcAfdQo0tS0cH8KoArRrZRkEpJxAhDDidNGHy9g0Lj6ctwMcCJENlY7ZZ7hicJuEB8YZO06C1o7lj4VHEGdQ4Nj__96SP5xx5_mxxLbNOcRWHJ8OuC7iLlVNZt_xGT8W2jEPdXlZ8YqJNEECLllWov7wF4JhIlRjuTWtITT3-bcBcywI-kj1g1xiHLiATkBqqvZuiuObqQAPM308N8xYXQYIKJpAJS7D2chl4XeA.jpg"
       },
-      "quando": "2026-12-18T00:50:44.671106+00:00"
+      "quando": "2026-12-18T01:40:19.178950+00:00"
     },
     {
       "dados": {
@@ -2178,6 +2176,29 @@
         "foto": "https://cdn1.telesco.pe/file/S3nJYvKmCTttJ9nEubCfonuj4IGKtzWZ0GcKxnR6rTiAVIOA0rzr1xIZtsfy9ZCjzH0JqXQC_tsldJUMUj4vISOrujXzQYbqNo9vCItAh4aGsW4dTxDkTCYL1m3F3k2ROXjwXDKmZQPbeL9QKpfqW2WAw4gJhYHiFsleZ86rBHniDg0Hmap5t3sFhl_LmQY6VZlXxilzU2kk3GEd5M9L0Lq4BM0t1Zg_A7F-4eahdICzgziHh5UO_wAfRD1hpo28QFuBdhFPkP-bAQHvepUyGzTEcQbcX2wl-c4PRTXqCAKGPgcZ5kk1GG--uHlmMXwzW4BPAqAt0oDDTXOSCqL6Hg.jpg"
       },
       "quando": "2026-12-17T22:10:23.419085+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camisa De Linho Manga Curta (5 cores)",
+        "preco_de": 99.0,
+        "preco_por": 54.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3855138191",
+      "loja": "mercadolivre",
+      "dado": [
+        "camisa-de-linho-masculina-manga-curta-para-vero-moda-praia",
+        "MLB-3855138191"
+      ],
+      "msg": {
+        "id": 504395,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamisa De Linho Manga Curta (5 cores)\n❌\nDe: R$99,00\n✅\nPor: R$54,00\n🔻\n45% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2N2QX9F\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/tCMLTjtddaq_Sn0ayUf9buUEAnvBKIXuBx56BqnIrKJcKtJ4Egj25fG9MlBlvEl5PhAq3zMw6s2QTY3pWOm9yX101BfnohAqph3EMwmDnIKDQZCvf-Tk7gbyN9NBwlJxlyABZHJSl1JJfV7Zw7ZZzqhAzEXdwMUitoKRkiAKkJdQX29X8br0ulyUQdSuPubSm3IH11RQ7lzMtj4IZclRfD5-1MMIXQnrSBrFobyWMMOTapr61mHreL4eXEs5b5N_m4Mf5-BUC9QkXwnMnwTc9DUmVh4uvjgtuotNBEYGRQWJiJPIKes1bQjQcX2dEnATqVFGXR6b8ZaI4gg849HQTg.jpg"
+      },
+      "quando": "2026-12-18T01:40:19.178950+00:00"
     },
     {
       "dados": {
@@ -2221,29 +2242,6 @@
         "foto": "https://cdn1.telesco.pe/file/kJ3ni_p_5sie1QfEt6Z49A8brHm6mVp9WjGq57MKHN22HJ3dOdFI83jgmi8IM0MiNuMboAsI8g69J1o2OyUMEhbCdGHhZq9ilEBvSu1KD859PmEPL02RH4ZUGz8ocCKLIwW5xGnp-xapRrRxMXZDkK2wi8Xg08FVS1Ma2cAPDmNzaQq-6w4EagP4BB9SJ6JemsALSRbwBqxcZu_2UCzHbQWVbrAcYLF6bCf5v6CScYhVWMh3dNC1QLIN9OkTSGpVn5LbkrEh2yVthODUMhmOrNcev8PB3__VGzeW8bCwXpruQcvCY7jEEv5PBlERxUiWzPNxAoHcSiCyvchQbCzKfA.jpg"
       },
       "quando": "2026-12-17T20:00:37.687716+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suplemento Em Pó Max Titanium Dr. Peanut Whey Protein Concentrado (wpc) Pote 900g Sabor Bombom Italiano",
-        "preco_de": null,
-        "preco_por": 159.89,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB46446309",
-      "loja": "mercadolivre",
-      "dado": [
-        "suplemento-em-po-max-titanium-dr-peanut-whey-protein-concentrado-wpc-pote-900g-sabor-bombom-italiano",
-        "MLB46446309"
-      ],
-      "msg": {
-        "id": 61989,
-        "canal": "ofertasrelampago",
-        "texto": "ESSE MAX COM O DR. PEANUT É O MAIS GOSTOSO DA LINHA\n✅\nSuplemento Em Pó Max Titanium Dr. Peanut Whey Protein Concentrado (wpc) Pote 900g Sabor Bombom Italiano\n🔥\nPOR R$ 159,89\n🔥\nou em até 12x de R$ 15,80\n🛒\nhttps://meli.la/2hTdoPM",
-        "foto": "https://cdn1.telesco.pe/file/TyQG1jgcQqHclV0xYNbHcriE1LQRPB1ojoaxJk95xEzdSm-mP1el7ITNVsXRud6sRe_oaRj-nkHisr8q6DDSHPO3wSwOysLqn4S3wa96thpuHnOP1-5AQctXeRS0Ov0LyaYS-C-snrnAHhSblQV-d45FsPCTD42cI4QZavktxvWWNvE1U32J6n_olzqr9BwMnQGHfLsHlm6KGqBW1Lm9XqaDYMO2GBYJeauRYRLo3KdSNAt4-d4a99fNmP-qmnqjmC79q4FJM80-Fvhwe07Nx4gPpNh7np3IQJjQipzyJkavHul0n66GIp6DNictSGb3K98khRwq58_8UV3GX5ou9w.jpg"
-      },
-      "quando": "2026-12-18T00:50:44.671106+00:00"
     }
   ],
   "fila_postados": [
@@ -2604,7 +2602,8 @@
     "amazon:B0FC2ZWTYH": "2026-12-18T00:20:38.138324+00:00",
     "ml:MLB1032847477": "2026-12-18T00:40:15.798334+00:00",
     "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00",
-    "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00"
+    "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00",
+    "ml:MLBU5617795363": "2026-12-18T01:40:19.178950+00:00"
   },
   "threads_postadas": [
     "t01",
