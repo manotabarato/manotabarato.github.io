@@ -12,7 +12,7 @@
     "ofertasdodia": 504412,
     "cupomorg": 612,
     "tudonapromo": 115365,
-    "promodeal": 72928,
+    "promodeal": 72929,
     "grupotempromo": 240345,
     "grupodepromocoes1": 203425,
     "lobaopromo": 228999
@@ -380,7 +380,8 @@
     "ml:MLBU3079744550": "2026-12-18T03:20:38.506560+00:00",
     "ml:MLB75625924": "2026-12-18T03:40:44.462485+00:00",
     "ml:MLB37318481": "2026-12-18T04:00:21.160908+00:00",
-    "ml:MLBU4616633185": "2026-12-18T04:20:16.343838+00:00"
+    "ml:MLBU4616633185": "2026-12-18T04:20:16.343838+00:00",
+    "ml:MLB-5978201856": "2026-12-18T04:40:25.766150+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -430,7 +431,7 @@
       "desde": "2026-12-10",
       "lidas": 2708,
       "aprovadas": 1524,
-      "postadas": 90
+      "postadas": 91
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -440,8 +441,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3192,
-      "aprovadas": 1821,
+      "lidas": 3193,
+      "aprovadas": 1822,
       "postadas": 22
     },
     "grupotempromo": {
@@ -463,12 +464,8 @@
       "postadas": 180
     }
   },
-  "ultimo_post": "2026-12-18T04:20:16.343838+00:00",
+  "ultimo_post": "2026-12-18T04:40:25.766150+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -476,32 +473,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Camiseta Básica Reserva",
-        "preco_de": 99.0,
-        "preco_por": 58.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5978201856",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-basica-macio-conforto-reserva",
-        "MLB-5978201856"
-      ],
-      "msg": {
-        "id": 504368,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Básica Reserva\n❌\nDe: R$99,00\n✅\nPor: R$58,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2bfPWBb\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/C74lfH0dxPPVdvHEkerfrkx1aAj0TqCnmXrcPTRHUhiznVIVtyAq7kRPp7YssUMtCPbi69QTLEUADWkYFZ1s6K3Rr6gIMMZpdCdlkaxMvyqF8R5XfyKEIDErkg6SJM3pgNlXZFFyA9dQuuKFUN5EGiXXz-vH34z9ktC6R06xO7YIBBHDHrx1ikh1RodMx857PSOekfR1QOgec2BhvkaGv-gmE5yl3CfGXExbmgqnMxAnZZZnkCc_x65clQz-dljp0XsgpWoqehZprAGpEB8yplo1fEb3ZYEY6gxP0t4XUxdAQemmqVPilq9VdMzkRcqV5XlhbkaRt7JCBb5-4iXx4Q.jpg"
-      },
-      "quando": "2026-12-18T01:00:21.224792+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Fila Corrida Preto Feminino Amortecido Leve",
@@ -1331,29 +1309,6 @@
     },
     {
       "dados": {
-        "nome": "Casaco Moletom Farm Feminino",
-        "preco_de": 498.0,
-        "preco_por": 214.0,
-        "desconto": 57,
-        "cupom": "DESCONTA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3992749920",
-      "loja": "mercadolivre",
-      "dado": [
-        "casaco-moletom-farm-feminino",
-        "MLBU3992749920"
-      ],
-      "msg": {
-        "id": 228812,
-        "canal": "lobaopromo",
-        "texto": "PRA LOBA QUE VESTE FARM\n🧥\nCasaco Moletom Farm Feminino\n💵\nDe R$ 498 por R$ 214 (-57%)\n🎟️\nCupom:\nDESCONTAÇO\nresgate 20% off\n👉\nhttps://meli.la/1nbUpYr",
-        "foto": "https://cdn1.telesco.pe/file/BkHSYmZwBKfMcCgoqnKFp5VO6f2zSKvsWKecYRDUbDuXS8ILeD1UbqYlg8awFtyj604PFNqPJT-EXi_DHB6GAMz2J2VjWrmSmcjNFjGd0fbFJbCGSwfpu4nKXUecbd5MCHuQ0maFo_ZrkEoj5ygCA56R8nvAfO_oYA45rJcPQZptnAwuDrTvRrosNcJ3Ciu6HaeDy_UO5O9ruJYw_w0IRO3Lvou0b5gngadembtT9q9oL8oVk6nwWtsHeFvKxUuB_W3jwmq5J2Qw_9-mLj_nZDItCCtINNNU-paWLOJP7tmnmECV4OL0YEQixRPVikEv0topOUBtCzpWv8PhD6ouWg.jpg"
-      },
-      "quando": "2026-12-17T22:40:20.946053+00:00"
-    },
-    {
-      "dados": {
         "nome": "Calça Jeans Wide Leg Pantalona Cintura Alta (9 Cores)",
         "preco_de": 109.99,
         "preco_por": 44.9,
@@ -2029,29 +1984,6 @@
     },
     {
       "dados": {
-        "nome": "Fone Gamer Bg02 3d Surround Ouvido Headset Para Pc ps xbox",
-        "preco_de": null,
-        "preco_por": 130.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4069609105",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-gamer-bg02-3d-surround-ouvido-headset-para-pcpsxbox",
-        "MLB-4069609105"
-      ],
-      "msg": {
-        "id": 72927,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone Gamer Bg02 3d Surround Ouvido Headset Para Pc ps xbox\nR$ 130,00\nhttps://meli.la/2KhTUYf\nHEADSET GAMER PARA JOGAR NO PC, PS E XBOX\nDesconto nunca é demais! Confira cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Tpcnc5eZpXFh0Cji639cxbGfUNbGJPNlC1JXVoaS4BSkvrE2j1UIhuIC0BrV-awM91JyHpI9HCde_EOMPbdqKKSW9dYROX0UT8PN376CTSSK0KrKjocBsgooVKEzsT8x0fEbi5_s5YpX4Eg9GmRVTSQ8SrmhD6WZIK-zCo0fSfFwthbEpsUZgzMX2X7bQJvanoWovAE3jfjcBbvxUQYQv_pImsssZGYsY9Cnw7cV2z4qCRw2-gyodfq2-coO35MtKF_Rrs3iuFSWB-Yqg11H54xaYnngnS8r-Utv47tOOOHU6OUFHaCMKzIMIKhSE0tx52UGt0EaLIvIyp6f4vfTTg.jpg"
-      },
-      "quando": "2026-12-18T04:20:16.343838+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pack 6 un. Coca-Cola Light 310ml",
         "preco_de": 40.87,
         "preco_por": 23.27,
@@ -2089,6 +2021,29 @@
         "foto": "https://cdn1.telesco.pe/file/I6HI-3D-TQ6DSSTA0FhgWzfqBbBBY99eO-Iny5AcDVrmCR9aImnBBOmaxA-pqXY4xvewWXSFWMQDvhNqzTFgvccXHkP01ihp0mvAfITmsu2LE9DvsTuQyg4Kuqz84gfbw_8nPJoR-8nwxPqn1Zk9fhsT5tvrWZtd3xfpOXlRgkh19Zyzl-MdQqmkEjtBHoUldGw0X216szIE1-eXFHAe--5W71gIT3O31qyEYkacDk9fv_12YnOm7X1_hJ7HyDAKwbCzMmiSQ4rIH63JboA_QSl-cxG-9qQc3A7SwzTp-GGEhqn0iCnBhyELCc97GzHRgr2VFARdlDVE9OJFYrXfOw.jpg"
       },
       "quando": "2026-12-18T00:20:38.138324+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone Gamer Bg02 3d Surround Ouvido Headset Para Pc ps xbox",
+        "preco_de": null,
+        "preco_por": 130.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4069609105",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-gamer-bg02-3d-surround-ouvido-headset-para-pcpsxbox",
+        "MLB-4069609105"
+      ],
+      "msg": {
+        "id": 72927,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone Gamer Bg02 3d Surround Ouvido Headset Para Pc ps xbox\nR$ 130,00\nhttps://meli.la/2KhTUYf\nHEADSET GAMER PARA JOGAR NO PC, PS E XBOX\nDesconto nunca é demais! Confira cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Tpcnc5eZpXFh0Cji639cxbGfUNbGJPNlC1JXVoaS4BSkvrE2j1UIhuIC0BrV-awM91JyHpI9HCde_EOMPbdqKKSW9dYROX0UT8PN376CTSSK0KrKjocBsgooVKEzsT8x0fEbi5_s5YpX4Eg9GmRVTSQ8SrmhD6WZIK-zCo0fSfFwthbEpsUZgzMX2X7bQJvanoWovAE3jfjcBbvxUQYQv_pImsssZGYsY9Cnw7cV2z4qCRw2-gyodfq2-coO35MtKF_Rrs3iuFSWB-Yqg11H54xaYnngnS8r-Utv47tOOOHU6OUFHaCMKzIMIKhSE0tx52UGt0EaLIvIyp6f4vfTTg.jpg"
+      },
+      "quando": "2026-12-18T04:20:16.343838+00:00"
     },
     {
       "dados": {
@@ -2235,6 +2190,29 @@
         "foto": "https://cdn4.telesco.pe/file/EAYU82Dw_4W_9VbxnDyX6VYLIQ5TuSmkUdAQDLwHqchVwUf00QJVboSp0vJqzz8AZ2IT1Xlqwlui5zhkTxMsxvUVSdi-x2GNhDEN8zjblz4YpLXHtu_wp6t7duAeDY5frIoCCgdFc9EZ4JRXafsNW4cMjMIH-s1sahaMEj7E3NPPR_V_vDEoau8Rm8fkwhRTs5Mw31Xr2P7GTT-uPH3kar3WKe9kWZ89ubHDcZM4yt7Erp1zKw3yC8pKZ175HXkUWtLiKH__gjzS9B2Uj61Rdfct7lt9XRpLE-Dd0iOJX8_Gb6rRl19e4mJfCgs-4RupEEFDwO6LUa8de3-2d6doYQ.jpg"
       },
       "quando": "2026-12-17T22:50:25.169994+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camera De Ação Sport Cam 4k Pro Wifi Prova D'agua Kit Preto",
+        "preco_de": null,
+        "preco_por": 121.49,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5954378112",
+      "loja": "mercadolivre",
+      "dado": [
+        "camera-de-acao-sport-cam-4k-pro-wifi-prova-dagua-kit",
+        "MLBU5954378112"
+      ],
+      "msg": {
+        "id": 72929,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamera De Ação Sport Cam 4k Pro Wifi Prova D'agua Kit Preto\nR$ 121,49\nhttps://meli.la/1SVbxra\nCAMINHADA NA CHUVA GRAVADA SEM MEDO DE MOLHAR\nDesconto nunca é demais! Confira cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Bou1v6BEQ5Qi_EBxMZtouAEJpuNeWUdA5N3Hn6kcqfs4mlJd-QK9R2Jck0UNNlGNd9DJQK842Ttri_oP3ZbNz43obeBpGau-qUtoKPORdwBMgrAbOTozzYodsPCxUB2xkF97PNeVSVxtI7ZRohxWc8ZvDaQAL-q14-VxKy_oIbJtTnnpehU6oEjxLCf2LI40U1EdG-fWV9-fU1ndkwvUOXJeIUTqtiPWp3SHta6h7zSKGGYuIdx7xw9VvbhrZ-HrUbROJHwQA6Q4thbHYkm6MPSXgU6ujPtkGPThF91U2_FXW1BHpmTICpM93borzumGwHZDdOcZXe-6D14npdt9og.jpg"
+      },
+      "quando": "2026-12-18T04:40:25.766150+00:00"
     }
   ],
   "fila_postados": [
@@ -2603,7 +2581,8 @@
     "ml:MLBU3079744550": "2026-12-18T03:20:38.506560+00:00",
     "ml:MLB75625924": "2026-12-18T03:40:44.462485+00:00",
     "ml:MLB37318481": "2026-12-18T04:00:21.160908+00:00",
-    "ml:MLBU4616633185": "2026-12-18T04:20:16.343838+00:00"
+    "ml:MLBU4616633185": "2026-12-18T04:20:16.343838+00:00",
+    "ml:MLB-5978201856": "2026-12-18T04:40:25.766150+00:00"
   },
   "threads_postadas": [
     "t01",
