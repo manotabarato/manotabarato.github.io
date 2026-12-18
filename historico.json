@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15641,
+    "achadosdotb": 15643,
     "canaltechofertas": 14559,
     "cuponomia": 13064,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160471,
+    "nerdofertas": 160473,
     "achadinhos": 58483,
     "ninjaofertas": 46811,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 504638,
+    "ofertasdodia": 504654,
     "cupomorg": 612,
     "tudonapromo": 115450,
-    "promodeal": 73071,
+    "promodeal": 73072,
     "grupotempromo": 240413,
-    "grupodepromocoes1": 203690,
-    "lobaopromo": 229234
+    "grupodepromocoes1": 203693,
+    "lobaopromo": 229241
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -30,7 +30,6 @@
     "amazon:B079Y8XFNN": "2026-12-13T13:40:26.836949+00:00",
     "amazon:B0FY6Y9WZT": "2026-12-14T01:20:15.982502+00:00",
     "ml:MLBU5567540316": "2026-12-13T22:00:28.006420+00:00",
-    "ml:MLBU5317078207": "2026-12-11T16:36:06.250335+00:00",
     "ml:MLBU4497508443": "2026-12-11T17:30:22.460982+00:00",
     "ml:MLBU3730006377": "2026-12-11T17:50:18.560221+00:00",
     "ml:MLBU5144380202": "2026-12-11T18:10:17.066567+00:00",
@@ -393,7 +392,8 @@
     "ml:MLBU3938343177": "2026-12-18T14:40:18.877023+00:00",
     "shopee:44852505821": "2026-12-18T15:20:27.332932+00:00",
     "ml:MLB46983361": "2026-12-18T16:00:27.289172+00:00",
-    "shopee:23197485445": "2026-12-18T16:20:24.690095+00:00"
+    "shopee:23197485445": "2026-12-18T16:20:24.690095+00:00",
+    "ml:MLB60066510": "2026-12-18T16:40:23.948697+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -411,14 +411,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1221,
-      "aprovadas": 370,
+      "lidas": 1223,
+      "aprovadas": 371,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1129,
-      "aprovadas": 557,
+      "lidas": 1131,
+      "aprovadas": 558,
       "postadas": 2
     },
     "achadinhos": {
@@ -441,8 +441,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2841,
-      "aprovadas": 1610,
+      "lidas": 2844,
+      "aprovadas": 1613,
       "postadas": 96
     },
     "tudonapromo": {
@@ -453,8 +453,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3335,
-      "aprovadas": 1906,
+      "lidas": 3336,
+      "aprovadas": 1907,
       "postadas": 23
     },
     "grupotempromo": {
@@ -465,23 +465,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3570,
-      "aprovadas": 1805,
+      "lidas": 3573,
+      "aprovadas": 1808,
       "postadas": 75
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5627,
-      "aprovadas": 2731,
-      "postadas": 187
+      "lidas": 5634,
+      "aprovadas": 2735,
+      "postadas": 188
     }
   },
-  "ultimo_post": "2026-12-18T16:20:24.690095+00:00",
+  "ultimo_post": "2026-12-18T16:40:23.948697+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -489,6 +485,10 @@
     {
       "loja": "shopee",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
@@ -586,6 +586,29 @@
     },
     {
       "dados": {
+        "nome": "Celular Samsung Galaxy A17 5G",
+        "preco_de": 1855.0,
+        "preco_por": 944.0,
+        "desconto": 49,
+        "cupom": "MELIMAISTEMTEC",
+        "descricao": null
+      },
+      "chave": "ml:MLB63335606",
+      "loja": "mercadolivre",
+      "dado": [
+        "celular-samsung-galaxy-a17-5g-com-ia-128gb-4gb-ram-cam-de-50mp-tela-de-67-nfc-ip54-preto",
+        "MLB63335606"
+      ],
+      "msg": {
+        "id": 229239,
+        "canal": "lobaopromo",
+        "texto": "CELULAR TRAVANDO JA DEU NE\n📱\nCelular Samsung Galaxy A17 5G\n💵\nDe R$ 1.855 por R$ 944 (-49%)\n🎟️\nCupom:\nMELIMAISTEMTEC\n👉\nhttps://meli.la/1g2BwGE",
+        "foto": "https://cdn1.telesco.pe/file/Y_KEgzvaRVCij5SfWFsYNaGltOumVD0rgnRpOnQ3OpZ3kVjTOodEA-kC7sBZRVx3ul_qvgapRhqL4FoZyJ79L9_Mx4j-jL-w_Nk-5eQVrs4FLEdbex8XssLvaOb8NGhpqEC7zoDLlAmzyrNhiI98UnQCz7RXbwFfvieI_fjwtLuLSzWAEU3vu6sicWkj8rdNC2R9zJprYmBinTbzQAcKAJFj_wzExfxPrZwk2J08dDpZyVZIE_2OHkOa-MmCf2bP7Sjc9BYkLsZCA_aqvG6_FdU5VQFeIUC0Cr8Cb-8YmKEUU7I-FdvYHnfTrwslq88_QgMekZdjeeLXfH0m80-mDQ.jpg"
+      },
+      "quando": "2026-12-18T16:40:23.948697+00:00"
+    },
+    {
+      "dados": {
         "nome": "Quebra Sol Para Brisa Carro Protetor Solar",
         "preco_de": 43.0,
         "preco_por": 22.0,
@@ -652,6 +675,29 @@
         "foto": "https://cdn1.telesco.pe/file/PfXwkEqiYe_KM1no4uOh7HwYMwLnaNIXcKMDUXl4iIy21UpMZ80V_Tn2ULIv7rQ8ckCx1tjdVV27S07-MutiwFtd0nvpgl374q5gKRimyv7S403tCLSdqQ9loQUihlee0KFpUGChhHafrJJt-19VLmbflqJwUYxxdG1V_5U6Gta_yd-14-o0N5rAKAZsOEPdTSoTHz00TiQ2vXVo0-isMDUrFpotTh85Ema2Ypfo5hRzKVgOhyIIykA49cB-d_mecZk92wMyk4I14fxSnjDJXWQ2d09nz6Q_FCcTH5WQAhQkLbcTFgmRuyFtnEsR6_z3fwvrwOShE1O9iRsR-2FHYQ.jpg"
       },
       "quando": "2026-12-18T16:20:24.690095+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta T-shit Feminina Malha Peruana Oversized",
+        "preco_de": 99.0,
+        "preco_por": 43.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5310637717",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-t-shit-feminina-malha-peruana-basica-oversized",
+        "MLBU5310637717"
+      ],
+      "msg": {
+        "id": 504654,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamiseta T-shit Feminina Malha Peruana Oversized\n❌\nDe: R$99,00\n🟢\nMenor preço dos últimos 16 dias\n✅\nPor: R$43,00\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/27Hmygw\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HD-X_nrkFLvzQKiDn3okBFJv79-GyypnoKis2bR1QENNJS0cG166fD8cJ98B8DSw4WKaRdw7z2Y1rg_nxGZpVeAER9bj_pCWW3L0GpQJkZNbwWeWpuV5hbSVlGjlYnk8iRj8H50dSHjjl-WnWcPOxtO6nJy5yUTzaiAbH1kasmTAEcg_HJLOKuChzMoZoCQxSEb6N5OQwrpDxY-DjlgiX7hoRp_NoTiPUtOsmy1AfGiqkCIkzPbqWPeKCUscad-xIU0Bk3rTM31LCdStLkJbAVPT-Wy-MFekBOaUIIWAtWixqg5FhYIK-4u-c2-hNs8iB9ei4udetqvBtPURPrjDcQ.jpg"
+      },
+      "quando": "2026-12-18T16:40:23.948697+00:00"
     },
     {
       "dados": {
@@ -770,7 +816,7 @@
     },
     {
       "dados": {
-        "nome": "Whisky Ballantine's American Barrel Blended Escocês - 750 ml",
+        "nome": "Whisky Ballantine's American Barrel Blended Escocês 750ml",
         "preco_de": 119.0,
         "preco_por": 79.0,
         "desconto": 34,
@@ -781,12 +827,12 @@
       "loja": "amazon",
       "dado": "B08VHRNJ3M",
       "msg": {
-        "id": 504628,
+        "id": 504648,
         "canal": "ofertasdodia",
-        "texto": "💥\nWhisky Ballantine's American Barrel Blended Escocês - 750 ml\n❌\nDe: R$119,00\n✅\nPor: R$79,00\n🔻\n34% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0aqnQKe8\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UWX3e320rAEm5YS29vwHPIg_1Sl1JmWhiKY_-WuD4TBmI6PBu-XGoRuHt6iNQOGH9lc1qCkcmO1TJJpyfKJO4c7CVQsNuiGKmJOhIXUlNSu7BBHF9_uZDOdIbPDIpsrBtAER3W7Jl9jZmnDdWdiezV25tWFMwdmmYDN4i_3N1PsGJpKX5G5XZ0XKnv5wmUjioj7a68S2ptUf7xuWZccseort8ZnfPhLT9i6WzpxcR7PBPz3DixCXfQH71ROrdZ6PL3HoArFOOfK4V2dfujfxmbjF8osI7bTzGqwU3-jkqtZxyrcn_SB563KZ2XjfJCrVGKFCnpSSDbh7U_uRR-1r-g.jpg"
+        "texto": "💥\nWhisky Ballantine's American Barrel Blended Escocês 750ml\n❌\nDe: R$119,00\n✅\nPor: R$79,00\n🔻\n34% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00XeAQwP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/fskWV5JqMsgrR5mhcejuk1s2iVFad8N-n6mABXh0UIYFa5ywLgEw8VoKOxzV3S3vRmKwlGqAPG7lkha79NnjfVIEp-cXo9j1jnYc61ERGo0X3n37SUQaagvgu_PVvSCqwzQWzyLU5FNYB1WGHIpFJZc2LAbZdhqPxAXeVZtRxxAGiFkkQsXGnVYMjdQRAk6ABD6luAyWJO2y0rUb6DbvltY715cnafxsrePDk7Vrtfrecep8-cES_0NprqnvkauX6DH93ANMWreNTwFcQ2KOcej9QT_1YtMMagAmLW0FeX46NrwVClEBsg0fXg42Su9AWXR-AanVY42DQGXkohPPGA.jpg"
       },
-      "quando": "2026-12-18T16:00:27.289172+00:00"
+      "quando": "2026-12-18T16:40:23.948697+00:00"
     },
     {
       "dados": {
@@ -1100,6 +1146,29 @@
         "foto": "https://cdn1.telesco.pe/file/GsrntQwtEK_0nKE8hCwn_G7qjlvBy5nz3GzJcTx1aqfuIV166slTB33g0pImWwDPJSuYL7hbOgnjx5f8DGPCyJ6WZL4Hmbt5cDXYkx-5gMVoyggtu-fReipvgtgaoZHmKb5M2mWgLhJuFK2WKhh5rSR2ONjVQj4EmOSKg6BkE5eIcoNypFCdCbzLdtj0Hu9f00BGGs-Vv59jYfhOsyGPqEnlRNN_rUnEH3ILkwF_mfyEdYjTQKyqq9dn-ILOcNP8Mi0vBbWYvtMhEOuay3oVDuKyE-p-zaD64ZoggALlZqxOI1ArzTI8pDbOzGjRF0_4skT85PJZ-Pwymyn4U-85HQ.jpg"
       },
       "quando": "2026-12-18T12:10:20.909613+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças  Cor Preto Granito",
+        "preco_de": 747.5,
+        "preco_por": 299.0,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB66891534",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-panelas-ceramico-triplo-inducao-vitrex-ecoglid-5-pecas-cor-preto-granito",
+        "MLB66891534"
+      ],
+      "msg": {
+        "id": 203693,
+        "canal": "grupodepromocoes1",
+        "texto": "Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças  Cor Preto Granito\n💵\nDE:\nDe R$ 747,50\n🔥\nPor:\nR$ 299,00\nhttps://meli.la/1Vn2aqf\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/pT6sO7pMzl0m2IRT4Pk32jmeLPiOqd9183gAOPIkCU35jqAwjgRBAbRDkzvVgNV1Bj2VE9VVBZ4Mo5U-FDMXtjl5m6CsnXZ72P8omaog5VeuFkl3duM2sXBAcS-3qCgH_XIEaI4Y8u9l7LGPuh9kCRKZ0UfbX86vVsH245sBX2SS2NFw_W0JsLECromcelXqiY8NMnrUmgYzUXTsO33vyDPdGUwss2NahXKSLKcAIJ5XzA-FoeB5r9zPmgXJyRHLk75pUvtXt1U-JaZJZyDHgggeNGPewJlkGv4RXDMopndZedwV8FTvFe3U7g0rGJX3jZ2xICdjM57wlnb6fmhdZw.jpg"
+      },
+      "quando": "2026-12-18T16:40:23.948697+00:00"
     },
     {
       "dados": {
@@ -2191,29 +2260,6 @@
     },
     {
       "dados": {
-        "nome": "Bicicleta Elétrica Dobrável 500W 48V Aro 14",
-        "preco_de": null,
-        "preco_por": 2549.99,
-        "desconto": null,
-        "cupom": "MELIMAISTEMTEC",
-        "descricao": null
-      },
-      "chave": "ml:MLB80325090",
-      "loja": "mercadolivre",
-      "dado": [
-        "bicicleta-eletrica-500w-48v-bateria-de-litio-dobravel-com-banco-bau-traseiro-farol-freio-hidraulico-aro-14-velocidade-32kmh-autonomia-ate-25km-preta-mobilidade-urbana",
-        "MLB80325090"
-      ],
-      "msg": {
-        "id": 73070,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nBicicleta Elétrica Dobrável 500W 48V Aro 14\nR$ 2.549,99\nhttps://meli.la/2Nk7CzJ\nUse o código: MELIMAISTEMTEC\nPEDALE MENOS, CHEGUE MAIS LONGE\nNatal tá logo aí! Aproveite cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Z2Vc8l99YAyMGkGmpB62Valo4fO9y_gAQPso0T_lF88sxTR8b8ejH9WbfIWoLfD5tWgHXBQs1_PTxFWjp8HMiU5reC9O7pDhS3kB9xKrbQGbNYEl5S58kmHS59ViX8OgyDy7bXnLEUs8dTIA-Q2vRHAKMCd2wegTDGoxvgUTDvV3bYJKO9TBVykBMSWbYU0-MbLOeeUs1N2nIF7eSNaamB7vbjZdIKAREBIDzYYqHGf2QP5XwcRAwo-2XCbAWgysfKTU1Yq7NWwcukY9d5IPbKd2gDZmWTQvmhqfFW2x9GgwoblBfDqglzT-M8ZbI_yELJ7ToZAP3LOqqhubLIh96A.jpg"
-      },
-      "quando": "2026-12-18T16:30:19.019587+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pré-Treino Black Skull Frutas Vermelhas 300g",
         "preco_de": null,
         "preco_por": 42.97,
@@ -2231,49 +2277,6 @@
         "foto": "https://cdn4.telesco.pe/file/RiPGUtit0OPnuw4UkM_i2dw_55vLgwh_41tUEwJA2Ztmyu0dl8FIOdFGQY27WPTnGu0ZVQ90DjaSBExla7C7nMn_N2SLgUpYw6niJCIbqSfQmPjGJh4A9p1BFCZLtOEZYZ5Klha1xRBb7zfoSmzY-qsy4hM7-CDz9zpPjmnr7i2Inzfqj_F9CfOxZqrqSnnBrk000PxjIr4TRCLT_bEy6nF0a6seluo8mhH1I7_0iqCfGi2Zanvf7rGDHXiY26Bt9jlrkUchqFShlSG6_ymHlyt9lYzA-iK9iaMeauwZ7ffOGv9XbWRBPTKB-yJfigBdPGYNlOb_DomwPjxMc_q4EQ.jpg"
       },
       "quando": "2026-12-18T15:30:23.816561+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Dove Óleo e Sérum Bifásico UV Repair & Glow + Ferúlico 110ml",
-        "preco_de": 45.0,
-        "preco_por": 24.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FNGHWMZT",
-      "loja": "amazon",
-      "dado": "B0FNGHWMZT",
-      "msg": {
-        "id": 115417,
-        "canal": "tudonapromo",
-        "texto": "SÉRUM BIFÁSICO DA DOVE\nDove Óleo e Sérum Bifásico UV Repair & Glow + Ferúlico 110ml\n💵\nDe R$45 por R$24\n🛒\nhttps://link.tudonapromo.com/7NWs5CFo\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
-        "foto": "https://cdn1.telesco.pe/file/QVGlV70wKJ_OccA8m6opwnYrLiaUyTVb4eyFvb9ZGCEphecUZf6C0g6lccs9umpHw0wOj75-lMTrLqswOHkUQMqWSVgzpXWkpvQipVs-YU8NnDkG-rRseCI-2FkvQzlb41q1IxLmiBS6PJslzLzklSP5WK9wGTggsH2Jbgyx14he17mCB0PJS63IA3jxFn6aP1cs-tLi83QALL6VKZFMvK-Lrfo42C30Q4ceBFzlwqTAZ1XWVbEmcpa9Kvt4scoRwDXAh_rICZ6raQcskRJ0-MTFTDV7xaAF8zLhYuhDH6F2g5xMPbAEnit10xJHvfO9HJ4AtB0vuqjUiIZ2Yh0F1w.jpg"
-      },
-      "quando": "2026-12-18T14:00:28.671092+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
-        "preco_de": 130.86,
-        "preco_por": 60.72,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22693100347",
-      "loja": "shopee",
-      "dado": [
-        "1045085918",
-        "22693100347"
-      ],
-      "msg": {
-        "id": 504598,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml\n❌\nDe: R$130,86\n✅\nPor: R$60,72\n🔻\n54% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/3VmhSwlkPw?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-18T15:20:27.332932+00:00"
     }
   ],
   "fila_postados": [
@@ -2314,7 +2317,6 @@
   "telegram_postados": {
     "amazon:B0FY6Y9WZT": "2026-12-14T01:20:15.982502+00:00",
     "ml:MLBU5567540316": "2026-12-13T22:00:28.006420+00:00",
-    "ml:MLBU5317078207": "2026-12-11T16:36:06.250335+00:00",
     "ml:MLBU4497508443": "2026-12-11T17:30:22.460982+00:00",
     "ml:MLB36211243": "2026-12-11T17:50:18.560221+00:00",
     "ml:MLBU3730006377": "2026-12-11T17:50:18.560221+00:00",
@@ -2658,7 +2660,8 @@
     "ml:MLBU3938343177": "2026-12-18T14:40:18.877023+00:00",
     "shopee:44852505821": "2026-12-18T15:20:27.332932+00:00",
     "ml:MLB46983361": "2026-12-18T16:00:27.289172+00:00",
-    "shopee:23197485445": "2026-12-18T16:20:24.690095+00:00"
+    "shopee:23197485445": "2026-12-18T16:20:24.690095+00:00",
+    "ml:MLB60066510": "2026-12-18T16:40:23.948697+00:00"
   },
   "threads_postadas": [
     "t01",
