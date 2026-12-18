@@ -11,11 +11,11 @@
     "ofertasrelampago": 62001,
     "ofertasdodia": 504412,
     "cupomorg": 612,
-    "tudonapromo": 115364,
-    "promodeal": 72914,
+    "tudonapromo": 115365,
+    "promodeal": 72915,
     "grupotempromo": 240345,
-    "grupodepromocoes1": 203421,
-    "lobaopromo": 228910
+    "grupodepromocoes1": 203422,
+    "lobaopromo": 228915
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -374,7 +374,8 @@
     "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00",
     "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00",
     "ml:MLBU5617795363": "2026-12-18T01:40:19.178950+00:00",
-    "ml:MLB-5283765132": "2026-12-18T02:00:24.231415+00:00"
+    "ml:MLB-5283765132": "2026-12-18T02:00:24.231415+00:00",
+    "ml:MLB60379536": "2026-12-18T02:20:23.251969+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -428,13 +429,13 @@
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1577,
+      "lidas": 1578,
       "aprovadas": 284,
       "postadas": 10
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3178,
+      "lidas": 3179,
       "aprovadas": 1815,
       "postadas": 22
     },
@@ -446,56 +447,33 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3301,
+      "lidas": 3302,
       "aprovadas": 1656,
       "postadas": 69
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5304,
-      "aprovadas": 2565,
-      "postadas": 173
+      "lidas": 5309,
+      "aprovadas": 2567,
+      "postadas": 174
     }
   },
-  "ultimo_post": "2026-12-18T02:00:24.231415+00:00",
+  "ultimo_post": "2026-12-18T02:20:23.251969+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
-      "categoria": "academia"
-    },
-    {
-      "loja": "mercadolivre",
       "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Caixa de Som Speaker Philco Extreme 180W PBS60 Bivolt",
-        "preco_de": 369.0,
-        "preco_por": 208.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB60379536",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-speaker-philco-extreme-180w-pbs60-bivolt",
-        "MLB60379536"
-      ],
-      "msg": {
-        "id": 228903,
-        "canal": "lobaopromo",
-        "texto": "PRA OUVIR SUA MUSICAS NO BANHO\n🔈\nCaixa de Som Speaker Philco Extreme 180W PBS60 Bivolt\n💵\nDe R$ 369 por R$ 208 (-44%)\n👉\nhttps://meli.la/1dEgeZ3",
-        "foto": "https://cdn1.telesco.pe/file/BTjXwqNIo62XALl7Ep7aeV1HQ3OIuEs_wN7B56CpxHrS5wGo5w6uIhNCtLIUNn6ts2YujqYqvS4eE38VfOWToTUWBF6S0KZLjtJvPl0ssEyo9LKGdaFdsahz-sNcShMhOityV_uANdnF0ayM3-Exip-9PO8lTHo5SrauH4CnQy3FbTw5Vpa5reQrKrocAi1MEMbF4Q-nlQJrNKLO-jjpmFQatiyPmFQus_x5S5MM_HgN4bPhuwD0fhGvq7RtIjZIo8UnVEPedyFfKjo6WxfLMHbacNw8HEkMvLq4oSRBx-kpr9l9kjiSR5ZPZ0dyiXyek7Nt6e_eOfrfrBqJXXBvRQ.jpg"
-      },
-      "quando": "2026-12-18T02:00:24.231415+00:00"
-    },
     {
       "dados": {
         "nome": "Rack Para Tv 75 E 85 Polegadas Com Led Arcus Orgânico 218 Cm Cedro",
@@ -1158,6 +1136,29 @@
     },
     {
       "dados": {
+        "nome": "Chinelo Kenner Rakka",
+        "preco_de": 229.0,
+        "preco_por": 96.0,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-7478629152",
+      "loja": "mercadolivre",
+      "dado": [
+        "chinelo-kenner-rakka-masculino-orak-sandalia-estilosa-summer",
+        "MLB-7478629152"
+      ],
+      "msg": {
+        "id": 228914,
+        "canal": "lobaopromo",
+        "texto": "KENNER É DE CRIA\n🩴\nChinelo Kenner Rakka\n💵\nDe R$ 229 por R$ 96 (-58%)\n👉\nhttps://meli.la/14HuVSw",
+        "foto": "https://cdn1.telesco.pe/file/Q-L2SVyDPQ8dbJOQRw6akwHykSTGIWlqI1OAk1H4rynQsQgJb__Qcvf_iv09tdhNpeHg2P4F_nIS2NFYomj-v3VR7dmzUmdHa51m_zvfVOjRrHsiWQkh55HNifaI6WnQ9TXf6LbVAE3gJYmM6GlXTrFn_630Rc4ydeuVXx3NwEkWlQNHGBxUurPVwmPwCCAi6BVG37w-xI1j46xXLjrvmcMDApA54JDAbTwoZgi7-2sLbAyJxYQhLR0ciX9kdSIyQ6C_irHQvBdw19ROUYd5SVQgM4nTxZ406NRplw-SNTxVRDiIQy4ekz5XRCNuXkPYynV9dJOMPr1kFDT8fVTIkQ.jpg"
+      },
+      "quando": "2026-12-18T02:20:23.251969+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Teclado e Mouse AOC KM460 USB 1200DPI",
         "preco_de": null,
         "preco_por": 89.4,
@@ -1224,26 +1225,6 @@
     },
     {
       "dados": {
-        "nome": "Base Facial Cosmos by Karen Bachini – tom C02NR",
-        "preco_de": 69.0,
-        "preco_por": 25.0,
-        "desconto": 64,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DF81W4S6",
-      "loja": "amazon",
-      "dado": "B0DF81W4S6",
-      "msg": {
-        "id": 504209,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBase Facial Cosmos by Karen Bachini – tom C02NR\n❌\nDe: R$69,00\n✅\nPor: R$25,00\n[no pix]\n🔻\n64% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01zQ7Wpf\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/lystF_Cm1vCQHe843cgZ9rPTUly8c3BrT2OStHzzuLkS4Sa0kjGd8W4pxoHZUoCz-4XUMoDpSABG1Hg9YhbMVJifRompZSrCLJBNM5IvS-quL1mqpWjRCtfRLfhCWMgFoXHJIVngPKSDIPxvrrHyRBOkrnxxv7J7CqmL1bSqNQA2OGZmL2YBvHl7yEAXDuy2sfwk9Pu_ZNoqSGhir0BFGwhHou1FRD7r6Xc7EA_5kELpnsGNWXS9oQPM5lYK2MNenDPiZeT1MVoo8v1Mn-u0NqIhRdNR2UIRIdmSo5Kc3dVTH056macAYd01_PbZHaVKuNt043EMBUccJyHecserQQ.jpg"
-      },
-      "quando": "2026-12-17T21:00:21.478638+00:00"
-    },
-    {
-      "dados": {
         "nome": "Creatina Monohidratada DUX 300g",
         "preco_de": null,
         "preco_por": 44.36,
@@ -1261,6 +1242,26 @@
         "foto": "https://cdn4.telesco.pe/file/EAYU82Dw_4W_9VbxnDyX6VYLIQ5TuSmkUdAQDLwHqchVwUf00QJVboSp0vJqzz8AZ2IT1Xlqwlui5zhkTxMsxvUVSdi-x2GNhDEN8zjblz4YpLXHtu_wp6t7duAeDY5frIoCCgdFc9EZ4JRXafsNW4cMjMIH-s1sahaMEj7E3NPPR_V_vDEoau8Rm8fkwhRTs5Mw31Xr2P7GTT-uPH3kar3WKe9kWZ89ubHDcZM4yt7Erp1zKw3yC8pKZ175HXkUWtLiKH__gjzS9B2Uj61Rdfct7lt9XRpLE-Dd0iOJX8_Gb6rRl19e4mJfCgs-4RupEEFDwO6LUa8de3-2d6doYQ.jpg"
       },
       "quando": "2026-12-17T22:50:25.169994+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Base Facial Cosmos by Karen Bachini – tom C02NR",
+        "preco_de": 69.0,
+        "preco_por": 25.0,
+        "desconto": 64,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DF81W4S6",
+      "loja": "amazon",
+      "dado": "B0DF81W4S6",
+      "msg": {
+        "id": 504209,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBase Facial Cosmos by Karen Bachini – tom C02NR\n❌\nDe: R$69,00\n✅\nPor: R$25,00\n[no pix]\n🔻\n64% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01zQ7Wpf\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lystF_Cm1vCQHe843cgZ9rPTUly8c3BrT2OStHzzuLkS4Sa0kjGd8W4pxoHZUoCz-4XUMoDpSABG1Hg9YhbMVJifRompZSrCLJBNM5IvS-quL1mqpWjRCtfRLfhCWMgFoXHJIVngPKSDIPxvrrHyRBOkrnxxv7J7CqmL1bSqNQA2OGZmL2YBvHl7yEAXDuy2sfwk9Pu_ZNoqSGhir0BFGwhHou1FRD7r6Xc7EA_5kELpnsGNWXS9oQPM5lYK2MNenDPiZeT1MVoo8v1Mn-u0NqIhRdNR2UIRIdmSo5Kc3dVTH056macAYd01_PbZHaVKuNt043EMBUccJyHecserQQ.jpg"
+      },
+      "quando": "2026-12-17T21:00:21.478638+00:00"
     },
     {
       "dados": {
@@ -1307,6 +1308,29 @@
         "foto": "https://cdn1.telesco.pe/file/frXppV2gpmJF1Tn34glrz1Eby3MZ_5ZEZDlDOukt3ZCNcCKXPqrncPRpNzDib_P0l7fEqqMsZysETQZ1S7tgAWZGD6KMr5Zwo20HJTXrDTj87xb1jRd5sXQ_3Y5gy9xTmUKwN3N9uzeyNiiWagop1aCXjyg5ydpWRdf-EV5PsL39ETaR_W5sppTcfL5xyME0XQwQgl-IiykSy8qCVPMj40ZM0RMRPDAuCHYg-WcxRDFxXRCEgJgz6_NIWKFpo0uSxnqz-4GAso-HDiPXh6SKIgPaB7eezqMvfZcoq7JJvWw3MEQUrCOCnybz7ihA6xfD4x4H9YNphvwROWAD05wkIg.jpg"
       },
       "quando": "2026-12-18T00:50:44.671106+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Aparador de Pelos Classic Mondial",
+        "preco_de": null,
+        "preco_por": 23.37,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB27019453",
+      "loja": "mercadolivre",
+      "dado": [
+        "aparador-de-pelos-classic-mondial-pretoprata-bivolt-tr-01",
+        "MLB27019453"
+      ],
+      "msg": {
+        "id": 228913,
+        "canal": "lobaopromo",
+        "texto": "O QUE É DO NARIZ NÃO PODE VIRAR BIGODE\n💈\nAparador de Pelos Classic Mondial\n💵\nR$ 23,37\n👉\nhttps://meli.la/2S4sYsG",
+        "foto": "https://cdn1.telesco.pe/file/oyFtL52iYxZBGeW9vBx7keiM6JfSuLc3BnGXUWwHP7Xw2kunSWYJehIQt45_DP76Tte_yCwFUC2H8772mnrTXYbawREL-MX-pbkSeOU8ytr-c5Iby3ELgQqFVfPhQCkTqotGePqMbdRiwztk8t3WBJBKw5fmLpOdF_iHMjHJfdIB8V1fthNC5XxvIhX-Rc7qZ85HaLPbOVb4YHKou_zUU9jmdSo7o9cUArTCqLar1V6TZy87hh8WTV2WXR4UOuH-yGThTsKZb4-c2sQWpI0fIZBCSnxaSliYb7mZX5AeuhferHBKM5ho0KaJiDiEYDKOJmmoh_47RXXHyqT8Il1I_A.jpg"
+      },
+      "quando": "2026-12-18T02:20:23.251969+00:00"
     },
     {
       "dados": {
@@ -2206,29 +2230,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 10 Cuecas Mash Boxer Original Masculino Algodão Atacado",
-        "preco_de": 483.83,
-        "preco_por": 139.99,
-        "desconto": 71,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4002993741",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-10-cuecas-mash-boxer-original-masculino-algodo-atacado",
-        "MLB-4002993741"
-      ],
-      "msg": {
-        "id": 228730,
-        "canal": "lobaopromo",
-        "texto": "E TEM MAIS CUECA COM DESCONTO\n🩲\nKit 10 Cuecas Mash Boxer Original Masculino Algodão Atacado\n💵\nDe R$ 483,83R$ 139,99 no pix ou R$ 149,99 em outros meios\n👉\nhttps://meli.la/16btdmP",
-        "foto": "https://cdn1.telesco.pe/file/uCekS4Uw85vHN_a5d-O6g4IBqGsiuqEYE6jeWa_puxeZJYqwVVjj9I2LQNMreJn4vnr_Y-l6O-KMow8GGDJwquow3FvMMXfsLQsSqZ14qrtCC_xO_cXzykWF2N2jaHRrSurX4At3xFzVyqaUsbDciFaW1rU0u0uiL5Z3IFCTEZ8mazlTjrlAg4GHWRe2Vf-YfGroCAnZCebibN6zJ09NhBx1mRuZTpGrwCuM0XflcsPpqQCcRGIrhe2cAUhWBzasbFSSk8avd8VCqR9eED9ll6DVJYlBVGJpj4DKXaKsvcl061doy7lLWJhTeVloKPk23ccrk5IXnjS97mLqFU4pzg.jpg"
-      },
-      "quando": "2026-12-17T20:20:22.849570+00:00"
-    },
-    {
-      "dados": {
         "nome": "Jogo Com 4 Canecas De 260ml Em Porcelana Ryo Maresia  Oxford",
         "preco_de": 179.52,
         "preco_por": 78.99,
@@ -2611,7 +2612,8 @@
     "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00",
     "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00",
     "ml:MLBU5617795363": "2026-12-18T01:40:19.178950+00:00",
-    "ml:MLB-5283765132": "2026-12-18T02:00:24.231415+00:00"
+    "ml:MLB-5283765132": "2026-12-18T02:00:24.231415+00:00",
+    "ml:MLB60379536": "2026-12-18T02:20:23.251969+00:00"
   },
   "threads_postadas": [
     "t01",
