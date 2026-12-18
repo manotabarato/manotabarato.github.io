@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46818,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 504835,
+    "ofertasdodia": 504841,
     "cupomorg": 612,
-    "tudonapromo": 115511,
-    "promodeal": 73166,
+    "tudonapromo": 115515,
+    "promodeal": 73168,
     "grupotempromo": 240508,
-    "grupodepromocoes1": 203807,
-    "lobaopromo": 229419
+    "grupodepromocoes1": 203811,
+    "lobaopromo": 229422
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -31,7 +31,6 @@
     "amazon:B0FY6Y9WZT": "2026-12-14T01:20:15.982502+00:00",
     "ml:MLBU5567540316": "2026-12-13T22:00:28.006420+00:00",
     "ml:MLB-5792527808": "2026-12-16T19:40:14.833780+00:00",
-    "ml:MLB80271897": "2026-12-11T21:20:16.235312+00:00",
     "ml:MLBU1729285464": "2026-12-11T21:40:20.261479+00:00",
     "shopee:57169005573": "2026-12-11T22:00:22.543597+00:00",
     "ml:MLBU4189044632": "2026-12-14T13:00:20.565655+00:00",
@@ -393,7 +392,8 @@
     "ml:MLB-3417706739": "2026-12-18T19:20:24.371470+00:00",
     "ml:MLBU3897261794": "2026-12-18T19:40:21.599803+00:00",
     "ml:MLBU3816469084": "2026-12-18T20:10:19.788942+00:00",
-    "amazon:B0F9NG1H8K": "2026-12-18T20:30:26.524092+00:00"
+    "amazon:B0F9NG1H8K": "2026-12-18T20:30:26.524092+00:00",
+    "ml:MLBU4515584709": "2026-12-18T21:20:17.940906+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -441,20 +441,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2935,
-      "aprovadas": 1662,
-      "postadas": 99
+      "lidas": 2940,
+      "aprovadas": 1666,
+      "postadas": 100
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1723,
-      "aprovadas": 316,
+      "lidas": 1727,
+      "aprovadas": 317,
       "postadas": 11
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3430,
-      "aprovadas": 1976,
+      "lidas": 3432,
+      "aprovadas": 1978,
       "postadas": 23
     },
     "grupotempromo": {
@@ -465,26 +465,26 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3687,
-      "aprovadas": 1869,
+      "lidas": 3691,
+      "aprovadas": 1873,
       "postadas": 80
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5797,
+      "lidas": 5800,
       "aprovadas": 2801,
       "postadas": 191
     }
   },
-  "ultimo_post": "2026-12-18T21:00:23.180755+00:00",
+  "ultimo_post": "2026-12-18T21:20:17.940906+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
@@ -494,26 +494,23 @@
   "reserva": [
     {
       "dados": {
-        "nome": "Jogo de Facas Black+Decker Lancaster, Kit com 4 Peças de Aço Inoxidável e Tábua com Afiador",
-        "preco_de": null,
-        "preco_por": 58.9,
-        "desconto": null,
+        "nome": "Whisky Escocês Blended 10 Anos Ballantine's Garrafa 1l",
+        "preco_de": 155.0,
+        "preco_por": 71.0,
+        "desconto": 54,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB51970345",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-de-facas-blackdecker-lancaster-kit-com-4-pecas-de-aco-inoxidavel-e-tabua-com-afiador",
-        "MLB51970345"
-      ],
+      "chave": "amazon:B0D63J2X32",
+      "loja": "amazon",
+      "dado": "B0D63J2X32",
       "msg": {
-        "id": 160495,
-        "canal": "nerdofertas",
-        "texto": "➡️\nJogo de Facas Black+Decker Lancaster, Kit com 4 Peças de Aço Inoxidável e Tábua com Afiador\n✅\nR$ 58,90\n😱\n😱\n2x sem juros\n🛒\nhttps://meli.la/2f8A794\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/lUWE9CdS05Twy5Br2virClE0xZFP3uMqqkTRXRgzZKPAb8ObYw8OBpf63F3ADmosLsGC4VYxrincwjoaao7NUq8DS49LjfnKbyFc8v3noHEBXg0Q9yrRD3d9j3RO7t62VQzflxqXd1cobt82FRakG8AnGXIlap7VjIctGdDAhfwPuchdcdZXthlfYds4SD6hx4HQk0616WF1ZwuMTdh6fEnc-lemypSRBWwYuez0cIF2V3VSIBVcWLK-G5Ovb-zr_PHfH4kfIo1jqQBZfomGKqtAAAQug0u_JAozLMkMuSr8I1RVsvYeiRhqttuU8WR3i80l9hQA8IC9pMntqJ-dLw.jpg"
+        "id": 504840,
+        "canal": "ofertasdodia",
+        "texto": "💥\nWhisky Escocês Blended 10 Anos Ballantine's Garrafa 1l\n❌\nDe: R$155,00\n🟡\nPreço comum. Já esteve R$71,00 em nov\n✅\nPor: R$89,00\n🔻\n43% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01Wknhqf\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/X8TWe5_1OQSMdZHjO3Ugu5NcFwo_JkmtLCAYlC_gJCXjgeHH27PbyyMRKQR7BencKpiYwdqRO6IC7X0EkThgrdeUk2Mc2a7w5hPx-ET0FnPMh6gl4hvSMV-ZkVwVA86gLYp7eFg8ZDyFpvg0eO2tu0u1v9QOivweuyBj5IkJMTFEXd7tRorJ6YmkzxbdaceSfogUD0L8KzH4BFjs-r45uDSZWR79JG0wBayrpyE6-3i8JnnHOpDbnWpcBsvD0i8W5Ud_BdLKTQEG60pVjj5wr2YtTs9GbT2FO--NRg2WqaZxJzKS_HiHjL6bAAMIIyrIaKuvDxcGfWc5yBkHyOVaLQ.jpg"
       },
-      "quando": "2026-12-18T21:10:22.362366+00:00"
+      "quando": "2026-12-18T21:20:17.940906+00:00"
     },
     {
       "dados": {
@@ -540,29 +537,6 @@
     },
     {
       "dados": {
-        "nome": "Coqueteleira Academia  Copo Shakeira Garrafa Shake Suplemento Rosa",
-        "preco_de": 97.11,
-        "preco_por": 33.99,
-        "desconto": 65,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5691918883",
-      "loja": "mercadolivre",
-      "dado": [
-        "coqueteleira-academia-copo-shakeira-garrafa-shake-suplemento",
-        "MLBU5691918883"
-      ],
-      "msg": {
-        "id": 203636,
-        "canal": "grupodepromocoes1",
-        "texto": "Coqueteleira Academia  Copo Shakeira Garrafa Shake Suplemento Rosa\n💵\nDE:\nDe R$ 97,11\n🔥\nPor:\nR$ 33,99\nhttps://meli.la/2dtKWDb\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/CB70X3FvfALNcI7EAKOHvJx9gSPSBMm-xWtQ8jwBYcvpFWdB7DDj2vjPDyeV9e_vf07M4TrTeF6v9AajqItLpwveqDXM6LZxKzWhBBtLEI5fjM3FYapgKbIRNc9wsFLmFMNgPLyTk4GG9cZA3Xv3HdRnc9DCqzW3bct9qMkeo0VZ9vMTfgkOQh4cEag67OUqZMJbKs0eYM60AAIuTRekakEgFwWGVcZrfpe5Y8RmvST6FSDhVlRQASCwJuG33oZJFF5rBb06XzlONRYMD17hamX8VKMUj079RT-C72FLb7W8JDVn4vOKyI1Md-JYqBhR1zUQ3pNcqssUrBHN4sLGEQ.jpg"
-      },
-      "quando": "2026-12-18T15:10:23.154796+00:00"
-    },
-    {
-      "dados": {
         "nome": "Relógio Mondaine Masculino Analógico",
         "preco_de": 457.8,
         "preco_por": 153.26,
@@ -583,29 +557,6 @@
         "foto": "https://cdn1.telesco.pe/file/GWN8F5jsI6AtkxMSJBedtD5_x-aIMaCwzkiaFAch-zR64Wrz4xbezG07M2Q6Oo0AKg6hGx7xV4ASySj_S3mrsyVSwig0CykuKxc6r8L72KFapvjWdQMzvfVS7Zb1HKbgBGv_1Xx96zNfblZgPkofCzj1Rx_UcZppxlBBYYbsh25UsZBSknbHlHqSK6xQS8YXNBsgCb3yZcb2W2IAzaf1s2HzKyeIppbJ-1yxTup7dkxQxUYBu6BcPzf20LNch0kRU3P86FWelQMd9K5VnPrMWY_puYT9ahtgO92AiIj2XW-SRk2GuORuKIXgaHx_vtUGBKPAQROAn6B4A4AfRsmufQ.jpg"
       },
       "quando": "2026-12-18T19:50:24.059093+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whey One Chocolate 900g + Creatina Dark Lab 300g",
-        "preco_de": null,
-        "preco_por": 78.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5608062836",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-one-protein-sache-refil-900g-chocolate-creatina-monohidratada-100-pura-300g-refil-dark-lab",
-        "MLBU5608062836"
-      ],
-      "msg": {
-        "id": 73163,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nWhey One Chocolate 900g + Creatina Dark Lab 300g\nR$ 78,90\nhttps://meli.la/1xUGB36\nTREINO PESADO, FORÇA DE SOBRA\nNatal tá logo aí! Aproveite cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Klgc0PRZ3cJ60D_1LMDjAGIN6Emd373vATVWuJbHgmQqPkjHewnc5bCUMGwQFyNg_7yI3QFXsE-1Dy0rG5YMzuQ9VVbLisCk6WrjoylneOiq3w3Lvj-CYuMvDU7DTPH9Zxpohct_vhhZaY9vcaREiEhEob2D4F5nkWbzbBE172OmlSj89G266ryVgExvUNGi_3XaHYmdnJA01wFjj9DSr6bXlnrXR0eZnuTlvfsgh7UGiZMSMuSXX1FUwkBgjKMiDofC_bXeh9ubj8rUkWeQy1ekjO3uCZ0Ybc7D6qKvRByULAzMt1BvTJ8e9WPqkTGRwzopB3ue42Uv1SEId5D-0Q.jpg"
-      },
-      "quando": "2026-12-18T21:10:22.362366+00:00"
     },
     {
       "dados": {
@@ -813,6 +764,29 @@
     },
     {
       "dados": {
+        "nome": "Banqueta Puff Redondo Reforçado 43cm com Pés  Palito",
+        "preco_de": 119.92,
+        "preco_por": 43.17,
+        "desconto": 64,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22494345855",
+      "loja": "shopee",
+      "dado": [
+        "1314781785",
+        "22494345855"
+      ],
+      "msg": {
+        "id": 203809,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nBanqueta Puff Redondo Reforçado 43cm com Pés  Palito\n💵\nde:\nDe R$ 119,92\n🔥\nPor:\nR$ 43,17\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6q39q7fDYm?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/JoyArCaHGcy8w0gLyAcOe-pnXpXkNaWzoIlxEDR5LGgnfRn4v4R-6YO09TC81UlOC6hVVecbCsJTtP_YnbT7d5iDfHUokqyrAoqtItuOjeM9nOaS1hoIXM7TXya2-XdyVZwFdVk8up2mtJ500bac1okvi0dAEznjTYYFHo-ud0-RO6KIbjdVU99nG2CAxhyog01SFJAadmQ4lriG4eYmZaSd6q8ygJXrgfTewGsMM2KX9zXPpf5rUe5MI5JPPFCxUbADgzI4imurDuok-m8F1A5naZDI-Q7fF5w_C5PTFlGec3cKanW5RD4matrjFfsRDz9bI7fD7vuLyWzj_yNibw.jpg"
+      },
+      "quando": "2026-12-18T21:20:17.940906+00:00"
+    },
+    {
+      "dados": {
         "nome": "Whisky Ballantine's American Barrel Blended Escocês 750ml",
         "preco_de": 119.0,
         "preco_por": 79.0,
@@ -830,26 +804,6 @@
         "foto": "https://cdn1.telesco.pe/file/fskWV5JqMsgrR5mhcejuk1s2iVFad8N-n6mABXh0UIYFa5ywLgEw8VoKOxzV3S3vRmKwlGqAPG7lkha79NnjfVIEp-cXo9j1jnYc61ERGo0X3n37SUQaagvgu_PVvSCqwzQWzyLU5FNYB1WGHIpFJZc2LAbZdhqPxAXeVZtRxxAGiFkkQsXGnVYMjdQRAk6ABD6luAyWJO2y0rUb6DbvltY715cnafxsrePDk7Vrtfrecep8-cES_0NprqnvkauX6DH93ANMWreNTwFcQ2KOcej9QT_1YtMMagAmLW0FeX46NrwVClEBsg0fXg42Su9AWXR-AanVY42DQGXkohPPGA.jpg"
       },
       "quando": "2026-12-18T16:40:23.948697+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Chocoeyes Máscara de Cílios Marrom e Lápis Multifuncional",
-        "preco_de": null,
-        "preco_por": 31.53,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FBSWH5SQ",
-      "loja": "amazon",
-      "dado": "B0FBSWH5SQ",
-      "msg": {
-        "id": 73165,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit Chocoeyes Máscara de Cílios Marrom e Lápis Multifuncional\nR$ 31,53\nhttps://www.amazon.com.br/dp/B0FBSWH5SQ?tag=bsc034-20\nCONFIRA ESTA OFERTA\nNatal tá logo aí! Aproveite cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/oInZszW3DGzvDFj8aKq6aWQUippCKGStLL4DbkOZTlKtzuwiZt-u1zgAyZ9i7PhgBueLgwdkPXp-ln3Fwwk8M0xkBr6-rvU_QlbGNIZTNaIQ2YUGuat7XQzTiPz2u-HtcXT3y_Cg07dX4bejruqmvA8wVwYOm765R21wDoBkK-nG8pqlKiLQe6BoMSdemqtUwwfOAZpY8k3j3SPI-FJZxCC5MOKFQNuh2WDFiIk19z5SQpNZ0VsOMRkrRH0af8y7RLkos5-smQU9fB5q6_VgCwXgxehrVUNEPmYbQ4DX6zKzoEXy8Mzm2eqmoNsGkvzxzW4NS8mVhYUZf2Cpr4rA6w.jpg"
-      },
-      "quando": "2026-12-18T21:10:22.362366+00:00"
     },
     {
       "dados": {
@@ -916,6 +870,29 @@
         "foto": "https://cdn1.telesco.pe/file/ccGV3hc0n_1kU9EhTpOm1eFMo1rFxGUMhBU0EvzCRP2xBjdy4DM7TMvpkTvFj9H_Vo9Ym2hqW6JJdRPnNJNSIxv7lsinxOYBh00G-_Toq4IldsAWSePqBWlOm75HmdHt4j7lNn0xQOG5anrQiPtiUqVrD9ocHA62_vVfaqe-lGMcJX20tvcLc5ho6ciyy4AfxGKNyu6alqJW1dyazVfYP1_vNZJj1htiES68-UX1a08UNn0ljud2GLLh3lIusHCDI21Kt3lHtdmNpwY4Ezg1H--VQ558fTeCBwxm43esDhkpxQjdId5OSRoo7x_8RIbJn9BhF54hD3GC8OQN55yIgg.jpg"
       },
       "quando": "2026-12-18T17:00:29.165634+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jogo de Toalhas Banhão Gigante 2 Peças Fios Penteados Lumina Karsten - Emcompre",
+        "preco_de": 274.76,
+        "preco_por": 115.01,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:19299551988",
+      "loja": "shopee",
+      "dado": [
+        "1264071501",
+        "19299551988"
+      ],
+      "msg": {
+        "id": 504838,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo de Toalhas Banhão Gigante 2 Peças Fios Penteados Lumina Karsten - Emcompre\n❌\nDe: R$274,76\n🟡\nPreço comum. Já esteve R$115,01 em dez\n✅\nPor: R$130,26\n[no pix]\n🔻\n53% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/115MtBxsRm?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-18T21:20:17.940906+00:00"
     },
     {
       "dados": {
@@ -1800,6 +1777,52 @@
     },
     {
       "dados": {
+        "nome": "Jogo de Facas Black+Decker Lancaster, Kit com 4 Peças de Aço Inoxidável e Tábua com Afiador",
+        "preco_de": null,
+        "preco_por": 58.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB51970345",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-facas-blackdecker-lancaster-kit-com-4-pecas-de-aco-inoxidavel-e-tabua-com-afiador",
+        "MLB51970345"
+      ],
+      "msg": {
+        "id": 160495,
+        "canal": "nerdofertas",
+        "texto": "➡️\nJogo de Facas Black+Decker Lancaster, Kit com 4 Peças de Aço Inoxidável e Tábua com Afiador\n✅\nR$ 58,90\n😱\n😱\n2x sem juros\n🛒\nhttps://meli.la/2f8A794\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/lUWE9CdS05Twy5Br2virClE0xZFP3uMqqkTRXRgzZKPAb8ObYw8OBpf63F3ADmosLsGC4VYxrincwjoaao7NUq8DS49LjfnKbyFc8v3noHEBXg0Q9yrRD3d9j3RO7t62VQzflxqXd1cobt82FRakG8AnGXIlap7VjIctGdDAhfwPuchdcdZXthlfYds4SD6hx4HQk0616WF1ZwuMTdh6fEnc-lemypSRBWwYuez0cIF2V3VSIBVcWLK-G5Ovb-zr_PHfH4kfIo1jqQBZfomGKqtAAAQug0u_JAozLMkMuSr8I1RVsvYeiRhqttuU8WR3i80l9hQA8IC9pMntqJ-dLw.jpg"
+      },
+      "quando": "2026-12-18T21:10:22.362366+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Whey One Chocolate 900g + Creatina Dark Lab 300g",
+        "preco_de": null,
+        "preco_por": 78.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5608062836",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-one-protein-sache-refil-900g-chocolate-creatina-monohidratada-100-pura-300g-refil-dark-lab",
+        "MLBU5608062836"
+      ],
+      "msg": {
+        "id": 73163,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nWhey One Chocolate 900g + Creatina Dark Lab 300g\nR$ 78,90\nhttps://meli.la/1xUGB36\nTREINO PESADO, FORÇA DE SOBRA\nNatal tá logo aí! Aproveite cupom na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Klgc0PRZ3cJ60D_1LMDjAGIN6Emd373vATVWuJbHgmQqPkjHewnc5bCUMGwQFyNg_7yI3QFXsE-1Dy0rG5YMzuQ9VVbLisCk6WrjoylneOiq3w3Lvj-CYuMvDU7DTPH9Zxpohct_vhhZaY9vcaREiEhEob2D4F5nkWbzbBE172OmlSj89G266ryVgExvUNGi_3XaHYmdnJA01wFjj9DSr6bXlnrXR0eZnuTlvfsgh7UGiZMSMuSXX1FUwkBgjKMiDofC_bXeh9ubj8rUkWeQy1ekjO3uCZ0Ybc7D6qKvRByULAzMt1BvTJ8e9WPqkTGRwzopB3ue42Uv1SEId5D-0Q.jpg"
+      },
+      "quando": "2026-12-18T21:10:22.362366+00:00"
+    },
+    {
+      "dados": {
         "nome": "Suporte de rolo de toalha de papel de cozinha não poroso montado na parede  ES",
         "preco_de": 42.55,
         "preco_por": 21.7,
@@ -2191,6 +2214,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 2 Refletor Super Led 400w Ip67 Holofote Bivolt",
+        "preco_de": 99.0,
+        "preco_por": 49.0,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB57490176",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-refletor-super-led-400w-ip67-holofote-bivolt-prova-dagua-branco-frio-6500k-preto",
+        "MLB57490176"
+      ],
+      "msg": {
+        "id": 504841,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 2 Refletor Super Led 400w Ip67 Holofote Bivolt\n❌\nDe: R$99,00\n✅\nPor: R$49,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1swVJ24\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/AWB4eMZyN0iiRzM_UOLRts33sicjfZD-6SNCUKyoIdUrqijLKXVjgBXoBynHjVCdWWe9BOTs0SyC8Fc71mlLAuZoVL40XvoaffJn8AkpXslwmJwmGptxiifBM41ICHe-VaAch_oGFbpiRApZd-A8cM9jIqk8BHSQxWvuyOWllHuJJ_VurXA50UWTEnZEJ8HdyOpGA5sD3_1YOP2Ko8gnfRALzwzaI8Dn4vD5_xHHwubmbgOiq6_gz_Jbe0YHhgPA2KYlLMEEWOGeFBxBAGyNpgXfufd52VfauSTn22DDcjD1WbWxCPw8ER_xUoTKzxfh30pqLzK-K0_loBe_zhW32w.jpg"
+      },
+      "quando": "2026-12-18T21:20:17.940906+00:00"
+    },
+    {
+      "dados": {
         "nome": "Espelho Orgânico 70x30cm Moldura De Couro Preto",
         "preco_de": 219.0,
         "preco_por": 74.0,
@@ -2234,49 +2280,6 @@
         "foto": "https://cdn4.telesco.pe/file/RE1W-nedm9s0dP-yQDed5wKFF8bfM3PooDOb1XcNgHMyr8t-T8mxL94XdvoVgkgYEPBT_4rdXM7JJUBMpaCDgY9XxBH8cvYIKHU90VabFhRxAfGguH45I2NfwsKR8felqOkUzbGgXvERKIGXJFWRbRZvly9OgXAAhGIfr5Q7kuHb3Vah-7c9vaf65efyaH-vIGIxKKbZgk3nvuoNzNwI3KLPdWOJP8Za1k1ju-zEm06NBxTbUCOzGoEALBUQp35awGjGKnDGRW-pqjrCFQdV7nacwvODxn4nKz9_1We-ZDoxrvPMMou8LFDh0OF-ZEFpUjdKPOPP2qTau-uCLbzLrw.jpg"
       },
       "quando": "2026-12-18T20:50:29.420896+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartwatch Samsung Galaxy Fit 3 Relógio Digital 40mm Grafite",
-        "preco_de": null,
-        "preco_por": 189.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:28989018404",
-      "loja": "shopee",
-      "dado": [
-        "1085831546",
-        "28989018404"
-      ],
-      "msg": {
-        "id": 203768,
-        "canal": "grupodepromocoes1",
-        "texto": "⌚\nSmartwatch Samsung Galaxy Fit 3 Relógio Digital 40mm Grafite\n💰\n*R$ 189,00\n⌚\nCompre aqui:\nhttps://s.shopee.com.br/8AYXIofFkb\n⏰\nNa nossa conferência às 16:17 estava esse preço. Pode variar por conta, região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/XJY1L5wKY5olblAqc2WI2RyqcNbA7VzCMlefcaOAXnV78vYUqZQGSjcadeV4BHx6YKr3TcYQo9xJo1jqOSAt0CQ09FUfiKUCS7iK0eH_QkDtP9dqSsB7b7D7b64jQ4lBbeqzlGe0t7etBHRkmxSTilpYzCAO_3ctQ7iGLeIWkwcfhNiePiVcXoKGhtprewPnRQVxnD4VZ4yULWbePcQcgqbgItJsMvv5101gyjp4AoRAW6c1kBgT8gpIMT_Da1bgrqPLJxDm6EUJltryo07CsDVxvtpF5_MivPf8FbzsIYAwxZYjnb-TLJztu2rqLZRdy6fKBsy65ka489te5BpOkA.jpg"
-      },
-      "quando": "2026-12-18T19:31:06.775289+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mídia física com capa reversível e 3 itens bônus in-game",
-        "preco_de": 349.0,
-        "preco_por": 217.0,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GQ6K2Z48",
-      "loja": "amazon",
-      "dado": "B0GQ6K2Z48",
-      "msg": {
-        "id": 504827,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMídia física com capa reversível e 3 itens bônus in-game\n❌\nDe: R$349,00\n✅\nPor: R$217,00\n🔻\n38% de desconto\n🤏🏽\n[em até 6x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0eejDvCy\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rBjOceSdm_amilbgQ68EfV5FYEiKgA1d2DCN0KSQKH6dgQaKOpe0ntaAZnnbIp7Vlob-v78iuMLGIq1g3PwEGf-w3HBwDDaKsQ5ou3lx4t1GaMYFb-Yc1Q_m_PQ4opEWrR8Ri__utnMXfVpbCtIllH0k0iyDi9TSQuakR2sy6_jk0Xg6Ctu7HVkGoyCKKiDtgELOErNvZjX830SmqXA518SRrUJVhwRFDh7sm1m1B8O9WvGwbv7kvR4WF87FIFU4FDvso6-cSxvhjmIbiZsMdwbk9hwtbhj7e9sFheQAPQFvbB3r3EfHo-N72iN9JTm-y2hOjfz1_Ip-F07JZGtR2Q.jpg"
-      },
-      "quando": "2026-12-18T21:00:23.180755+00:00"
     }
   ],
   "fila_postados": [
@@ -2319,7 +2322,6 @@
     "amazon:B0FY6Y9WZT": "2026-12-14T01:20:15.982502+00:00",
     "ml:MLBU5567540316": "2026-12-13T22:00:28.006420+00:00",
     "ml:MLB-5792527808": "2026-12-16T19:40:14.833780+00:00",
-    "ml:MLB80271897": "2026-12-11T21:20:16.235312+00:00",
     "ml:MLBU1729285464": "2026-12-11T21:40:20.261479+00:00",
     "shopee:57169005573": "2026-12-11T22:00:22.543597+00:00",
     "ml:MLBU4189044632": "2026-12-11T22:20:19.407345+00:00",
@@ -2662,7 +2664,8 @@
     "ml:MLB-3417706739": "2026-12-18T19:20:24.371470+00:00",
     "ml:MLBU3897261794": "2026-12-18T19:40:21.599803+00:00",
     "ml:MLBU3816469084": "2026-12-18T20:10:19.788942+00:00",
-    "amazon:B0F9NG1H8K": "2026-12-18T20:30:26.524092+00:00"
+    "amazon:B0F9NG1H8K": "2026-12-18T20:30:26.524092+00:00",
+    "ml:MLBU4515584709": "2026-12-18T21:20:17.940906+00:00"
   },
   "threads_postadas": [
     "t01",
