@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15586,
+    "achadosdotb": 15587,
     "canaltechofertas": 14559,
     "cuponomia": 13062,
     "promocoesamazon": 555,
@@ -8,14 +8,14 @@
     "nerdofertas": 160394,
     "achadinhos": 58483,
     "ninjaofertas": 46791,
-    "ofertasrelampago": 61997,
-    "ofertasdodia": 504379,
+    "ofertasrelampago": 62001,
+    "ofertasdodia": 504386,
     "cupomorg": 612,
     "tudonapromo": 115360,
-    "promodeal": 72908,
+    "promodeal": 72909,
     "grupotempromo": 240345,
     "grupodepromocoes1": 203409,
-    "lobaopromo": 228871
+    "lobaopromo": 228881
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -372,7 +372,8 @@
     "ml:MLB78181309": "2026-12-17T23:40:43.707278+00:00",
     "amazon:B0FC2ZWTYH": "2026-12-18T00:20:38.138324+00:00",
     "ml:MLB1032847477": "2026-12-18T00:40:15.798334+00:00",
-    "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00"
+    "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00",
+    "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -390,8 +391,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1166,
-      "aprovadas": 354,
+      "lidas": 1167,
+      "aprovadas": 355,
       "postadas": 6
     },
     "nerdofertas": {
@@ -414,15 +415,15 @@
     },
     "ofertasrelampago": {
       "desde": "2026-12-10",
-      "lidas": 102,
-      "aprovadas": 43,
+      "lidas": 106,
+      "aprovadas": 45,
       "postadas": 1
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2684,
-      "aprovadas": 1509,
-      "postadas": 87
+      "lidas": 2690,
+      "aprovadas": 1512,
+      "postadas": 88
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -432,8 +433,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3172,
-      "aprovadas": 1813,
+      "lidas": 3173,
+      "aprovadas": 1814,
       "postadas": 22
     },
     "grupotempromo": {
@@ -450,17 +451,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5265,
-      "aprovadas": 2550,
+      "lidas": 5275,
+      "aprovadas": 2553,
       "postadas": 173
     }
   },
-  "ultimo_post": "2026-12-18T01:00:21.224792+00:00",
+  "ultimo_post": "2026-12-18T01:20:15.322416+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -468,6 +465,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
@@ -516,6 +517,29 @@
         "foto": "https://cdn1.telesco.pe/file/gLSirUiyol8xAEz48WmIX_-XtcDgC29liSBrosRjn2p-dKRkQl5L7d8JMhr7OApdMnbLGw5j4io3VXO2pZ2Z5SeoQBSd2IW2HhzIXpSCyVZZgVLDPgJrm6Obqdp-QhQOcGgKTG9rEA-i0Lb8h5KDB1oWQvergLhMd1oJRW9FppkPokP0t3hFRz-hwlFMnVnlXu4gDMZ6KW_Aop-0PHTXw4VUqDabjAXPzGcOMkaXIDFADbxRZJVCrsAAO42E7OgqBs5KmpUX0i4LGaHOmDv5Qd3bceTfGiowRN6ucrQNbs_j_EaGXXFZbKhExiN-CYcIOPzbjbmptRFH0UlPYx1jxg.jpg"
       },
       "quando": "2026-12-18T00:00:24.523563+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Samsung Galaxy Watch 8 Smartwatch 40mm BT",
+        "preco_de": 1499.0,
+        "preco_por": 900.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB52053574",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartwatch-samsung-galaxy-watch-8-40mm-prateado-com-bluetooth-e-wi-fi",
+        "MLB52053574"
+      ],
+      "msg": {
+        "id": 228878,
+        "canal": "lobaopromo",
+        "texto": "O RELÓGIO TÁ MAIS ESPERTO QUE MUITA GENTE\n⌚\nSamsung Galaxy Watch 8 Smartwatch 40mm BT\n💵\nDe R$ 1.499 por R$ 900 (-40%) no Pix ou 1.000 até 10x\n👉\nhttps://meli.la/1GKQmhu",
+        "foto": "https://cdn1.telesco.pe/file/XkPETV03V_N42HvWUWexjL2Y2W8fJJz3dBcm4GUWdJm4V3HwQIox81dyeYNCI-jxNL8kHYZK3bAuR5Yy54FgbDcc6O7GwG_l-RH3EbZ9UJ2kI2BU26nGjHyOO_ePWm8MBw47kv1eA0ylHi3m6Dx7ZFwcSG9jox1A9B1blU0GruGivFPR-CNQP6-S2V84OPo7zdSopeOHAg5nG_d5mQM_8tVRwfdjmVtX0JzXTEH0Dma-na2NdaOyIlNtCL5PHuRFGryhiRssEumrdFSl8_9DQE5Cb-YvuNRtRhld6H3-rtk6j74QpkBfHwkbr3NS4Da7Kh8J8d73DdAZVsnMDkvx2Q.jpg"
+      },
+      "quando": "2026-12-18T01:20:15.322416+00:00"
     },
     {
       "dados": {
@@ -740,6 +764,29 @@
     },
     {
       "dados": {
+        "nome": "Camiseta Raglan Dry Fit Proteção Uv",
+        "preco_de": 52.0,
+        "preco_por": 32.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5219595450",
+      "loja": "mercadolivre",
+      "dado": [
+        "camisetas-raglan-proteco-uv-termica-camisas-dry-fit",
+        "MLB-5219595450"
+      ],
+      "msg": {
+        "id": 504384,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamiseta Raglan Dry Fit Proteção Uv\n❌\nDe: R$52,00\n🟢\nMenor preço dos últimos 17 dias\n✅\nPor: R$32,00\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1tkvuJx\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/mNnPyks3utSuZUkfidiOm1kSr0yCe0P6U9tRWw1aEtbinDJIcc43dYlOTCz1m836lmVFCACe9ZTLdAyQgXsEWraJZM7zIjeGL6axDVAVRmdkdHrowsFe6c1y--VQ0n5LGLqphlRfTDX2pjL3jTJQp73UihdhI9uS2149BBivIvVTG9gW2wP3gdJAeU4kwlHiVXos00Ooyd5O-Et_EqHyCKFigxDlvNKGQYCXyPCm5vo6qAMFzy_BAKW7Fg2tpIDZTYbnz4EoVCI-xSDq3rQ5hcCq29bN_vawbbCMCd0o1aWEXXnMZjSl7sG4j-ILVya6ovjbsppY_mZ79NC-HMsXFA.jpg"
+      },
+      "quando": "2026-12-18T01:20:15.322416+00:00"
+    },
+    {
+      "dados": {
         "nome": "Edição Standard - PlayStation 5",
         "preco_de": null,
         "preco_por": 159.9,
@@ -757,29 +804,6 @@
         "foto": "https://cdn4.telesco.pe/file/DYKDTlOVDw8FXXq_Ojbw4wWMXNo60RhT3xe-Vgjvq6Nns2b06iJymWU5U4uZhAl-sMumHZ9x5lHD7r-KA56vxhGJTAtnjXuzL93LtsyeKgzZ2nkKK723U6VxAwns5mJeDnCOxW-t5YMPgrzoLMs-5wdJ649mhpH76ZZa9Gwdrek3spxehxi9WwMy3w2FFhkLVrOr_9NShUbvikUi5IGFvwnm_V6vhFD94TOiDicnqHbAzMBzKPwRYD3dI43AfCHGwiFzi35ggagPUvWtzRTkNgeobnUZbgvyH-QvG6gmGIFb2leLjfZbsUl_tkQr18Al4ipqgbyTwmmqGjBZTQ3cBQ.jpg"
       },
       "quando": "2026-12-18T00:10:29.673769+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Puma Flyer Runner Mesh Bdp (4 cores)",
-        "preco_de": 329.0,
-        "preco_por": 179.99,
-        "desconto": 45,
-        "cupom": "GSBMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLB-3806655487",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-flyer-runner-mesh-bdp-puma",
-        "MLB-3806655487"
-      ],
-      "msg": {
-        "id": 203243,
-        "canal": "grupodepromocoes1",
-        "texto": "PERFEITINHO PRA ACADEMIA\nTênis Puma Flyer Runner Mesh Bdp (4 cores)\n❌\nDe R$ 329\n🔥\nPor R$ 179,99 em 5x\n🏷\nUse o cupom:\nGSBMELI\nCompre aqui:\nhttps://meli.la/1F8pHNM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/v4pjsbpnU1jH8LziItnp0MDDy-7cC5XIFGyzd1Z6Wt8iEEeSWUJumHRODyuPxeHtgQ5WZml2u2O80gza9sq64h5cQ9-oO4OnHtlqC62xpHu10glsMGfZ4a_PnbTLmUXuOQUsO4_P5mTouHMSF0eKXt-MOGKBDYQKUKYyeZMJ8C_RmNQiguHk8SFXnr9PiydyNBA4S9lJ3nlQhi8Ey_LsuzS0Yo0_KLF71USKUCs4LUdGVYQOScbvGGOXHGBppzwQDcgVEaaN-6s6H10pIPj7zqn-lHhMcz4I1Kutsvx1v51AIXuOFiB4B_UdQK31I7z25chJNy06ptJlSPSXF5ge1g.jpg"
-      },
-      "quando": "2026-12-17T19:10:21.055014+00:00"
     },
     {
       "dados": {
@@ -1449,6 +1473,29 @@
         "foto": "https://cdn1.telesco.pe/file/TyQG1jgcQqHclV0xYNbHcriE1LQRPB1ojoaxJk95xEzdSm-mP1el7ITNVsXRud6sRe_oaRj-nkHisr8q6DDSHPO3wSwOysLqn4S3wa96thpuHnOP1-5AQctXeRS0Ov0LyaYS-C-snrnAHhSblQV-d45FsPCTD42cI4QZavktxvWWNvE1U32J6n_olzqr9BwMnQGHfLsHlm6KGqBW1Lm9XqaDYMO2GBYJeauRYRLo3KdSNAt4-d4a99fNmP-qmnqjmC79q4FJM80-Fvhwe07Nx4gPpNh7np3IQJjQipzyJkavHul0n66GIp6DNictSGb3K98khRwq58_8UV3GX5ou9w.jpg"
       },
       "quando": "2026-12-18T00:50:44.671106+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Guirlanda De Natal Decoração Porta 45 Cm Grande Enfeite Luxo",
+        "preco_de": 129.0,
+        "preco_por": 59.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5974631346",
+      "loja": "mercadolivre",
+      "dado": [
+        "guirlanda-de-natal-decoracao-porta-45-cm-grande-enfeite-luxo",
+        "MLBU5974631346"
+      ],
+      "msg": {
+        "id": 228880,
+        "canal": "lobaopromo",
+        "texto": "TEM QUE COLOCAR NA SUA PORTA\n🚪\nGuirlanda De Natal Decoração Porta 45 Cm Grande Enfeite Luxo\n💵\nDe R$ 129 por R$ 59 (-54%)\n👉\nhttps://meli.la/2A15Xfp",
+        "foto": "https://cdn1.telesco.pe/file/dIFAgcLyYJOFL-Fu0ChAeG_vBv5YseS2ebsZ71hnZXYEYEx6q9ksUec5iUbbPiHmDBvKnfgcLr9VYP1x2NFTkza_QbQBEWhVVaUX7sCXOaVlrNoR96ytOTe9MQ_bP65VSZns_dstHtAPzsu_g-bMHIHHGtQ3xLH9pbZpATZa3ko0-2vCOsL1FziSdKHgVLAp4zTfqopm_3nr7Y29XPGQ4tKt3GJ9jyWsv-WaY7t9MCUofq83_3A7IBfrCWu-CQ5mQBrsDLG2eYHs2qwx9E8bwbX1qa6XpN-CwBo5IP2NzkeQw-FJiAZRckN1Slo47CIrUFMr3RFtUHjD8kgVrZ-UHw.jpg"
+      },
+      "quando": "2026-12-18T01:20:15.322416+00:00"
     },
     {
       "dados": {
@@ -2201,52 +2248,6 @@
         "foto": "https://cdn1.telesco.pe/file/kJ3ni_p_5sie1QfEt6Z49A8brHm6mVp9WjGq57MKHN22HJ3dOdFI83jgmi8IM0MiNuMboAsI8g69J1o2OyUMEhbCdGHhZq9ilEBvSu1KD859PmEPL02RH4ZUGz8ocCKLIwW5xGnp-xapRrRxMXZDkK2wi8Xg08FVS1Ma2cAPDmNzaQq-6w4EagP4BB9SJ6JemsALSRbwBqxcZu_2UCzHbQWVbrAcYLF6bCf5v6CScYhVWMh3dNC1QLIN9OkTSGpVn5LbkrEh2yVthODUMhmOrNcev8PB3__VGzeW8bCwXpruQcvCY7jEEv5PBlERxUiWzPNxAoHcSiCyvchQbCzKfA.jpg"
       },
       "quando": "2026-12-17T20:00:37.687716+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Balança Digital Cozinha 10kg Alta Precisão Portátil Fitness",
-        "preco_de": 35.0,
-        "preco_por": 15.99,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3719692840",
-      "loja": "mercadolivre",
-      "dado": [
-        "balanca-digital-cozinha-10kg-alta-precisao-portatil-fitness",
-        "MLBU3719692840"
-      ],
-      "msg": {
-        "id": 504242,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBalança Digital Cozinha 10kg Alta Precisão Portátil Fitness\n❌\nDe: R$35,00\n✅\nPor: R$15,99\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2KhJK17\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/JewOmuFW619W6CA9tseqh1VKcm9dxlpenZFeB1NUAWOvHBMJJixA_5RHmPz0hx3W5Qb4O3BwZGNQyNIafr_KXD-LXRk9yg6ftO_F__IbrpVu5TRr0U6aNLP_dslxsm9RLyFhkG-418xi3dQ36yrTc8UIDPrO3RKgLgwrZu4zzU8oeyksnI7Y0zs5Bex4T6BMH3jwMmR93pK66yCCr-SoezXp8H3_owiWg8amhbQqQyWEvSJG6IfsHjhrIvjeIzJpglaOv5Cl0PLqD4kOoH67uU63GBc9DSbzWoIew3bSLim1082aWyDFWlcwgh9WA7ZsTQPhdCmn3xp5HMZv3vnjtQ.jpg"
-      },
-      "quando": "2026-12-17T21:50:16.275207+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Ducha Quadrada Inox 20x20cm Com braço 40cm",
-        "preco_de": 169.0,
-        "preco_por": 57.0,
-        "desconto": 66,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB53982936",
-      "loja": "mercadolivre",
-      "dado": [
-        "ducha-quadrada-preta-inox-20x20cm-com-braco-40cm-para-parede-preto-fosco",
-        "MLB53982936"
-      ],
-      "msg": {
-        "id": 504140,
-        "canal": "ofertasdodia",
-        "texto": "💥\nDucha Quadrada Inox 20x20cm Com braço 40cm\n❌\nDe: R$169,00\n✅\nPor: R$57,00\n🔻\n66% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/33Mf2Rk\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/sGCjvELtCKrbOEWCTGLQMn5RzZTuXCAkVJ-h6um2GwnBjZ2OrNp5H_4G4q5SbC6RIr3TuUC1W4Ja63hJZwThGycEM6lOcIr3yHC4Gx1s7OQg18ZJj27NC6GE9QoGU5d_cQPx3bKrLbE_5SzOBIXQcPr9-nF-ATJADw-o_0t49HXxJdvPBAyawIISPZMAQuUurmjK5yTmYzgwbzdmxegJGhL7M64NpTteyrMNYZVStomG-sQS1eol44daAMwwXBYD4WBZALM3_6PaDmbNGpxb4pBXyIzPubJcx4nh9LY744cBfwcGv8Wg8Pd7Ab-uDT99rNFs-3MOlpzf_LxubmequA.jpg"
-      },
-      "quando": "2026-12-17T19:20:25.014090+00:00"
     }
   ],
   "fila_postados": [
@@ -2607,7 +2608,8 @@
     "ml:MLB78181309": "2026-12-17T23:40:43.707278+00:00",
     "amazon:B0FC2ZWTYH": "2026-12-18T00:20:38.138324+00:00",
     "ml:MLB1032847477": "2026-12-18T00:40:15.798334+00:00",
-    "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00"
+    "ml:MLB17384373": "2026-12-18T01:00:21.224792+00:00",
+    "ml:MLB22476361": "2026-12-18T01:20:15.322416+00:00"
   },
   "threads_postadas": [
     "t01",
