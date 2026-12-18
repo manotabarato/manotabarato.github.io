@@ -5,17 +5,17 @@
     "cuponomia": 13062,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160395,
+    "nerdofertas": 160400,
     "achadinhos": 58483,
-    "ninjaofertas": 46791,
+    "ninjaofertas": 46796,
     "ofertasrelampago": 62001,
     "ofertasdodia": 504412,
     "cupomorg": 612,
     "tudonapromo": 115365,
-    "promodeal": 72919,
+    "promodeal": 72920,
     "grupotempromo": 240345,
-    "grupodepromocoes1": 203424,
-    "lobaopromo": 228933
+    "grupodepromocoes1": 203425,
+    "lobaopromo": 228954
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -400,8 +400,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1055,
-      "aprovadas": 516,
+      "lidas": 1060,
+      "aprovadas": 518,
       "postadas": 2
     },
     "achadinhos": {
@@ -412,8 +412,8 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 441,
-      "aprovadas": 142,
+      "lidas": 446,
+      "aprovadas": 145,
       "postadas": 1
     },
     "ofertasrelampago": {
@@ -436,7 +436,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3183,
+      "lidas": 3184,
       "aprovadas": 1816,
       "postadas": 22
     },
@@ -448,14 +448,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3304,
-      "aprovadas": 1656,
+      "lidas": 3305,
+      "aprovadas": 1657,
       "postadas": 69
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5327,
-      "aprovadas": 2579,
+      "lidas": 5347,
+      "aprovadas": 2589,
       "postadas": 176
     }
   },
@@ -475,6 +475,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Mochila Impermeável Reforçada Ampliada 30-42L",
+        "preco_de": 216.0,
+        "preco_por": 65.0,
+        "desconto": 70,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB75625924",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta",
+        "MLB75625924"
+      ],
+      "msg": {
+        "id": 228952,
+        "canal": "lobaopromo",
+        "texto": "SUA MOCHILA VELHA NÃO AGUENTA O TEMPORAL\n🎒\nMochila Impermeável Reforçada Ampliada 30-42L\n💵\nDe R$ 216 por R$ 65 (-70%) até 3x\n👉\nhttps://meli.la/2ntCoUC",
+        "foto": "https://cdn1.telesco.pe/file/gMeQr9t74nc224rH91CJhl2FqXYRmY-A577tQ2HMrtk-tLdsc4-K1GXsbSS_bRETrdhR0kqthCJ_GkUsWKvqfihyiBN_wP4eJIERQiaF_e6SDxwjM2azqHA3_aE_J6IbdYPumRIOs1NBovOIGjCGtCT_bNTGmuXOruU92t_jC6aDQWJ2JcRdNXwgYwKKYCorrdZMh9SfQLCopjPo5_JuYTlsnfwxLYGXwPCn9Yawb8bJ8hyn3aTCQ6avYs5XiWrCMz19hxHYj8yKNNXuUHiUzJsvzEjIJOXT0cf_Y_y2lc9VBHdmJlKp-JurDMq3M9v3g37yTrM-3S81yU3keU2IVg.jpg"
+      },
+      "quando": "2026-12-18T03:10:24.519572+00:00"
+    },
     {
       "dados": {
         "nome": "Headset Gamer Havit Gamenote H2015e Preto",
@@ -500,118 +523,26 @@
     },
     {
       "dados": {
-        "nome": "Camiseta Básica Reserva",
-        "preco_de": 99.0,
-        "preco_por": 58.0,
-        "desconto": 41,
+        "nome": "Bicicleta Ergométrica Vertical Gallant Flow",
+        "preco_de": 807.0,
+        "preco_por": 206.0,
+        "desconto": 74,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-5978201856",
-      "loja": "mercadolivre",
+      "chave": "shopee:22998163314",
+      "loja": "shopee",
       "dado": [
-        "camiseta-basica-macio-conforto-reserva",
-        "MLB-5978201856"
+        "1059412251",
+        "22998163314"
       ],
       "msg": {
-        "id": 504368,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Básica Reserva\n❌\nDe: R$99,00\n✅\nPor: R$58,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2bfPWBb\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/C74lfH0dxPPVdvHEkerfrkx1aAj0TqCnmXrcPTRHUhiznVIVtyAq7kRPp7YssUMtCPbi69QTLEUADWkYFZ1s6K3Rr6gIMMZpdCdlkaxMvyqF8R5XfyKEIDErkg6SJM3pgNlXZFFyA9dQuuKFUN5EGiXXz-vH34z9ktC6R06xO7YIBBHDHrx1ikh1RodMx857PSOekfR1QOgec2BhvkaGv-gmE5yl3CfGXExbmgqnMxAnZZZnkCc_x65clQz-dljp0XsgpWoqehZprAGpEB8yplo1fEb3ZYEY6gxP0t4XUxdAQemmqVPilq9VdMzkRcqV5XlhbkaRt7JCBb5-4iXx4Q.jpg"
-      },
-      "quando": "2026-12-18T01:00:21.224792+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Fila Corrida Preto Feminino Amortecido Leve",
-        "preco_de": 299.0,
-        "preco_por": 175.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3831670281",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-fila-corrida-preto-feminino-amortecido-leve",
-        "MLB-3831670281"
-      ],
-      "msg": {
-        "id": 228858,
+        "id": 228938,
         "canal": "lobaopromo",
-        "texto": "PRA CORRER PISANDO FOFO\n👟\nTênis Fila Corrida Preto Feminino Amortecido Leve\n💵\nDe R$ 299 por R$ 175 (-41%)\n👉\nhttps://meli.la/1nYV93o",
-        "foto": "https://cdn1.telesco.pe/file/DT8PW14-xfaYIkPHrblAjweTamgRb0T1TAo6eTOKi9_D0FU8xyvYaZxOT03LJXBWG5r4I39v27BuS53Lysu_9qc0qUCRM1ud3091yhG0GJvipFDpkObrD-TEnV_ntAyVp9e8RJuz4M38dgzM1LbBkhcpJFPC_cQdzRVKPd8o5tZRngF-jXrnV1zt-Fd58Dp_7FS1AAxOV0O3olYT_Tkg7ndNy5Afft0b785gutBFwCHG1RzNMDoJlisOjnMTzJi427XnlGEAGdjXVnjz-rSoD1xqA7AnZ3-2o0g1uHfzpWzpQKSVPrcnEgci-w5t2KL9dMw4QHhIVmIqws2u2q1zyQ.jpg"
+        "texto": "PRA VOCÊ QUE SEMPRE ABANDONA A ACADEMIA NO SEGUNDO MÊS\n💪\nBicicleta Ergométrica Vertical Gallant Flow\n💵\nDe R$ 807 por R$ 206 (-74%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/4fye39MPQD\nLink do produto\n👉\nhttps://s.shopee.com.br/5frBEzI7Yd?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/tDYpjWZIFgheC_4-deijA_ifZi_xZsdNYWuIiRNXLGxknjLyXwGc9ECHTTQRA9DCS1uVQlR6Bl3gcLuswLHe7byIAmeAktMdHk38gCpsd2vG5q9eTEG5ZfCmv4N4lis2NdVxHLLnEiSUFCZ6DWWythCkNITxGawwHEKQK_3N4RbrJ2mLVGhfZRK4_sX22T8YmSXixl7oyCheBQJrPebtm4rEFjJPqBJmATyudrPbBk2vikz5dFEHgkpXT8IE4KOqH5TnHLnGgr_3epo2ZAEXvegd8NLoFhowKdfgW6VWd7hS0Se1cBXuQs06Lkbj81kfy5j5wYWHQG0uP8oWB-8Okg.jpg"
       },
-      "quando": "2026-12-18T00:30:27.153918+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Raglan Dry Fit Proteção Uv",
-        "preco_de": 52.0,
-        "preco_por": 32.0,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5219595450",
-      "loja": "mercadolivre",
-      "dado": [
-        "camisetas-raglan-proteco-uv-termica-camisas-dry-fit",
-        "MLB-5219595450"
-      ],
-      "msg": {
-        "id": 504384,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Raglan Dry Fit Proteção Uv\n❌\nDe: R$52,00\n🟢\nMenor preço dos últimos 17 dias\n✅\nPor: R$32,00\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1tkvuJx\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/mNnPyks3utSuZUkfidiOm1kSr0yCe0P6U9tRWw1aEtbinDJIcc43dYlOTCz1m836lmVFCACe9ZTLdAyQgXsEWraJZM7zIjeGL6axDVAVRmdkdHrowsFe6c1y--VQ0n5LGLqphlRfTDX2pjL3jTJQp73UihdhI9uS2149BBivIvVTG9gW2wP3gdJAeU4kwlHiVXos00Ooyd5O-Et_EqHyCKFigxDlvNKGQYCXyPCm5vo6qAMFzy_BAKW7Fg2tpIDZTYbnz4EoVCI-xSDq3rQ5hcCq29bN_vawbbCMCd0o1aWEXXnMZjSl7sG4j-ILVya6ovjbsppY_mZ79NC-HMsXFA.jpg"
-      },
-      "quando": "2026-12-18T01:20:15.322416+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Nike Sportswear Just Do It Masculina",
-        "preco_de": 129.99,
-        "preco_por": 79.99,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2206088307",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-nike-sportswear-just-do-it-masculina",
-        "MLB-2206088307"
-      ],
-      "msg": {
-        "id": 504366,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Nike Sportswear Just Do It Masculina\n❌\nDe: R$129,99\n✅\nPor: R$79,99\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2jjJQQt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/BNX7hGPdD8p4lf1q2LVQwG62q2fNMZ9hvId7jAwBMv0mfKlCO3GRvEajmP5i_b9V98VTWkfCkPT-cqiZ8lKdJXI5qDH74B1KPjHocTTpYlOK4xDAQEi20drc4uAmund8InBgIE8-_4Z_5Eyg2cKCKbyp8HqvNBYkscJbAiQ7zvlseJvicS4KnNzf9t2FMVReSOWoSMJe9Zv4sOzRM_W5d_ZJxzEEnSiwrsEkLbsuodtPkdiad1zb3H6GMJkzG4KPcwrI12t4lLfBSaieggb0qBxL79ZXr8CWerBIhqCCv335VjyQ5S8RxwfbWuWJqh8vbKGOswUT6Oe0c2_sjCw37A.jpg"
-      },
-      "quando": "2026-12-18T00:50:44.671106+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Nike Court Vision Low Next Nature Masculino",
-        "preco_de": 599.99,
-        "preco_por": 357.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2608162557",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-nike-court-vision-low-next-nature-masculino",
-        "MLB-2608162557"
-      ],
-      "msg": {
-        "id": 504400,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Nike Court Vision Low Next Nature Masculino\n❌\nDe: R$599,99\n✅\nPor: R$357,00\n🔻\n40% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1z7BR2E\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dybargm2VliToByS7-YqdyHZ_-z_Fs6Sx9kHo3qRpFgjvLQAOm3EBY097e6PYzecE7HXgheSCOSAGmgXQMn1AP8FZrq6DCsLlQdRaFgIAAWswtDJj54ikbX5yXnFxhiAquUl1iaROJ5YaQL4J2Fh00a5E6prFGU07h25MV70ct7wByMTb2mZqhWZThqHoD8Rnj-hhLutq--OnyX0rg3N7w5Xs4BO1tu2-7sl_3VsucJhmHZTLIx3JZBsIsJbK7O2YtVcIuqOJk6CInHG5GgbB3xFs9x2iprrxDuER8NxdC4feOZcX95fsUR8XRST-lSO4SDClU5ddLim_EaplGTtTQ.jpg"
-      },
-      "quando": "2026-12-18T01:50:24.373851+00:00"
+      "quando": "2026-12-18T03:10:24.519572+00:00"
     },
     {
       "dados": {
@@ -635,6 +566,26 @@
         "foto": "https://cdn1.telesco.pe/file/qHizRVNu3yNwao5Y5UodYxjlxyM34pEYCNSdsGVtCkkCGtfTFXO2h3KMRB9QPp3Y7thTyS6k4CEbujrOAaykP8FAzL3jYch6oRXshu45jvWqv-Qg3GuHPjgN1yAo_bGmsx0EQJHn1cS2RyRDVVmDLGWcHonPf-CfgWpQs70WWVP4rx88c4ihPE0k0MsC6IaIpKwNkzcwYXZYcsnLOxA5pQx_MjJSydu5mJlOC83-slkMEyaYjF-i7dDRbfmaPDQpHLZdwRzoqXA56zKA43mP6bpebRj2ZwXxyW9zPavObILrtzJJqZDNWd8Sb_utmiAFUTioHklYzRAO0588xT7bAw.jpg"
       },
       "quando": "2026-12-18T02:10:34.670897+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Headset Gamer Exodus P2 / P3 Multi Plataforma Preto/Verde - HGEX2 ELG",
+        "preco_de": null,
+        "preco_por": 66.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09W6C4KSF",
+      "loja": "amazon",
+      "dado": "B09W6C4KSF",
+      "msg": {
+        "id": 228935,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE JÁ GRITOU COM O VIZINHO NA CALL\n🎧\nHeadset Gamer Exodus P2 / P3 Multi Plataforma Preto/Verde - HGEX2 ELG\n💵\nR$ 66,00 / Em até 12x com juros\n👉\nhttps://amzlink.to/az0RqhML4d1Mk",
+        "foto": "https://cdn1.telesco.pe/file/bDijNr3gu_1bTc5zAwORLjuYP0aEX9oURq2mYe-BBjDK1nyXrKI_5jiCBF9_Aq337lvcJJR0fayU8vsCnk_LJr31vYUGbcfXOZo1OtR4gus3qecnKF8-12FsZ274NUG7HSx3WrgplKH7ft3h_KSGMHmI7R26bIlu6XzcAWFOXGXVARuuYlwbU811y5_yQQ7xHp7k6Zz31h_4wKGy15m__7z_YfjZr0skwv0EXltpADppwG13zaNGbfS2PrnqMDDKCQio6_Er4p12djP8Pce02LdUXD4AizW4_qvzgYy7RtunkgPSzo_5rbS1jSd3Pvyp7yaAbzeF4Ad_L6w-A6Mp6A.jpg"
+      },
+      "quando": "2026-12-18T03:10:24.519572+00:00"
     },
     {
       "dados": {
@@ -724,6 +675,29 @@
     },
     {
       "dados": {
+        "nome": "Camiseta Básica Reserva",
+        "preco_de": 99.0,
+        "preco_por": 58.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5978201856",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-basica-macio-conforto-reserva",
+        "MLB-5978201856"
+      ],
+      "msg": {
+        "id": 504368,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamiseta Básica Reserva\n❌\nDe: R$99,00\n✅\nPor: R$58,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2bfPWBb\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/C74lfH0dxPPVdvHEkerfrkx1aAj0TqCnmXrcPTRHUhiznVIVtyAq7kRPp7YssUMtCPbi69QTLEUADWkYFZ1s6K3Rr6gIMMZpdCdlkaxMvyqF8R5XfyKEIDErkg6SJM3pgNlXZFFyA9dQuuKFUN5EGiXXz-vH34z9ktC6R06xO7YIBBHDHrx1ikh1RodMx857PSOekfR1QOgec2BhvkaGv-gmE5yl3CfGXExbmgqnMxAnZZZnkCc_x65clQz-dljp0XsgpWoqehZprAGpEB8yplo1fEb3ZYEY6gxP0t4XUxdAQemmqVPilq9VdMzkRcqV5XlhbkaRt7JCBb5-4iXx4Q.jpg"
+      },
+      "quando": "2026-12-18T01:00:21.224792+00:00"
+    },
+    {
+      "dados": {
         "nome": "Versões remasterizadas de Uncharted 4 e The Lost Legacy",
         "preco_de": 199.0,
         "preco_por": 89.0,
@@ -767,26 +741,26 @@
     },
     {
       "dados": {
-        "nome": "Tênis Nike Run Defy Masculino",
-        "preco_de": 349.99,
-        "preco_por": 263.0,
-        "desconto": 25,
+        "nome": "Tênis Fila Corrida Preto Feminino Amortecido Leve",
+        "preco_de": 299.0,
+        "preco_por": 175.0,
+        "desconto": 41,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-5345896520",
+      "chave": "ml:MLB-3831670281",
       "loja": "mercadolivre",
       "dado": [
-        "tnis-nike-run-defy-masculino",
-        "MLB-5345896520"
+        "tnis-fila-corrida-preto-feminino-amortecido-leve",
+        "MLB-3831670281"
       ],
       "msg": {
-        "id": 504408,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Nike Run Defy Masculino\n❌\nDe: R$349,99\n✅\nPor: R$263,00\n🔻\n25% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/25sFX8q\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/R-Dhv2aUsS7syYGgS4th-lDDMgWUJlmSShX1PWpDDB5Wl4ufsb0L8mThbsgtqEgh22EE7OAFmOR8UuFEXiK-kNmNgXh2lkM3sgH7BP4WwH3MkI1pLSRABglPdZW4LwUsjWqWFJbuV7WliPFkdkceUjDfSzqCdWd9MRJkTjURdxTFDf9Asdg_h5YfdblqY7pJy6HGylNSgcdvN60dA_IAd3vd-_veP-3xuJwJ5Fh4PZi2SehQk4WV03QOzgeK_PumQ0XeC7RlqeLjqUoenpW4xx-tVmZn7YGeSZHr0QVKqMSQeNOv4IrCkccac_hl1qlGAu-90g4kXwp7EB8O7gIvSw.jpg"
+        "id": 228858,
+        "canal": "lobaopromo",
+        "texto": "PRA CORRER PISANDO FOFO\n👟\nTênis Fila Corrida Preto Feminino Amortecido Leve\n💵\nDe R$ 299 por R$ 175 (-41%)\n👉\nhttps://meli.la/1nYV93o",
+        "foto": "https://cdn1.telesco.pe/file/DT8PW14-xfaYIkPHrblAjweTamgRb0T1TAo6eTOKi9_D0FU8xyvYaZxOT03LJXBWG5r4I39v27BuS53Lysu_9qc0qUCRM1ud3091yhG0GJvipFDpkObrD-TEnV_ntAyVp9e8RJuz4M38dgzM1LbBkhcpJFPC_cQdzRVKPd8o5tZRngF-jXrnV1zt-Fd58Dp_7FS1AAxOV0O3olYT_Tkg7ndNy5Afft0b785gutBFwCHG1RzNMDoJlisOjnMTzJi427XnlGEAGdjXVnjz-rSoD1xqA7AnZ3-2o0g1uHfzpWzpQKSVPrcnEgci-w5t2KL9dMw4QHhIVmIqws2u2q1zyQ.jpg"
       },
-      "quando": "2026-12-18T02:00:24.231415+00:00"
+      "quando": "2026-12-18T00:30:27.153918+00:00"
     },
     {
       "dados": {
@@ -830,6 +804,29 @@
         "foto": "https://cdn1.telesco.pe/file/FEvoXTikQkjmrPJVUzuDdt-6wIyLzJLPvtZ9mdWp3dJPRdG1G3UKTHc1LKdB41d1jFCJkkjwnfr1uzbWi_MriC9UGOxndArFuBQEWeTNEOBP5bdKL_JVpmmG2f8xANMQrtERdCC6Y0pRUDW0fcwdEJvuzOvZaFHOtG2OH_7RPcRFuEM3pwGDWLedLA27swb70pdHJ3wpNm0yVJ-dBT30DJrNYNXavm6FYjVfbpTM4Za6-xID0NVQeiaZ7FhlKpD5ee8LkYIVwt6yLMROZ7Wo2-PhK92HGK4-MmM1prNqwD_cPh6pCiUnLItlBkoyjwbh56CWcBxfpY-bCmgEQGk04Q.jpg"
       },
       "quando": "2026-12-18T01:30:40.285720+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Raglan Dry Fit Proteção Uv",
+        "preco_de": 52.0,
+        "preco_por": 32.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5219595450",
+      "loja": "mercadolivre",
+      "dado": [
+        "camisetas-raglan-proteco-uv-termica-camisas-dry-fit",
+        "MLB-5219595450"
+      ],
+      "msg": {
+        "id": 504384,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamiseta Raglan Dry Fit Proteção Uv\n❌\nDe: R$52,00\n🟢\nMenor preço dos últimos 17 dias\n✅\nPor: R$32,00\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1tkvuJx\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/mNnPyks3utSuZUkfidiOm1kSr0yCe0P6U9tRWw1aEtbinDJIcc43dYlOTCz1m836lmVFCACe9ZTLdAyQgXsEWraJZM7zIjeGL6axDVAVRmdkdHrowsFe6c1y--VQ0n5LGLqphlRfTDX2pjL3jTJQp73UihdhI9uS2149BBivIvVTG9gW2wP3gdJAeU4kwlHiVXos00Ooyd5O-Et_EqHyCKFigxDlvNKGQYCXyPCm5vo6qAMFzy_BAKW7Fg2tpIDZTYbnz4EoVCI-xSDq3rQ5hcCq29bN_vawbbCMCd0o1aWEXXnMZjSl7sG4j-ILVya6ovjbsppY_mZ79NC-HMsXFA.jpg"
+      },
+      "quando": "2026-12-18T01:20:15.322416+00:00"
     },
     {
       "dados": {
@@ -879,6 +876,52 @@
     },
     {
       "dados": {
+        "nome": "Monitor Gamer Curvo AOC AGON QUAD 32, VA (180HZ)",
+        "preco_de": null,
+        "preco_por": 960.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:50300750362",
+      "loja": "shopee",
+      "dado": [
+        "564780452",
+        "50300750362"
+      ],
+      "msg": {
+        "id": 46794,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor Gamer Curvo AOC AGON QUAD 32, VA (180HZ)\n✅\nR$ 960\n🎟\nResgate cupom R$ 80 OFF aqui:\nhttps://s.shopee.com.br/qldwB9kDX\nhttps://s.shopee.com.br/115KjVkPRZ\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/DKKJfzezwRTRMTo2lnV82kp-4zdpQRcQX3pfEFVEzNDMn524Ffka1V7vi0UzXDuZKV8jI2UdyM2zcI3RhsVi9z8XWHNgaaVGgEfIBalnH313If50bDY2wXmD0M_sYxPG00T_7KtPV_Zq9P1wfGl-Evs0ST_dTMsnW55LzpK9CiYBDzLP6lpDOnXqB2dBQtzZLxLjTchTKs4l9L0jVJiWztnDFXp76BHjxJhe99AksG0YDnagDJyHgH0t-WNlpGsI5HIivzMHErJLUfoT16u89qruzSPCMLpfRURsp0ITrxg1he8deqvxyE7T9iu66bhn2ylmxn39Cz9flI0rj0k-gw.jpg"
+      },
+      "quando": "2026-12-18T03:10:24.519572+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD",
+        "preco_de": null,
+        "preco_por": 530.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:46161884063",
+      "loja": "shopee",
+      "dado": [
+        "1343318906",
+        "46161884063"
+      ],
+      "msg": {
+        "id": 46795,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD\n✅\nR$ 530\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/6pwmaFSRse\nhttps://s.shopee.com.br/7VIpQUlzLM\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/FOdPRPWUFr0HU6do9hv-0eP5-ziUAqXSgea4SFoFQWLRarNE3RKLBM2VNjmrrgnLffBDnxKVa5WeU6grpbdJkV1FjuXjkmOUWqWZ7JhCkuZCvQPzej-0_1Cdb95cF0eNDe9Y4Q4g9-R9vtdgYKc1pZV1I2uu2M--il_sCqoSCPoBBep7YCZ9dV8PhlXy6DJH55Ar5K8AxFmHSnnMcANtpRXzMUToOVLhRgR5uA3sXrh7QfCvl02mgY2UNMbml_8UhVKKaRLWJVAjYCO7UlWev4cEMw4sBI19qyzVLCx5A_fXPKqqLgLpHT1-vLMrojP_EjKSjqj-cMZuy3QaUR5bTg.jpg"
+      },
+      "quando": "2026-12-18T03:10:24.519572+00:00"
+    },
+    {
+      "dados": {
         "nome": "Edição Standard - PlayStation 5",
         "preco_de": null,
         "preco_por": 159.9,
@@ -922,26 +965,26 @@
     },
     {
       "dados": {
-        "nome": "Perfume Versace Dylan Blue Pour Homme Edt 100ml",
-        "preco_de": 698.0,
-        "preco_por": 451.0,
-        "desconto": 35,
+        "nome": "Camiseta Nike Sportswear Just Do It Masculina",
+        "preco_de": 129.99,
+        "preco_por": 79.99,
+        "desconto": 38,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB22277096",
+      "chave": "ml:MLB-2206088307",
       "loja": "mercadolivre",
       "dado": [
-        "versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml",
-        "MLB22277096"
+        "camiseta-nike-sportswear-just-do-it-masculina",
+        "MLB-2206088307"
       ],
       "msg": {
-        "id": 504342,
+        "id": 504366,
         "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Versace Dylan Blue Pour Homme Edt 100ml\n❌\nDe: R$698,00\n✅\nPor: R$451,00\n[no pix]\n🔻\n35% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2bNYpdk\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/gU9v6leTDm49lsXxQ_wyKevdVMtMU3qHX6ColJ_8WxEb9ASRbyhGrjK0m6hZO0N2rOSp5jgsG2PfdYcUqliPefiFDkvvXgxsd6d3yqlg4gG4ZuikvqcGTNFnw7-LGTBVo-m0EBsJOMFZDkOSmL6x4XKXPIrPOrAVxPFBj30nugdEW-aYeRwoXNrIijiW1VO_m6a-NyR5AEXCVVNMyeHoOtiARrTAWQ_t9TmX52VYu-aKOIIeeAJ4uRv6zG5UdYCmqnraiuz07Exix6rMXB9SpJXraEZWkpbF5XXsyZHY5CP94zOmXTQjOf1_-JOXXin7YVmy2A_OzHZSmwfrL7wqfQ.jpg"
+        "texto": "💥\nCamiseta Nike Sportswear Just Do It Masculina\n❌\nDe: R$129,99\n✅\nPor: R$79,99\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2jjJQQt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/BNX7hGPdD8p4lf1q2LVQwG62q2fNMZ9hvId7jAwBMv0mfKlCO3GRvEajmP5i_b9V98VTWkfCkPT-cqiZ8lKdJXI5qDH74B1KPjHocTTpYlOK4xDAQEi20drc4uAmund8InBgIE8-_4Z_5Eyg2cKCKbyp8HqvNBYkscJbAiQ7zvlseJvicS4KnNzf9t2FMVReSOWoSMJe9Zv4sOzRM_W5d_ZJxzEEnSiwrsEkLbsuodtPkdiad1zb3H6GMJkzG4KPcwrI12t4lLfBSaieggb0qBxL79ZXr8CWerBIhqCCv335VjyQ5S8RxwfbWuWJqh8vbKGOswUT6Oe0c2_sjCw37A.jpg"
       },
-      "quando": "2026-12-18T00:20:38.138324+00:00"
+      "quando": "2026-12-18T00:50:44.671106+00:00"
     },
     {
       "dados": {
@@ -1223,6 +1266,29 @@
         "foto": "https://cdn4.telesco.pe/file/EAYU82Dw_4W_9VbxnDyX6VYLIQ5TuSmkUdAQDLwHqchVwUf00QJVboSp0vJqzz8AZ2IT1Xlqwlui5zhkTxMsxvUVSdi-x2GNhDEN8zjblz4YpLXHtu_wp6t7duAeDY5frIoCCgdFc9EZ4JRXafsNW4cMjMIH-s1sahaMEj7E3NPPR_V_vDEoau8Rm8fkwhRTs5Mw31Xr2P7GTT-uPH3kar3WKe9kWZ89ubHDcZM4yt7Erp1zKw3yC8pKZ175HXkUWtLiKH__gjzS9B2Uj61Rdfct7lt9XRpLE-Dd0iOJX8_Gb6rRl19e4mJfCgs-4RupEEFDwO6LUa8de3-2d6doYQ.jpg"
       },
       "quando": "2026-12-17T22:50:25.169994+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Nike Court Vision Low Next Nature Masculino",
+        "preco_de": 599.99,
+        "preco_por": 357.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-2608162557",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-nike-court-vision-low-next-nature-masculino",
+        "MLB-2608162557"
+      ],
+      "msg": {
+        "id": 504400,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Nike Court Vision Low Next Nature Masculino\n❌\nDe: R$599,99\n✅\nPor: R$357,00\n🔻\n40% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1z7BR2E\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/dybargm2VliToByS7-YqdyHZ_-z_Fs6Sx9kHo3qRpFgjvLQAOm3EBY097e6PYzecE7HXgheSCOSAGmgXQMn1AP8FZrq6DCsLlQdRaFgIAAWswtDJj54ikbX5yXnFxhiAquUl1iaROJ5YaQL4J2Fh00a5E6prFGU07h25MV70ct7wByMTb2mZqhWZThqHoD8Rnj-hhLutq--OnyX0rg3N7w5Xs4BO1tu2-7sl_3VsucJhmHZTLIx3JZBsIsJbK7O2YtVcIuqOJk6CInHG5GgbB3xFs9x2iprrxDuER8NxdC4feOZcX95fsUR8XRST-lSO4SDClU5ddLim_EaplGTtTQ.jpg"
+      },
+      "quando": "2026-12-18T01:50:24.373851+00:00"
     },
     {
       "dados": {
@@ -1571,29 +1637,6 @@
     },
     {
       "dados": {
-        "nome": "Brinde: pacotinho de tempero japonês furikake ou sticker da Hello Kitty (é possível escolher no carrinho)",
-        "preco_de": 349.0,
-        "preco_por": 157.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58223792242",
-      "loja": "shopee",
-      "dado": [
-        "1928182919",
-        "58223792242"
-      ],
-      "msg": {
-        "id": 504215,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBrinde: pacotinho de tempero japonês furikake ou sticker da Hello Kitty (é possível escolher no carrinho)\n❌\nDe: R$349,00\n✅\nPor: R$157,00\n[no pix]\n🔻\n55% de desconto\n🤏🏽\n[em até 2x sem juros]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8AYVp75qO8?lp=aff\nLink do Carrinho\n🛒\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GeBFVYZWSy-SlRD9XRSI4hR-tb8b5hjnhbRygv790qWFmTOolb9Om0dIvMq1XtOG--ae_vCSzlSzsCBZAdSB9TWNsarQ9lME-FlPhOy8K06RyNiKFc8GJQFGagWLtpJfFOmoF3O8OSx_wkKydC7Nqr6yOUEevC-bEcBnBvSnefug5Ub9B7oOThT9XyNCwmqAD1bgxpyBcsCogug8RVd25xztUa-hMxFBGwVZru4G17-3cCTdzTSB6xGrK6fNI9FUQgl893zKqJqwGZHvkJBpqdwrd8_ZR2iS2CM9vZbrmgSJKYk6tFgO2A45UGPChe429eLWlBJQjpfvNpv441Ariw.jpg"
-      },
-      "quando": "2026-12-17T21:10:22.256282+00:00"
-    },
-    {
-      "dados": {
         "nome": "Decoracao De Natal Arco Feliz Natal Inflável Com Papai Noel",
         "preco_de": 650.0,
         "preco_por": 282.0,
@@ -1749,6 +1792,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Nike Run Defy Masculino",
+        "preco_de": 349.99,
+        "preco_por": 263.0,
+        "desconto": 25,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5345896520",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-nike-run-defy-masculino",
+        "MLB-5345896520"
+      ],
+      "msg": {
+        "id": 504408,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Nike Run Defy Masculino\n❌\nDe: R$349,99\n✅\nPor: R$263,00\n🔻\n25% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/25sFX8q\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/R-Dhv2aUsS7syYGgS4th-lDDMgWUJlmSShX1PWpDDB5Wl4ufsb0L8mThbsgtqEgh22EE7OAFmOR8UuFEXiK-kNmNgXh2lkM3sgH7BP4WwH3MkI1pLSRABglPdZW4LwUsjWqWFJbuV7WliPFkdkceUjDfSzqCdWd9MRJkTjURdxTFDf9Asdg_h5YfdblqY7pJy6HGylNSgcdvN60dA_IAd3vd-_veP-3xuJwJ5Fh4PZi2SehQk4WV03QOzgeK_PumQ0XeC7RlqeLjqUoenpW4xx-tVmZn7YGeSZHr0QVKqMSQeNOv4IrCkccac_hl1qlGAu-90g4kXwp7EB8O7gIvSw.jpg"
+      },
+      "quando": "2026-12-18T02:00:24.231415+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mixer Oster Processador Versátil Black 3 Em 1",
         "preco_de": 499.0,
         "preco_por": 186.99,
@@ -1878,6 +1944,29 @@
     },
     {
       "dados": {
+        "nome": "Perfume Versace Dylan Blue Pour Homme Edt 100ml",
+        "preco_de": 698.0,
+        "preco_por": 451.0,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB22277096",
+      "loja": "mercadolivre",
+      "dado": [
+        "versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml",
+        "MLB22277096"
+      ],
+      "msg": {
+        "id": 504342,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Versace Dylan Blue Pour Homme Edt 100ml\n❌\nDe: R$698,00\n✅\nPor: R$451,00\n[no pix]\n🔻\n35% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2bNYpdk\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/gU9v6leTDm49lsXxQ_wyKevdVMtMU3qHX6ColJ_8WxEb9ASRbyhGrjK0m6hZO0N2rOSp5jgsG2PfdYcUqliPefiFDkvvXgxsd6d3yqlg4gG4ZuikvqcGTNFnw7-LGTBVo-m0EBsJOMFZDkOSmL6x4XKXPIrPOrAVxPFBj30nugdEW-aYeRwoXNrIijiW1VO_m6a-NyR5AEXCVVNMyeHoOtiARrTAWQ_t9TmX52VYu-aKOIIeeAJ4uRv6zG5UdYCmqnraiuz07Exix6rMXB9SpJXraEZWkpbF5XXsyZHY5CP94zOmXTQjOf1_-JOXXin7YVmy2A_OzHZSmwfrL7wqfQ.jpg"
+      },
+      "quando": "2026-12-18T00:20:38.138324+00:00"
+    },
+    {
+      "dados": {
         "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
         "preco_de": 181.0,
         "preco_por": 67.0,
@@ -1987,29 +2076,6 @@
     },
     {
       "dados": {
-        "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
-        "preco_de": 181.0,
-        "preco_por": 75.0,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB61637361",
-      "loja": "mercadolivre",
-      "dado": [
-        "mascaras-de-tratamento-nutricao-hidratacao-stages-brae",
-        "MLB61637361"
-      ],
-      "msg": {
-        "id": 504214,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMáscaras De Tratamento Nutrição + Hidratação Stages - Braé\n❌\nDe: R$181,00\n✅\nPor: R$75,00\n🔻\n59% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2gBijFb\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/DLwONrJyCe-w58TcBTY1XZavQ-1-ToFhOqNtvPV0MOS-XOc840lIGHMK4RqbnNMEkkjA_R9iK1Lqt_VxbruUCxlEFCmM4AzY4s4iDFUS01YJKTBNNkpXwXSGr_hQcc-SrlzOr2ONSm9U76EJ7X-ldqybSL1oysMhkbQzZ1J21PWETxf-czteakru3tmDKLAuRIRDhJOxP0I1R3AWK5T9MgcZCu1l6heb6tzzzcQYp29HfX8nUPl9ADd0gKuRgbkTHhMwKA8YiX6tOPj3_8xL0I6Zx3OjrJ2rkkPW0BlXvI54lSA-E5r7a50TtzSMJWlVr3mUu11U8rPk1yl2X4WYKw.jpg"
-      },
-      "quando": "2026-12-17T21:10:22.256282+00:00"
-    },
-    {
-      "dados": {
         "nome": "Aparelho Fondue Pop Antiaderente 7 Pçs  Preto Forma + 4 Garfo",
         "preco_de": 127.45,
         "preco_por": 59.9,
@@ -2079,29 +2145,6 @@
     },
     {
       "dados": {
-        "nome": "Jogo  Panela Ceramica Antiaderente 05 Pç Alumínio Tampa Vidro Bege",
-        "preco_de": 499.81,
-        "preco_por": 209.92,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3892798618",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-panela-ceramica-antiaderente-05-pc-aluminio-tampa-vidro",
-        "MLBU3892798618"
-      ],
-      "msg": {
-        "id": 203309,
-        "canal": "grupodepromocoes1",
-        "texto": "Jogo  Panela Ceramica Antiaderente 05 Pç Alumínio Tampa Vidro Bege\n💵\nDE:\nDe R$ 499,81\n🔥\nPor:\nR$ 209,92\nhttps://meli.la/1mm7prs\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Du2fGZ2SkPY6q_MQqvpBDy_s_hi8vdamwe3dZ_5cO_h1K8qB-y2VaBa6pOHLhGP2Anu7oVgEM24Dn-8AYPjqXbh6XaAThjduLjHOSWbLC5_fLHiS2tGVlhrt7Hlg0e3rcZm-0swuGPb9FBu7tOda7YkaACMgLzbsz3xngPx6deCsgvTZ4iiCbuECt7QvjMmPKZFP1isJQFZ6mSViY79wgngykxv2vYuG2dP72H17ytuFNWExbJOVfdvR30ue4YLH3dB5JBeG2kssDA47u0RBwpKnTesZZxaxluppiiFffgjjwU5tXGlcws-9Tj-TuLKL1RQBR564aNfySIhZkVqoYg.jpg"
-      },
-      "quando": "2026-12-17T21:10:22.256282+00:00"
-    },
-    {
-      "dados": {
         "nome": "Jogo Com 4 Canecas De 260ml Em Porcelana Ryo Maresia  Oxford",
         "preco_de": 179.52,
         "preco_por": 78.99,
@@ -2148,26 +2191,6 @@
     },
     {
       "dados": {
-        "nome": "Fire TV Stick 4K – Streaming 4K e Alexa+",
-        "preco_de": null,
-        "preco_por": 330.0,
-        "desconto": null,
-        "cupom": "PRIME20FIRE",
-        "descricao": null
-      },
-      "chave": "amazon:B0GSGYB632",
-      "loja": "amazon",
-      "dado": "B0GSGYB632",
-      "msg": {
-        "id": 15563,
-        "canal": "achadosdotb",
-        "texto": "📺\nFire TV Stick 4K – Streaming 4K e Alexa+\n📉\n32% OFF\nR$ 330,00\n🏷\nUse o cupom\nPRIME20FIRE\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/p7y\n✨\nStreaming em 4K com HDR10+\n✨\nSuporte a Wi-Fi 6\n✨\nControle remoto por voz com Alexa+\n✖️\nNão permite instalar apps de fontes externas\n✖️\nDepende da loja da Amazon para apps",
-        "foto": "https://cdn1.telesco.pe/file/ediCVZNX7Nr6e8jAJncmC6Rx1q_P64uoU6UyA8O_iRP1BzA_DPEvy03Hsd_LgUweWyfUjAp_l6F6Xto6V0BD3srQ6fiAJVIc4PrfFOUywtliZbbPIN0NbgaamRxfM7XjUc14s94m5Dbwv2GjkzCclI_b5mnwaGAlgsufZsrON21xIqPXLFPwAYvpfM_Bn_WBOdwk_xTnquLYfj23khLXB9WHjfmzNNru5q-rgOzCb5ztXNg692wQhMFOIjVP60sy83phhgufXzHMdQJv8iwlY2mMrjA4IAK6uvdJ_a3AjqKkZl-O4gO8rNiWr624GdIyKofReG4QizQR0VyCH_ijCw.jpg"
-      },
-      "quando": "2026-12-17T21:10:22.256282+00:00"
-    },
-    {
-      "dados": {
         "nome": "JBL Partybox Club 130 Com 200w",
         "preco_de": 2260.0,
         "preco_por": 1752.0,
@@ -2211,43 +2234,23 @@
     },
     {
       "dados": {
-        "nome": "Interruptor Inteligente Steck, Touch Wi-Fi, 2 Módulos, Bivolt 4x2 polegadas, Branco, Ambiente Conectado",
+        "nome": "Vertix Kit Pentes De Altura10 Peças",
         "preco_de": null,
-        "preco_por": 89.0,
+        "preco_por": 19.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B08DGY6LZK",
+      "chave": "amazon:B09FZ2MD2V",
       "loja": "amazon",
-      "dado": "B08DGY6LZK",
+      "dado": "B09FZ2MD2V",
       "msg": {
-        "id": 160395,
+        "id": 160396,
         "canal": "nerdofertas",
-        "texto": "➡️\nInterruptor Inteligente Steck, Touch Wi-Fi, 2 Módulos, Bivolt 4x2 polegadas, Branco, Ambiente Conectado\n✅\nR$ 89\n😱\n😱\n🛒\nhttps://link.amazon/B0a6T7EoU\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/r-zLnYrc6ZKaulbywukbOoreLnZpKnYpO_42Qyvp0YM0nzXT2XjHXIHEk5yDwRNA0Axib-0fm0omTUzklJXAEMXObvgiEerQzEhZ3c97vm9O07dEZzykcX9Av3wkV4wR8n-8f-L2H5slNOuAL6tjTqNMKvKK6bd5Ra_jH8mQJmYEMm1IA-GKQs1RS6Joirwt_QUtEzS-DFry_sOv02Pjg2jjRPL0ep_niqjU8MSiWjvFoWXtzXsmzFTXktDP0w1MZLcZnMecCkD-ODEd2JY6lmfRRaCMDph2vVymtI9ebymWSBJ8L5csxocXSWowseblw4ZyQTiqWQwxVOoxdH1XRg.jpg"
+        "texto": "➡️\nVertix Kit Pentes De Altura10 Peças\n✅\nR$ 19\n😱\n😱\n🛒\nhttps://link.amazon/B0gExleTG\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/vdN2iCkH5wjCBTQfp_CxAcBgXrc5J3ba1tkFmSiUhXfOUy2vCJj4Qo5SY92ugyAStwR8PUYwW_Z-0zrjwOBIwugTuQ0H1XGPdjjCfT3HzO_5ezulB0ANop7RUBMLsraHUYCCbM_XT2zuhMXYBDJ3gQMpzM8a1WKg6vq2LqrjsyUw6z6EPMpbFcKtN8szzpmzZZ5hGElAfGQ6hUZ1RNtFZIWMDlAqmvrWcL3hoqm07FwdK1By9WQzjk6O38Mm_SFZcDrEwc1J5UufWiFtpPqJ28-g-_7J1QhvwpFWWQ4Dg1A8WY6S60MyKuEbFeh_NilMfLNOPzi2H3RgdGrJKnxBZQ.jpg"
       },
-      "quando": "2026-12-18T03:00:22.565535+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lyor Mini Mixer",
-        "preco_de": null,
-        "preco_por": 10.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0C7DLXV6Q",
-      "loja": "amazon",
-      "dado": "B0C7DLXV6Q",
-      "msg": {
-        "id": 228930,
-        "canal": "lobaopromo",
-        "texto": "ACABOU O SHAKE COM GRUMO\n🔌\nLyor Mini Mixer\n💵\nR$ 10\n👉\nhttps://amzlink.to/az0pQS2vb7iFo",
-        "foto": "https://cdn1.telesco.pe/file/LshvZun-d0lLWeEiFkDXyP38t15StfGytIsaqP_cIjQ6itda-yGzyTE_zE3QBm6grg4TWDa9f8eezoixOZM4Ou3cyn3PmFoRlYCIFgAZrdtnthCTQO8iADZtTeyEZAQdxHMH7FX_DrAV4YSGm2-dXlZ65iHMco870ZO03_aW6nH1Fpp0GgngehDDjQlqJbwMgn-VPbIPa-Nx4PVHfRuhUMyiPnTzgFh9-nSfFse4oQYUJP6PRBY2uWiikq0mDf9ubTY9ETG_akAtyQ-f4yBKeUouOVHDrflLtmvKydM-sdQQgCS_BiDQSnXT8Vz-CbP2tH4wzXA3IHUvtWqGmMLjKA.jpg"
-      },
-      "quando": "2026-12-18T03:00:22.565535+00:00"
+      "quando": "2026-12-18T03:10:24.519572+00:00"
     }
   ],
   "fila_postados": [
