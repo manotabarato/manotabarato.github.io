@@ -5,17 +5,17 @@
     "cuponomia": 13062,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160417,
+    "nerdofertas": 160418,
     "achadinhos": 58483,
     "ninjaofertas": 46799,
     "ofertasrelampago": 62001,
-    "ofertasdodia": 504419,
+    "ofertasdodia": 504425,
     "cupomorg": 612,
     "tudonapromo": 115365,
-    "promodeal": 72941,
+    "promodeal": 72942,
     "grupotempromo": 240345,
-    "grupodepromocoes1": 203435,
-    "lobaopromo": 229012
+    "grupodepromocoes1": 203440,
+    "lobaopromo": 229015
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -383,7 +383,8 @@
     "ml:MLBU4616633185": "2026-12-18T04:20:16.343838+00:00",
     "ml:MLB-5978201856": "2026-12-18T04:40:25.766150+00:00",
     "ml:MLB80743912": "2026-12-18T09:50:30.831578+00:00",
-    "ml:MLB-4069609105": "2026-12-18T10:10:22.950575+00:00"
+    "ml:MLB-4069609105": "2026-12-18T10:10:22.950575+00:00",
+    "ml:MLB-2788145297": "2026-12-18T10:50:20.557468+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -407,7 +408,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1076,
+      "lidas": 1077,
       "aprovadas": 533,
       "postadas": 2
     },
@@ -431,8 +432,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 2715,
-      "aprovadas": 1529,
+      "lidas": 2721,
+      "aprovadas": 1530,
       "postadas": 91
     },
     "tudonapromo": {
@@ -443,7 +444,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3205,
+      "lidas": 3206,
       "aprovadas": 1827,
       "postadas": 23
     },
@@ -455,23 +456,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3315,
-      "aprovadas": 1665,
+      "lidas": 3320,
+      "aprovadas": 1669,
       "postadas": 69
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5405,
-      "aprovadas": 2630,
-      "postadas": 182
+      "lidas": 5408,
+      "aprovadas": 2633,
+      "postadas": 183
     }
   },
-  "ultimo_post": "2026-12-18T10:30:23.033775+00:00",
+  "ultimo_post": "2026-12-18T10:50:20.557468+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -479,9 +476,33 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Pasta de Amendoim Dr. Peanut com Whey Protein, Bombom Italiano 600g",
+        "preco_de": 48.0,
+        "preco_por": 35.7,
+        "desconto": 26,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CN9NZB43",
+      "loja": "amazon",
+      "dado": "B0CN9NZB43",
+      "msg": {
+        "id": 229013,
+        "canal": "lobaopromo",
+        "texto": "BOMBOM ITALIANO NO POTE E A DIETA QUE SE LASQUE\n🥜\nPasta de Amendoim Dr. Peanut com Whey Protein, Bombom Italiano 600g\n💵\nDe R$ 48 por R$ 35,70 (-26%) no Pix\n👉\nhttps://amzlink.to/az08qB3ko83Wg",
+        "foto": "https://cdn1.telesco.pe/file/SDH9exICBlxK3xhtQr03QQxa18g2T0iVt48nKU0P8g-gTeT8qHO9u-bOgV-PYRZS-pxRGLNJ3S9jQvrWJiVV2Vu4IjW5gnShyZ2dONs65svW3ot5gtxrXx8y6e-rBemLmA4-YwUGatfBDUAQF1LI9m1LEcuxVaM8yhfpDAwlkL4UHcOED1eFHAb02H3LUB2sQBDcGZ9Jr10v-nOt3VgVepzDRqNsUXmrWEvraWbLiiOjJpLTyWhlKolTh6_8fTEk5VFoltI6aXn82gqKNcGoMnV3FsKrNWV05vj1_3mEt-57VHRE9rORtGUjX3TnrB8ykVHATgT0GDvhBYheaBvhSw.jpg"
+      },
+      "quando": "2026-12-18T10:50:20.557468+00:00"
+    },
     {
       "dados": {
         "nome": "Caixa de Som Bluetooth Basike 80W RMS Pico 120W Graves Potentes",
@@ -547,6 +568,26 @@
         "foto": "https://cdn1.telesco.pe/file/gilD5hec8_Ak9g4nPnhpFDJsOKg9j7DCjoOyGTE4Rn3dEnzXewdO_T8__-tHBeNxNdR4S1LuKGfPZ9MldXlGeK_1pNkW_fhQ1vAVxEw3ERrcx8Uq6Tjx9_qDRtlEm3JvX3tEXn5hwPigdQc98binbYDz-95MeZ7Rl0CEiKGK713mfUR_Dya6RPabJaWBYeQmIK8OvCaLEAYw06uYsUCX29xfF2hO8iKY9RlgGEu-G3Kr8uLznwh0HtkVDCgWTtd0dwFj3Tt6MEkNGxYXGEN-mo5zf5R7ZlvwZr_F-SaIpFsA2WwwjMW7eT9UKKLU2ap9CqEafOyEUraFhTwryKAJlw.jpg"
       },
       "quando": "2026-12-18T10:30:23.033775+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Gin Tanqueray Sevilla 700ml",
+        "preco_de": 124.9,
+        "preco_por": 76.49,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07C8NJV9P",
+      "loja": "amazon",
+      "dado": "B07C8NJV9P",
+      "msg": {
+        "id": 229015,
+        "canal": "lobaopromo",
+        "texto": "VISITA CHEGANDO E O BAR DA CASA TÁ VAZIO\n🍸\nGin Tanqueray Sevilla 700ml\n💵\nDe R$ 124,90 por R$ 76,49 (-39%)\n👉\nhttps://amzlink.to/az0IdZb5gToRe",
+        "foto": "https://cdn1.telesco.pe/file/XpiVywFis4oH7PZulRv2A61sWL9Px2rWXlXd8TZHYdv7QqFQ4tXSkF4f5m3aROl629CSh2X6ujRGXpRZMyzfmtzuz52OuedkPElwaDFJvVdrmrgdtRIQU7C3ifSTt9Z_97SFLM2U2mdJ2pDWdRQcLi57D6swDTOPL8_uvjstQrB_lkGizd4C_WYh_HOuqtFlWNa9P2cCqtRN6UNlE1Yge9SeDKwLGVQ7yBhiA7Aw1GA-lQFgWp1A7HycefxWhIjwIzDoxb3yjrAsempD4jqHhoKjT9mhP2i7VLLmulcS1vYJ3UO78na5jUHWeUMR9W60mMXwlxOxUld_WGriugdVfw.jpg"
+      },
+      "quando": "2026-12-18T10:50:20.557468+00:00"
     },
     {
       "dados": {
@@ -616,6 +657,29 @@
     },
     {
       "dados": {
+        "nome": "Console Nintendo Switch OLED Bundle Super Mario Bros Wonder",
+        "preco_de": null,
+        "preco_por": 1747.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58221872410",
+      "loja": "shopee",
+      "dado": [
+        "1930141978",
+        "58221872410"
+      ],
+      "msg": {
+        "id": 504420,
+        "canal": "ofertasdodia",
+        "texto": "💥\nConsole Nintendo Switch OLED Bundle Super Mario Bros Wonder\n✅\nPor: R$1.747,00\n[no pix]\n🟡\nPreço comum. Já esteve R$1434,00 em dez\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7AfzX7f1Y6?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/IKOz2eqfh_LyopqafYzLBHE4oA0RZbu4dNqZinugzsTxcq7Hrgzzz10lqmbruyFl4d_Yld5OYmK09-5wFCHDFQ3ygI0_gsVwNjvbsu-69Vgmgriqn8JDnyZE-0AuACbEov4wgYnOdKgrY7ega7-Y2OB-vh9PCTt30cWde5VKBRl7_IhLtxCcjBnGh2tasaF-IcArUDYejueJ21h5xrqoOntOEAjQ5KN7qAB0T5tIPwo9bshZci_Ujv3rgjyURYcJYAIypKyfNGWrR6vSo3VzvjF_FjSmS3TfsyPOLgL0fgwjYHDisgl00vVbP-ZoN05TCqCVsMioSul1nf0WzRNFSg.jpg"
+      },
+      "quando": "2026-12-18T10:50:20.557468+00:00"
+    },
+    {
+      "dados": {
         "nome": "Conjunto Sala Jantar 4 Cadeiras Charlotte Carraro Nogal Rose",
         "preco_de": 1631.0,
         "preco_por": 849.0,
@@ -659,6 +723,29 @@
         "foto": "https://cdn1.telesco.pe/file/scMBfVY4JqTOx83vKyXnUZ1zAmkdESMSX_gMtzExNECaHQ_PHtjgVyjX_u5ohehRTdGF5tyIWBZEDRJsVsZKjaPNcgmaF8HhutcvXVZ9W6vSmc65jSiOZYsYJ0mU8hwReJ2wukB6geuVbWyyBTZnoKgjhBFz_NHwDgII3awXK_3Qq28n6lhHZl9OHElKgO4v3fCHG5yHP4tQSUuRjnRsTZKubtQrs57hDntiQZbmRVXjKn-2vDQ0XHk1VJxIKuczj-_3rixqNPjmPc-wqRL2xDOeXlyf38LlepbudorkC0gs_9eA2DgOhJVCI8N8CfXEwt15y3xBEVgqhn5gXXbTvA.jpg"
       },
       "quando": "2026-12-18T10:00:27.832241+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina",
+        "preco_de": 108.98,
+        "preco_por": 70.84,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB35092029",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-talheres-faqueiro-buzios-aco-inox-24-pecas-tramontina",
+        "MLB35092029"
+      ],
+      "msg": {
+        "id": 203437,
+        "canal": "grupodepromocoes1",
+        "texto": "Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina\n💵\nDE:\nDe R$ 108,98\n🔥\nPor:\nR$ 70,84\nhttps://meli.la/21YNgnk\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/WZBl2YJUVjBohSOiM5ZeR4PBYcNEVEfW26MxsAkPhiDhIBztw57W4eUzMgYwzAGVdsceufBmzga7jwd1jl_nUsphpihDdQzYReHr2UiU8fzU69utKUBRvbtfLxR6l0BbleJmPNV4ihhFCfvkdXAjYS4ZugL4wN0-FD01B4rqLgSP8bv2D8Lclxf90r_lVGWq-fxwE8Jgt5ZPgOKS6o11_DlJR5F4739HHhUEMPA_cNVkFpw24LO85ZvF2735Ifed2lc2kAzCbRoRUVDDaMUUMW7B0fmlgHxw3oVcobiXfN--JFfhSarcavTAbOfav-K3mYPgjCuWEkn6qNjkIwYZpg.jpg"
+      },
+      "quando": "2026-12-18T10:50:20.557468+00:00"
     },
     {
       "dados": {
@@ -860,6 +947,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Organizadores Geladeira Alimentos Vegetais Com Tampas  Branco",
+        "preco_de": null,
+        "preco_por": 39.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3948374500",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-organizadores-geladeira-alimentos-vegetais-com-tampas",
+        "MLBU3948374500"
+      ],
+      "msg": {
+        "id": 203436,
+        "canal": "grupodepromocoes1",
+        "texto": "Kit 3 Organizadores Geladeira Alimentos Vegetais Com Tampas  Branco\n🔥\nR$ 39,00\nLINK\nhttps://meli.la/2Rs15vn\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/kl2NYr_JWuMeE-nmveP9o1cvbCmjpN2OH0PXQxLsPNT1lH4oOdzTVO1ck4yFJFiiv1ZvSr6gDu2EiRYgZy4X5vbBTgPgc4t7P9O3sKvDb6F7zmcuHwxixj3Wvgl41IFejshO4RPxtJhCHBK2tOo5nAorr1VWe0vtVsvmwnztKA7hqOwT7zZHA9xlB2F_TD4ciIPHFyjuGPpraiJ6VAtvtvzT-DoGuVTjfS-MggYJpcnO7Aj8V_6Db2yri92wGQIgk-vpOzdfnzPQiIhMjUrdlGsiCV_InPQQPqmtz4CRHwOvOcRewEOt_xLESIqNEaub2SNQ3KZQkV8YTjuAUkjLdA.jpg"
+      },
+      "quando": "2026-12-18T10:50:20.557468+00:00"
+    },
+    {
+      "dados": {
         "nome": "Caixinha Som Bluetooth Tws Metal Redonda Mini Speaker 3w",
         "preco_de": null,
         "preco_por": 28.0,
@@ -883,6 +993,26 @@
     },
     {
       "dados": {
+        "nome": "Geladeira Frost Free Duplex Consul 455 Litros Inox - CRM53MK 220v",
+        "preco_de": 3315.0,
+        "preco_por": 2605.0,
+        "desconto": 21,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G44H56FL",
+      "loja": "amazon",
+      "dado": "B0G44H56FL",
+      "msg": {
+        "id": 203440,
+        "canal": "grupodepromocoes1",
+        "texto": "MINHA COZINHA TÁ PEDINDO ESSE UPGRADE.\nGeladeira Frost Free Duplex Consul 455 Litros Inox - CRM53MK 220v\nDe R$ 3.315 Por R$2.605 no pix\n💥\nLoja oficial na Amazon:\nhttps://cacadordelinks.com.br/p/ycjgk2q6\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/PE_RFWW5JW_C91BKE0VFXNCh0V55weRdvjvLkAZz4dzy001kX7njD1Mjl8XGLrf3zuYj0vXI3FCNtxSYhyvLOjO9WxrXJ15R0O1DcZr9wtzD6lD8B5_lmeXqE5wVk1eUEG-RQz4Kl558wqa8eXeIwHDaJXuAsGHd1B17ECC3aBYvqOG5hyypNXnAAuuRf3Y7gvAyKpp_pFDk2tKH6rtqsyaoJXVX7SXNQv2sY2LvKs9AVPpOJPx7WqNk_KOvflxZfUNYcawWc7nsSYeYS4Oe8F9Mbml8VulbzlMrG4gh3MVcx33GB4kqU9pJg9WUwlZezSN_7v504LFynYai9RrYvA.jpg"
+      },
+      "quando": "2026-12-18T10:50:20.557468+00:00"
+    },
+    {
+      "dados": {
         "nome": "Guarda Roupas Modulado De Canto Madrid Com 3 Portas Maxel Branco",
         "preco_de": 998.0,
         "preco_por": 737.0,
@@ -903,6 +1033,26 @@
         "foto": "https://cdn1.telesco.pe/file/bBGBHxcjWBMob4-gBfHcZI6g3fEfe0CAUa4cvyOaxykRF2KetPuNxT1q-cM54VMF_pGmrETmpz-NPZVoH1HGIC1K-P6kVA_1p114Hze7ZNy9Ds96H1PRD1-WgwAhxlIPPztQzf5FornpmSnXkVuVFlnWagGKLMIaaUpCN3Utxyaf-LuOPbvgCNOGZ_KtOnyofC1pKFCwlKXklDQm-7DUWinqGA1c5AKYMm8Kz3U_4TCaOuKsEAKsWNvaM4oPMeQf6UjP5Y5E5xrOZL9VBerqRZy8X7o3W4jTTz_MW9joLUpl46XWfAj-wFhy--35HOf-flf3D-b-96xZvh718NcNhA.jpg"
       },
       "quando": "2026-12-18T09:50:30.831578+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Loja Oficial da Amazon",
+        "preco_de": null,
+        "preco_por": 2188.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HCRMFQ3B",
+      "loja": "amazon",
+      "dado": "B0HCRMFQ3B",
+      "msg": {
+        "id": 203439,
+        "canal": "grupodepromocoes1",
+        "texto": "NANO AI 4K DA LG COM TECNOLOGIA UHD DE 50\"\nSmart TV LG 50\" 4K UHD NANO AI 50UN85CBPSA.BWZ\nPor: R$ 2.188 no pix\n💥\nLoja Oficial da Amazon:\nhttps://cacadordelinks.com.br/p/x2b283g7\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Mzuf7WhOZADC1f4cgmAEbwvulf59tdubXY6CgEgTJS4tT-ACYlLIdi6zINrXs-B4tu9s5QL0UBN5SEcJT25usmgvq6M997qEdijaTCwxRZEL-zk42uFS5v4DwZeLca2dPtFxWsaDMWG6kFpS6rPqEwEN54_8Zx_i6QbDWGfDzVt7_TORtKAqUQ0fxDFcOmJu-wPEQKenAoOErz75yq83ZQhhXRwnjLZTUl9qZO_OJxIjcNWeUyjX23VKFVigbJGHrY1hhZrxfs4w-PFNgT-VQECZFTjq8_63gKHCaXQRuU45fjWYuWcIJ7XTUj-BL0A1bBRecJCtRIGEQYCb8jaGKQ.jpg"
+      },
+      "quando": "2026-12-18T10:50:20.557468+00:00"
     },
     {
       "dados": {
@@ -1320,7 +1470,8 @@
     "ml:MLBU4616633185": "2026-12-18T04:20:16.343838+00:00",
     "ml:MLB-5978201856": "2026-12-18T04:40:25.766150+00:00",
     "ml:MLB80743912": "2026-12-18T09:50:30.831578+00:00",
-    "ml:MLB-4069609105": "2026-12-18T10:10:22.950575+00:00"
+    "ml:MLB-4069609105": "2026-12-18T10:10:22.950575+00:00",
+    "ml:MLB-2788145297": "2026-12-18T10:50:20.557468+00:00"
   },
   "threads_postadas": [
     "t01",
