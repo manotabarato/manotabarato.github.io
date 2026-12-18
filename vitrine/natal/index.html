@@ -3,33 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Presente de última hora que ainda chega — Mano, tá barato</title>
+<title>Especial de Natal: presentes com até 54% OFF que ainda chegam — Mano, tá barato</title>
 <meta name="description" content="4 presentes com entrega rápida no Mercado Livre. Confere o prazo pro teu CEP.">
 <meta property="og:title" content="Esqueceu o presente? Ainda dá tempo">
 <meta property="og:image" content="https://manotabarato.github.io/og.jpg">
-<meta name="theme-color" content="#0e0e0e">
+<meta name="theme-color" content="#a5121b">
 <link rel="icon" href="../avatar.jpg">
 <style>
-:root{color-scheme:dark;--bg:#0e0e0e;--card:#191919;--line:#2a2a2a;--ink:#f5f5f5;--mute:#a3a3a3;--y:#ffd400;--red:#e62832}
+:root{color-scheme:dark;--bg:#0b1f17;--bg2:#08150f;--card:#fffaf2;--ink:#fff;--mute:#cfe3d8;--gold:#ffcf4a;--red:#d7262f;--red2:#a5121b;--green:#0f7a47}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px}
-header{border-bottom:3px solid var(--y);padding:22px 0 18px;text-align:center}
-h1{font:400 clamp(30px,8vw,46px)/1.02 Anton,Impact,sans-serif;margin:0;text-transform:uppercase}
-h1 b{color:var(--y);font-weight:400;display:block}
-.sub{margin:10px 0 0;color:var(--mute);font-size:14px}
-.lista{display:grid;gap:14px;padding:18px 0}
-.item{display:grid;grid-template-columns:120px 1fr;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;align-items:center}
-.foto{position:relative;background:#fff;border-radius:12px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.foto img{width:88%;height:88%;object-fit:contain}
-.n{position:absolute;top:6px;left:6px;background:var(--y);color:#000;font:400 18px/1 Anton,Impact,sans-serif;padding:4px 8px;border-radius:8px}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0,#14402c 0,var(--bg) 55%,var(--bg2) 100%) fixed;color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
+#neve{position:fixed;inset:0;pointer-events:none;z-index:0}
+.faixa{background:repeating-linear-gradient(135deg,var(--red) 0 14px,#fff 14px 28px);height:10px}
+.topo{background:linear-gradient(180deg,var(--red) 0,var(--red2) 100%);text-align:center;padding:9px 12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:12.5px}
+.topo b{color:var(--gold)}
+header{text-align:center;padding:22px 0 6px}
+.selo{display:inline-flex;align-items:center;gap:8px;background:rgba(255,207,74,.12);border:1px solid rgba(255,207,74,.45);color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+h1{font:400 clamp(34px,9vw,54px)/1 Anton,Impact,sans-serif;margin:14px 0 0;text-transform:uppercase;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+h1 b{color:var(--gold);font-weight:400;display:block}
+.sub{margin:10px auto 0;color:var(--mute);font-size:14.5px;max-width:520px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 4px}
+.stat{background:linear-gradient(180deg,var(--red) 0,var(--red2) 100%);border-radius:16px;padding:12px 10px;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.35);border:2px solid rgba(255,207,74,.55)}
+.stat .v{font:400 clamp(28px,8vw,38px)/1 Anton,Impact,sans-serif;color:var(--gold)}
+.stat .l{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
+.conta{text-align:center;margin:14px 0 0;font-weight:700;color:var(--mute);font-size:13.5px}
+.conta b{color:#fff;background:var(--green);padding:2px 8px;border-radius:6px}
+.lista{display:grid;gap:16px;padding:18px 0}
+.item{position:relative;display:grid;grid-template-columns:132px 1fr;gap:14px;background:var(--card);color:#1d1d1d;border-radius:18px;padding:12px;align-items:center;box-shadow:0 10px 26px rgba(0,0,0,.35);border-top:6px solid var(--red)}
+.item:nth-child(even){border-top-color:var(--green)}
+.laco{position:absolute;top:-17px;right:18px;width:34px;height:24px}
+.foto{position:relative;background:#fff;border-radius:12px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #eee}
+.foto img{width:86%;height:86%;object-fit:contain}
+.n{position:absolute;top:6px;left:6px;background:var(--green);color:#fff;font:400 17px/1 Anton,Impact,sans-serif;padding:4px 8px;border-radius:8px}
+.off{position:absolute;bottom:6px;right:6px;background:var(--red);color:#fff;font:400 20px/1 Anton,Impact,sans-serif;padding:6px 8px;border-radius:10px;transform:rotate(-4deg);box-shadow:0 3px 8px rgba(0,0,0,.25)}
 .nome{font-weight:800;font-size:16px;margin:0 0 2px}
-.obs{color:var(--mute);font-size:12.5px;margin:0 0 6px}
-.de{color:var(--mute);text-decoration:line-through;font-size:13px}
-.por{font:400 28px/1 Anton,Impact,sans-serif;color:var(--y)}
-.btn{display:block;margin-top:10px;background:var(--y);color:#000;text-align:center;text-decoration:none;font-weight:800;padding:11px;border-radius:10px}
-.mais{display:block;text-align:center;border:2px solid var(--y);color:var(--y);text-decoration:none;font-weight:800;padding:13px;border-radius:12px;margin:4px 0 18px}
-footer{color:var(--mute);font-size:12px;text-align:center;padding:0 0 28px}
+.obs{color:#666;font-size:12.5px;margin:0 0 6px}
+.de{color:#888;text-decoration:line-through;font-size:13.5px}
+.por{font:400 30px/1 Anton,Impact,sans-serif;color:var(--red2)}
+.eco{display:inline-block;margin-top:6px;background:#e7f6ee;color:var(--green);font-weight:800;font-size:12.5px;padding:3px 8px;border-radius:6px}
+.btn{display:block;margin-top:10px;background:linear-gradient(180deg,#ffd95e,var(--gold));color:#3a2600;text-align:center;text-decoration:none;font-weight:900;padding:12px;border-radius:11px;box-shadow:0 3px 0 #c9971a}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #c9971a}
+.aviso{background:rgba(255,255,255,.06);border:1px dashed rgba(255,207,74,.5);border-radius:14px;padding:12px 14px;font-size:13.5px;color:var(--mute);margin:0 0 14px}
+.aviso b{color:var(--gold)}
+.mais{display:block;text-align:center;border:2px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:800;padding:13px;border-radius:12px;margin:4px 0 18px;background:rgba(0,0,0,.2)}
+footer{color:var(--mute);font-size:12px;text-align:center;padding:0 0 28px;opacity:.85}
+@media (max-width:380px){.item{grid-template-columns:110px 1fr}}
+@media (prefers-reduced-motion:reduce){#neve{display:none}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -39,32 +59,39 @@ fbq('init','1508847157850884');fbq('init','1174557448394305');fbq('track','PageV
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1508847157850884&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
+<canvas id="neve" aria-hidden="true"></canvas>
+<div class="faixa"></div>
+<div class="topo">Especial de Natal · <b>descontos de até 54%</b> · entrega rápida</div>
 <header class="wrap">
+<span class="selo">&#9733; Presentes que ainda chegam &#9733;</span>
 <h1>Esqueceu o presente?<b>Ainda dá tempo</b></h1>
-<p class="sub">Esses 4 têm entrega rápida no Mercado Livre. Confere o prazo pro teu CEP antes de fechar.</p>
+<p class="sub">Separamos 4 presentes com desconto de verdade e entrega rápida no Mercado Livre. Confere o prazo pro teu CEP antes de fechar.</p>
+<div class="stats"><div class="stat"><div class="v">Até 54% OFF</div><div class="l">no Stanley Quencher</div></div><div class="stat"><div class="v">R$ 446</div><div class="l">de economia nos 4</div></div></div>
+<p class="conta" id="conta"></p>
 </header>
 <main class="wrap">
 <div class="lista">
-<article class="item"><div class="foto"><img src="p1.jpg" alt="Caixa de som JBL Go 5"><span class="n">1</span></div><div>
+<article class="item"><svg class="laco" viewBox="0 0 34 24" aria-hidden="true"><path d="M17 12C11 2 2 2 3 9s9 5 14 3zm0 0c6-10 15-10 14-3s-9 5-14 3z" fill="#d7262f" stroke="#a5121b" stroke-width="1.2"/><path d="M15 12l-5 11 4-2 3 3 0-12zm4 0l5 11-4-2-3 3 0-12z" fill="#d7262f"/><circle cx="17" cy="12" r="3.2" fill="#ffcf4a"/></svg><div class="foto"><img src="p1.jpg" alt="Caixa de som JBL Go 5"><span class="n">1</span><span class="off">-30%</span></div><div>
 <p class="nome">Caixinha JBL Go 5</p><p class="obs">À prova d'água · entrega rápida</p>
-<span class="de">R$ 489,90</span><div class="por">R$ 342,90</div>
-<a class="btn" data-n="JBL Go 5" data-v="342.90" href="https://www.mercadolivre.com.br/up/MLBU4126792716?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Ver no Mercado Livre</a></div></article>
-<article class="item"><div class="foto"><img src="p2.jpg" alt="Copo Stanley Quencher"><span class="n">2</span></div><div>
+<span class="de">R$ 489,90</span><div class="por">R$ 342,90</div><span class="eco">Você economiza R$ 147,00</span>
+<a class="btn" data-n="JBL Go 5" data-v="342.90" href="https://www.mercadolivre.com.br/up/MLBU4126792716?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Garantir o meu →</a></div></article>
+<article class="item"><svg class="laco" viewBox="0 0 34 24" aria-hidden="true"><path d="M17 12C11 2 2 2 3 9s9 5 14 3zm0 0c6-10 15-10 14-3s-9 5-14 3z" fill="#d7262f" stroke="#a5121b" stroke-width="1.2"/><path d="M15 12l-5 11 4-2 3 3 0-12zm4 0l5 11-4-2-3 3 0-12z" fill="#d7262f"/><circle cx="17" cy="12" r="3.2" fill="#ffcf4a"/></svg><div class="foto"><img src="p2.jpg" alt="Copo Stanley Quencher"><span class="n">2</span><span class="off">-54%</span></div><div>
 <p class="nome">Copo Stanley Quencher</p><p class="obs">Loja oficial · entrega rápida</p>
-<span class="de">R$ 319,00</span><div class="por">R$ 146,40</div>
-<a class="btn" data-n="Stanley Quencher" data-v="146.40" href="https://www.mercadolivre.com.br/p/MLB47770795?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Ver no Mercado Livre</a></div></article>
-<article class="item"><div class="foto"><img src="p3.jpg" alt="Perfume Club de Nuit Intense"><span class="n">3</span></div><div>
+<span class="de">R$ 319,00</span><div class="por">R$ 146,40</div><span class="eco">Você economiza R$ 172,60</span>
+<a class="btn" data-n="Stanley Quencher" data-v="146.40" href="https://www.mercadolivre.com.br/p/MLB47770795?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Garantir o meu →</a></div></article>
+<article class="item"><svg class="laco" viewBox="0 0 34 24" aria-hidden="true"><path d="M17 12C11 2 2 2 3 9s9 5 14 3zm0 0c6-10 15-10 14-3s-9 5-14 3z" fill="#d7262f" stroke="#a5121b" stroke-width="1.2"/><path d="M15 12l-5 11 4-2 3 3 0-12zm4 0l5 11-4-2-3 3 0-12z" fill="#d7262f"/><circle cx="17" cy="12" r="3.2" fill="#ffcf4a"/></svg><div class="foto"><img src="p3.jpg" alt="Perfume Club de Nuit Intense"><span class="n">3</span><span class="off">-16%</span></div><div>
 <p class="nome">Club de Nuit Intense</p><p class="obs">O queridinho da internet</p>
-<span class="de">R$ 299,00</span><div class="por">R$ 251,16</div>
-<a class="btn" data-n="Club de Nuit Intense" data-v="251.16" href="https://www.mercadolivre.com.br/up/MLBU4793518944?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Ver no Mercado Livre</a></div></article>
-<article class="item"><div class="foto"><img src="p4.jpg" alt="Fone JBL Tune 520BT"><span class="n">4</span></div><div>
+<span class="de">R$ 299,00</span><div class="por">R$ 251,16</div><span class="eco">Você economiza R$ 47,84</span>
+<a class="btn" data-n="Club de Nuit Intense" data-v="251.16" href="https://www.mercadolivre.com.br/up/MLBU4793518944?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Garantir o meu →</a></div></article>
+<article class="item"><svg class="laco" viewBox="0 0 34 24" aria-hidden="true"><path d="M17 12C11 2 2 2 3 9s9 5 14 3zm0 0c6-10 15-10 14-3s-9 5-14 3z" fill="#d7262f" stroke="#a5121b" stroke-width="1.2"/><path d="M15 12l-5 11 4-2 3 3 0-12zm4 0l5 11-4-2-3 3 0-12z" fill="#d7262f"/><circle cx="17" cy="12" r="3.2" fill="#ffcf4a"/></svg><div class="foto"><img src="p4.jpg" alt="Fone JBL Tune 520BT"><span class="n">4</span><span class="off">-26%</span></div><div>
 <p class="nome">Fone JBL Tune 520BT</p><p class="obs">Nota 4,9 · entrega rápida</p>
-<span class="de">R$ 299,00</span><div class="por">R$ 219,89</div>
-<a class="btn" data-n="JBL Tune 520BT" data-v="219.89" href="https://www.mercadolivre.com.br/p/MLB44202830?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Ver no Mercado Livre</a></div></article>
+<span class="de">R$ 299,00</span><div class="por">R$ 219,89</div><span class="eco">Você economiza R$ 79,11</span>
+<a class="btn" data-n="JBL Tune 520BT" data-v="219.89" href="https://www.mercadolivre.com.br/p/MLB44202830?matt_word=manotabarato&matt_tool=61327151" rel="noopener sponsored nofollow">Garantir o meu →</a></div></article>
 </div>
+<div class="aviso"><b>Dica:</b> na página do produto, coloca teu CEP e confere se a entrega chega antes do dia 24. Os preços de Natal mudam rápido.</div>
 <a class="mais" id="mais" href="../">Ver mais ofertas de hoje →</a>
 </main>
-<footer class="wrap">Preços vistos em <span id="data">17/12</span> e podem mudar a qualquer momento. Ganho comissão nos links, sem custo extra pra você. #publi</footer>
+<footer class="wrap">Preços vistos em <span id="data">18/12</span> e podem mudar a qualquer momento. Ganho comissão nos links, sem custo extra pra você. #publi</footer>
 <script>
 try { const u = new URLSearchParams(location.search); if (u.get("utm_source") === "meta" || u.has("fbclid")) localStorage.setItem("mtb-ads", Date.now()); } catch(e) {}
 document.addEventListener("click", e => {
@@ -73,6 +100,14 @@ document.addEventListener("click", e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
   e.preventDefault(); setTimeout(() => { location.href = a.href; }, 350);
 });
+</script>
+<script>
+(function(){var hoje=new Date(),nat=new Date(hoje.getFullYear(),11,25),d=Math.ceil((nat-new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate()))/864e5),el=document.getElementById("conta");
+if(d>1)el.innerHTML="Faltam <b>"+d+" dias</b> pro Natal";else if(d===1)el.innerHTML="<b>Amanhã é Natal!</b>";})();
+(function(){var c=document.getElementById("neve");if(!c||matchMedia("(prefers-reduced-motion:reduce)").matches)return;var x=c.getContext("2d"),f=[],w,h;
+function r(){w=c.width=innerWidth;h=c.height=innerHeight}r();addEventListener("resize",r);
+for(var i=0;i<60;i++)f.push({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.8,s:Math.random()*.6+.3,d:Math.random()*6});
+(function a(){x.clearRect(0,0,w,h);x.fillStyle="rgba(255,255,255,.75)";for(var i=0;i<f.length;i++){var p=f[i];p.y+=p.s;p.d+=.01;p.x+=Math.sin(p.d)*.3;if(p.y>h){p.y=-5;p.x=Math.random()*w}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}requestAnimationFrame(a)})();})();
 </script>
 </body>
 </html>
