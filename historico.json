@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46832,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505421,
+    "ofertasdodia": 505428,
     "cupomorg": 612,
-    "tudonapromo": 115639,
-    "promodeal": 73552,
+    "tudonapromo": 115640,
+    "promodeal": 73556,
     "grupotempromo": 240601,
-    "grupodepromocoes1": 204100,
-    "lobaopromo": 229983
+    "grupodepromocoes1": 204101,
+    "lobaopromo": 229987
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -42,7 +42,6 @@
     "ml:MLBU3347036149": "2026-12-16T14:20:22.552717+00:00",
     "ml:MLB62282462": "2026-12-15T09:40:17.170226+00:00",
     "ml:MLB-7069019464": "2026-12-16T01:00:16.785457+00:00",
-    "ml:MLBU3819661558": "2026-12-12T21:40:19.428424+00:00",
     "ml:MLBU3872388274": "2026-12-12T22:00:20.787651+00:00",
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "shopee:58256122992": "2026-12-12T22:40:25.739623+00:00",
@@ -396,7 +395,8 @@
     "ml:MLB-3485046513": "2026-12-19T19:40:40.142029+00:00",
     "ml:MLB43403294": "2026-12-19T20:00:24.422350+00:00",
     "shopee:48569208334": "2026-12-19T20:20:18.209856+00:00",
-    "ml:MLBU4108417121": "2026-12-19T21:20:21.018898+00:00"
+    "ml:MLBU4108417121": "2026-12-19T21:20:21.018898+00:00",
+    "ml:MLB75536050": "2026-12-19T21:40:22.936267+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -444,20 +444,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3310,
-      "aprovadas": 1877,
+      "lidas": 3317,
+      "aprovadas": 1881,
       "postadas": 118
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1851,
-      "aprovadas": 368,
+      "lidas": 1852,
+      "aprovadas": 369,
       "postadas": 13
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3816,
-      "aprovadas": 2236,
+      "lidas": 3820,
+      "aprovadas": 2240,
       "postadas": 29
     },
     "grupotempromo": {
@@ -468,23 +468,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3980,
-      "aprovadas": 2050,
+      "lidas": 3981,
+      "aprovadas": 2051,
       "postadas": 84
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6361,
-      "aprovadas": 3085,
-      "postadas": 216
+      "lidas": 6365,
+      "aprovadas": 3087,
+      "postadas": 217
     }
   },
-  "ultimo_post": "2026-12-19T21:20:21.018898+00:00",
+  "ultimo_post": "2026-12-19T21:40:22.936267+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "carro_moto"
@@ -492,32 +488,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Mochila feminina, ideal para deslocamentos diários",
-        "preco_de": 198.0,
-        "preco_por": 54.0,
-        "desconto": 73,
-        "cupom": "MEUDESCONTO",
-        "descricao": null
-      },
-      "chave": "ml:MLB75536050",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-feminina-ideal-para-deslocamentos-diarios-viagens-e-estudos-impermeavel-reforcada-com-capacidade-para-portatil-24l-preto",
-        "MLB75536050"
-      ],
-      "msg": {
-        "id": 229982,
-        "canal": "lobaopromo",
-        "texto": "SUA NOVA BOLSA DE GUERRA\n🎒\nMochila feminina, ideal para deslocamentos diários\n💵\nDe R$ 198 por R$ 54 (-73%)\n🎟️\nCupom MEUDESCONTO\n👉\nhttps://meli.la/1wLTx8W",
-        "foto": "https://cdn1.telesco.pe/file/tbZ4gQjBLMPQ0un-F80MW7abDbJybgc55R4b7NZm-ZYaJkUrBDeNh4DZCn9FmE4eyJVh8DoalK5RcldG2E-wCeADvOOtPOxNlOw6bcgpf5HSaQAERu5P2Sk1V52AICnX_GlqhSym8S78qOXrRzMvoVbdQNRX6hE1JUTzTMEivmCZZKE0VdP3e-rJw-k-r-30gx1w6r-FkTW18UyiSkq9OWD8VapP0pChzVnSrYJKruej5Lb6rcpUsMN3h5vY1KN0JYDWmY3IYXBJGPuJu7Jel3jijQdXq9CRr2WdERxCwMxhtSy1lol9JrjzXkgBkozqI5MSxnHrWF05Nn6AcGdHmw.jpg"
-      },
-      "quando": "2026-12-19T21:30:27.613657+00:00"
-    },
     {
       "dados": {
         "nome": "Mochila Couro Masculina Impermeável Reforçada",
@@ -1166,6 +1143,29 @@
     },
     {
       "dados": {
+        "nome": "Calça Pantalona Duna Wide Leg Cintura Alta",
+        "preco_de": 79.0,
+        "preco_por": 29.0,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3470488361",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-feminina-pantalona-duna-wide-leg-cintura-alta",
+        "MLB-3470488361"
+      ],
+      "msg": {
+        "id": 505425,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCalça Pantalona Duna Wide Leg Cintura Alta\n❌\nDe: R$79,00\n✅\nPor: R$29,00\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2nq68xB\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/S_BlNpilG0y3m05v1O7WgpFhQXPCSrfrus2nDkMAJY6r6dj2sgLaD_Gbaaub3CnVxyYZxfZ-vjAu0u9V-QiSLFu8Y9oy0kv86t0GPcd1jDDwveIykIOIuTUKml-4DpZt7grFQfNUn-Dz7we22inCG650DP3LDUuDMfAwfaFxeP7pjpf0s-zOALRr3mMiH1yjXbthfOT7MMLKWgm46mSAJxMCVTIbIoaxDycGtaPvpj9QXJCQ2QVkOt4oYX6NdO1-YRXzTW1jB9I76oi-mCJMHeh7EwKcmphTkywoBT-NnulbxXDlp8gPs-DRYL082qe7BofuX46QGgWr3Zuzj0Ax_g.jpg"
+      },
+      "quando": "2026-12-19T21:40:22.936267+00:00"
+    },
+    {
+      "dados": {
         "nome": "Controle GameSir Nova 2 Lite Sem Fio para PC Hall Effect 1000Hz Cinza",
         "preco_de": null,
         "preco_por": 179.17,
@@ -1410,6 +1410,29 @@
     },
     {
       "dados": {
+        "nome": "Bota Botina Chelsea Masculina Country Couro Palmilhas De Gel",
+        "preco_de": 163.0,
+        "preco_por": 81.0,
+        "desconto": 50,
+        "cupom": "MEUDESCONTO",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3887294367",
+      "loja": "mercadolivre",
+      "dado": [
+        "bota-botina-chelsea-masculina-country-couro-palmilhas-de-gel",
+        "MLB-3887294367"
+      ],
+      "msg": {
+        "id": 229985,
+        "canal": "lobaopromo",
+        "texto": "ALÔ GALERA DE COWBOY\nBota Botina Chelsea Masculina Country Couro Palmilhas De Gel\n💵\nDe R$ 163 por R$ 81 (-50%)\n🎟️\nCUPOM MEUDESCONTO\n👉\nhttps://meli.la/2G5uSAv",
+        "foto": "https://cdn1.telesco.pe/file/PMWxPAPwU-OQnzPVu55bWW75alSn4RWWUngFNBXmdyvAXEye7P_XpYCZLvcdwT06AxxKoxIqddPYvYd5X0Kk_CLJffQNEYkqDs3JXFPsA9n1CUImReveL5BPYHrtQadQ0_2yo9EeeYC2Gn0vGJ_C1pHVkJZDPjitWUO-5xLLDpR0rmoaek07onG3VUEfyQ7tp1dGfR1K7Jbo63TMLc7K08rfJ2nU7LCYcJUn_7h1J91qy0yvarJYrm-omJtuXxShmyo0vwF1YCRcZhBvOoIccTAraaPS6xXKeYrJqRCcI2SqLxDRn4L7kOJuUA2SWtsMMHiEdA-jOBHX-9Ir7aC7lw.jpg"
+      },
+      "quando": "2026-12-19T21:40:22.936267+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cadence Grill Elétrico Click, 1200W, GRL200, 220V",
         "preco_de": 199.0,
         "preco_por": 97.0,
@@ -1493,29 +1516,6 @@
     },
     {
       "dados": {
-        "nome": "6 Pares De Meias Masculinas Cano Alto Grossa Algodão Oferta",
-        "preco_de": 55.0,
-        "preco_por": 21.22,
-        "desconto": 61,
-        "cupom": "MELIGARANTE15",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3909742346",
-      "loja": "mercadolivre",
-      "dado": [
-        "6-pares-de-meias-masculinas-cano-alto-grossa-algodao-oferta",
-        "MLBU3909742346"
-      ],
-      "msg": {
-        "id": 229867,
-        "canal": "lobaopromo",
-        "texto": "BARATO DEMAAAIS\n🧦\n6 Pares De Meias Masculinas Cano Alto Grossa Algodão Oferta\n💵\nDe R$ 55 por R$ 21,22 (-61%) no pix\n🎟️\nCupom:\nMELIGARANTE15\n👉\nhttps://meli.la/25idtQv",
-        "foto": "https://cdn1.telesco.pe/file/Px0pVYWap-jPhDZdiQ7YZzr3qXUGvga6izdv1Pg0u7NFwZ99JN9Y99Mv_PiYf4WPdOAFLuJHFiDSu6T2ZMBxBii1Xiaqty7Zr0DR55m1Yj3ToJXywRi3mOVwdzR46cG3i0ZSsXmvMyHDsp39J87bDoPNEpPXTwnUUkMWRV2qQB3Zaq24Lzp6x2ueB4R98aTIAaIuGJUrJA7q2uONyqFml8lbWO-_mayUt2pjHcO3XlpP-qENnbHzmKnAYCAQ6_PDZM_dAxDbSohi8dd148ezshENOSHFRQMvVoGJi4YRfsF9ca4gJ19rvoyUSlZDEw34-Z0oFKI8OS8EnwxPVA6jXw.jpg"
-      },
-      "quando": "2026-12-19T17:10:22.114968+00:00"
-    },
-    {
-      "dados": {
         "nome": "Climatizador de Ar Philco 8 Litros 4 em 1 Branco PCL08A",
         "preco_de": 1956.0,
         "preco_por": 409.01,
@@ -1539,6 +1539,29 @@
     },
     {
       "dados": {
+        "nome": "6 Pares De Meias Masculinas Cano Alto Grossa Algodão Oferta",
+        "preco_de": 55.0,
+        "preco_por": 21.22,
+        "desconto": 61,
+        "cupom": "MELIGARANTE15",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3909742346",
+      "loja": "mercadolivre",
+      "dado": [
+        "6-pares-de-meias-masculinas-cano-alto-grossa-algodao-oferta",
+        "MLBU3909742346"
+      ],
+      "msg": {
+        "id": 229867,
+        "canal": "lobaopromo",
+        "texto": "BARATO DEMAAAIS\n🧦\n6 Pares De Meias Masculinas Cano Alto Grossa Algodão Oferta\n💵\nDe R$ 55 por R$ 21,22 (-61%) no pix\n🎟️\nCupom:\nMELIGARANTE15\n👉\nhttps://meli.la/25idtQv",
+        "foto": "https://cdn1.telesco.pe/file/Px0pVYWap-jPhDZdiQ7YZzr3qXUGvga6izdv1Pg0u7NFwZ99JN9Y99Mv_PiYf4WPdOAFLuJHFiDSu6T2ZMBxBii1Xiaqty7Zr0DR55m1Yj3ToJXywRi3mOVwdzR46cG3i0ZSsXmvMyHDsp39J87bDoPNEpPXTwnUUkMWRV2qQB3Zaq24Lzp6x2ueB4R98aTIAaIuGJUrJA7q2uONyqFml8lbWO-_mayUt2pjHcO3XlpP-qENnbHzmKnAYCAQ6_PDZM_dAxDbSohi8dd148ezshENOSHFRQMvVoGJi4YRfsF9ca4gJ19rvoyUSlZDEw34-Z0oFKI8OS8EnwxPVA6jXw.jpg"
+      },
+      "quando": "2026-12-19T17:10:22.114968+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Balão 2027 + 2 Cortinas Metalizada + 10 Bexigas Decoração Réveillon Ano Novo 2027",
         "preco_de": 78.39,
         "preco_por": 39.98,
@@ -1559,6 +1582,29 @@
         "foto": "https://cdn1.telesco.pe/file/cxDPJUF_ymxw__tiGnU-5Xyw_h4xcB6XaNdWrG3VJOyVXBKsNjqeiHjHb9njKOIp6T2-K7GeLITjnrilRAD4SwxRtw1yr1WKW57eVkcLv-pY3uMEcmaNud1afiM3uLjrQmoozEeNzJnwkanstv4utuY8NnXFw1qIbwSZcSI7-Pe0dgCrYdguAdxQsxSQ4RBR4SYSS8ajO4W89rJRnffSVpy2xrQCbf6EakwKns2N_RdPNrq0OQZc3b0u3m5a73rMIArTZN2Yh_Zwi-cEAQXQU7BAduZXrVcy3JmGC6zJXUGmY9mzAiVHvLoRGQqkaM7U-KS4-5-sh55h-4CpXBHs4w.jpg"
       },
       "quando": "2026-12-19T20:20:18.209856+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Nike Air Max Alpha Trainer 6 Masculino",
+        "preco_de": 799.99,
+        "preco_por": 499.99,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4962090958",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-nike-air-max-alpha-trainer-6-masculino",
+        "MLB-4962090958"
+      ],
+      "msg": {
+        "id": 505428,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Nike Air Max Alpha Trainer 6 Masculino\n❌\nDe: R$799,99\n✅\nPor: R$499,99\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1WzH6kX\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/bsCNixB1fgmOiApbgLhKK7LIteSXRLvR7b6GbQqPLZVtqHLdpbGC3b0ld2eMhwRLEay0pNZ740rstE8SQ6NrwKSk3CsJH4MH50ESi_QLs4UHBIe_uvUUMyi9rpT_GNxCk0AqAqT9ZlY8ZFQibZx8Q8cisdPnOVFEucU-4KeO5j699ppe7axRj5zOdSJst4rnEnpnnIJ7pnEq6Ho-RYa_i2_We8uhW9Lq4GMX7WqkwXAslKMOL6D5FhysObOXsyhOUISPl2RcTsClmttyrhZOm-ctwvnExN2dkJCGziEHZocD-AHmZzrEL3swyjzccVsx5j7sMgiITLRpC8KTd0OJyw.jpg"
+      },
+      "quando": "2026-12-19T21:40:22.936267+00:00"
     },
     {
       "dados": {
@@ -1625,6 +1671,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 2 Body Splash Primacial Nuit Absolue e Zahad",
+        "preco_de": 79.0,
+        "preco_por": 37.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB79786562",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-body-splash-masculino-zahad-nuit-absolue-citrico-amadeirado-especiado",
+        "MLB79786562"
+      ],
+      "msg": {
+        "id": 115640,
+        "canal": "tudonapromo",
+        "texto": "QUEM DISSE QUE PRA FICAR CHEIROSO PRECISA PAGAR CARO?\nKit 2 Body Splash Primacial Nuit Absolue e Zahad\n💵\nDe R$79 por R$37 pix\n🛒\nhttps://meli.la/1Qw3MVm",
+        "foto": "https://cdn1.telesco.pe/file/ilWIz6mAe8GhEuY9SCuNKM5YuGfGTlDl3fedyiQEfPnx_AhezvE4QTVcQ8so6qfL09dtN_sQMtWJT225osK2_ONQA7_2ASTKz1JOfnJj9SMcOgmAaP9gChrLqJi1O3lvAeCdz7nORRPpGO9eojSNnWtA6YveX13u2lg_YDHAwHf9LwMhA2DUMWZBdaEsJc90F6zvlLuReX9iB4iVOTWEvQlj8yPNHAhw-udbwE665zt8Mz1Gi3ynLaRfGb7GQ9BLSguM-_IceeD5Pbgq6ym-RTWtnPoADw-40athLlaGKUx50sejds8LwPbd7RhrJTQgqZ0MEv2oj8hU-qyItnuZjg.jpg"
+      },
+      "quando": "2026-12-19T21:40:22.936267+00:00"
+    },
+    {
+      "dados": {
         "nome": "Lovito Calça Alfaiataria Feminina Xadrez com Pregas",
         "preco_de": 119.35,
         "preco_por": 54.9,
@@ -1648,26 +1717,26 @@
     },
     {
       "dados": {
-        "nome": "Kit 2 Body Splash Primacial Nuit Absolue e Zahad",
-        "preco_de": 79.0,
-        "preco_por": 34.0,
-        "desconto": 57,
+        "nome": "Serra Tico-Tico Perfin de 780W com Velocidade Variável para Madeira",
+        "preco_de": null,
+        "preco_por": 159.99,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB79786562",
+      "chave": "ml:MLB50191566",
       "loja": "mercadolivre",
       "dado": [
-        "kit-2-body-splash-masculino-zahad-nuit-absolue-citrico-amadeirado-especiado",
-        "MLB79786562"
+        "serra-tico-tico-perfin-de-780w-com-velocidade-variavel-para-madeira",
+        "MLB50191566"
       ],
       "msg": {
-        "id": 505403,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 2 Body Splash Primacial Nuit Absolue e Zahad\n❌\nDe: R$79,00\n🟡\nPreço comum. Já esteve R$34,00 em nov\n✅\nPor: R$37,00\n🔻\n53% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2Ffo5Pj\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/G50XSSAe8CbPIbS5ZUzEmABh5_7x5wW-Z6kgTCOcuO9VPJ7px_rCoi70q2xWjGi2jBuiE5s82udKknPI6Dp1DpI1DVxeYbhWUPmxT2cnXlVp-9K20O3rXihz406uA6M4FcLoxHLu3XexPfJhw7IfbogpPXvS4psrNOSzC0kWaDKV9b9azBjILQZ94db5v0es6Mz7eBnk60rELuGGmHm-0swpevTlIH5FKm_8jOQy0elE2IZDkcGv8v3lBGR_DYwW7MACryCPLHI5D7J8e7nRx4nSEixmm99X4GjcwzfS4GI6ZR7XCdPjCSpen5YLBYRGz2StWPkQxwdtNQgBFMdQUw.jpg"
+        "id": 73553,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSerra Tico-Tico Perfin de 780W com Velocidade Variável para Madeira\nR$ 159,99\nhttps://meli.la/2XQ1Tex\nCORTE DE MADEIRA NO RITMO QUE VOCÊ ESCOLHE\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/uxQRP-OA8MXhQ_qw5NIRLr14Pqk0wZ6c2IQD0id-Xco6CYs8MiSJj39tqVquZVAEPhI1aiH8jUGJ4v9-Xy3B9finjvmwEndGz5g47XZXTlAugts_TqRUyo6yrDKVwaU_iNG-LaDXIrbAtN1FCgX3ZPIMemr6DvluHWCSyckZ2flSFiIfCC2CF0pq69muQZ5oga12a58zVL52Lq2lNh13CiB2NFitN8ohYsM70zzKkUynu7DeWLUjCJFlHG8VpJz4_9yu-E8JTmST5KwzNZUYvizWcKjXf6WpE5Se8TPvRfGzJxn6UvUwUoxiWdKAdVr5amQp0oRc8ZTCfTvvr-ZM7g.jpg"
       },
-      "quando": "2026-12-19T21:10:20.211370+00:00"
+      "quando": "2026-12-19T21:40:22.936267+00:00"
     },
     {
       "dados": {
@@ -2013,6 +2082,26 @@
     },
     {
       "dados": {
+        "nome": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses NSO",
+        "preco_de": null,
+        "preco_por": 1599.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FR6N4WWH",
+      "loja": "amazon",
+      "dado": "B0FR6N4WWH",
+      "msg": {
+        "id": 73556,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses NSO\nR$ 1.599,00\nhttps://www.amazon.com.br/dp/B0FR6N4WWH?tag=bsc034-20\nSUA SESSÃO DE JOGO COMEÇA AGORA\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/KLojPhgJUqhY_xJRVNsTCBA_u-PeRHi6-mjvxF4_naZvvayubAJa0J5DuIu-w5HlwkAs4Lan46qmJp53IpACYNsBMSDWt7xjZvPGl_LuRucLdH4tdemcFAw8PNBMksCLI7VR_TXw7lmSmawJe638DZW0iQXP2cpcJxrWQ7-VqneG60lI-Kd2cFUsVYZ6Kg-I6wmXPW9NqH6PfXplx8nau5zgwFJ_pP7rigj3ztO2dsnlEpu9b9RIFJxIomDGhHufvo-FznkkiaR8qzILN0N-LYrAioLpkoF3zVJ1QFnfVp-PLwqLMFBN7mgLv9raD144LsLCCz242DFeUD844SmPgw.jpg"
+      },
+      "quando": "2026-12-19T21:40:22.936267+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit com 50 Conectores de Emenda Rápida para Fios Elétricos – 2 vias",
         "preco_de": 219.0,
         "preco_por": 62.0,
@@ -2125,6 +2214,26 @@
     },
     {
       "dados": {
+        "nome": "Ferro de Passar a Vapor Oster Antiaderente Verde - 220V",
+        "preco_de": 154.9,
+        "preco_por": 73.72,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09LNNHFSF",
+      "loja": "amazon",
+      "dado": "B09LNNHFSF",
+      "msg": {
+        "id": 505241,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFerro de Passar a Vapor Oster Antiaderente Verde - 220V\n❌\nDe: R$154,90\n✅\nPor: R$73,72\n🔻\n52% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01tknfo9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nrGeUL1QDfdj2QPtxDy-Ftm2R8c0butbgIh4a-K0ZR7N-E_SpihvRPb0b9sOLaAtbuRwzAY4-AjCL451H0DECiSY0WYQI2Hf-4Ua3LOid0Yi9raN5MvLQX6D3we3uDreg7K0fMpm5I08wyhHzvieM83ippl8F6UhugiHB_mTSue8MuJxe_ylYkxU1nsSIQRGUY73sY4mqtFuWM1KSPiD2Qx16TnUy_E-_AfQwNNQb8HJudvAcc7qljy-5eCt-h1J7kzw18cJZc5drFiATvK71XWvbgglYLG4CHkhKaM7N194HJo2EfxIhw92FRCn7praXjuMRvuarvueIJS4DCj0CQ.jpg"
+      },
+      "quando": "2026-12-19T16:30:22.495162+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Arabe Mawwal Malek 100ml Eau De Parfum Unissex",
         "preco_de": 275.0,
         "preco_por": 194.0,
@@ -2148,26 +2257,6 @@
     },
     {
       "dados": {
-        "nome": "Ferro de Passar a Vapor Oster Antiaderente Verde - 220V",
-        "preco_de": 154.9,
-        "preco_por": 73.72,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09LNNHFSF",
-      "loja": "amazon",
-      "dado": "B09LNNHFSF",
-      "msg": {
-        "id": 505241,
-        "canal": "ofertasdodia",
-        "texto": "💥\nFerro de Passar a Vapor Oster Antiaderente Verde - 220V\n❌\nDe: R$154,90\n✅\nPor: R$73,72\n🔻\n52% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01tknfo9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/nrGeUL1QDfdj2QPtxDy-Ftm2R8c0butbgIh4a-K0ZR7N-E_SpihvRPb0b9sOLaAtbuRwzAY4-AjCL451H0DECiSY0WYQI2Hf-4Ua3LOid0Yi9raN5MvLQX6D3we3uDreg7K0fMpm5I08wyhHzvieM83ippl8F6UhugiHB_mTSue8MuJxe_ylYkxU1nsSIQRGUY73sY4mqtFuWM1KSPiD2Qx16TnUy_E-_AfQwNNQb8HJudvAcc7qljy-5eCt-h1J7kzw18cJZc5drFiATvK71XWvbgglYLG4CHkhKaM7N194HJo2EfxIhw92FRCn7praXjuMRvuarvueIJS4DCj0CQ.jpg"
-      },
-      "quando": "2026-12-19T16:30:22.495162+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
         "preco_de": 180.0,
         "preco_por": 76.0,
@@ -2188,98 +2277,6 @@
         "foto": "https://cdn1.telesco.pe/file/Kmu9iXMvO5Y-CQkrgzmFhgiAPmspDvvHWxCJgl9Ss-SZefxOHLQh9tQxs2P02tzVEChSYaHv5VArQBvVvHeyHGta8_ERsJX2nht3z7l3x7K5FbKkiyltJMq_12fkdx3uPoi-TXau07upixM0m-I0ZRunwuqjlkmjjWs7-6a2wkXmGaUIhXE2sX42lzfHyqIIt3irQI68TBGkT5Q2EZ58R8qdbWGOK5Omr8b8GMIXtvD-g6d6RBHwyaC6XtjVkxntqvYIfg5IlLkKFj3RNrNf7WeDnsgRArDLO7NrkNypTjUEz8fFxEATU70a5giBM2gzN4-vbJt0H0aUhWzZhukZOg.jpg"
       },
       "quando": "2026-12-19T18:10:41.017276+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Air  Fryer Dako 5 Litros  Inox Digital 1700W Painel Touch 8 Funções e Cesto Antiaderente",
-        "preco_de": 598.55,
-        "preco_por": 227.45,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB37950056",
-      "loja": "mercadolivre",
-      "dado": [
-        "air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente",
-        "MLB37950056"
-      ],
-      "msg": {
-        "id": 204028,
-        "canal": "grupodepromocoes1",
-        "texto": "Air  Fryer Dako 5 Litros  Inox Digital 1700W Painel Touch 8 Funções e Cesto Antiaderente\n💵\nDE:\nDe R$ 598,55\n🔥\nPor:\nR$ 227,45\nhttps://meli.la/2D48iE2\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/ivkSDe2yR5lwG1fLXYrtvKTS5p_q1edhBp-Qu3-jE22kMjwo8xZb3QkFh0_y7HncnvmlfL3Y5k99OOxjtL3wDLD-M0TJ00IwM5_sFluDvIENupIEqbsJ39CmKV4AhKKUZ4ggauuI3kCJ_CDFt-oHW6HZRo-TgN5rIF8Iw9eSb4ZOTc58Jr9wgQML5Kja5qsWK9L1B59zl70aDbJIqoMAAly-L9ev50vHkfIZQ0BC9diosHirQFi3zRWPh5QRoAqV7__zaQcdp04I3NzZIuDkDhTAOJJCLfbnyuZ8-DtnxgHrUMsR2jIO5ecH2JIS7Qo3HIwg8TGhXG7RGFiSskvCmQ.jpg"
-      },
-      "quando": "2026-12-19T17:20:24.663481+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Panificadora Automática Master Bread Mondial Branco 700W - NPF-54",
-        "preco_de": 944.0,
-        "preco_por": 446.0,
-        "desconto": 53,
-        "cupom": "MELIGARANTEHOJE",
-        "descricao": null
-      },
-      "chave": "ml:MLB19765771",
-      "loja": "mercadolivre",
-      "dado": [
-        "panificadora-automatica-master-bread-mondial-branco-700w-npf-54",
-        "MLB19765771"
-      ],
-      "msg": {
-        "id": 204070,
-        "canal": "grupodepromocoes1",
-        "texto": "PREÇO EXCELENTE NESSA PANIFICADORA\nPanificadora Automática Master Bread Mondial Branco 700W - NPF-54\nDe: R$ 944 Por: R$ 446 À vista\n💥\nUse o cupom:\nMELIGARANTEHOJE\n⚠️\nLoja Oficial no ML:\nhttps://meli.la/2EswvRM\n* Exclusivo Meli+\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/maaxGZ5ziLUCINyb2ZbpH8yodJYzBFbvWH0BiTXjKRZ5ILQfZaJ9rIyfVvSY-1RTdAGMHmrF0cvVu_vGehqCHBZBRd4UBa1KyCEgNTDJbwAh368hS0b9FKnJKzmDuEDpu1zW6fteVouESuSRS9374pCGEmnrQS6g6mBIBSze7IyVcbLe-vF76iK2Llcy0rVXiehatiN3STvLa57IVPDMTup3aCGEtQnmKXBUZPJaLh2eQiAgGrzyHMOjlU4ZoDwlHVbzdzgb3ouYgASxeCsg7bzMU6om4PMZqchwazhVJy7x_pLP_Lu41naaYxj76D-KcZTt8yt9Whf0MYy2uLfX9g.jpg"
-      },
-      "quando": "2026-12-19T20:00:24.422350+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Varal De Chão Grande 3 Andares  Dobrável Retratil Resistente Preto",
-        "preco_de": 149.81,
-        "preco_por": 77.9,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4024820557",
-      "loja": "mercadolivre",
-      "dado": [
-        "varal-de-chao-grande-3-andares-dobravel-retratil-resistente",
-        "MLBU4024820557"
-      ],
-      "msg": {
-        "id": 204097,
-        "canal": "grupodepromocoes1",
-        "texto": "Varal De Chão Grande 3 Andares  Dobrável Retratil Resistente Preto\n💵\nDE:\nDe R$ 149,81\n🔥\nPor:\nR$ 77,90\nhttps://meli.la/2xsxotN\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/WYuK6V6pF8dQNnPlqhcIdLBtQhCFbYjznyn-95OweFJLzPz78Urj0HK3kdQFQXp-iBEmxPHWPoazvS156uOqbFcAnZcZRBi-MEIVdS4wTyIjKa901QzrPS4OazLxaUE9C5w1jl9PwII8t52g0cFSY0AG7umQkR3LBlQ3je90QKMKD22q9Nbsb1Y7fMqhmswtrUgjjGwVJKUdHBXNJ59WipGsaH0jsnCEGprLvuZ8hyRmiW9enQNRxnVBZxVnvzMCxXZmC5z_OArj0e0-OOLU7twgkAAq3I5OM5kf1C8pTS5TB-mwRR3BbAPFk3JKu19LuizhpKtCszsclAI7lMsDFQ.jpg"
-      },
-      "quando": "2026-12-19T21:30:27.613657+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
-        "preco_de": 181.64,
-        "preco_por": 71.02,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5782086672",
-      "loja": "mercadolivre",
-      "dado": [
-        "mascaras-de-tratamento-nutricao-hidratacao-stages-brae",
-        "MLBU5782086672"
-      ],
-      "msg": {
-        "id": 505229,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMáscaras De Tratamento Nutrição + Hidratação Stages - Braé\n❌\nDe: R$181,64\n✅\nPor: R$71,02\n🔻\n61% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2VNnEBC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/YWdlyKmJBSc_DPUYDoVzO4BvX4_0uvEIawwCcK0GagABPKKI20gdY_CS2azF835Qg5DOvGQes-_pp0HF5P-r1-enC2Tmi7wl3x3BHPxFZ5lyhJIYUAt5Da61d6PG0E1zz2aMgL9qjzcvJIpZUT7gs6FiuahHMp3pdRIpW7gB1cPQZ-KDNBWJSS4bYzAvp05Jalx7kkmM_EIa-Cs2WsRFqXfJz8FpRj2RDqfMHt5TQY-QQtIxK7Ng772iyGELP16SGZcVCQqOOTD_mYY4qS6U_6Rs6qYmhy9vqjK15-zy8qchZBWRDYZ_sw8p7m4nRnEVZ75_fjDNJnrdJAiah1RbcQ.jpg"
-      },
-      "quando": "2026-12-19T16:10:45.263192+00:00"
     }
   ],
   "fila_postados": [
@@ -2337,7 +2334,6 @@
     "amazon:B076N2S8FV": "2026-12-19T16:40:22.656518+00:00",
     "ml:MLB62282462": "2026-12-15T09:40:17.170226+00:00",
     "ml:MLB-7069019464": "2026-12-16T01:00:16.785457+00:00",
-    "ml:MLBU3819661558": "2026-12-12T21:40:19.428424+00:00",
     "ml:MLBU3872388274": "2026-12-12T22:00:20.787651+00:00",
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "shopee:58256122992": "2026-12-12T22:40:25.739623+00:00",
@@ -2672,7 +2668,8 @@
     "ml:MLB-3485046513": "2026-12-19T19:40:40.142029+00:00",
     "ml:MLB43403294": "2026-12-19T20:00:24.422350+00:00",
     "shopee:48569208334": "2026-12-19T20:20:18.209856+00:00",
-    "ml:MLBU4108417121": "2026-12-19T21:20:21.018898+00:00"
+    "ml:MLBU4108417121": "2026-12-19T21:20:21.018898+00:00",
+    "ml:MLB75536050": "2026-12-19T21:40:22.936267+00:00"
   },
   "threads_postadas": [
     "t01",
