@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15737,
+    "achadosdotb": 15738,
     "canaltechofertas": 14559,
     "cuponomia": 13064,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46830,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505236,
+    "ofertasdodia": 505241,
     "cupomorg": 612,
-    "tudonapromo": 115598,
-    "promodeal": 73435,
+    "tudonapromo": 115599,
+    "promodeal": 73438,
     "grupotempromo": 240601,
-    "grupodepromocoes1": 204012,
-    "lobaopromo": 229843
+    "grupodepromocoes1": 204016,
+    "lobaopromo": 229848
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -413,7 +413,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1317,
+      "lidas": 1318,
       "aprovadas": 393,
       "postadas": 6
     },
@@ -443,20 +443,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3200,
-      "aprovadas": 1808,
+      "lidas": 3201,
+      "aprovadas": 1809,
       "postadas": 115
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1810,
+      "lidas": 1811,
       "aprovadas": 352,
       "postadas": 12
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3699,
-      "aprovadas": 2150,
+      "lidas": 3702,
+      "aprovadas": 2153,
       "postadas": 27
     },
     "grupotempromo": {
@@ -467,13 +467,13 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3892,
-      "aprovadas": 1998,
+      "lidas": 3896,
+      "aprovadas": 2000,
       "postadas": 83
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6221,
+      "lidas": 6226,
       "aprovadas": 3004,
       "postadas": 209
     }
@@ -559,6 +559,52 @@
     },
     {
       "dados": {
+        "nome": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
+        "preco_de": 399.0,
+        "preco_por": 189.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB51871232",
+      "loja": "mercadolivre",
+      "dado": [
+        "monitor-led-19-viewpro-resolucao-1440x900-hdmi-vga-vesa-preto",
+        "MLB51871232"
+      ],
+      "msg": {
+        "id": 229771,
+        "canal": "lobaopromo",
+        "texto": "NÃO É GRANDONA MAS TA NO PRECINHO\n🖥️\nMonitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto\n💵\nDe: R$ 399 | Por :R$ 189\n👉\nhttps://meli.la/1sENfEG",
+        "foto": "https://cdn1.telesco.pe/file/jZlvDLdbskLjQ3H-m39IQTPqkHrPqyeOQIgtBGmOKLfCmLljffm3i6BhWcA6vYjYiyr9R4JQN2Drcdq_qPWtltKzIe8rRldVvy0PjIWNuYSvXplHk5U1Vaqr-Ufpx7_y83Bm4vxpk-XqxN9-08cQX6QPlDtBiSvelU4dzfA_K9LGMnsLV1hfJ-g-7M6K6pZNl2qIgipcDAsG_Oxxw4wAqtf9fVu9BklFDd79JEVPK4xYDosSGEOW-BL3fXMj2CxOPBgx4r6u95syGJvGfomeKxKf0SdhJVyLHvF85zO5WdYJVwRI4k2bYb4k1kYeOS4366264ubibSdRk5snw96y8g.jpg"
+      },
+      "quando": "2026-12-19T13:50:21.964932+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Vertical Ergonomico Sem Fio 2400dpi Recarregavel",
+        "preco_de": 57.0,
+        "preco_por": 34.0,
+        "desconto": 40,
+        "cupom": "GANHEDESCONTO",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3152806871",
+      "loja": "mercadolivre",
+      "dado": [
+        "mouse-vertical-ergonomico-sem-fio-2400dpi-recarregavel",
+        "MLBU3152806871"
+      ],
+      "msg": {
+        "id": 229826,
+        "canal": "lobaopromo",
+        "texto": "ESSE É TODO ANATÔMICO\n🖱️\nMouse Vertical Ergonomico Sem Fio 2400dpi Recarregavel\n💵\nDe R$ 57 por R$ 34 (-40%)\n🎟️\nCupom GANHEDESCONTO\n👉\nhttps://meli.la/11Vbm1y",
+        "foto": "https://cdn1.telesco.pe/file/K3ZRoz96jO_zG2IhbqREbEocSGIxJLBs1ugtzBdkTmJMKHTaOL0wXW0pLTeL2s9XQ-QW4EZrxvQ5P3gkApq47bNQPJkElgVSAU5UmCxAKZk-CxHP0f3xTnHVWbAKCyeOoQ8-aJnun45ljSUSBDyQ4ssN2FSsam-LPDSxSEbRF_6N2OYqKL555HTAQkO5t81Kqm1DEnxKqy8R7v1TzINqI_chDS5uP3Pd5lKLOUFLiPQR7dxENOtbBllh5vI9x7IawSa2PPAysmunDjzOsCnnHbknS_9ti_F_PFPgNgvzWYFi2wG7ytwHO8tslQ3Nb0BVVYQeLvoZpYEZZQKYpKIDPw.jpg"
+      },
+      "quando": "2026-12-19T15:50:25.246931+00:00"
+    },
+    {
+      "dados": {
         "nome": "2 Conjuntos Fitness Feminino Top e Short de Academia",
         "preco_de": 99.0,
         "preco_por": 59.0,
@@ -628,6 +674,52 @@
     },
     {
       "dados": {
+        "nome": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms",
+        "preco_de": 1039.0,
+        "preco_por": 620.0,
+        "desconto": 40,
+        "cupom": "MELIGARANTEHOJE",
+        "descricao": null
+      },
+      "chave": "ml:MLB79391475",
+      "loja": "mercadolivre",
+      "dado": [
+        "lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b",
+        "MLB79391475"
+      ],
+      "msg": {
+        "id": 115586,
+        "canal": "tudonapromo",
+        "texto": "PREÇÃO NESSE MONITORZÃO 144HZ\nLG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms\n💵\nDe R$1.039 por R$620 pix\n🛒\nhttps://meli.la/2i3j5ga\n🏷️\nUse o cupom\nMELIGARANTEHOJE\n+ Selecione\nPIX",
+        "foto": "https://cdn1.telesco.pe/file/nMQd4DsfloXo-FpEm__tZ10udye-JsrTNaY5ENq5s8qmSoFVTeyfMQL2iYUiqDRKwX8IJGH_b-d8xGKNMlkM169UhIKoukY9Pd_lRwZH4WtE-870XGNFJO0C-7OuVC9KOrqAN8NklV4VQZ9xI_eTHsdUJjCO37UjlqLXJENi59YKKzZEAVTzk7_gfmhupwndE9kWhDuidbIg_6kNn4dFwbLzKVAajQtH4byVk_rTpv555H-SR6VXeRNQw5EZPxP-7wH2emB-DCTpul79gXVUgEcoJi4J5abHBSU6HzbSPIbIHwQ0X3DWO9DHyurtW3zQU0pD6wYLuO3naAiHP0meCA.jpg"
+      },
+      "quando": "2026-12-19T15:50:25.246931+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cortina De  led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
+        "preco_de": 39.0,
+        "preco_por": 27.3,
+        "desconto": 30,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:21198286873",
+      "loja": "shopee",
+      "dado": [
+        "631587058",
+        "21198286873"
+      ],
+      "msg": {
+        "id": 203967,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nCortina De  led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento\n💵\nde:\nDe R$ 39,00\n🔥\nPor:\nR$ 27,30\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/80F8Nic2if?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/COIWG3JNcI0CvWoeafyhybk_pCMBRLkYbol9r7WQxiRPCpuh6xaLCgTvI8MVoSRg-Fpfcib5danLsXYPsIYlCYbsnikQdzuZWmM3KrzSAY3HXOLo292UE23p3vJy9ix234s5zMqlw6DkW09kFEHPX7LPU-WDb-Tr60pj3fgYs3UkE9S5SAxPbHXjYDjhZC0lOUQ3XZVG9ONBc86ML6GstbTxO_5-0BDTpON_wxJvpuQOe_aYEn79b5GrldTSvc4JJEDCshEZ2nEjgq9NpBbv2SByLfa7YuCcxS5DeMn_MiJ9ZW2t3SuWiBFhZA0aUrwECIggHjr7cShugaURXeGz8Q.jpg"
+      },
+      "quando": "2026-12-19T14:40:23.916732+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Break Start Low Adidas (34 ao 38)",
         "preco_de": 399.0,
         "preco_por": 236.0,
@@ -651,49 +743,26 @@
     },
     {
       "dados": {
-        "nome": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
-        "preco_de": 399.0,
-        "preco_por": 189.0,
-        "desconto": 53,
+        "nome": "Caixa Organizadora de Alimentos Transparente  Geladeira Empilhável Multiuso  com Divisórias",
+        "preco_de": 99.7,
+        "preco_por": 32.9,
+        "desconto": 67,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB51871232",
-      "loja": "mercadolivre",
+      "chave": "shopee:22994273170",
+      "loja": "shopee",
       "dado": [
-        "monitor-led-19-viewpro-resolucao-1440x900-hdmi-vga-vesa-preto",
-        "MLB51871232"
+        "916652740",
+        "22994273170"
       ],
       "msg": {
-        "id": 229771,
-        "canal": "lobaopromo",
-        "texto": "NÃO É GRANDONA MAS TA NO PRECINHO\n🖥️\nMonitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto\n💵\nDe: R$ 399 | Por :R$ 189\n👉\nhttps://meli.la/1sENfEG",
-        "foto": "https://cdn1.telesco.pe/file/jZlvDLdbskLjQ3H-m39IQTPqkHrPqyeOQIgtBGmOKLfCmLljffm3i6BhWcA6vYjYiyr9R4JQN2Drcdq_qPWtltKzIe8rRldVvy0PjIWNuYSvXplHk5U1Vaqr-Ufpx7_y83Bm4vxpk-XqxN9-08cQX6QPlDtBiSvelU4dzfA_K9LGMnsLV1hfJ-g-7M6K6pZNl2qIgipcDAsG_Oxxw4wAqtf9fVu9BklFDd79JEVPK4xYDosSGEOW-BL3fXMj2CxOPBgx4r6u95syGJvGfomeKxKf0SdhJVyLHvF85zO5WdYJVwRI4k2bYb4k1kYeOS4366264ubibSdRk5snw96y8g.jpg"
+        "id": 204013,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nCaixa Organizadora de Alimentos Transparente  Geladeira Empilhável Multiuso  com Divisórias\n💵\nde:\nDe R$ 99,70\n🔥\nPor:\nR$ 32,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/1W1el42vI3?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/tCFLoRYFMnRPrGs_NViKcqUh_6nXfuld5kFCBwyhV-tb1GHbQyGNuPIst4Q0vBFKHMWy5bIuE9poPA-4HvQkuJL-1PME5KDW6Bn9UdLq9aaQy9y3RnQ-7bQ9qS7WoHZdJ9TycWUHosY9-5gxbtTakBY8jSFLpN9I3RccAPcU8yfY0PfOnVem4JGWfV--IMFDx2UoSfogXLMiols7f-rjoPi7RkexxbcwiK5I9rhdic-yJWYkUreCQ7UZmV1gOoFuQzhPRolylmpft91wLSnP_JaLTfqz5k3S2ZtCmZ513ao7DV1rziDsXRoxb8OnIlK37VjVukB0u8g8SHHk7Ay8-Q.jpg"
       },
-      "quando": "2026-12-19T13:50:21.964932+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Vertical Ergonomico Sem Fio 2400dpi Recarregavel",
-        "preco_de": 57.0,
-        "preco_por": 34.0,
-        "desconto": 40,
-        "cupom": "GANHEDESCONTO",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3152806871",
-      "loja": "mercadolivre",
-      "dado": [
-        "mouse-vertical-ergonomico-sem-fio-2400dpi-recarregavel",
-        "MLBU3152806871"
-      ],
-      "msg": {
-        "id": 229826,
-        "canal": "lobaopromo",
-        "texto": "ESSE É TODO ANATÔMICO\n🖱️\nMouse Vertical Ergonomico Sem Fio 2400dpi Recarregavel\n💵\nDe R$ 57 por R$ 34 (-40%)\n🎟️\nCupom GANHEDESCONTO\n👉\nhttps://meli.la/11Vbm1y",
-        "foto": "https://cdn1.telesco.pe/file/K3ZRoz96jO_zG2IhbqREbEocSGIxJLBs1ugtzBdkTmJMKHTaOL0wXW0pLTeL2s9XQ-QW4EZrxvQ5P3gkApq47bNQPJkElgVSAU5UmCxAKZk-CxHP0f3xTnHVWbAKCyeOoQ8-aJnun45ljSUSBDyQ4ssN2FSsam-LPDSxSEbRF_6N2OYqKL555HTAQkO5t81Kqm1DEnxKqy8R7v1TzINqI_chDS5uP3Pd5lKLOUFLiPQR7dxENOtbBllh5vI9x7IawSa2PPAysmunDjzOsCnnHbknS_9ti_F_PFPgNgvzWYFi2wG7ytwHO8tslQ3Nb0BVVYQeLvoZpYEZZQKYpKIDPw.jpg"
-      },
-      "quando": "2026-12-19T15:50:25.246931+00:00"
+      "quando": "2026-12-19T16:30:22.495162+00:00"
     },
     {
       "dados": {
@@ -855,6 +924,26 @@
     },
     {
       "dados": {
+        "nome": "Suporte Braço Duplo Monitor Articulado 13-32\" 8kg por Braço",
+        "preco_de": null,
+        "preco_por": 108.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H6X7LPPP",
+      "loja": "amazon",
+      "dado": "B0H6X7LPPP",
+      "msg": {
+        "id": 73426,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSuporte Braço Duplo Monitor Articulado 13-32\" 8kg por Braço\nR$ 108,00\nhttps://www.amazon.com.br/dp/B0H6X7LPPP?tag=bsc034-20\nFLUIDEZ PRA TRABALHAR MELHOR\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/r0-qH9klmgYl-54qX2kS4mmYifv5mstXS9yUqxa7a-ZsbQxdIUIApFCuuBGVvTlx1nXWqqJBFLfgRNel80g9-hWqaPPnKbsit--Vy2zxS1FOd9neeFiilz0pqJ6tIouA5Fd12-LNTE3QBDadIuoJi-maAO1P-i9xD9fgDSbTGHt-UhMr0teJBOpI_TNsKrMUvwBqklRUaZjOR3F7x_UTaHYTSO15buIMe4PJaqlhxRfEDs3zrI7mQnkRLf_GxdfdT9oSvQUJU8ImmB-7v1kXYIRZnEjthviMiDkdUoIIjmNLTFyIURd5IE9SH3pTpp2JMG88VjrqNliw_jvHdPaNCw.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
         "preco_de": 69.21,
         "preco_por": 26.99,
@@ -901,26 +990,23 @@
     },
     {
       "dados": {
-        "nome": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms",
-        "preco_de": 1039.0,
-        "preco_por": 620.0,
-        "desconto": 40,
-        "cupom": "MELIGARANTEHOJE",
+        "nome": "Yakuza 0 Director's Cut - Switch 2 na Amazon",
+        "preco_de": null,
+        "preco_por": 183.9,
+        "desconto": null,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB79391475",
-      "loja": "mercadolivre",
-      "dado": [
-        "lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b",
-        "MLB79391475"
-      ],
+      "chave": "amazon:B0F65ZBSXY",
+      "loja": "amazon",
+      "dado": "B0F65ZBSXY",
       "msg": {
-        "id": 115586,
-        "canal": "tudonapromo",
-        "texto": "PREÇÃO NESSE MONITORZÃO 144HZ\nLG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms\n💵\nDe R$1.039 por R$620 pix\n🛒\nhttps://meli.la/2i3j5ga\n🏷️\nUse o cupom\nMELIGARANTEHOJE\n+ Selecione\nPIX",
-        "foto": "https://cdn1.telesco.pe/file/nMQd4DsfloXo-FpEm__tZ10udye-JsrTNaY5ENq5s8qmSoFVTeyfMQL2iYUiqDRKwX8IJGH_b-d8xGKNMlkM169UhIKoukY9Pd_lRwZH4WtE-870XGNFJO0C-7OuVC9KOrqAN8NklV4VQZ9xI_eTHsdUJjCO37UjlqLXJENi59YKKzZEAVTzk7_gfmhupwndE9kWhDuidbIg_6kNn4dFwbLzKVAajQtH4byVk_rTpv555H-SR6VXeRNQw5EZPxP-7wH2emB-DCTpul79gXVUgEcoJi4J5abHBSU6HzbSPIbIHwQ0X3DWO9DHyurtW3zQU0pD6wYLuO3naAiHP0meCA.jpg"
+        "id": 15732,
+        "canal": "achadosdotb",
+        "texto": "🎮\nYakuza 0 Director's Cut - Switch 2 na Amazon\n📉\n40% OFF\nR$ 183,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/u90\n✨\nEdição definitiva com conteúdo extra\n✨\nHistória aclamada pela crítica\n✨\nTrês estilos de luta para cada protagonista\n✖️\nPreço pode ser elevado para mídia física\n✖️\nDisponibilidade limitada ao Switch 2",
+        "foto": "https://cdn1.telesco.pe/file/Z4fttAuC10DwHn-esajm_7GuwgZ7ELnwRAPSH8iyBGlwLMrZNrbiDXPg-JRvfy9r4yEDBoSV-4dhCY0T2D15nNjNYy8_9Q8u04S0KGLa2JRr8J0m0fZjfo8rk59Qy-PSSp2pJ3wu9jDzEjPVioo5GFDDzZeGNJcUWIZfN1oUYj_WyKjxt-fX40KFjv4pWAnc5xumY5QbEttObiWrE9UHgJAtAWlTIXbr9g130LUuWy_gtBS94FwI1HExVrn9DCNpTRqBmaz58f92XdYg6RsbQtXfjJ7nCZ4MYuniBCXfOekAfsAXTSp4r9pnlKmHnWVzdoysa6LL0R7S8yC9uSnaZg.jpg"
       },
-      "quando": "2026-12-19T15:50:25.246931+00:00"
+      "quando": "2026-12-19T15:40:38.488452+00:00"
     },
     {
       "dados": {
@@ -964,6 +1050,26 @@
         "foto": "https://cdn1.telesco.pe/file/JWQ9flDQE6S8Ex56P8Dhc6WK5KTciAnmJvhQA_SF92jH3Miy-KXWmElKrSjPalG2EZ2h6z2wIqv52YhetS-xdwOYwt2kuEl4yNY3EhpRwLZSAg_I7nR2H4WXcdsoiUbsFFoxPKe_py8J-g8sDs9_Xn21mciHFJc89Ggf7NTZE1s61ZqOKsGvT0EObOuZfSs7-ZPLsLfaa2oIBgdlgsk_XKOd6TTFqDjqCkYC5Afp2HoTeTRRE6-r0r049XkZmpRQz2Hf6IhS7YsgKV6j6GMAivLSQ1Y01Rhs_LS7jnx02t1IlaoBDHQMreht2FbSdiF5imY4UbAvNbMkyb3eFHCMFw.jpg"
       },
       "quando": "2026-12-19T15:20:27.483944+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ferro de Passar a Vapor Oster Antiaderente Verde - 220V",
+        "preco_de": 154.9,
+        "preco_por": 73.72,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09LNNHFSF",
+      "loja": "amazon",
+      "dado": "B09LNNHFSF",
+      "msg": {
+        "id": 505241,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFerro de Passar a Vapor Oster Antiaderente Verde - 220V\n❌\nDe: R$154,90\n✅\nPor: R$73,72\n🔻\n52% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01tknfo9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nrGeUL1QDfdj2QPtxDy-Ftm2R8c0butbgIh4a-K0ZR7N-E_SpihvRPb0b9sOLaAtbuRwzAY4-AjCL451H0DECiSY0WYQI2Hf-4Ua3LOid0Yi9raN5MvLQX6D3we3uDreg7K0fMpm5I08wyhHzvieM83ippl8F6UhugiHB_mTSue8MuJxe_ylYkxU1nsSIQRGUY73sY4mqtFuWM1KSPiD2Qx16TnUy_E-_AfQwNNQb8HJudvAcc7qljy-5eCt-h1J7kzw18cJZc5drFiATvK71XWvbgglYLG4CHkhKaM7N194HJo2EfxIhw92FRCn7praXjuMRvuarvueIJS4DCj0CQ.jpg"
+      },
+      "quando": "2026-12-19T16:30:22.495162+00:00"
     },
     {
       "dados": {
@@ -1059,26 +1165,49 @@
     },
     {
       "dados": {
-        "nome": "Cortina De  led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
-        "preco_de": 39.0,
-        "preco_por": 27.3,
-        "desconto": 30,
+        "nome": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis Maleta e Kit de Acessórios Controle de Torque",
+        "preco_de": 159.87,
+        "preco_por": 119.9,
+        "desconto": 25,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:21198286873",
-      "loja": "shopee",
+      "chave": "ml:MLB87417979",
+      "loja": "mercadolivre",
       "dado": [
-        "631587058",
-        "21198286873"
+        "furadeira-e-parafusadeira-sem-fio-48v-com-2-baterias-recarregaveis-maleta-e-kit-de-acessorios-controle-de-torque",
+        "MLB87417979"
       ],
       "msg": {
-        "id": 203967,
+        "id": 204007,
         "canal": "grupodepromocoes1",
-        "texto": "🔥\nCortina De  led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento\n💵\nde:\nDe R$ 39,00\n🔥\nPor:\nR$ 27,30\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/80F8Nic2if?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/COIWG3JNcI0CvWoeafyhybk_pCMBRLkYbol9r7WQxiRPCpuh6xaLCgTvI8MVoSRg-Fpfcib5danLsXYPsIYlCYbsnikQdzuZWmM3KrzSAY3HXOLo292UE23p3vJy9ix234s5zMqlw6DkW09kFEHPX7LPU-WDb-Tr60pj3fgYs3UkE9S5SAxPbHXjYDjhZC0lOUQ3XZVG9ONBc86ML6GstbTxO_5-0BDTpON_wxJvpuQOe_aYEn79b5GrldTSvc4JJEDCshEZ2nEjgq9NpBbv2SByLfa7YuCcxS5DeMn_MiJ9ZW2t3SuWiBFhZA0aUrwECIggHjr7cShugaURXeGz8Q.jpg"
+        "texto": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis Maleta e Kit de Acessórios Controle de Torque\n💵\nDE:\nDe R$ 159,87\n🔥\nPor:\nR$ 119,90\nhttps://meli.la/2kjjnmr\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/TP9xTjjkirCcDdUWQ-rRRgTwcd8qLlmCb5eqDyPN9uTeXYjj6_wJOlhLgVSshZlYLCxIWb8OWkZUTudqpUxPlkZwtYLPvRr7W-QEd5Xmy6Rz7pnRAhQzPfifYfbKtgi3tToJuZhA02txPj8Go3s6fYkXi-n4pZ1ybnbJ_H7cCbn-fONfZ1rqGQDJMKWopJudtHkt49ojnI_qazYO4zgw7ebpj1x81VmxVs_UIoXoUbmhbEDJg8JbVBYQk-wQhMvV4uWk5ZLYpjQTDgO2LZRKSjAQ2NQ-tcCNjXvQ4vWEBL4CKwUPXnsRopn9d8QuiZCbmqPasB8h6oqhk3LX37jhgQ.jpg"
       },
-      "quando": "2026-12-19T14:40:23.916732+00:00"
+      "quando": "2026-12-19T16:10:45.263192+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Sem Fio Logitech Lift Vertical Rosa",
+        "preco_de": 399.0,
+        "preco_por": 273.0,
+        "desconto": 32,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB34292242",
+      "loja": "mercadolivre",
+      "dado": [
+        "mouse-sem-fio-logitech-lift-vertical-rosa",
+        "MLB34292242"
+      ],
+      "msg": {
+        "id": 115558,
+        "canal": "tudonapromo",
+        "texto": "ERGONOMIA PRA QUEM VIVE NO PC\nMouse Sem Fio Logitech Lift Vertical Rosa\n💵\nDe R$399 por R$273 pix\n🛒\nhttps://meli.la/16qPSZi",
+        "foto": "https://cdn1.telesco.pe/file/N-s9S-I9B0kYmxlMjspeXy1ap-QrPp4R3jSbjQNIXjqCNATiqbhA0cSjVpmUG6T8cj1lmNrpK4TBit8COthge5Tw5xYfEMye5ZHMHDxCQ87-BRRJIXsfn_bvV65Ww_8s--HQVVvPg_GrlQITVSpOSSJUJhW7zZJxpFXpGzkbIqd-ODQpUpVFk5UBHmZWavN6hm8Flng4D5u3Y75ukMAymPn5zb0hRk9jGjoBmzOFhFyQBpm5D_C_-3aWs6E5Gar-XjEvLB6Eu9PrUE3y6Zk7QBIXU1-DcqmPRsAvo32roxNE8PcKOOW2loGh-263kRhHA6Qe2ee8BuJFWUAEzYMmyQ.jpg"
+      },
+      "quando": "2026-12-19T13:00:25.186428+00:00"
     },
     {
       "dados": {
@@ -1372,6 +1501,52 @@
     },
     {
       "dados": {
+        "nome": "Controlador com fio Advantage - Interruptor de controle com fio 2 cores preto",
+        "preco_de": null,
+        "preco_por": 119.0,
+        "desconto": null,
+        "cupom": "DHIEBAK",
+        "descricao": null
+      },
+      "chave": "ml:MLB61233473",
+      "loja": "mercadolivre",
+      "dado": [
+        "controlador-com-fio-advantage-interruptor-de-controle-com-fio-2-cores-preto",
+        "MLB61233473"
+      ],
+      "msg": {
+        "id": 240564,
+        "canal": "grupotempromo",
+        "texto": "Precinho!\nControlador com fio Advantage - Interruptor de controle com fio 2 cores preto\n🔥\nR$ 119,00 no pix\n🎯\nUse o cupom: DHIEBAK\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/eUsbt8RVRH?r=1",
+        "foto": "https://cdn1.telesco.pe/file/MTMbcZxrQn_Jcr9YsI5wOzx4ycOhf3ITlQGS6m-bNZJuu-2IsuPOey8SUXkdpxSvz8I5d9V1UOY5R3nZXPUT3hkIE-g7zhHAhWgt6WpR5aM5VFm1ZgsQ-ugcXYFRB7UxHV8D3pQpvENmBaSABgA5L8x0-gTmMm1GxcepUcgKWJzZxaxNleF2NpIOjh9oUxNWiRGW0ujdyfLVBsocFYeAwEqiLI7vdyof3HsYIBvhKVPmwmVNPhaWXh5qQJggrD8wBiC53SgKOflmeyC2SJqCmrZJTFxHa8RA8hRIQyHCSGK3tQQd8tSEtGOgkOlt0QMMAy58tab_pr7phHw8y8matQ.jpg"
+      },
+      "quando": "2026-12-19T13:40:20.058221+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone De Ouvido Bluetooth Monster Mission 100 Branco",
+        "preco_de": null,
+        "preco_por": 109.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB42316962",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-bluetooth-monster-mission-100-headphone-bluetooth-tempo-de-reproducao-de-40hfone-ouvido-com-graves-potentesreducao-de-ruido-de-chamada-de-ia-encadequado-para-chamadas-e-musica-branco",
+        "MLB42316962"
+      ],
+      "msg": {
+        "id": 73437,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone De Ouvido Bluetooth Monster Mission 100 Branco\nR$ 109,99\nhttps://meli.la/1paCTbu\nFONE SEM FIO PARA CHAMADA E MÚSICA DE SOBRA NO DIA\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/lh5z66nCO14j6HivaTYdWkIta1HrcoUB84N_x5JyBB7oA3zA2Mynl670IH0FF42DgbYq8K-u_ndxNX3GPEqEZE6NwcIvAHxPK4_OWyr2wNcxDHjo9c1Oolp7oT3IzOk1H6Fh2lXYPb1S-dxSiZ0rui76geCSjNCW1AVpxSKPgzAggo3btOU8m1NLT10BgL60CKRAyQIolkT6b4e8PWksToXXAQS9lY2SBNtamSiwdfPDIEp-XWJTVvJ5S2TnpbX3SPcDgeDJQ12m_uLgkiEkdSGBYRPIRzfpAzYHKGjB5ti9ZaG8j21KcbMAVQ28wc1efFkInjQlTQ8NHCXQlVhaHw.jpg"
+      },
+      "quando": "2026-12-19T16:30:22.495162+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 10 Cuecas Reebok Microfibra",
         "preco_de": 199.0,
         "preco_por": 78.0,
@@ -1553,29 +1728,6 @@
     },
     {
       "dados": {
-        "nome": "Gaabor Fritadeira Air Fryer",
-        "preco_de": 699.0,
-        "preco_por": 229.0,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5090385471",
-      "loja": "mercadolivre",
-      "dado": [
-        "gaabor-fritadeira-air-fryer-af-35m02a-1-28l",
-        "MLB-5090385471"
-      ],
-      "msg": {
-        "id": 229778,
-        "canal": "lobaopromo",
-        "texto": "BATATINHA SEQUINHA SEM GASTAR UM LITRO DE ÓLEO\n🍳\nGaabor Fritadeira Air Fryer\n💵\nDe R$ 699 por R$ 229 (-67%) em até 6x\n👉\nhttps://meli.la/1CJKbGg",
-        "foto": "https://cdn1.telesco.pe/file/i2jeHx2ddVpcuUMCeOZb0fJOf5X4dXZoHQJIrUl5moGU4Wxu-RzT3gjpiFu_uS6IRGObc_9KQNHpDgtJUFJV4m0KwkZP5NCs4DErpe17BQ3HxtzvlHfyS02anm6UTYeqylR_YrQTLELNo2csOpveDtI72xwLbxXyEALLdsRMfQ0cKtTSKe2RbG6IQUURRHs4FQSvEIOh5YLjaXr8-A20cuim5BdscUPIzFPullQsvnXlbUEBjMFhp0GwQbo9XS1U63axzJBmYroveMmDgkJ2npKUsMCnRtriFbOsagLoBDdAwq_mcrUrGc_S37yRM0XZqGbiJi6PzuLbBCut0vaGng.jpg"
-      },
-      "quando": "2026-12-19T14:10:22.563230+00:00"
-    },
-    {
-      "dados": {
         "nome": "Jogo Facas Tramontina Kit Conjunto Faca Cozinha Churrasco 4p",
         "preco_de": null,
         "preco_por": 38.0,
@@ -1622,6 +1774,29 @@
     },
     {
       "dados": {
+        "nome": "Gaabor Fritadeira Air Fryer",
+        "preco_de": 699.0,
+        "preco_por": 229.0,
+        "desconto": 67,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5090385471",
+      "loja": "mercadolivre",
+      "dado": [
+        "gaabor-fritadeira-air-fryer-af-35m02a-1-28l",
+        "MLB-5090385471"
+      ],
+      "msg": {
+        "id": 229778,
+        "canal": "lobaopromo",
+        "texto": "BATATINHA SEQUINHA SEM GASTAR UM LITRO DE ÓLEO\n🍳\nGaabor Fritadeira Air Fryer\n💵\nDe R$ 699 por R$ 229 (-67%) em até 6x\n👉\nhttps://meli.la/1CJKbGg",
+        "foto": "https://cdn1.telesco.pe/file/i2jeHx2ddVpcuUMCeOZb0fJOf5X4dXZoHQJIrUl5moGU4Wxu-RzT3gjpiFu_uS6IRGObc_9KQNHpDgtJUFJV4m0KwkZP5NCs4DErpe17BQ3HxtzvlHfyS02anm6UTYeqylR_YrQTLELNo2csOpveDtI72xwLbxXyEALLdsRMfQ0cKtTSKe2RbG6IQUURRHs4FQSvEIOh5YLjaXr8-A20cuim5BdscUPIzFPullQsvnXlbUEBjMFhp0GwQbo9XS1U63axzJBmYroveMmDgkJ2npKUsMCnRtriFbOsagLoBDdAwq_mcrUrGc_S37yRM0XZqGbiJi6PzuLbBCut0vaGng.jpg"
+      },
+      "quando": "2026-12-19T14:10:22.563230+00:00"
+    },
+    {
+      "dados": {
         "nome": "NexGard SPECTRA Antipulgas e Vermífugo para Cães de 30,1 a 60kg - 1 tablete",
         "preco_de": 190.0,
         "preco_por": 96.9,
@@ -1639,6 +1814,52 @@
         "foto": "https://cdn1.telesco.pe/file/n-Q8_nihJrS5t2j8Z1gAYjwVJo-Q98gkJUrOytzp4r6fDXEygWjicsYxk33X-3SbR02YsLg6sEDiCCihYwayc7CrMg-72cjWNoREOQHROOt5IWklkf955tuoa4azBEr2pgXqnP0t_O0KukvPFcb2uUxb4HnYSH6ziDUwZfaY5SxkLL96Scq25erHKwXuA_tq7pwM62d73Fi3qwSwJ6vsvRoyx9AcpbilOpBeNFhHz0VYxYSRNpTpPTnUCmrJ6uCzyfr7YpdkOhApvzLh5LOsYP5DOPlwUg2JYMUatzeHT7CR8A9nlkNOKSBIGECPNSh4E06fVZAr7YQYdhyLfphPyA.jpg"
       },
       "quando": "2026-12-19T14:20:21.937590+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Sem Fio Redragon King Ultra M999 Preto com Base Tri-mode",
+        "preco_de": null,
+        "preco_por": 159.0,
+        "desconto": null,
+        "cupom": "DHIEBAK",
+        "descricao": null
+      },
+      "chave": "ml:MLB75910152",
+      "loja": "mercadolivre",
+      "dado": [
+        "mouse-sem-fio-redragon-king-ultra-m999-preto-com-base-de-carregamento-tri-mode",
+        "MLB75910152"
+      ],
+      "msg": {
+        "id": 73331,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMouse Sem Fio Redragon King Ultra M999 Preto com Base Tri-mode\nR$ 159,00\nhttps://meli.la/1EE6nfY\nUse o código: DHIEBAK\nDESLIZE SEM FIO, CLIQUE SEM PARAR\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/SGOu-0qP4iEkjhVcBbWHDohzOvuqiy4SYXy3Jej2Rh8frK6lBQKdu4-LGK6RoH5KOhewLBmOCFvLQevm2omm9nalxuDUz2c9tOk4ef5Q1aTjU-w0rpwUsAvOTsxjd_DuMxVNSR1wgg9Cd4cdf5XExCyHupNjCaAgoX74rXa7VST0iHRa7Yri-ZAHY5oMFFzKRk5nSLhSJ9KzgdWz-3fRhqTweRfekgrRUZEL553hiEX0hEqR_Jpt2fXtG6NvftalcVxoYr47COeWiVHHVlKClEehmnN2tRxJpvsWokx8U8zClgmqcUX4DhNA_gK6hUhOjmV64xyjk3wDU4Tc_czkoA.jpg"
+      },
+      "quando": "2026-12-19T12:50:36.215966+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Suporte De Mesa Para TV/Monitor 17 a 30 Preto NB F80",
+        "preco_de": null,
+        "preco_por": 84.0,
+        "desconto": null,
+        "cupom": "SJBFJGK",
+        "descricao": null
+      },
+      "chave": "ml:MLB15248175",
+      "loja": "mercadolivre",
+      "dado": [
+        "suporte-de-mesa-para-tvmonitor-de-17-ate-30-preto-nb-f80",
+        "MLB15248175"
+      ],
+      "msg": {
+        "id": 73322,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSuporte De Mesa Para TV/Monitor 17 a 30 Preto NB F80\nR$ 84,00\nhttps://meli.la/1RKGado\nUse o código: SJBFJGK\nTV E MONITOR FIRMES NA MESA\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/reYlSlK6NqAMpcP9p6ZAiyC5l2fDvqQrnTn0hljM9BGAYg1anrAL6Ae4WlVlqmWR9zyRP9gP1SgrO6gGgFCKl2poRe5jncQghagaG0QAUlV3AwhEDlTfQOhfQmnCiM3EnLdLuBYOxEOZNOZSN6hpO2WI0JGwvdwDBBKNWYw_5XX1LW1USTe_bAp6C57IRbMDkhQbn1Up-YzOO6QibtL4XZvmPc-i7HFPd0P5hZ_xT09x4B-Tmrj1E1PiH4IXHQ8TVPG4MaeiybAncYjq2sGf8z00uOkGZBIhZnSL0ls2fG7b0YIAEOXCoLuWovBL_CXYbSNDZuCj47B_enC6y7cqkQ.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     },
     {
       "dados": {
@@ -1685,26 +1906,6 @@
         "foto": "https://cdn1.telesco.pe/file/RWHev8AlRl3dhSyxoY4R0O5BYbD2ARJ3G5yH7YBwW8YQpLAptpquiQgVQTVVnF83AYfmzh_IXPSE7sIlOGcvbpsmO4UDOtxztlebbB-WqC8P1D8WtE0C8h4J--XgSW78RnC4MNRgpHYnyEhzj5Ga3AoPNDyHC8rNQK6Vtjn4OhtdmeuxTzlI6VIR39CeVnxKaI6s10pklml6Dy6fiDgDD-EbfwCqPv5rbgY9lQGclE2IRfFz93PYeqQb7JaxF4yypEqZO8c4votQr3wZcYyT0Lii_9PVb1hT5I40hsbSYWg8BJmatc4ZT_15H1W3RHCZUNpiYad2ZYvApi-3OxrKJw.jpg"
       },
       "quando": "2026-12-19T12:10:25.482099+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suporte Braço Duplo Monitor Articulado 13-32\" 8kg por Braço",
-        "preco_de": null,
-        "preco_por": 108.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H6X7LPPP",
-      "loja": "amazon",
-      "dado": "B0H6X7LPPP",
-      "msg": {
-        "id": 73426,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSuporte Braço Duplo Monitor Articulado 13-32\" 8kg por Braço\nR$ 108,00\nhttps://www.amazon.com.br/dp/B0H6X7LPPP?tag=bsc034-20\nFLUIDEZ PRA TRABALHAR MELHOR\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/r0-qH9klmgYl-54qX2kS4mmYifv5mstXS9yUqxa7a-ZsbQxdIUIApFCuuBGVvTlx1nXWqqJBFLfgRNel80g9-hWqaPPnKbsit--Vy2zxS1FOd9neeFiilz0pqJ6tIouA5Fd12-LNTE3QBDadIuoJi-maAO1P-i9xD9fgDSbTGHt-UhMr0teJBOpI_TNsKrMUvwBqklRUaZjOR3F7x_UTaHYTSO15buIMe4PJaqlhxRfEDs3zrI7mQnkRLf_GxdfdT9oSvQUJU8ImmB-7v1kXYIRZnEjthviMiDkdUoIIjmNLTFyIURd5IE9SH3pTpp2JMG88VjrqNliw_jvHdPaNCw.jpg"
-      },
-      "quando": "2026-12-19T16:00:25.370345+00:00"
     },
     {
       "dados": {
@@ -1814,26 +2015,6 @@
     },
     {
       "dados": {
-        "nome": "Yakuza 0 Director's Cut - Switch 2 na Amazon",
-        "preco_de": null,
-        "preco_por": 183.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0F65ZBSXY",
-      "loja": "amazon",
-      "dado": "B0F65ZBSXY",
-      "msg": {
-        "id": 15732,
-        "canal": "achadosdotb",
-        "texto": "🎮\nYakuza 0 Director's Cut - Switch 2 na Amazon\n📉\n40% OFF\nR$ 183,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/u90\n✨\nEdição definitiva com conteúdo extra\n✨\nHistória aclamada pela crítica\n✨\nTrês estilos de luta para cada protagonista\n✖️\nPreço pode ser elevado para mídia física\n✖️\nDisponibilidade limitada ao Switch 2",
-        "foto": "https://cdn1.telesco.pe/file/Z4fttAuC10DwHn-esajm_7GuwgZ7ELnwRAPSH8iyBGlwLMrZNrbiDXPg-JRvfy9r4yEDBoSV-4dhCY0T2D15nNjNYy8_9Q8u04S0KGLa2JRr8J0m0fZjfo8rk59Qy-PSSp2pJ3wu9jDzEjPVioo5GFDDzZeGNJcUWIZfN1oUYj_WyKjxt-fX40KFjv4pWAnc5xumY5QbEttObiWrE9UHgJAtAWlTIXbr9g130LUuWy_gtBS94FwI1HExVrn9DCNpTRqBmaz58f92XdYg6RsbQtXfjJ7nCZ4MYuniBCXfOekAfsAXTSp4r9pnlKmHnWVzdoysa6LL0R7S8yC9uSnaZg.jpg"
-      },
-      "quando": "2026-12-19T15:40:38.488452+00:00"
-    },
-    {
-      "dados": {
         "nome": "Mini Adega Aramado Metaltru para 20 garrafas de vinho",
         "preco_de": 292.56,
         "preco_por": 78.99,
@@ -1926,29 +2107,6 @@
     },
     {
       "dados": {
-        "nome": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis Maleta e Kit de Acessórios Controle de Torque",
-        "preco_de": 159.87,
-        "preco_por": 119.9,
-        "desconto": 25,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB87417979",
-      "loja": "mercadolivre",
-      "dado": [
-        "furadeira-e-parafusadeira-sem-fio-48v-com-2-baterias-recarregaveis-maleta-e-kit-de-acessorios-controle-de-torque",
-        "MLB87417979"
-      ],
-      "msg": {
-        "id": 204007,
-        "canal": "grupodepromocoes1",
-        "texto": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis Maleta e Kit de Acessórios Controle de Torque\n💵\nDE:\nDe R$ 159,87\n🔥\nPor:\nR$ 119,90\nhttps://meli.la/2kjjnmr\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/TP9xTjjkirCcDdUWQ-rRRgTwcd8qLlmCb5eqDyPN9uTeXYjj6_wJOlhLgVSshZlYLCxIWb8OWkZUTudqpUxPlkZwtYLPvRr7W-QEd5Xmy6Rz7pnRAhQzPfifYfbKtgi3tToJuZhA02txPj8Go3s6fYkXi-n4pZ1ybnbJ_H7cCbn-fONfZ1rqGQDJMKWopJudtHkt49ojnI_qazYO4zgw7ebpj1x81VmxVs_UIoXoUbmhbEDJg8JbVBYQk-wQhMvV4uWk5ZLYpjQTDgO2LZRKSjAQ2NQ-tcCNjXvQ4vWEBL4CKwUPXnsRopn9d8QuiZCbmqPasB8h6oqhk3LX37jhgQ.jpg"
-      },
-      "quando": "2026-12-19T16:10:45.263192+00:00"
-    },
-    {
-      "dados": {
         "nome": "Parafusadeira E Furadeira 12v Com Maleta E Kit 400 Peças",
         "preco_de": null,
         "preco_por": 229.89,
@@ -2012,29 +2170,6 @@
         "foto": "https://cdn1.telesco.pe/file/uf8mz67Qu8WSGvp-jR1wnxiu_2gOarUCgSxAJBTno8TsmgsmRy3zvHHzxGhw8SqekqugZK8g9p10aD7qtgYLKz9kltQGItLuZNptZ7gGG9-ji9sYo3mzvQQUeXfsiCWfPkl4eku7xXKXS_zRm3FlplhxzeCNR_-CtCFsvR8AVODdti4Nb3Rz24Y2-Qa6LuRSDYFMWwcWoJLiQuV1XlFnvzKu_pYEAojjZXsYult4dhgUzTGRMEQ6E5kpDG2scOLiF1tRdQzxJqtB8WR0YgjzQq14WVqxG6gtJQqQf_lFeTsXsjAJs1ceCcX1QrbhZpyo4069GWjHQRAP3sb31YAGZg.jpg"
       },
       "quando": "2026-12-19T12:40:20.683720+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Sem Fio Logitech Lift Vertical Rosa",
-        "preco_de": 399.0,
-        "preco_por": 273.0,
-        "desconto": 32,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB34292242",
-      "loja": "mercadolivre",
-      "dado": [
-        "mouse-sem-fio-logitech-lift-vertical-rosa",
-        "MLB34292242"
-      ],
-      "msg": {
-        "id": 115558,
-        "canal": "tudonapromo",
-        "texto": "ERGONOMIA PRA QUEM VIVE NO PC\nMouse Sem Fio Logitech Lift Vertical Rosa\n💵\nDe R$399 por R$273 pix\n🛒\nhttps://meli.la/16qPSZi",
-        "foto": "https://cdn1.telesco.pe/file/N-s9S-I9B0kYmxlMjspeXy1ap-QrPp4R3jSbjQNIXjqCNATiqbhA0cSjVpmUG6T8cj1lmNrpK4TBit8COthge5Tw5xYfEMye5ZHMHDxCQ87-BRRJIXsfn_bvV65Ww_8s--HQVVvPg_GrlQITVSpOSSJUJhW7zZJxpFXpGzkbIqd-ODQpUpVFk5UBHmZWavN6hm8Flng4D5u3Y75ukMAymPn5zb0hRk9jGjoBmzOFhFyQBpm5D_C_-3aWs6E5Gar-XjEvLB6Eu9PrUE3y6Zk7QBIXU1-DcqmPRsAvo32roxNE8PcKOOW2loGh-263kRhHA6Qe2ee8BuJFWUAEzYMmyQ.jpg"
-      },
-      "quando": "2026-12-19T13:00:25.186428+00:00"
     },
     {
       "dados": {
@@ -2130,56 +2265,10 @@
     },
     {
       "dados": {
-        "nome": "Controlador com fio Advantage - Interruptor de controle com fio 2 cores preto",
+        "nome": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé",
         "preco_de": null,
-        "preco_por": 119.0,
+        "preco_por": 22.89,
         "desconto": null,
-        "cupom": "DHIEBAK",
-        "descricao": null
-      },
-      "chave": "ml:MLB61233473",
-      "loja": "mercadolivre",
-      "dado": [
-        "controlador-com-fio-advantage-interruptor-de-controle-com-fio-2-cores-preto",
-        "MLB61233473"
-      ],
-      "msg": {
-        "id": 240564,
-        "canal": "grupotempromo",
-        "texto": "Precinho!\nControlador com fio Advantage - Interruptor de controle com fio 2 cores preto\n🔥\nR$ 119,00 no pix\n🎯\nUse o cupom: DHIEBAK\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/eUsbt8RVRH?r=1",
-        "foto": "https://cdn1.telesco.pe/file/MTMbcZxrQn_Jcr9YsI5wOzx4ycOhf3ITlQGS6m-bNZJuu-2IsuPOey8SUXkdpxSvz8I5d9V1UOY5R3nZXPUT3hkIE-g7zhHAhWgt6WpR5aM5VFm1ZgsQ-ugcXYFRB7UxHV8D3pQpvENmBaSABgA5L8x0-gTmMm1GxcepUcgKWJzZxaxNleF2NpIOjh9oUxNWiRGW0ujdyfLVBsocFYeAwEqiLI7vdyof3HsYIBvhKVPmwmVNPhaWXh5qQJggrD8wBiC53SgKOflmeyC2SJqCmrZJTFxHa8RA8hRIQyHCSGK3tQQd8tSEtGOgkOlt0QMMAy58tab_pr7phHw8y8matQ.jpg"
-      },
-      "quando": "2026-12-19T13:40:20.058221+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 Meias New Balance Cano Longo",
-        "preco_de": 74.0,
-        "preco_por": 41.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4983153156",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto",
-        "MLB-4983153156"
-      ],
-      "msg": {
-        "id": 505221,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 3 Meias New Balance Cano Longo*\n❌\nDe: R$74,00\n✅\nPor: R$41,00\n🔻\n45% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/18e27jc\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dO8O_2nu5X4HCUbIm4aYKmursKvNUnExlMiqVweg4303By0OaWJQmJ8rAqNImAncRjQppAY2Kct-UWRxy9N8gJGoQugmJhtaiIlN8rSBU7LukeW3qh0fs1jXjWDDbIcwLpkpbcHAAi01xQCN4dorI3JHaHHG-fK0xUQvU8_B2ypOpkamPBmCY3R9fzrgGug-6fLd5dgCLstP5i8oF-PrYS2jrSSnegQu-qsHG5j7w1oxhwpvTepRb0eSJ_uRih9Omh8kyRnH5WH3vivp6CIZ9fyXebHOQv33opbSStJVokij6KoCgAvpieOtxKqmbRXEZHS-3PXvWOcJdi-ogNVdAg.jpg"
-      },
-      "quando": "2026-12-19T16:00:25.370345+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 12 Pares Meia Soquete Anti Chulé",
-        "preco_de": 40.0,
-        "preco_por": 22.0,
-        "desconto": 45,
         "cupom": null,
         "descricao": null
       },
@@ -2190,104 +2279,12 @@
         "MLB-4169689055"
       ],
       "msg": {
-        "id": 505226,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 12 Pares Meia Soquete Anti Chulé\n❌\nDe: R$40,00\n🟢\nMenor preço dos últimos 19 dias\n✅\nPor: R$22,00\n🔻\n45% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1vb7cnA\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Xn3N9LRUg8Usfr71zgvVk2TlvjJwg8DZw8T3SSdaGYohAm4EocLVPUj5RNfl4iPk9GzuvNqpTjpf2tDfvjab9RRoBUXLuz-G3GWQZR1osdn-9_l7O_rObfRql5T-Ax-aVs1JJxOZ_W2qR7r5AhHPQ1e6LmvcOdtjPCQ7S_-ZTxc-Xh32-4-b4SyTwzXOHmlZC8zsfBJRVt9NLAuSFa6XTFQcQnPSPjRKw0Epy0km0qEp0O9O3NTLB5hy4ULiOQ62pMkm3q2F1yfjPFJsQWn8oS8l9HMTbdvRWdQ_GK51Y3q9EbbMLrCi-oZSDUR-d-p9_T4iEHPRFAwFvq9iqzUO6w.jpg"
-      },
-      "quando": "2026-12-19T16:00:25.370345+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Body Splash Masculino Enigma, Midtown, Barbarius, Adventus",
-        "preco_de": 189.0,
-        "preco_por": 121.0,
-        "desconto": 36,
-        "cupom": "MELIGARANTE15",
-        "descricao": null
-      },
-      "chave": "ml:MLB74256265",
-      "loja": "mercadolivre",
-      "dado": [
-        "body-splash-masculino-enigmamidtownbarbarius-adventus",
-        "MLB74256265"
-      ],
-      "msg": {
-        "id": 229842,
-        "canal": "lobaopromo",
-        "texto": "ESSE DESCONTO NÃO CABE NA SUA DESCULPA\n🧴\nBody Splash Masculino Enigma, Midtown, Barbarius, Adventus\n💵\nDe R$ 189 por R$ 121 (-36%) no Pix\n🎟️\nResgate o cupom:\nMELIGARANTE15\n👉\nhttps://meli.la/15FFSiD",
-        "foto": "https://cdn1.telesco.pe/file/qqRthWSnZQytvTbXeKgcKZ9Dw0OA3W1VxKFS2Qd9lWaNbVNWm0lSpuK0hUK4j7oA8BFCr95BXawH1c3HlYWMAe5_DvfAi1KaidUqx2GbCD8TIiPtXd-eIwp278HEP47BhRxav-6_7KzBJieLTcrLuJCfLlQrWnHHtgCSqpxrgk90akwd_LJbupa6xF_GUNGvt_FfImGzzmHdk4RBbRGbD-sB4dIi3sPzawlAwgxQJlzYnXXgp6oM-g0lgm0fLjdcabgZj7BFGZANjDSDFWHVv4os8YU3BjgoHQJM4O6upvFtuzyJp7X8CZtQmUrmNKYMmvMPgbiM27_qt91LRbktfQ.jpg"
-      },
-      "quando": "2026-12-19T16:20:25.063103+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Slip On Aramis Daily",
-        "preco_de": null,
-        "preco_por": 169.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4398970507",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-casual-aramis-daily-slip-confortavel-moderno",
-        "MLBU4398970507"
-      ],
-      "msg": {
-        "id": 115590,
-        "canal": "tudonapromo",
-        "texto": "O FAMOSO SLIP ON DA ARAMIS\nTênis Slip On Aramis Daily\n💵\nR$169\n🛒\nhttps://meli.la/1PcS64a",
-        "foto": "https://cdn1.telesco.pe/file/WnW-bsgYZjEKUb-Fcvcv-6HoqWefeRqeNd2b_G3Bsib-8SnYbnU-FpThOLsJTmbj1PwFVCYpjPXFk2ey6S0VRFnqc0M2cymPq6txY7uDxy1vOnbIg1BUBRU-xtDDdQ43X8LoSlsDxXCDSXsCIMGWWf46ZT1mDxJo3RBw6Sxo3dO-8QcegFO0YJvrQl7xnht0PV03clypVTee4RC8kzhPyYNLd1w_OownKqW6XLFAGL5G0We46udcMFV2uMONSX3N_xfYBNf9Yg8lip72WjP_3Wz4iM1DdkLsZMZEMl8QotBKuzweEX4IUM8dh6fQ-5TzQmovOTKED4iLMqY7Zs1n2w.jpg"
-      },
-      "quando": "2026-12-19T15:50:25.246931+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Sem Fio Redragon King Ultra M999 Preto com Base Tri-mode",
-        "preco_de": null,
-        "preco_por": 159.0,
-        "desconto": null,
-        "cupom": "DHIEBAK",
-        "descricao": null
-      },
-      "chave": "ml:MLB75910152",
-      "loja": "mercadolivre",
-      "dado": [
-        "mouse-sem-fio-redragon-king-ultra-m999-preto-com-base-de-carregamento-tri-mode",
-        "MLB75910152"
-      ],
-      "msg": {
-        "id": 73331,
+        "id": 73438,
         "canal": "promodeal",
-        "texto": "-Anúncio\nMouse Sem Fio Redragon King Ultra M999 Preto com Base Tri-mode\nR$ 159,00\nhttps://meli.la/1EE6nfY\nUse o código: DHIEBAK\nDESLIZE SEM FIO, CLIQUE SEM PARAR\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/SGOu-0qP4iEkjhVcBbWHDohzOvuqiy4SYXy3Jej2Rh8frK6lBQKdu4-LGK6RoH5KOhewLBmOCFvLQevm2omm9nalxuDUz2c9tOk4ef5Q1aTjU-w0rpwUsAvOTsxjd_DuMxVNSR1wgg9Cd4cdf5XExCyHupNjCaAgoX74rXa7VST0iHRa7Yri-ZAHY5oMFFzKRk5nSLhSJ9KzgdWz-3fRhqTweRfekgrRUZEL553hiEX0hEqR_Jpt2fXtG6NvftalcVxoYr47COeWiVHHVlKClEehmnN2tRxJpvsWokx8U8zClgmqcUX4DhNA_gK6hUhOjmV64xyjk3wDU4Tc_czkoA.jpg"
+        "texto": "-Anúncio\nKit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé\nR$ 22,89\nhttps://meli.la/1kfuhTw\nPÉS SECOS O DIA INTEIRO SEM CHULÉ\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/JJew0NaxM8dZvguWtnYRTWGBCdsTZo7UBrVKCcD1wL6T1_wQCfyU2XEr4_LDUIfjXk22v9qr2qh0k029KfSoGyaeXo9lIaykL4mCASGkGcUZ6sXrX7ilp13R9059QJGLQw8yM6XtPnC9it_t9zuqx-JOuRwX4bLD8jRLtWAY4LSQNnJsIZs5nd4JljgqkW8gGT_1ExJ2oqQfZEXzWZ4jIaMCZxr1J9w8VgVrEF-DzNFdKSSvpaMYZz1eHnwfoNBUlay4GZ1H3eOyiGGjlx9K35-wQLI4S7N4V-aUJd3jG_J--voZT4sRkqAILsNzZLKyL74K4CVJh4OoAjnYrsVVDg.jpg"
       },
-      "quando": "2026-12-19T12:50:36.215966+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suporte De Mesa Para TV/Monitor 17 a 30 Preto NB F80",
-        "preco_de": null,
-        "preco_por": 84.0,
-        "desconto": null,
-        "cupom": "SJBFJGK",
-        "descricao": null
-      },
-      "chave": "ml:MLB15248175",
-      "loja": "mercadolivre",
-      "dado": [
-        "suporte-de-mesa-para-tvmonitor-de-17-ate-30-preto-nb-f80",
-        "MLB15248175"
-      ],
-      "msg": {
-        "id": 73322,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSuporte De Mesa Para TV/Monitor 17 a 30 Preto NB F80\nR$ 84,00\nhttps://meli.la/1RKGado\nUse o código: SJBFJGK\nTV E MONITOR FIRMES NA MESA\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/reYlSlK6NqAMpcP9p6ZAiyC5l2fDvqQrnTn0hljM9BGAYg1anrAL6Ae4WlVlqmWR9zyRP9gP1SgrO6gGgFCKl2poRe5jncQghagaG0QAUlV3AwhEDlTfQOhfQmnCiM3EnLdLuBYOxEOZNOZSN6hpO2WI0JGwvdwDBBKNWYw_5XX1LW1USTe_bAp6C57IRbMDkhQbn1Up-YzOO6QibtL4XZvmPc-i7HFPd0P5hZ_xT09x4B-Tmrj1E1PiH4IXHQ8TVPG4MaeiybAncYjq2sGf8z00uOkGZBIhZnSL0ls2fG7b0YIAEOXCoLuWovBL_CXYbSNDZuCj47B_enC6y7cqkQ.jpg"
-      },
-      "quando": "2026-12-19T12:40:20.683720+00:00"
+      "quando": "2026-12-19T16:30:22.495162+00:00"
     }
   ],
   "fila_postados": [
