@@ -12,10 +12,10 @@
     "ofertasdodia": 505032,
     "cupomorg": 612,
     "tudonapromo": 115546,
-    "promodeal": 73250,
+    "promodeal": 73251,
     "grupotempromo": 240508,
     "grupodepromocoes1": 203881,
-    "lobaopromo": 229660
+    "lobaopromo": 229661
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -396,7 +396,8 @@
     "ml:MLB54552549": "2026-12-19T03:00:27.590868+00:00",
     "ml:MLB61630221": "2026-12-19T03:20:21.544689+00:00",
     "ml:MLBU4854291855": "2026-12-19T03:40:21.911988+00:00",
-    "ml:MLBU4398972021": "2026-12-19T04:00:25.037545+00:00"
+    "ml:MLBU4398972021": "2026-12-19T04:00:25.037545+00:00",
+    "ml:MLBU1417690491": "2026-12-19T04:20:41.384432+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -446,7 +447,7 @@
       "desde": "2026-12-10",
       "lidas": 3079,
       "aprovadas": 1753,
-      "postadas": 109
+      "postadas": 110
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -456,8 +457,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3514,
-      "aprovadas": 2024,
+      "lidas": 3515,
+      "aprovadas": 2025,
       "postadas": 23
     },
     "grupotempromo": {
@@ -474,17 +475,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6038,
+      "lidas": 6039,
       "aprovadas": 2910,
       "postadas": 198
     }
   },
-  "ultimo_post": "2026-12-19T04:00:25.037545+00:00",
+  "ultimo_post": "2026-12-19T04:20:41.384432+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -492,55 +489,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "NIVEA Kit Sabonete em Barra Creme Care 90g (6 unidades)",
-        "preco_de": 28.0,
-        "preco_por": 16.0,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB18342378",
-      "loja": "mercadolivre",
-      "dado": [
-        "nivea-kit-sabonete-em-barra-creme-care-90g-6-unidades",
-        "MLB18342378"
-      ],
-      "msg": {
-        "id": 229623,
-        "canal": "lobaopromo",
-        "texto": "FAZ TEU ESTOQUE DE SABONETE\n🧼\nNIVEA Kit Sabonete em Barra Creme Care 90g (6 unidades)\n💵\nDe R$ 28 por R$ 16 (-43%)\n🎟️\nCupom: Resgate 15% OFF em\nNIVEA\n👉\nhttps://meli.la/33CDqaX",
-        "foto": "https://cdn1.telesco.pe/file/Sol0gmvSpvpKu3IMQEeNnGAyrqJ0wV5luyu7GHo_RgKQaFr3UGMgYubTFMzi5d9KeSLU5NlO_uMpsL0z9qBcbzZkMJl1sUxhEVZRIq_yZEbV-UhCrlVQoCguoGunR3EpVVMrikLqpjYHGaXmCUNUJuo9s8L_PBoWPr14pTF2UKAodq_wyke-P3uVkvQ-3VGDq4tyzcDG8mLzQzDpViBy4mehGULF1Jah6EI0oUzMZnksM5-FjAI1RkAgVn2SgEcPothq86WqrxO-x4lVzRnnHHm-QfdVH0NMrg9D-hzotupX1PMDbWjCdH2XCBzZaJluXYvE_Pd9QLlTkMfzgNeFeA.jpg"
-      },
-      "quando": "2026-12-19T03:10:28.599195+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Barra Fixa De Parede Pull-up Completa",
-        "preco_de": 235.0,
-        "preco_por": 119.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU1417690491",
-      "loja": "mercadolivre",
-      "dado": [
-        "barra-fixa-de-parede-pull-up-modelo-externo-interno-completa",
-        "MLBU1417690491"
-      ],
-      "msg": {
-        "id": 504975,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBarra Fixa De Parede Pull-up Completa\n❌\nDe: R$235,00\n✅\nPor: R$119,00\n🔻\n49% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1f8wpNY\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/hJ0cLMvUdeobCtTN3001slfvMXqCWb6rRMLjx5aAyRZR_u_nfcD_aegKUZwqcML1R218ieLkFr7AJ4IIOxvtJaZ36-3b1_wJ4UCTzlwQxRCVS_nYAgy2BETZRx_S4luoP8bgZdeOkO40N5g5iE47vTVtxaAo6Efjzeom8lKnvl4MQzE_hEBdzOpOp0I1zUjWBn2JQW2pIIogAK0Bn2pRyQxH8_v_AjCn3xMgOfFOT8nfnoN8_co1OaYPKmYhXzOUpFv1YHnZZ5odvslKiogeWhN3QrZS6wLch1ju-Q_7EkxWsYwwA23QMB5RmXvtwYytyLH4vK4xowDGCSQNTOJy2g.jpg"
-      },
-      "quando": "2026-12-19T00:40:24.838846+00:00"
-    },
     {
       "dados": {
         "nome": "Kit Conjunto Fitness Cós Alto Cores Academia Top + Bermuda",
@@ -1565,26 +1520,6 @@
     },
     {
       "dados": {
-        "nome": "Downy Amaciante Concentrado Brisa de Verão 3L",
-        "preco_de": 73.75,
-        "preco_por": 32.27,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07MBXDB51",
-      "loja": "amazon",
-      "dado": "B07MBXDB51",
-      "msg": {
-        "id": 229448,
-        "canal": "lobaopromo",
-        "texto": "SUA ROUPA NÃO PRECISA MAIS CHEIRAR A ARMÁRIO\n🧹\nDowny Amaciante Concentrado Brisa de Verão 3L\n💵\nDe R$ 73,75 por R$ 32,27 (-56%) por un.\n🎟️\nResgate o cupom de 25% OFF na finalização do pedido\n↪️\nSelecione Programe e Poupe\n↩️\nCompre em recorrência (cancele quando quiser)\n↪️\nAdicione 2 unidades ao carrinho\n👉\nhttps://amzlink.to/az0Yrivi5Xqsk",
-        "foto": "https://cdn1.telesco.pe/file/nfh6_Ftlev0PXtn6U67dbtVSTNndim3seHJjazfC0zOhHoE94j83Djw2fbh44cpnYUTyIDnvXgzM3e8bRk1CL0W2gBG2ZUUr6H5a9LBPn24VrjaHfLHglrzmrWG3Tsspfguzie_Ou3UcRPQOCCr9zPh0Wy6yfx2jN0rkmvt1rKbU4fpZnrZFsJEISBM1tew7AtpNZ9G_XJCdYGfHz0w9AGsU6GtcbXZ4lp7_hHJfDqVCSrdkrKd4ebzvxpOTV6eyZEgah9_9spwwz9AJVZtoec6sFSemXhHGi-TC-SvY7EH4hp-w2PIZYmQEEAfZE_JYy8sbojb1KqzMDHF0Dd0W7Q.jpg"
-      },
-      "quando": "2026-12-18T22:20:26.532464+00:00"
-    },
-    {
-      "dados": {
         "nome": "Conjunto Linho Feminino Camisa e Short Linha Premium",
         "preco_de": 156.0,
         "preco_por": 65.97,
@@ -1809,29 +1744,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Sneaker Masculino Casual Estilo Sola Alta Camurça (38 ao 44)",
-        "preco_de": 169.0,
-        "preco_por": 109.0,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3924160964",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-sneaker-masculino-casual-estilo-sola-alta-camurca",
-        "MLBU3924160964"
-      ],
-      "msg": {
-        "id": 504879,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Sneaker Masculino Casual Estilo Sola Alta Camurça (38 ao 44)\n❌\nDe: R$169,00\n✅\nPor: R$109,00\n🔻\n36% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1QufPJU\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/s6qNQs1gO1F3Oz0_6XOtz4JYB-7N870HihjNG2NWP9isRyMAmstaE1RU7lndrSbePlWnN-h3UpDXnP_Y54MaCMm5qsUY3ZzEmeaztMO_aThteMI00FoL-xf7n9BQk-cby6CFeZZiZ9cyfM2kgdoCNJU5mLm4hNCLVMZR1Bw8nTu_eYhEpormb2DnAKkbXb3nauMWG3btdHrZooZ0C7VqtiC7EwlWScCLeUfzgTOPLJ_Je6L193liu_sltST3hEQWj6_ZAA88ms2OH2767z6ani1rlDcuaoO0eOPm-n4nQGWPajM-cuKKSPI6WO5zNiIy3OLReV2NCun7dLuIIf0RhA.jpg"
-      },
-      "quando": "2026-12-18T22:20:26.532464+00:00"
-    },
-    {
-      "dados": {
         "nome": "Geonav Power Bank, Carregador Portátil Universal por Indução 10.000mAh, Carregamento rápido*, Suporte Dobrável, Compatível com MagSafe",
         "preco_de": null,
         "preco_por": 147.99,
@@ -1984,29 +1896,6 @@
     },
     {
       "dados": {
-        "nome": "Body Splash Feminino Árabe Ayra 100ml",
-        "preco_de": 39.0,
-        "preco_por": 18.45,
-        "desconto": 53,
-        "cupom": "MELICOMPRAAI",
-        "descricao": null
-      },
-      "chave": "ml:MLB53351918",
-      "loja": "mercadolivre",
-      "dado": [
-        "body-splash-feminino-arabe-ayra-100ml-by-primacial-perfume-floral",
-        "MLB53351918"
-      ],
-      "msg": {
-        "id": 229451,
-        "canal": "lobaopromo",
-        "texto": "CHEIRO DE MULHER CARA SEM PAGAR CARO\n🧴\nBody Splash Feminino Árabe Ayra 100ml\n💵\nDe R$ 39 por R$ 18,45 (-53%) no Pix\n🎟️\nResgate o cupom:\nMELICOMPRAAI\n↪️\nSelecione Pix no pagamento\nLoja Oficial Primacial no ML\n👉\nhttps://meli.la/33mbdzP",
-        "foto": "https://cdn1.telesco.pe/file/ksrvVrXiTrSF1RMMzNmlckiOjXaUHlsnBP9mmeROHqOK4F6RZrEim0bfTPkQHKIZmXDaDH2OdOJuo8DGb--w59dw2NsOUdEcvvT0fHNUIl3W8NaWQiU0UiZf4jei9DxXUWdCf4gdo_KqtjnZ82_rfXQZ49gRL0x2SM_bLhZk8d0zPolAuD2soUyaprSxfKzM5sHrtpMgLxVEsUTyerII8GS5yQNhC2Pim72VtwqMohyCZi8OBN7qaOT4J_MqEvM-Jtp1S4veSG-B3iGh7krJ2Xz985LEys8DdnUIjhrgRquT1ybKf5nkWRDC4bcbBNbrZYHfxPMD9G0475WvyI7CFA.jpg"
-      },
-      "quando": "2026-12-18T22:20:26.532464+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 10 Pares Meias Invisível Esportiva Algodão Original 2026",
         "preco_de": 25.0,
         "preco_por": 15.0,
@@ -2027,29 +1916,6 @@
         "foto": "https://cdn1.telesco.pe/file/vCwcTNCVMPlSqwYeWjpovsT7zOhnRIPV4WdygcLd4trRnBHOlgDdO6Iw94VrRQXFq9u35lcv1dvaFd5RTC6fOqFo91tK-pH3iGMpfFzgoE3-k_LAW9574zwJcHGJnyKCjRu6jf3clKW6yzVmkjNTzxRKycTqAJeO7_2G2DDJWBr56kd5ZiQfxoA1YGKyxbT7JgKkuBBIxqFPx2fl1jftjRZCpQ09u_9EfvXEnXls49jT5wo4STlubILaxINGrWV0uYoxkx4_klGqftqBgEX2y-Ewta8PUdOMiqm5y47Df9JxEQKgs6hWyfk_KTwj_d_BI61egUh48e3W19ewnmcvDw.jpg"
       },
       "quando": "2026-12-19T03:30:22.148961+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 4 Cuecas Zorba s/ costura algodão",
-        "preco_de": 138.83,
-        "preco_por": 52.73,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4245825844",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-cuecas-boxer-zorba-masculino-871",
-        "MLBU4245825844"
-      ],
-      "msg": {
-        "id": 229444,
-        "canal": "lobaopromo",
-        "texto": "SUA CUECA LARGOU DE VOCÊ E NEM AVISOU\n🩲\nKit 4 Cuecas Zorba s/ costura algodão\n💵\nDe R$ 138,83 por R$ 52,73 (-62%) no Pix\n🎟️\nResgate o cupom de 25% OFF no anúncio\n↪️\nSelecione Pix no pagamento\nLoja Oficial Zorba no ML\n👉\nhttps://meli.la/1Xo2v1t",
-        "foto": "https://cdn1.telesco.pe/file/TtfJIhsLpVmt4qHJZQ5q0dzBSEJILbmc1jO55BHWpq-HwqA56aGALyGaGPPZyV5evQ2W1b55rS--3RUUW9cdBcFqUR7w1htSRhwk_w1wyl8jEISbE6AcjaKYzC4rta3YEuF1eEb6OjmCXV5SkW5vQbOF9kPcBS7PMq-OgDm_bF5-_hfXS4i5aYvySOGidWYJkfO08hNMwRf7aWU_rP0BczmfmtyUsViludrLVlaNR2k0uAgNC3Zitn5rQZC6QUTs1XXGAwOvGsaNmtv9dFkI96UuNyHNN_z-WlW1Vp3fj0qbBFsqQqT1KFnrCAwzZ_Nq98zN34t44TrmSM9nxEB2nw.jpg"
-      },
-      "quando": "2026-12-18T22:20:26.532464+00:00"
     },
     {
       "dados": {
@@ -2265,6 +2131,29 @@
         "foto": "https://cdn1.telesco.pe/file/uoz58WJJGbWCv6ADXpKu5ZTZtCyr_SrRa_CBKenRwI1tP-yvfRX4CE4eqvtgetOWgxci2z8N-kKX4uH7pwGT6qm6yjwuRqKNuxUyApa131MHoLd6WnUisvBHU9QoSZ81pxChKemnl6QWnrQuomrZnO_cPIKk0DMlUwwjPaLsYBFDzWtckVC3dYFdGg7LfuNkWgwvYVmuFcWDA3Q26H7xdz7HbnTq5PgL_0PhVR5uY07dimC4YfE0y7i-oiuPLVOKpALTMPiaq6083AFGkQ_0OsHcTPCNh-eLXWU9jIS5AtobkDRW7qr00bMX9Tn-RbWMvi9DDfqtgPAAuqg9aKW3EQ.jpg"
       },
       "quando": "2026-12-19T03:30:22.148961+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creme Estée Lauder Para Olhos Advanced Night Repair Eye Lift",
+        "preco_de": null,
+        "preco_por": 460.0,
+        "desconto": null,
+        "cupom": "KITSDEPRESENTE",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5112622445",
+      "loja": "mercadolivre",
+      "dado": [
+        "creme-estee-lauder-para-olhos-advanced-night-repair-eye-lift",
+        "MLBU5112622445"
+      ],
+      "msg": {
+        "id": 73251,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCreme Estée Lauder Para Olhos Advanced Night Repair Eye Lift\nR$ 460,00\nhttps://meli.la/1NCm5yz\nUse o código: KITSDEPRESENTE\nCREME NOTURNO PARA OLHOS NA SUA ROTINA DE BELEZA\nSeu próximo achadinho tá aqui! Tem cupom e ofertas na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/lnbUOG64SVDEuJN4DJ4YkQ0hOkGighLqB-H7ocFwNQx3WDFPe712ylstaUY03agncr4yWJEH-KQ5sNMrpTxYA1E4o_CPx7FsB1jf7Qjq5Y80_NvZZP69vge84TNF7OZKdujI2TOQR2vgV5qsX1Gd-RuG8GtE_7FCMQhLHc1sEDoewKJIteTsA7M49jPTsFwJ0ppOPpcFl-pyEfPPAzXLSt6G7yWd-IfzUYsHJEMfGCLb9mOWbUlenG0lsm83jdUif2MrT92Scxb6pKR3MprlprOxwpBaBCAnirDsq7DMVMfjlRaiKE0UwaT5gQtXkH5T8bukZ5Et8C28EswPxXVnMg.jpg"
+      },
+      "quando": "2026-12-19T04:20:41.384432+00:00"
     }
   ],
   "fila_postados": [
@@ -2650,7 +2539,8 @@
     "ml:MLB54552549": "2026-12-19T03:00:27.590868+00:00",
     "ml:MLB61630221": "2026-12-19T03:20:21.544689+00:00",
     "ml:MLBU4854291855": "2026-12-19T03:40:21.911988+00:00",
-    "ml:MLBU4398972021": "2026-12-19T04:00:25.037545+00:00"
+    "ml:MLBU4398972021": "2026-12-19T04:00:25.037545+00:00",
+    "ml:MLBU1417690491": "2026-12-19T04:20:41.384432+00:00"
   },
   "threads_postadas": [
     "t01",
