@@ -5,17 +5,17 @@
     "cuponomia": 13064,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160530,
+    "nerdofertas": 160531,
     "achadinhos": 58483,
     "ninjaofertas": 46825,
     "ofertasrelampago": 62004,
     "ofertasdodia": 505032,
     "cupomorg": 612,
-    "tudonapromo": 115544,
+    "tudonapromo": 115546,
     "promodeal": 73245,
     "grupotempromo": 240508,
     "grupodepromocoes1": 203881,
-    "lobaopromo": 229625
+    "lobaopromo": 229630
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -396,7 +396,8 @@
     "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00",
     "shopee:23098647051": "2026-12-19T02:20:25.930782+00:00",
     "ml:MLB60854252": "2026-12-19T02:40:22.714736+00:00",
-    "ml:MLB54552549": "2026-12-19T03:00:27.590868+00:00"
+    "ml:MLB54552549": "2026-12-19T03:00:27.590868+00:00",
+    "ml:MLB61630221": "2026-12-19T03:20:21.544689+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -420,8 +421,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1187,
-      "aprovadas": 587,
+      "lidas": 1188,
+      "aprovadas": 588,
       "postadas": 2
     },
     "achadinhos": {
@@ -450,7 +451,7 @@
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1756,
+      "lidas": 1758,
       "aprovadas": 329,
       "postadas": 11
     },
@@ -474,17 +475,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6003,
-      "aprovadas": 2894,
-      "postadas": 196
+      "lidas": 6008,
+      "aprovadas": 2897,
+      "postadas": 197
     }
   },
-  "ultimo_post": "2026-12-19T03:00:27.590868+00:00",
+  "ultimo_post": "2026-12-19T03:20:21.544689+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -492,78 +489,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Ventilador de Teto Techstore LED Com Luz E27 Controle Branco",
-        "preco_de": 70.0,
-        "preco_por": 36.0,
-        "desconto": 49,
-        "cupom": "SUPERPROMO35",
-        "descricao": null
-      },
-      "chave": "ml:MLB46320912",
-      "loja": "mercadolivre",
-      "dado": [
-        "ventilador-de-teto-techstore-led-com-luz-e27-controle-branco",
-        "MLB46320912"
-      ],
-      "msg": {
-        "id": 229601,
-        "canal": "lobaopromo",
-        "texto": "ILUMINA E REFRESCA\n💨\nVentilador de Teto Techstore LED Com Luz E27 Controle Branco\n💵\nDe R$ 70 por R$ 36 (-49%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/2rrUuop",
-        "foto": "https://cdn1.telesco.pe/file/Kmsb8aQlNo8tsU6hg4kBd2VdOPp8td5P2JW-b7WVtQMcN5sTEwY5o5CF0gnr4LLi0Sum583gYCmkCUQcI2utgvD1g-U1AQva4VE4Dfs25RSHyPjAv31gO0GmP9akzn3gq9U42QTQI0dDE9IdyynPIybMzWPELs9FuK-oJAM2ID9SQ671li7PvqZ-cTR_b0ZRKRWXOS3cEOy_2m0UHgFNj3TuCtsAhi085kJaqVsEvn1QHU5WldHLsBbVTofPewAq9UoVo7PdlZ7JeJJ-0eMn2YYIbIYmLBe9T67fQMKdGebd1tcvaQ-TfXZrQ6ckUkJZ9ZfQQn89O5kc1D8Ygt24Yw.jpg"
-      },
-      "quando": "2026-12-19T02:40:22.714736+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Masculino Banderas The Icon Eau de Toilette 200 ml",
-        "preco_de": 359.0,
-        "preco_por": 146.0,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB1024693613",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml",
-        "MLB1024693613"
-      ],
-      "msg": {
-        "id": 229589,
-        "canal": "lobaopromo",
-        "texto": "TODO MUNDO VAI PERGUNTAR QUAL É SEU PERFUME\n🧴\nPerfume Masculino Banderas The Icon Eau de Toilette 200 ml\n💵\nDe R$ 359 por R$ 146 (-59%)\n👉\nhttps://meli.la/1xZp2DV",
-        "foto": "https://cdn1.telesco.pe/file/GCbuqjQb8C2CEGWdAy2ZH6_cmGPKrz33cylKWqD1KF5pJXUm5H39OLqKJoGdmp1dNITlB_CgHsHOTbXyqtzXe4WaE-s8O5PDvP-xr0LVWf9Csw3YNkFF9OR9ti2cHaD2CLSRt3Z9hqvcZub7OiOlsT9slbXjiD4AEhWtz2f5RjgGqTpTwKgwCuK-X6j6I75ZTx-41hCtb8r6CMxi42CIXM9bJRl5Zh6RxeqAMr8agOkYyv0ln7HoirY7LRLsBFoRN9ozNrUjDrwvqVGWM2qIqbgTNv7EYluxEkT3UfH_JY-3DyJAwsJsN1m5O9RG-ELGTbfERmL6Sj0y1DFl2K5yew.jpg"
-      },
-      "quando": "2026-12-19T02:20:25.930782+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whey Protein Adaptogen Science Tasty Gourmet 3w Em Pó Sabor Original X",
-        "preco_de": 400.0,
-        "preco_por": 199.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB61630221",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sabor-original-x-900g",
-        "MLB61630221"
-      ],
-      "msg": {
-        "id": 229542,
-        "canal": "lobaopromo",
-        "texto": "PRA CRESCER TEM QUE TOMAR\n💪\nWhey Protein Adaptogen Science Tasty Gourmet 3w Em Pó Sabor Original X\n💵\nDe R$ 400 por R$ 199 (-50%)\n👉\nhttps://meli.la/1NKVj3C",
-        "foto": "https://cdn1.telesco.pe/file/DX74Uh9CW5gf7Af5dSS9PI2NnBp5BG1_zkucgSrSX8PEBPtTYnUOx58elwsfkrd3AwPGVAfUO1MLFUbBWf6X1evwXmQXB_QMpeDDL4gZwT3_rrNOv941mSWYTGkcO00S67l9ppiFlI8sBNMZppc6bzb3tsGL9VfSeNtBOs5PSr6Kzc9uvIDI-ZzgiM1BsPKXg72iW4LAYMmKOiPdMJxn-pOkAXc7Aq4kEC55AswJm2LoUgi0cGKWaNtyOHxrnhNqr5C0dD0V2Jk7n1uzrUHoqMmZLcGoZ8-PBn8L63M29oVwnTLU5ZjMCLPj1ZNbY463aqxNQaymGeSRc-mAdus5Dw.jpg"
-      },
-      "quando": "2026-12-19T00:40:24.838846+00:00"
-    },
     {
       "dados": {
         "nome": "NIVEA Kit Sabonete em Barra Creme Care 90g (6 unidades)",
@@ -876,26 +808,6 @@
     },
     {
       "dados": {
-        "nome": "Marvel's Spider-Man 2 PS5",
-        "preco_de": null,
-        "preco_por": 110.02,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CHZ18WJW",
-      "loja": "amazon",
-      "dado": "B0CHZ18WJW",
-      "msg": {
-        "id": 73236,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMarvel's Spider-Man 2 PS5\nR$ 110,02\nhttps://link.amazon/B09hgjKoO\nO HOMEM-ARANHA PARA JOGAR HOJE NO SEU PLAYSTATION\nSeu próximo achadinho tá aqui! Tem cupom e ofertas na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/mIGTn12XZAhdJ_Cu1cHesN9-sIeGPn3u-ieJvC12RO-Ie27cVHjkOHW0t6TLJn5bP_Bbh9ZnKfVkq4QZi4waLX-uBgZ9TlOiDUS5jLk9D5oRoi8aHZ4lSb5Irv7qxVTR48tRB00-ngIdpUmZTZU_JDAyutgJm31OADKg-mfcD6uJusptonzBP8WSjFqKIGvrsKnq0nI7tjPQ9sZO7JaU_XHaKGSSioOyPs4Cnyfff1ipyyw-P2sOMmhCQD9LD1LDrRLJSP4FYDxx0XkKdJFYmCZ91E28fcMM1GspqjOfETW4lXsQJOUfdr5Hal4f2ojgDHFYRujqWXwC0XMcnaLdpQ.jpg"
-      },
-      "quando": "2026-12-19T01:50:45.469069+00:00"
-    },
-    {
-      "dados": {
         "nome": "Parafusadeira Furadeira de Impacto Sem Fio Bivolt 2 Baterias Vermelho",
         "preco_de": null,
         "preco_por": 148.85,
@@ -916,6 +828,26 @@
         "foto": "https://cdn1.telesco.pe/file/U-H3XjET1OZ_Qiq1r3sXz5QG_ydUXaj3H7F7IuApY5paJYQFaLqMgvHDHiheldP8j-fosgY7vFnXIDxS_tKFSylnsc2lJ7yDPcXUAzUx599EcOcJz-VhVBjVFFmQKNkLimUz42rKHoaeyaIrblGVGYi-b1abwhRF2kHxKmFXoZzGkPxhcc2eJGwdixAbf6T4O6gSqp80Z61MvtIcwoPIxh_NMONx-frRfvvx2z1qQuqax6lINDoiAx0OfjqXYaDWBRmzWz-lTEhnQiwJ83fdWvtsWiO5wx0zpESkmhi8egjgqm1LOo-H3KrnkFuDZAIW-s3G__VikLg5VH9XCuPyEA.jpg"
       },
       "quando": "2026-12-19T03:10:28.599195+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Marvel's Spider-Man 2 PS5",
+        "preco_de": null,
+        "preco_por": 110.02,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CHZ18WJW",
+      "loja": "amazon",
+      "dado": "B0CHZ18WJW",
+      "msg": {
+        "id": 73236,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMarvel's Spider-Man 2 PS5\nR$ 110,02\nhttps://link.amazon/B09hgjKoO\nO HOMEM-ARANHA PARA JOGAR HOJE NO SEU PLAYSTATION\nSeu próximo achadinho tá aqui! Tem cupom e ofertas na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/mIGTn12XZAhdJ_Cu1cHesN9-sIeGPn3u-ieJvC12RO-Ie27cVHjkOHW0t6TLJn5bP_Bbh9ZnKfVkq4QZi4waLX-uBgZ9TlOiDUS5jLk9D5oRoi8aHZ4lSb5Irv7qxVTR48tRB00-ngIdpUmZTZU_JDAyutgJm31OADKg-mfcD6uJusptonzBP8WSjFqKIGvrsKnq0nI7tjPQ9sZO7JaU_XHaKGSSioOyPs4Cnyfff1ipyyw-P2sOMmhCQD9LD1LDrRLJSP4FYDxx0XkKdJFYmCZ91E28fcMM1GspqjOfETW4lXsQJOUfdr5Hal4f2ojgDHFYRujqWXwC0XMcnaLdpQ.jpg"
+      },
+      "quando": "2026-12-19T01:50:45.469069+00:00"
     },
     {
       "dados": {
@@ -1005,6 +937,29 @@
         "foto": "https://cdn1.telesco.pe/file/PPJkl0ReXbAi6iXNXwFb8DNnv7dpBLuCMAcRvX_6Hrjz0OLN0v2jb2-BZYsHkgdwLUk2yjc4RT2xnQSxfNEtjdlYyPipQx2TWHF2EAL31dfEd0WnRAezGnA0ajw1OG6Xl-VD-37joQdwY_5NZo-kz6zxrEG5JAnm_-F08kRGKJifJwFUSeSE2r8tLLiKX5XYUcRuTH5GjYMJDE7PPZsfSGHYX3-cSRP5JEK03snJiHwZ9VzIWXyh7HJ9LCa3TEIdXzNcla4VTBowuLsN7c1hVd6r-_Hbgz2-OXQ9llkmzzeI3Ez0nXB00AyfPx54NGNltrCp6057OsUkVrCcAj0PJg.jpg"
       },
       "quando": "2026-12-19T01:10:19.600433+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mesa de Cabeceira Nicho de MDP Brovália",
+        "preco_de": 200.0,
+        "preco_por": 55.9,
+        "desconto": 72,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB22753557",
+      "loja": "mercadolivre",
+      "dado": [
+        "mesa-de-cabeceira-nicho-de-mdp-mesinha-quarto-sala-decoracao-brovalia-marrom",
+        "MLB22753557"
+      ],
+      "msg": {
+        "id": 229629,
+        "canal": "lobaopromo",
+        "texto": "CELULAR NÃO PRECISA MAIS DORMIR NO CHÃO\n🛋️\nMesa de Cabeceira Nicho de MDP Brovália\n💵\nDe R$ 200 por R$ 55,90 (-72%)\n👉\nhttps://meli.la/1CRg2b7",
+        "foto": "https://cdn1.telesco.pe/file/d1E8o37w_fHrsARiv5R5aN0vA-ZhrZWIqQHOHlavSc8-Bivb2HfhX0g8ciu6b2RFrMqNDIFVOJy3x1st0XnDPbe763e98GQ4fzJJrlewMG96xoFCuG0DINi0_nWEmkBr4QkrkhFzuBO6HjQ34hLqb_wxi2m2X7HFwjA8Hx7N_HtEBC-cDQsDqWADRLEh6bdGDXWe2xZtmGGapHSjlueDRknxHll-RkGlBahAgntxHxSND9YIe3txUyDGgRbLU-nSpuLnP-9qIL7KlT5fEw-qTy7Kukw4f6vAeqPqiwXBXIJ4Feg0zwD_KvnqacxiGEqIH7f1-ISOcMfA5EhIRdTDkw.jpg"
+      },
+      "quando": "2026-12-19T03:20:21.544689+00:00"
     },
     {
       "dados": {
@@ -1407,29 +1362,6 @@
     },
     {
       "dados": {
-        "nome": "Banqueta Puff Redondo Reforçado 43cm com Pés  Palito",
-        "preco_de": 119.92,
-        "preco_por": 43.17,
-        "desconto": 64,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22494345855",
-      "loja": "shopee",
-      "dado": [
-        "1314781785",
-        "22494345855"
-      ],
-      "msg": {
-        "id": 203809,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nBanqueta Puff Redondo Reforçado 43cm com Pés  Palito\n💵\nde:\nDe R$ 119,92\n🔥\nPor:\nR$ 43,17\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6q39q7fDYm?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/JoyArCaHGcy8w0gLyAcOe-pnXpXkNaWzoIlxEDR5LGgnfRn4v4R-6YO09TC81UlOC6hVVecbCsJTtP_YnbT7d5iDfHUokqyrAoqtItuOjeM9nOaS1hoIXM7TXya2-XdyVZwFdVk8up2mtJ500bac1okvi0dAEznjTYYFHo-ud0-RO6KIbjdVU99nG2CAxhyog01SFJAadmQ4lriG4eYmZaSd6q8ygJXrgfTewGsMM2KX9zXPpf5rUe5MI5JPPFCxUbADgzI4imurDuok-m8F1A5naZDI-Q7fF5w_C5PTFlGec3cKanW5RD4matrjFfsRDz9bI7fD7vuLyWzj_yNibw.jpg"
-      },
-      "quando": "2026-12-18T21:20:17.940906+00:00"
-    },
-    {
-      "dados": {
         "nome": "Cordão Pisca Pisca Natal 100 Leds 8 Funções 10m Fio Verde",
         "preco_de": 49.9,
         "preco_por": 19.46,
@@ -1519,6 +1451,26 @@
         "foto": "https://cdn1.telesco.pe/file/XECLH82j8lu0oPxiH1SqRcU5-jWfAmq5IvukRwdRtArU9IsMm19QcRTMPUFtC7FPlpvu0xN4AuWQqQua-rce9B-A74KznAQDsoYgPFZ5w0nUMZ4A6NwEDVcB80a-fAhNocnUHZmdizohXY3OSeedip2S7hyNRN3p9rWdAZf65_TYCeRs_9w-t0z14n-ZY1Z1YqKf75QB9-vv1-lGhIzFNsSHEdqV8JVpSk23uOk4nAlzAjlx-UV-qUtEeU3XwkDMKhtrEzlCXGSzBXWQYDNytYMMLv-llPVULygZuRkS9jgHkU5hYEAtZk_eVAlppzGmSnz_DLFOzmDcIc4GhBTP-Q.jpg"
       },
       "quando": "2026-12-19T01:30:25.023901+00:00"
+    },
+    {
+      "dados": {
+        "nome": "INVICTA Mostrador masculino Pro Diver 43 mm de aço inoxidável dourado e quartzo PC32",
+        "preco_de": null,
+        "preco_por": 217.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DJCJ2HVL",
+      "loja": "amazon",
+      "dado": "B0DJCJ2HVL",
+      "msg": {
+        "id": 160531,
+        "canal": "nerdofertas",
+        "texto": "➡️\nINVICTA Mostrador masculino Pro Diver 43 mm de aço inoxidável dourado e quartzo PC32\n✅\nR$ 217\n😱\n😱\n🛒\nhttps://link.amazon/B00c2MQiv\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/J6F26-1f1NCk5bYDLEHo2JyxdhKjfPNHSSWLCONm4LCvJy5OMtlbVsyajKQFG-YNTtpK0YT6dxky0zHcRt_T0wKsWtE4iP_25WQGGR7fPWyaNCm29pM9qLE0DlBsbF2vo212K--GrXmJcRruU-8kdOlsHx5_HjzbUToPUWd6ux9XDsggXjrZHTU7d0ekVIQwZobjiRMgA_-a2u9qk-5ZlFNv0xPOFcWepXxVF_Nha99AYctppMYH1wHEJQERWFprwQbmC9n-2ncss788dVFKxd4kPpSBCbiDA_4ydapUuZ_-dDPDqlLmE2DcxjbutAnEUspR7SloTewjBp1cmZM3fA.jpg"
+      },
+      "quando": "2026-12-19T03:20:21.544689+00:00"
     },
     {
       "dados": {
@@ -2050,6 +2002,29 @@
         "foto": "https://cdn1.telesco.pe/file/TtfJIhsLpVmt4qHJZQ5q0dzBSEJILbmc1jO55BHWpq-HwqA56aGALyGaGPPZyV5evQ2W1b55rS--3RUUW9cdBcFqUR7w1htSRhwk_w1wyl8jEISbE6AcjaKYzC4rta3YEuF1eEb6OjmCXV5SkW5vQbOF9kPcBS7PMq-OgDm_bF5-_hfXS4i5aYvySOGidWYJkfO08hNMwRf7aWU_rP0BczmfmtyUsViludrLVlaNR2k0uAgNC3Zitn5rQZC6QUTs1XXGAwOvGsaNmtv9dFkI96UuNyHNN_z-WlW1Vp3fj0qbBFsqQqT1KFnrCAwzZ_Nq98zN34t44TrmSM9nxEB2nw.jpg"
       },
       "quando": "2026-12-18T22:20:26.532464+00:00"
+    },
+    {
+      "dados": {
+        "nome": "NIVEA Q10 Sérum Dupla Ação 30ml",
+        "preco_de": 85.0,
+        "preco_por": 45.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB39344913",
+      "loja": "mercadolivre",
+      "dado": [
+        "nivea-q10-serum-dupla-acao-30ml-tecnologia-anti-glicacao-que-previne-e-reduz-ate-as-rugas-mais-profundas",
+        "MLB39344913"
+      ],
+      "msg": {
+        "id": 229628,
+        "canal": "lobaopromo",
+        "texto": "VAI FICAR NOVINHO PRA SEMPRE\n🧴\nNIVEA Q10 Sérum Dupla Ação 30ml\n💵\nDe R$ 85 por R$ 45 (-47%)\n🎟️\nCupom: Resgate 15% OFF em\nNIVEA\n👉\nhttps://meli.la/2gJzzhp",
+        "foto": "https://cdn1.telesco.pe/file/drRvyNRqAOElXXHxRUZoO3Eqsy9E-LZoXVn3H0brYt6JECsVYso6aDh9hTPpL8fYKIT_SU4wcZPjT0-ltnX4uGVLMxB7VtBnatHYjTrvknEnisQ8PvncuyH2y4MGYbAEMI1zGVmFy98kkHwJ1qHkggQHLOJ_SwQglYK3Tb1dD-2RQccZxQdUICAJTHw6nEMu9aSGiZ9jQ4wNacgCM_3sAj1irpeqGcsxImHr-rirYEG4bzxK66zdNZ4JHPSyPQU1FsENFm_POnQt_flc866KoYrzZ634iL7HFyNE9wXqDpsa_kpEiJTSSCWwmvKlj4I6XJgq1USDiy7GvlpDzb5ttQ.jpg"
+      },
+      "quando": "2026-12-19T03:20:21.544689+00:00"
     },
     {
       "dados": {
@@ -2653,7 +2628,8 @@
     "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00",
     "shopee:23098647051": "2026-12-19T02:20:25.930782+00:00",
     "ml:MLB60854252": "2026-12-19T02:40:22.714736+00:00",
-    "ml:MLB54552549": "2026-12-19T03:00:27.590868+00:00"
+    "ml:MLB54552549": "2026-12-19T03:00:27.590868+00:00",
+    "ml:MLB61630221": "2026-12-19T03:20:21.544689+00:00"
   },
   "threads_postadas": [
     "t01",
