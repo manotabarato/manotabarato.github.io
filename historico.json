@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46832,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505414,
+    "ofertasdodia": 505421,
     "cupomorg": 612,
-    "tudonapromo": 115635,
-    "promodeal": 73549,
+    "tudonapromo": 115639,
+    "promodeal": 73552,
     "grupotempromo": 240601,
-    "grupodepromocoes1": 204096,
-    "lobaopromo": 229977
+    "grupodepromocoes1": 204100,
+    "lobaopromo": 229983
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -444,20 +444,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3305,
-      "aprovadas": 1875,
+      "lidas": 3310,
+      "aprovadas": 1877,
       "postadas": 118
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1847,
-      "aprovadas": 367,
+      "lidas": 1851,
+      "aprovadas": 368,
       "postadas": 13
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3813,
-      "aprovadas": 2234,
+      "lidas": 3816,
+      "aprovadas": 2236,
       "postadas": 29
     },
     "grupotempromo": {
@@ -468,14 +468,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3976,
-      "aprovadas": 2047,
+      "lidas": 3980,
+      "aprovadas": 2050,
       "postadas": 84
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6355,
-      "aprovadas": 3083,
+      "lidas": 6361,
+      "aprovadas": 3085,
       "postadas": 216
     }
   },
@@ -495,6 +495,52 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Mochila feminina, ideal para deslocamentos diários",
+        "preco_de": 198.0,
+        "preco_por": 54.0,
+        "desconto": 73,
+        "cupom": "MEUDESCONTO",
+        "descricao": null
+      },
+      "chave": "ml:MLB75536050",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-feminina-ideal-para-deslocamentos-diarios-viagens-e-estudos-impermeavel-reforcada-com-capacidade-para-portatil-24l-preto",
+        "MLB75536050"
+      ],
+      "msg": {
+        "id": 229982,
+        "canal": "lobaopromo",
+        "texto": "SUA NOVA BOLSA DE GUERRA\n🎒\nMochila feminina, ideal para deslocamentos diários\n💵\nDe R$ 198 por R$ 54 (-73%)\n🎟️\nCupom MEUDESCONTO\n👉\nhttps://meli.la/1wLTx8W",
+        "foto": "https://cdn1.telesco.pe/file/tbZ4gQjBLMPQ0un-F80MW7abDbJybgc55R4b7NZm-ZYaJkUrBDeNh4DZCn9FmE4eyJVh8DoalK5RcldG2E-wCeADvOOtPOxNlOw6bcgpf5HSaQAERu5P2Sk1V52AICnX_GlqhSym8S78qOXrRzMvoVbdQNRX6hE1JUTzTMEivmCZZKE0VdP3e-rJw-k-r-30gx1w6r-FkTW18UyiSkq9OWD8VapP0pChzVnSrYJKruej5Lb6rcpUsMN3h5vY1KN0JYDWmY3IYXBJGPuJu7Jel3jijQdXq9CRr2WdERxCwMxhtSy1lol9JrjzXkgBkozqI5MSxnHrWF05Nn6AcGdHmw.jpg"
+      },
+      "quando": "2026-12-19T21:30:27.613657+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mochila Couro Masculina Impermeável Reforçada",
+        "preco_de": 100.0,
+        "preco_por": 47.0,
+        "desconto": 53,
+        "cupom": "PROMOFLASH15",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3867748633",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-couro-masculina-impermeavel-reforcada-notebook-usb",
+        "MLB-3867748633"
+      ],
+      "msg": {
+        "id": 204099,
+        "canal": "grupodepromocoes1",
+        "texto": "MOCHILA REFORÇADA PRA LEVAR SEU NOTEBOOK\nMochila Couro Masculina Impermeável Reforçada\nDe: R$ 100 Por: R$ 47 À vista\n💥\nUse o cupom:\nPROMOFLASH15\n⚠️\nLoja verificada no ML:\nhttps://meli.la/2VW58Zn\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/DnARyiCgxOuoGGhiTibAXCNmLzRWCU5M97A2ojCzFvjdK2TUi7tG6of_3qrYYa60irP1H9aDGvzcjbjEPOFtLKiDX6dzJZ4HVCRVLkiQx-qlzzQa662W93TVvbysOVls4LPfdogrMF_jtBR8gnCXFEMA6Jp3Hbpv9xbuM-lECeH4Qmv4Zbk4s49vB7BZm7Pw14VAxFKVQYU5HT9N8FfdmC19IIIPuTMopCewxW0a6hEggN6b66r-l3y0Cw-K1xgC04etnmRT_OM5ynLn6E708axzperj1BjtwP5eUxsTfurtKjdFeZ5q6iLr65d9d1Ck7y93sLCN77zMY5DuzmNlHQ.jpg"
+      },
+      "quando": "2026-12-19T21:30:27.613657+00:00"
+    },
     {
       "dados": {
         "nome": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes",
@@ -658,6 +704,26 @@
     },
     {
       "dados": {
+        "nome": "Mouse Vertical Ergonômico Logitech Lift",
+        "preco_de": null,
+        "preco_por": 249.9,
+        "desconto": null,
+        "cupom": "20OFFAPP",
+        "descricao": null
+      },
+      "chave": "amazon:B098JK6G5N",
+      "loja": "amazon",
+      "dado": "B098JK6G5N",
+      "msg": {
+        "id": 15769,
+        "canal": "achadosdotb",
+        "texto": "💻\nMouse Vertical Ergonômico Logitech Lift\n📉\n34% OFF\nR$ 249,90\n🏷\nUse o cupom\n20OFFAPP\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/g1l\n✨\nDesign ergonômico vertical de 57° que reduz tensão muscular\n✨\nCliques silenciosos para ambientes de trabalho\n✨\nConexão versátil via Bluetooth e USB Logi Bolt\n✖️\nCompatível apenas com mãos direitas pequenas/médias\n✖️\nPreço relativamente elevado para um mouse",
+        "foto": "https://cdn1.telesco.pe/file/jEUwmU80kIkBpmuX_I3zwZwX2cimtP1zW5q2mTxUzhar-Wl5VtDjFi0aGTH3X2gir5F_yhV7tZlhXdGMlfQHV9I__D1XL62tw36iJSGIfPBotqa9ti-492MfYgiNLhWr46HIDhH_BgyyBNWbrkY4GuqPY4_ieTvt0HB4Q2LA64j3mJ67QHdZGy9SoGJNZcUw9fARcCbCkOgucphpybW-7IlNHyrnKOwEzC9GGhR9KsgjanWCrbGtqFv3OGicNKPFQ7ua8ZWvO1oT3nRuIlfLr7K4G37defbZyg9tlV5XxX94J1xlIMZMRnOhbbYjCO_waRUzVol6vnRNO2RDZjw5Lw.jpg"
+      },
+      "quando": "2026-12-19T20:10:27.766178+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
         "preco_de": 899.0,
         "preco_por": 507.0,
@@ -678,6 +744,26 @@
         "foto": "https://cdn1.telesco.pe/file/PKaxJRHA6AS5MmrxIgyrSAhdIJLi8Lhc4SK5t04X1a0wIX3_JFDd7utTlXA5wRnTozr_nbFNioaSr-AAheWMFQwThpxgM9uGImURUkkY81f_0oGnIVc4Je23hP59XlAHbiB2urA2X45FFYyn4ZvSXHwb-_T-cjH_iPxUv5V9AM1Xu3yUfk7UdR4LyuyI7LJUdaxli91dCdCtIR0MAmQNu5SX63859E8GG1llxfOx0no7Ky4kEXdfoP8A5XbCcef0HJeQ_wgU511Z_qM2M9enqgHaVfRpxoBzfDcbmtWqbC_tk3-zJSQ8RfwjOszWGcEIrOfvldE95bJvcpcYHUTFlA.jpg"
       },
       "quando": "2026-12-19T19:10:24.612636+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Philco Churrasqueira Elétrica 1200W Antiaderente Gold PCQ10A - 127V",
+        "preco_de": 189.9,
+        "preco_por": 134.38,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FDDMV73D",
+      "loja": "amazon",
+      "dado": "B0FDDMV73D",
+      "msg": {
+        "id": 505288,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPhilco Churrasqueira Elétrica 1200W Antiaderente Gold PCQ10A - 127V\n❌\nDe: R$189,90\n✅\nPor: R$134,38\n🔻\n29% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B05UV8vvV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/BtVFA0_4WESUpAF68caNar40mZ3JVrbXflrZAOFXJQ1QY-JNlhmtAhJ1dSNjv7LiRB07DDFh1uDL8r7k3YgmCr_SBglrEMvAaHx8oYLHRzNcKjbOc4_qzUD17QvLrqmCnQbBSw05O0orFuBw9mrnKQWx1dVAByaNF3MyXZQthk2Asfx-h72seoWkwRyyrFs90cXJRQBbyYsykF_hQh5Nz2H3n2LFJ750pf88uVMmevuV5tJc-OCYE8WYz8oQaplcsryzd1F8CmmPi4Hb4hTJ01UjYrb2bVDhEiszSVRj6jGZAQYxBqf1k1NxqQuGxElzumS_fRSkDrWtmzbwdAMOEA.jpg"
+      },
+      "quando": "2026-12-19T17:50:25.518139+00:00"
     },
     {
       "dados": {
@@ -724,6 +810,26 @@
         "foto": "https://cdn1.telesco.pe/file/MdtEUedMUchv36YFwP_Am5BkULicqgS4VGmJ8zzvmuSX5W1cG7YC3ttU_5Vm28HsSUNQUdW_AX5MNtYzOM57YcrXh4IdtAYmCsmioRJkN20Id1EEZ5ye9ursZadSmRSjX7ZZCSQbh-S4WXIqWAe6gZvQA6VsJDNXOKMKaatyheBC7TAuLyb5ZCmYcrWDQrLlsN0_-XkzktIK5jiZ7QPML1_lazjW4AufSwJ38I2jvYPcP14SxOlsKt_J4pDuSrthrEl9dIkcqDoG708dYvnJ9tcGKkzjfe_CBZYLCHVOB7Hfw2hZm3Px7sfIyMBvmYF7Ihbaf7b-XsPhQWtCvxhooQ.jpg"
       },
       "quando": "2026-12-19T16:40:22.656518+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO",
+        "preco_de": null,
+        "preco_por": 79.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0C7KBJ6CM",
+      "loja": "amazon",
+      "dado": "B0C7KBJ6CM",
+      "msg": {
+        "id": 505408,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO\n✅\nPor: R$79,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0azkSwdO\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/G1Cuk-QJmDnxV-DhNYkG5MwK_phPF1-1ZRplpaebDUighGEJPT0_5-4JH8qk57yZXlKidZCvp1xKsSNMuHJqQkb88OqJPwrHCwHBHtWWzpUca1tCGPB05xrItBcc4Jawnjuc-pQeezjMnp_w5K_1h8Ar6qbXE9tLzBG7E--FYhzhqGZC4Sm5w4aujWTttmStTSaN131aajiu8lftGDu5q0lKD0PxNECZSqVh9lL-1Siw4i1BMPtAuSUuq3xi7i7TJjBnHYwK0segUbYoqPV1x8dowSDbgfjxKs-UWVO0MJ9u-H7554HzxOdAePwdR5rSJH643rpkZoJX910-KI9QVQ.jpg"
+      },
+      "quando": "2026-12-19T21:10:20.211370+00:00"
     },
     {
       "dados": {
@@ -796,6 +902,26 @@
     },
     {
       "dados": {
+        "nome": "Gran Turismo 7 Edição Padrão PlayStation 4",
+        "preco_de": null,
+        "preco_por": 105.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09HTF5CXT",
+      "loja": "amazon",
+      "dado": "B09HTF5CXT",
+      "msg": {
+        "id": 160559,
+        "canal": "nerdofertas",
+        "texto": "➡️\nGran Turismo 7 Edição Padrão PlayStation 4\n✅\nR$ 105\n😱\n😱\n🛒\nhttps://link.amazon/B0e9mjNAF\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/gDovY8r7gHWpkrAIDmJdwe_agoRbVKV-fcbtHYpe_142UzrPUKVoGBx3ilnWbAcN0UfdNZDQ7Czp1J-tPc9lhSStoS8doQOKb3-jg28-SONhnd3R8_GYE94kYrFEVIYoCNkdDid7oG2pP_qIvBl3QJLZ_azbKggMBBD-f02r68m-AguOn6bNsJnmF3E0zTGnEObt5Q_Bq77r-HDbHGRb_O0_PYaa3BiDbV1Q0mOsH545Ch7joP-9U92WbOp6JluadY046eGWDeIkUOW_h1FDLCTmD2Vim-PyeZ7ie7QVkxTqks6xFavNiTL6G5CEbnzDUZBKAsZmyKEe7Wn_I6ufTA.jpg"
+      },
+      "quando": "2026-12-19T20:50:23.733081+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Feminino Adidas Break Start Low (34 ao 38)",
         "preco_de": 399.0,
         "preco_por": 233.0,
@@ -816,6 +942,29 @@
         "foto": "https://cdn1.telesco.pe/file/T41cDrhjJuqhH_QGKPpMDF-1UaFiEzgw_3-2JLklx8sHYPEBwhgjCVC_zRUTq6nhahxpbDUISAv1-KLgrMWSYsChlpGcKVDyqTFx5jbY-cyHW-2HMh4-3Y1LHTUthCyYR5745VBgfzJ2nAaCgDXdJZkvxvhJbP_JMEK80prBnUm4T8ALfZRBszwSPuo9Hhxj5yvfbNuHEWrg0-aOFiq78vjTk_MC4whoBXqePnR6NDnOwTz7aPJ7MxpCGAIit7b9SvafbLMVXg5P4pKu2j_N5o8DjipfWqqDUDpAgx0D7MkIj9pacar08X678jIBP4r1G840EnGLFRg8EyKnf34-lw.jpg"
       },
       "quando": "2026-12-19T17:10:22.114968+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Almofada  Refil de 45x45 Enchimento Silicone Macio Aumofada Fofinha Antialérgica Lavável fabrica",
+        "preco_de": 51.26,
+        "preco_por": 19.99,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23299161447",
+      "loja": "shopee",
+      "dado": [
+        "1501549541",
+        "23299161447"
+      ],
+      "msg": {
+        "id": 204048,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nAlmofada  Refil de 45x45 Enchimento Silicone Macio Aumofada Fofinha Antialérgica Lavável fabrica\n💵\nde:\nDe R$ 51,26\n🔥\nPor:\nR$ 19,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6L6ugAaOMF?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Uj7kzVO5enmpt1bsmASD6mDKOxeEz61IQ4I1glKQY0iWb4BE2QWxqx1wp__7-kHH2BLERrFVAWcPfoRcangHrExxzSUd6yl3ieA6iqq-O_ofsPNaJWnEl35mVuXcmPUs9s2BvWYcxUsk2QbA3ftpB7qD8wFHsldXQhk_tdoXC-kNMk7J2JQN05uu6f_zMCY-1L3Sd_nBSfD7Au0Oxst91XJ7se-koE4thvLhvgcCPwlF6HV94rmWdwJJ9T_7PG-XZKNnueKp4EauSdMCO2yOA-FsD3CIjHscK22S5PKqkh-jSlaAoj_bQPt7PNrzQtMiBH27qseu9i4-Eg4KiCuDIg.jpg"
+      },
+      "quando": "2026-12-19T18:50:35.044238+00:00"
     },
     {
       "dados": {
@@ -888,6 +1037,26 @@
     },
     {
       "dados": {
+        "nome": "Stellar Blade PS5",
+        "preco_de": null,
+        "preco_por": 294.49,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CZ7CDRSV",
+      "loja": "amazon",
+      "dado": "B0CZ7CDRSV",
+      "msg": {
+        "id": 73525,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nStellar Blade PS5\nR$ 294,49\nhttps://link.amazon/B05LDJdOT\nESSE JOGO DE ESPADA E COMBATE PARA O SEU CONSOLE\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ss9bIFMRcEcsnskF9_j9h86ry6CWlpK1rKdo_O_5HGazwYm694bbV0E8RSvsjB1kP-rBz0hOTQuyhUEBZmO96qnrOWmorpmjj_46atXliS-pQ7l68XcUetKqORdhP_ijgZIzdkkBITzv8KJdNKhzt8rR_0lbOlqGn-NMJGFTxSc9M_G-Z8ytmRpm84H2_kjQz1NqjN4WvwVPKQG7AfutKRPmMFuVB-M7-lBnTNXIoFOynIW7dHO9wNwLeUgcvb2K0zcMiIN0yExDfkdQsikzIa3v48wC0gnsZ7tifTm6Uf8fI4wMUodHU6IQTIew-DgVDs04HjiTW8JpdYFLljM0vw.jpg"
+      },
+      "quando": "2026-12-19T20:20:18.209856+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Árabe Asad Lataffa 100ml",
         "preco_de": 299.0,
         "preco_por": 182.99,
@@ -908,6 +1077,29 @@
         "foto": "https://cdn1.telesco.pe/file/vUh3Yf9JhRQOmBB3WC_Br5pXhvn_OTKQASLjG_yHD3P8DTnRZuINvIAHhE-hvXIcuRb5bgXU3LXjk7N6WWrPd8wFuDEbFMY_vG3HVemZPdfE0Tdcs7JLrQjQTOxLJwH1jqdg7Qg8GLncMJeTBsVdAcxjMqpArF5MCUFEjMLDi1feuyTS1YAIkIJ4zX3zI3EI1IFPJMuyyEeY0TarMw2wwY-7L0x8Iqf3tbY2s2y5Xfrj2xf3FNO7LDiPQ2OQQKsqT3WSK2luQSvvza1tj0dWF7jJpWUnQkAcpntkT1Pz7vqekeaaZlq27ktAUu_g8qmAY0RoRkocEcW9b_Nla6pPJg.jpg"
       },
       "quando": "2026-12-19T17:30:20.984904+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Headset Gamer Sem Fio Attack Shark L90, Bluetooth, High Fidelity, Branco - L90",
+        "preco_de": null,
+        "preco_por": 242.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58270475786",
+      "loja": "shopee",
+      "dado": [
+        "1930141978",
+        "58270475786"
+      ],
+      "msg": {
+        "id": 505361,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHeadset Gamer Sem Fio Attack Shark L90, Bluetooth, High Fidelity, Branco - L90\n✅\nPor: R$242,00\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6L6uji0jTc?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/rJW4w-eQKS_3qjesKDNYvADvqux6r8kKnViQeu2gNvIMahKf8jZg3PMR_AeQjn8BtGRtjoWx4-sb1lky2yzJO9Udigk11tYLZKOSdR69LQXBECoNe078YsT3vYBz0ewhATRI3LCOGscdOAbtvVqS4BD1XJFMLRpMRpQ-DKZcniu1T_toEtySKGaq0JVOLNjFdiRT4vcyBfcjJgifeW9bCW15vnLputVu0w10SzcE0orL49RFmHYAPDcrs8S85MrIhbcmx4TUpPZR6nihtDEjgrnJz0XraqaqXnU8AlzG3z2wPkEW-nrWpfVwu-IcD-Z7gyLNkGJqHnWRYKQzohBHOQ.jpg"
+      },
+      "quando": "2026-12-19T19:50:23.440331+00:00"
     },
     {
       "dados": {
@@ -934,23 +1126,63 @@
     },
     {
       "dados": {
-        "nome": "Mouse Vertical Ergonômico Logitech Lift",
+        "nome": "JBL Quantum 100M2 Fone Gamer com Fio Preto",
         "preco_de": null,
-        "preco_por": 249.9,
+        "preco_por": 138.0,
         "desconto": null,
-        "cupom": "20OFFAPP",
+        "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B098JK6G5N",
+      "chave": "amazon:B0D6NLHV8N",
       "loja": "amazon",
-      "dado": "B098JK6G5N",
+      "dado": "B0D6NLHV8N",
       "msg": {
-        "id": 15769,
-        "canal": "achadosdotb",
-        "texto": "💻\nMouse Vertical Ergonômico Logitech Lift\n📉\n34% OFF\nR$ 249,90\n🏷\nUse o cupom\n20OFFAPP\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/g1l\n✨\nDesign ergonômico vertical de 57° que reduz tensão muscular\n✨\nCliques silenciosos para ambientes de trabalho\n✨\nConexão versátil via Bluetooth e USB Logi Bolt\n✖️\nCompatível apenas com mãos direitas pequenas/médias\n✖️\nPreço relativamente elevado para um mouse",
-        "foto": "https://cdn1.telesco.pe/file/jEUwmU80kIkBpmuX_I3zwZwX2cimtP1zW5q2mTxUzhar-Wl5VtDjFi0aGTH3X2gir5F_yhV7tZlhXdGMlfQHV9I__D1XL62tw36iJSGIfPBotqa9ti-492MfYgiNLhWr46HIDhH_BgyyBNWbrkY4GuqPY4_ieTvt0HB4Q2LA64j3mJ67QHdZGy9SoGJNZcUw9fARcCbCkOgucphpybW-7IlNHyrnKOwEzC9GGhR9KsgjanWCrbGtqFv3OGicNKPFQ7ua8ZWvO1oT3nRuIlfLr7K4G37defbZyg9tlV5XxX94J1xlIMZMRnOhbbYjCO_waRUzVol6vnRNO2RDZjw5Lw.jpg"
+        "id": 73512,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nJBL Quantum 100M2 Fone Gamer com Fio Preto\nR$ 138,00\nhttps://www.amazon.com.br/dp/B0D6NLHV8N?tag=bsc034-20\nJOGOS EM SOM QUE VOCÊ SENTE\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/FVUG1Fvy7Lqg-nOS1cwnTJ13M3uc5wpeCvXwOVbloh7nLcmZwq9EpJsRGwYGV60emZY1nP-zDx_Gu4ZTjcyBwG-ilcIhhnsLo2w1By6fVkFhLeDeBnKVFqb7aKPz0e3n-FbdavrEZm4YE6vGk74dkPiWVdEhe06cclKNj0dLcwECjtJ5nbdaZZfFjye3VR_OQKqa--LMk7RFmEa8zgfQTznfmshoHinEoRqYFbK876AW6t3gHLdYSFaA_e8ZdcMNadC6GGg7ZObtHKUfYMXHdzkZvJPrbgt1LEOZxYyPQP7kCAeckVB3Pmwh6Op596sA169KSBMczcrTie4wahxZQg.jpg"
       },
-      "quando": "2026-12-19T20:10:27.766178+00:00"
+      "quando": "2026-12-19T19:30:25.788588+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Teclado Mecânico Gamer Redragon Valheim Switch Brown",
+        "preco_de": null,
+        "preco_por": 172.19,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DG6HGF93",
+      "loja": "amazon",
+      "dado": "B0DG6HGF93",
+      "msg": {
+        "id": 15760,
+        "canal": "achadosdotb",
+        "texto": "🎮\nTeclado Mecânico Gamer Redragon Valheim Switch Brown\n📉\n24% OFF\nR$ 172,19\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/eib\n✨\nSwitch Brown tátil para melhor feedback em digitação e jogos\n✨\nIluminação Rainbow para estética gamer\n✨\nPreço competitivo para teclado mecânico\n✖️\nIluminação Rainbow fixa, sem personalização RGB\n✖️\nApenas conexão com fio (USB-A)",
+        "foto": "https://cdn1.telesco.pe/file/DYmFhKrIoNrA5zX2zxCvorvtaZ1RyR3U1bsA86I67E6eQ_bZabhScYnPwXycz2z8S_a_v454aWF1CLhdTT43SQHxE9CIiO1OCEwql02KebTLxJL9FsG6a8To1D0N8cSE_Ru29vFDWO8nVj8prNJoU_HOGeDGEDuBeHWrnWcdmwazOGSRjOcRnKugwfslukEtRisS7NfcQeCLO8xlzasHnL0fBEg5wDyuYLZu-Y7-_QzYEqGmOzwi34lAXRBMPGEgJd5WcJ1zdz_XJANyG2lPJtgfniXdrhmRit11KubGggY7W8Qy3nQvO0DPC1EvlrJBmNZe8vz4DJbuGrWAW8KlYQ.jpg"
+      },
+      "quando": "2026-12-19T19:20:22.200092+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Controle GameSir Nova 2 Lite Sem Fio para PC Hall Effect 1000Hz Cinza",
+        "preco_de": null,
+        "preco_por": 179.17,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0F3D25PD3",
+      "loja": "amazon",
+      "dado": "B0F3D25PD3",
+      "msg": {
+        "id": 73506,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nControle GameSir Nova 2 Lite Sem Fio para PC Hall Effect 1000Hz Cinza\nR$ 179,17\nhttps://link.amazon/B0h7QaYy5\nJOGA NO PC E NO CELULAR COM ESTE CONTROLE\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/UN7ka-Ybk0e9sQMUQS9Eb_rLIXEOc4bFsVp9d733WHsFf3m3fV-AXnLBNQWhs3l6_FazHdj17BCV8hq_ZFc_ebHCT2viHn-xjzas9qWoAViayJAIy5hGfiXADdwO8_b1vCgyEhX3GheR2xNjq0FRMSEDlgjn8xm2mypkM5NhGRZxsi8-LCbD7pDfITTQrCrWpFA-AdUv4MvW0g4lfBqnb5vN2djpQOM09SSTg-Hj3dpf-PbFNLlI4JPmukxtE1jLaL-AkM3YCrwtOjeEyYK9CrIU3MU82PuG30idw4novvpYk2IiUvUVMwDtgeHx4q_kRvMdL0GNBfmTXGEEJ8iozQ.jpg"
+      },
+      "quando": "2026-12-19T19:00:39.248439+00:00"
     },
     {
       "dados": {
@@ -974,6 +1206,115 @@
         "foto": "https://cdn1.telesco.pe/file/pi4kOyvsz_sdlnhyzW8vGUqwNWmOtF4eSkkipmzr4yuwD72amyF1kHynQQnBv7xAeUP54Pkh4zrsC_iGbkhailoeowi51sguZRsg5XnaJB0mXah0uITdQi9mXqhyaF6ZffnailBcX98aZD9vsEWF_obAGH4O6KOSYj5CIyqbUm2HI2QzuGCoIP2BUlAbOq_6ZAJ2hOusw3PLJLQvLC1VHjzScc_gd-3ieGHBuYCTrtS1_vfW9fQo5hAC6HE4gzVlG3h9b8Y_9BHWnzHmJsB_qZmROymlUvmw78hndwAWH14UoA6UZPHRTOGEPeiXm6CXC_1X8hsaZ8f5aWiKx0qYNA.jpg"
       },
       "quando": "2026-12-19T21:20:21.018898+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Secador Esterelizador de  Tenis Elétrico Seca Tenis Sapatos 110v ou 220v",
+        "preco_de": 99.83,
+        "preco_por": 65.89,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:51807345661",
+      "loja": "shopee",
+      "dado": [
+        "395077017",
+        "51807345661"
+      ],
+      "msg": {
+        "id": 204026,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nSecador Esterelizador de  Tenis Elétrico Seca Tenis Sapatos 110v ou 220v\n💵\nde:\nDe R$ 99,83\n🔥\nPor:\nR$ 65,89\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/5qAdyV4l6r?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/pHmzqdR7S3yMTOT4h24DjpvWpjNB5sGj7iqwKTcDGJao7Q5VPCJhaR7Y3QzOPPnkiwXTZAsQfQ2sGp1Nb1igcLwHbQ-7ps_cnYjx7GW1__KNv58mRb21YxzNqgqjPZg6Ipw__vR_MYy5lP57VNaVl3URwnh773NHg8pN0uwIpMHmjNEJ4MYs1JEiG32mNKYbQBQV_kVr1_oCLcL-kVmE83utFLOcuDeD1M9TQ_mFX777OAGnVL_L99VEGpZ_nmFE33vdAc6Dfn1ZUcOwH2MYxeiePCFslagdQMBbqW14zrFgvOl4wcGckQBGWZ-5F0H7vQBFmf4I9Mu9qV7PYGSqSA.jpg"
+      },
+      "quando": "2026-12-19T17:20:24.663481+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mulheres com Deus - Devocional - Edição de Luxo",
+        "preco_de": 69.53,
+        "preco_por": 29.9,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:56759927250",
+      "loja": "shopee",
+      "dado": [
+        "482840775",
+        "56759927250"
+      ],
+      "msg": {
+        "id": 505312,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMulheres com Deus - Devocional - Edição de Luxo\n❌\nDe: R$69,53\n✅\nPor: R$29,90\n🔻\n57% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/80F8cqSiVg?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/b93m4RCsiT5DP2mxmlumeaPaioPYxzr6nHcoce2kzzvJUgmNAd9pQ-7NvFnS8XvZMug-U0BVrbXbgAefss8Gw_0DAT2j3OPtTv0IqpvFKzTTGrN50PEbQKs8j9Y8MT-IkCoXu2fnGx7Sfgxe0SqRym0MKWiye1AtpZjBKEH0wmrNwW83TiusVP7AZozMkxnqT_0nVaPjR9vk9Exg7sFeEMOprloHhWvEmK-t9ZcwO8JQ-uLaHPhxZXUrt8X_SbnFn6DkCkmtTqWin4ndMH8sVYM_SRycZQwE44ohpoLUJu5qtNgXYRbIb6rYCtYO6TuTAh2pCcItXWvu9UD4ZkSAHw.jpg"
+      },
+      "quando": "2026-12-19T18:20:26.880869+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Joysticks e gatilhos com sensor Hall Effect, evitando o desgaste (drift)",
+        "preco_de": 499.0,
+        "preco_por": 244.0,
+        "desconto": 51,
+        "cupom": "PRIMEELETRO",
+        "descricao": null
+      },
+      "chave": "amazon:B0D8JJRCJN",
+      "loja": "amazon",
+      "dado": "B0D8JJRCJN",
+      "msg": {
+        "id": 15748,
+        "canal": "achadosdotb",
+        "texto": "🎮\nGameSir G8 Plus com 32% de desconto para celular e Switch na Amazon\n📉\n51% OFF\nDe R$ 499,00\nR$ 244,00\n🏷\nUse o cupom\nPRIMEELETRO\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/5w7\n✨\nJoysticks e gatilhos com sensor Hall Effect, evitando o desgaste (drift)\n✨\nCompatível com celulares, tablets, Nintendo Switch e PC (via cabo)\n✨\nDesign ergonômico com tamanho de controle de console para maior conforto\n✖️\nConexão Bluetooth para jogos no PC não é suportada (apenas via cabo)\n✖️\nPreço ainda é elevado para quem busca um controle mais simples",
+        "foto": "https://cdn1.telesco.pe/file/DUnU8J-FA5JlMK-0HekdkxW3riOKxokQ2G3k6hiRJuWoxz0hhdP5UFw4iKlBnWTNgJ7SbGuY1SVwZy2uE6BhQeezr3Fe35ZTf-vggjNZstzR9E2c4-6wgdWgTjvVNrBtyu3Dpsdqiub9c7HWBaZvfmyfTMYIXtnaSHWC4NgHXtZdVDZYl5gHo0-6I2BdP4orm6XRE5NpBfEID7N7szrNSGMNoeuskDr7LIYRV39WOOcxm3Qtzyf1lvkxsLNPUCudzAAPSDNJs2udkhQMHgDGe8Gr-vB_Zoz8kD5SZ6X49zu7QanZWvZPBrxef0ZwUZgEP8qbboRryXG1BEh_OM9upw.jpg"
+      },
+      "quando": "2026-12-19T17:40:17.675548+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Chuveiro E Ducha Manual De Parede Com Desviador Kit Completo Yesop",
+        "preco_de": 348.78,
+        "preco_por": 135.85,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23092951174",
+      "loja": "shopee",
+      "dado": [
+        "464586953",
+        "23092951174"
+      ],
+      "msg": {
+        "id": 505261,
+        "canal": "ofertasdodia",
+        "texto": "💥\nChuveiro E Ducha Manual De Parede Com Desviador Kit Completo Yesop\n❌\nDe: R$348,78\n✅\nPor: R$135,85\n[no pix]\n🔻\n61% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/A00Cv67Aae?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/tJlNHsxPf2Dh-UB-jtWU_b4lLbuE96LE7OtDU2gtm1q33-n6mHmmhn_ehN98pcX6UZl25ko8IePN3nCYqxnMk2rQBJrBtyveOyNIfkmnEW2yfbUBALcW2qzWsg98clSL5L_fqelKg8fIgIzei-X5j2P_UQtG51ozenf-4MMIb8yD_9dq0o0NTDuJp6uo-yDndTnhpVTwHEeoW5xBfbEjgOFvAw5d1U57SuZ9YzFdyqeE1RiTcFhJAPF_gvnmKgS-TsClALbq9BAOTEODXWMfTDRN-8FfQdt24_7NPHaKgqK7fF0jDb5T6dX09ngO8KEQsIuHeNt9vTSoaJ0hBF6eSA.jpg"
+      },
+      "quando": "2026-12-19T17:00:23.926155+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Teclado USB Multimídia C3Tech KB-M10 Preto ABNT2",
+        "preco_de": null,
+        "preco_por": 19.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CZYLV8QB",
+      "loja": "amazon",
+      "dado": "B0CZYLV8QB",
+      "msg": {
+        "id": 15755,
+        "canal": "achadosdotb",
+        "texto": "💻\nTeclado USB Multimídia C3Tech KB-M10 Preto ABNT2\n📉\n23% OFF\nR$ 19,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/g48\n✨\nConexão USB plug and play sem instalação de drivers\n✨\nLayout ABNT2 completo com 107 teclas para português\n✨\n12 teclas de atalho multimídia para agilidade\n✖️\nPode não ter iluminação para uso no escuro\n✖️\nPossível baixa durabilidade por ser de entrada",
+        "foto": "https://cdn1.telesco.pe/file/qi8_zfngRJh5De_4wCpUc76uOrg3IiLkg-KXiqw-p2468gtE6ab8HhEDLYwDqeKLB0bCdQOF6zT6WISiWsIZYkneVCa6mx1ZDdsAPOwIZIwYov0cgYviN4Rbo3vIS2LWEZM9t-PAAZuKOkj-XSSxp8s3Icbjf6f9Zw1d5oIvV_lYBQTRNbXVwQnO0rY0QYIN9j1uzsFBEAp7FQftpsJYm8cK9slCYYIvpRyqkKjcJMzu4Ng_NkVIftRdpkmSXtYGXrNNodHT7CFy_FvJhQUyCVSirVo4bYmtOI5yHaZr1lntVOgUk1v75lhZVGzbvyID0btzSok423xWF4fZUK2_tw.jpg"
+      },
+      "quando": "2026-12-19T18:40:23.633525+00:00"
     },
     {
       "dados": {
@@ -1046,21 +1387,107 @@
     },
     {
       "dados": {
-        "nome": "Philco Churrasqueira Elétrica 1200W Antiaderente Gold PCQ10A - 127V",
-        "preco_de": 189.9,
-        "preco_por": 134.38,
-        "desconto": 29,
+        "nome": "Caixa Organizadora de Alimentos Transparente  Geladeira Empilhável Multiuso  com Divisórias",
+        "preco_de": 99.7,
+        "preco_por": 32.9,
+        "desconto": 67,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0FDDMV73D",
-      "loja": "amazon",
-      "dado": "B0FDDMV73D",
+      "chave": "shopee:22994273170",
+      "loja": "shopee",
+      "dado": [
+        "916652740",
+        "22994273170"
+      ],
       "msg": {
-        "id": 505288,
+        "id": 204013,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nCaixa Organizadora de Alimentos Transparente  Geladeira Empilhável Multiuso  com Divisórias\n💵\nde:\nDe R$ 99,70\n🔥\nPor:\nR$ 32,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/1W1el42vI3?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/tCFLoRYFMnRPrGs_NViKcqUh_6nXfuld5kFCBwyhV-tb1GHbQyGNuPIst4Q0vBFKHMWy5bIuE9poPA-4HvQkuJL-1PME5KDW6Bn9UdLq9aaQy9y3RnQ-7bQ9qS7WoHZdJ9TycWUHosY9-5gxbtTakBY8jSFLpN9I3RccAPcU8yfY0PfOnVem4JGWfV--IMFDx2UoSfogXLMiols7f-rjoPi7RkexxbcwiK5I9rhdic-yJWYkUreCQ7UZmV1gOoFuQzhPRolylmpft91wLSnP_JaLTfqz5k3S2ZtCmZ513ao7DV1rziDsXRoxb8OnIlK37VjVukB0u8g8SHHk7Ay8-Q.jpg"
+      },
+      "quando": "2026-12-19T16:30:22.495162+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cadence Grill Elétrico Click, 1200W, GRL200, 220V",
+        "preco_de": 199.0,
+        "preco_por": 97.0,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FXBL52J6",
+      "loja": "amazon",
+      "dado": "B0FXBL52J6",
+      "msg": {
+        "id": 505367,
         "canal": "ofertasdodia",
-        "texto": "💥\nPhilco Churrasqueira Elétrica 1200W Antiaderente Gold PCQ10A - 127V\n❌\nDe: R$189,90\n✅\nPor: R$134,38\n🔻\n29% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B05UV8vvV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/BtVFA0_4WESUpAF68caNar40mZ3JVrbXflrZAOFXJQ1QY-JNlhmtAhJ1dSNjv7LiRB07DDFh1uDL8r7k3YgmCr_SBglrEMvAaHx8oYLHRzNcKjbOc4_qzUD17QvLrqmCnQbBSw05O0orFuBw9mrnKQWx1dVAByaNF3MyXZQthk2Asfx-h72seoWkwRyyrFs90cXJRQBbyYsykF_hQh5Nz2H3n2LFJ750pf88uVMmevuV5tJc-OCYE8WYz8oQaplcsryzd1F8CmmPi4Hb4hTJ01UjYrb2bVDhEiszSVRj6jGZAQYxBqf1k1NxqQuGxElzumS_fRSkDrWtmzbwdAMOEA.jpg"
+        "texto": "💥\nCadence Grill Elétrico Click, 1200W, GRL200, 220V\n❌\nDe: R$199,00\n🟢\nMenor preço dos últimos 16 dias\n✅\nPor: R$97,00\n🔻\n51% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0fdqwGHj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/EGhCqgYVYn06HYvzAQbEt87EssXYlwTTxBP39cqXWl_tAvjyLVyd7T8UHWU0kndW655OSVOXMSllcj0Qq3IA0iM258cJdaIxdEhYikuLMIdyFLojqtl9UNOoxrwWph9R9A3rMXxR9EoybGUf85mSZCGZqZK8r0d8zFVRsAJUJCom-QofonPiTJFdm_EqjcpGt0ck5z8_tLS67xH6HJXHfETalSLDMxjd_lIdJrSY52dN05Rph-KrnQ3QTddNf_pAFQlx6R50ZxdNKwb0jOeJmC-NoGVWwYm4dYLpJH4SPkhmCMqZjwYlCqJ10w781mAI7VpCprYOCaYf1IUpq1KvBQ.jpg"
+      },
+      "quando": "2026-12-19T20:00:24.422350+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mesa Multiuso com 3 Prateleiras — Altura Regulável, Rodinhas",
+        "preco_de": 297.92,
+        "preco_por": 136.57,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58264594965",
+      "loja": "shopee",
+      "dado": [
+        "1807752749",
+        "58264594965"
+      ],
+      "msg": {
+        "id": 505321,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMesa Multiuso com 3 Prateleiras — Altura Regulável, Rodinhas\n❌\nDe: R$297,92\n✅\nPor: R$136,57\n[no pix]\n🔻\n54% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/gSXuNrBSP?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Mkbbm9dCqIfrP8EruPBsupjaS2O6X9Ca2gVTXV03l4o_zpvn0hPAj8xMyXC4QMCANVHKCMAqtN2MHkovYAeqcvSgqwjTjQl2UK2_PC7a_U8909G34-a104kHkReRBuVdjZkgoq9_oGMML2XVI88SdJhIj07cajkx1KZSGqLyPWeSV23QEuO6k8HvvBX1eUwX07G0uO08Nvg75lUFY16dvWZoMdrnpPRozRNervSGdlBi4y86zBOxK6wWMVw97u_IT0izwTWDx_QuNhtLtacyf4KLGBu3mDhSZiZxsvBpxQtZnTzjntDkmhz4yFhINp38-Zx58upbTfqqF_uN78wTNQ.jpg"
+      },
+      "quando": "2026-12-19T18:40:23.633525+00:00"
+    },
+    {
+      "dados": {
+        "nome": "ANTUVI Monitor Portátil 15.6'' 1080P com Case",
+        "preco_de": null,
+        "preco_por": 317.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FF9PZG5Z",
+      "loja": "amazon",
+      "dado": "B0FF9PZG5Z",
+      "msg": {
+        "id": 73537,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nANTUVI Monitor Portátil 15.6'' 1080P com Case\nR$ 317,00\nhttps://www.amazon.com.br/dp/B0FF9PZG5Z?tag=bsc034-20\nSUA TELA DE TRABALHO, ONDE VOCÊ ESTIVER\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/vZ-QyxPgFQQughlWO1EBnRRA6M1K8GNS3AuAxfFbJeaRt33_GPwp9hb636nNBe7OY2z16CCeMShVDnjhLy9YrpUbq6JAt50541gkqlgObGAvP64tn1E6tPng-iNKbTVJDqOdfcq8WiZpP4NG_bdZTwz7doRWA8Y10NJLVmbCipm1VDFBbZahlPsXNFxnPO8VLS6RFV2Xd5ZhNREuRB5rqlLX-rBieI62EIuGWn7E962LJsxseEYl0sWt2WedZCg59QDLsEeuNMlA4Xkl_XX-XuQUZ0UKIN_-IWD5kA32BeAhtNO05cmCT3iYbrILhC-aaCl8P5X-Nslt80cNBw30WA.jpg"
+      },
+      "quando": "2026-12-19T20:50:23.733081+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Gabinete Gamer PCYES Kauri Black Vulcan GKRIBV",
+        "preco_de": null,
+        "preco_por": 157.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H31R46XV",
+      "loja": "amazon",
+      "dado": "B0H31R46XV",
+      "msg": {
+        "id": 73471,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nGabinete Gamer PCYES Kauri Black Vulcan GKRIBV\nR$ 157,00\nhttps://www.amazon.com.br/dp/B0H31R46XV?tag=bsc034-20\nSEU SETUP GAMER COM CARA DE PRO\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/rc4BT06AtQo_mWw1iIQDtqods3b69I9xOCXpoyb_5ERMA8YQBKHjy3KQ3hv1EmWt0dZauPLN9dIUj60E7xrBIHJNej7OkL1OtpjqwKEbNJJEL7A1WTFo4D3IOgIvhl25m1pNwW6zoa3Lhnx7UCZ7_JKMecqpbttGoXKrJ6OYyRfIZDpvTcZSQ-0ux2RW5OvKVl_YKfwjlBu33aLuLV2C65WHf4FuDNtY-jAe9-YiPDpC8aZkKdiS4xbyfxQexnckfP13brMSzI4yhdRHMpve_BAtCSZ2QQi5R8d12EyjNdKYYzZVuSuImhnBvNZsLzWATivKdYy-93YIxSIky3kT_Q.jpg"
       },
       "quando": "2026-12-19T17:50:25.518139+00:00"
     },
@@ -1089,6 +1516,52 @@
     },
     {
       "dados": {
+        "nome": "Climatizador de Ar Philco 8 Litros 4 em 1 Branco PCL08A",
+        "preco_de": 1956.0,
+        "preco_por": 409.01,
+        "desconto": 79,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58273387667",
+      "loja": "shopee",
+      "dado": [
+        "1388709282",
+        "58273387667"
+      ],
+      "msg": {
+        "id": 505336,
+        "canal": "ofertasdodia",
+        "texto": "💥\nClimatizador de Ar Philco 8 Litros 4 em 1 Branco PCL08A\n❌\nDe: R$1.956,00\n✅\nPor: R$409,01\n[no pix]\n🔻\n79% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/W97jrDJPI?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/uSPT8Bl5t6u2NstarW7BMoIu9nM2tzAU7dGxflz-wDt3yF8p5jIeibw1ZsPx9dP1Rdf89tO7ICqxzZXLjN6AAsNAd8JShDwpPHRN0Q1Wflho5r9RyzcCBfF85L2GnZIGvG_om5oa8mY5TCHI4lz22RMxbjqsH7Q71xkwivrtyJM_h7Z7rsJYz0vJfi4OLQbat1sMS0reI5zXe7EpFygbFAgY_GsLLRXo7PexXplKXuyl8zB4mQSK6z1wr0OiCkR4V2omM5cTBPcGr6ZNRkxHXPCGr-WiBDuE-ltBLO92VnM7W6JNSBzwhkRxzDqVFUTaFaitqUDUB7_GcZ5f8kKPyw.jpg"
+      },
+      "quando": "2026-12-19T19:00:39.248439+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Balão 2027 + 2 Cortinas Metalizada + 10 Bexigas Decoração Réveillon Ano Novo 2027",
+        "preco_de": 78.39,
+        "preco_por": 39.98,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:53619482606",
+      "loja": "shopee",
+      "dado": [
+        "381494868",
+        "53619482606"
+      ],
+      "msg": {
+        "id": 204079,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nKit Balão 2027 + 2 Cortinas Metalizada + 10 Bexigas Decoração Réveillon Ano Novo 2027\n💵\nde:\nDe R$ 78,39\n🔥\nPor:\nR$ 39,98\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/2gDcP0gv6w?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/cxDPJUF_ymxw__tiGnU-5Xyw_h4xcB6XaNdWrG3VJOyVXBKsNjqeiHjHb9njKOIp6T2-K7GeLITjnrilRAD4SwxRtw1yr1WKW57eVkcLv-pY3uMEcmaNud1afiM3uLjrQmoozEeNzJnwkanstv4utuY8NnXFw1qIbwSZcSI7-Pe0dgCrYdguAdxQsxSQ4RBR4SYSS8ajO4W89rJRnffSVpy2xrQCbf6EakwKns2N_RdPNrq0OQZc3b0u3m5a73rMIArTZN2Yh_Zwi-cEAQXQU7BAduZXrVcy3JmGC6zJXUGmY9mzAiVHvLoRGQqkaM7U-KS4-5-sh55h-4CpXBHs4w.jpg"
+      },
+      "quando": "2026-12-19T20:20:18.209856+00:00"
+    },
+    {
+      "dados": {
         "nome": "Headset Gamer Havit H2015se 53mm Microfone Removível Preto",
         "preco_de": null,
         "preco_por": 119.0,
@@ -1109,6 +1582,69 @@
         "foto": "https://cdn4.telesco.pe/file/Y2pbuK_jBImFGNuMLMohsBEHhCTEzS8nW-CjPzBkx8Y-ZEAkLG6GzYvY2fsphyQ9JiNXIS1nyqoPdglDpJvO2sw9Oyszvl9JbDvPvNnFhn12qE-FJziGzCJthyU8SxFN5Tvofk2gXFdGdHu_Nj0Ud5jgTzFWQMJLDEzQzjvQtIrEQ7T4pvUO1mUajkncH8dMA_WXs2vZHFOWLfICYWu6MsIwAh1aow7CJyBukPDkskfc0F26xPGY6s721w1zVV14fmdvgQ6QQ7S7hXImItlEdfw5-lAgILI3xEuVPvKaOonC1UMkgS5NKkCw5YNAIAimBCH7nGLqUplDkM4W8p1Haw.jpg"
       },
       "quando": "2026-12-19T18:50:35.044238+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Combo de Teclado e Mouse sem Fio Logitech MK250 Bluetooth ABNT2",
+        "preco_de": null,
+        "preco_por": 127.11,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FLFWP47Z",
+      "loja": "amazon",
+      "dado": "B0FLFWP47Z",
+      "msg": {
+        "id": 73464,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCombo de Teclado e Mouse sem Fio Logitech MK250 Bluetooth ABNT2\nR$ 127,11\nhttps://link.amazon/B01aN5Vbf\nTECLADO E MOUSE SEM FIO PARA A MESA DO COMPUTADOR\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Ly3pDNw_yNarIWod607Uf4370gI33l1Uv0f_1qB9Tz0QX4J93QhRSTXGkBKGFehjR0s8Tcn64QPOdzcAwjChaTVb_6Bp8nqYEkNpgsAiYewCI12jYXG2iT4Ax13h_se6hVEjezpQhUGcw8yCzwyetPBnJjxVpDUIEyI5rat2cMQjGljA-I174YaIYViDTFusg9-Dm2Mj0CFR3hOv3aOk73xBrlyAFhmiJ1wcUlNgzuAeljBWz0WXZWTtaOSAM9OETnJdd2PwWZd4lf9wI4Wst5zwpWI3IO_RDJeNB0u09hPpzSpqmelK3DMHC9yZzPORqAcUwIjNYdyyOxcnT6VI-A.jpg"
+      },
+      "quando": "2026-12-19T17:40:17.675548+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Logitech MX Master 3S sem fio Bluetooth Grafite",
+        "preco_de": null,
+        "preco_por": 419.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FNV6GP6K",
+      "loja": "amazon",
+      "dado": "B0FNV6GP6K",
+      "msg": {
+        "id": 15770,
+        "canal": "achadosdotb",
+        "texto": "💻\nMouse Logitech MX Master 3S sem fio Bluetooth Grafite\n📉\n30% OFF\nR$ 419,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/k3b\n✨\nCliques silenciosos com 90% menos ruído\n✨\nRolagem MagSpeed rápida e precisa\n✨\nRastreamento em qualquer superfície, inclusive vidro\n✖️\nPreço elevado\n✖️\nPode ser grande para mãos pequenas",
+        "foto": "https://cdn1.telesco.pe/file/cEklauXiaOBHHUxAYzbqnFAVUv10R1Y6hT0yPcqS8EwwNSvLn94qZEUkvWfdDabvuubWybksxPgyJ55RGqLWrZ4o-Oklnc-tItfwUf8Z2oqqp-Y8eQlCf7Lb2y67R2v1pWvZdLTN1iC_PDb2KoukXpNh8DiNIP-XuwTdY5cE_xBpgct9ngo5PS-fjSLryDMxmzU5pvrimI-hGRcmQR3NiFxhwd7Jc9_xSbnQKW4LgnaNazsuN-rO8cz-3Bw1N0-w0DhRVRY4FIfpwtVKINmRAhyuXs-Z7YbEaIxcpMMPbSlRV7BTBetw9YOY81sd5tEufCYOeAoDgpGfOb08kipFtA.jpg"
+      },
+      "quando": "2026-12-19T20:40:25.463506+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lovito Calça Alfaiataria Feminina Xadrez com Pregas",
+        "preco_de": 119.35,
+        "preco_por": 54.9,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:48404025200",
+      "loja": "shopee",
+      "dado": [
+        "1632995122",
+        "48404025200"
+      ],
+      "msg": {
+        "id": 505302,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLovito Calça Alfaiataria Feminina Xadrez com Pregas\n❌\nDe: R$119,35\n✅\nPor: R$54,90\n🔻\n54% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8AYYoOOvo0?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/UnPHHFx7uQpgMEnxLabUlKhJZQ2nhwQGvnHtAtfTKZGSXIGyHXQRGpQOBoedJidmCMocRkdHjcDeSwBU0czMQ1p3jZiYJ945itGSD9Lt3Rc_boiKANaS_5JvC8w3kmHYkUeW1cuw0TgqVVCgGxnOk6d7N5sPV1BShWRjPCh2X41YphaRXDjItNnQsZHRPiVj2CLV3pHQyz0JFgFHJmkQhSd2eROxV-BddehAnRdeUV0Nf8qIrjb-G0Lc9PswpcuDMBk8ya9LIWOqVAYy-3VkSOa93ME4hwABL_7RmABEwt1GrSBs-HwGHxbaBjx2RfdjOq4igF6PW4DBim9W4MBtwA.jpg"
+      },
+      "quando": "2026-12-19T18:10:41.017276+00:00"
     },
     {
       "dados": {
@@ -1273,26 +1809,6 @@
     },
     {
       "dados": {
-        "nome": "Mouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO",
-        "preco_de": null,
-        "preco_por": 79.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0C7KBJ6CM",
-      "loja": "amazon",
-      "dado": "B0C7KBJ6CM",
-      "msg": {
-        "id": 505408,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO\n✅\nPor: R$79,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0azkSwdO\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/G1Cuk-QJmDnxV-DhNYkG5MwK_phPF1-1ZRplpaebDUighGEJPT0_5-4JH8qk57yZXlKidZCvp1xKsSNMuHJqQkb88OqJPwrHCwHBHtWWzpUca1tCGPB05xrItBcc4Jawnjuc-pQeezjMnp_w5K_1h8Ar6qbXE9tLzBG7E--FYhzhqGZC4Sm5w4aujWTttmStTSaN131aajiu8lftGDu5q0lKD0PxNECZSqVh9lL-1Siw4i1BMPtAuSUuq3xi7i7TJjBnHYwK0segUbYoqPV1x8dowSDbgfjxKs-UWVO0MJ9u-H7554HzxOdAePwdR5rSJH643rpkZoJX910-KI9QVQ.jpg"
-      },
-      "quando": "2026-12-19T21:10:20.211370+00:00"
-    },
-    {
-      "dados": {
         "nome": "Sérum Clareador Corporal Uniforme Intimo Popozuda Clarinha",
         "preco_de": 147.0,
         "preco_por": 31.0,
@@ -1316,23 +1832,23 @@
     },
     {
       "dados": {
-        "nome": "Gran Turismo 7 Edição Padrão PlayStation 4",
+        "nome": "Pulse Explore: Áudio Imersivo PS5 sem Fios",
         "preco_de": null,
-        "preco_por": 105.0,
+        "preco_por": 724.84,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B09HTF5CXT",
+      "chave": "amazon:B0CVQXRTTX",
       "loja": "amazon",
-      "dado": "B09HTF5CXT",
+      "dado": "B0CVQXRTTX",
       "msg": {
-        "id": 160559,
-        "canal": "nerdofertas",
-        "texto": "➡️\nGran Turismo 7 Edição Padrão PlayStation 4\n✅\nR$ 105\n😱\n😱\n🛒\nhttps://link.amazon/B0e9mjNAF\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/gDovY8r7gHWpkrAIDmJdwe_agoRbVKV-fcbtHYpe_142UzrPUKVoGBx3ilnWbAcN0UfdNZDQ7Czp1J-tPc9lhSStoS8doQOKb3-jg28-SONhnd3R8_GYE94kYrFEVIYoCNkdDid7oG2pP_qIvBl3QJLZ_azbKggMBBD-f02r68m-AguOn6bNsJnmF3E0zTGnEObt5Q_Bq77r-HDbHGRb_O0_PYaa3BiDbV1Q0mOsH545Ch7joP-9U92WbOp6JluadY046eGWDeIkUOW_h1FDLCTmD2Vim-PyeZ7ie7QVkxTqks6xFavNiTL6G5CEbnzDUZBKAsZmyKEe7Wn_I6ufTA.jpg"
+        "id": 15763,
+        "canal": "achadosdotb",
+        "texto": "🎮\nPulse Explore: Áudio Imersivo PS5 sem Fios\n📉\n30% OFF\nR$ 724,84\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/958\n✨\nAlto-falantes planares magnéticos com som realista\n✨\nGraves profundos e áudio preciso para games\n✨\nUso em casa e em qualquer lugar via Bluetooth\n✖️\nPreço elevado comparado a concorrentes\n✖️\nFuncionalidades completas dependem de PS5",
+        "foto": "https://cdn1.telesco.pe/file/ExYrvFUB0zR8MkpnffPiEyiS329rky4NsL7eQQz4kPjSeuxcRciWSa7k059Ull2sXKqH3t3MX11uWmWmx7BnUTJr2217cIpFhYHkqZkBC8sUxm0U4nUw-OoJrUafy-B_m8QFTw6enJLKh9Zq7j6_x2b6jHJ9eP8e_FKpU2FjENSnUVSQDDxcsDSPER4qYmeCLa_xgWuo7o1uF7x_f_EJyCiFPtqllKekUJd3tKBbRilGBbDzC2kZpnSzZu0P_kGx_i3NMflEfRYxQ5a5Q0mk6iHQwjDW8QUE-xorwOji1u_Pwisu67ZKz8Ghx1xxZ-OnB2X_iSebkqvHbkoQgOBnPg.jpg"
       },
-      "quando": "2026-12-19T20:50:23.733081+00:00"
+      "quando": "2026-12-19T19:40:40.142029+00:00"
     },
     {
       "dados": {
@@ -1379,29 +1895,6 @@
         "foto": "https://cdn1.telesco.pe/file/AmnK12Mrq89ZBb7OrAK7Nq2qlsk2XTMOUz3Sf0sU9ThqeL6xkrDhoBdedZO3mZ8SyHCf-InHxIOo3oPtDSjOfnnVA5WcJZv1QENRTL7L6DSdPkD3SZMUfwX1191ELE6UCLWbFYEsdw6O9eXO_3WaFq141pAAnLgEsHviQI_rJuDFf1rLDrHlvIP0xgLq8ouSxj_pF87FQsSwSQT6k5gj12Rq7fegdsOyg6PBI2QJp8Dp0vJhccUh3dFNR6ZtGUH0XRnBk9BGKGyQFy4GGzOKBtbhuw9d7kKBh6_l9DkPddC0xZ1YFCMWlYyU97I9KPLpeQNz5WNDWOBYr9W9wU-LXw.jpg"
       },
       "quando": "2026-12-19T16:00:25.370345+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart Tv Philco 40 P40vik Led Roku Dolby Audio Wi-fi",
-        "preco_de": 2099.0,
-        "preco_por": 1279.0,
-        "desconto": 39,
-        "cupom": "BDNUJEN",
-        "descricao": null
-      },
-      "chave": "ml:MLB67270079",
-      "loja": "mercadolivre",
-      "dado": [
-        "smart-tv-philco-40-p40vik-led-roku-dolby-audio-wi-fi-hdmi-hdr-full-hd-110220v",
-        "MLB67270079"
-      ],
-      "msg": {
-        "id": 203981,
-        "canal": "grupodepromocoes1",
-        "texto": "AGORA A SMART COM 40\" DA PHILCO\nSmart Tv Philco 40 P40vik Led Roku Dolby Audio Wi-fi\nDe: R$ 2.099 Por: R$ 1.279 no pix\n💥\nUse o cupom:\nBDNUJEN\n⚠️\nLoja Oficial Vikings no ML:\nhttps://meli.la/2Cc8zeh\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/pybDiE5ptLLSM1mUyebWLo6YVid99sDzGxmwcd0oBVcztDfe24QzfTZpnNG4y3AfZp3RpdLP7WjtAiIZtJ2XO8NvFneXgpB7J9yrUheI71uqNluSLjdGnSydo3C7CVGLcB9fm835-lvbEwTvKadZL82v4bj0Ajt-qu9uqumBQebA2Jmk3s_mUcTbYpezv4hnvA-tE56L9b6-d3_G5POHerdpjN6RpVR_iomM0-5BEw3A6mSqUVwBEKApr9oa6oZL2b6PVmXsU6oFaq23c0fhvMbvP6zxeZBeJs_vhyLmNu6Ve-QRue0s2xL-u8m-pqb-uCuED50MaIyGze3v14x5tw.jpg"
-      },
-      "quando": "2026-12-19T15:20:27.483944+00:00"
     },
     {
       "dados": {
@@ -1471,26 +1964,6 @@
         "foto": "https://cdn4.telesco.pe/file/YslbTnSsQmApQYkprWzlWzrKm4zDNYto4BT_kSXm0UJhfbimd3k8AUi3V5Od2iIEs1P3QzYmsQfjBarELLI06GwNgirtCYBmqQf3zd0TZddNmX0kts_trcUYUxMc1GQgg-UVL5EBpo4rekow_Z31CQCVrn-ZvDnHbRO1sEw7Isgey5xGUu207A6bb9BFynbOet1h38q2DtaJq-mhlLke28u-w3RdYtj9lPk7ZgMrevKx2LyQ-CynEW24vPNw5KTNJANs7IjH4-eYs_sg8fO74y6xaO8MO_PvTUpRDVsgyyM6Z-RIBRFaPqVBbiML3z3wFCh8kJ0LG_vLnaAUdHaB9A.jpg"
       },
       "quando": "2026-12-19T20:30:25.082764+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Stellar Blade PS5",
-        "preco_de": null,
-        "preco_por": 294.49,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CZ7CDRSV",
-      "loja": "amazon",
-      "dado": "B0CZ7CDRSV",
-      "msg": {
-        "id": 73525,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nStellar Blade PS5\nR$ 294,49\nhttps://link.amazon/B05LDJdOT\nESSE JOGO DE ESPADA E COMBATE PARA O SEU CONSOLE\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/ss9bIFMRcEcsnskF9_j9h86ry6CWlpK1rKdo_O_5HGazwYm694bbV0E8RSvsjB1kP-rBz0hOTQuyhUEBZmO96qnrOWmorpmjj_46atXliS-pQ7l68XcUetKqORdhP_ijgZIzdkkBITzv8KJdNKhzt8rR_0lbOlqGn-NMJGFTxSc9M_G-Z8ytmRpm84H2_kjQz1NqjN4WvwVPKQG7AfutKRPmMFuVB-M7-lBnTNXIoFOynIW7dHO9wNwLeUgcvb2K0zcMiIN0yExDfkdQsikzIa3v48wC0gnsZ7tifTm6Uf8fI4wMUodHU6IQTIew-DgVDs04HjiTW8JpdYFLljM0vw.jpg"
-      },
-      "quando": "2026-12-19T20:20:18.209856+00:00"
     },
     {
       "dados": {
@@ -1586,23 +2059,23 @@
     },
     {
       "dados": {
-        "nome": "JBL Quantum 100M2 Fone Gamer com Fio Preto",
-        "preco_de": null,
-        "preco_por": 138.0,
-        "desconto": null,
+        "nome": "Batedeira Planetária BP-03W-2B 12 Velocidades 700W Mondial",
+        "preco_de": 469.0,
+        "preco_por": 255.0,
+        "desconto": 46,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0D6NLHV8N",
+      "chave": "amazon:B07WFHN6JG",
       "loja": "amazon",
-      "dado": "B0D6NLHV8N",
+      "dado": "B07WFHN6JG",
       "msg": {
-        "id": 73512,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nJBL Quantum 100M2 Fone Gamer com Fio Preto\nR$ 138,00\nhttps://www.amazon.com.br/dp/B0D6NLHV8N?tag=bsc034-20\nJOGOS EM SOM QUE VOCÊ SENTE\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/FVUG1Fvy7Lqg-nOS1cwnTJ13M3uc5wpeCvXwOVbloh7nLcmZwq9EpJsRGwYGV60emZY1nP-zDx_Gu4ZTjcyBwG-ilcIhhnsLo2w1By6fVkFhLeDeBnKVFqb7aKPz0e3n-FbdavrEZm4YE6vGk74dkPiWVdEhe06cclKNj0dLcwECjtJ5nbdaZZfFjye3VR_OQKqa--LMk7RFmEa8zgfQTznfmshoHinEoRqYFbK876AW6t3gHLdYSFaA_e8ZdcMNadC6GGg7ZObtHKUfYMXHdzkZvJPrbgt1LEOZxYyPQP7kCAeckVB3Pmwh6Op596sA169KSBMczcrTie4wahxZQg.jpg"
+        "id": 505343,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBatedeira Planetária BP-03W-2B 12 Velocidades 700W Mondial\n❌\nDe: R$469,00\n✅\nPor: R$255,00\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0g4oQ5qj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/GSg98RZVKi58lHGik5aD069tqBGeZg-sNBhbdCBr3wh7kA7RPO3i6mRD5iCpaRuHDJXl2cwhX3ug5f0w9T85IvuMP9ub44nPtQx7FNWpKrQNgW1yDllPBOOzly1iWBFvAc_YinTPWXGw7F36y9aoT7eVpATBTcB11wbk84COSc1lwgKsLm-s-AEkUchfPrewma7tA98_x7sGH3z2mbayIcIcbeyV17cnIF7rA0_cbxsN45QhhHi5Dfpt8HFuNXM3I6kYxSBmmb9Blk6labuWTBSYJr_utA_5sfDb7nFXb-ACOZqS_EHztVBoHspnYiHATocnQnzSDMQS4QtwNU5AFA.jpg"
       },
-      "quando": "2026-12-19T19:30:25.788588+00:00"
+      "quando": "2026-12-19T19:10:24.612636+00:00"
     },
     {
       "dados": {
@@ -1652,26 +2125,6 @@
     },
     {
       "dados": {
-        "nome": "Teclado Mecânico Gamer Redragon Valheim Switch Brown",
-        "preco_de": null,
-        "preco_por": 172.19,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DG6HGF93",
-      "loja": "amazon",
-      "dado": "B0DG6HGF93",
-      "msg": {
-        "id": 15760,
-        "canal": "achadosdotb",
-        "texto": "🎮\nTeclado Mecânico Gamer Redragon Valheim Switch Brown\n📉\n24% OFF\nR$ 172,19\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/eib\n✨\nSwitch Brown tátil para melhor feedback em digitação e jogos\n✨\nIluminação Rainbow para estética gamer\n✨\nPreço competitivo para teclado mecânico\n✖️\nIluminação Rainbow fixa, sem personalização RGB\n✖️\nApenas conexão com fio (USB-A)",
-        "foto": "https://cdn1.telesco.pe/file/DYmFhKrIoNrA5zX2zxCvorvtaZ1RyR3U1bsA86I67E6eQ_bZabhScYnPwXycz2z8S_a_v454aWF1CLhdTT43SQHxE9CIiO1OCEwql02KebTLxJL9FsG6a8To1D0N8cSE_Ru29vFDWO8nVj8prNJoU_HOGeDGEDuBeHWrnWcdmwazOGSRjOcRnKugwfslukEtRisS7NfcQeCLO8xlzasHnL0fBEg5wDyuYLZu-Y7-_QzYEqGmOzwi34lAXRBMPGEgJd5WcJ1zdz_XJANyG2lPJtgfniXdrhmRit11KubGggY7W8Qy3nQvO0DPC1EvlrJBmNZe8vz4DJbuGrWAW8KlYQ.jpg"
-      },
-      "quando": "2026-12-19T19:20:22.200092+00:00"
-    },
-    {
-      "dados": {
         "nome": "Perfume Arabe Mawwal Malek 100ml Eau De Parfum Unissex",
         "preco_de": 275.0,
         "preco_por": 194.0,
@@ -1692,6 +2145,26 @@
         "foto": "https://cdn1.telesco.pe/file/ZrxGl-dMbNjL2gYnXwww9-HWD7Hto8fiDDV4oEMxUhojGv8EnLOCOZNWhECLmQYGs6qw14rREk_WhrCQR7_EezZ3ICVKhKsXpkFiFfgiFvfB6-UVCrmLOkEqPsAQAtaSHgmNehSolZfnCkApKKq8ScmJsPt1q1tshSuURqweH00HY1wY5fVNNY89kbnMgSM6Sv3u1AsHqwczXxAsg0sJ0tsyo1QwoRRKg1KLAfF7UUfRgCB0xyoTNJmbqL-C_hYf7aavEaEZDUziPkJ4V-lCRbkQCcdy0vygD9KaWw_HxsezCnMJaLmhMjP-QzJlR9X2e2xofwyfU7nYdwqujCHTcw.jpg"
       },
       "quando": "2026-12-19T19:40:40.142029+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ferro de Passar a Vapor Oster Antiaderente Verde - 220V",
+        "preco_de": 154.9,
+        "preco_por": 73.72,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09LNNHFSF",
+      "loja": "amazon",
+      "dado": "B09LNNHFSF",
+      "msg": {
+        "id": 505241,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFerro de Passar a Vapor Oster Antiaderente Verde - 220V\n❌\nDe: R$154,90\n✅\nPor: R$73,72\n🔻\n52% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01tknfo9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nrGeUL1QDfdj2QPtxDy-Ftm2R8c0butbgIh4a-K0ZR7N-E_SpihvRPb0b9sOLaAtbuRwzAY4-AjCL451H0DECiSY0WYQI2Hf-4Ua3LOid0Yi9raN5MvLQX6D3we3uDreg7K0fMpm5I08wyhHzvieM83ippl8F6UhugiHB_mTSue8MuJxe_ylYkxU1nsSIQRGUY73sY4mqtFuWM1KSPiD2Qx16TnUy_E-_AfQwNNQb8HJudvAcc7qljy-5eCt-h1J7kzw18cJZc5drFiATvK71XWvbgglYLG4CHkhKaM7N194HJo2EfxIhw92FRCn7praXjuMRvuarvueIJS4DCj0CQ.jpg"
+      },
+      "quando": "2026-12-19T16:30:22.495162+00:00"
     },
     {
       "dados": {
@@ -1741,26 +2214,6 @@
     },
     {
       "dados": {
-        "nome": "Controle GameSir Nova 2 Lite Sem Fio para PC Hall Effect 1000Hz Cinza",
-        "preco_de": null,
-        "preco_por": 179.17,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0F3D25PD3",
-      "loja": "amazon",
-      "dado": "B0F3D25PD3",
-      "msg": {
-        "id": 73506,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nControle GameSir Nova 2 Lite Sem Fio para PC Hall Effect 1000Hz Cinza\nR$ 179,17\nhttps://link.amazon/B0h7QaYy5\nJOGA NO PC E NO CELULAR COM ESTE CONTROLE\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/UN7ka-Ybk0e9sQMUQS9Eb_rLIXEOc4bFsVp9d733WHsFf3m3fV-AXnLBNQWhs3l6_FazHdj17BCV8hq_ZFc_ebHCT2viHn-xjzas9qWoAViayJAIy5hGfiXADdwO8_b1vCgyEhX3GheR2xNjq0FRMSEDlgjn8xm2mypkM5NhGRZxsi8-LCbD7pDfITTQrCrWpFA-AdUv4MvW0g4lfBqnb5vN2djpQOM09SSTg-Hj3dpf-PbFNLlI4JPmukxtE1jLaL-AkM3YCrwtOjeEyYK9CrIU3MU82PuG30idw4novvpYk2IiUvUVMwDtgeHx4q_kRvMdL0GNBfmTXGEEJ8iozQ.jpg"
-      },
-      "quando": "2026-12-19T19:00:39.248439+00:00"
-    },
-    {
-      "dados": {
         "nome": "Panificadora Automática Master Bread Mondial Branco 700W - NPF-54",
         "preco_de": 944.0,
         "preco_por": 446.0,
@@ -1784,63 +2237,26 @@
     },
     {
       "dados": {
-        "nome": "Joysticks e gatilhos com sensor Hall Effect, evitando o desgaste (drift)",
-        "preco_de": 499.0,
-        "preco_por": 244.0,
-        "desconto": 51,
-        "cupom": "PRIMEELETRO",
-        "descricao": null
-      },
-      "chave": "amazon:B0D8JJRCJN",
-      "loja": "amazon",
-      "dado": "B0D8JJRCJN",
-      "msg": {
-        "id": 15748,
-        "canal": "achadosdotb",
-        "texto": "🎮\nGameSir G8 Plus com 32% de desconto para celular e Switch na Amazon\n📉\n51% OFF\nDe R$ 499,00\nR$ 244,00\n🏷\nUse o cupom\nPRIMEELETRO\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/5w7\n✨\nJoysticks e gatilhos com sensor Hall Effect, evitando o desgaste (drift)\n✨\nCompatível com celulares, tablets, Nintendo Switch e PC (via cabo)\n✨\nDesign ergonômico com tamanho de controle de console para maior conforto\n✖️\nConexão Bluetooth para jogos no PC não é suportada (apenas via cabo)\n✖️\nPreço ainda é elevado para quem busca um controle mais simples",
-        "foto": "https://cdn1.telesco.pe/file/DUnU8J-FA5JlMK-0HekdkxW3riOKxokQ2G3k6hiRJuWoxz0hhdP5UFw4iKlBnWTNgJ7SbGuY1SVwZy2uE6BhQeezr3Fe35ZTf-vggjNZstzR9E2c4-6wgdWgTjvVNrBtyu3Dpsdqiub9c7HWBaZvfmyfTMYIXtnaSHWC4NgHXtZdVDZYl5gHo0-6I2BdP4orm6XRE5NpBfEID7N7szrNSGMNoeuskDr7LIYRV39WOOcxm3Qtzyf1lvkxsLNPUCudzAAPSDNJs2udkhQMHgDGe8Gr-vB_Zoz8kD5SZ6X49zu7QanZWvZPBrxef0ZwUZgEP8qbboRryXG1BEh_OM9upw.jpg"
-      },
-      "quando": "2026-12-19T17:40:17.675548+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Teclado USB Multimídia C3Tech KB-M10 Preto ABNT2",
-        "preco_de": null,
-        "preco_por": 19.9,
-        "desconto": null,
+        "nome": "Varal De Chão Grande 3 Andares  Dobrável Retratil Resistente Preto",
+        "preco_de": 149.81,
+        "preco_por": 77.9,
+        "desconto": 48,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0CZYLV8QB",
-      "loja": "amazon",
-      "dado": "B0CZYLV8QB",
+      "chave": "ml:MLBU4024820557",
+      "loja": "mercadolivre",
+      "dado": [
+        "varal-de-chao-grande-3-andares-dobravel-retratil-resistente",
+        "MLBU4024820557"
+      ],
       "msg": {
-        "id": 15755,
-        "canal": "achadosdotb",
-        "texto": "💻\nTeclado USB Multimídia C3Tech KB-M10 Preto ABNT2\n📉\n23% OFF\nR$ 19,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/g48\n✨\nConexão USB plug and play sem instalação de drivers\n✨\nLayout ABNT2 completo com 107 teclas para português\n✨\n12 teclas de atalho multimídia para agilidade\n✖️\nPode não ter iluminação para uso no escuro\n✖️\nPossível baixa durabilidade por ser de entrada",
-        "foto": "https://cdn1.telesco.pe/file/qi8_zfngRJh5De_4wCpUc76uOrg3IiLkg-KXiqw-p2468gtE6ab8HhEDLYwDqeKLB0bCdQOF6zT6WISiWsIZYkneVCa6mx1ZDdsAPOwIZIwYov0cgYviN4Rbo3vIS2LWEZM9t-PAAZuKOkj-XSSxp8s3Icbjf6f9Zw1d5oIvV_lYBQTRNbXVwQnO0rY0QYIN9j1uzsFBEAp7FQftpsJYm8cK9slCYYIvpRyqkKjcJMzu4Ng_NkVIftRdpkmSXtYGXrNNodHT7CFy_FvJhQUyCVSirVo4bYmtOI5yHaZr1lntVOgUk1v75lhZVGzbvyID0btzSok423xWF4fZUK2_tw.jpg"
+        "id": 204097,
+        "canal": "grupodepromocoes1",
+        "texto": "Varal De Chão Grande 3 Andares  Dobrável Retratil Resistente Preto\n💵\nDE:\nDe R$ 149,81\n🔥\nPor:\nR$ 77,90\nhttps://meli.la/2xsxotN\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/WYuK6V6pF8dQNnPlqhcIdLBtQhCFbYjznyn-95OweFJLzPz78Urj0HK3kdQFQXp-iBEmxPHWPoazvS156uOqbFcAnZcZRBi-MEIVdS4wTyIjKa901QzrPS4OazLxaUE9C5w1jl9PwII8t52g0cFSY0AG7umQkR3LBlQ3je90QKMKD22q9Nbsb1Y7fMqhmswtrUgjjGwVJKUdHBXNJ59WipGsaH0jsnCEGprLvuZ8hyRmiW9enQNRxnVBZxVnvzMCxXZmC5z_OArj0e0-OOLU7twgkAAq3I5OM5kf1C8pTS5TB-mwRR3BbAPFk3JKu19LuizhpKtCszsclAI7lMsDFQ.jpg"
       },
-      "quando": "2026-12-19T18:40:23.633525+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cadence Grill Elétrico Click, 1200W, GRL200, 220V",
-        "preco_de": 199.0,
-        "preco_por": 97.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FXBL52J6",
-      "loja": "amazon",
-      "dado": "B0FXBL52J6",
-      "msg": {
-        "id": 505367,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCadence Grill Elétrico Click, 1200W, GRL200, 220V\n❌\nDe: R$199,00\n🟢\nMenor preço dos últimos 16 dias\n✅\nPor: R$97,00\n🔻\n51% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0fdqwGHj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/EGhCqgYVYn06HYvzAQbEt87EssXYlwTTxBP39cqXWl_tAvjyLVyd7T8UHWU0kndW655OSVOXMSllcj0Qq3IA0iM258cJdaIxdEhYikuLMIdyFLojqtl9UNOoxrwWph9R9A3rMXxR9EoybGUf85mSZCGZqZK8r0d8zFVRsAJUJCom-QofonPiTJFdm_EqjcpGt0ck5z8_tLS67xH6HJXHfETalSLDMxjd_lIdJrSY52dN05Rph-KrnQ3QTddNf_pAFQlx6R50ZxdNKwb0jOeJmC-NoGVWwYm4dYLpJH4SPkhmCMqZjwYlCqJ10w781mAI7VpCprYOCaYf1IUpq1KvBQ.jpg"
-      },
-      "quando": "2026-12-19T20:00:24.422350+00:00"
+      "quando": "2026-12-19T21:30:27.613657+00:00"
     },
     {
       "dados": {
@@ -1864,416 +2280,6 @@
         "foto": "https://cdn1.telesco.pe/file/YWdlyKmJBSc_DPUYDoVzO4BvX4_0uvEIawwCcK0GagABPKKI20gdY_CS2azF835Qg5DOvGQes-_pp0HF5P-r1-enC2Tmi7wl3x3BHPxFZ5lyhJIYUAt5Da61d6PG0E1zz2aMgL9qjzcvJIpZUT7gs6FiuahHMp3pdRIpW7gB1cPQZ-KDNBWJSS4bYzAvp05Jalx7kkmM_EIa-Cs2WsRFqXfJz8FpRj2RDqfMHt5TQY-QQtIxK7Ng772iyGELP16SGZcVCQqOOTD_mYY4qS6U_6Rs6qYmhy9vqjK15-zy8qchZBWRDYZ_sw8p7m4nRnEVZ75_fjDNJnrdJAiah1RbcQ.jpg"
       },
       "quando": "2026-12-19T16:10:45.263192+00:00"
-    },
-    {
-      "dados": {
-        "nome": "ANTUVI Monitor Portátil 15.6'' 1080P com Case",
-        "preco_de": null,
-        "preco_por": 317.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FF9PZG5Z",
-      "loja": "amazon",
-      "dado": "B0FF9PZG5Z",
-      "msg": {
-        "id": 73537,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nANTUVI Monitor Portátil 15.6'' 1080P com Case\nR$ 317,00\nhttps://www.amazon.com.br/dp/B0FF9PZG5Z?tag=bsc034-20\nSUA TELA DE TRABALHO, ONDE VOCÊ ESTIVER\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/vZ-QyxPgFQQughlWO1EBnRRA6M1K8GNS3AuAxfFbJeaRt33_GPwp9hb636nNBe7OY2z16CCeMShVDnjhLy9YrpUbq6JAt50541gkqlgObGAvP64tn1E6tPng-iNKbTVJDqOdfcq8WiZpP4NG_bdZTwz7doRWA8Y10NJLVmbCipm1VDFBbZahlPsXNFxnPO8VLS6RFV2Xd5ZhNREuRB5rqlLX-rBieI62EIuGWn7E962LJsxseEYl0sWt2WedZCg59QDLsEeuNMlA4Xkl_XX-XuQUZ0UKIN_-IWD5kA32BeAhtNO05cmCT3iYbrILhC-aaCl8P5X-Nslt80cNBw30WA.jpg"
-      },
-      "quando": "2026-12-19T20:50:23.733081+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gabinete Gamer PCYES Kauri Black Vulcan GKRIBV",
-        "preco_de": null,
-        "preco_por": 157.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H31R46XV",
-      "loja": "amazon",
-      "dado": "B0H31R46XV",
-      "msg": {
-        "id": 73471,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nGabinete Gamer PCYES Kauri Black Vulcan GKRIBV\nR$ 157,00\nhttps://www.amazon.com.br/dp/B0H31R46XV?tag=bsc034-20\nSEU SETUP GAMER COM CARA DE PRO\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/rc4BT06AtQo_mWw1iIQDtqods3b69I9xOCXpoyb_5ERMA8YQBKHjy3KQ3hv1EmWt0dZauPLN9dIUj60E7xrBIHJNej7OkL1OtpjqwKEbNJJEL7A1WTFo4D3IOgIvhl25m1pNwW6zoa3Lhnx7UCZ7_JKMecqpbttGoXKrJ6OYyRfIZDpvTcZSQ-0ux2RW5OvKVl_YKfwjlBu33aLuLV2C65WHf4FuDNtY-jAe9-YiPDpC8aZkKdiS4xbyfxQexnckfP13brMSzI4yhdRHMpve_BAtCSZ2QQi5R8d12EyjNdKYYzZVuSuImhnBvNZsLzWATivKdYy-93YIxSIky3kT_Q.jpg"
-      },
-      "quando": "2026-12-19T17:50:25.518139+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Combo de Teclado e Mouse sem Fio Logitech MK250 Bluetooth ABNT2",
-        "preco_de": null,
-        "preco_por": 127.11,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FLFWP47Z",
-      "loja": "amazon",
-      "dado": "B0FLFWP47Z",
-      "msg": {
-        "id": 73464,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCombo de Teclado e Mouse sem Fio Logitech MK250 Bluetooth ABNT2\nR$ 127,11\nhttps://link.amazon/B01aN5Vbf\nTECLADO E MOUSE SEM FIO PARA A MESA DO COMPUTADOR\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Ly3pDNw_yNarIWod607Uf4370gI33l1Uv0f_1qB9Tz0QX4J93QhRSTXGkBKGFehjR0s8Tcn64QPOdzcAwjChaTVb_6Bp8nqYEkNpgsAiYewCI12jYXG2iT4Ax13h_se6hVEjezpQhUGcw8yCzwyetPBnJjxVpDUIEyI5rat2cMQjGljA-I174YaIYViDTFusg9-Dm2Mj0CFR3hOv3aOk73xBrlyAFhmiJ1wcUlNgzuAeljBWz0WXZWTtaOSAM9OETnJdd2PwWZd4lf9wI4Wst5zwpWI3IO_RDJeNB0u09hPpzSpqmelK3DMHC9yZzPORqAcUwIjNYdyyOxcnT6VI-A.jpg"
-      },
-      "quando": "2026-12-19T17:40:17.675548+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Logitech MX Master 3S sem fio Bluetooth Grafite",
-        "preco_de": null,
-        "preco_por": 419.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FNV6GP6K",
-      "loja": "amazon",
-      "dado": "B0FNV6GP6K",
-      "msg": {
-        "id": 15770,
-        "canal": "achadosdotb",
-        "texto": "💻\nMouse Logitech MX Master 3S sem fio Bluetooth Grafite\n📉\n30% OFF\nR$ 419,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/k3b\n✨\nCliques silenciosos com 90% menos ruído\n✨\nRolagem MagSpeed rápida e precisa\n✨\nRastreamento em qualquer superfície, inclusive vidro\n✖️\nPreço elevado\n✖️\nPode ser grande para mãos pequenas",
-        "foto": "https://cdn1.telesco.pe/file/cEklauXiaOBHHUxAYzbqnFAVUv10R1Y6hT0yPcqS8EwwNSvLn94qZEUkvWfdDabvuubWybksxPgyJ55RGqLWrZ4o-Oklnc-tItfwUf8Z2oqqp-Y8eQlCf7Lb2y67R2v1pWvZdLTN1iC_PDb2KoukXpNh8DiNIP-XuwTdY5cE_xBpgct9ngo5PS-fjSLryDMxmzU5pvrimI-hGRcmQR3NiFxhwd7Jc9_xSbnQKW4LgnaNazsuN-rO8cz-3Bw1N0-w0DhRVRY4FIfpwtVKINmRAhyuXs-Z7YbEaIxcpMMPbSlRV7BTBetw9YOY81sd5tEufCYOeAoDgpGfOb08kipFtA.jpg"
-      },
-      "quando": "2026-12-19T20:40:25.463506+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pulse Explore: Áudio Imersivo PS5 sem Fios",
-        "preco_de": null,
-        "preco_por": 724.84,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CVQXRTTX",
-      "loja": "amazon",
-      "dado": "B0CVQXRTTX",
-      "msg": {
-        "id": 15763,
-        "canal": "achadosdotb",
-        "texto": "🎮\nPulse Explore: Áudio Imersivo PS5 sem Fios\n📉\n30% OFF\nR$ 724,84\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/958\n✨\nAlto-falantes planares magnéticos com som realista\n✨\nGraves profundos e áudio preciso para games\n✨\nUso em casa e em qualquer lugar via Bluetooth\n✖️\nPreço elevado comparado a concorrentes\n✖️\nFuncionalidades completas dependem de PS5",
-        "foto": "https://cdn1.telesco.pe/file/ExYrvFUB0zR8MkpnffPiEyiS329rky4NsL7eQQz4kPjSeuxcRciWSa7k059Ull2sXKqH3t3MX11uWmWmx7BnUTJr2217cIpFhYHkqZkBC8sUxm0U4nUw-OoJrUafy-B_m8QFTw6enJLKh9Zq7j6_x2b6jHJ9eP8e_FKpU2FjENSnUVSQDDxcsDSPER4qYmeCLa_xgWuo7o1uF7x_f_EJyCiFPtqllKekUJd3tKBbRilGBbDzC2kZpnSzZu0P_kGx_i3NMflEfRYxQ5a5Q0mk6iHQwjDW8QUE-xorwOji1u_Pwisu67ZKz8Ghx1xxZ-OnB2X_iSebkqvHbkoQgOBnPg.jpg"
-      },
-      "quando": "2026-12-19T19:40:40.142029+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Almofada  Refil de 45x45 Enchimento Silicone Macio Aumofada Fofinha Antialérgica Lavável fabrica",
-        "preco_de": 51.26,
-        "preco_por": 19.99,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23299161447",
-      "loja": "shopee",
-      "dado": [
-        "1501549541",
-        "23299161447"
-      ],
-      "msg": {
-        "id": 204048,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nAlmofada  Refil de 45x45 Enchimento Silicone Macio Aumofada Fofinha Antialérgica Lavável fabrica\n💵\nde:\nDe R$ 51,26\n🔥\nPor:\nR$ 19,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6L6ugAaOMF?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Uj7kzVO5enmpt1bsmASD6mDKOxeEz61IQ4I1glKQY0iWb4BE2QWxqx1wp__7-kHH2BLERrFVAWcPfoRcangHrExxzSUd6yl3ieA6iqq-O_ofsPNaJWnEl35mVuXcmPUs9s2BvWYcxUsk2QbA3ftpB7qD8wFHsldXQhk_tdoXC-kNMk7J2JQN05uu6f_zMCY-1L3Sd_nBSfD7Au0Oxst91XJ7se-koE4thvLhvgcCPwlF6HV94rmWdwJJ9T_7PG-XZKNnueKp4EauSdMCO2yOA-FsD3CIjHscK22S5PKqkh-jSlaAoj_bQPt7PNrzQtMiBH27qseu9i4-Eg4KiCuDIg.jpg"
-      },
-      "quando": "2026-12-19T18:50:35.044238+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Headset Gamer Sem Fio Attack Shark L90, Bluetooth, High Fidelity, Branco - L90",
-        "preco_de": null,
-        "preco_por": 242.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58270475786",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "58270475786"
-      ],
-      "msg": {
-        "id": 505361,
-        "canal": "ofertasdodia",
-        "texto": "💥\nHeadset Gamer Sem Fio Attack Shark L90, Bluetooth, High Fidelity, Branco - L90\n✅\nPor: R$242,00\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6L6uji0jTc?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rJW4w-eQKS_3qjesKDNYvADvqux6r8kKnViQeu2gNvIMahKf8jZg3PMR_AeQjn8BtGRtjoWx4-sb1lky2yzJO9Udigk11tYLZKOSdR69LQXBECoNe078YsT3vYBz0ewhATRI3LCOGscdOAbtvVqS4BD1XJFMLRpMRpQ-DKZcniu1T_toEtySKGaq0JVOLNjFdiRT4vcyBfcjJgifeW9bCW15vnLputVu0w10SzcE0orL49RFmHYAPDcrs8S85MrIhbcmx4TUpPZR6nihtDEjgrnJz0XraqaqXnU8AlzG3z2wPkEW-nrWpfVwu-IcD-Z7gyLNkGJqHnWRYKQzohBHOQ.jpg"
-      },
-      "quando": "2026-12-19T19:50:23.440331+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Batedeira Planetária BP-03W-2B 12 Velocidades 700W Mondial",
-        "preco_de": 469.0,
-        "preco_por": 255.0,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07WFHN6JG",
-      "loja": "amazon",
-      "dado": "B07WFHN6JG",
-      "msg": {
-        "id": 505343,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBatedeira Planetária BP-03W-2B 12 Velocidades 700W Mondial\n❌\nDe: R$469,00\n✅\nPor: R$255,00\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0g4oQ5qj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GSg98RZVKi58lHGik5aD069tqBGeZg-sNBhbdCBr3wh7kA7RPO3i6mRD5iCpaRuHDJXl2cwhX3ug5f0w9T85IvuMP9ub44nPtQx7FNWpKrQNgW1yDllPBOOzly1iWBFvAc_YinTPWXGw7F36y9aoT7eVpATBTcB11wbk84COSc1lwgKsLm-s-AEkUchfPrewma7tA98_x7sGH3z2mbayIcIcbeyV17cnIF7rA0_cbxsN45QhhHi5Dfpt8HFuNXM3I6kYxSBmmb9Blk6labuWTBSYJr_utA_5sfDb7nFXb-ACOZqS_EHztVBoHspnYiHATocnQnzSDMQS4QtwNU5AFA.jpg"
-      },
-      "quando": "2026-12-19T19:10:24.612636+00:00"
-    },
-    {
-      "dados": {
-        "nome": "I2GO, Carregador Portátil (Power Bank), Pocket, 5000mAh, Não Necessita Cabos, Modelo USB-C",
-        "preco_de": null,
-        "preco_por": 89.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CKK4XLTB",
-      "loja": "amazon",
-      "dado": "B0CKK4XLTB",
-      "msg": {
-        "id": 203980,
-        "canal": "grupodepromocoes1",
-        "texto": "🔋\nI2GO, Carregador Portátil (Power Bank), Pocket, 5000mAh, Não Necessita Cabos, Modelo USB-C\n💰\nR$ 89\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔋\nCompre aqui:\nhttps://cacadordelinks.com.br/p/x5lspdbx\n⏰\nVimos às 12:07. Preço e estoque podem mudar e variar na sua conta\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/JWQ9flDQE6S8Ex56P8Dhc6WK5KTciAnmJvhQA_SF92jH3Miy-KXWmElKrSjPalG2EZ2h6z2wIqv52YhetS-xdwOYwt2kuEl4yNY3EhpRwLZSAg_I7nR2H4WXcdsoiUbsFFoxPKe_py8J-g8sDs9_Xn21mciHFJc89Ggf7NTZE1s61ZqOKsGvT0EObOuZfSs7-ZPLsLfaa2oIBgdlgsk_XKOd6TTFqDjqCkYC5Afp2HoTeTRRE6-r0r049XkZmpRQz2Hf6IhS7YsgKV6j6GMAivLSQ1Y01Rhs_LS7jnx02t1IlaoBDHQMreht2FbSdiF5imY4UbAvNbMkyb3eFHCMFw.jpg"
-      },
-      "quando": "2026-12-19T15:20:27.483944+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Ferro de Passar a Vapor Oster Antiaderente Verde - 220V",
-        "preco_de": 154.9,
-        "preco_por": 73.72,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09LNNHFSF",
-      "loja": "amazon",
-      "dado": "B09LNNHFSF",
-      "msg": {
-        "id": 505241,
-        "canal": "ofertasdodia",
-        "texto": "💥\nFerro de Passar a Vapor Oster Antiaderente Verde - 220V\n❌\nDe: R$154,90\n✅\nPor: R$73,72\n🔻\n52% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01tknfo9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/nrGeUL1QDfdj2QPtxDy-Ftm2R8c0butbgIh4a-K0ZR7N-E_SpihvRPb0b9sOLaAtbuRwzAY4-AjCL451H0DECiSY0WYQI2Hf-4Ua3LOid0Yi9raN5MvLQX6D3we3uDreg7K0fMpm5I08wyhHzvieM83ippl8F6UhugiHB_mTSue8MuJxe_ylYkxU1nsSIQRGUY73sY4mqtFuWM1KSPiD2Qx16TnUy_E-_AfQwNNQb8HJudvAcc7qljy-5eCt-h1J7kzw18cJZc5drFiATvK71XWvbgglYLG4CHkhKaM7N194HJo2EfxIhw92FRCn7praXjuMRvuarvueIJS4DCj0CQ.jpg"
-      },
-      "quando": "2026-12-19T16:30:22.495162+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Secador Esterelizador de  Tenis Elétrico Seca Tenis Sapatos 110v ou 220v",
-        "preco_de": 99.83,
-        "preco_por": 65.89,
-        "desconto": 34,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:51807345661",
-      "loja": "shopee",
-      "dado": [
-        "395077017",
-        "51807345661"
-      ],
-      "msg": {
-        "id": 204026,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nSecador Esterelizador de  Tenis Elétrico Seca Tenis Sapatos 110v ou 220v\n💵\nde:\nDe R$ 99,83\n🔥\nPor:\nR$ 65,89\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/5qAdyV4l6r?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/pHmzqdR7S3yMTOT4h24DjpvWpjNB5sGj7iqwKTcDGJao7Q5VPCJhaR7Y3QzOPPnkiwXTZAsQfQ2sGp1Nb1igcLwHbQ-7ps_cnYjx7GW1__KNv58mRb21YxzNqgqjPZg6Ipw__vR_MYy5lP57VNaVl3URwnh773NHg8pN0uwIpMHmjNEJ4MYs1JEiG32mNKYbQBQV_kVr1_oCLcL-kVmE83utFLOcuDeD1M9TQ_mFX777OAGnVL_L99VEGpZ_nmFE33vdAc6Dfn1ZUcOwH2MYxeiePCFslagdQMBbqW14zrFgvOl4wcGckQBGWZ-5F0H7vQBFmf4I9Mu9qV7PYGSqSA.jpg"
-      },
-      "quando": "2026-12-19T17:20:24.663481+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mulheres com Deus - Devocional - Edição de Luxo",
-        "preco_de": 69.53,
-        "preco_por": 29.9,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:56759927250",
-      "loja": "shopee",
-      "dado": [
-        "482840775",
-        "56759927250"
-      ],
-      "msg": {
-        "id": 505312,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMulheres com Deus - Devocional - Edição de Luxo\n❌\nDe: R$69,53\n✅\nPor: R$29,90\n🔻\n57% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/80F8cqSiVg?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/b93m4RCsiT5DP2mxmlumeaPaioPYxzr6nHcoce2kzzvJUgmNAd9pQ-7NvFnS8XvZMug-U0BVrbXbgAefss8Gw_0DAT2j3OPtTv0IqpvFKzTTGrN50PEbQKs8j9Y8MT-IkCoXu2fnGx7Sfgxe0SqRym0MKWiye1AtpZjBKEH0wmrNwW83TiusVP7AZozMkxnqT_0nVaPjR9vk9Exg7sFeEMOprloHhWvEmK-t9ZcwO8JQ-uLaHPhxZXUrt8X_SbnFn6DkCkmtTqWin4ndMH8sVYM_SRycZQwE44ohpoLUJu5qtNgXYRbIb6rYCtYO6TuTAh2pCcItXWvu9UD4ZkSAHw.jpg"
-      },
-      "quando": "2026-12-19T18:20:26.880869+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chuveiro E Ducha Manual De Parede Com Desviador Kit Completo Yesop",
-        "preco_de": 348.78,
-        "preco_por": 135.85,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23092951174",
-      "loja": "shopee",
-      "dado": [
-        "464586953",
-        "23092951174"
-      ],
-      "msg": {
-        "id": 505261,
-        "canal": "ofertasdodia",
-        "texto": "💥\nChuveiro E Ducha Manual De Parede Com Desviador Kit Completo Yesop\n❌\nDe: R$348,78\n✅\nPor: R$135,85\n[no pix]\n🔻\n61% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/A00Cv67Aae?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/tJlNHsxPf2Dh-UB-jtWU_b4lLbuE96LE7OtDU2gtm1q33-n6mHmmhn_ehN98pcX6UZl25ko8IePN3nCYqxnMk2rQBJrBtyveOyNIfkmnEW2yfbUBALcW2qzWsg98clSL5L_fqelKg8fIgIzei-X5j2P_UQtG51ozenf-4MMIb8yD_9dq0o0NTDuJp6uo-yDndTnhpVTwHEeoW5xBfbEjgOFvAw5d1U57SuZ9YzFdyqeE1RiTcFhJAPF_gvnmKgS-TsClALbq9BAOTEODXWMfTDRN-8FfQdt24_7NPHaKgqK7fF0jDb5T6dX09ngO8KEQsIuHeNt9vTSoaJ0hBF6eSA.jpg"
-      },
-      "quando": "2026-12-19T17:00:23.926155+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Amaciante Downy Frescor da Primavera 3L",
-        "preco_de": null,
-        "preco_por": 44.17,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07MLQ34YP",
-      "loja": "amazon",
-      "dado": "B07MLQ34YP",
-      "msg": {
-        "id": 73548,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nAmaciante Downy Frescor da Primavera 3L\nR$ 44,17\nhttps://www.amazon.com.br/dp/B07MLQ34YP?tag=bsc034-20\nROUPA CHEIROSA O DIA INTEIRO\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/OES64mUpkFqhyHyyQx9x6YOb0B8WuCVDSmHYKUiJJY5-rFs06Rr9_VYHbvGsiSTMbXNUJC3jbcmQtXrAql4S3OFtRUSKt0XVTzBcoMacjHHwQU6CBXCuUFCRhcxRrLCGDNkDaMD_1uSDpaJ9_ZFIljxrra4KCDku6zTI1mM8OgFIEHrvP9Im65RX2PX8HriGnkU0US7RbhaKeyjfXgLyiUcKV4jINlSUoAKAuZZ9_UobJttyrUyMt9M_yNsGrzorbK2F-9gYMP8p_zT-SrREFNUp0B42xQ4PfVwIScQXXDR8Ldacc2rWVmlAGvBNk535Lx7H-yTcvyEl6n3V51_i8A.jpg"
-      },
-      "quando": "2026-12-19T21:20:21.018898+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa Organizadora de Alimentos Transparente  Geladeira Empilhável Multiuso  com Divisórias",
-        "preco_de": 99.7,
-        "preco_por": 32.9,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22994273170",
-      "loja": "shopee",
-      "dado": [
-        "916652740",
-        "22994273170"
-      ],
-      "msg": {
-        "id": 204013,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nCaixa Organizadora de Alimentos Transparente  Geladeira Empilhável Multiuso  com Divisórias\n💵\nde:\nDe R$ 99,70\n🔥\nPor:\nR$ 32,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/1W1el42vI3?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/tCFLoRYFMnRPrGs_NViKcqUh_6nXfuld5kFCBwyhV-tb1GHbQyGNuPIst4Q0vBFKHMWy5bIuE9poPA-4HvQkuJL-1PME5KDW6Bn9UdLq9aaQy9y3RnQ-7bQ9qS7WoHZdJ9TycWUHosY9-5gxbtTakBY8jSFLpN9I3RccAPcU8yfY0PfOnVem4JGWfV--IMFDx2UoSfogXLMiols7f-rjoPi7RkexxbcwiK5I9rhdic-yJWYkUreCQ7UZmV1gOoFuQzhPRolylmpft91wLSnP_JaLTfqz5k3S2ZtCmZ513ao7DV1rziDsXRoxb8OnIlK37VjVukB0u8g8SHHk7Ay8-Q.jpg"
-      },
-      "quando": "2026-12-19T16:30:22.495162+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mesa Multiuso com 3 Prateleiras — Altura Regulável, Rodinhas",
-        "preco_de": 297.92,
-        "preco_por": 136.57,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58264594965",
-      "loja": "shopee",
-      "dado": [
-        "1807752749",
-        "58264594965"
-      ],
-      "msg": {
-        "id": 505321,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMesa Multiuso com 3 Prateleiras — Altura Regulável, Rodinhas\n❌\nDe: R$297,92\n✅\nPor: R$136,57\n[no pix]\n🔻\n54% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/gSXuNrBSP?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Mkbbm9dCqIfrP8EruPBsupjaS2O6X9Ca2gVTXV03l4o_zpvn0hPAj8xMyXC4QMCANVHKCMAqtN2MHkovYAeqcvSgqwjTjQl2UK2_PC7a_U8909G34-a104kHkReRBuVdjZkgoq9_oGMML2XVI88SdJhIj07cajkx1KZSGqLyPWeSV23QEuO6k8HvvBX1eUwX07G0uO08Nvg75lUFY16dvWZoMdrnpPRozRNervSGdlBi4y86zBOxK6wWMVw97u_IT0izwTWDx_QuNhtLtacyf4KLGBu3mDhSZiZxsvBpxQtZnTzjntDkmhz4yFhINp38-Zx58upbTfqqF_uN78wTNQ.jpg"
-      },
-      "quando": "2026-12-19T18:40:23.633525+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Climatizador de Ar Philco 8 Litros 4 em 1 Branco PCL08A",
-        "preco_de": 1956.0,
-        "preco_por": 409.01,
-        "desconto": 79,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58273387667",
-      "loja": "shopee",
-      "dado": [
-        "1388709282",
-        "58273387667"
-      ],
-      "msg": {
-        "id": 505336,
-        "canal": "ofertasdodia",
-        "texto": "💥\nClimatizador de Ar Philco 8 Litros 4 em 1 Branco PCL08A\n❌\nDe: R$1.956,00\n✅\nPor: R$409,01\n[no pix]\n🔻\n79% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/W97jrDJPI?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/uSPT8Bl5t6u2NstarW7BMoIu9nM2tzAU7dGxflz-wDt3yF8p5jIeibw1ZsPx9dP1Rdf89tO7ICqxzZXLjN6AAsNAd8JShDwpPHRN0Q1Wflho5r9RyzcCBfF85L2GnZIGvG_om5oa8mY5TCHI4lz22RMxbjqsH7Q71xkwivrtyJM_h7Z7rsJYz0vJfi4OLQbat1sMS0reI5zXe7EpFygbFAgY_GsLLRXo7PexXplKXuyl8zB4mQSK6z1wr0OiCkR4V2omM5cTBPcGr6ZNRkxHXPCGr-WiBDuE-ltBLO92VnM7W6JNSBzwhkRxzDqVFUTaFaitqUDUB7_GcZ5f8kKPyw.jpg"
-      },
-      "quando": "2026-12-19T19:00:39.248439+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Balão 2027 + 2 Cortinas Metalizada + 10 Bexigas Decoração Réveillon Ano Novo 2027",
-        "preco_de": 78.39,
-        "preco_por": 39.98,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:53619482606",
-      "loja": "shopee",
-      "dado": [
-        "381494868",
-        "53619482606"
-      ],
-      "msg": {
-        "id": 204079,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nKit Balão 2027 + 2 Cortinas Metalizada + 10 Bexigas Decoração Réveillon Ano Novo 2027\n💵\nde:\nDe R$ 78,39\n🔥\nPor:\nR$ 39,98\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/2gDcP0gv6w?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/cxDPJUF_ymxw__tiGnU-5Xyw_h4xcB6XaNdWrG3VJOyVXBKsNjqeiHjHb9njKOIp6T2-K7GeLITjnrilRAD4SwxRtw1yr1WKW57eVkcLv-pY3uMEcmaNud1afiM3uLjrQmoozEeNzJnwkanstv4utuY8NnXFw1qIbwSZcSI7-Pe0dgCrYdguAdxQsxSQ4RBR4SYSS8ajO4W89rJRnffSVpy2xrQCbf6EakwKns2N_RdPNrq0OQZc3b0u3m5a73rMIArTZN2Yh_Zwi-cEAQXQU7BAduZXrVcy3JmGC6zJXUGmY9mzAiVHvLoRGQqkaM7U-KS4-5-sh55h-4CpXBHs4w.jpg"
-      },
-      "quando": "2026-12-19T20:20:18.209856+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lovito Calça Alfaiataria Feminina Xadrez com Pregas",
-        "preco_de": 119.35,
-        "preco_por": 54.9,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:48404025200",
-      "loja": "shopee",
-      "dado": [
-        "1632995122",
-        "48404025200"
-      ],
-      "msg": {
-        "id": 505302,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLovito Calça Alfaiataria Feminina Xadrez com Pregas\n❌\nDe: R$119,35\n✅\nPor: R$54,90\n🔻\n54% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8AYYoOOvo0?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UnPHHFx7uQpgMEnxLabUlKhJZQ2nhwQGvnHtAtfTKZGSXIGyHXQRGpQOBoedJidmCMocRkdHjcDeSwBU0czMQ1p3jZiYJ945itGSD9Lt3Rc_boiKANaS_5JvC8w3kmHYkUeW1cuw0TgqVVCgGxnOk6d7N5sPV1BShWRjPCh2X41YphaRXDjItNnQsZHRPiVj2CLV3pHQyz0JFgFHJmkQhSd2eROxV-BddehAnRdeUV0Nf8qIrjb-G0Lc9PswpcuDMBk8ya9LIWOqVAYy-3VkSOa93ME4hwABL_7RmABEwt1GrSBs-HwGHxbaBjx2RfdjOq4igF6PW4DBim9W4MBtwA.jpg"
-      },
-      "quando": "2026-12-19T18:10:41.017276+00:00"
     }
   ],
   "fila_postados": [
