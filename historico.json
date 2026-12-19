@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46823,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505012,
+    "ofertasdodia": 505019,
     "cupomorg": 612,
-    "tudonapromo": 115543,
+    "tudonapromo": 115544,
     "promodeal": 73235,
     "grupotempromo": 240508,
-    "grupodepromocoes1": 203873,
-    "lobaopromo": 229565
+    "grupodepromocoes1": 203875,
+    "lobaopromo": 229573
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -396,7 +396,8 @@
     "ml:MLB-5762840356": "2026-12-18T23:40:47.498968+00:00",
     "shopee:47872400348": "2026-12-19T00:40:24.838846+00:00",
     "ml:MLBU3890264294": "2026-12-19T01:00:25.963253+00:00",
-    "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00"
+    "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00",
+    "ml:MLB47889235": "2026-12-19T01:40:21.822615+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -444,14 +445,14 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3059,
-      "aprovadas": 1740,
+      "lidas": 3066,
+      "aprovadas": 1745,
       "postadas": 108
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1755,
-      "aprovadas": 328,
+      "lidas": 1756,
+      "aprovadas": 329,
       "postadas": 11
     },
     "promodeal": {
@@ -468,23 +469,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3753,
-      "aprovadas": 1907,
+      "lidas": 3755,
+      "aprovadas": 1908,
       "postadas": 81
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5943,
-      "aprovadas": 2874,
-      "postadas": 192
+      "lidas": 5951,
+      "aprovadas": 2875,
+      "postadas": 193
     }
   },
-  "ultimo_post": "2026-12-19T01:20:22.268512+00:00",
+  "ultimo_post": "2026-12-19T01:40:21.822615+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -492,32 +489,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Carregador Super Rápido 25W Tipo C",
-        "preco_de": 78.9,
-        "preco_por": 29.49,
-        "desconto": 63,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB47889235",
-      "loja": "mercadolivre",
-      "dado": [
-        "carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-dtimp",
-        "MLB47889235"
-      ],
-      "msg": {
-        "id": 229541,
-        "canal": "lobaopromo",
-        "texto": "PARA DE MENDIGAR CARREGADOR NA CASA DOS OUTROS\n🔋\nCarregador Super Rápido 25W Tipo C\n💵\nDe R$ 78,90 por R$ 29,49 (-63%)\n👉\nhttps://meli.la/21CxdEk",
-        "foto": "https://cdn1.telesco.pe/file/d05FC4m1zeo1v8bqCeglMRzBXsMczX5-Mq9Y8fvjTxEzJ0oFHWMkepH39hZXQH2xOhMmAl3Dlm5ta2QyyY0gI5-CoI0PVzHgwqKJrWXskHU4rMO0YHK-4nc4beW5BGal2MsrHPc7F3D2o_WzFUfTUrXYOy14xRvrIR0e_HSMVCGYSBQe7wdWO3FW4AkDBMIUbXWfg9kh6kHZ258ynUqzqn4cYjnUNBhbZ-7hNwlXSBjYutZG9dweig54UpZhk9TYQsVBMciyn8b5J3dN3KdxHwTd64YX_yhwSE8pBkVNyHuG9_Tz-_NtPkDaiwshVVFHGHCPHjEpw7sMPSprsNwdXQ.jpg"
-      },
-      "quando": "2026-12-19T00:40:24.838846+00:00"
-    },
     {
       "dados": {
         "nome": "Gabinete Gamer Mancer CV700B Mini-Tower Lateral de Vidro",
@@ -747,6 +725,29 @@
     },
     {
       "dados": {
+        "nome": "Fone de Ouvido Bluetooth QCY T13 Pro ANC 50dB - Preto",
+        "preco_de": 269.0,
+        "preco_por": 174.0,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB74777960",
+      "loja": "mercadolivre",
+      "dado": [
+        "fones-de-ouvido-sem-fio-qcy-t13-pro-bluetooth-60-anc-50db-ate-47h-de-autonomia-resistencia-ipx4-contra-respingos-cor-preto",
+        "MLB74777960"
+      ],
+      "msg": {
+        "id": 505017,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFone de Ouvido Bluetooth QCY T13 Pro ANC 50dB - Preto\n❌\nDe: R$269,00\n✅\nPor: R$174,00\n🔻\n35% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2NwwGD9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/CNSMg1TYxEcVsie3G_ToJnJ3aWRDbC3e04WvdkIwqpCqOSX5_BEC8wMY1HhYqrGJJk8mqvCdSFmbQl-nRXttuSOBpllbzL41-MZitqzoYbFdxClaID7GVgkeUkaBJIFCr4NJ7Av69apfA9DXaMjpkjZBdBaytAynfwDfAuipfmdNG4XlS0KWlAmDVFF3CzY59Z0ICAaxgJqAj169iKGF2gHlg3lMMZF83wRg0Pm-vZBR1hfDdn_UwY2ezjsLp8uIPQhDaGdj6DnBIZsxlb-AeX94LVrGZFreHdgL3NP3t-YwPl_jzxbq8sjCM3HeZHIswG25Ege74XDL5IDwQr-IBA.jpg"
+      },
+      "quando": "2026-12-19T01:40:21.822615+00:00"
+    },
+    {
+      "dados": {
         "nome": "Upgrade gratuito para o Switch 2",
         "preco_de": 349.0,
         "preco_por": 246.0,
@@ -856,7 +857,27 @@
     },
     {
       "dados": {
-        "nome": "Caixa de Som I2GO Essential Sound Go 10W RMS Preto",
+        "nome": "Pack 6 Unidades Sabonete Em Barra Rexona 84g",
+        "preco_de": null,
+        "preco_por": 11.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BBSTXV9X",
+      "loja": "amazon",
+      "dado": "B0BBSTXV9X",
+      "msg": {
+        "id": 115544,
+        "canal": "tudonapromo",
+        "texto": "1,90 CADA SABONETE\nPack 6 Unidades Sabonete Em Barra Rexona 84g\n💵\nR$11\nMultivitaminas:\nhttps://link.tudonapromo.com/7SV8GYBt\nLimpeza Profunda:\nhttps://link.tudonapromo.com/a3DR54rD\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
+        "foto": "https://cdn1.telesco.pe/file/m268HX8WVres5mmUo7NenA52jdj1hLl3Bd2ssGROyeHfLJxMOeBk5RhyMqXr5xctiu-BNtSOIaBtuoQbstr0C4MtzO92m3qgRJwBYZfIkt4v1p2849G8voGr3Ipkw3rbYpS7w-SbxFIuK3yknBW9CzGbMvY8UglMzyya1l118pkHTMwKMBZZDqz-tYYEa4781KAGKY2QK1fybYGu_QU1Qf-v6Uo8dJgmqhSTU-Wihsl2EeBP7jzp6to0oK4vs0y2gYpY72PB-13GNR63f1Q-47VcKeSNSbTbmj4378PSRBQju6uogOMfQ2H1E1SHlIIYeEHFxAaJp13VFbwAJzr_8g.jpg"
+      },
+      "quando": "2026-12-19T01:40:21.822615+00:00"
+    },
+    {
+      "dados": {
+        "nome": "I2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto",
         "preco_de": null,
         "preco_por": 79.0,
         "desconto": null,
@@ -867,12 +888,12 @@
       "loja": "amazon",
       "dado": "B085YDLGFR",
       "msg": {
-        "id": 229560,
-        "canal": "lobaopromo",
-        "texto": "SEU CHUVEIRO VAI CANTAR MELHOR\n🔊\nCaixa de Som I2GO Essential Sound Go 10W RMS Preto\n💵\nR$ 79,00 / Em até 12x com juros\nLoja Amazon\n👉\nhttps://amzlink.to/az0lV3nbnMaYu",
-        "foto": "https://cdn1.telesco.pe/file/mky8z8_jqfXQDUmj_5rxGo5ccJUXb3va9UnnlNsPTJNvMJnl3ePKLQ-1wWy_BP2b9nRdjcEtyFLDxGKs2tepV_ebsOkF63E2mZW4IawMYEcV-8UG4MCtZhEYYdksCAGsaQvE_Hux8dmOuzQpcrauSx-eqWGg9WcsBjWAgdJWO20GFx-EMTDc3XLJhHvyM6ZlSNGSa90XriuPBPZ0wAMqpJNLAMdHE_Al16TXyJA6fCoWiROQiY1RmV2syivixUIQrusu5gQy-CFajhh4q_Ytd65Gi-3u5mE21u7xYTx6QTbtuDADUDRXTV3s2Jcjvi2G8xfAvpTffJocy1ZXsbR54g.jpg"
+        "id": 505014,
+        "canal": "ofertasdodia",
+        "texto": "💥\nI2GO, Caixa De Som Bluetooth Essential Sound Go, 10W RMS, Resistente à Água, Preto\n✅\nPor: R$79,00\n[no pix]\n🟢\nMenor preço dos últimos 18 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0aKHDlGS\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/n6GnRlUlkTd7Sa2iCuMSwq2A4ue36nE-snHbwwzb0UYdgupcYXeWHNGBB7W_zrukZohp-DtVO5iK4jNCxdKEqEnqYLoVRQNWRtilrZKlFpK14UCXZ07j0UJMNeLWEGuJe7z6j1qlauDrCoAuwKT_MyfBb2PSFGELlSwELLe525Zi8Q3nEMp86fVGTpdqjtTwJk5h8Giwa4IOPMp3AIa9D_kEUq48NoFZhEdC3dCHTryOhzuwIGSB4O4SrKeixamYIPAGmYfWM7cKmj_tZCOkIP1s1bQcA30NWEK8g1ov9HSuYBMxZuwrXU5bKO4rp7gHUQnqCm8FqQk8Hee1zXST4w.jpg"
       },
-      "quando": "2026-12-19T01:30:25.023901+00:00"
+      "quando": "2026-12-19T01:40:21.822615+00:00"
     },
     {
       "dados": {
@@ -1384,29 +1405,6 @@
     },
     {
       "dados": {
-        "nome": "Perfume Boticário Men Only 100ml",
-        "preco_de": 174.0,
-        "preco_por": 107.0,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB20710836",
-      "loja": "mercadolivre",
-      "dado": [
-        "men-only-desodorante-colonia-100ml",
-        "MLB20710836"
-      ],
-      "msg": {
-        "id": 504924,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Boticário Men Only 100ml\n❌\nDe: R$174,00\n✅\nPor: R$107,00\n🔻\n39% de desconto\n🎟\nAplique o Cupom de 10% OFF no Anúncio\n🎟️\n(logo abaixo do preço):\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1JX2Y2f\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/pZOeDlkeoaDyKrH_t-BmlNknK66aX5WmUSK0DCMbKWFC5aoBVg9CZ1JjXUbPsaZTHAT2dWHEAhtXXOOfEULTxETOXnxYiBG-LlOA2Ds2o9GsPcboWEfQKl12z_1OETGFnb9SJ7FvQTH-KjtjJncDSVgZKSeEOwGJ5bCbO2bxYrWIlncZm7ymWNH4xHOWiuaczZKq0yFo1EpVl9-iMu0McfzGxweMkjY5OUsCA79WE2vqeGHiRRKGO0ng93YA1voeaFz22m-NMOgzTssUZkySeGcba2LMJq9sHhWTUAcTlXOspFQ-GUCMVoDECeo5hIefnt0d8Ca_AYzEb8Neu7qIdw.jpg"
-      },
-      "quando": "2026-12-18T23:20:44.164939+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 10 Saco Organizador Closet Edredon Cobertor C/ Ziper",
         "preco_de": 78.0,
         "preco_por": 35.0,
@@ -1427,6 +1425,29 @@
         "foto": "https://cdn1.telesco.pe/file/ABURAhVcNImg2i_hu6d28QwxwntSjlQTNZeGcTOOp-nY1NcEOFVU8Ho1peGaQoBWCpXy5A2BwDou_uarK6qrOfOWBDUlJRqJMRbIDLvYddZ5IKc02FX3Kyj1ko5aiXpdt3XQYTM-QvXpPYCbjzVVmC8rvEgi65zIZLbcpgMysUBuXiOr5j4Jh2Hfuke31qyUxmmO04GWszH_MyuqR6FyILS_xykqmE8IqBvjThRwSNtJZZmcQ51PDEzNb3VxauITyLcbic51MN93VCdYSUt5SZ-FEgTkQ6e40PhSpZfO4cftoeaYFj6PzR1LOD080_gs33bmzI_bdXMfvyQqKvXrhQ.jpg"
       },
       "quando": "2026-12-19T00:10:22.169337+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Boticário Men Only 100ml",
+        "preco_de": 174.0,
+        "preco_por": 107.0,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB20710836",
+      "loja": "mercadolivre",
+      "dado": [
+        "men-only-desodorante-colonia-100ml",
+        "MLB20710836"
+      ],
+      "msg": {
+        "id": 504924,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Boticário Men Only 100ml\n❌\nDe: R$174,00\n✅\nPor: R$107,00\n🔻\n39% de desconto\n🎟\nAplique o Cupom de 10% OFF no Anúncio\n🎟️\n(logo abaixo do preço):\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1JX2Y2f\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/pZOeDlkeoaDyKrH_t-BmlNknK66aX5WmUSK0DCMbKWFC5aoBVg9CZ1JjXUbPsaZTHAT2dWHEAhtXXOOfEULTxETOXnxYiBG-LlOA2Ds2o9GsPcboWEfQKl12z_1OETGFnb9SJ7FvQTH-KjtjJncDSVgZKSeEOwGJ5bCbO2bxYrWIlncZm7ymWNH4xHOWiuaczZKq0yFo1EpVl9-iMu0McfzGxweMkjY5OUsCA79WE2vqeGHiRRKGO0ng93YA1voeaFz22m-NMOgzTssUZkySeGcba2LMJq9sHhWTUAcTlXOspFQ-GUCMVoDECeo5hIefnt0d8Ca_AYzEb8Neu7qIdw.jpg"
+      },
+      "quando": "2026-12-18T23:20:44.164939+00:00"
     },
     {
       "dados": {
@@ -1490,6 +1511,29 @@
         "foto": "https://cdn1.telesco.pe/file/nfh6_Ftlev0PXtn6U67dbtVSTNndim3seHJjazfC0zOhHoE94j83Djw2fbh44cpnYUTyIDnvXgzM3e8bRk1CL0W2gBG2ZUUr6H5a9LBPn24VrjaHfLHglrzmrWG3Tsspfguzie_Ou3UcRPQOCCr9zPh0Wy6yfx2jN0rkmvt1rKbU4fpZnrZFsJEISBM1tew7AtpNZ9G_XJCdYGfHz0w9AGsU6GtcbXZ4lp7_hHJfDqVCSrdkrKd4ebzvxpOTV6eyZEgah9_9spwwz9AJVZtoec6sFSemXhHGi-TC-SvY7EH4hp-w2PIZYmQEEAfZE_JYy8sbojb1KqzMDHF0Dd0W7Q.jpg"
       },
       "quando": "2026-12-18T22:20:26.532464+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Conjunto Linho Feminino Camisa e Short Linha Premium",
+        "preco_de": 156.0,
+        "preco_por": 65.97,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5538382542",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-linho-feminino-camisa-e-short-linha-premium",
+        "MLB-5538382542"
+      ],
+      "msg": {
+        "id": 229573,
+        "canal": "lobaopromo",
+        "texto": "ACHADO DO DIA, SEM EXAGERO\n👕\nConjunto Linho Feminino Camisa e Short Linha Premium\n💵\nDe R$ 156 por R$ 65,97 (-58%) à vista\n👉\nhttps://meli.la/1ZdWVsw",
+        "foto": "https://cdn1.telesco.pe/file/QNKs1yZQPajbINOxWFw75xeOPJyEGXtdkLamTUt2FKjfkhJ3_A0B1o7vg1KvNAwC1jsxF5SNK7ZVl7LQVWPOm_5Nu2K_JE_8yOU_qeWeJS2MXjiBWsRof7qrXfssgtpRu341PzruRdb6sMu0bZJ_cuYD57_UQtxltGVw4Pj7Nt3ZtUMF5_XioCJz5tsgBPIc5nLEu79q5B9SC2uGm0j6bWLSBx0FJHa_Q5xwyRks6RSHTKdC7TLMPhTswIS1Ju9TmzY8cFYrdAFnDb-IKDpjulJ4VPvBBhAXm3RfvD6dmC8JMTUvhyejT4cyfqkYjVa6UZ0NX4xaErRnL4ffBX10Cw.jpg"
+      },
+      "quando": "2026-12-19T01:40:21.822615+00:00"
     },
     {
       "dados": {
@@ -1691,26 +1735,6 @@
         "foto": "https://cdn4.telesco.pe/file/a8hFInVECzWKDIE-T4RY9_n3UCuiBSEzsX-XFgq7ZmDQbc3hvK6pcoEfl79LMrtcwycBX11EklrrTQzOfVcGaRz4xgA46epfYCqa7U33pfpv5KPQl1m9qxY9hnHPt-X854-QrVJiRJVXxApBqMv3wDJDwYCTqMnw8qbnOTNuCl8PBO7RHCsT_PFxrcxhh1MMQ4HClLsTT7rAvSQ1YErNvnt4oRygFg0YnuEojnV4WmrF04nlKrxBt1vpxh2oiNk6cI6OKm4bJu3Yz1IGWR8a0et6Zb3GAe--BE_qujd5eDrXQ2N3mN-khToXo6DfS82w9ZkKmm9eU6BOoYkFEwNeUw.jpg"
       },
       "quando": "2026-12-19T01:20:22.268512+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Capacete Fechado PRO TORK New Liberty 4 Solid Preto Fosco",
-        "preco_de": 121.0,
-        "preco_por": 94.0,
-        "desconto": 22,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07CYRXDZR",
-      "loja": "amazon",
-      "dado": "B07CYRXDZR",
-      "msg": {
-        "id": 504762,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCapacete Fechado PRO TORK New Liberty 4 Solid Preto Fosco\n❌\nDe: R$121,00\n✅\nPor: R$94,00\n🔻\n22% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0ceVu0b5\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/i9ZtOR5NI_DHH1sPaoPHfX2q3N9ugRUW9nIWS1h8sKFdW8vqm9wABFGE9hkoGIFM9-uznpdz2Szi_R4lqC4l_8hFJNAa49QODqOfjwGoAbVT4ELcq-L0d-B_KfJjC0pIG3_FhDpbjtxrc1a0pcW4Rfo7cnLQWBCTx93IJxUDjy2p3XOlt-rR1xZv-qA3XeMpWVl6Aetp1g5oOHXLqEdJ6iILlSe64v0FGQnws8GPFqqlyI0-lolL6XqFUQjDPgCTYepg35Z0JHQPhr1OVgxcto-dtLrfq8h_6XVsWGKf7UbxKDoHBxx7QHYK3gG1pvVUagdj2VJVpQ6y1zCd0QHOnw.jpg"
-      },
-      "quando": "2026-12-18T19:31:06.775289+00:00"
     },
     {
       "dados": {
@@ -1958,26 +1982,6 @@
         "foto": "https://cdn1.telesco.pe/file/ULZBocfBGBjKXmE4BRezDg8sifHy-v16oQPfcJ6S0t9r_uB25e4mCthPgbBD1ChZoT58IYRkdLV7mS2QyuYK_3PjQkixbOR4ErVIACnk9uMw-NsLdnrfV1foOT0k-Bpzi4NRKl9jReaOzKAU_xahNGYUEGIwPYE-jyDB8PWB-WhZfFzKVghzi8VARkqJ098zZYcigP_6g1LbyXQot-XUjRtSjtqKPYBCjyNn2xeUbPeaty_WkB7CAAiyJI5AsbxhYJ6BVvfcQqsWBBShzYPmCWEYighP0yM-PMmy-FJG__DbqMUvvmLvrv0UsWiXmkxI1D6PQu-9UxETrkEoK0ksjQ.jpg"
       },
       "quando": "2026-12-18T23:20:44.164939+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pack 6 Unidades Sabonete Rexona em Barra 84g",
-        "preco_de": null,
-        "preco_por": 11.39,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B094XDPYFC",
-      "loja": "amazon",
-      "dado": "B094XDPYFC",
-      "msg": {
-        "id": 73131,
-        "canal": "promodeal",
-        "texto": "🧼\nPack 6 Unidades Sabonete Rexona em Barra 84g\n✅\nPOR R$ 11,39\n(mínimo de 2 unidades)\n🔄\n_Selecione \"programe e poupe\". Cancele quando quiser._\n🛒\nCompre aqui:\nhttps://www.amazon.com.br/dp/B094XDPYFC?tag=bsc034-20\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/kTWdH-92R6bo5_92IioSz3gGae3w1fbjOaSidCXYud-3OBhEG3CoKupzUcTUjDya_lUj7EwysZRaPIIersOkriOA7hhEfA6ThKF_GJbd5TTDPWqCjVcXZcRgsLWMzcgPNwZqq0NfOXasyfG8jC8IyKyK5XaR75t8GqJaGiJjFcsm6TpHV2r8BCCofRY9L098vv4xQY4qYslFB1FdplSn9kPfty-_RBowJp8nDgRf6WrtQUIMWlcGrYLQ-yKV7nFXeeLt2ESLIa2RKisHqhnyn26x9PJdJdEoVeX9hkjTrV2LwYYfbBkhu89tEv2gpyNXFMiNaF4CelTkNQfbQsLG2g.jpg"
-      },
-      "quando": "2026-12-18T19:40:21.599803+00:00"
     },
     {
       "dados": {
@@ -2650,7 +2654,8 @@
     "ml:MLB-5762840356": "2026-12-18T23:40:47.498968+00:00",
     "shopee:47872400348": "2026-12-19T00:40:24.838846+00:00",
     "ml:MLBU3890264294": "2026-12-19T01:00:25.963253+00:00",
-    "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00"
+    "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00",
+    "ml:MLB47889235": "2026-12-19T01:40:21.822615+00:00"
   },
   "threads_postadas": [
     "t01",
