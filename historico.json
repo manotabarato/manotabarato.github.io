@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15696,
+    "achadosdotb": 15698,
     "canaltechofertas": 14559,
     "cuponomia": 13064,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160522,
+    "nerdofertas": 160523,
     "achadinhos": 58483,
     "ninjaofertas": 46823,
     "ofertasrelampago": 62004,
     "ofertasdodia": 505032,
     "cupomorg": 612,
     "tudonapromo": 115544,
-    "promodeal": 73238,
+    "promodeal": 73240,
     "grupotempromo": 240508,
     "grupodepromocoes1": 203880,
-    "lobaopromo": 229588
+    "lobaopromo": 229593
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -396,7 +396,8 @@
     "ml:MLBU3890264294": "2026-12-19T01:00:25.963253+00:00",
     "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00",
     "ml:MLB47889235": "2026-12-19T01:40:21.822615+00:00",
-    "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00"
+    "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00",
+    "shopee:23098647051": "2026-12-19T02:20:25.930782+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -414,14 +415,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1276,
+      "lidas": 1278,
       "aprovadas": 381,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1179,
-      "aprovadas": 584,
+      "lidas": 1180,
+      "aprovadas": 585,
       "postadas": 2
     },
     "achadinhos": {
@@ -456,8 +457,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3502,
-      "aprovadas": 2017,
+      "lidas": 3504,
+      "aprovadas": 2018,
       "postadas": 23
     },
     "grupotempromo": {
@@ -474,17 +475,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 5966,
-      "aprovadas": 2877,
-      "postadas": 194
+      "lidas": 5971,
+      "aprovadas": 2881,
+      "postadas": 195
     }
   },
-  "ultimo_post": "2026-12-19T02:00:26.298563+00:00",
+  "ultimo_post": "2026-12-19T02:20:25.930782+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "ferramentas"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -492,31 +489,35 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Gabinete Gamer Mancer CV700B Mini-Tower Lateral de Vidro",
-        "preco_de": 412.0,
-        "preco_por": 215.0,
-        "desconto": 48,
+        "nome": "Perfume Masculino Banderas The Icon Eau de Toilette 200 ml",
+        "preco_de": 359.0,
+        "preco_por": 146.0,
+        "desconto": 59,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:23098647051",
-      "loja": "shopee",
+      "chave": "ml:MLB1024693613",
+      "loja": "mercadolivre",
       "dado": [
-        "627750190",
-        "23098647051"
+        "perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml",
+        "MLB1024693613"
       ],
       "msg": {
-        "id": 229490,
+        "id": 229589,
         "canal": "lobaopromo",
-        "texto": "SEUS COMPONENTES MERECEM UMA CASA DE VIDRO\n💻\nGabinete Gamer Mancer CV700B Mini-Tower Lateral de Vidro\n💵\nDe R$ 412 por R$ 215 (-48%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/9pglXq8uKN\nProduto\n👉\nhttps://s.shopee.com.br/W96QgiVVS",
-        "foto": "https://cdn1.telesco.pe/file/wBXv6fX-xE9nI3zgUQk4vn9sUIyGxnHZ9YQmV5DhgDD1rTBACeBRQeh0HqcXHtq_yhIb93qU1o5E3K81Fn1muG90xH-SQAR44jxOQPYAgu4qd8zba9Y8NceXY--PQmEcnvnD9ufKvkKYqju8eZxkAMU9g9ANQUfLVSURlgGvd7t_a_hPmZcLn0CWsKhyKU7nwCtBtF0liz1pc3WfXLshxh3T3akdFZBUsk_3odSwI_JJKAf-HnEjHytHNxYK7emHjZ3odBDbdN6ZjrYtDD6RzdyQBbxv6zfi78P7jPe-s_YrHbtcB39KOizncO3H96pyJ9p_YOBNXUpsmjNzOnCpSQ.jpg"
+        "texto": "TODO MUNDO VAI PERGUNTAR QUAL É SEU PERFUME\n🧴\nPerfume Masculino Banderas The Icon Eau de Toilette 200 ml\n💵\nDe R$ 359 por R$ 146 (-59%)\n👉\nhttps://meli.la/1xZp2DV",
+        "foto": "https://cdn1.telesco.pe/file/GCbuqjQb8C2CEGWdAy2ZH6_cmGPKrz33cylKWqD1KF5pJXUm5H39OLqKJoGdmp1dNITlB_CgHsHOTbXyqtzXe4WaE-s8O5PDvP-xr0LVWf9Csw3YNkFF9OR9ti2cHaD2CLSRt3Z9hqvcZub7OiOlsT9slbXjiD4AEhWtz2f5RjgGqTpTwKgwCuK-X6j6I75ZTx-41hCtb8r6CMxi42CIXM9bJRl5Zh6RxeqAMr8agOkYyv0ln7HoirY7LRLsBFoRN9ozNrUjDrwvqVGWM2qIqbgTNv7EYluxEkT3UfH_JY-3DyJAwsJsN1m5O9RG-ELGTbfERmL6Sj0y1DFl2K5yew.jpg"
       },
-      "quando": "2026-12-18T23:20:44.164939+00:00"
+      "quando": "2026-12-19T02:20:25.930782+00:00"
     },
     {
       "dados": {
@@ -655,6 +656,29 @@
     },
     {
       "dados": {
+        "nome": "Vult Soleil Sunset Duo - Blush e Bronzer 6g",
+        "preco_de": 50.9,
+        "preco_por": 19.9,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58215598007",
+      "loja": "shopee",
+      "dado": [
+        "1674883556",
+        "58215598007"
+      ],
+      "msg": {
+        "id": 160523,
+        "canal": "nerdofertas",
+        "texto": "➡️\nVult Soleil Sunset Duo - Blush e Bronzer 6g\n✅\nDe\nDe R$ 50,90\npor\nR$ 19,90\n😱\n😱\n🛒\nhttps://s.shopee.com.br/5VXmVQyoKD\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/ScaeYd_B96qqxgu5A2dL4aDh3nq8Z7_S-nrpmcakQFm1nqgegXO6J4EEbE-aJqVfth8tBQrWHXwkN2drtGf0kkOxnzJwj5CufKeYpc2Tza-i4H38Iz_x85L3vK_wQDEuW1sWz1djhnoltpl0ic_EhCEcIjESVTP1sQeqxBYwSLDqS9j8c0km9BZHrW1qdAaUXsajwTmdDdnHsOhMWx5IlcfhRCDB9T3h8XESqX5jsgZcpQyae6qvqoK1isiq4G5VABucz_wtWy6PcvBIPQwxUXB0SFAaxEqX3Ruv1AYsDFfRxgaESODVnlHd9MpQ8pXC8zPJeU9OqHYE96YLGOthnQ.jpg"
+      },
+      "quando": "2026-12-19T02:20:25.930782+00:00"
+    },
+    {
+      "dados": {
         "nome": "Upgrade gratuito para o Switch 2",
         "preco_de": 349.0,
         "preco_por": 246.0,
@@ -744,6 +768,26 @@
         "foto": "https://cdn1.telesco.pe/file/RhmZoIeoCHwX32JHdEezA7OaacBvBAXVNGOP4B7ek8afs13Ljyg53dDp0SgY7r_u9ap9hmHjcSwDnTixU0EZoo6CwrzCFXtmw8RpTA1oUodQpaQdwN73Wz9b7cVSGZcJCJKf2R8x9elZNFrX2hFAJPikupS8za5iXVCOi-2bbV1JrWghwpx9K0ZjfsH_KvehnzTvk-8SF5nke58TeyCNZPo6At4iFEsGh8ciN_RmKu5IdzEDFRtP9_T7b0iTSlNV8xX097IRKyGG8yYmlc3rNck2XAG4QchPaoM60jxuxP7udkzrsAi3HsinUAn_WjDUzlWxu5inybrfwlh1nI9rGQ.jpg"
       },
       "quando": "2026-12-19T00:50:46.216889+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5",
+        "preco_de": null,
+        "preco_por": 239.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G1TS4K54",
+      "loja": "amazon",
+      "dado": "B0G1TS4K54",
+      "msg": {
+        "id": 203879,
+        "canal": "grupodepromocoes1",
+        "texto": "🎮\nBundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5\n💰\nR$ 239,00 no cartão em 6x\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🎮\nCompre aqui:\nhttps://cacadordelinks.com.br/p/9bfiilsb\n⏰\nÀs 23:03 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/SnZOxqYWU2vMv5nK6RxYBShxZOcNiny6wF10eklBdyFnB4I12diuiBrG7u6Db2jYw4I6b9YPXE86FqUQGXHb_ipi6XZxGHo9kige_nP6xzo8I02_wSDlIvbFHj1mUX-wd1ISlaEe0lK5NsKZtTdHh8kZmC18UyRXJQFhEFNZ-Yp_HXuHwOcYEkbMJBwSVsQdXiEqFJ-EPuimM0n9zWsBXgYulspJ10tHUSpTMZcSinvnsfLZE5Sl4K3NmnqucdBzw8gpI-4dZLUEjRjmiz4kTjemtD3lc4EYPkQ_ycQakk3tIzqVfqstK6EOmeZi-PGlKo4zaGbZgcMi8QKxQiYMNw.jpg"
+      },
+      "quando": "2026-12-19T02:10:22.288038+00:00"
     },
     {
       "dados": {
@@ -988,26 +1032,6 @@
     },
     {
       "dados": {
-        "nome": "Bundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5",
-        "preco_de": null,
-        "preco_por": 239.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G1TS4K54",
-      "loja": "amazon",
-      "dado": "B0G1TS4K54",
-      "msg": {
-        "id": 203879,
-        "canal": "grupodepromocoes1",
-        "texto": "🎮\nBundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5\n💰\nR$ 239,00 no cartão em 6x\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🎮\nCompre aqui:\nhttps://cacadordelinks.com.br/p/9bfiilsb\n⏰\nÀs 23:03 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/SnZOxqYWU2vMv5nK6RxYBShxZOcNiny6wF10eklBdyFnB4I12diuiBrG7u6Db2jYw4I6b9YPXE86FqUQGXHb_ipi6XZxGHo9kige_nP6xzo8I02_wSDlIvbFHj1mUX-wd1ISlaEe0lK5NsKZtTdHh8kZmC18UyRXJQFhEFNZ-Yp_HXuHwOcYEkbMJBwSVsQdXiEqFJ-EPuimM0n9zWsBXgYulspJ10tHUSpTMZcSinvnsfLZE5Sl4K3NmnqucdBzw8gpI-4dZLUEjRjmiz4kTjemtD3lc4EYPkQ_ycQakk3tIzqVfqstK6EOmeZi-PGlKo4zaGbZgcMi8QKxQiYMNw.jpg"
-      },
-      "quando": "2026-12-19T02:10:22.288038+00:00"
-    },
-    {
-      "dados": {
         "nome": "Marvel's Wolverine - PlayStation 5",
         "preco_de": null,
         "preco_por": 196.23,
@@ -1071,6 +1095,29 @@
         "foto": "https://cdn1.telesco.pe/file/OjdalCG1ABk1ohVogyiZ-wKwAj0yfMHtgZZ3Xj5S-e3Se8jGaXEjlcs1u3W8NFuxBzLw-GJV4SMfJc5j1cI1iP9Y0TjPxtp3xWBik_EqtuUxraT1WS4xT2EZkCpOCbri7KPbG7S7Hhl7SmvAZNswh3JRLRwJQPMl96OMM2c5khVMebfdF5BmtEcGGQVZrMxBszLxlxW4Nh5nZ252JQ5t6S3TmyDVbjZTkelMQusGqUv9IxMSdoF7adrLvnsbJhA9P2BoY4hhdaLcc3-18NzmwAArFP5TIkKb9S0VRS47Q7Q-JQh4KM78vOzyzLHgadnk6lp5FhjzN0goOM9D-4BazA.jpg"
       },
       "quando": "2026-12-19T00:00:26.112585+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cesto Roupa Bambu Retangular Dobrável Eps-3903",
+        "preco_de": 129.0,
+        "preco_por": 35.0,
+        "desconto": 73,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB60396629",
+      "loja": "mercadolivre",
+      "dado": [
+        "cesto-roupa-bambu-retangular-dobravel-eps-3903-com-tampa-alcas-60l-bege",
+        "MLB60396629"
+      ],
+      "msg": {
+        "id": 229593,
+        "canal": "lobaopromo",
+        "texto": "PRA ESCONDER A ROUPA SUJA\n🧺\nCesto Roupa Bambu Retangular Dobrável Eps-3903\n💵\nDe R$ 129 por R$ 35 (-73%)\n👉\nhttps://meli.la/1jg8jx2",
+        "foto": "https://cdn1.telesco.pe/file/RJ9n3eHOHnteHNUMVkYqW6NA3bvGTQRAcpJjcN6e_QWGLdix9H_pfKUIuvV8Q6PcAyxHcq4pX_38Rp-M1VyZ8hF-eDvUaVJWRujs1d67XS8BKhGSEH9P_8JnqLvTpHJ28Bp80fYHOTAT18qJBQJ6f62NMJ1OT-VOV7Bt1897NdoqQZIxYZT9kBrxzY5te5W1C63pDon1HzJdw3DwlKq5miULbDOD0GlfFQsih7doyuSfi52j8jMmk_zObcYMFkCbCK5liZ5SmHaaX-b8AYvy-mb7eWh3xOkkoF1bU3tw8YQmNRLxcy_9xTmMIWeQJzISlx-4f5WkAGktZDWV1tyMbw.jpg"
+      },
+      "quando": "2026-12-19T02:20:25.930782+00:00"
     },
     {
       "dados": {
@@ -1364,29 +1411,6 @@
     },
     {
       "dados": {
-        "nome": "Perfume Boticário Men Only 100ml",
-        "preco_de": 174.0,
-        "preco_por": 107.0,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB20710836",
-      "loja": "mercadolivre",
-      "dado": [
-        "men-only-desodorante-colonia-100ml",
-        "MLB20710836"
-      ],
-      "msg": {
-        "id": 504924,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Boticário Men Only 100ml\n❌\nDe: R$174,00\n✅\nPor: R$107,00\n🔻\n39% de desconto\n🎟\nAplique o Cupom de 10% OFF no Anúncio\n🎟️\n(logo abaixo do preço):\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1JX2Y2f\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/pZOeDlkeoaDyKrH_t-BmlNknK66aX5WmUSK0DCMbKWFC5aoBVg9CZ1JjXUbPsaZTHAT2dWHEAhtXXOOfEULTxETOXnxYiBG-LlOA2Ds2o9GsPcboWEfQKl12z_1OETGFnb9SJ7FvQTH-KjtjJncDSVgZKSeEOwGJ5bCbO2bxYrWIlncZm7ymWNH4xHOWiuaczZKq0yFo1EpVl9-iMu0McfzGxweMkjY5OUsCA79WE2vqeGHiRRKGO0ng93YA1voeaFz22m-NMOgzTssUZkySeGcba2LMJq9sHhWTUAcTlXOspFQ-GUCMVoDECeo5hIefnt0d8Ca_AYzEb8Neu7qIdw.jpg"
-      },
-      "quando": "2026-12-18T23:20:44.164939+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 10 Saco Organizador Closet Edredon Cobertor C/ Ziper",
         "preco_de": 78.0,
         "preco_por": 35.0,
@@ -1407,6 +1431,29 @@
         "foto": "https://cdn1.telesco.pe/file/ABURAhVcNImg2i_hu6d28QwxwntSjlQTNZeGcTOOp-nY1NcEOFVU8Ho1peGaQoBWCpXy5A2BwDou_uarK6qrOfOWBDUlJRqJMRbIDLvYddZ5IKc02FX3Kyj1ko5aiXpdt3XQYTM-QvXpPYCbjzVVmC8rvEgi65zIZLbcpgMysUBuXiOr5j4Jh2Hfuke31qyUxmmO04GWszH_MyuqR6FyILS_xykqmE8IqBvjThRwSNtJZZmcQ51PDEzNb3VxauITyLcbic51MN93VCdYSUt5SZ-FEgTkQ6e40PhSpZfO4cftoeaYFj6PzR1LOD080_gs33bmzI_bdXMfvyQqKvXrhQ.jpg"
       },
       "quando": "2026-12-19T00:10:22.169337+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Boticário Men Only 100ml",
+        "preco_de": 174.0,
+        "preco_por": 107.0,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB20710836",
+      "loja": "mercadolivre",
+      "dado": [
+        "men-only-desodorante-colonia-100ml",
+        "MLB20710836"
+      ],
+      "msg": {
+        "id": 504924,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Boticário Men Only 100ml\n❌\nDe: R$174,00\n✅\nPor: R$107,00\n🔻\n39% de desconto\n🎟\nAplique o Cupom de 10% OFF no Anúncio\n🎟️\n(logo abaixo do preço):\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1JX2Y2f\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/pZOeDlkeoaDyKrH_t-BmlNknK66aX5WmUSK0DCMbKWFC5aoBVg9CZ1JjXUbPsaZTHAT2dWHEAhtXXOOfEULTxETOXnxYiBG-LlOA2Ds2o9GsPcboWEfQKl12z_1OETGFnb9SJ7FvQTH-KjtjJncDSVgZKSeEOwGJ5bCbO2bxYrWIlncZm7ymWNH4xHOWiuaczZKq0yFo1EpVl9-iMu0McfzGxweMkjY5OUsCA79WE2vqeGHiRRKGO0ng93YA1voeaFz22m-NMOgzTssUZkySeGcba2LMJq9sHhWTUAcTlXOspFQ-GUCMVoDECeo5hIefnt0d8Ca_AYzEb8Neu7qIdw.jpg"
+      },
+      "quando": "2026-12-18T23:20:44.164939+00:00"
     },
     {
       "dados": {
@@ -1536,26 +1583,6 @@
         "foto": null
       },
       "quando": "2026-12-18T21:20:17.940906+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Barbie Chelsea Festa de Aniversário – boneca pequena morena com casinha de cachorro",
-        "preco_de": 179.0,
-        "preco_por": 71.0,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FGF5TWNW",
-      "loja": "amazon",
-      "dado": "B0FGF5TWNW",
-      "msg": {
-        "id": 504797,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBarbie Chelsea Festa de Aniversário – boneca pequena morena com casinha de cachorro\n❌\nDe: R$179,00\n✅\nPor: R$71,00\n🔻\n60% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0imBKann\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/gvMJvzIoMuOsAI_78n78riSqqAl-kPX-CENb4pxhWWSZI3s5A-N9fuhC73lI1W_Ui-PFqpW4tKr2beTfsYOa0Mi5TcW_pB_42o3KhCKfEpbNUmQf_1LQSztWfo2i_5tqKbRskrG_q7dhUVvUm-YwmnNDauNdzUYPmCOag5FrpeXYZeuH2fGxE04EPKmcdUpuklCDLCZXUYvf5sruAAt2Mi5oMANsrB3BeIc3tfabe3sg7YkTu4NEzXl7Jabn75KOuCp1eLvTtu24fkS8c5dJhRq3qCHJwbT8kopBmyejK0IyrdClTAU8BpDPyGqdv8lqSL0sGfXoDLRx1RPmK1h8Uw.jpg"
-      },
-      "quando": "2026-12-18T20:20:24.655264+00:00"
     },
     {
       "dados": {
@@ -2242,29 +2269,6 @@
         "foto": "https://cdn1.telesco.pe/file/m_qOYtM9cc9Z4990MigPDcsZDX1HikCILVOU-9mYQcc32ApokfFfmmXrzqCrEkX8UIXZoPeLpMCWJTB8TUIawc3T0MUJfY4FL4ZsnAEpW-dF97EheL1vj1nkqohRyO7vouX2TNV3s4l6L7CDvBHiHsCj3WVHchqD2rO4VzKrwAkG95lGVDTWJ4a_BOSJUDTHpSJ7Alt2y8al-S6sBzXw0BbrZJ3n3vkFd2euKEziwKLeCJZek1E_Tne77RgnPWlgZ1GklveHjVV5gA4E6kSZ0OLhSPJsqE6-Id42ig1qoqk4wKCECjkUjnbF5QV4cp69SfEWQL6ZAWvT49l-Jkg4cQ.jpg"
       },
       "quando": "2026-12-18T20:50:29.420896+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 12 Cuecas Boxer Reebok Classic Microfibra Sem Costura",
-        "preco_de": 199.0,
-        "preco_por": 89.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5386518659",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-12-cuecas-boxer-reebok-classic-microfibra-sem-costura",
-        "MLBU5386518659"
-      ],
-      "msg": {
-        "id": 229440,
-        "canal": "lobaopromo",
-        "texto": "SEMPRE BOM TER NOVAS\n🩲\nKit 12 Cuecas Boxer Reebok Classic Microfibra Sem Costura\n💵\nDe R$ 199 por R$ 89 (-55%)\n👉\nhttps://meli.la/1pNVAJw",
-        "foto": "https://cdn1.telesco.pe/file/vH8LCckCwMY7EMcSWY1aV63uRn-J4sWStD5UsBZG4VTFdlpRW5F7XhYm170GaZsv7H3w1P7oTMdRUz3JTYtaUXwpzcefGWEVNjbb4q8254D1_5GitRf3kxsK9JPXVwyIBQnFi_W8nuMCZ4vL2orMrUnt63ONbDIFs8hXkRThTUH-BUQ7CWt2f-Qz2Sc_NQljkYiJqzlaYFrpEW4mSRVh2sIlfutl7VIPkuKYDOr2AkIx3A3QT9hAv_0g-3yIxrbSIEJLNw1_vEdNsLuBd7ur9bUugNg_-cDzrW74hx8MsxDNG_lR3_pH21yabbjP2qqPBCGaRIVwANpBGlZuifOEJQ.jpg"
-      },
-      "quando": "2026-12-18T22:00:22.764290+00:00"
     }
   ],
   "fila_postados": [
@@ -2650,7 +2654,8 @@
     "ml:MLBU3890264294": "2026-12-19T01:00:25.963253+00:00",
     "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00",
     "ml:MLB47889235": "2026-12-19T01:40:21.822615+00:00",
-    "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00"
+    "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00",
+    "shopee:23098647051": "2026-12-19T02:20:25.930782+00:00"
   },
   "threads_postadas": [
     "t01",
