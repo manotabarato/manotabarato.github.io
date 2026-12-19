@@ -12,10 +12,10 @@
     "ofertasdodia": 505032,
     "cupomorg": 612,
     "tudonapromo": 115546,
-    "promodeal": 73263,
+    "promodeal": 73264,
     "grupotempromo": 240508,
-    "grupodepromocoes1": 203882,
-    "lobaopromo": 229667
+    "grupodepromocoes1": 203885,
+    "lobaopromo": 229670
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -35,7 +35,6 @@
     "ml:MLB74952764": "2026-12-15T11:20:17.221291+00:00",
     "ml:MLB-5408593708": "2026-12-17T20:00:37.687716+00:00",
     "ml:MLB-5532075156": "2026-12-17T18:20:23.214073+00:00",
-    "ml:MLB33630217": "2026-12-12T10:20:16.447260+00:00",
     "ml:MLB-4592320910": "2026-12-18T12:40:24.537985+00:00",
     "amazon:B0FDX9Y1ZT": "2026-12-12T11:20:17.768619+00:00",
     "ml:MLB19603205": "2026-12-18T10:30:23.033775+00:00",
@@ -399,7 +398,8 @@
     "ml:MLB-5365327772": "2026-12-19T09:00:24.175191+00:00",
     "ml:MLB74313984": "2026-12-19T09:20:20.747438+00:00",
     "ml:MLBU5372901925": "2026-12-19T09:40:19.669213+00:00",
-    "ml:MLB-3779386055": "2026-12-19T10:00:21.501465+00:00"
+    "ml:MLB-3779386055": "2026-12-19T10:00:21.501465+00:00",
+    "ml:MLB-4387699291": "2026-12-19T10:20:26.362297+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -459,8 +459,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3527,
-      "aprovadas": 2033,
+      "lidas": 3528,
+      "aprovadas": 2034,
       "postadas": 25
     },
     "grupotempromo": {
@@ -471,23 +471,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3762,
-      "aprovadas": 1913,
+      "lidas": 3765,
+      "aprovadas": 1916,
       "postadas": 82
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6045,
-      "aprovadas": 2913,
-      "postadas": 201
+      "lidas": 6048,
+      "aprovadas": 2915,
+      "postadas": 202
     }
   },
-  "ultimo_post": "2026-12-19T10:00:21.501465+00:00",
+  "ultimo_post": "2026-12-19T10:20:26.362297+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -495,6 +491,10 @@
     {
       "loja": "mercadolivre",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
@@ -523,6 +523,75 @@
     },
     {
       "dados": {
+        "nome": "Top Selene Alta Sustentação Sem Costura",
+        "preco_de": 79.0,
+        "preco_por": 28.99,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4132087625",
+      "loja": "mercadolivre",
+      "dado": [
+        "top-selene-alta-sustentaco-sem-costura-fitness-academia",
+        "MLB-4132087625"
+      ],
+      "msg": {
+        "id": 229668,
+        "canal": "lobaopromo",
+        "texto": "PULA, CORRE E AGACHA SEM SE PREOCUPAR\n👕\nTop Selene Alta Sustentação Sem Costura\n💵\nDe R$ 79 por R$ 28,99 (-63%)\n👉\nhttps://meli.la/1Z4vx5D",
+        "foto": "https://cdn1.telesco.pe/file/PdRIjCYOWg0aAlTtQ33K9VLIy_2Det5rv6A25xabERjvauQvBE7BaIN9EwB48BANBILYgXlDbkF3jNCovt4OAk-XWFTVVgCsVwTItcYOfNPTexO9QfNyOxicoqcqeZ_MqQgKZsHE3SZ17r8fU9A2npN48ADg8zrFE4A-p1W0BYGFnY5AaxIGUiz2bPlz4Tk65dCj8d-bB-B-xUwAmXqr6fTeaqqqYAphY70diZFYZbIVit9hY1r4YjAwfEbUoCDiUsdyFf9b4uiZgVFfkw2t8H1Ptm6E8P8T_p4XL1t8P_QMKDmJdJzcNxH4yy2FF2OJkqAJVPUP3Eo8WxadWe821g.jpg"
+      },
+      "quando": "2026-12-19T10:20:26.362297+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tira Mata Mofo PREMIUM Com Spray Anti Não Volta  Elimina Parede Teto Piso 1LT Armário Madeira  Bolor",
+        "preco_de": 96.02,
+        "preco_por": 48.97,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58257829866",
+      "loja": "shopee",
+      "dado": [
+        "1552460828",
+        "58257829866"
+      ],
+      "msg": {
+        "id": 203885,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nTira Mata Mofo PREMIUM Com Spray Anti Não Volta  Elimina Parede Teto Piso 1LT Armário Madeira  Bolor\n💵\nde:\nDe R$ 96,02\n🔥\nPor:\nR$ 48,97\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/5frDJjwsqq?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/qowogqwWrVJMOFbGksMC0BUghxm5wrgp8fsLdKDNY3L1uJN3UwbR_Yhn7u7DZMO9fCH2-2K-V3S7oncCajQXFMQHLbMqiLxhlupk4q-RxnU4Nn73whZx2imTrBd6kpPwwcUXEBNpFuNP26b29Uvn3o0wIKVC4MnE6mNVyv83W_F18qTnb97VANtFDUhxJ_NAr_cOh9ErNKoSM5kezIWnfh3EE_o11fiNDmoGbeI_JScdAUfukeNoBXfaAtTPvDsfnfDwijVVFwAFlAWlsWU6ZO9TQdpP1C0ae9x57zzfLAAc2iwl2Tx4pnQswKQTLmfn4zWdPrmlUB1wqBeG4nMfKg.jpg"
+      },
+      "quando": "2026-12-19T10:20:26.362297+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Parafusadeira Furadeira De Impacto The Black Tools Profissional a Bateria Com Maleta + Kit Acessórios 134 Peças Tbkit24",
+        "preco_de": null,
+        "preco_por": 258.44,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB78379562",
+      "loja": "mercadolivre",
+      "dado": [
+        "parafusadeira-furadeira-de-impacto-the-black-tools-profissional-a-bateria-com-maleta-kit-acessorios-134-pecas-tbkit24",
+        "MLB78379562"
+      ],
+      "msg": {
+        "id": 73264,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nParafusadeira Furadeira De Impacto The Black Tools Profissional a Bateria Com Maleta + Kit Acessórios 134 Peças Tbkit24\nR$ 258,44\nhttps://meli.la/2Y8tSZG\nPARAFUSADEIRA DE IMPACTO PARA MONTAR O MÓVEL HOJE\nSeu próximo achadinho tá aqui! Tem cupom e ofertas na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ClOzKpVkCKq1VsS4W0ctSQYr73TE5kmXz6DWWO2YWtOcbsdr4vyTde1mo0EDRLj06o4UpW2xtk6a_J9qBWHcncC1nwFevkgbbcAq5fEGVeBlo8xix8zL0XDLfgLCu86v1FQnso3M9ubIdDVmnvvRDN8MXUC_TxzpspB_OiNBH68SwlyR5LIsHWUe75UhzZvldafzcWsTe1ABW9XEtyFchGbc1Wd34GGHDWh0NTy9CaCvbEj4vYDSszhBnG48MqzMptZEj8PTX8JqH4ebtnyaykY0veOTJyL7hYLpG0ABgt_KzNLBL1BxLR86Th3eCorMOXibt8tGfXATh6lFA0Vgrg.jpg"
+      },
+      "quando": "2026-12-19T10:20:26.362297+00:00"
+    },
+    {
+      "dados": {
         "nome": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio",
         "preco_de": null,
         "preco_por": 178.94,
@@ -540,6 +609,29 @@
         "foto": "https://cdn4.telesco.pe/file/pSZs3Qh1qOlyJb4lfwXQsoS0BXCflVtg6l7RawrBIQJB2JAF7UoWhH4iHlkysNgdSYTQ8ku8yR5gzUcSl1JOX06ERYyUrqqk0Ky0tyZ3g2ObXSp3-w6SaDYRB5eO0CzKlFuNk2jX9ddXMJ-myXprrbO57t9NriHVP7T461NMIDA8f83DuuoDHzC9xYdOPFqKEjA5l91r7JVHcqTHm180z4PK8PvEmPJbF7JOG5PbcVou1qK6SShq-FSh5MPb8Dfc8SG0fPRgFs4XsiWMJPDjs8p8PQzK2JNXBKpP8KpoGR5P_ONKtZxbPsQFrJDJnUv8-CIe9TbWnBsSans8jAAw0A.jpg"
       },
       "quando": "2026-12-19T10:10:20.830572+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Manta Cobertor Microfibra Casal Queen Super Quentinha Toque Macio Cereja Habitat",
+        "preco_de": 89.64,
+        "preco_por": 52.89,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22394942664",
+      "loja": "shopee",
+      "dado": [
+        "1526576446",
+        "22394942664"
+      ],
+      "msg": {
+        "id": 203884,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nManta Cobertor Microfibra Casal Queen Super Quentinha Toque Macio Cereja Habitat\n💵\nde:\nDe R$ 89,64\n🔥\nPor:\nR$ 52,89\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/8KryUPIhyG?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/UkjYj_Y3jSdLodM_FfmRad7ARcFlOkwuaXZ_0wJqFcpC294eYolgq6Vk1ZFDSwjb9-sg_ugDotGzEeT_AcgmOFu-cEG4JjH5gRSLiBv6ETjmY2LLeb0oBZL9x7eKDBe4VAhLc6v9pWo8X8MkZEJlHRE8EIebdBduwgzaRjEWogWefGtdVOG8unwI0u9megU6o9B0zs2A--tbfY_RszujJqAVYHADrolWXn1YpNbemaVxQx-Asa4oI-8Dhh6XjJYsZlV0mMmCIcaC9ABdS7qiI8XBCzZigPc2Nr-8uLWR1s2I9xnIuW_7gePH9lhLJDtYBd2q79wGhFOjpPCr8X4c2Q.jpg"
+      },
+      "quando": "2026-12-19T10:20:26.362297+00:00"
     },
     {
       "dados": {
@@ -563,29 +655,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 3 Calça Jeans Masculina Slim Fit Lycra",
-        "preco_de": 299.0,
-        "preco_por": 119.0,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-1972946124",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica",
-        "MLB-1972946124"
-      ],
-      "msg": {
-        "id": 229660,
-        "canal": "lobaopromo",
-        "texto": "PRA COMEÇAR O ANO DE LOOK NOVO\n👖\nKit 3 Calça Jeans Masculina Slim Fit Lycra\n💵\nDe R$ 299 por R$ 119 (-60%)\n👉\nhttps://meli.la/1zY2m1Q",
-        "foto": "https://cdn1.telesco.pe/file/cW6e7vJlU5rWc16_rYiafx1nkF08cDFz1IY1gz_jqQs-bZ3o07nAgsxah2vC0xhtVFMF6rtCs0RWZkWtQuUI0MENUi6of5D4v_2EUHlmlbw1Jjm1xUe2XHnUzpnQUfWEUAse0MyAI8ZJ8gN43mLp2OV1qkyJAiHyrwlG1qSdwW5-Qk1d_VjcFlWr2XqJHPQWairR-SZ1rCzjqd_nrJK9luMhyHsM48b_Kk2AnZUix2fPUY0Okz46y4MgPwSNsHEGyVwd6KhD-f2MEZ1pUcIgVfN5aFSwkptEEANdvGV0p2SpUcU_BGUxBrZrnvemFgQKIO8ZPOl5XiZdoGQuz0WW4A.jpg"
-      },
-      "quando": "2026-12-19T04:10:40.934864+00:00"
-    },
-    {
-      "dados": {
         "nome": "Controle Ps4 Sony Wireless Controller Cor Preto",
         "preco_de": null,
         "preco_por": 127.0,
@@ -606,6 +675,29 @@
         "foto": "https://cdn4.telesco.pe/file/e08cLmnR9wcoo8ABzjMl6USTkwRqg8Ud8ZDX-WburR7FnTjQc-50R-ONv5etTGL9Jf46WHbzehxLO7a1m1xH8kSeI4jjX-dO-5en9RkqKDveUwKxq6Sccz1FWFAcRKwZMZxF3Oe97rmgdSIMfhVdqX3yBpeGisl_IQCe5Tsl4c_koESzUSoO6-FZABe2IhsrF0uOFpH2W42AEXZYfclE6jNljEHWOM2-CX2jhLSmzORB0oF-iGHPSgEGwhqXadd1Xlh4pSn1SB24bQjUjy_y53Zm0fXyZlOrTGbu_mgMU5P3qMwkp38_Bytj8M54KRk9AD6auIp5XlAYWmsR7166sA.jpg"
       },
       "quando": "2026-12-19T10:00:21.501465+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cortina Sala e Quarto Linho com Forro Microfibra Premium de Luxo",
+        "preco_de": 167.52,
+        "preco_por": 128.99,
+        "desconto": 23,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:53409645629",
+      "loja": "shopee",
+      "dado": [
+        "437059763",
+        "53409645629"
+      ],
+      "msg": {
+        "id": 203883,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nCortina Sala e Quarto Linho com Forro Microfibra Premium de Luxo\n💵\nde:\nDe R$ 167,52\n🔥\nPor:\nR$ 128,99\n> COMPRE  AQUI ↓\nhttps://s.shopee.com.br/7VIrUf9sQM?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/jpNFfVPLNZ-8eCbqtYccqq_0G9G2UjT5oOG1f9c7BIIW_zQXvIlKPb0jOCdjXjZVOTz8HiYsmVKCLHUA5FedbTgv_enPiQwxg7-GGZXzj9fw-x614beSu_fn5H1NjLkDmq-qeTXuzuqQYpNdad6RxDYzkajN1Gto2CQDxOLOpLSDBCBufQrV_0R3qUllxcZi4cpo3QHZYHvlwk34EfSr1HsQw1LJXLt69aqrA1de3oTMWt1xVpjbdrblBoXehBqZnq4SA0vNP_KOitAod8108IuKCAriwaa3EqyC-g_dUMUa0SWDhUSaqfOH7Ji9EJRy_XWzuAjKxTiGTSf0VuMLaA.jpg"
+      },
+      "quando": "2026-12-19T10:20:26.362297+00:00"
     },
     {
       "dados": {
@@ -819,7 +911,6 @@
     "ml:MLB-5408593708": "2026-12-17T20:00:37.687716+00:00",
     "amazon:B08VBXJY7P": "2026-12-14T22:40:30.285441+00:00",
     "ml:MLB-5532075156": "2026-12-17T18:20:23.214073+00:00",
-    "ml:MLB33630217": "2026-12-12T10:20:16.447260+00:00",
     "ml:MLB-4592320910": "2026-12-18T12:40:24.537985+00:00",
     "amazon:B0FDX9Y1ZT": "2026-12-12T11:20:17.768619+00:00",
     "ml:MLB19603205": "2026-12-18T10:30:23.033775+00:00",
@@ -1160,7 +1251,8 @@
     "ml:MLB-5365327772": "2026-12-19T09:00:24.175191+00:00",
     "ml:MLB74313984": "2026-12-19T09:20:20.747438+00:00",
     "ml:MLBU5372901925": "2026-12-19T09:40:19.669213+00:00",
-    "ml:MLB-3779386055": "2026-12-19T10:00:21.501465+00:00"
+    "ml:MLB-3779386055": "2026-12-19T10:00:21.501465+00:00",
+    "ml:MLB-4387699291": "2026-12-19T10:20:26.362297+00:00"
   },
   "threads_postadas": [
     "t01",
