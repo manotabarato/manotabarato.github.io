@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46826,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505089,
+    "ofertasdodia": 505097,
     "cupomorg": 612,
-    "tudonapromo": 115547,
-    "promodeal": 73320,
-    "grupotempromo": 240543,
-    "grupodepromocoes1": 203926,
-    "lobaopromo": 229721
+    "tudonapromo": 115553,
+    "promodeal": 73328,
+    "grupotempromo": 240548,
+    "grupodepromocoes1": 203932,
+    "lobaopromo": 229726
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -37,7 +37,6 @@
     "ml:MLB-5532075156": "2026-12-17T18:20:23.214073+00:00",
     "ml:MLB-4592320910": "2026-12-18T12:40:24.537985+00:00",
     "ml:MLB19603205": "2026-12-18T10:30:23.033775+00:00",
-    "ml:MLB-6216002052": "2026-12-12T12:40:23.695287+00:00",
     "shopee:49468944736": "2026-12-12T13:00:29.494068+00:00",
     "ml:MLB75910152": "2026-12-12T13:10:20.153219+00:00",
     "amazon:B09DGQFXG9": "2026-12-12T13:10:20.153219+00:00",
@@ -400,7 +399,8 @@
     "shopee:22198226469": "2026-12-19T10:40:18.326980+00:00",
     "ml:MLBU5965691558": "2026-12-19T11:20:21.913979+00:00",
     "amazon:B0H3C6GBTW": "2026-12-19T11:40:23.582856+00:00",
-    "ml:MLB79769777": "2026-12-19T12:00:28.689467+00:00"
+    "ml:MLB79769777": "2026-12-19T12:00:28.689467+00:00",
+    "shopee:58252985869": "2026-12-19T12:40:20.683720+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -448,47 +448,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3129,
-      "aprovadas": 1773,
-      "postadas": 112
+      "lidas": 3131,
+      "aprovadas": 1775,
+      "postadas": 113
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1759,
-      "aprovadas": 329,
+      "lidas": 1765,
+      "aprovadas": 331,
       "postadas": 11
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3584,
-      "aprovadas": 2073,
+      "lidas": 3592,
+      "aprovadas": 2079,
       "postadas": 26
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 1689,
-      "aprovadas": 821,
+      "lidas": 1694,
+      "aprovadas": 824,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3806,
-      "aprovadas": 1944,
+      "lidas": 3812,
+      "aprovadas": 1947,
       "postadas": 83
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6099,
-      "aprovadas": 2939,
+      "lidas": 6104,
+      "aprovadas": 2941,
       "postadas": 203
     }
   },
-  "ultimo_post": "2026-12-19T12:20:23.760656+00:00",
+  "ultimo_post": "2026-12-19T12:40:20.683720+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "barbearia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": null
@@ -496,6 +492,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
@@ -524,26 +524,26 @@
     },
     {
       "dados": {
-        "nome": "Perfume Rabanne 1 Million Eau de Toilette 200 ml Masculino",
-        "preco_de": null,
-        "preco_por": 529.0,
-        "desconto": null,
-        "cupom": "DHIEBAK",
+        "nome": "Chave Impacto Martelete Manual Profissional Reversível 13pç",
+        "preco_de": 79.0,
+        "preco_por": 49.0,
+        "desconto": 38,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB6072140",
+      "chave": "ml:MLBU3872414972",
       "loja": "mercadolivre",
       "dado": [
-        "perfume-rabanne-1-million-eau-de-toilette-200-ml-masculino",
-        "MLB6072140"
+        "chave-impacto-martelete-manual-profissional-reversivel-13pc",
+        "MLBU3872414972"
       ],
       "msg": {
-        "id": 73316,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPerfume Rabanne 1 Million Eau de Toilette 200 ml Masculino\nR$ 529,00\nhttps://meli.la/1NUkPGU\nUse o código: DHIEBAK\nCHEIRO QUE FICA NA MEMÓRIA\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/C3syaCtEn4y06Dn5m4HD4GFj_eKxABl-OT1vw1ih18mpOxEOh1rcCUUbDYOvSl4ZqDuqenaT-vGNTP8lU8y8G2Y4gS8wMYtGaq3lAN6DZcDuWolo2gcwSyiuRzMMpihuTr2BSV-lATt9SFFnlz7WPpM2Rra_eVNnJ2g-Yv_GLuV-jm9UlcerlzkQgGSMUUSG9qlY9qpTO9xY3gFZdmGsaVqvYAhPOxyRbjXewMT4imDNwMejt3LFxsM9U8sLTcREjuwhFfBXcOYcmCrK0dAw9UxnXm3wM73kGRg6cepekrsFiDf96VvNfdWsW444I3vww6xuRGm3nEup3i8u8oWD8A.jpg"
+        "id": 203932,
+        "canal": "grupodepromocoes1",
+        "texto": "PARAFUSO TEIMOSO TEM INIMIGO\nChave Impacto Martelete Manual Profissional Reversível 13pç\nDe R$ 79 Por R$ 49 à vista\n💥\nLoja Oficial no ML:\nhttps://meli.la/1e6ogY8\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/nJxi5u8XyLbhYN8QmrENHoLCFidnDb0D1pezr6psdZIE4NqKHNyYvba0gfXK01l8ABz9Imp-NCwbn-avCBgTLJo9oGezDH7-3DWvPYhjBxCcK8ld6kMIPR7d2DBiOks5F-0NoPHG_lzouB41K6V4DUqv9QIdhZxNfHZo6FkSNMm07rk_sCj9wM01-uU8iZuy7rOTzrf-DjU9KurgidRAi5ojJUwyyXJHp95yHVm5VmW92dDyar7Yig3KkSkDXhHe7ArPPfbzIX5oeEMOpcF7OWxNIfEsyUV9ktsRfJtSsDG6K7fQ85XZs4Q1YJF_pcJunKys1334-WbSLWdj54pYOw.jpg"
       },
-      "quando": "2026-12-19T12:30:26.011769+00:00"
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     },
     {
       "dados": {
@@ -587,6 +587,29 @@
         "foto": "https://cdn1.telesco.pe/file/fh0n2ZOmPSHWDdG9b8DMRnQs2N7ZUybORYcXusTZeCHrRexgIRuJrg6KvE8AUX2yhGXNK0aoqT0cw4cW7uhabjoVo_hstGoIXlY131_r3S26h65aYc8kuWZ0No-OqxbKIEulup7Ph6JL78CiiiFowTjhzYCo_SS52HbAMjZB7UO-SaQK_XZcDcS707MnR-BfwaIAC2MBn9Oq2bqwWjOSbhRcNI6NShiUGELqNJpt0aYs78V1fcugvtoeCs-h0GA7TW9eXEVgnbmI2ToB3P4eqqSJUM4_SI6_-9qr4DpJ3nBzdT1bLjDAJEif7-TfhsOYHjR8HTY1htbhNZRvXU2gLQ.jpg"
       },
       "quando": "2026-12-19T11:40:23.582856+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caminhão Engolir Dinossauro Transformável",
+        "preco_de": 400.0,
+        "preco_por": 80.0,
+        "desconto": 80,
+        "cupom": "SJBFJGK",
+        "descricao": null
+      },
+      "chave": "ml:MLB80743919",
+      "loja": "mercadolivre",
+      "dado": [
+        "caminhao-engolir-dinossauro-transformavel-brinquedo-con-6-carscon-pista-azul",
+        "MLB80743919"
+      ],
+      "msg": {
+        "id": 115548,
+        "canal": "tudonapromo",
+        "texto": "PRESENTE DE NATAL PRO SEU FILHO\nCaminhão Engolir Dinossauro Transformável\n💵\nDe R$400 por R$80\n🛒\nhttps://meli.la/1Gsms4a\n🏷️\nUse o cupom\nSJBFJGK",
+        "foto": "https://cdn1.telesco.pe/file/DF726UbDD0FGB3Ct9Iijgv3yGMIq42mh_a0JOKJNJoEFdh2wmZeCc-AoTaaJ-ljxhjGDmJ5-Kbz9uPz5I3iXQCfeymvAAEiltZ5pCX3TDTuJER3eH3tr4S80SK31NppC8e7raGI4o2iLtKgGe84_-uJpp4KVELdwPsdBvFUXBb_KzBg_HxdvRnQdT5AyLXaaNpFxKlZESyAeUgrFV4pcjcpUMfvtJtkRlji3DUZZbF8eFUyR_JcYQYl3MQ2D50SRPiqx5SvapH5cg-TAqNIoc0-FP8LrINoaSN6NGsrI4_JTg8M30cgnGSkp3Cq8fOt25xarz5ORy8cZsbxvWpLAZg.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     },
     {
       "dados": {
@@ -882,6 +905,29 @@
     },
     {
       "dados": {
+        "nome": "Suporte De Mesa Para TV/Monitor 17 a 30 Preto NB F80",
+        "preco_de": null,
+        "preco_por": 84.0,
+        "desconto": null,
+        "cupom": "SJBFJGK",
+        "descricao": null
+      },
+      "chave": "ml:MLB15248175",
+      "loja": "mercadolivre",
+      "dado": [
+        "suporte-de-mesa-para-tvmonitor-de-17-ate-30-preto-nb-f80",
+        "MLB15248175"
+      ],
+      "msg": {
+        "id": 73322,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSuporte De Mesa Para TV/Monitor 17 a 30 Preto NB F80\nR$ 84,00\nhttps://meli.la/1RKGado\nUse o código: SJBFJGK\nTV E MONITOR FIRMES NA MESA\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/reYlSlK6NqAMpcP9p6ZAiyC5l2fDvqQrnTn0hljM9BGAYg1anrAL6Ae4WlVlqmWR9zyRP9gP1SgrO6gGgFCKl2poRe5jncQghagaG0QAUlV3AwhEDlTfQOhfQmnCiM3EnLdLuBYOxEOZNOZSN6hpO2WI0JGwvdwDBBKNWYw_5XX1LW1USTe_bAp6C57IRbMDkhQbn1Up-YzOO6QibtL4XZvmPc-i7HFPd0P5hZ_xT09x4B-Tmrj1E1PiH4IXHQ8TVPG4MaeiybAncYjq2sGf8z00uOkGZBIhZnSL0ls2fG7b0YIAEOXCoLuWovBL_CXYbSNDZuCj47B_enC6y7cqkQ.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
+    },
+    {
+      "dados": {
         "nome": "Controle Power A Enhanced Com Fio Nintendo Switch Spectra Preto",
         "preco_de": null,
         "preco_por": 88.0,
@@ -1097,26 +1143,6 @@
     },
     {
       "dados": {
-        "nome": "Sanduicheira Elétrica Mallory Classic Grill – 2 em 1, 127V",
-        "preco_de": 119.0,
-        "preco_por": 61.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0C34DF7RH",
-      "loja": "amazon",
-      "dado": "B0C34DF7RH",
-      "msg": {
-        "id": 505081,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSanduicheira Elétrica Mallory Classic Grill – 2 em 1, 127V\n❌\nDe: R$119,00\n✅\nPor: R$61,00\n🔻\n49% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0hUr6rL0\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GWtCSiuhw_OHPh0D6F5ezDQhtO0_w-nASws7qlU3jEw7mSKBKF3eY_EwbFNZMvqw9QqgzD1Rw2Axg6PJN04laDEk3_glC8CKyZaKbj-5NBOFsBNDDOV6xd0G-sqxpVXXmq9Tyat8qXRt9oVO6e4x8skH3CzOwVLZf6gDBDpOi5H4aAmFL47OlA6xODQo4hkiUkU8XXCS8GnpmBu6T82MthpzX0MpsnuUXMlFwQh8XKnK4pNN4dlL4QvjoACHNXWUzUAT-PlQKOZAuV3Fs7KYPlGhq5GjgewGYp_dHFb_gRWKXh0kKj_e8DX7NzVzGyHUALXsVz8yNllTHpJnS8Nrsw.jpg"
-      },
-      "quando": "2026-12-19T12:20:23.760656+00:00"
-    },
-    {
-      "dados": {
         "nome": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
         "preco_de": 109.0,
         "preco_por": 44.0,
@@ -1137,6 +1163,49 @@
         "foto": "https://cdn1.telesco.pe/file/oTD96j_NmrQR4MmeaBPsTkgBax-P1O2CnnpTkbK9LSOpt3vGnk6_kB4ETN5Vn13yVr8MI6cdLk-kfrMlak-pXP3f7CsmroOZfj0sopRxDrsGj9SYKRctnMkWLMmflx9RTN8alb39X2-6QfaogjHyRszYnA40GB4RF4E9Seaflya_hUM60226OUZaM8eevrQjrqlRHyleXdaABkySwCRPwxFzr15Bi1www3MU-_QOL2I4vDGShf33P-lxtt2jK9XexkBiYY52C1NYxsVir1pWMNrxRPqPhnWynMyUSfhFrSCgek0Mv8g9dWo7p4YfGeEtcYujKNvRMrx71CWCcY0VnA.jpg"
       },
       "quando": "2026-12-19T12:10:25.482099+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Sanduicheira Elétrica Mallory Classic Grill – 2 em 1, 127V",
+        "preco_de": 119.0,
+        "preco_por": 61.0,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0C34DF7RH",
+      "loja": "amazon",
+      "dado": "B0C34DF7RH",
+      "msg": {
+        "id": 505081,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSanduicheira Elétrica Mallory Classic Grill – 2 em 1, 127V\n❌\nDe: R$119,00\n✅\nPor: R$61,00\n🔻\n49% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0hUr6rL0\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/GWtCSiuhw_OHPh0D6F5ezDQhtO0_w-nASws7qlU3jEw7mSKBKF3eY_EwbFNZMvqw9QqgzD1Rw2Axg6PJN04laDEk3_glC8CKyZaKbj-5NBOFsBNDDOV6xd0G-sqxpVXXmq9Tyat8qXRt9oVO6e4x8skH3CzOwVLZf6gDBDpOi5H4aAmFL47OlA6xODQo4hkiUkU8XXCS8GnpmBu6T82MthpzX0MpsnuUXMlFwQh8XKnK4pNN4dlL4QvjoACHNXWUzUAT-PlQKOZAuV3Fs7KYPlGhq5GjgewGYp_dHFb_gRWKXh0kKj_e8DX7NzVzGyHUALXsVz8yNllTHpJnS8Nrsw.jpg"
+      },
+      "quando": "2026-12-19T12:20:23.760656+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mochila Térmica Bolsa Térmica Viagem Espaçosa",
+        "preco_de": 64.0,
+        "preco_por": 42.99,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB69628125",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-termica-bolsa-termica-viagem-espacosa-bag-comida-trabalho-bebida-com-alca-cooler-praia-passeio-azul-marmita-bebidas-grande-isotermica-lancheira-litros-impermeavel-premium-lfal",
+        "MLB69628125"
+      ],
+      "msg": {
+        "id": 229725,
+        "canal": "lobaopromo",
+        "texto": "SUA MARMITA MERECE CHEGAR GELADINHA\n🎒\nMochila Térmica Bolsa Térmica Viagem Espaçosa\n💵\nDe R$ 64 por R$ 42,99 (-33%)\n👉\nhttps://meli.la/1cS28cp",
+        "foto": "https://cdn1.telesco.pe/file/uf8mz67Qu8WSGvp-jR1wnxiu_2gOarUCgSxAJBTno8TsmgsmRy3zvHHzxGhw8SqekqugZK8g9p10aD7qtgYLKz9kltQGItLuZNptZ7gGG9-ji9sYo3mzvQQUeXfsiCWfPkl4eku7xXKXS_zRm3FlplhxzeCNR_-CtCFsvR8AVODdti4Nb3Rz24Y2-Qa6LuRSDYFMWwcWoJLiQuV1XlFnvzKu_pYEAojjZXsYult4dhgUzTGRMEQ6E5kpDG2scOLiF1tRdQzxJqtB8WR0YgjzQq14WVqxG6gtJQqQf_lFeTsXsjAJs1ceCcX1QrbhZpyo4069GWjHQRAP3sb31YAGZg.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     },
     {
       "dados": {
@@ -1223,6 +1292,29 @@
         "foto": "https://cdn4.telesco.pe/file/iCOigiN8B-HK6VNLR7ya-qncCbwRuKZbIE1COsDo-ElPojgK56WCkhkf7f6W7JVRJ0XGZdMJ5O_Y26ZNbnm89dqrp8dRM-_2oqMJSisMS3J9RzLcmuCIVEn9LnJ5XWPgCF_Yot_sL2Dv54wEgrCjq_NTTD4U6bq8G0unX-6HsctsjR__pnRHKrGdtJkJGIrnddFVNAjqivZjDrmQ-KXMbwS6DsTQaNvCqjunQ8kF3Wj874UGvUJ_Y9l2W482xVK8o0clwgpwh72HhsKGfCsFNan3lARxMynt2Flc-OIltrabJzwJv4xrWHf9IxNZty2EWe9rMyBChcLXHxJPtmonDQ.jpg"
       },
       "quando": "2026-12-19T11:30:21.409141+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Câmera De Ação Capacete 1080p Wi-fi Ultra Hd controle Remoto Preto",
+        "preco_de": null,
+        "preco_por": 144.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5828060018",
+      "loja": "mercadolivre",
+      "dado": [
+        "camera-de-acao-capacete-1080p-wi-fi-ultra-hdcontrole-remoto",
+        "MLBU5828060018"
+      ],
+      "msg": {
+        "id": 73324,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCâmera De Ação Capacete 1080p Wi-fi Ultra Hd controle Remoto Preto\nR$ 144,99\nhttps://meli.la/2oRMYHm\nGRAVA A TRILHA INTEIRA COM O CAPACETE NA CABEÇA\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/UIin7oHxQWKqMBvm8wy6-3gckP92kPQuuVo7csOPkfegQxf7mnAYAT0FquwCjfjwSZSbXs43e4IaU9tmBPYydQPekHEvmRP40spLwyxkeHn72oAlk-h5wELUVd9iVQkrAzRaAPhBI8-3xXSSZvRJbVnkyN4yCBR6aMUXWfO6PtGsYvmIjU7Pxu5vD2dsCAamgCLEx0MU1vX3VTyhooyMYYwzNkhxHerv6Mu-5npL95lET495wul-mG2oNle2i2XCwpHWSeWPpkThl3z-MrJfocig4SbgU-n_quymJAgrggryQYQ_S-ucl0YpLh8Q_7mjK9z5Lb40Ecdwsv2nhiphOA.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     },
     {
       "dados": {
@@ -1381,6 +1473,26 @@
         "foto": "https://cdn1.telesco.pe/file/vCjJeel-tKmy1DqR9LxpOw_56mETkMECiVN-N5KFtliHzSOI6JMkl-bvqJ1GUgMWDm54q9Yv4UifQlvNuMpmBVlcWRpUYfmGPPH5ET_ilYG_2ec5iQWpPnfj3bDwSHdTKfPm0NtCccIWQ5IRLazLPnjTFUhibnZpRaKKIl7NEW0NCJg4By1paIXgkPua0P5tuUF3QPGlf8l5-NtUrxlKVbWW1PXqgzGIXAEe2t2iy4uae8BFygLO4g7QmIV8YhQegPXAtqBk3yHrhhFKrDy0kT2CPrnrAqvw5tY_cjgIUclyb4MArr70g6XKt8Bd2fPYz4XMj637v7nskssm4UT6oA.jpg"
       },
       "quando": "2026-12-19T11:20:21.913979+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses NSO",
+        "preco_de": null,
+        "preco_por": 1599.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FR6N4WWH",
+      "loja": "amazon",
+      "dado": "B0FR6N4WWH",
+      "msg": {
+        "id": 73328,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses NSO\nR$ 1.599,00\nhttps://www.amazon.com.br/dp/B0FR6N4WWH?tag=bsc034-20\nJOGO NOVO, MUNDO NOVO NA SALA\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/AWlq7tEf7h4BJMAUZELTkWJJ3eS_jb5kFYm468m5_CrohkIkHBqxvsiRg4R0YhWSFsNLO1o4Z2VkPWB9Tf25NyaEzxWs4H5CvBHWEPpaF97l7uVVFV12JBUOKIp6AeqQ8Tx56An3AF06Ni7UqeY-ezjjC1_w_92LsgG6YogKeBbiouCw8hNKmyhE_7wvPl9a-pRA42obmhM0w0dPY3rTGmI6h2mYQW1eyjCLYesEmLuEnOoFY099ryis76HS2pbM6o9O7FR7-Vn8EkOR6TfaYhAKgR7UFBgs9Ya5TSuUrpuivW-YvucSO3fwO93ITCI2W4mF3dv0sH-GQAWbPMzzYg.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     },
     {
       "dados": {
@@ -1680,6 +1792,52 @@
     },
     {
       "dados": {
+        "nome": "Kit com 3 Máscaras SOS Hidratação: Ultra Cachos + Turbinada + Bio-Reconstrução",
+        "preco_de": 87.61,
+        "preco_por": 58.7,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58254155069",
+      "loja": "shopee",
+      "dado": [
+        "616222685",
+        "58254155069"
+      ],
+      "msg": {
+        "id": 505093,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 3 Máscaras SOS Hidratação: Ultra Cachos + Turbinada + Bio-Reconstrução\n❌\nDe: R$87,61\n✅\nPor: R$58,70\n🔻\n33% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/60U3rSvgmS?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/IaZQgckT5Qn6x1bZdX9OrzPMGvl5asXFCCQOnRMRkKNrmRB0xanVQxGSlN23tZiENCxpOvgj86hQ8GaeaCglgJFxen57VFEf1RnOY3u_VkNMZIhuV8ck5uTZXzzeywnwdMKjWky3C-4DDwJrYldvN14F1smN3l0OnJHr0V_QEZbx_jQItmxdTzPAlDHiCP-5OEJDAJ-8xJyYgaIFaePbfPu8Z8V5W5zukyaVPMvngNhIqGxIWWXaaSaydrgIG7HqfbIzMn-hvCifIG_xgwcdrBCZtf0-4kQ6IH4_6W2qW_XMiQO9PakIYZiw0-PxevAwkc0rtGZ0IVTIjzhT7HKZUA.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Rabanne 1 Million Eau de Toilette 200 ml Masculino",
+        "preco_de": null,
+        "preco_por": 529.0,
+        "desconto": null,
+        "cupom": "DHIEBAK",
+        "descricao": null
+      },
+      "chave": "ml:MLB6072140",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-rabanne-1-million-eau-de-toilette-200-ml-masculino",
+        "MLB6072140"
+      ],
+      "msg": {
+        "id": 73316,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Rabanne 1 Million Eau de Toilette 200 ml Masculino\nR$ 529,00\nhttps://meli.la/1NUkPGU\nUse o código: DHIEBAK\nCHEIRO QUE FICA NA MEMÓRIA\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/C3syaCtEn4y06Dn5m4HD4GFj_eKxABl-OT1vw1ih18mpOxEOh1rcCUUbDYOvSl4ZqDuqenaT-vGNTP8lU8y8G2Y4gS8wMYtGaq3lAN6DZcDuWolo2gcwSyiuRzMMpihuTr2BSV-lATt9SFFnlz7WPpM2Rra_eVNnJ2g-Yv_GLuV-jm9UlcerlzkQgGSMUUSG9qlY9qpTO9xY3gFZdmGsaVqvYAhPOxyRbjXewMT4imDNwMejt3LFxsM9U8sLTcREjuwhFfBXcOYcmCrK0dAw9UxnXm3wM73kGRg6cepekrsFiDf96VvNfdWsW444I3vww6xuRGm3nEup3i8u8oWD8A.jpg"
+      },
+      "quando": "2026-12-19T12:30:26.011769+00:00"
+    },
+    {
+      "dados": {
         "nome": "Creme Perfume Árabe Hidratante Corporal Queen Of Arabia 200g",
         "preco_de": null,
         "preco_por": 111.99,
@@ -1769,6 +1927,29 @@
     },
     {
       "dados": {
+        "nome": "Espelho LED 80x50 cm Jateado Retangular com Botão Touch 3 Cores para Banheiro Quarto Sala  Decorativo",
+        "preco_de": 319.58,
+        "preco_por": 231.66,
+        "desconto": 28,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23799127668",
+      "loja": "shopee",
+      "dado": [
+        "789807677",
+        "23799127668"
+      ],
+      "msg": {
+        "id": 203929,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nEspelho LED 80x50 cm Jateado Retangular com Botão Touch 3 Cores para Banheiro Quarto Sala  Decorativo\n💵\nde:\nDe R$ 319,58\n🔥\nPor:\nR$ 231,66\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/3B9sUa3CyG?lp=aff\n> Utilize o cupom\nR$15 OFF\n— 𝐫𝐞𝐬𝐠𝐚𝐭𝐞 𝐨 𝐜𝐮𝐩𝐨𝐦 𝐚𝐪𝐮𝐢:\nhttps://s.shopee.com.br/AAJcpRgtJU\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Py_SR2VaFek_mRp-qK-U7zPa8hHCJMOuokshOAequsRhQL83O_BYwZ-h5adIay6WSjGKKTeMn_iZy5orB2255skiis5PxjGKuhbuY4y3zXk76pJsRepQXHp0KuhOT0aIEO5AFMWBXncHgFOXWYjPQBB8cR93dN9P_19niH1VYTOBFYxlk-NQ5fTO2yORXpuR3UyHDJdJsXbmaLu1kyrJLiNZRKVSgx8sMytD86BXdMJ6ebVvQuAbWQO_zE-1soStKHnS5q3Hsr7rAdr9X1ojJ2p91hk0zCRtXJ1YdMpE8pPttRsXlAmNtdO2EGisHoscC9jBcWMd77JANtSS6oO_7w.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
+    },
+    {
+      "dados": {
         "nome": "Balde Nobre Retrátil Magico dobrável Flexível Silicone 10L",
         "preco_de": 45.82,
         "preco_por": 32.99,
@@ -1838,6 +2019,26 @@
     },
     {
       "dados": {
+        "nome": "Amaciante de Roupa Concentrado Downy Frescor da Primavera, 3l | Rende 12L",
+        "preco_de": null,
+        "preco_por": 37.19,
+        "desconto": null,
+        "cupom": "TAVALENDO20",
+        "descricao": null
+      },
+      "chave": "amazon:B07MLQ34YP",
+      "loja": "amazon",
+      "dado": "B07MLQ34YP",
+      "msg": {
+        "id": 240548,
+        "canal": "grupotempromo",
+        "texto": "VALENDO AINDA! PREÇÃO NO DOWNY 3L\n🚨\nAmaciante de Roupa Concentrado Downy Frescor da Primavera, 3l | Rende 12L\n🔥\nR$ 37,19\n🔥\nR$ 34,87\ncomprando com recorrência\n🎯\nUse o cupom: TAVALENDO20\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/geoZPHuOJr",
+        "foto": "https://cdn1.telesco.pe/file/Kk9yTLN9xPUeQfMHRyCyruTYUm6dgXmwX8MI5odJ8_T3hZLiSypxkuBtFmSuKzNQR0kYuXqJlf2Pk6ZsQvjZTfqWV2q93qzXfBOI5XD2tiPTMGyb4s_mvg1_CiOZEfpTSJFcrhvJo_uPVUsgSF_1ogGGK3I5ir0_YDqQMT_b30DCs9iW5VLYH69eKHpoKh0vi2q49f8ny-sMfJo20sneHNT56jgWXgykiDLy2zbLNbJ3KqXPYa-JIWGzkqAn63RjolHjNsfVpuvksmAHqByqLvNuKSmpcni5PdYzceMccxz0CS9-rKUXwM4B9G92FmCX31WNZvNrJtj7lgwj5RiCKQ.jpg"
+      },
+      "quando": "2026-12-19T12:40:20.683720+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Masculino Bottled Infinite Eau de Parfum 100ml Hugo Boss",
         "preco_de": null,
         "preco_por": 408.0,
@@ -1861,26 +2062,23 @@
     },
     {
       "dados": {
-        "nome": "Combo Cuide-se Bem Suspiros Splash + Sabonetes",
-        "preco_de": null,
-        "preco_por": 97.11,
-        "desconto": null,
-        "cupom": "DHIEBAK",
+        "nome": "Apple iPhone 16e de 128 GB — Branco",
+        "preco_de": 5799.0,
+        "preco_por": 3035.08,
+        "desconto": 48,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB2136367326",
-      "loja": "mercadolivre",
-      "dado": [
-        "combo-cuide-se-bem-suspiros-splash-sabonetes",
-        "MLB2136367326"
-      ],
+      "chave": "amazon:B0DXR6MKR8",
+      "loja": "amazon",
+      "dado": "B0DXR6MKR8",
       "msg": {
-        "id": 73319,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCombo Cuide-se Bem Suspiros Splash + Sabonetes\nR$ 97,11\nhttps://meli.la/2Tedcgk\nUse o código: DHIEBAK\nPELE CHEIROSA O DIA INTEIRO\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/g0VP7HRZaP4KTLl1rvP5SsjGqoNPH9ERrsXdn_1mi_o3rUs0mCK1NNov5pvjnVsuZegbIT1JFrVRYY6RXFwRnJv67AJRh_AOW_XRJIfgQspYNyg3ppjGCjorbWQ2aoYHkT1sIGl_MOeuz016BGSCUEx835GACdwLiXwXfh_rwdVxLVHhAR-uot4MEXGa2yOkJlkLysqlkMRO7W2068NPsZK0ycKYO7JLBcXSnhdrDu1DmuHdaAYQpeZDHGF18HYzewTXzql7KHGXyJzzJhSsHHcNqhv6_ruW9SegIKDdR4qmt4S7D9iqqS-zD5z71mUKSozovHR0aYBsbJ0mjsIFcA.jpg"
+        "id": 505077,
+        "canal": "ofertasdodia",
+        "texto": "💥\nApple iPhone 16e de 128 GB — Branco\n❌\nDe: R$5.799,00\n🟢\nBom preço: perto do menor dos últimos 19 dias\n✅\nPor: R$3.035,08\n🔻\n48% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0abuGsoq\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/NAKzfK1LBuj08vzt8RIFtL6jIzXRF2GxSExg6waq2EyrSVKlDwnp3BpehBU4OemDUUkj33DDdnqNupQ3KpSYczBvaPWTwz22GsJGIVB_A7FazYMs9DGjp3QJk8yf10MAzVvRNFQM3Rr-agV8-dewkDvOQIPZn1b1XE6b5quhH5Cm5nWuetafbeBQQhEaZ--oil7RxEVNUZ774gzHa7euNZoIkRPZ0CqpckG0aSEFdGngAUp4eZE0PW9GHHydtp6-do331TcA8x-qhjEjQA_f9Yxin0CC7uxHJUe5z3cdH104_NQ_e8J5AeDxU8pn0aj1Az4FE7BZYqytz0OKurxz_A.jpg"
       },
-      "quando": "2026-12-19T12:30:26.011769+00:00"
+      "quando": "2026-12-19T12:10:25.482099+00:00"
     },
     {
       "dados": {
@@ -1904,26 +2102,6 @@
         "foto": "https://cdn1.telesco.pe/file/gNy_xnS_1BcdTFsBDu29ZXUPAXTcAcpv0W8qGNKCNTPXlIigdcgUs20sLQfuK-hu97tmfHpPL2HJRbeitQYi6E3kv3kHOq9QVHOyHc6XpVRtzPRiGu7PAtNceOB0yg6MSvJuYHJzNLPsTfglu4NX4tD7kNMCByKlYlCAf8eDvgbwUTxOdJ0iy_Gpn3IDfi6jgQCWy2_byUV3vQVcmB46u1LdWTmtbuJ_63mb9htQm6tAcLf9ouwBAc46SmOvMzihtjJEHISYyxWdQhV8hS_JUuMcsaEASfOevyjoT_pFo0AQb810FZ_78QgRRdfeyjILZ5GDqy_GnAwxq1Z9QJ7mqA.jpg"
       },
       "quando": "2026-12-19T12:20:23.760656+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Apple iPhone 16e de 128 GB — Branco",
-        "preco_de": 5799.0,
-        "preco_por": 3035.08,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DXR6MKR8",
-      "loja": "amazon",
-      "dado": "B0DXR6MKR8",
-      "msg": {
-        "id": 505077,
-        "canal": "ofertasdodia",
-        "texto": "💥\nApple iPhone 16e de 128 GB — Branco\n❌\nDe: R$5.799,00\n🟢\nBom preço: perto do menor dos últimos 19 dias\n✅\nPor: R$3.035,08\n🔻\n48% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0abuGsoq\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/NAKzfK1LBuj08vzt8RIFtL6jIzXRF2GxSExg6waq2EyrSVKlDwnp3BpehBU4OemDUUkj33DDdnqNupQ3KpSYczBvaPWTwz22GsJGIVB_A7FazYMs9DGjp3QJk8yf10MAzVvRNFQM3Rr-agV8-dewkDvOQIPZn1b1XE6b5quhH5Cm5nWuetafbeBQQhEaZ--oil7RxEVNUZ774gzHa7euNZoIkRPZ0CqpckG0aSEFdGngAUp4eZE0PW9GHHydtp6-do331TcA8x-qhjEjQA_f9Yxin0CC7uxHJUe5z3cdH104_NQ_e8J5AeDxU8pn0aj1Az4FE7BZYqytz0OKurxz_A.jpg"
-      },
-      "quando": "2026-12-19T12:10:25.482099+00:00"
     },
     {
       "dados": {
@@ -1970,29 +2148,6 @@
         "foto": "https://cdn1.telesco.pe/file/IRi9k7NCUle3eqFvt06aY1z9_2nkqgbPygX6wrCqkRpeNNuY74hxuleuFn66ab1SOe4Bhifhn_C4e5qT3ItT45DUvrYd0IHYWhD5ly1uN4vd7H0zo-0DdFaB2oSJ4SNEm954CO3dgyflQcKVNna_PS1DlMFUqhNaU5L3Hv4Szb9SRsDQa7eNruK5qKFVjPNh1AN9KZMHkfDfilEgbX1TwOqdL-uT-O5hskKW0HpNks5GVxw4bTvWhuoLIk1eCsZIXPA-rTixeNSlFSmnnWDeyKivwI9_MmdvY8Tt8zcyPJ6WDDjHZtFSOqHcCvxBhSzWU48ax0idRLDoX3dwtnQG6w.jpg"
       },
       "quando": "2026-12-19T10:40:18.326980+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Carolina Herrera La Bomba EDP Feminino 30ml",
-        "preco_de": null,
-        "preco_por": 375.26,
-        "desconto": null,
-        "cupom": "DHIEBAK",
-        "descricao": null
-      },
-      "chave": "ml:MLB53433312",
-      "loja": "mercadolivre",
-      "dado": [
-        "carolina-herrera-la-bomba-edp-perfume-feminino-30ml",
-        "MLB53433312"
-      ],
-      "msg": {
-        "id": 73314,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCarolina Herrera La Bomba EDP Feminino 30ml\nR$ 375,26\nhttps://meli.la/2h2WmCs\nUse o código: DHIEBAK\nPERFUME DOCE PARA SAIR À NOITE\nSabadou com economia! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/F9vK-BNRp_nA9OiUzRIk8g2sdjEwreFmj8yQGh4Q0Nz59qCFCN4RBDNXqRS3Nll2lFoQ7eeZzauJ8S9OllbccAZ0kuRRc7tJOOEWZjPD5aYkU5S-LFBTrncTm1V9I4adIfR1rFHw41ajzpj24SPnC4Dzc_rmtyTR7eYtVlLObowpx6r0odg9llzw3rfoM_4LIwq2N2WCSAzpRfDBFNRJnKIonK_M145xcrhHawZsvfQsple_yNw7V0r2Rl_kFgmsloWLa8p-TBXer9n_mu4DfC8s_DJzovjx0er73APFgiIh0Kld6jMrbc5HdKNADYH-iQwOO_ZVKXKftnxvNswTrg.jpg"
-      },
-      "quando": "2026-12-19T12:30:26.011769+00:00"
     },
     {
       "dados": {
@@ -2065,189 +2220,43 @@
     },
     {
       "dados": {
-        "nome": "Aspirador de Pó Vertical 2 em Portátil 1000W - 110V - Gaabor",
+        "nome": "Jim Beam de Cereja",
         "preco_de": null,
-        "preco_por": 99.74,
+        "preco_por": 75.9,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0BG6D7QVB",
+      "chave": "amazon:B0DTKD3PMB",
       "loja": "amazon",
-      "dado": "B0BG6D7QVB",
+      "dado": "B0DTKD3PMB",
       "msg": {
-        "id": 240543,
+        "id": 240547,
         "canal": "grupotempromo",
-        "texto": "Aspirador por menos de R$ 100\n😮\nAspirador de Pó Vertical 2 em Portátil 1000W - 110V - Gaabor\n🔥\nR$ 99,74 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/DCu91qH1k8",
-        "foto": "https://cdn1.telesco.pe/file/r7tMj8HBlym-J9uR9CY93oE6J4WgqTQrhsU3LXGwvGbF8XTF5hpTg8QN8wl-cxNTcqi6wHOBajUvkyNQp6Z90nHQRA7oMDWm9GJanoMhkNhgcIxJRpJ-wXhwQ-b4AW-82dEt-r0k0noDoZHOe3VyQlePLjeNp0RyA6UoaxhPCvmL5viZ3x49ByxZ1pR7r5IhNZWfCh4LjuxJcd590M4uT8nZDfMcizItr39zMEzuGjoYqv3uzORXD6UWOmIKcEn8LH2fbCnbJNuTJ3PdoHOSvUrJmIdPbu7DbFADmu240H6YKdOvRb8MQYM_6AAQJqKrqqYIkxJkPFPEIY-141Vnbw.jpg"
+        "texto": "Jim Beam de Cereja\n🥃\nWhiskey Bourbon Americano Jim Beam Cereja 1L\n🔥\nR$ 75,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/fk4TyhBaay",
+        "foto": "https://cdn1.telesco.pe/file/ahSZY1cS0GOX_R5K-4IcCmoyrxAI1VkoxWxQwAnWRKeW2vA6iENw9L3C1s6zsZY6OZYXIYbqwkl_N5GACbkLjWXn8FZ_-wuqRpnaA6RIpCD2OCYdZwYn0AeVqsSoEG3jGn0jLQqs4P02PR3uuANgpOC_fC8I_5vYYCbiyjjVK6WB6Etvy0HyLdTmagvsQuLOOVQVHkbJRxGnaAtwcEf1zvJo9Rv0t6VtmI8CfQYHPuo6YwdiufK_UazfWNlAkGLUM-a8CWM1iblF46XxQ9_twJekl3aaL7rR4NfF_B2tFlNJ7QFkfU4Xrjb-X0P9bM7R3GHM3vJ4ka2JpZ_WpPU8aQ.jpg"
       },
-      "quando": "2026-12-19T12:30:26.011769+00:00"
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     },
     {
       "dados": {
-        "nome": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
-        "preco_de": 140.57,
-        "preco_por": 96.99,
-        "desconto": 31,
+        "nome": "Invicta Mostrador Pro Diver Lady 38 mm de aço inoxidável preto Tiffany azul PC21J quartzo",
+        "preco_de": null,
+        "preco_por": 212.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-6203660830",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-shorts-2-em-1-duplo-dryfit-masculino-compresso-termic",
-        "MLB-6203660830"
-      ],
+      "chave": "amazon:B0GJTRJY7Y",
+      "loja": "amazon",
+      "dado": "B0GJTRJY7Y",
       "msg": {
-        "id": 203905,
+        "id": 203930,
         "canal": "grupodepromocoes1",
-        "texto": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic\n💵\nDE:\nDe R$ 140,57\n🔥\nPor:\nR$ 96,99\nhttps://meli.la/2dNtJ8M\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Qoo2fjUB5hkmjP_AtilbhptmAPU64ItVMncVqfsNFtP-_uniFCyFclWZ05CwafsyW3hwdzC2lNIS8veDhzaYe6XEnz7pUqMFy-I7-NrcUXPphdOL0xYPdFOxXHg3EjRMPmdkV7UC0z7lQMkq3NdV1LZWv8de7CryQoppDuSDxbb7qwR39YU8QKHIT8BEEwgwpJY43GswLn8CTtyMg22WhQLn1Ghw63T6TfCa3toeVK1_lZ8257yHtHDXxf6MojbbCGs4o88chyI5zpkjMNdJ9TfFo7OOQk4peyI4_KjbX-FSDObteSJWGVfcbBCuKWyN5sQmW7VzmD2xQfQiKsiX2g.jpg"
+        "texto": "⌚\nInvicta Mostrador Pro Diver Lady 38 mm de aço inoxidável preto Tiffany azul PC21J quartzo\n💰\nR$ 212\nem 6x sem juros\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n⌚\nCompre aqui:\nhttps://cacadordelinks.com.br/p/ktaxq3z6\n⏰\nNa nossa conferência às 09:33 estava esse preço. Pode variar por conta, região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/vfoCTr1itl1ykoBBBYuiSrJQ55SsxNnZJfhrLxs7k4UORtpszsSiFNUMiKsm2_U8UxUo6D8kvhSh8WBY7XiMMQq5rDJuaoB2e60dfw9jvke6owcJp3p5ksznlT-Y61tnQgxbJQFnU1nXrJrIFQcLeukeyTH13StiSTOCssPnSv-gxUNJv3hTS5DL1XJ2Cs3zuojLGRbQV8TReiqWeuuP8Q_RYzxJEOAYXXF_p-NkdyWZrgVkULFePqGlgyLfPLi7k_6ClInTftvfG7jpfMVnr76ca_anmMn1AjgUcKF39vtLTUNiTsvvEItL6SiyITUwYTxmtTuhnKw7S9PDWRzPkw.jpg"
       },
-      "quando": "2026-12-19T11:30:21.409141+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chaleira Elétrica 1,8 Litros 127V 1200W em Aço Inox, Base Giratória 360°, Desligamento Automático, Proteção Contra Superaquecimento e Luz Indicadora",
-        "preco_de": null,
-        "preco_por": 30.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HJDPTVSY",
-      "loja": "amazon",
-      "dado": "B0HJDPTVSY",
-      "msg": {
-        "id": 240531,
-        "canal": "grupotempromo",
-        "texto": "Chaleira baratinha!\nChaleira Elétrica 1,8 Litros 127V 1200W em Aço Inox, Base Giratória 360°, Desligamento Automático, Proteção Contra Superaquecimento e Luz Indicadora\n🔥\nR$ 30,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/J4aw2D45AW",
-        "foto": "https://cdn1.telesco.pe/file/LxscxV33zLDO9ZanbcYWtRz7St62bmr3h44tpM0ZK2XzN_zyI8fEp3i0QP0Hiech2q2QX1VhE9wGmHu46_GeIsvRJadCObUhsWuePcafvyErAflavRccinfLzZOfOHgcGuhe-FhBAC1WSLzNR0fEBAOrAaiOcp0h-_uqzKwMxoQ_Kwq6l_htW7OYU5qKFynukWUTyg8CT0Y58_3ts3TtOnWNxsQ7ErwlGwsg4QB9bzOsCLvck95EPfPjDluXCckg3NYxXD1Xoan0JcumIWiKZB0OSXPJy8cyqI3uynVegOrv6w4Qw9Kl65rrvfjScehfyiPyj_yB2egKKXjg78CSug.jpg"
-      },
-      "quando": "2026-12-19T12:20:23.760656+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cortina Sala e Quarto Linho com Forro Microfibra Premium de Luxo",
-        "preco_de": 167.52,
-        "preco_por": 128.99,
-        "desconto": 23,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:53409645629",
-      "loja": "shopee",
-      "dado": [
-        "437059763",
-        "53409645629"
-      ],
-      "msg": {
-        "id": 203883,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nCortina Sala e Quarto Linho com Forro Microfibra Premium de Luxo\n💵\nde:\nDe R$ 167,52\n🔥\nPor:\nR$ 128,99\n> COMPRE  AQUI ↓\nhttps://s.shopee.com.br/7VIrUf9sQM?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/jpNFfVPLNZ-8eCbqtYccqq_0G9G2UjT5oOG1f9c7BIIW_zQXvIlKPb0jOCdjXjZVOTz8HiYsmVKCLHUA5FedbTgv_enPiQwxg7-GGZXzj9fw-x614beSu_fn5H1NjLkDmq-qeTXuzuqQYpNdad6RxDYzkajN1Gto2CQDxOLOpLSDBCBufQrV_0R3qUllxcZi4cpo3QHZYHvlwk34EfSr1HsQw1LJXLt69aqrA1de3oTMWt1xVpjbdrblBoXehBqZnq4SA0vNP_KOitAod8108IuKCAriwaa3EqyC-g_dUMUa0SWDhUSaqfOH7Ji9EJRy_XWzuAjKxTiGTSf0VuMLaA.jpg"
-      },
-      "quando": "2026-12-19T10:20:26.362297+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
-        "preco_de": null,
-        "preco_por": 184.71,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CQKK5V35",
-      "loja": "amazon",
-      "dado": "B0CQKK5V35",
-      "msg": {
-        "id": 240530,
-        "canal": "grupotempromo",
-        "texto": "4,2 Litros de capacidade!\nBritânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros\n🔥\nR$ 184,71 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/55oPWcRgSa",
-        "foto": "https://cdn1.telesco.pe/file/m3B8nyNSDPI1gY6FLVLZ1XqrT6nlrlXangrz7hBjPBtmOK_S6fl-lzwyLhBDIxNg2WuV4nnuX5V6yPiAZjEcTPm8hFHktj7JvAjdt_Po_dUwkGTU6fUnJLuJs1GGh6xmAnfF7ksDftzOD91Rb7ujPdYWwQhbTx2FuR9iqSfTobiS6lGggoBM4QjJQWr0yFbUT_Db54IC7EQ9Au2dP9tyKKSBEbAkZ1q1Xu5U681Nx0120fo61oLERZwb6xfKhpWYM-OoBlQ1j7gQADn2ASljtukAgUU-ipAoyzpT-eqeE0vjcqRxbNMe4d0iME1rd1Zz-yNkYxkmSoMi8VA8HEeo3Q.jpg"
-      },
-      "quando": "2026-12-19T12:20:23.760656+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pipoqueira Elétrica Toy Story, sem Óleo, Plástico, Branco, 127V - Mallory",
-        "preco_de": null,
-        "preco_por": 97.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G4XFBYND",
-      "loja": "amazon",
-      "dado": "B0G4XFBYND",
-      "msg": {
-        "id": 240523,
-        "canal": "grupotempromo",
-        "texto": "Pipoqueira Elétrica Toy Story, sem Óleo, Plástico, Branco, 127V - Mallory\n🔥\nR$ 97,99\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/KTbBJ4MiAP",
-        "foto": "https://cdn1.telesco.pe/file/i4msPvNOqLio_y9OpoKvX9bV5wc5lAMBmdzIW9nMXHu5zm_d6xe8AZTKTX68qsxFTwLvskHLtQ7XO6BIcMzIPz83ilEZmgW1e_ACjVDDnI2ian7wQ8uQLORXJZZHS846C5dGatLMdbFqWvGiH-2H5TxAqOib4Xq1cf2kiXPAnt4H3n3w7EDrHjAoiYwycizTM9fbl6ADH9l9EeSt6yl6pz9g7443IR3TLpFGQXY7ifFuc2DOfJZ0HpUuIri85bzTdk54VDTAMki-BlkemNhexU8cohY5JbeuXUDKdrSPlrHzRPjLTdXYLd_gUsEUW4Jz1By2gusmXav7Dvat79NiIg.jpg"
-      },
-      "quando": "2026-12-19T12:10:25.482099+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Logitech C920s 1080p atinge menor preço em oferta na Amazon",
-        "preco_de": null,
-        "preco_por": 299.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07K986YLL",
-      "loja": "amazon",
-      "dado": "B07K986YLL",
-      "msg": {
-        "id": 15717,
-        "canal": "achadosdotb",
-        "texto": "💻\nLogitech C920s 1080p atinge menor preço em oferta na Amazon\n📉\n50% OFF\nR$ 299,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/w9n\n✨\nImagem Full HD com foco automático\n✨\nMicrofones estéreo integrados\n✨\nTampa de privacidade física na lente\n✖️\nCampo de visão limitado a 78 graus\n✖️\nResolução máxima de 30 quadros por segundo",
-        "foto": "https://cdn1.telesco.pe/file/NMYAwcmNh2FsN3OAXamGu6Q9ZE1EH7vO0spoE3mJJPOK0tBdj6j0U5PUK7xMEE-O_xbnhrkfhkD3krcU2agLyHGR0cSIOI920GIWVfterALCAEciUQf7QLKvHiG3yUTBFeap-kUYoomHFTVOj14NbOKIUR4puJfc7aTrmCuM8Svga55Io3hofCT9Q2fEI_AuM4N67lmMIop0lc6AGHJbPTCGsUCq4egslk5XBTxvLkcjpZeqTlz6cCTDoJqfe2GO7p1dxDicUL-5NogtJO81a6Owad0FWu9T2H8Bfvqk3Ze_RVxsi7dWH1NyxevV4OvBQxrttgBsDCB8HGAjPhGE6w.jpg"
-      },
-      "quando": "2026-12-19T12:00:28.689467+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mixer Power Inox 3 em 1 600W Elgin Lunar 110V - Mixer, triturador e batedor",
-        "preco_de": null,
-        "preco_por": 101.83,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DCKBMVH9",
-      "loja": "amazon",
-      "dado": "B0DCKBMVH9",
-      "msg": {
-        "id": 240510,
-        "canal": "grupotempromo",
-        "texto": "Facilita a vida na cozinha!  Em Inox!\nMixer Power Inox 3 em 1 600W Elgin Lunar 110V - Mixer, triturador e batedor\n🔥\nR$ 101,83 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/IjbPbeMIRF",
-        "foto": "https://cdn1.telesco.pe/file/a6hwXE_pumMWjjvVh4A7e4qCJVpgts481ijkuy7cWoL6ctTK73ruVLiyQ5KD-R8WmMY-zMufqSPb8reQwl3RAc55faDYukn1jQfLDs8LxHL2e1BxZhzN4hXaY3jRew3qdVUlFNDLyfRlCc3Sy8_0sHatEgGbxI8FnRyn8PqeBfU_B1cYT5Y6ARGSbqYMAB8LmM6wMDDk3X6AS1wSldfQYyKoVbqWk_ANV4Zl6t9z2xPO4cr-HZ8G06QntCCoF2tvnDNBJraEnfRTjlzIXUvhctR5v8_bfC9s83L6iE7JBZj3MtZW4rQ4KrnUdTS0w8tk8Hz_bLKMTWfAxyaSiAwXbA.jpg"
-      },
-      "quando": "2026-12-19T12:00:28.689467+00:00"
-    },
-    {
-      "dados": {
-        "nome": "5 LITROS! Puro cuidado é muito cheiroso",
-        "preco_de": null,
-        "preco_por": 57.73,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08XMB1XFJ",
-      "loja": "amazon",
-      "dado": "B08XMB1XFJ",
-      "msg": {
-        "id": 240512,
-        "canal": "grupotempromo",
-        "texto": "5 LITROS! Puro cuidado é muito cheiroso\n🤍\nOmo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar\n🔥\nR$ 57,73\n🔥\nR$ 54,84\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/yrzZka8PZi",
-        "foto": "https://cdn1.telesco.pe/file/ajlUS4YyCiRUIfBfFDnfVkOtLZHN3gNY4B6Z11GPH4wMZ5m7X8O183VK6FZbhEhPCLFoGhkFxN-5aW1OOWr2HFlfW67n5MJu-lcKC6dgK4wNX7ip5Zaj3xREbXZSxs86QSsMXElEafqKErDRwCZUaOa5msjslRVLhuDDy_sL0ivzaOcF4mtvjS_CnccAl7ONtGgHomMVkU5Tqv6NMv6ybJyAWukQ2NNL2Jl7UUg9qoJa-ri-skNCgbjXldjXX4-EdbBGoe9AX5Yij9KRtC4TzoUkitsIYwQ7s-0kkslPVNvityA6BDk9AF2SYW_2CGr55upUgJhkbkOGpWxUAA-O3g.jpg"
-      },
-      "quando": "2026-12-19T12:00:28.689467+00:00"
+      "quando": "2026-12-19T12:40:20.683720+00:00"
     }
   ],
   "fila_postados": [
@@ -2298,7 +2307,6 @@
     "ml:MLB-5532075156": "2026-12-17T18:20:23.214073+00:00",
     "ml:MLB-4592320910": "2026-12-18T12:40:24.537985+00:00",
     "ml:MLB19603205": "2026-12-18T10:30:23.033775+00:00",
-    "ml:MLB-6216002052": "2026-12-12T12:40:23.695287+00:00",
     "shopee:49468944736": "2026-12-12T13:00:29.494068+00:00",
     "ml:MLBU5331305202": "2026-12-12T13:30:18.567072+00:00",
     "ml:MLB68930584": "2026-12-16T22:20:17.237185+00:00",
@@ -2639,7 +2647,8 @@
     "ml:MLBU5965691558": "2026-12-19T11:20:21.913979+00:00",
     "amazon:B0H3C6GBTW": "2026-12-19T11:40:23.582856+00:00",
     "ml:MLB79769777": "2026-12-19T12:00:28.689467+00:00",
-    "ml:MLB-4178458015": "2026-12-19T12:20:23.760656+00:00"
+    "ml:MLB-4178458015": "2026-12-19T12:20:23.760656+00:00",
+    "shopee:58252985869": "2026-12-19T12:40:20.683720+00:00"
   },
   "threads_postadas": [
     "t01",
