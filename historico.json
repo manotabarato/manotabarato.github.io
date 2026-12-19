@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15734,
+    "achadosdotb": 15736,
     "canaltechofertas": 14559,
     "cuponomia": 13064,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46830,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505217,
+    "ofertasdodia": 505226,
     "cupomorg": 612,
-    "tudonapromo": 115590,
-    "promodeal": 73425,
+    "tudonapromo": 115593,
+    "promodeal": 73429,
     "grupotempromo": 240601,
-    "grupodepromocoes1": 203988,
-    "lobaopromo": 229831
+    "grupodepromocoes1": 203999,
+    "lobaopromo": 229837
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -39,7 +39,6 @@
     "ml:MLB19603205": "2026-12-18T10:30:23.033775+00:00",
     "ml:MLB68930584": "2026-12-16T22:20:17.237185+00:00",
     "amazon:B0BTYDLTM3": "2026-12-15T18:40:21.708661+00:00",
-    "ml:MLBU5201254860": "2026-12-12T16:00:20.749434+00:00",
     "ml:MLB-3919297417": "2026-12-12T16:20:19.613768+00:00",
     "amazon:B0BTYCRJSS": "2026-12-12T16:40:20.859970+00:00",
     "ml:MLBU3427878714": "2026-12-12T17:00:14.467028+00:00",
@@ -396,7 +395,8 @@
     "ml:MLB-5298350806": "2026-12-19T13:40:20.058221+00:00",
     "ml:MLB-4163067051": "2026-12-19T14:00:24.114088+00:00",
     "ml:MLB36211243": "2026-12-19T14:20:21.937590+00:00",
-    "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00"
+    "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00",
+    "ml:MLBU1431955641": "2026-12-19T16:00:25.370345+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -414,7 +414,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1314,
+      "lidas": 1316,
       "aprovadas": 393,
       "postadas": 6
     },
@@ -444,20 +444,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3190,
-      "aprovadas": 1803,
+      "lidas": 3193,
+      "aprovadas": 1805,
       "postadas": 115
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1802,
-      "aprovadas": 349,
+      "lidas": 1805,
+      "aprovadas": 351,
       "postadas": 12
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3689,
-      "aprovadas": 2144,
+      "lidas": 3693,
+      "aprovadas": 2147,
       "postadas": 27
     },
     "grupotempromo": {
@@ -468,23 +468,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 3868,
-      "aprovadas": 1985,
+      "lidas": 3879,
+      "aprovadas": 1989,
       "postadas": 83
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6209,
-      "aprovadas": 2994,
-      "postadas": 207
+      "lidas": 6215,
+      "aprovadas": 2999,
+      "postadas": 208
     }
   },
-  "ultimo_post": "2026-12-19T15:40:38.488452+00:00",
+  "ultimo_post": "2026-12-19T16:00:25.370345+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -492,9 +488,36 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Relógio Casio G-Shock Masculino Carbon GA-2100-1A1DR Preto",
+        "preco_de": 899.0,
+        "preco_por": 334.55,
+        "desconto": 63,
+        "cupom": "EDJKF88",
+        "descricao": null
+      },
+      "chave": "ml:MLB17822926",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-casio-g-shock-masculino-carbon-ga-2100-1a1dr-preto",
+        "MLB17822926"
+      ],
+      "msg": {
+        "id": 229836,
+        "canal": "lobaopromo",
+        "texto": "ESSE AQUI É UM CLÁSSICO\n⌚\nRelógio Casio G-Shock Masculino Carbon GA-2100-1A1DR Preto\n💵\nDe R$ 899 por R$ 334,55 (-63%) no pix\n🎟️\nCupom:\nEDJKF88\n👉\nhttps://meli.la/2njrB6u",
+        "foto": "https://cdn1.telesco.pe/file/HFP9Ej-X-AuWlOv3Dgy3y6l95NqdGARm98HN6Mlrl_6i5jQ4Po-l01BOTHXY3C4la9JPrNQ-Z0ogo6Ufia-GpitvU3baB5lJGP2nHtZ2g6tt1Pa0B4xAlDMl-79B3RvPv6SE2tsTBq9mXHPA4PcO4r21LS5_Tvr9dU_fmljwaNac_GzFjKYOBerowCx9r5dt8sxjSqbaQvjg5svvUoY1fwJF36oyX2-s4t53OPTUwv4N3LN6nxptcs3mK84RCTGZBbyt4RgPRAiNjYa9F8L8neeJQ51mP1H5VCH7oH1qH5U6uWUC4ZHcPi9DzYWWfO3zT3sQ-cq4jULsOEmAHOeeDg.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
     {
       "dados": {
         "nome": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
@@ -520,10 +543,33 @@
     },
     {
       "dados": {
-        "nome": "Tênis Feminino Adidas Break Start Low (34 ao 38)",
-        "preco_de": 399.99,
-        "preco_por": 233.27,
-        "desconto": 42,
+        "nome": "Tênis Sandrini Evoke Lite (5 cores)",
+        "preco_de": 187.0,
+        "preco_por": 90.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5421116792",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-sapatenis-masculino-sandrini-evoke-lite-couro",
+        "MLB-5421116792"
+      ],
+      "msg": {
+        "id": 115592,
+        "canal": "tudonapromo",
+        "texto": "CAIU O PREÇO DO CASUAL DA SANDRINI\nTênis Sandrini Evoke Lite (5 cores)\n💵\nDe R$187 por R$90\n🛒\nhttps://meli.la/23KC9bV",
+        "foto": "https://cdn1.telesco.pe/file/JfCH3bs5Ay73hd6Q-G5KfgJFGfRlSLVTtIUd0PazTPaeSZ0EIk1AEfBMhbPanbN6-mRp6W17fgRrORpUXThBDoDqVa1nNNPt5QVWiT_hJz3rq9wxPP70QqEuN_e6ODP3AdgZmGCz7Q4UdA3AlV2M8AxPBQf7sMO5kdmIL_kRfkqIJImLR3PMJsloaBdYoXmSTkrJrLl4WPe9h_D-OFsdVxVf2tX2STwgbBk-OOW8x4STGU9NRP9gtfs-5BbAmsazDdzlXXk3OyK67h2L2VfykJO2vZdOMywZfK9equF9XVRZ5K-D3TV63z9lNX2XVPyRfgb4c8CMAg52Y7ro5HhAXg.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Break Start Low Adidas (34 ao 38)",
+        "preco_de": 399.0,
+        "preco_por": 236.0,
+        "desconto": 41,
         "cupom": "MELIGARANTEHOJE",
         "descricao": null
       },
@@ -534,12 +580,12 @@
         "MLBU3950201490"
       ],
       "msg": {
-        "id": 229830,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE QUER AS 3 LISTRAS NO PÉ\n👟\nTênis Feminino Adidas Break Start Low (34 ao 38)\n💵\nDe R$ 399,99 por R$ 233,27 (-42%) no Pix\n🎟️\nResgate o cupom:\nMELIGARANTEHOJE\n↪️\nSelecione Pix no pagamento\nLoja Oficial Adidas no ML\n👉\nhttps://meli.la/2KD7v8W",
-        "foto": "https://cdn1.telesco.pe/file/bdc4FLMNrW5tJ0TpQRCJF4SGopWPocOLHBt7pyEt6ImU1t_bbVRsrUG7bJI20_ecx0hd5QOF1eyLFr7al9kXEdSIeZP7KiEMOJl7X2Gn5tF4ddx9z3OGhSr2dBbZD2jmolCYgckTQyzYO4Z2NflPm8udkmDs4ouY6AzQcMRri6LyQywktS3vK6YAT4MpMew_lbe7M0Bxx0YtHWZ4OBTtqvOrCNWVZgTzLnoJ5UanZ1npzK-YFwxIXfh9qHnB2nKvrtlkjT1QMOEYC9cRCRch1p0eSXAM2krD9--6QltmfHesHjavdgnchJ1fUvqOcChm3Xd3F62Ds4yz4k77oQvqRg.jpg"
+        "id": 203996,
+        "canal": "grupodepromocoes1",
+        "texto": "ESSE TÁ LINDO\n👟\nTênis Break Start Low Adidas (34 ao 38)\n❌\nDe R$ 399\n🔥\nPor R$ 236 no Pix\n🏷\nUse o cupom:\nMELIGARANTEHOJE\nCompre aqui:\nhttps://meli.la/1xSfTQe\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/oPD2Pkap81Q7w0iyNnETKy0sbCcBz3mcgYWolg2UjkpB1aokVa40jkmppSfXYWUfHHMBgtLgUF-TbuvxwSqLPM3D_BjgPEaunYbSu-CVthQOUqXTqxSZidyKXCRAgYFhXw0YWvenBGSOTP29D5ohj6NSsAmvknwDRqwGW09k6yWVwxDhENSYTKHmCAL2HWah6Yy6_DXx81CVQOmnY9KNRvJuEsxfPN6M0oclXQ_tqwwr9Mdz8qnWOkcny5OwCE89iCAPvq8s1NJdSExr_3w7zYz6zPq9efrl8qQdAU0JuvDJrOmkx9MSr4a2Qm11NxpM2KwYaeQPQ0a89rAAGEsHug.jpg"
       },
-      "quando": "2026-12-19T15:50:25.246931+00:00"
+      "quando": "2026-12-19T16:00:25.370345+00:00"
     },
     {
       "dados": {
@@ -652,6 +698,29 @@
     },
     {
       "dados": {
+        "nome": "Relógio Technos Quartzo Grafite 42mm Resistente à Água",
+        "preco_de": 499.0,
+        "preco_por": 306.04,
+        "desconto": 39,
+        "cupom": "EDJKF88",
+        "descricao": null
+      },
+      "chave": "ml:MLB19563882",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-technos-masculino-quartzo-grafite-42mm-aco-resistente-agua",
+        "MLB19563882"
+      ],
+      "msg": {
+        "id": 229833,
+        "canal": "lobaopromo",
+        "texto": "RELÓGIO DE PATRÃO PRA QUEM TEM CUPOM\n⌚\nRelógio Technos Quartzo Grafite 42mm Resistente à Água\n💵\nDe R$ 499 por R$ 306,04 (-39%) no Pix\n🎟️\nResgate o cupom:\nEDJKF88\n👉\nhttps://meli.la/2hwzZg9",
+        "foto": "https://cdn1.telesco.pe/file/Wwqxq5cgWXE4rk8r7iWqT-jqdQyzhaQF3TxMp2qdUJ12a9a7OA48ClYL0h87gpySjyb3xthVmiD-EgkCBn3mWrljZ1kCh3X_OIeM-eKRUV5nKEZEg_KZaZIIYSaIQ1-2NG0zxu2QFw0hI4fuufN9vfsQViDbuF_n-hJsksD0UBx7hYMsO4iM6ntegy7FmHinpwurZ6PQPPWbE_6zxwGZnP4F_06_pWNyqgX4ISx5AncUsRod3PPdt9mTbY5gQB3RLEC35QVonFMJ2IjvFzSWoIc3vF2fGBPtLfJgw-pLHFKawYNn6LRoNglCwTZ7IfD7XO9zjNjqGFZ7cIrR2hTYNQ.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
         "preco_de": 399.0,
         "preco_por": 189.0,
@@ -721,6 +790,29 @@
     },
     {
       "dados": {
+        "nome": "Calça Fitness Legging Zero Transparência",
+        "preco_de": 59.0,
+        "preco_por": 22.42,
+        "desconto": 62,
+        "cupom": "MEUDESCONTO",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4240314159",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-legging-fitness-zero-transparncia-cintura-alta-koenig",
+        "MLB-4240314159"
+      ],
+      "msg": {
+        "id": 229832,
+        "canal": "lobaopromo",
+        "texto": "VAI AGACHAR SEM MEDO\n👖\nCalça Fitness Legging Zero Transparência\n💵\nDe R$ 59 por R$ 22,42 (-62%)\n🎟️\nResgate o cupom:\nMEUDESCONTO\n👉\nhttps://meli.la/1up8hRc",
+        "foto": "https://cdn1.telesco.pe/file/AmnK12Mrq89ZBb7OrAK7Nq2qlsk2XTMOUz3Sf0sU9ThqeL6xkrDhoBdedZO3mZ8SyHCf-InHxIOo3oPtDSjOfnnVA5WcJZv1QENRTL7L6DSdPkD3SZMUfwX1191ELE6UCLWbFYEsdw6O9eXO_3WaFq141pAAnLgEsHviQI_rJuDFf1rLDrHlvIP0xgLq8ouSxj_pF87FQsSwSQT6k5gj12Rq7fegdsOyg6PBI2QJp8Dp0vJhccUh3dFNR6ZtGUH0XRnBk9BGKGyQFy4GGzOKBtbhuw9d7kKBh6_l9DkPddC0xZ1YFCMWlYyU97I9KPLpeQNz5WNDWOBYr9W9wU-LXw.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Árabe 9pm Afnan Masculino 100ML",
         "preco_de": 324.0,
         "preco_por": 213.0,
@@ -741,6 +833,29 @@
         "foto": "https://cdn1.telesco.pe/file/bNwG0Uq_OjogSOZBneVqS2WlnfjPvpzT9bFgtArreRCpQDLbO_jXLXYxoRO450Kk8x48wHibjh0tkHSCA4ztbnE3saokRhC_FF_lP599Np-OPdY3oo_-iPQN65rgS9jUZJJHHegBKoqqY5RKtG0xGuSyXCV8Bsfara13GR8MPQ6fvsO5RfvpgY3mILuSFEJy-jsRpjtcbTDCfi823WFsNEgW7dE-PBGU9cMV5EqD-1HPbbY_FjsdE3nEJYN1Byb_vNVUqflEtVKJin6O2n0QsS5LtE5aYwXB1Jp7WJOtLBpfmTFNkkDnB_mp5X6P5A1E4WSVfhQo6QzRf-oEcJMpog.jpg"
       },
       "quando": "2026-12-19T13:40:20.058221+00:00"
+    },
+    {
+      "dados": {
+        "nome": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms",
+        "preco_de": 1039.0,
+        "preco_por": 620.0,
+        "desconto": 40,
+        "cupom": "MELIGARANTEHOJE",
+        "descricao": null
+      },
+      "chave": "ml:MLB79391475",
+      "loja": "mercadolivre",
+      "dado": [
+        "lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b",
+        "MLB79391475"
+      ],
+      "msg": {
+        "id": 115586,
+        "canal": "tudonapromo",
+        "texto": "PREÇÃO NESSE MONITORZÃO 144HZ\nLG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms\n💵\nDe R$1.039 por R$620 pix\n🛒\nhttps://meli.la/2i3j5ga\n🏷️\nUse o cupom\nMELIGARANTEHOJE\n+ Selecione\nPIX",
+        "foto": "https://cdn1.telesco.pe/file/nMQd4DsfloXo-FpEm__tZ10udye-JsrTNaY5ENq5s8qmSoFVTeyfMQL2iYUiqDRKwX8IJGH_b-d8xGKNMlkM169UhIKoukY9Pd_lRwZH4WtE-870XGNFJO0C-7OuVC9KOrqAN8NklV4VQZ9xI_eTHsdUJjCO37UjlqLXJENi59YKKzZEAVTzk7_gfmhupwndE9kWhDuidbIg_6kNn4dFwbLzKVAajQtH4byVk_rTpv555H-SR6VXeRNQw5EZPxP-7wH2emB-DCTpul79gXVUgEcoJi4J5abHBSU6HzbSPIbIHwQ0X3DWO9DHyurtW3zQU0pD6wYLuO3naAiHP0meCA.jpg"
+      },
+      "quando": "2026-12-19T15:50:25.246931+00:00"
     },
     {
       "dados": {
@@ -833,6 +948,29 @@
         "foto": "https://cdn1.telesco.pe/file/DF726UbDD0FGB3Ct9Iijgv3yGMIq42mh_a0JOKJNJoEFdh2wmZeCc-AoTaaJ-ljxhjGDmJ5-Kbz9uPz5I3iXQCfeymvAAEiltZ5pCX3TDTuJER3eH3tr4S80SK31NppC8e7raGI4o2iLtKgGe84_-uJpp4KVELdwPsdBvFUXBb_KzBg_HxdvRnQdT5AyLXaaNpFxKlZESyAeUgrFV4pcjcpUMfvtJtkRlji3DUZZbF8eFUyR_JcYQYl3MQ2D50SRPiqx5SvapH5cg-TAqNIoc0-FP8LrINoaSN6NGsrI4_JTg8M30cgnGSkp3Cq8fOt25xarz5ORy8cZsbxvWpLAZg.jpg"
       },
       "quando": "2026-12-19T12:40:20.683720+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Colchão Inflável Solteiro Com Bateria De Lítio Integrada",
+        "preco_de": 432.0,
+        "preco_por": 210.0,
+        "desconto": 51,
+        "cupom": "MELIGARANTE15",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3570712176",
+      "loja": "mercadolivre",
+      "dado": [
+        "colchao-inflavel-solteiro-com-bateria-de-litio-integrada",
+        "MLBU3570712176"
+      ],
+      "msg": {
+        "id": 229837,
+        "canal": "lobaopromo",
+        "texto": "CORRE QUE CAIU O PREÇO\n🛏️\nColchão Inflável Solteiro Com Bateria De Lítio Integrada\n💵\nDe R$ 432 por R$ 210 (-51%) no pix\n🎟️\nCupom MELIGARANTE15\n👉\nhttps://meli.la/2Zi4gKE",
+        "foto": "https://cdn1.telesco.pe/file/ecLYmnvwWkGg0HUVj6RqU-H8TGC8SwMQLWPTRoniJnnLW7b2I_zCXfuLL4WMvyB9fmItjNXrCkU8iZgya6CaSatn86_d3itA9aRppngn2fUcb1NyptBsMsnQAu0vV6nCqlNNYBMmF5FOPwlNf4FK5YCjv6gofpurS4QPcOWewwKI6dL1aTKSz0kttsZp5qX63Pc44oXIneg-IAA3giDC61hoGWINZ_tXnta-ePgdmsc-Y6vBKU3kt2UsM5q5bybv2tN5zwIsIvcS-g6qlOdsHf4A5CiJsN2wOxC0VI2dpVvLhfHHoFy-QbZa2AOLGkEgz7BevZXlxQGQgT7NlnVNqA.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
     },
     {
       "dados": {
@@ -1132,29 +1270,6 @@
     },
     {
       "dados": {
-        "nome": "Relógio Technos Quartzo Grafite 42mm Aço",
-        "preco_de": 499.0,
-        "preco_por": 306.0,
-        "desconto": 39,
-        "cupom": "EDJKF88",
-        "descricao": null
-      },
-      "chave": "ml:MLB19563882",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-technos-masculino-quartzo-grafite-42mm-aco-resistente-agua",
-        "MLB19563882"
-      ],
-      "msg": {
-        "id": 115585,
-        "canal": "tudonapromo",
-        "texto": "TECHNOS LINDO\nRelógio Technos Quartzo Grafite 42mm Aço\n💵\nDe R$499 por R$306\n🛒\nhttps://meli.la/1zBTWpQ\n🏷️\nUse o cupom\nEDJKF88",
-        "foto": "https://cdn1.telesco.pe/file/FSLLjYVT_a0ZjmMxK7_Rf2I9goT_6Vzh90Ns7zcPa5o57N1Z4xT71s75ee1HsPh5uVRenkMPt5dWf78JKQS1RZPbSle0tMssqfBmESudf7IKggXeT3MCo4RWqIzGh1bU_Z9ukWYpaW4R6DDGxXty6ovGG02_Xl-bsWe7I2pN7MrtoMej8s-OfCcJ3w2Ac6I02Ti7mjtaO5UleBsxTVkgA25uIKOmVuuibo14jj2DR7xjTt1okjahSROvyYJzW1c8FG4GbgyvllQNV2pS073S3am6VHFLlw_VeQIt9v4zpfvjyj9e2yJFcYcXs3EgRsrjcbjcHXhGsOzPUOWC-5xQJA.jpg"
-      },
-      "quando": "2026-12-19T15:50:25.246931+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis Slip On Aramis Daily",
         "preco_de": null,
         "preco_por": 169.0,
@@ -1224,6 +1339,29 @@
     },
     {
       "dados": {
+        "nome": "Jogo Facas Tramontina Kit Conjunto Faca Cozinha Churrasco 4p",
+        "preco_de": null,
+        "preco_por": 38.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB27393392",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-facas-tramontina-kit-conjunto-faca-cozinha-churrasco-4p",
+        "MLB27393392"
+      ],
+      "msg": {
+        "id": 115591,
+        "canal": "tudonapromo",
+        "texto": "TROQUE SUAS FACAS CEGAS\nJogo Facas Tramontina Kit Conjunto Faca Cozinha Churrasco 4p\n💵\nR$38\n🛒\nhttps://meli.la/17eANBW",
+        "foto": "https://cdn1.telesco.pe/file/cYhlfQmbiKwV-qJ_lbqu5cX8m-P16QwFZvB33e8pBcSLWuhSM8NOsM2sB0omqXP7gbh9B9ToSsKEuMmGH6VMFfC6ka5BzytqoYdc61twCkmyTIuWslvIA_7U5gf1eQDtonjOeQuKKf12GEp9lH0v9Z_jnflQti6H7pLOHstvSR-Fq6suuxWlk4WQ-Yvr9KqHI062bmFJs0AIpPLY-DCf9jJIIiToV0sjKm6HE17wT6Ux4Q_-bftqPzdcmXgHznOB2GoPJMQWDKT-HPoyQc6gDoDLRWLVAMLvQtTFN4x_t9SssrosOxEcPJYFhk9-BocNKREX8JSK58XfDqhCVVmFYQ.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Árabe Fakhar Platin Masculino 100ml",
         "preco_de": null,
         "preco_por": 179.0,
@@ -1242,29 +1380,6 @@
         "canal": "promodeal",
         "texto": "-Anúncio\nPerfume Árabe Fakhar Platin Masculino 100ml\nR$ 179,00\nhttps://meli.la/22N6ABp\n🎟️\nAplique o cupom de 10% OFF no anúncio\n_Pegue o cupom na página do produto antes de finalizar a compra._\nPERFUME PARA IMPRESSIONAR NA NOITE\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
         "foto": "https://cdn4.telesco.pe/file/iF9GQQl1r8q3Q2iSvtP68GX47fXurjkIY8-h9hU9leUmFooWiU8tbJFh9haqhXdx65y4eVXhadBycwjjLjcujaZOz7MWsWFfpjSPAz8JWTHvWLWjU_j3B4sZ-CpG8X4NaN6mAWg6VcFYIcxpN1rjM3TnFYOGrippXuloX8oHqvvREN284k2bwi-xOegpqcdKRi8tt7-3rqhqKaZYPXZZ84wIEkI5B76QHUcepcRqt29Ceb_wKrBE9JFgRrdzu5w03Ch2bhcOiI6v7ClD8rcR39Nv6nu34HH-g-oWc6gYQcgmwk7hLaBWT0oGa1JFWzyPN38w1iAtoKCi5Rhb2vKRHQ.jpg"
-      },
-      "quando": "2026-12-19T14:50:42.114269+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo Facas Tramontina Kit Conjunto Faca Cozinha Churrasco 4p",
-        "preco_de": null,
-        "preco_por": 38.5,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB27393392",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-facas-tramontina-kit-conjunto-faca-cozinha-churrasco-4p",
-        "MLB27393392"
-      ],
-      "msg": {
-        "id": 240601,
-        "canal": "grupotempromo",
-        "texto": "Jogo de facas da Tramontina no precinho!\n😮\nJogo Facas Tramontina Kit Conjunto Faca Cozinha Churrasco 4p\n🔥\nR$ 38,50\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/KaUTFfU5IU?r=1",
-        "foto": "https://cdn1.telesco.pe/file/MlHDRSVxd_eLzDyUodcWGKSjDebCl4q49a6D-gPy6suGk5y6zVHRkBhz2pxkDzng5-1yDb65U-_0yLLfZtRc9ectHfogzk-Tmo3lFr8B-u3LSoiX-C87kqNqJiI-yDQLchUN_RrN7KvGTlEWmFCIU1qH1aKDshRpthWgaOANUlypbhUPFVC0EnBwEylHVRTPgnKTbofkHdbz1ZSq9Sn2N0KD8uKq-MlxP21cbEfz8lYgRCLclCBTfVWzVrEa38HmanqT_laBreod--y8WIXB9h2OzHW8m1mpyndrvsL5AiLml-zp206LrMyd4F_L62midhFTy-3nznvxDjWbqXsIAA.jpg"
       },
       "quando": "2026-12-19T14:50:42.114269+00:00"
     },
@@ -1471,26 +1586,6 @@
     },
     {
       "dados": {
-        "nome": "UNO Jogo de Cartas Lilo & Stitch",
-        "preco_de": 46.99,
-        "preco_por": 16.49,
-        "desconto": 65,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CPTBBR13",
-      "loja": "amazon",
-      "dado": "B0CPTBBR13",
-      "msg": {
-        "id": 229675,
-        "canal": "lobaopromo",
-        "texto": "UNO É O JOGO QUE ACABA COM A AMIZADE\n🎮\nUNO Jogo de Cartas Lilo & Stitch\n💵\nDe R$ 46,99 por R$ 16,49 (-65%) à vista\n👉\nhttps://amzlink.to/az0STMZfI9qDH",
-        "foto": "https://cdn1.telesco.pe/file/N4VcWlqC26FmIx1BeDSyPEX7m9m9J8eTFeTtNVg9wJZmjqhR3kYCi4RrsrWqGi8ijnue4698w8q3T-shcqkd1LzD8uCOwnNf-HZFFOodnkVheu4XKzTzQJbvfQldLFWeIia8ijAHJgASAIaW9dmUyD_5DH9VjgALmxNXODScKEQSgsPOT8-QH4xU03x-YfVvooT_r4pJt-tl1mdUjesn-jhHEeIsZQk5rvAWZn-gnZgxyaDwz22rq1RsOuBdDiwHvjxiRv2FkcxxFgaATvyN2SWbmEj7KgNDPy-nRLpMf2Detyd_ODXAY5N7OVCEDfPolaTGnZ-fWL_3RmGyp9eONg.jpg"
-      },
-      "quando": "2026-12-19T10:40:18.326980+00:00"
-    },
-    {
-      "dados": {
         "nome": "Water Cooler Obsid Pro 360 Digital ARGB AMD e Intel Preto",
         "preco_de": null,
         "preco_por": 322.0,
@@ -1511,6 +1606,26 @@
         "foto": "https://cdn4.telesco.pe/file/gvy7TablBcMOSIFGiHE8jgceHypg9tIInMhegG8zx1U9VYSHcrT-lm4kY_e8uwhWS56j8rM2DJj1cAbfSXZnAB5OUVRPb4WWPtMI7zZD9_h7vjveeLBz8z5vwRSSzo0jQDqv-deLrwMVYuGUppb4LxcOCt-VpihuIIy36UZAKyvaq_n90NqiCh2ThBokWuaMc6CA8oUAC8t0-zfJpUdzNpt2RS4KTM1tlqn872GERRfp71ys6J1-Wb75uYqnV30pvbwomKPVYw4AG1bnEvHGgh9ZLddTwiZPRp05HWa8FLcY_mOP7uJO4d7HAGjoh0QNqY4fEs9cJ_K981fhJ4Ld1w.jpg"
       },
       "quando": "2026-12-19T15:30:18.577372+00:00"
+    },
+    {
+      "dados": {
+        "nome": "UNO Jogo de Cartas Lilo & Stitch",
+        "preco_de": 46.99,
+        "preco_por": 16.49,
+        "desconto": 65,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CPTBBR13",
+      "loja": "amazon",
+      "dado": "B0CPTBBR13",
+      "msg": {
+        "id": 229675,
+        "canal": "lobaopromo",
+        "texto": "UNO É O JOGO QUE ACABA COM A AMIZADE\n🎮\nUNO Jogo de Cartas Lilo & Stitch\n💵\nDe R$ 46,99 por R$ 16,49 (-65%) à vista\n👉\nhttps://amzlink.to/az0STMZfI9qDH",
+        "foto": "https://cdn1.telesco.pe/file/N4VcWlqC26FmIx1BeDSyPEX7m9m9J8eTFeTtNVg9wJZmjqhR3kYCi4RrsrWqGi8ijnue4698w8q3T-shcqkd1LzD8uCOwnNf-HZFFOodnkVheu4XKzTzQJbvfQldLFWeIia8ijAHJgASAIaW9dmUyD_5DH9VjgALmxNXODScKEQSgsPOT8-QH4xU03x-YfVvooT_r4pJt-tl1mdUjesn-jhHEeIsZQk5rvAWZn-gnZgxyaDwz22rq1RsOuBdDiwHvjxiRv2FkcxxFgaATvyN2SWbmEj7KgNDPy-nRLpMf2Detyd_ODXAY5N7OVCEDfPolaTGnZ-fWL_3RmGyp9eONg.jpg"
+      },
+      "quando": "2026-12-19T10:40:18.326980+00:00"
     },
     {
       "dados": {
@@ -1603,6 +1718,52 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Meias New Balance Cano Longo",
+        "preco_de": 74.0,
+        "preco_por": 41.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4983153156",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto",
+        "MLB-4983153156"
+      ],
+      "msg": {
+        "id": 505221,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 3 Meias New Balance Cano Longo*\n❌\nDe: R$74,00\n✅\nPor: R$41,00\n🔻\n45% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/18e27jc\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/dO8O_2nu5X4HCUbIm4aYKmursKvNUnExlMiqVweg4303By0OaWJQmJ8rAqNImAncRjQppAY2Kct-UWRxy9N8gJGoQugmJhtaiIlN8rSBU7LukeW3qh0fs1jXjWDDbIcwLpkpbcHAAi01xQCN4dorI3JHaHHG-fK0xUQvU8_B2ypOpkamPBmCY3R9fzrgGug-6fLd5dgCLstP5i8oF-PrYS2jrSSnegQu-qsHG5j7w1oxhwpvTepRb0eSJ_uRih9Omh8kyRnH5WH3vivp6CIZ9fyXebHOQv33opbSStJVokij6KoCgAvpieOtxKqmbRXEZHS-3PXvWOcJdi-ogNVdAg.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 12 Pares Meia Soquete Anti Chulé",
+        "preco_de": 40.0,
+        "preco_por": 22.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4169689055",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule",
+        "MLB-4169689055"
+      ],
+      "msg": {
+        "id": 505226,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 12 Pares Meia Soquete Anti Chulé\n❌\nDe: R$40,00\n🟢\nMenor preço dos últimos 19 dias\n✅\nPor: R$22,00\n🔻\n45% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1vb7cnA\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Xn3N9LRUg8Usfr71zgvVk2TlvjJwg8DZw8T3SSdaGYohAm4EocLVPUj5RNfl4iPk9GzuvNqpTjpf2tDfvjab9RRoBUXLuz-G3GWQZR1osdn-9_l7O_rObfRql5T-Ax-aVs1JJxOZ_W2qR7r5AhHPQ1e6LmvcOdtjPCQ7S_-ZTxc-Xh32-4-b4SyTwzXOHmlZC8zsfBJRVt9NLAuSFa6XTFQcQnPSPjRKw0Epy0km0qEp0O9O3NTLB5hy4ULiOQ62pMkm3q2F1yfjPFJsQWn8oS8l9HMTbdvRWdQ_GK51Y3q9EbbMLrCi-oZSDUR-d-p9_T4iEHPRFAwFvq9iqzUO6w.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
         "preco_de": 69.21,
         "preco_por": 26.99,
@@ -1666,6 +1827,26 @@
         "foto": "https://cdn1.telesco.pe/file/YCiltIlreRJQDShqnYNRnjcObjF_xUrWsuaC3i-N4Q23k_UDunaXowfyyKLNabJ7Xs5Jz3wE1w9HVTk4p4RwgKt2hPNDVOceetFMk7j2wul1QXGq2MN73a6EXwESf00t3VofWnzC7c-uNXuSRg6g0HMMrtdIKa3Bm7REEdIphwbA24JTG_WyqBOm6HW3KpD8u1fckBFfFAO-YSRE8WSIhXPYKv2-qFYTUSKm9StIBcZ80whk2r3zFlKAnWS5SfYzW13qjcb2bE6DIxpCUcD1B_YfHi9SE07NkhEuIhuZB9K7b5QYCSv5BFsZa1OGF_1INIICuJF9CVRvnH94JMcY4g.jpg"
       },
       "quando": "2026-12-19T14:50:42.114269+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Suporte Braço Duplo Monitor Articulado 13-32\" 8kg por Braço",
+        "preco_de": null,
+        "preco_por": 108.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H6X7LPPP",
+      "loja": "amazon",
+      "dado": "B0H6X7LPPP",
+      "msg": {
+        "id": 73426,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSuporte Braço Duplo Monitor Articulado 13-32\" 8kg por Braço\nR$ 108,00\nhttps://www.amazon.com.br/dp/B0H6X7LPPP?tag=bsc034-20\nFLUIDEZ PRA TRABALHAR MELHOR\nVai às compras? Aproveite cupom e descontos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/r0-qH9klmgYl-54qX2kS4mmYifv5mstXS9yUqxa7a-ZsbQxdIUIApFCuuBGVvTlx1nXWqqJBFLfgRNel80g9-hWqaPPnKbsit--Vy2zxS1FOd9neeFiilz0pqJ6tIouA5Fd12-LNTE3QBDadIuoJi-maAO1P-i9xD9fgDSbTGHt-UhMr0teJBOpI_TNsKrMUvwBqklRUaZjOR3F7x_UTaHYTSO15buIMe4PJaqlhxRfEDs3zrI7mQnkRLf_GxdfdT9oSvQUJU8ImmB-7v1kXYIRZnEjthviMiDkdUoIIjmNLTFyIURd5IE9SH3pTpp2JMG88VjrqNliw_jvHdPaNCw.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
     },
     {
       "dados": {
@@ -1795,29 +1976,6 @@
         "foto": "https://cdn1.telesco.pe/file/cNAwtihEqXSXb9J_HudgzfVIxxqeiygGWhqCywjMLVtqwv6WR76m-kMPCshBgErPWmeOUGKGzCoU6jf5-COCIwIWKPxjrXO73eDnFcBK-Mmm21qe96W1v5WoZCjT_iANlBwzFzy6csEE69Iikg1TWBhbOp_j80OCLaGwK5mm4m6oRYq5x3r_Z7m-N3psmZQfjsBZKWP_TJuYh-w2p98sBa-MjBihGdk5oe7CmMH7FYDRURNEEgIjEn6zS8d2tsPPyz2kVsPDPd0_QGL6VSkd_jG68ZWVf4CzOyuxGe1XS4Dw-bvOMWxCea9OB9RCrMJ5FZv6vJJCr81GLTRHhJcfCw.jpg"
       },
       "quando": "2026-12-19T15:20:27.483944+00:00"
-    },
-    {
-      "dados": {
-        "nome": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms",
-        "preco_de": 1039.0,
-        "preco_por": 620.0,
-        "desconto": 40,
-        "cupom": "MELIGARANTEHOJE",
-        "descricao": null
-      },
-      "chave": "ml:MLB79391475",
-      "loja": "mercadolivre",
-      "dado": [
-        "lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b",
-        "MLB79391475"
-      ],
-      "msg": {
-        "id": 115586,
-        "canal": "tudonapromo",
-        "texto": "PREÇÃO NESSE MONITORZÃO 144HZ\nLG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms\n💵\nDe R$1.039 por R$620 pix\n🛒\nhttps://meli.la/2i3j5ga\n🏷️\nUse o cupom\nMELIGARANTEHOJE\n+ Selecione\nPIX",
-        "foto": "https://cdn1.telesco.pe/file/nMQd4DsfloXo-FpEm__tZ10udye-JsrTNaY5ENq5s8qmSoFVTeyfMQL2iYUiqDRKwX8IJGH_b-d8xGKNMlkM169UhIKoukY9Pd_lRwZH4WtE-870XGNFJO0C-7OuVC9KOrqAN8NklV4VQZ9xI_eTHsdUJjCO37UjlqLXJENi59YKKzZEAVTzk7_gfmhupwndE9kWhDuidbIg_6kNn4dFwbLzKVAajQtH4byVk_rTpv555H-SR6VXeRNQw5EZPxP-7wH2emB-DCTpul79gXVUgEcoJi4J5abHBSU6HzbSPIbIHwQ0X3DWO9DHyurtW3zQU0pD6wYLuO3naAiHP0meCA.jpg"
-      },
-      "quando": "2026-12-19T15:50:25.246931+00:00"
     },
     {
       "dados": {
@@ -2068,6 +2226,29 @@
     },
     {
       "dados": {
+        "nome": "Kit com 4 Short Tactel Casual",
+        "preco_de": 98.0,
+        "preco_por": 59.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3966273439",
+      "loja": "mercadolivre",
+      "dado": [
+        "4-short-tactel-masculino-bermuda-praia-casual-academia-bolso",
+        "MLB-3966273439"
+      ],
+      "msg": {
+        "id": 203997,
+        "canal": "grupodepromocoes1",
+        "texto": "CADA SHORT POR MENOS DE 15!\nKit com 4 Short Tactel Casual\n❌\nDe R$ 98\n🔥\nPor R$ 59\nCompre aqui:\nhttps://meli.la/26fibL2\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/hxVK2z924MZED-h1gUGfzeygyWvKww_iYGAlmqabI8EkWqStMAFhAy7N5blJo1zknMLj2mWMDJe45jzkrIb99aQXVC6MFK577ZopiMV4x8MOwl7VQyGX9UB-A7KbOT_mNFyNziWcsB0YHw3PFLh5cSmvhHjC_0RX5JCAoJsNGtHGVzbjsSy5rQX7bItjGt_jVskPJTtblQ85SvDjC9I14__Xk6d8bhyE2mSaki7SbWgsKg8Eoe8UZyiQLzxC1ZwIJuOFZZDBPv5QbIrQW5ik_K_0WguZvGPDgDEFdmETjhmd0NBnHwLjEyfi6l3_2y1NdMIT7gbovEakwqlQ2kG4dw.jpg"
+      },
+      "quando": "2026-12-19T16:00:25.370345+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cooler Líquido para CPU GIGABYTE GAMING 360 — 3 Ventoinhas 120mm ARGB, Mecanismo de Encaixe Deslizante, DAISY-CHAIN, Compatível com Intel LGA 1851 e AMD AM5",
         "preco_de": null,
         "preco_por": 319.0,
@@ -2108,184 +2289,6 @@
         "foto": "https://cdn1.telesco.pe/file/W_tiNDBkhtt3IWZsc0lk_cU6yt3CZiNlR3QDcb378iOtkanMHnkjhXOu39t3m0JLn62ehHpsIstJ-DZlhf6iG4XMjpWpu8VRX-uQ_l_FjkerLfrDzd0wSuQbWBzxB39P3P2mv2mNIpBAfFziYAjnUdUztkZP9KF_aoCJjL0alamhG7hR8sJZyCSsVDieT3oW4mXfk0TM67gDcNipEB5WQo8BliaCa1l-_lKZjpobpkntkl1w6fSX4ZRqkyRIkO05nThN2fWPFvhAepw85-AUGtZWN-caqIUlFFOa-V-lGZIabOxj0pKXN_AoPHOyOeUX8GH7OsJT3x5QgnpoUfua7g.jpg"
       },
       "quando": "2026-12-19T11:50:20.425892+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Potes Herméticos Porta Mantimentos Vidro Retangular 640ml 370ml Marmita Fitness GP Home",
-        "preco_de": 216.06,
-        "preco_por": 66.98,
-        "desconto": 69,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:26378793837",
-      "loja": "shopee",
-      "dado": [
-        "572649927",
-        "26378793837"
-      ],
-      "msg": {
-        "id": 203892,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nKit Potes Herméticos Porta Mantimentos Vidro Retangular 640ml 370ml Marmita Fitness GP Home\n💵\nde:\nDe R$ 216,06\n🔥\nPor:\nR$ 66,98\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/1LiEBR2Qzw?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/sGD4CUC-4qEMGy9LEOF0yr5nWDI22ZHWsTmkvAYmndXvrfE3CYUJnXfy4f6ZzCm6Qc2tdCW3FKvvteENQ4eYjxo2N-B-ftVck92PjtkjwsIKAsT-rrSrWC2xLX_9K4kIQ_VjuvEn3OMuFxVm79th1xUbE7ABzSwNlCAwCxaHKILgmKZYU5PhudbS0xp2Uzlujcydf1xO1Shly2X99cMm3WoL8eCe_q4H52Qjf1qQCUj4CslRLRmu39dFBUJMWxnb4tyZ1L0-oBp9e-3BvkqKFtNGELq5IWISN0OYJmo76SQhs_l708uutUSZqcZqmeDFChTR1tehfSrZjUkmMNQPWQ.jpg"
-      },
-      "quando": "2026-12-19T10:50:19.302159+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Conjunto Marinex Kit Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno",
-        "preco_de": 199.7,
-        "preco_por": 79.88,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:21299238183",
-      "loja": "shopee",
-      "dado": [
-        "1138184210",
-        "21299238183"
-      ],
-      "msg": {
-        "id": 203893,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nConjunto Marinex Kit Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno\n💵\nde:\nDe R$ 199,70\n🔥\nPor:\nR$ 79,88\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/W97C9Yspg?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/a49qa4NCUoF57if8GA_lrPCmw6d7_On_N8sXL2rgkYI2in1TfkP0ajukF-MkmFJnAxp2twmLCx5VRedf0Sri0Vjxhq3-fUfwFZgJfBJQr_i_ZdLxCA1NVs4QVTR3P2BhVc2y0PlvAz7BGUe3KlLqVNV8Gt79NuguwYnttLNk2LEk8-pjYXv0iBKENra92jK5X8EOBzwY129HRs7P40WnjKrMJcKTdaWU2Hmx-Imda2_vqJAN1a61aChsWUzFF-9gpjUn74u9q8-qsL9y1SxQahTv8X6FSgxnbals5o_FaPX5MaELWHYZDbO4OOQM16z5_cM4Y0Qkr8qzKGBwb4nqiA.jpg"
-      },
-      "quando": "2026-12-19T10:50:19.302159+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Carregador Sem Fio 4 em 1 Basike - Carregador por Indução 15W(Branco) | Rápido Compatível para iPhone 16/15/14/13 Series, Apple Watch, AirPods com Luz...",
-        "preco_de": null,
-        "preco_por": 161.49,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G2S2VV2G",
-      "loja": "amazon",
-      "dado": "B0G2S2VV2G",
-      "msg": {
-        "id": 240550,
-        "canal": "grupotempromo",
-        "texto": "Carregador Sem Fio 4 em 1 Basike - Carregador por Indução 15W(Branco) | Rápido Compatível para iPhone 16/15/14/13 Series, Apple Watch, AirPods com Luz...\n🔥\nR$ 161,49 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/Ojod64aOxG",
-        "foto": "https://cdn1.telesco.pe/file/fzPUbmr5UN374IE63huo-9Z3q5hY775zb5F_y3Bhm01X5Khyii6tOkC5ffiIDPBKWhmsmjnWazzEZQ4Ukt69-P6r9GOPLyWn_mmgp81n5IYn5oDcrYiAJpBAU4daGo8gqOLj0XMgJI3U7HvP1_lY1pc6JaHj0xrEfdw-Vo_yV5BqUqK9H6_hS0ogyj61oE7PgK9SKAoGSnl6Fs9sm33pzZ1ShO2lpJqujGXhAaXJoeWG7Lrr_1MfaIsHbZPFskEiWmr3N7FRS953nGf0DAY4f4_2eH2Xr5T1w2xRHQy-zVaHn1KR-eUWl7E-HtCAQkYaH2y840Ji8aIm9ALAYBN1FQ.jpg"
-      },
-      "quando": "2026-12-19T13:10:22.619449+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Nintendo Switch Console OLED 64GB + Super Mario Bros Wonder",
-        "preco_de": null,
-        "preco_por": 1650.0,
-        "desconto": null,
-        "cupom": "MELIGARANTEHOJE",
-        "descricao": null
-      },
-      "chave": "ml:MLB58623212",
-      "loja": "mercadolivre",
-      "dado": [
-        "nintendo-switch-console-oled-64gb-super-mario-bros-wonder",
-        "MLB58623212"
-      ],
-      "msg": {
-        "id": 160556,
-        "canal": "nerdofertas",
-        "texto": "➡️\nNintendo Switch Console OLED 64GB + Super Mario Bros Wonder\n✅\nR$ 1.650\n😱\n😱\n🏷\nCupom:\nMELIGARANTEHOJE\n🛒\nhttps://meli.la/26iP4pG\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/nfziomi6i-0GTno0gDdSSXsKy44lVIjHaGtdB-DNjAPM28YqG5OwsT-1YP_sxFkLmnFxlJRlb5gScPPQxr6DKkPaGl8EF-QdiMpYSjQ15C3R8Wl415lV0jL-SVwMTkHyCpJWAK3hqgHulejgB1Uuac_PhBkgp4mTfIv1UcnzgMGLbuGuDjX6YAgilLX9-Ijv03qViQmRQ6bQF6N3h33dMAKBHLXUwji22L4XAPZmghJVaIumXwy5B9tYYxShXB2PCihUwQnZiHWqgIdQBElrl_SyjVbSPOGvnBo_iR1pOnuUQ6VlZTBWyoqAs2TGV00clhx85VSvf3j8SbOxq45fYA.jpg"
-      },
-      "quando": "2026-12-19T15:40:38.488452+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer 27\" 1ms, 180Hz, IPS, AMD FreeSync, Full HD, HDMI, DP, Frameless HQ Premium HQ27IP18",
-        "preco_de": null,
-        "preco_por": 629.1,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DQ1MNLYJ",
-      "loja": "amazon",
-      "dado": "B0DQ1MNLYJ",
-      "msg": {
-        "id": 505204,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMonitor Gamer 27\" 1ms, 180Hz, IPS, AMD FreeSync, Full HD, HDMI, DP, Frameless HQ Premium HQ27IP18\n✅\nPor: R$629,10\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B06wM0VRd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/MNvJm7akhjlB9LtFuO2XDJctJLk816Y1TJEl50J2gEGIks5kYTYoKxHquFQuClSDQaSdHCXQlW4xMHL7JLEdR2kE7_yIXzIO6Ve8Mntoe677K2jqvR2iBITq0qLTbmXYXm1DDcU9Ckw7KC2Kk8r0es7c7PZPlL1WmvklHyJLX5WWFZ4OT8IOVBNGjZYuvoFXxMvmSj5wp2md9p6D--edPwwpQtMhR3a0ZxPDBrsNcPDToebfHQNYDaC3oIkDJlCpUOXP5PTzpCi8w2AUz0GI2R6PkTNavMv1zBbS0zV9W_18oivGBOL_EecXl1cxLmaqdykQuOmK2yZ0ZFpfPb7J0g.jpg"
-      },
-      "quando": "2026-12-19T15:30:18.577372+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Câmera de Campainha de Vídeo Sem Fio com Tela de Porta Bidirecional Infravermelha",
-        "preco_de": 341.76,
-        "preco_por": 178.58,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23693577247",
-      "loja": "shopee",
-      "dado": [
-        "1064041485",
-        "23693577247"
-      ],
-      "msg": {
-        "id": 505177,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCâmera de Campainha de Vídeo Sem Fio com Tela de Porta Bidirecional Infravermelha\n❌\nDe: R$341,76\n✅\nPor: R$178,58\n[no pix]\n🔻\n48% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5frDbYdE38?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/B1rWno5KXqiA9KOemXlgqyP4T3XGAzQ81mmP0vEkivwpCGImTepLL19RYy2RnR5J7QwMLe4Vr-cWV6gxXnqNG_C3Cq2RVwPvXv_mAEAZMAOR5e_ReLmTYvkZiAUKCOL0sL71vdUl1bz_5BDP8jqqPy9yXG5h3XmwkPwtqwsB1bvGfSE229Ek6Ypa2AmNzV2PP5UDQlU92GX8Du9aU1yCBPP7aIGAdp3IZ5xC5WYmfLhg1d1ctjiqCl8ODblsnjqC9R8b4QRHAkdu5HAhdJy6tNELbPEGmG2rwa9pESFgPau36zC7ZBHoB11FEPoCUG4WofXGWJgojCf1PsMmGJmung.jpg"
-      },
-      "quando": "2026-12-19T14:50:42.114269+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo 6 Taças Sobremesa FORJADO TRABALHADO em Vidro Tigela  Bowl Sorvete Doces Vidro Decoração Louça",
-        "preco_de": 61.2,
-        "preco_por": 29.99,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:50861493610",
-      "loja": "shopee",
-      "dado": [
-        "443112291",
-        "50861493610"
-      ],
-      "msg": {
-        "id": 203945,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nJogo 6 Taças Sobremesa FORJADO TRABALHADO em Vidro Tigela  Bowl Sorvete Doces Vidro Decoração Louça\n💵\nde:\nDe R$ 61,20\n🔥\nPor:\nR$ 29,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/AUwTHaA0f2?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/O0H-zuako9o-A72c3dP_KjQXIL7NPkNGo-_Ro1EIWwLKkLoFurgNjslAoE_oivbsUvStWyFz7MQzPgbE_Mhm2ZJpSPxReu1E7ZLHiKDPFLhzYFR97ZkJvFHBWK_LqJjxDm5oCkULc4cv_kBuRgz6tiCbiAvPKaRaibmext5A5kVGJ0glGtMU02ZwhcBQh2eMIE9dcxl2dOGCOw0-qPDt7BOUDI6gsQiBH-w8Wtviywwv0OSyuy2qxUkSDTjme7279HzzIa1oeEoJo06ld0oYUvutisSD8n5GkQZCGYXtSGpmMs_q3efnPQneVYn7OdYgsxtFYiULBLNPyX_ngNxVJw.jpg"
-      },
-      "quando": "2026-12-19T13:30:24.701572+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Prateleira Nicho Industrial de Parede em Ferro | Quadro Decorativo para Sala, Quarto, Cozinha e Escritório",
-        "preco_de": 81.6,
-        "preco_por": 40.8,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58205465948",
-      "loja": "shopee",
-      "dado": [
-        "1181704043",
-        "58205465948"
-      ],
-      "msg": {
-        "id": 203950,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nPrateleira Nicho Industrial de Parede em Ferro | Quadro Decorativo para Sala, Quarto, Cozinha e Escritório\n💵\nde:\nDe R$ 81,60\n🔥\nPor:\nR$ 40,80\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/BWGzAqkTS?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/N_8J-11y324QlyJP4GAip1OeMDs3Eg2fxTGGLg2vJ7qPgGIc1uLUrtnXGmaKUfLofKD8VYTaeb3xh13JYd_zE2S2j2ybAZjeEbxqqUVou5hJxGwANNsQ5MQ9YrTuBsyfdwdic6N2CS5RiFWxgeTjf_XM2lRTB_81K5z0FOFMMQIH6UamxOicc2MykVh24oetgjmCkV1zipkXeC2p746lGLayS3X4xKHMqjdvhjxE1RxWl4-vqD4KSazsS_MGd2wuABrRaDHW6GsPyKLbH-VDPLJ472PUHM-cDvyTSqa25x50ao1bLb3BbCiAXsUpsJYo1OwbN-EgVrQn3L2OTqaV7Q.jpg"
-      },
-      "quando": "2026-12-19T13:40:20.058221+00:00"
     }
   ],
   "fila_postados": [
@@ -2339,7 +2342,6 @@
     "ml:MLB19603205": "2026-12-18T10:30:23.033775+00:00",
     "ml:MLB68930584": "2026-12-16T22:20:17.237185+00:00",
     "amazon:B0BTYDLTM3": "2026-12-15T18:40:21.708661+00:00",
-    "ml:MLBU5201254860": "2026-12-12T16:00:20.749434+00:00",
     "ml:MLB-3919297417": "2026-12-12T16:20:19.613768+00:00",
     "amazon:B0BTYCRJSS": "2026-12-12T16:40:20.859970+00:00",
     "ml:MLBU3427878714": "2026-12-12T17:00:14.467028+00:00",
@@ -2678,7 +2680,8 @@
     "ml:MLB-5298350806": "2026-12-19T13:40:20.058221+00:00",
     "ml:MLB-4163067051": "2026-12-19T14:00:24.114088+00:00",
     "ml:MLB36211243": "2026-12-19T14:20:21.937590+00:00",
-    "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00"
+    "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00",
+    "ml:MLBU1431955641": "2026-12-19T16:00:25.370345+00:00"
   },
   "threads_postadas": [
     "t01",
