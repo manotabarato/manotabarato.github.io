@@ -12,13 +12,12 @@
     "ofertasdodia": 505564,
     "cupomorg": 612,
     "tudonapromo": 115660,
-    "promodeal": 73627,
+    "promodeal": 73628,
     "grupotempromo": 240601,
     "grupodepromocoes1": 204172,
     "lobaopromo": 230095
   },
   "postados": {
-    "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
     "amazon:B08VBXJY7P": "2026-12-14T22:40:30.285441+00:00",
     "amazon:B08C7VX6Q6": "2026-12-13T18:40:31.210445+00:00",
@@ -397,7 +396,8 @@
     "ml:MLBU5813196459": "2026-12-20T02:40:22.676928+00:00",
     "ml:MLBU4143489808": "2026-12-20T03:20:37.098683+00:00",
     "ml:MLB21030521": "2026-12-20T03:40:19.482518+00:00",
-    "ml:MLB59660744": "2026-12-20T04:00:23.148622+00:00"
+    "ml:MLB59660744": "2026-12-20T04:00:23.148622+00:00",
+    "shopee:58265912960": "2026-12-20T04:20:21.144633+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -457,7 +457,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3891,
+      "lidas": 3892,
       "aprovadas": 2284,
       "postadas": 29
     },
@@ -477,71 +477,25 @@
       "desde": "2026-12-10",
       "lidas": 6473,
       "aprovadas": 3151,
-      "postadas": 228
+      "postadas": 229
     }
   },
-  "ultimo_post": "2026-12-20T04:00:23.148622+00:00",
+  "ultimo_post": "2026-12-20T04:20:21.144633+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
+      "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
+    },
+    {
+      "loja": "shopee",
       "categoria": "estilo"
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Perfume Masculino The Most Wanted Azzaro Parfum 50ml",
-        "preco_de": 729.0,
-        "preco_por": 348.0,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB24547919",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-masculino-alta-fixacao-the-most-wanted-azzaro-parfum-50ml",
-        "MLB24547919"
-      ],
-      "msg": {
-        "id": 505509,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Masculino The Most Wanted Azzaro Parfum 50ml\n❌\nDe: R$729,00\n✅\nPor: R$348,00\n🔻\n52% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2tPRWBs\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/mIA35Os40FAVGEQRa4PTDsT2UrkCLOsGY_RMnkuICTLhbT3-7OAqge5HP04-Vg2uQnPOgs64MmHk_4iPhSMQNv1AF5SYFHjc5nb2Vw673_tPRr67CkX9FtMlSJ94M5e0fj3GJRZeVurSGO00eIyWiejGvltcKLG6-FiORRmR4wEWRO4jYn7uy1uubi-w7w9nj1OfEHYctDdMnbBlvIGaY_WpA0iOE_rGEVC2jli1OE5yQbwNxonuYaFK8ld2nhB9z2D3UBYwUWDUZlsgVkSyGCZ4H_xc5l1hV3llKgZNJ0TdQ6NWZ6K4IrrPx8mq_XE-XA0kXzySk19o9eiwZlMgiA.jpg"
-      },
-      "quando": "2026-12-19T23:40:22.444250+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Olympikus Neblina",
-        "preco_de": 269.99,
-        "preco_por": 201.87,
-        "desconto": 25,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58265912960",
-      "loja": "shopee",
-      "dado": [
-        "1890390333",
-        "58265912960"
-      ],
-      "msg": {
-        "id": 230048,
-        "canal": "lobaopromo",
-        "texto": "PRA QUEM NÃO FOGE DA TRILHA\n👟\nTênis Olympikus Neblina\n💵\nDe R$ 269,99 por R$ 201,87 (-25%) no Pix\n↪️\nSelecione Pix no pagamento\n👉\nhttps://s.shopee.com.br/5qAeWcvETi?lp=aff",
-        "foto": "https://cdn1.telesco.pe/file/JBvmVcM7LAO1tIep3f8Q7axUuflLlQsiOHhCPAtHs9sOhQM6oI0csL60zx_SAS_HZiUuAVzPurexsEk0uwM5mMOp6KBrQFqqr2uWDzmJC3eJIqt0gsyfz00S09fkK8sInpO54SgHPwYbnqnMaB3bwXXiKQHCjhhKrG_AwQdV3wW7YQjE-tqvh5cUPecAUKhHwKFRhXASUEvdTL3OmuNTb6fbIeRo7mrNHnMZFL3m21jB1Nnv1VcfP3viOH3QayloL5dgrNhcczQdwXool9JWHw2an0r9s5MLqpmvQ6ubedNSEqirnqZwI5vnz_zjWCyiYFBhpybYgtaNNp_-AJHJaQ.jpg"
-      },
-      "quando": "2026-12-20T01:30:26.594044+00:00"
-    },
     {
       "dados": {
         "nome": "Electrolux Copo Térmico 560ml Sense Verde",
@@ -673,29 +627,6 @@
         "foto": "https://cdn1.telesco.pe/file/cYnuoYMln70Z_UVQoXTNFqF9Wtouksh6jjka6OTAhc3-KNGgtK1jT26pmNbeUVLuAT-uAkRPYYD5GWbS-DIoUjy3pgM_z4ROQs59UrC2SIbb6ev5_JwUNAjrGp8b3n-hkO4sWHfgnORz-AmHMB0JRnrM7TSEfJpX6PICsyqbUCzX-DuV1kGrOGw6yXAkXp2TgtSDNu3fkfEa9_lKppJeXSjrdMET-rJ_zqoxe1hX521hiqJi4SEYpK5aMW9oEW4XoHLHShyw_Om3ZaqpnbapVEjYixImMwJUhkAxLekre5cOOEJlt7p-SyYi0eZ2SeJAMyq18YHNyReoy15gCMVU9A.jpg"
       },
       "quando": "2026-12-20T01:10:23.179817+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whey protein +Mu Chocowheyfer em barra de cereais sabor Mix x 300g 12 un",
-        "preco_de": 87.0,
-        "preco_por": 52.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB41102051",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-protein-mu-chocowheyfer-em-barra-de-cereais-sabor-mix-x-300g-12-un",
-        "MLB41102051"
-      ],
-      "msg": {
-        "id": 204105,
-        "canal": "grupodepromocoes1",
-        "texto": "O PROBLEMA NÃO É COMPRAR, É NÃO COMER SÓ UMA\nWhey protein +Mu Chocowheyfer em barra de cereais sabor Mix x 300g 12 un\nDe: R$ 87 Por: R$ 52 À vista\n💥\nLoja Oficial no ML:\nhttps://meli.la/2xoAuga\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/U6vL1EtlI4ZZJsytZenhA6aJ0hcGBlkn8D64pkFufkjrrCLGfoqbc8oM0lR31Ty_GgOT_bu3pNp7X_adp4crGBFispMPM1W0Cpq3T7N0mjgiAhURA8uuqsKKrBjxWaUxjF3nTCR2r_B5JRQRZdM3hCemC9aJtZ5JV-NHsBBk8s3qL3DQ0HP0rxgdFfFi01P5YATBRoAsz2IAlYMgPPlufU9Y3ny3z74Z5kO1X64EZ9XaV27EDK-llUQ6Rqh01vFZNQts4wGavQ2MGoLOA3TRztB-Pug8sgrHA94wLbO8JbWJptPXYGrsrCWZI4i6SaghJAEczU6Cb2XwX9IWjyHCIg.jpg"
-      },
-      "quando": "2026-12-19T22:10:21.336222+00:00"
     },
     {
       "dados": {
@@ -1870,29 +1801,6 @@
     },
     {
       "dados": {
-        "nome": "Fogão Cooktop 4 Bocas Bivolt Itatiaia Essencial Preto",
-        "preco_de": 545.36,
-        "preco_por": 299.95,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23892760698",
-      "loja": "shopee",
-      "dado": [
-        "984366979",
-        "23892760698"
-      ],
-      "msg": {
-        "id": 204106,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nFogão Cooktop 4 Bocas Bivolt Itatiaia Essencial Preto\n💵\nde:\nDe R$ 545,36\n🔥\nPor:\nR$ 299,95\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6q3BUNnh8l?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/XROIU433m7sUQFGA0y1PlvzPdR5gFQOX-_q3VpLUW3sV4q8t-aK2NRXAlBVLQrFvLJNUcKPLB1wsFBqqAg_2GhUZmLUM4jP-HHOiTJCvaCagy5Ax3fI-6hyzxpJwUXV64ZQ8QTTae5h-OOhA0XSueR6EEjRHrnfhpzgQJ-pNvM-j132nwKzMEEHqOzwbXiLfH1DkPKeWfRJPg76aF8pFPqbXMdbWXq4IMj0o4UseeFSE1gkigYLfcJSAlcvIjJxvd1qHfDqLVwFXpTd9n8CvhWCaoZfRj3SQD-pZyrQZjyFQ01LUadz7Bt9pjkS0gUIGA8ykXjU5jWJHS4Ljj0hIcA.jpg"
-      },
-      "quando": "2026-12-19T22:10:21.336222+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 8 Potes Herméticos Starhouse Mantimentos",
         "preco_de": 110.0,
         "preco_por": 59.99,
@@ -2137,29 +2045,6 @@
     },
     {
       "dados": {
-        "nome": "Suporte Metal Para Banheiro Peças Preto Fosco De Parede Kit5",
-        "preco_de": 180.0,
-        "preco_por": 119.0,
-        "desconto": 34,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3981481049",
-      "loja": "mercadolivre",
-      "dado": [
-        "suporte-metal-para-banheiro-pecas-preto-fosco-de-parede-kit5",
-        "MLBU3981481049"
-      ],
-      "msg": {
-        "id": 230087,
-        "canal": "lobaopromo",
-        "texto": "ESSENCIAL PRO SEU BANHEIRO\n🧻\nSuporte Metal Para Banheiro Peças Preto Fosco De Parede Kit5\n💵\nDe R$ 180 por R$ 119 (-34%)\n👉\nhttps://meli.la/2f2cw4U",
-        "foto": "https://cdn1.telesco.pe/file/JQ6Cja6y1iFK9ohxYyt8mOnA3DbIfNf7kOPbt8PXKJwomFyn0xNQiHbt5i98PzIB0XtJhEy_0bnDxIUZ0yaew5gHymkt7785RGs1kfhsVtXXBLlpGLgdD0AWHCbid_bsN3xHIWf4Cdh1mQEVlmhBUOPROb78gFbJxJC_cn37alMuGpcB-wogSeHFTkEDchgJ2woQDH5R5jZu_-cbjq_TrWBlFXQJISjU1tbeWSWE-hyE5s91WFJMhcuLHv0yS1ntSIl6IG7aeaH3ZVUJuQjOkdFI-p9UHwq9Y3aFoQbO6j3EMZM-fYPmsHR4yMieqJGeFUVyzYLj4A0sEzrbQnHTbQ.jpg"
-      },
-      "quando": "2026-12-20T04:00:23.148622+00:00"
-    },
-    {
-      "dados": {
         "nome": "e o cunhado agradece",
         "preco_de": 119.0,
         "preco_por": 90.25,
@@ -2180,6 +2065,29 @@
         "foto": "https://cdn1.telesco.pe/file/QO-OEoA0y_4uipZut4X6VI1BeYQ6rshQ8pkMqt2gaOyDTWdsuK5FHWfRD3A9Hm8rFom1n96QGw7gJrs6rLe4217laL5WubwwqVeuiqPhFYyJ7s8TH9pCY3x_26o6VgQ0E_iHGZm2Py-laHMka4YczY4Xiw8zYuCC3N5U0I4oTudolEIoEonsLLj9fSr3mbkE55d1qNdoQnvficwKH0ndCIhevkNvRAtI6Q-O1898ySVWUL_qbYJcAu_t-xu-MOU6v5dfvpNtrijF8qNrIZ-wxYWZiDp2OX6rLG9Z3FlT3LM4Crrts2VHp7bTT6kADCnW3U4Ej0mv17L00PgUxzqBrg.jpg"
       },
       "quando": "2026-12-20T03:50:21.772885+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Suporte Metal Para Banheiro Peças Preto Fosco De Parede Kit5",
+        "preco_de": 180.0,
+        "preco_por": 119.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3981481049",
+      "loja": "mercadolivre",
+      "dado": [
+        "suporte-metal-para-banheiro-pecas-preto-fosco-de-parede-kit5",
+        "MLBU3981481049"
+      ],
+      "msg": {
+        "id": 230087,
+        "canal": "lobaopromo",
+        "texto": "ESSENCIAL PRO SEU BANHEIRO\n🧻\nSuporte Metal Para Banheiro Peças Preto Fosco De Parede Kit5\n💵\nDe R$ 180 por R$ 119 (-34%)\n👉\nhttps://meli.la/2f2cw4U",
+        "foto": "https://cdn1.telesco.pe/file/JQ6Cja6y1iFK9ohxYyt8mOnA3DbIfNf7kOPbt8PXKJwomFyn0xNQiHbt5i98PzIB0XtJhEy_0bnDxIUZ0yaew5gHymkt7785RGs1kfhsVtXXBLlpGLgdD0AWHCbid_bsN3xHIWf4Cdh1mQEVlmhBUOPROb78gFbJxJC_cn37alMuGpcB-wogSeHFTkEDchgJ2woQDH5R5jZu_-cbjq_TrWBlFXQJISjU1tbeWSWE-hyE5s91WFJMhcuLHv0yS1ntSIl6IG7aeaH3ZVUJuQjOkdFI-p9UHwq9Y3aFoQbO6j3EMZM-fYPmsHR4yMieqJGeFUVyzYLj4A0sEzrbQnHTbQ.jpg"
+      },
+      "quando": "2026-12-20T04:00:23.148622+00:00"
     },
     {
       "dados": {
@@ -2281,7 +2189,6 @@
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "amazon:B07FN1MZBH": "2026-12-15T11:50:17.618633+00:00",
-    "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
     "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
@@ -2613,7 +2520,8 @@
     "ml:MLBU5813196459": "2026-12-20T02:40:22.676928+00:00",
     "ml:MLBU4143489808": "2026-12-20T03:20:37.098683+00:00",
     "ml:MLB21030521": "2026-12-20T03:40:19.482518+00:00",
-    "ml:MLB59660744": "2026-12-20T04:00:23.148622+00:00"
+    "ml:MLB59660744": "2026-12-20T04:00:23.148622+00:00",
+    "shopee:58265912960": "2026-12-20T04:20:21.144633+00:00"
   },
   "threads_postadas": [
     "t01",
