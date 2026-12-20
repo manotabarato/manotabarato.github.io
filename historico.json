@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46840,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505754,
+    "ofertasdodia": 505768,
     "cupomorg": 612,
-    "tudonapromo": 115707,
-    "promodeal": 73781,
+    "tudonapromo": 115713,
+    "promodeal": 73785,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204268,
-    "lobaopromo": 230256
+    "grupodepromocoes1": 204273,
+    "lobaopromo": 230260
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -50,7 +50,6 @@
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
     "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
     "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
-    "amazon:B000JLEZY2": "2026-12-13T16:40:16.591874+00:00",
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
     "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
     "ml:MLB44015571": "2026-12-13T17:40:19.273984+00:00",
@@ -400,7 +399,8 @@
     "ml:MLBU3919853069": "2026-12-20T15:20:22.584304+00:00",
     "amazon:B0C9QSV82F": "2026-12-20T15:40:19.600949+00:00",
     "ml:MLB-5836696560": "2026-12-20T16:00:22.801375+00:00",
-    "ml:MLBU3275529759": "2026-12-20T16:20:34.985145+00:00"
+    "ml:MLBU3275529759": "2026-12-20T16:20:34.985145+00:00",
+    "ml:MLBU3540158756": "2026-12-20T16:50:20.720086+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -448,20 +448,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3562,
-      "aprovadas": 2033,
+      "lidas": 3565,
+      "aprovadas": 2035,
       "postadas": 130
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1919,
-      "aprovadas": 391,
+      "lidas": 1925,
+      "aprovadas": 394,
       "postadas": 15
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4045,
-      "aprovadas": 2385,
+      "lidas": 4049,
+      "aprovadas": 2389,
       "postadas": 30
     },
     "grupotempromo": {
@@ -472,23 +472,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4148,
-      "aprovadas": 2167,
+      "lidas": 4153,
+      "aprovadas": 2169,
       "postadas": 90
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6634,
-      "aprovadas": 3246,
-      "postadas": 238
+      "lidas": 6638,
+      "aprovadas": 3250,
+      "postadas": 239
     }
   },
-  "ultimo_post": "2026-12-20T16:20:34.985145+00:00",
+  "ultimo_post": "2026-12-20T16:50:20.720086+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -496,54 +492,35 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Macaquinho Fitness Academia Zero Transparencia Macacao",
-        "preco_de": 78.0,
-        "preco_por": 29.0,
-        "desconto": 63,
-        "cupom": "VEMDECUPOM",
+        "nome": "Perfume Lattafa Asad EDP 100ml",
+        "preco_de": 299.0,
+        "preco_por": 182.0,
+        "desconto": 39,
+        "cupom": "MELIIO",
         "descricao": null
       },
-      "chave": "ml:MLBU4655981125",
+      "chave": "ml:MLBU3063059862",
       "loja": "mercadolivre",
       "dado": [
-        "macaquinho-fitness-academia-zero-transparencia-macacao",
-        "MLBU4655981125"
+        "perfume-asad-lataffa-100ml-eau-de-parfum-original-edp",
+        "MLBU3063059862"
       ],
       "msg": {
-        "id": 230255,
-        "canal": "lobaopromo",
-        "texto": "NAQUELE PRECINHO PRA ELAS\n👚\nMacaquinho Fitness Academia Zero Transparencia Macacao\n💵\nDe R$ 78 por R$ 29 (-63%)\n🎟️\nCupom:\nVEMDECUPOM\n👉\nhttps://meli.la/1pTD3yx",
-        "foto": "https://cdn1.telesco.pe/file/g_LBINIX66at2Knm1WWddOE0pJ0pGxocSK0NmpALNORgImw3UCHAFMVnve6Y2gFnNGt2FTevJAVs2F22wEQP6otZhhnZTFyIzLYHqt_Iq3NxqlJtcV8z8qJ-eMsLlhjcOPSfsrNRmCq9FLyg-7ezanp2Wi8fm7_yc2GrA_OUEJSBgE9hjOgTqFH53t_BZRJpoKeVZgfK9rUEYNjBMbfofGnvixOe8zvn73kS2-6emea2s9te1oz_ckSCxpmyT3qpB8b59lwmIzW0mKMJ9Ot89dLkVCLHTA85howLTK7Prvi4DkVKeGjIBSs65sJ7LuUUMRHOMMndqFCfmEK9apKuOw.jpg"
+        "id": 115709,
+        "canal": "tudonapromo",
+        "texto": "UM DOS ÁRABES MAIS VENDIDOS\nPerfume Lattafa Asad EDP 100ml\n💵\nDe R$299 por R$182\n🛒\nhttps://meli.la/1HuiVfe\n🏷️\nUse o cupom\nMELIIO",
+        "foto": "https://cdn1.telesco.pe/file/HuQZEd9EYBzOvhTm3BkG6cjT4DF8oQKkhv0361p9s0U0AMj41QTHFJdcz3z-8XlBJ184P22uL-Nw66x5Xrk9LXNvfz7TfodBkrB-Gxwe_585ADLpTthMIDbOhDu_usdykfpUBJCnp8RLbj5v7zqdFJXZKQd18LMUcpbBnoG3OAxy6u-WWh0jYK4fNwG7LN3uH7D9xWAdKUFw7yzuM6sDm4YTtNxytYRO99zGqv0-zFL9Gh2BSxmCwhJyBl063XoX84APQcvtT4aAkVgoAWHwQpkGxoDAzRG0PARkX7f2CQTuKO8maNfZxJX81kHd58tMZrufDbj6wOS1nTwIE6XC0w.jpg"
       },
-      "quando": "2026-12-20T16:30:28.338838+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Masculina Tactel Jogger Esportiva Academia Slim Treino",
-        "preco_de": 79.0,
-        "preco_por": 43.0,
-        "desconto": 46,
-        "cupom": "VEMDECUPOM",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3540158756",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-masculina-tactel-jogger-esportiva-academia-slim-treino",
-        "MLBU3540158756"
-      ],
-      "msg": {
-        "id": 230252,
-        "canal": "lobaopromo",
-        "texto": "TECIDO GELADINHO QUE CE CURTE\n👖\nCalça Masculina Tactel Jogger Esportiva Academia Slim Treino\n💵\nDe R$ 79 por R$ 43 (-46%)\n🎟️\nCupom:\nVEMDECUPOM\n👉\nhttps://meli.la/31wHWip",
-        "foto": "https://cdn1.telesco.pe/file/cRxye8YPb13diRbkJmkFrkL83IQtJvARkcT8oNiOIFQ_oIVE0nyuihdn0qP_7L3YWipW_DNFcYVcWAaAemB25TDptP4OOJFa-ow0kJdaqeG2OiEFuaMPlsqOYtcG9c68f-IjKPXovjwPtEi7_1jORRtBxSNwCFhyv_lwZ3Xq7YSC4IJ9myhak4qIM2c6xH1b_BBW5VASls0KaPk2P6JEWQz59pCohcuCmHG1262L7o9TlBKbcu_yb1U8N5IC728dpzohLCBeFaMG2MzRQAbmdkqDBcNCKh9Rr1SRsCrnD9lrq2A_ZKEYe5kFUIOzJnfW6P-jtFfXzFXGGqnFSA_5Cw.jpg"
-      },
-      "quando": "2026-12-20T16:20:34.985145+00:00"
+      "quando": "2026-12-20T16:50:20.720086+00:00"
     },
     {
       "dados": {
@@ -630,6 +607,29 @@
         "foto": "https://cdn1.telesco.pe/file/Afu-soPAvb0u2wGVg0DTHqrux2KZWP7TJ7gJ1sntVl2oDdA_yUzhRvxPEUtyiENSTJd-v7u8zLOzaeIMOMHZhVcGxbCdwbWjnuDYN2JVnjaYfrUY59I6yE6bwJNHnjMgnY2Df2UG-hBFSqhLH5fXCYWYTT3Pu7JkQLbHwjx_CA7RTTJEXm5FMdltC5Ac9cTIcoYAa1I6QHFXz6Smj1wv9aStlNYNJRd10aD-1gLE5K_d8AdyR08xxvzkNh3SI3nUxrdsQgPO2T7PksQgBsbWTbUuTicP_h-BUHaSgx2ct3DiSIbYqHTFV9CX5r8R7Lt6bFon6mxPEJEJZKPJoxrciA.jpg"
       },
       "quando": "2026-12-20T15:10:22.740068+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Shorts Saia Alfaiataria Feminino Fenda Lateral",
+        "preco_de": 77.0,
+        "preco_por": 32.0,
+        "desconto": 58,
+        "cupom": "VEMDECUPOM",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3791769716",
+      "loja": "mercadolivre",
+      "dado": [
+        "shorts-saia-alfaiataria-feminino-fenda-lateral",
+        "MLBU3791769716"
+      ],
+      "msg": {
+        "id": 230259,
+        "canal": "lobaopromo",
+        "texto": "NO PRECINHO PRAS LOBAS\n🩳\nShorts Saia Alfaiataria Feminino Fenda Lateral\n💵\nDe R$ 77 por R$ 32 (-58%) no pix\n🎟️\nCupom:\nVEMDECUPOM\n👉\nhttps://meli.la/19xg7aT",
+        "foto": "https://cdn1.telesco.pe/file/JxLk749mcbGo1pgLWSY_oALE7T9CUXz0Exs1WALHps1kYz5Kn101KaUIWb1sxT8X-QCRkaugVtz_XjcZO5ODSQ793Bma9ypcOPtW1CnipcWUxSIC3sO3sE68wxCrVlz23Hqul1arJGTMysBPPAzTq-E_XAPkjeepdw9B-BEabypxDARDf7yr9mK2O6JRK9tIysVO-7d8FCjkfEik1cIhiLmaSSFhHn0mocRdXpm1y3jHYDOIzBWcCdfwyqgpiv2Dm32L6A78lLEuBte29CQCkX_Y0MvNquwBhgU6F6Bxjhl1_bMzwnOqG2Mr-l5NYsNUsb5kb-YdNrvPta_gZ3UU_w.jpg"
+      },
+      "quando": "2026-12-20T16:50:20.720086+00:00"
     },
     {
       "dados": {
@@ -1031,7 +1031,7 @@
       "dados": {
         "nome": "Pro Controller Nintendo Switch",
         "preco_de": null,
-        "preco_por": 312.55,
+        "preco_por": 312.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
@@ -1040,12 +1040,35 @@
       "loja": "amazon",
       "dado": "B08M141D9N",
       "msg": {
-        "id": 73780,
+        "id": 73782,
         "canal": "promodeal",
-        "texto": "-Anúncio\nPro Controller Nintendo Switch\nR$ 312,55\nhttps://link.amazon/B0fFgbLnT\nJOGO NO SOFÁ COM CONTROLE DE VERDADE NA MÃO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/CN68v2w0Do5HAqO4M0hrhtGN_zKl5QCRYMvV4-lhzf2jQ_vAiVJdNG6Ec6Faairht7Y1fJIX5cuNY5ouw8V0aAECzP1RcmCpYGCxLDTV8o9XHQiKa0dO9RtYUlYqAdQNSIC5-hhTUdAQuwbfMmVi1yGqRPiDLCFpFbGlcpZ2QO5A2X6j2k1N0FoPFfWMVDHdzALWy5o49ou2Mr-AO9fKzCv0zqzV0nXqou21peAZ0Jv-X2pjk7yT8Rr0gdhHpdXkS15iKwdBG-yI3_fwBzmrG6VH9VJ0zXZuMSjcAulOcLZYEpWJtPWf0GMx6__xyjr6QnsyWY0TMqkGrEgqmwLYLQ.jpg"
+        "texto": "-Anúncio\nPro Controller Nintendo Switch\nR$ 312,00\nhttps://www.amazon.com.br/dp/B08M141D9N?tag=bsc034-20\nCONFIRA ESTA OFERTA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/oY-nOrgN_4uktp5KwWlhtM74CN3xH5MC3RYr0OPLWvN1428Kq1NNr_juiXVWyVeHen5dQEfV3CkfTb-81dmjx22jw2lRU74kPnoT-Du7hvm84E2XTSnzMvrIH0v1_lsXs4McXRrVcY74iL_mv6KwNjZP3_Y1rao3NJUQ_Kd4bMATcGSlvCmzldZGdd_Xc97RvRxcAtdlrCRNthmJIo2khOY9AcZIKcjnkK3RmPBnd_6HT84dYr35V99QBHdk_DeFDzdLql530SG1pfBAFrpb-zLCZYNi7OcS7TSIZKyK5MPm1K0oqk8DTJsyuGV4As5-zT4r81-TqLHqQkFNe81dYw.jpg"
       },
-      "quando": "2026-12-20T16:30:28.338838+00:00"
+      "quando": "2026-12-20T16:50:20.720086+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pipoqueira Britânia Poplite BPI01",
+        "preco_de": 178.39,
+        "preco_por": 94.91,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:18675458782",
+      "loja": "shopee",
+      "dado": [
+        "811879342",
+        "18675458782"
+      ],
+      "msg": {
+        "id": 505764,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPipoqueira Britânia Poplite BPI01\n❌\nDe: R$178,39\n✅\nPor: R$94,91\n[no pix]\n🔻\n47% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7fcJiX1Zyk?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/U8Vfnd0qZ6pPV3cleWCL2H4p-ocFfiy-ucWj8W9MxRyIYd_UKwv450yZcvlEAHz8qKzh4pFElJafW8S64OrfqAUYYd5wwvV47vXWI97-8E6UIICzMirHFhak6c_nduFUM6_hfga8c1g4WOY56BM44M20t85j3uRnM_L3wlASYr5KJcebZeEqZX3ioC3GBMNZ0Nt4Rp0x5FNONMLdBaf1tAX0azh1oawRi7uXWMEylo6puCqrZvNOB-hNTykUdjdOtjMO0jWu0-tAr0biAeT2g7FH-I4-ZAB1crXgWjKuf4GilL_j4xtDyWVWd-lArI-aIHw4Bkj-qyhruM__NDdjxA.jpg"
+      },
+      "quando": "2026-12-20T16:50:20.720086+00:00"
     },
     {
       "dados": {
@@ -1138,6 +1161,26 @@
         "foto": "https://cdn1.telesco.pe/file/S8oaDDLRWhci8k590ZIxcpuV0gKNQP7y-HjduZ6O4t_vKZafxsM2BAKZXP5meYXTkn_66NEM881V2bmShlU6DPDnbE7hPocAOa-O16ZoQsQbg_vjDHAVM8lolKVGgftN-T3BImlCMT3ANKt3J9p7GgyAZSjLLLhOybGtYrtyeCUZZdB0XJ2pNl-hXuOTuaYMOxPw-txARriMgj--eX62gB3BzfI_lii4IjMqFzimHZhmUWIAQ5XYE3wXvuiwkuD-Ns_koO3ua9hIftx20H0ImkzuY2CUQRsiTO8qgkEL2iGb22HCLfxELdgmJrVOmVGN9_r2KLWzqXiTWYl_hxUuVg.jpg"
       },
       "quando": "2026-12-20T13:40:21.810488+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Vanish Tira Manchas Multiuso Líquido Oxi Action Pink 500ml",
+        "preco_de": null,
+        "preco_por": 12.08,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B01HDQ6VG0",
+      "loja": "amazon",
+      "dado": "B01HDQ6VG0",
+      "msg": {
+        "id": 73783,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nVanish Tira Manchas Multiuso Líquido Oxi Action Pink 500ml\nR$ 12,08\nhttps://www.amazon.com.br/dp/B01HDQ6VG0?tag=bsc034-20\nMANCHA DE ANOS SAI NUM SÓ GOLPE\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Ot9P_xc9f03-m9f-PCbmwD1vwOPiJmTdkJjbZpbu2jhgEXzswNgvtST_lVqJ-Y50RGLTZcCr3YQKAZA1CTsmvzh5jJxHtXD-pWWHg7vvQHFaASLcbrRK87geps1wjkgJG4rD4eEV5yRzfNVCw7ngubxYsTOeZFLHK-JHcLJDJsDTH_9JMSSVArSy3KltB9ExTtI8MHpqtsB4X8rcrfWdPuwcW2UdaPasa0YL7UHW03pjdcj69v_qdN-c3nBqG6ahOFvnPbRbihnBeWVRd_NtXkb-oUTKwx0Wxx8lA6gI0KVT_6lI9IgJHeBk-msLLBC51x4kM2w_wg2BeLs9t5DCUg.jpg"
+      },
+      "quando": "2026-12-20T16:50:20.720086+00:00"
     },
     {
       "dados": {
@@ -1670,26 +1713,6 @@
     },
     {
       "dados": {
-        "nome": "Maionese Tradicional Hellmann's 500g",
-        "preco_de": null,
-        "preco_por": 8.54,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B00LTZK7QW",
-      "loja": "amazon",
-      "dado": "B00LTZK7QW",
-      "msg": {
-        "id": 73779,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMaionese Tradicional Hellmann's 500g\nR$ 8,54\nhttps://www.amazon.com.br/dp/B00LTZK7QW?tag=bsc034-20\nSANDUICHE COM CREMOSIDADE DE VERDADE\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/lJvKaXMi-kBT4josETBdZnTvxXm4cp3rK3-efQnN4WwPmP7A4uE0aAPQi9bAvfpH4YVY8AEFrIk0Fsbm6yeS5nYBoWvsaiuzyxkhO1oXSjkMTkR0oWofPnhyiOGlcApZjcLAk-z8L5IGF0cUmT3yNcqqqdyZtnJgiiwniYZ0OnexLvXdfwdy4nvac9lYWEG4bP3aKkt_uBVRabIZFN2EhxytOiXIR3yce7eugUJGxB-8Dxkg5kOV9szj_tCR25-vVB5BwnfIYpvxgTfvU3GVylq1CEXn3KJLID8WLmSGz5eIPCxkhsxmvZfmPh0FLXqeTWkuKHkh-5BZG25ik2udOQ.jpg"
-      },
-      "quando": "2026-12-20T16:30:28.338838+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 11 Organizador Modular Multiuso Gaveta Acrilico Quadrado Transparente",
         "preco_de": 149.63,
         "preco_por": 52.37,
@@ -1848,6 +1871,29 @@
         "foto": "https://cdn1.telesco.pe/file/vk_LvatbPgAmYMod7FJNA1Pc-Ya4xKbqi4-DoU2vAMSPLVrtO9FsLykRiJyCy2EYbNknlt0lhRzY5UfZ-Q33miwE85IvnmpxjyBXOngN-F7CSZbMEIKnDouweN992t7PwcjMtItCO9W-yrh0azj40WSufyF-gGTEHW3ayG6BAXgpT-wXcqfoCAlEUujtQBOmWqoLBqHQUw3Ik-2SvOkOq9IJR3lGQayuAkyPnzqngFQt801hmcWvv381xnksnOysEcHtDFM0ZKl3GKKMDMKJ5hs1bRkmWtpeDRy3lQ3l_j1d6tU5ulgDOXM08dSUt4GPPoXfCaQD1x8uuUj-LNdY5Q.jpg"
       },
       "quando": "2026-12-20T15:20:22.584304+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mixer Britânia Função Turbo Jarra 1050ml 400W BMX40B",
+        "preco_de": 128.87,
+        "preco_por": 79.9,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58269449228",
+      "loja": "shopee",
+      "dado": [
+        "811879342",
+        "58269449228"
+      ],
+      "msg": {
+        "id": 505768,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMixer Britânia Função Turbo Jarra 1050ml 400W BMX40B\n❌\nDe: R$128,87\n✅\nPor: R$79,90\n🔻\n38% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2qX3xu0Nyl?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/haelPskIZhujaTF2JeK_Q9brcY7kSA4Pxiox7iMVWDIWTY3BYiTYafKXoR8pmDAeYp2mp7XWmFoW8kA4L7dI29nxRZ11h309Af7Ug_ArmGb_pM9O437Mf0vuXEIgF5fgNrLciaso4mxH7F2JMemWlZiW9y7cmhHH2cyKAWDXlycZbGhCC63Ztj-X3ADvWSvgip6IrNi21XRDquXx9TngAKOcX38g8nzaGiSloZ7h9KJ761j5NnrMIRyyNMv-BePAhgFPLHcwRwt3RlPAEGutWopoK1y3AN7W44UQ_OuMSfUsClfxRbDeWVaynYukhHtyUIp0dZh8xj5QuThcXFAY6g.jpg"
+      },
+      "quando": "2026-12-20T16:50:20.720086+00:00"
     },
     {
       "dados": {
@@ -2262,52 +2308,6 @@
         "foto": "https://cdn4.telesco.pe/file/MzPCSxuuhC8jn3eaNne6lDOxwk9waDXADmGc_j_dWmSSXyhowRdicWOqUoaHs-I-1Lduahx4u3cvghCJz6stRGWSGx7S_dzsNtqNb8wVhGWjCtHpyEdLmQbzYluiOfScO0Gxf0c0lzRttK34rrcZuv7SIyMrRLPNvaRzPzAdBU2XJkr6RPsZiLn35y8cdN7AOnNlW_kBp3bYAmuLGZ4A56kImDWJECT7_UK__0QoSETL3QRlwGRGcCucpk_t0BCMr5YipJRcYCgAqcOFBz736hn1jxl6Kv8gh3c9WWRWKIhzAXvQ5VN85xofevx7fnBABd_djZwvBMmE_qwyM6mPiA.jpg"
       },
       "quando": "2026-12-20T13:50:20.773927+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Azzaro Pour Homme Eau de Toilette 50 ml",
-        "preco_de": null,
-        "preco_por": 137.0,
-        "desconto": null,
-        "cupom": "BOASFESTAS",
-        "descricao": null
-      },
-      "chave": "ml:MLB6093921",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-masculino-eau-de-toilette-azzaro-azzaro-pour-homme-50-ml",
-        "MLB6093921"
-      ],
-      "msg": {
-        "id": 73714,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPerfume Azzaro Pour Homme Eau de Toilette 50 ml\nR$ 137,00\nhttps://meli.la/2uCmqmT\nUse o código: BOASFESTAS\nPERFUME QUE MARCA PRESENÇA\nÚltimo domingo antes do Natal! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/t9AWFh-BKisrN7c98vCCZx0FyFi7cTwZ07XhxNJXI5z42aFkUhuVsR6te8WAMGEUqXy_1C0M8xvZLfKOfLZy1l1RAsSYv01uTjgA33gOAUAvH67QiTyCLG97SovxMkpJzA76bPtH0HqE5ocziZfUjYPGRu7Kz5odJwxgEAqv4iWYUn3XpjlWBsz1U5npyMA3ZtgLwHSvCiydzP_y4IPAjhjEcR8oE5ULO9VFNVqWo3DQpquLfzPCQC-3Qc8w3KhPuQQsq5TGQS4Yw_h2tEZYGQx-4gkVxeojWTpGBzTf72hhvqQdpRn-HWNHUxxA3EieL8BmjpTM_f-mlh3fvXmfnw.jpg"
-      },
-      "quando": "2026-12-20T13:40:21.810488+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Poltrona decorativa Ergow Flowtech Inflow em bouclé",
-        "preco_de": 3088.0,
-        "preco_por": 891.0,
-        "desconto": 71,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4515998786",
-      "loja": "mercadolivre",
-      "dado": [
-        "poltrona-decorativa-ergow-boucle-na-caixa-inflow",
-        "MLBU4515998786"
-      ],
-      "msg": {
-        "id": 505620,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPoltrona decorativa Ergow Flowtech Inflow em bouclé\n❌\nDe: R$3.088,00\n✅\nPor: R$891,00\n🔻\n71% de desconto\n🎟\nAplique o cupom abaixo do valor pra chegar no desconto\n⚠️\n:\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/23tWmTJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/TbgYvfjIu5KxT2Eh3Yje7TkCpDFpFv-Ekpehg__W2A7sXAATrqPzkg-Kc1bjrdoUWraW4uVoRnNRyk_z6mfwiaMQPr6mVqsFGIScjADhMgRfDCLJ3IkKw1r1a29a6UY1oqmpgMQ7BzrI2WHe_9DC0KExEhmN_MfQIXPeQ9EsBSqHyYDXKRhpOfU2ymVlk40aKxGFr9UEN1GmFEoai_Aipk2KCHnIrxLYHGTgPGcxYo_xfJ3hJ_hCUR1kCyJIpTd78PPpnEbMxXMW9Nj1rPD3ZBQ7TTQ93DAo9fLj0z24zAuL3vqGEOm2J2hZLFxRDETY1FBN1cv6DucluyiNSOJ7ZQ.jpg"
-      },
-      "quando": "2026-12-20T13:00:23.332450+00:00"
     }
   ],
   "fila_postados": [
@@ -2375,7 +2375,6 @@
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
     "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
     "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
-    "amazon:B000JLEZY2": "2026-12-13T16:40:16.591874+00:00",
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
     "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
     "ml:MLB44015571": "2026-12-13T17:40:19.273984+00:00",
@@ -2708,7 +2707,8 @@
     "ml:MLBU3919853069": "2026-12-20T15:20:22.584304+00:00",
     "amazon:B0C9QSV82F": "2026-12-20T15:40:19.600949+00:00",
     "ml:MLB-5836696560": "2026-12-20T16:00:22.801375+00:00",
-    "ml:MLBU3275529759": "2026-12-20T16:20:34.985145+00:00"
+    "ml:MLBU3275529759": "2026-12-20T16:20:34.985145+00:00",
+    "ml:MLBU3540158756": "2026-12-20T16:50:20.720086+00:00"
   },
   "threads_postadas": [
     "t01",
