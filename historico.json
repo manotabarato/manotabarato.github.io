@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46840,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505743,
+    "ofertasdodia": 505746,
     "cupomorg": 612,
-    "tudonapromo": 115703,
-    "promodeal": 73774,
+    "tudonapromo": 115705,
+    "promodeal": 73778,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204263,
-    "lobaopromo": 230248
+    "grupodepromocoes1": 204264,
+    "lobaopromo": 230252
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -50,7 +50,6 @@
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
     "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
     "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
-    "ml:MLB62040230": "2026-12-13T16:20:16.838997+00:00",
     "amazon:B000JLEZY2": "2026-12-13T16:40:16.591874+00:00",
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
     "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
@@ -400,7 +399,8 @@
     "amazon:B0H1XGM2TT": "2026-12-20T15:00:23.302306+00:00",
     "ml:MLBU3919853069": "2026-12-20T15:20:22.584304+00:00",
     "amazon:B0C9QSV82F": "2026-12-20T15:40:19.600949+00:00",
-    "ml:MLB-5836696560": "2026-12-20T16:00:22.801375+00:00"
+    "ml:MLB-5836696560": "2026-12-20T16:00:22.801375+00:00",
+    "ml:MLBU3275529759": "2026-12-20T16:20:34.985145+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -448,20 +448,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3558,
-      "aprovadas": 2031,
+      "lidas": 3560,
+      "aprovadas": 2033,
       "postadas": 130
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1915,
-      "aprovadas": 389,
-      "postadas": 14
+      "lidas": 1917,
+      "aprovadas": 390,
+      "postadas": 15
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4038,
-      "aprovadas": 2380,
+      "lidas": 4042,
+      "aprovadas": 2382,
       "postadas": 30
     },
     "grupotempromo": {
@@ -472,23 +472,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4143,
+      "lidas": 4144,
       "aprovadas": 2164,
       "postadas": 90
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6626,
-      "aprovadas": 3241,
+      "lidas": 6630,
+      "aprovadas": 3244,
       "postadas": 238
     }
   },
-  "ultimo_post": "2026-12-20T16:00:22.801375+00:00",
+  "ultimo_post": "2026-12-20T16:20:34.985145+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "eletronicos"
@@ -496,51 +492,35 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Creme Hidratante Facial Matte 3 em 1 Neutrogena, Sem Perfume, 100g",
-        "preco_de": 48.0,
-        "preco_por": 27.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08YZJZF3S",
-      "loja": "amazon",
-      "dado": "B08YZJZF3S",
-      "msg": {
-        "id": 505643,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCreme Hidratante Facial Matte 3 em 1 Neutrogena, Sem Perfume, 100g\n❌\nDe: R$48,00\n🔴\nAcima do preço comum (R$27,00): se puder, espere\n✅\nPor: R$30,00\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0gW6QDvk\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UvpAXXXx4nTsl0iMGMUtAdKKRi8IsK4MtKbfn-IWkL84ER2EeE2HB2hBiBvhoaVdOgS0xSeeY1MDSqlw830bspyafhqD4bJqpDfRkf6Y-1RjrhibNiJKpDv_XxfGcqD4kIv_WBNZpp25aNJH0_wUGEii13qSASSccLJvPQ6bmXefubq_ud3VGqof5000EcA_q7aC3E07fJOaoobUmxETz0-BMgd5iJNz_m_iJKQsx7oNslG4UQ3TrVRklixDIqfD4CUSjXiFHg98AgqRLJNAE5VrlfuIKqEJb64S7roxfIsc4n0ip5RtnJwJ9r-wOry6P_gg-DbYLXc8dqEJdt8IFQ.jpg"
-      },
-      "quando": "2026-12-20T13:30:28.464311+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 Bermuda Mauricinho Tactel",
-        "preco_de": 144.0,
-        "preco_por": 78.0,
+        "nome": "Calça Masculina Tactel Jogger Esportiva Academia Slim Treino",
+        "preco_de": 79.0,
+        "preco_por": 43.0,
         "desconto": 46,
-        "cupom": null,
+        "cupom": "VEMDECUPOM",
         "descricao": null
       },
-      "chave": "ml:MLBU3275529759",
+      "chave": "ml:MLBU3540158756",
       "loja": "mercadolivre",
       "dado": [
-        "kit-3-bermuda-mauricinho-masculina-tactel-esportiva-verao",
-        "MLBU3275529759"
+        "calca-masculina-tactel-jogger-esportiva-academia-slim-treino",
+        "MLBU3540158756"
       ],
       "msg": {
-        "id": 115689,
-        "canal": "tudonapromo",
-        "texto": "26 REAIS CADA BERMA TACTEL\nKit 3 Bermuda Mauricinho Tactel\n💵\nDe R$144 por R$78\n🛒\nhttps://meli.la/13XQTEW",
-        "foto": "https://cdn1.telesco.pe/file/J4SJL8xVhg1BvtSTq5evvQy6sYpvZjhJPI62x6cXHiyDmwCV9JlKlPS6zk5qLpNXMkNmzpYdC7JWAE1-UOcHSVovp1BNmeUVNLHAPWiPqxoCTs0pCbjIaiqwYzzEuVB9rzu6rtWP6o0uQBaXR8VjwLL5xJoQL7CuT1zYO9ERB1gCeYcNW2FWsLqevrYlOlxvoxTELjSMjTQTNN0LDYTTLHq2-yhjY0K4nB9BS3ajjuoOL_aEP_MmhSCONLK_SqDoapsxbI8yaju8FSf8fGZBCP76j3yBbHjPvy2-AJOhtLvtnObxjH4PiFlysKR__jC0V9PoHpbFfLQkh6hUVizZMw.jpg"
+        "id": 230252,
+        "canal": "lobaopromo",
+        "texto": "TECIDO GELADINHO QUE CE CURTE\n👖\nCalça Masculina Tactel Jogger Esportiva Academia Slim Treino\n💵\nDe R$ 79 por R$ 43 (-46%)\n🎟️\nCupom:\nVEMDECUPOM\n👉\nhttps://meli.la/31wHWip",
+        "foto": "https://cdn1.telesco.pe/file/cRxye8YPb13diRbkJmkFrkL83IQtJvARkcT8oNiOIFQ_oIVE0nyuihdn0qP_7L3YWipW_DNFcYVcWAaAemB25TDptP4OOJFa-ow0kJdaqeG2OiEFuaMPlsqOYtcG9c68f-IjKPXovjwPtEi7_1jORRtBxSNwCFhyv_lwZ3Xq7YSC4IJ9myhak4qIM2c6xH1b_BBW5VASls0KaPk2P6JEWQz59pCohcuCmHG1262L7o9TlBKbcu_yb1U8N5IC728dpzohLCBeFaMG2MzRQAbmdkqDBcNCKh9Rr1SRsCrnD9lrq2A_ZKEYe5kFUIOzJnfW6P-jtFfXzFXGGqnFSA_5Cw.jpg"
       },
-      "quando": "2026-12-20T14:40:39.125164+00:00"
+      "quando": "2026-12-20T16:20:34.985145+00:00"
     },
     {
       "dados": {
@@ -1302,6 +1282,29 @@
     },
     {
       "dados": {
+        "nome": "Short Fitness 2 Em 1 Compressão (2 cores)",
+        "preco_de": 69.0,
+        "preco_por": 30.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4625244931",
+      "loja": "mercadolivre",
+      "dado": [
+        "short-fitness-feminino-2-em-1-bermuda-compresso-duplo-praia",
+        "MLB-4625244931"
+      ],
+      "msg": {
+        "id": 115705,
+        "canal": "tudonapromo",
+        "texto": "SHORT COM BOLSO PRO CELULAR NÃO CAIR\nShort Fitness 2 Em 1 Compressão (2 cores)\n💵\nDe R$69 por R$30\n🛒\nhttps://meli.la/2Mipccg",
+        "foto": "https://cdn1.telesco.pe/file/sVqJjIWElV3xhfM67j0ALkHnO_Ak7k5WZzcZ8ZzZONQjGnIBz8GQDVei-lmI0mzgtxa-RDsJj6zjW8L6M_DhyD19Xk7Q5VNtMsIjfLtBGKQTWlzk8x4iw3ymXDbPmvfL6phnpNbhV6JRhqU72HrWTmlOfxH0iGx6cWnzLeYm9jyZa75PAQvX104KAHdGcoUJJlHv9vdCjMdo1g6Bj_JpCtnvf2FqDMSTMZqP-MCXsTniEAOHBrB-lO68PTq9T96_sj5k3Zm5p62RmFTFeT3Q7b-NNv6pQN2jxBL7XKOHlV5rqZRZ6FcOwku11mW4-egalIQgp5i8loQaaKKj537e9Q.jpg"
+      },
+      "quando": "2026-12-20T16:20:34.985145+00:00"
+    },
+    {
+      "dados": {
         "nome": "Serra Circular Lâmina 10 Pol 80d Acabamento Mdf - Mh",
         "preco_de": null,
         "preco_por": 194.93,
@@ -1463,29 +1466,6 @@
     },
     {
       "dados": {
-        "nome": "Câmera Lampada De segurança Wifi Com Visão Noturna Full HD",
-        "preco_de": 119.0,
-        "preco_por": 47.0,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB81042469",
-      "loja": "mercadolivre",
-      "dado": [
-        "camera-lampada-de-seguranca-brazuca-cell-ip-wifi-com-visao-noturna-full-hd-interna-externa-app-espia-360-giratoria",
-        "MLB81042469"
-      ],
-      "msg": {
-        "id": 505658,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCâmera Lampada De segurança Wifi Com Visão Noturna Full HD\n❌\nDe: R$119,00\n✅\nPor: R$47,00\n🔻\n61% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2eAFtuB\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/lxoP3T8oJ3xU3DXp3yOjsmTTeBKJnO2zjXhIoCRFsXOH2TyceZ5tf96fR8R0euKGnPASEAVhIZBlX3bao7iCURWr4YNSDXgZ7n81_J-T-HUrW9tjmx9b7U4MRCnWi-R2jcJSd6m0hCKPfeyfZKAOqeERIadpEXZH0TtO75_OEkMj-aO4pLJQYKpQoKYyda8RGNKy3WyuHyMy57RYDnSA2cZpQbMOSMPfG1XsOEfzLRXsHUseQwaDGmRo_Hz4u6ZEuREeicfNx9UxUvN0fcaJV5qsmPiYe16RUiOPAs3IlkA0iWZ44w27crFmgLawyiOw41FOmjDp6Lj7wr7Zd8xMJA.jpg"
-      },
-      "quando": "2026-12-20T14:00:25.176171+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 4 Shorts De Linho Bermuda Verão Masculino",
         "preco_de": null,
         "preco_por": 93.0,
@@ -1509,6 +1489,29 @@
     },
     {
       "dados": {
+        "nome": "Câmera Lampada De segurança Wifi Com Visão Noturna Full HD",
+        "preco_de": 119.0,
+        "preco_por": 47.0,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB81042469",
+      "loja": "mercadolivre",
+      "dado": [
+        "camera-lampada-de-seguranca-brazuca-cell-ip-wifi-com-visao-noturna-full-hd-interna-externa-app-espia-360-giratoria",
+        "MLB81042469"
+      ],
+      "msg": {
+        "id": 505658,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCâmera Lampada De segurança Wifi Com Visão Noturna Full HD\n❌\nDe: R$119,00\n✅\nPor: R$47,00\n🔻\n61% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2eAFtuB\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lxoP3T8oJ3xU3DXp3yOjsmTTeBKJnO2zjXhIoCRFsXOH2TyceZ5tf96fR8R0euKGnPASEAVhIZBlX3bao7iCURWr4YNSDXgZ7n81_J-T-HUrW9tjmx9b7U4MRCnWi-R2jcJSd6m0hCKPfeyfZKAOqeERIadpEXZH0TtO75_OEkMj-aO4pLJQYKpQoKYyda8RGNKy3WyuHyMy57RYDnSA2cZpQbMOSMPfG1XsOEfzLRXsHUseQwaDGmRo_Hz4u6ZEuREeicfNx9UxUvN0fcaJV5qsmPiYe16RUiOPAs3IlkA0iWZ44w27crFmgLawyiOw41FOmjDp6Lj7wr7Zd8xMJA.jpg"
+      },
+      "quando": "2026-12-20T14:00:25.176171+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cama Pet Ortobom Grande Bege Bege",
         "preco_de": 199.97,
         "preco_por": 59.99,
@@ -1529,29 +1532,6 @@
         "foto": "https://cdn1.telesco.pe/file/VntYvgi67eAkSHG_skwlYYyzpsIBZ9BXiVCtI4eNxWVywgQQndN10M79GvbrCvKwFu28Bo5Ygu6baEnd7QLx4qAlkaKtk4JCYHCJAqQBEi8SlIAGM_X6TZV8eSX9TzT-0vVIkwGsP29TBI1h54va5x9fcZfLptXH0VZJ3bjLfy7zGU2gEW4i3k_pLrhXDZA6FE6nDqXfsHXlf0LApXlLxSAKLqjSJG2KuW_AxyWpoaQaSLENkFrYgpq6fXOvc7bL9Akv1kEG40NTYRkylr9-D5z9p9-921p3daqRGwG91d9vhBnBZ4n1d6O1iNYYB-L26Yvqez1LGvaJ0hAZaiSjaw.jpg"
       },
       "quando": "2026-12-20T13:50:20.773927+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Short Fitness Feminino 2 Em 1 Bermuda Compressão",
-        "preco_de": null,
-        "preco_por": 30.91,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4625244931",
-      "loja": "mercadolivre",
-      "dado": [
-        "short-fitness-feminino-2-em-1-bermuda-compresso-duplo-praia",
-        "MLB-4625244931"
-      ],
-      "msg": {
-        "id": 73773,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nShort Fitness Feminino 2 Em 1 Bermuda Compressão\nR$ 30,91\nhttps://meli.la/2xf7n2J\nSHORT QUE SEGURA O CELULAR NO TREINO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/noYVMw4_8zkfb8hLhrj2-n-6d1nIh5n7kisBZbF09rBo_Q9PpaATFD_Bb6c-LbA5Et-CcsqKSYuOWDVNyloZI4Awd-UmN9PGx1nuvTEyI9qC3Frf2K0QLzkKsgzPg4sMg0Dr1QFQUuNISFXyTyoAgleQSXfPs4VVlR9pXe5BETTCsQ0zcsPmS5KRkfgqX5A0OWOjETdbrZEj8GAVkYcAjEHuItK8tREvqHMoIVNlC7n2BYbDSWPYkd7H5L35ZUjb5kVTOXh189zZwXrZsFAPRpM0BCMZRnX_rmyh8sz4GDYN77OX5KoCb4njrWAnOOdUbJsoV-5yPvQVNVqscy5Mkw.jpg"
-      },
-      "quando": "2026-12-20T16:10:27.089674+00:00"
     },
     {
       "dados": {
@@ -2038,6 +2018,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Calças Legging Flare Bailarina Boca De Sino Cós Alto",
+        "preco_de": 79.99,
+        "preco_por": 48.49,
+        "desconto": 39,
+        "cupom": "VEMDECUPOM",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4944190589",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-calcas-legging-flare-bailarina-boca-de-sino-cos-alto",
+        "MLBU4944190589"
+      ],
+      "msg": {
+        "id": 230250,
+        "canal": "lobaopromo",
+        "texto": "PRAS LOBAS DA ACADEMIA\n👖\nKit 3 Calças Legging Flare Bailarina Boca De Sino Cós Alto\n💵\nDe R$ 79,99 por R$ 48,49 (-39%) no pix\n🎟️\nCupom:\nVEMDECUPOM\n👉\nhttps://meli.la/1t71QB3",
+        "foto": "https://cdn1.telesco.pe/file/Rn0nQtNyOmGl2aOKXwz5iN6m8mkbypkNmfG-pwv0HlDlejpCRz9OInPM1076l_Ssy_hIKFDj53DB8CQh2ABBi7F3YGcAot7158JbHPXRgPsoTwmYhNrJftq1nCoe7IgDqagEg5_9BlgIKTSStLAYeCmDUt441ytaUywrsE6KqgNy5TT89Ge1tUE39taP8eTcdNhTUQvtJFOT0rsgvphP15mrZCnLuhCPiapgk7s2OhQS-gvVzNpz1c2aWIkbZ1yb1fVjx4F6oILc7dtkSSR6h4JBAPMQ00m7PtQ1feZkAxVfBxocW4wP4yGzyAfuIy6bYEzFdzX-go9xLu2zpIFAfQ.jpg"
+      },
+      "quando": "2026-12-20T16:20:34.985145+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 12 Cuecas Boxer Reebok",
         "preco_de": 199.0,
         "preco_por": 99.0,
@@ -2378,7 +2381,6 @@
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
     "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
     "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
-    "ml:MLB62040230": "2026-12-13T16:20:16.838997+00:00",
     "amazon:B000JLEZY2": "2026-12-13T16:40:16.591874+00:00",
     "ml:MLB6204289": "2026-12-13T17:00:18.479613+00:00",
     "shopee:10896404793": "2026-12-13T17:20:21.699902+00:00",
@@ -2711,7 +2713,8 @@
     "amazon:B0H1XGM2TT": "2026-12-20T15:00:23.302306+00:00",
     "ml:MLBU3919853069": "2026-12-20T15:20:22.584304+00:00",
     "amazon:B0C9QSV82F": "2026-12-20T15:40:19.600949+00:00",
-    "ml:MLB-5836696560": "2026-12-20T16:00:22.801375+00:00"
+    "ml:MLB-5836696560": "2026-12-20T16:00:22.801375+00:00",
+    "ml:MLBU3275529759": "2026-12-20T16:20:34.985145+00:00"
   },
   "threads_postadas": [
     "t01",
