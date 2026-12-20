@@ -12,10 +12,10 @@
     "ofertasdodia": 505564,
     "cupomorg": 612,
     "tudonapromo": 115660,
-    "promodeal": 73641,
+    "promodeal": 73642,
     "grupotempromo": 240601,
     "grupodepromocoes1": 204172,
-    "lobaopromo": 230104
+    "lobaopromo": 230107
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -184,7 +184,7 @@
     "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00",
     "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00",
     "ml:MLBU3938350639": "2026-12-15T21:20:22.369213+00:00",
-    "ml:MLB-5421116792": "2026-12-15T21:40:22.191790+00:00",
+    "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU5177324326": "2026-12-15T22:00:24.522290+00:00",
     "shopee:23697744513": "2026-12-15T22:20:31.649139+00:00",
     "ml:MLBU5310637717": "2026-12-15T22:40:17.144266+00:00",
@@ -458,7 +458,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3905,
+      "lidas": 3906,
       "aprovadas": 2289,
       "postadas": 30
     },
@@ -476,27 +476,50 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6482,
-      "aprovadas": 3157,
-      "postadas": 231
+      "lidas": 6485,
+      "aprovadas": 3160,
+      "postadas": 232
     }
   },
-  "ultimo_post": "2026-12-20T10:20:19.591507+00:00",
+  "ultimo_post": "2026-12-20T10:40:21.612952+00:00",
   "recentes": [
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
+    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
-    },
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Tênis Casual Aramis Daily Slip (38 ao 44)",
+        "preco_de": 339.0,
+        "preco_por": 169.99,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4398970507",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-casual-aramis-daily-slip-confortavel-moderno",
+        "MLBU4398970507"
+      ],
+      "msg": {
+        "id": 230107,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM TEM PREGUIÇA DE AMARRAR CADARÇO\n👟\nTênis Casual Aramis Daily Slip (38 ao 44)\n💵\nDe R$ 339 por R$ 169,99 (-50%)\n👉\nhttps://meli.la/2sFVC2x",
+        "foto": "https://cdn1.telesco.pe/file/bZl6hAk6dUxwFGc4jKx_ZF4TMvji1DZCYsKMhFuOitVfWaiqmcYayhuvUH8ObxFJD_2OlS3nidyyV8a9imLcyqzifm8gnaUiTo-8j3w23O4w1MOq8T-F2eUCnhZoYwznAWJfGmNOGzyu53oTTFubmML2tzU0SgaQBx3OK8UeKa5e0wJQHq0HrliKvlswvBq0crkZfQHFnMaD13q3PD-wrb0Do9z5tOUwRbiyaiMyMwtK3j7mDkjUxoYHnJ5U5u5IdPpCld5sX4tPT5rqgdd3h67XYTq3wPUVFtLJw4M9dq32ZquZqihliL_fnqD77CAap-hYNfNJKcqN84eM-AR2eg.jpg"
+      },
+      "quando": "2026-12-20T10:40:21.612952+00:00"
+    },
     {
       "dados": {
         "nome": "Caixa de Som Philco Amplificada 650W Ex Bass",
@@ -545,26 +568,26 @@
     },
     {
       "dados": {
-        "nome": "Perfume Joop! Le Bain Feminino 40 Ml - Selo Adipec",
-        "preco_de": null,
-        "preco_por": 104.0,
-        "desconto": null,
+        "nome": "Fechadura Digital de Sobrepor FR 101 V Intelbras",
+        "preco_de": 309.0,
+        "preco_por": 217.0,
+        "desconto": 30,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB23207728",
+      "chave": "ml:MLB63279922",
       "loja": "mercadolivre",
       "dado": [
-        "perfume-joop-le-bain-feminino-40-ml-selo-adipec",
-        "MLB23207728"
+        "fechadura-digital-de-sobrepor-fr-101-v-preta-intelbras",
+        "MLB63279922"
       ],
       "msg": {
-        "id": 73630,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPerfume Joop! Le Bain Feminino 40 Ml - Selo Adipec\nR$ 104,00\nhttps://meli.la/2pDaj6A\nPERFUME FEMININO PARA LEVAR NA BOLSA\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Tp4KE1bu9txtPSKQCBdlrUgWW0x8E50zZEFvUf7Zqlf6mnqZhgPI6PoNi06TnLr3mpsU5Gzaf4QjrrnRjCz6KW2qee5aMVDHwXeNJxZYNy_ncrl3T6H9vitgluZUShPXvJWpgJhY63p4KZvF6xAT0TeMpUkaLPeh3sjW5j83M1ujGMGGSQHEwKk3ogc7AI5Dgmm6gQgyKTwpK3cHj8P8tSSHuvG1LiQqy4rGGSJx4ddUfr6Xb3RxTsWRI5xQ8tk_gPGdRJ3X0mgQYuNiecr0ozlLe5sfMD8G7dsds22pF6gI_OKzt4NqQEaqT0SWun8anIARHNtO0oNI3Z1BINjZjw.jpg"
+        "id": 230106,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE JÁ FICOU DO LADO DE FORA DE CASA\n🔐\nFechadura Digital de Sobrepor FR 101 V Intelbras\n💵\nDe R$ 309 por R$ 217 (-30%) no Pix\n↪️\nSelecione Pix no pagamento\n👉\nhttps://meli.la/1eeQr2R",
+        "foto": "https://cdn1.telesco.pe/file/Q9smtIX5T-w1pzGqU6bUFHPTaBJFQ-WvkTbvQ4EhyHaSIyyhU_f5iLOGjDFI3Gws4WMXJ_NUFn1NiEq6BY6HtMmyqj_TGRgDZu8cUdrSVMLqaKzfvfDwD9W9JqUFuoh_0w0ghvmw5DOQc_HhqMhPgBfLVswj8P9IbuEcEZ1taSRPYILarwem8bgnQh-_xcf7jHaoFauitQAl979XAhIx2ZHfwip-KSTwEGqdbyzP7TPiP6_KNps07MTWEM9mrdNllD08c17RMKAQz8MFI86DhUSXUGGJFLXVBLDy99x98CPfjhNWZHBRMBG2dRCqyAV10_ur9NH6jr8OlUvxCrXTBA.jpg"
       },
-      "quando": "2026-12-20T04:30:38.971982+00:00"
+      "quando": "2026-12-20T10:40:21.612952+00:00"
     },
     {
       "dados": {
@@ -899,7 +922,7 @@
     "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00",
     "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00",
     "ml:MLBU3938350639": "2026-12-15T21:20:22.369213+00:00",
-    "ml:MLB-5421116792": "2026-12-15T21:40:22.191790+00:00",
+    "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU5177324326": "2026-12-15T22:00:24.522290+00:00",
     "shopee:23697744513": "2026-12-15T22:20:31.649139+00:00",
     "ml:MLBU5310637717": "2026-12-15T22:40:17.144266+00:00",
