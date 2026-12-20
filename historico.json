@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46843,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506023,
+    "ofertasdodia": 506030,
     "cupomorg": 612,
-    "tudonapromo": 115744,
-    "promodeal": 73956,
+    "tudonapromo": 115747,
+    "promodeal": 73959,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204431,
-    "lobaopromo": 230445
+    "lobaopromo": 230448
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -47,7 +47,7 @@
     "ml:MLB27290865": "2026-12-16T10:40:19.012969+00:00",
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
     "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
-    "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
+    "ml:MLB-3806655487": "2026-12-20T23:30:23.749854+00:00",
     "ml:MLB64335558": "2026-12-18T15:40:25.173852+00:00",
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
@@ -451,20 +451,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3757,
-      "aprovadas": 2153,
+      "lidas": 3763,
+      "aprovadas": 2158,
       "postadas": 136
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1956,
-      "aprovadas": 403,
+      "lidas": 1959,
+      "aprovadas": 404,
       "postadas": 16
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4220,
-      "aprovadas": 2502,
+      "lidas": 4223,
+      "aprovadas": 2503,
       "postadas": 30
     },
     "grupotempromo": {
@@ -477,21 +477,17 @@
       "desde": "2026-12-10",
       "lidas": 4311,
       "aprovadas": 2261,
-      "postadas": 92
+      "postadas": 93
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6823,
-      "aprovadas": 3365,
+      "lidas": 6826,
+      "aprovadas": 3366,
       "postadas": 248
     }
   },
-  "ultimo_post": "2026-12-20T23:10:25.789865+00:00",
+  "ultimo_post": "2026-12-20T23:30:23.749854+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -499,32 +495,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Flyer Runner Mesh Bdp Puma (4 CORES)",
-        "preco_de": 329.0,
-        "preco_por": 163.0,
-        "desconto": 50,
-        "cupom": "MELIZN",
-        "descricao": null
-      },
-      "chave": "ml:MLB-3806655487",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-flyer-runner-mesh-bdp-puma",
-        "MLB-3806655487"
-      ],
-      "msg": {
-        "id": 204414,
-        "canal": "grupodepromocoes1",
-        "texto": "CORRE QUE NEM PUMA\nTênis Flyer Runner Mesh Bdp Puma (4 CORES)\n❌\nDe R$ 329\n🔥\nPor R$ 163 no Pix\n🏷\nUse o cupom:\nMELIZN\nCompre aqui:\nhttps://meli.la/1F8pHNM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/LMWwO-SbAbPo5kjolBXYLZ-1vavQovIkGF59-diEouZTWnb2xSb8lBzocv-JU9TyStPC7f9WXW2lSyPAm1xI5cHiFQ9mv24eJXB8lug6QOQd4eFfe31Cst3u8bXatift99zkTKxjxdcC7HBrxpg5oEGf7Pvh17LzfCFPKdhMuXZziJf0g36Ojgo1eqBkrWT0NQ-4sjvKbkhL2MIWKRC-O31SzMixXS-hwCdKH3TeCpSWnhbxx9PvMLUTPzbUdXHhjEuyouYA9TzjuGZuvm2TIe2PwSbsdZHnSgj-JnHmL1X0gQ4jxgyo12p7u0xOkzLj2Vt1vNaeXqswTmS-Rsa2yg.jpg"
-      },
-      "quando": "2026-12-20T22:40:36.745178+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Polo Wear Camurça Casual",
@@ -665,29 +642,6 @@
     },
     {
       "dados": {
-        "nome": "Camiseta Básica Feminina Algodão Mercado Livre Basics Cinza M",
-        "preco_de": null,
-        "preco_por": 44.85,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3993196600",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-basica-feminina-algodao-mercado-livre-basics",
-        "MLBU3993196600"
-      ],
-      "msg": {
-        "id": 73956,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCamiseta Básica Feminina Algodão Mercado Livre Basics Cinza M\nR$ 44,85\nhttps://meli.la/1TDTvmj\nA BASE QUE COMBINA COM TUDO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/At6_D3IoYO1ZbDvowomvky3F092QSjGULTsu6c0cqzelhjDIjHlfKhGgkFHXJRKEWDPnKRoxFlZ1rVog96OGtOxOkVWSsQ1dn8wGLIsjAYcMKZWTSAf6ZZ-oYNp2XLfax8dWOYdi2CJalu174KC0Vee3bbpIoG_QxAJmCNVRzeb45bUlfYtQ7z-cdn_zcCsRC7uSBu0GtQRBtprfL4P2AwUl-1WeDgdSDpQJ75K5oP2-OKxi3VAD4jtjQWkHcl665wMklCj-PT0eAJTk8L_umGP_7ZM-f0JpAPXyDYlGOZYOuhHtALWYJF7OsJd9fDARiwnumqnJ6OWHMbs1Eya_hQ.jpg"
-      },
-      "quando": "2026-12-20T23:20:23.942635+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pasta de Amendoim com Whey Protein Dr. Peanut 250g - Bueníssimo",
         "preco_de": 38.0,
         "preco_por": 21.9,
@@ -708,6 +662,29 @@
         "foto": "https://cdn1.telesco.pe/file/O_eBfyEAXYeb1jdPzTgN5ABXpCo6kuMZEPnN7MaQZ6SqxZeFJ9n0u2dEYEXRMcUGk9eH_NuwSykwGPyVCldk5Ty35K9uL2o3iGrYHCdxLpMEXiUajUITvHNiELqPITGjZCtXhG24rqHdT11rL0Kj0lc8hmizpl85Hews45Prpb_MbJUnpH8tP3SN74fRdYTuGdxBXFVeKifDG-466HYhlzT3VAy4ryB73XZWFbLYkXYxNEF7qv44U1CM1L27Z70dbGI14jB6690DxGmPPRlkWJhlUutmnhkifi238oqrVUnzcN1cdgtONrfA4HVrmsAujieThu71fvh2JbgYONgrXQ.jpg"
       },
       "quando": "2026-12-20T20:50:20.389589+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina Black Skull Turbo em pó x 1kg",
+        "preco_de": 78.0,
+        "preco_por": 51.0,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19792679",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-black-skull-caveira-preta-turbo-em-po-sem-sabor-x-1kg",
+        "MLB19792679"
+      ],
+      "msg": {
+        "id": 506025,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCreatina Black Skull Turbo em pó x 1kg\n❌\nDe: R$78,00\n✅\nPor: R$51,00\n🔻\n35% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1vzSevB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ilEFXoLOKm3QtL1PhTDeSS9jBWQzLA5m9LLu6A3-IbX1EHDZhL1B-fLV3u1yOI-vEr61UaPLLHLd-BrfIjdu4U96JbsGTjONDjaLOxLLZdvAE7dwTBilKsDrePruyuvhkWKoaiqPc1Xne6EHELhLr8RuoeEYo5ZMM_7IXv4gNxD0iBTGD0P8S8uAbDe9sFRGUOTujPloO19Peokg-MKIWK53kVWBkyooJ2IP5vCNWlVBm_GELDA5w57T6YZHdDQZl8WnXtc2qaaNl6_PuixnKccW_D6Zi-5BChMLSfwbMjwfHV8UIMckKJ4zE2kWWTAqCgUW-wKuxJx_WeD4bqNLQA.jpg"
+      },
+      "quando": "2026-12-20T23:30:23.749854+00:00"
     },
     {
       "dados": {
@@ -823,49 +800,6 @@
         "foto": "https://cdn1.telesco.pe/file/daeDjG82tyNIaw43BAXXTogMiUn8Shtf7Y10ND9iqu_e5pn2s-aeTJ6AYZgUusZ7HEFV6AoFeA55-eMXPhHNgugfEmrnFBSyJkImjD0fmCinJ1FuugR4i_kAh1zYGWFF4Jl3ocz1cgUBux0-KKDC-hDSPxEnMpQr5pEJG-DQ-bsGDXgOere7w77UtwdCN3TcNAcI1FSocLOCKOVUKB31jvGH9X-mbSfWu8n-sXJtqZKZJF8nDibUWzgZjWwbTmOlHesQYee58KvbyDIma-4jWA-vumFMPyz7aWegYo1Qe3AehrUb2N0wOpD7Ua9bqyW_8uVKr4H92ZpDMmZbrn3pBg.jpg"
       },
       "quando": "2026-12-20T19:10:21.297453+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Rabanne 1 Million Eau de Toilette 200 ml masculino",
-        "preco_de": 1018.29,
-        "preco_por": 519.33,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB6072140",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-rabanne-1-million-eau-de-toilette-200-ml-masculino",
-        "MLB6072140"
-      ],
-      "msg": {
-        "id": 204289,
-        "canal": "grupodepromocoes1",
-        "texto": "Perfume Rabanne 1 Million Eau de Toilette 200 ml masculino\n💵\nDE:\nDe R$ 1.018,29\n🔥\nPor:\nR$ 519,33\nhttps://meli.la/2cQN4wL\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/fqZEoQ0IbrZFU2dgQcHLR70lCl_991W51GFk1UFzrKnUCovt_nXOGEHxKxeuiOw0xCMCv-Agn9if7P4pU7k9bC-jBFXAMzMy2ZdaOfsf61jKD40YcdopH0PEvF1NGA-UBPi8ZC_zR0SkWEExUt1HG3-hFv4nJWrAZDe8-91HtQ9YE8QZd18p0bLBPzgJg23KDK-tmLfljVIlVYCDiFQ6lv1N5yV8xJb-a7CWeZBJOUnm6fe57SQEcr5UmQw6fUJciie-kKOoAxdQrtDseGUPjvkZgerj1YNLR1-X-zil0oBCbqRYefRJTrpqsz1J4jJpoq0VqiqDRftgssVbedTGag.jpg"
-      },
-      "quando": "2026-12-20T17:30:22.853190+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g",
-        "preco_de": null,
-        "preco_por": 35.7,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CN9NZB43",
-      "loja": "amazon",
-      "dado": "B0CN9NZB43",
-      "msg": {
-        "id": 73955,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g\nR$ 35,70\nhttps://www.amazon.com.br/dp/B0CN9NZB43?tag=bsc034-20\nPROTEÍNA QUE VIRA SOBREMESA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Q2HVb9-GcTGXDt30Dh5d2Ucv3tgPT-JHjVXJsustkNWMBCoghSXYz0_YZOIMaJQMnhMQrGShjs3r-xAeEWoaEi6w_3aGAZKbf3-q4As4ccU0g9FdZRnjeDJkSNAIpZYSRgsCJAe8a2vL9VnFKla3r_R3xvky3xNhHGVLzHBDoAgTIMVPt3ERdtuI1z4qndnBaYV-TComMmMZE5o1ZVKO_gUVshWllDain1Ja5OnwACJwouXxFO95lkr9OM4YmYNZ16fBZcF7aRbHuUFHWcInUVNuTP3R8Odk9V9Wkq5wVpE96q7ulfJ0SLIKvCYKDv2akeCnOITSOWVA0XRHgBC3Wg.jpg"
-      },
-      "quando": "2026-12-20T23:20:23.942635+00:00"
     },
     {
       "dados": {
@@ -1053,29 +987,6 @@
     },
     {
       "dados": {
-        "nome": "Churrasqueira Portátil Camping Praia Compacta Galvanizada Prateado",
-        "preco_de": 78.19,
-        "preco_por": 52.19,
-        "desconto": 33,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3487389163",
-      "loja": "mercadolivre",
-      "dado": [
-        "churrasqueira-portatil-camping-praia-compacta-galvanizada",
-        "MLBU3487389163"
-      ],
-      "msg": {
-        "id": 505791,
-        "canal": "ofertasdodia",
-        "texto": "💥\nChurrasqueira Portátil Camping Praia Compacta Galvanizada Prateado\n❌\nDe: R$78,19\n✅\nPor: R$52,19\n🔻\n33% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1ohfNUu\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/AZa7Jla7uZ_Bvhw1cWS5o8UAHTW5lhz63yXk8w10LFqEWLldxelYcbSjN5WmFyFyxli62mDBA4lPzvClncCkzwHId4-hdp2EbpkWFIDva3fPshy9Co4UIn_7cWUfh9VjoMF89MAbCYxLJNdePP4H-6KXD7tZMuRZTMcXXzGbcnRVRaStNzmGAoEjuJOynixxeQUbe8p9f0a6L_yqxM5SLPfIKcVDAzK94a-ukkX1QhAhRHjfm8lfESILCCmBEtpY_NhPxcInZgOpPEul7fV3HKpeOEDz6JbGNSouTa1iA3M_WVE52wDpiB865dZ9GqgXeuAzbPto0kxrueEFVEh_3w.jpg"
-      },
-      "quando": "2026-12-20T17:30:22.853190+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pilhas Alcalinas AA Elgin - Tubo com 24 unidades",
         "preco_de": 55.0,
         "preco_por": 22.42,
@@ -1093,6 +1004,72 @@
         "foto": "https://cdn1.telesco.pe/file/cpZTwxhAjzrwCPQWwgrHHsj5y2R1sw3alUvlIznxRKn0Do3o5Bo0uh7MxuPyGjdonoF4N71kyrbN6jSvMXC5bI7hNBWMAz10Saax1XyGszussVKDQxfb1Aifq7tXPGKq4eXu00CgVeXsFqIZyIbxb_Chf_LSaSZzSHK1GgXNThU2bys_R2JbdJ5NufxZ60zIGE2KztutE69Oo-pm39MRgsBekvo3mqbID2DE0D1C0Ij-YfkizyjvX5NOFYsYopmMzyokqevujuuWUwSTO17Wif5TywDBKesTtEFdIlIFDeUQNKtpe3NlTGCZNey_El-wJIkqTzdZ2sPeu06-4ixuWA.jpg"
       },
       "quando": "2026-12-20T22:00:25.646107+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camisa Polo Ogochi Slim Manga Curta",
+        "preco_de": 189.0,
+        "preco_por": 85.09,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5065672850",
+      "loja": "mercadolivre",
+      "dado": [
+        "camisa-gola-polo-social-masculina-slim-algodo-casual-ogochi",
+        "MLB-5065672850"
+      ],
+      "msg": {
+        "id": 506029,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamisa Polo Ogochi Slim Manga Curta\n❌\nDe: R$189,00\n🔴\nAcima do preço comum (R$85,09): se puder, espere\n✅\nPor: R$106,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1rtFZq6\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/XfXCMo24rwQ3d9tk08v8xMSC8ilanqW861fAbIs2EE_vbv4pACWS_LmibvkvaimT7wL4Qmzdfp0yURaIbNQL0WzpqIcWCYb0aACpso297jn1SQUW8gtQXlekL4dXn-fUbrOKwAb8wP-hztFAK3gtKZVMgQWE638mqwlJUcw7lejh_QkCu57S95AEwNOs9kKxADaRk8xZ3KbethudTUykXU8lJbVbyO9xENTFyA8ROKnw3YRzuRL3MmmKDidl6dKYawRPDk12tGLzDRogB8KDU_BCyI5uJgGCTF9gb6i1LqgUJKd7bmtbYkUzww_yljhehaamC9JmpR6vRrVda4i_Yg.jpg"
+      },
+      "quando": "2026-12-20T23:30:23.749854+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Básica Feminina Algodão Mercado Livre Basics Cinza M",
+        "preco_de": null,
+        "preco_por": 44.85,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3993196600",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-basica-feminina-algodao-mercado-livre-basics",
+        "MLBU3993196600"
+      ],
+      "msg": {
+        "id": 73956,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamiseta Básica Feminina Algodão Mercado Livre Basics Cinza M\nR$ 44,85\nhttps://meli.la/1TDTvmj\nA BASE QUE COMBINA COM TUDO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/At6_D3IoYO1ZbDvowomvky3F092QSjGULTsu6c0cqzelhjDIjHlfKhGgkFHXJRKEWDPnKRoxFlZ1rVog96OGtOxOkVWSsQ1dn8wGLIsjAYcMKZWTSAf6ZZ-oYNp2XLfax8dWOYdi2CJalu174KC0Vee3bbpIoG_QxAJmCNVRzeb45bUlfYtQ7z-cdn_zcCsRC7uSBu0GtQRBtprfL4P2AwUl-1WeDgdSDpQJ75K5oP2-OKxi3VAD4jtjQWkHcl665wMklCj-PT0eAJTk8L_umGP_7ZM-f0JpAPXyDYlGOZYOuhHtALWYJF7OsJd9fDARiwnumqnJ6OWHMbs1Eya_hQ.jpg"
+      },
+      "quando": "2026-12-20T23:20:23.942635+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g",
+        "preco_de": null,
+        "preco_por": 35.7,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CN9NZB43",
+      "loja": "amazon",
+      "dado": "B0CN9NZB43",
+      "msg": {
+        "id": 73955,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g\nR$ 35,70\nhttps://www.amazon.com.br/dp/B0CN9NZB43?tag=bsc034-20\nPROTEÍNA QUE VIRA SOBREMESA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Q2HVb9-GcTGXDt30Dh5d2Ucv3tgPT-JHjVXJsustkNWMBCoghSXYz0_YZOIMaJQMnhMQrGShjs3r-xAeEWoaEi6w_3aGAZKbf3-q4As4ccU0g9FdZRnjeDJkSNAIpZYSRgsCJAe8a2vL9VnFKla3r_R3xvky3xNhHGVLzHBDoAgTIMVPt3ERdtuI1z4qndnBaYV-TComMmMZE5o1ZVKO_gUVshWllDain1Ja5OnwACJwouXxFO95lkr9OM4YmYNZ16fBZcF7aRbHuUFHWcInUVNuTP3R8Odk9V9Wkq5wVpE96q7ulfJ0SLIKvCYKDv2akeCnOITSOWVA0XRHgBC3Wg.jpg"
+      },
+      "quando": "2026-12-20T23:20:23.942635+00:00"
     },
     {
       "dados": {
@@ -1547,10 +1524,10 @@
     },
     {
       "dados": {
-        "nome": "Proteína Vegetal Vegan Tasty Sabor Brownie de Chocolate Lata Com 420g Nutrify",
-        "preco_de": 180.0,
-        "preco_por": 89.0,
-        "desconto": 51,
+        "nome": "Proteína Vegetal Vegan Tasty Brownie 420g Nutrify",
+        "preco_de": null,
+        "preco_por": 89.88,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1561,12 +1538,12 @@
         "MLB21382673"
       ],
       "msg": {
-        "id": 506009,
-        "canal": "ofertasdodia",
-        "texto": "💥\nProteína Vegetal Vegan Tasty Sabor Brownie de Chocolate Lata Com 420g Nutrify\n❌\nDe: R$180,00\n✅\nPor: R$89,00\n[no pix]\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/182p9x3\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/n2KPiyHcOb4EeulD7d1DjK-VHIShqQJOqOmQjoOmMPELJ3x6-t_t3xiJGKWlvAmrL33vz5c0ZVt47fxjlkYXESsXJFvVPwE-DaONfu8qDp1uAwolVgkN9U3z4eNzQ9mWwbAX62Hr96j7ZZe1dmZ1iJUktAc-P6IFpOPEvWPyknHsgd0ALin13z2zwG68O6QZzBFa9I52jyT5dGGs96hWohifU0XaZIPDvEaZE53ln-Ce6nqNLWFHPy32YHNZ_nXmh1w2w7eup_sJ_Tym92gLAHYXiN3xHD-n16wVLhrYmyDUNJ3MsveTyZOwqRQ22c_g9X0SkVWw4d_B-d-vpBHVYA.jpg"
+        "id": 73957,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nProteína Vegetal Vegan Tasty Brownie 420g Nutrify\nR$ 89,88\nhttps://meli.la/1a6t3W3\nPÓS-TREINO COM SABOR DE BROWNIE\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/gABhC_ql8ohclno8lrq6eXyEkmsBn1ptEqSPITkaUfTDJKV65d0VVxAezhzrU_nhZV7PCtEV_tsv4dKqGMs69HxqjS70FSWrYcSNAHoO_vhrO-3_7LSYILrti7p9c8zZxBvYT-2aM11P_Vx1julDzOAmNmLgMTpnRZaUSNoLuCq07PQc81LK4kz1Fmsb4uTZ0R0N8tSxv_ndvDcpqHAOqpJGHrucOuszUUwKqP8Iy0UMCT2NmPUajfzz7RutBZ0Wyog9StqOKcNjQ1xVrJyyJpTm5DZw7sPtHUyUiufz9N9RptT049D4GdpTT5HSQfykVt1F5iGzOvwyGzQxWEGCQA.jpg"
       },
-      "quando": "2026-12-20T23:00:22.914721+00:00"
+      "quando": "2026-12-20T23:30:23.749854+00:00"
     },
     {
       "dados": {
@@ -2224,6 +2201,29 @@
     },
     {
       "dados": {
+        "nome": "Protetor Solar em Bastão L'Oréal Paris Solar Expertise FPS 50",
+        "preco_de": 112.0,
+        "preco_por": 74.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB79785292",
+      "loja": "mercadolivre",
+      "dado": [
+        "protetor-solar-em-bastao-loreal-paris-solar-expertise-cloud-skin-fps-50-invisivel",
+        "MLB79785292"
+      ],
+      "msg": {
+        "id": 115745,
+        "canal": "tudonapromo",
+        "texto": "PROTETOR SOLAR EM BASTÃO\nProtetor Solar em Bastão L'Oréal Paris Solar Expertise FPS 50\n💵\nDe R$112 por R$74\n🛒\nhttps://meli.la/1C6mqdm",
+        "foto": "https://cdn1.telesco.pe/file/Jte6C-rUgwLvdRxy41vKUza-qFBEtBnfI4jlhQBD8r3VOjZYZZMuMeggUa46bBsxFM5WlSWjEDhBk00wJ1o1IhmMg3eOvzXkd01DuvfMfLzMCmNvOVXcA5spfE-34iRPJlXfgf39-rzTjs6_TvXB3AIbP1ZdSgRBqhPsmrn5CeGaphp46zePXhzXTupLwbSfR0J7kPvZqsrjkNXWs0nPHahJFDU680VYCbuZ9eb32XgMIk5RaNr6CTu9Sei1AsvNC1W69FWTwjcBU2z8lEIBbOCmhBzulnpuIyCOnFYJ-nYTfAhAmIXYaZ2eXaN7mki-lQXvgOsvDaBQmcXvuBhUpg.jpg"
+      },
+      "quando": "2026-12-20T23:30:23.749854+00:00"
+    },
+    {
+      "dados": {
         "nome": "Torneira Gourmet Cozinha Parede Pia Flexível 2 Jatos Abs",
         "preco_de": 60.38,
         "preco_por": 33.21,
@@ -2355,7 +2355,7 @@
     "ml:MLB27290865": "2026-12-16T10:40:19.012969+00:00",
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
     "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
-    "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
+    "ml:MLB-3806655487": "2026-12-20T23:30:23.749854+00:00",
     "ml:MLB64335558": "2026-12-18T15:40:25.173852+00:00",
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
