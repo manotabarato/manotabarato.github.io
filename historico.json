@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46833,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505539,
+    "ofertasdodia": 505541,
     "cupomorg": 612,
     "tudonapromo": 115656,
-    "promodeal": 73606,
+    "promodeal": 73607,
     "grupotempromo": 240601,
-    "grupodepromocoes1": 204154,
-    "lobaopromo": 230038
+    "grupodepromocoes1": 204158,
+    "lobaopromo": 230039
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -44,7 +44,6 @@
     "ml:MLB-7069019464": "2026-12-16T01:00:16.785457+00:00",
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
-    "shopee:23598162509": "2026-12-13T00:40:20.180613+00:00",
     "ml:MLB59660744": "2026-12-13T01:00:26.428250+00:00",
     "ml:MLBU4398970403": "2026-12-13T01:20:28.402510+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
@@ -397,7 +396,8 @@
     "ml:MLBU3819661558": "2026-12-19T22:40:26.249109+00:00",
     "ml:MLB85063602": "2026-12-19T23:20:21.177361+00:00",
     "ml:MLBU5608062836": "2026-12-19T23:40:22.444250+00:00",
-    "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00"
+    "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
+    "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -445,9 +445,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3402,
-      "aprovadas": 1934,
-      "postadas": 121
+      "lidas": 3404,
+      "aprovadas": 1936,
+      "postadas": 122
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -457,8 +457,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3870,
-      "aprovadas": 2272,
+      "lidas": 3871,
+      "aprovadas": 2273,
       "postadas": 29
     },
     "grupotempromo": {
@@ -469,23 +469,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4034,
-      "aprovadas": 2092,
+      "lidas": 4038,
+      "aprovadas": 2094,
       "postadas": 85
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6416,
-      "aprovadas": 3116,
+      "lidas": 6417,
+      "aprovadas": 3117,
       "postadas": 221
     }
   },
-  "ultimo_post": "2026-12-20T00:20:36.028360+00:00",
+  "ultimo_post": "2026-12-20T00:40:41.155987+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "shopee",
       "categoria": "gamer"
@@ -493,55 +489,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Barra Whey Grego 40g Display com 12 Mousse De Maracujá Nutrata",
-        "preco_de": 95.0,
-        "preco_por": 50.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB18723723",
-      "loja": "mercadolivre",
-      "dado": [
-        "barra-whey-grego-40g-display-com-12-unidades-mousse-de-maracuja-nutrata",
-        "MLB18723723"
-      ],
-      "msg": {
-        "id": 505530,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBarra Whey Grego 40g Display com 12 Mousse De Maracujá Nutrata\n❌\nDe: R$95,00\n🟡\nPreço comum. Já esteve R$50,00 em nov\n✅\nPor: R$56,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1jQyz8V\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/hPKvxNkA3qN5R46oGX-bW_aEywpovkETS8D9M52rvnqOWLtqmeNqG52FadA-mlYiUV1_EuyMXQMBDbCmZFMVXTJXOr8Ke-3drV8z18PVeJY5UoKlRcdAtPCkGzs5Kyvf9gGNTXMg5L1dRSmcnq5IJznQqdH5uzWhKsnFLQ2t1BGzDHytK2lBZsGEa3qahENVrbE7pKCDCmvO7G2BrMzsnVC_U9Xy6oGwURxW8WwomOSnXayE7zOTb2vJ_AlZZh66--qGIYr6INQkjLdwNxhpRkMAZKYD9lvVJriDP50NqwNG0ZKiZp4D7aVNmEvw1BGDNWf7l4A-qvPlm58u08_mLA.jpg"
-      },
-      "quando": "2026-12-20T00:10:26.630849+00:00"
-    },
-    {
-      "dados": {
-        "nome": "ILLEGAL PUMP - Pré Treino Extra Forte",
-        "preco_de": 151.0,
-        "preco_por": 75.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB57362486",
-      "loja": "mercadolivre",
-      "dado": [
-        "illegal-pump-sabor-uva-pre-treino-extra-forte-formula-para-a-performance-atraves-da-vasodilatacao-avancada",
-        "MLB57362486"
-      ],
-      "msg": {
-        "id": 505445,
-        "canal": "ofertasdodia",
-        "texto": "💥\nILLEGAL PUMP - Pré Treino Extra Forte\n❌\nDe: R$151,00\n🟢\nMenor preço dos últimos 18 dias\n✅\nPor: R$75,00\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1Lp3EMP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/V0zCO4ZlO4whllry83JN4VXBY1uMR6xymFtXoS3-OM7XHi_mjwvZxxsSlxJZZ5ZILxKKLKNNxsoEEJEYSVhFDZv-gSE-XlTWXjJvvltUA0sfbNb9V3ONzvgskk-jlmX3SK4zEdjzk_2v0YtlN4OVrGg1QQWcK9RxkvggFFcXmjOJSlafqrC2TYJ3EQxsLCKoFKShGw9kvXuA_Zpm9LlPGGFVFx0C2W7AFpDZptVp7EVpM7Pbd7HaYXleZMu3-zYMe42xws1kpmk74d3wjgcOrAaaHbyfm0PF99LK9rLjEmphOUxbn7f4ZDr4_-Iqe8wJoJzXUbmuaBHqJHIFrALfLA.jpg"
-      },
-      "quando": "2026-12-19T22:10:21.336222+00:00"
-    },
     {
       "dados": {
         "nome": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes",
@@ -811,6 +765,29 @@
         "foto": "https://cdn1.telesco.pe/file/UHW0uw9bimzoUFAcGaks_HaTklE-63LnlB7A-zBap2VNK-BDSZFOmZkFglvxkqln5X40f3OAw5Hpbqn8mE_6iCyp1DUMAk15v0Yni2hLgESgebzHoxt7-cTkPjSRotWUtyGvOO0QGdMfqHxKNSJRw25iEg1Qu7c9y2i3jNmHT5L658dCyijc4drdcz6EuSUhhyJUhVoM8VEDQPe8UDt9lOFAPU_WiIJxhtcC4IfKWe0OYZz1A4K0pIVYRIuAo27VspYsKY_feKgHz-KslqzToTgSr-SwLBikCD6w09rfIppDgrRb9jVpVQKJvbAV1GP60dvfVMRa_FC25N2VvMv7Fg.jpg"
       },
       "quando": "2026-12-20T00:20:36.028360+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Conjunto Feminino Fitness Compact Top e Legging ARM",
+        "preco_de": 179.9,
+        "preco_por": 65.21,
+        "desconto": 64,
+        "cupom": "VOLTAAQUI",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4201658523",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-feminino-fitness-compact-top-e-legging-arm",
+        "MLB-4201658523"
+      ],
+      "msg": {
+        "id": 230039,
+        "canal": "lobaopromo",
+        "texto": "CONJUNTO COMPLETO PRA VOCÊ NÃO TREINAR DE PIJAMA\n👕\nConjunto Feminino Fitness Compact Top e Legging ARM\n💵\nDe R$ 179,90 por R$ 65,21 (-64%) em até 3x\n🎟️\nResgate os cupons:\nVOLTAAQUI\n+\nVEJAESSAPROMO\n👉\nhttps://meli.la/2ioJSE2",
+        "foto": "https://cdn1.telesco.pe/file/uwk93s8ejQNHQIKzkBO6tAsKIVCEn3_Dbh1sdHCLbwsWHBsXLXO37vzWI2gpNiPSkwOyBKzR5yvHmTIOYPyB2Do6gxW3ekkmI89v-8cfRrvnNv08Wb0PovZr8SCxmHhjZOiIt8rj9jzaaTc7pW9FIEEQVCiBo_25zlLr1s_9MqLT38gGT3pwznpNWB8LimLQCShASIEKQ6XiJteVUOUvvfRB28ddqvp7WHPqrfBzxCdUyTliWktE2g_nVEJWy_2ul_zQSLaUtxn7z3Iwcvg0kytxL1bFAxZT_6_yxersCE7OoE-tE_Q3Pt_CQxbd8cwDoMEfcL2i7TcqEnzPya7_xQ.jpg"
+      },
+      "quando": "2026-12-20T00:40:41.155987+00:00"
     },
     {
       "dados": {
@@ -1673,6 +1650,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 4 Rolos Sacos  De Lixo Perfumado Lavanda Pia E Banheiro",
+        "preco_de": 59.8,
+        "preco_por": 29.9,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2136614842",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-4-rolos-sacos-de-lixo-perfumado-lavanda-pia-e-banheiro",
+        "MLB2136614842"
+      ],
+      "msg": {
+        "id": 204156,
+        "canal": "grupodepromocoes1",
+        "texto": "Kit 4 Rolos Sacos  De Lixo Perfumado Lavanda Pia E Banheiro\n💵\nDE:\nDe R$ 59,80\n🔥\nPor:\nR$ 29,90\nhttps://meli.la/1VN6fhq\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/RA7ZSEKbLiT-Lwn2ZO96V8etukBukVlV8Ju9k4aV88fYphn8eBfY4Qso-jEOhaW3VgqS7Ie-OAnEcIyt6b2la18AG0TYHvrSTJsaYXG6hEDPIX-zVEcbVJbAJ5spP7MQ5VCAFpLHTKK8J_UuOudCpNHlls0_tpZfBGf5xfcYNFmwO5Jk5wK1BgaWcZ1nEv52AEzYsxhScGj0FRleSIoDLBxN-PR7D8O8a7DiPxR5vOEtAArxs839qNuPPrPdC8Go5au_UpWQ4zxldQnGO_pCCOCLo_MABjIWa6AbjCQ0J2ljghWVVAFdpJpvd0Tfiae1g2UWLayf8wMQ1nMxBfcaJg.jpg"
+      },
+      "quando": "2026-12-20T00:40:41.155987+00:00"
+    },
+    {
+      "dados": {
         "nome": "Bota Botina Chelsea Masculina Country Couro Palmilhas De Gel",
         "preco_de": 163.0,
         "preco_por": 81.0,
@@ -1733,29 +1733,6 @@
         "foto": "https://cdn1.telesco.pe/file/EGhCqgYVYn06HYvzAQbEt87EssXYlwTTxBP39cqXWl_tAvjyLVyd7T8UHWU0kndW655OSVOXMSllcj0Qq3IA0iM258cJdaIxdEhYikuLMIdyFLojqtl9UNOoxrwWph9R9A3rMXxR9EoybGUf85mSZCGZqZK8r0d8zFVRsAJUJCom-QofonPiTJFdm_EqjcpGt0ck5z8_tLS67xH6HJXHfETalSLDMxjd_lIdJrSY52dN05Rph-KrnQ3QTddNf_pAFQlx6R50ZxdNKwb0jOeJmC-NoGVWwYm4dYLpJH4SPkhmCMqZjwYlCqJ10w781mAI7VpCprYOCaYf1IUpq1KvBQ.jpg"
       },
       "quando": "2026-12-19T20:00:24.422350+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mesa Multiuso com 3 Prateleiras — Altura Regulável, Rodinhas",
-        "preco_de": 297.92,
-        "preco_por": 136.57,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58264594965",
-      "loja": "shopee",
-      "dado": [
-        "1807752749",
-        "58264594965"
-      ],
-      "msg": {
-        "id": 505321,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMesa Multiuso com 3 Prateleiras — Altura Regulável, Rodinhas\n❌\nDe: R$297,92\n✅\nPor: R$136,57\n[no pix]\n🔻\n54% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/gSXuNrBSP?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Mkbbm9dCqIfrP8EruPBsupjaS2O6X9Ca2gVTXV03l4o_zpvn0hPAj8xMyXC4QMCANVHKCMAqtN2MHkovYAeqcvSgqwjTjQl2UK2_PC7a_U8909G34-a104kHkReRBuVdjZkgoq9_oGMML2XVI88SdJhIj07cajkx1KZSGqLyPWeSV23QEuO6k8HvvBX1eUwX07G0uO08Nvg75lUFY16dvWZoMdrnpPRozRNervSGdlBi4y86zBOxK6wWMVw97u_IT0izwTWDx_QuNhtLtacyf4KLGBu3mDhSZiZxsvBpxQtZnTzjntDkmhz4yFhINp38-Zx58upbTfqqF_uN78wTNQ.jpg"
-      },
-      "quando": "2026-12-19T18:40:23.633525+00:00"
     },
     {
       "dados": {
@@ -1825,29 +1802,6 @@
     },
     {
       "dados": {
-        "nome": "Bicicleta Ergométrica Bike Spinning 6kg Sensação  Inércia Fitness  Preto E Vermelho Sevenfit Para Cardio",
-        "preco_de": 1071.4,
-        "preco_por": 449.99,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB42978348",
-      "loja": "mercadolivre",
-      "dado": [
-        "bicicleta-ergometrica-bike-spinning-6kg-sensacao-inercia-fitness-preto-e-vermelho-sevenfit-para-cardio",
-        "MLB42978348"
-      ],
-      "msg": {
-        "id": 204150,
-        "canal": "grupodepromocoes1",
-        "texto": "Bicicleta Ergométrica Bike Spinning 6kg Sensação  Inércia Fitness  Preto E Vermelho Sevenfit Para Cardio\n💵\nDE:\nDe R$ 1.071,40\n🔥\nPor:\nR$ 449,99\nhttps://meli.la/1rdhSuV\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/UVAdJNgHG1lxfS2XmuI556ht9gqROCH7Y851PVUe4DQi8K-zCr0wEtovjFqKSeKu0Ny9_6RhtTyLzxUB5iHViOVemiUHsti_lWZiRCJ39kCprv_8LkefGb9ZcW8eTkClCrinpzGhNvjJ_cW2Xi6WtcZFOkNFzyeH55gjP9hECR1hMY2FpMdQuE8Oav0bL40mXGLyhapGwn3B5hQV3vF7i6Kyn_tjSEorTI9evZLT1U6taJ6CLMtyStLFuNrIrGKxff7Q-Z8ubCMRPPdsuliFGJkEMY5dXbusvRd9s71zgUEKughHpW5_K22g6yfmbFANDOfJP6XbSBkwqFZBv0saCw.jpg"
-      },
-      "quando": "2026-12-20T00:00:25.903118+00:00"
-    },
-    {
-      "dados": {
         "nome": "Climatizador de Ar Philco 8 Litros 4 em 1 Branco PCL08A",
         "preco_de": 1956.0,
         "preco_por": 409.01,
@@ -1868,6 +1822,29 @@
         "foto": "https://cdn1.telesco.pe/file/uSPT8Bl5t6u2NstarW7BMoIu9nM2tzAU7dGxflz-wDt3yF8p5jIeibw1ZsPx9dP1Rdf89tO7ICqxzZXLjN6AAsNAd8JShDwpPHRN0Q1Wflho5r9RyzcCBfF85L2GnZIGvG_om5oa8mY5TCHI4lz22RMxbjqsH7Q71xkwivrtyJM_h7Z7rsJYz0vJfi4OLQbat1sMS0reI5zXe7EpFygbFAgY_GsLLRXo7PexXplKXuyl8zB4mQSK6z1wr0OiCkR4V2omM5cTBPcGr6ZNRkxHXPCGr-WiBDuE-ltBLO92VnM7W6JNSBzwhkRxzDqVFUTaFaitqUDUB7_GcZ5f8kKPyw.jpg"
       },
       "quando": "2026-12-19T19:00:39.248439+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bicicleta Ergométrica Bike Spinning 6kg Sensação  Inércia Fitness  Preto E Vermelho Sevenfit Para Cardio",
+        "preco_de": 1071.4,
+        "preco_por": 449.99,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB42978348",
+      "loja": "mercadolivre",
+      "dado": [
+        "bicicleta-ergometrica-bike-spinning-6kg-sensacao-inercia-fitness-preto-e-vermelho-sevenfit-para-cardio",
+        "MLB42978348"
+      ],
+      "msg": {
+        "id": 204150,
+        "canal": "grupodepromocoes1",
+        "texto": "Bicicleta Ergométrica Bike Spinning 6kg Sensação  Inércia Fitness  Preto E Vermelho Sevenfit Para Cardio\n💵\nDE:\nDe R$ 1.071,40\n🔥\nPor:\nR$ 449,99\nhttps://meli.la/1rdhSuV\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/UVAdJNgHG1lxfS2XmuI556ht9gqROCH7Y851PVUe4DQi8K-zCr0wEtovjFqKSeKu0Ny9_6RhtTyLzxUB5iHViOVemiUHsti_lWZiRCJ39kCprv_8LkefGb9ZcW8eTkClCrinpzGhNvjJ_cW2Xi6WtcZFOkNFzyeH55gjP9hECR1hMY2FpMdQuE8Oav0bL40mXGLyhapGwn3B5hQV3vF7i6Kyn_tjSEorTI9evZLT1U6taJ6CLMtyStLFuNrIrGKxff7Q-Z8ubCMRPPdsuliFGJkEMY5dXbusvRd9s71zgUEKughHpW5_K22g6yfmbFANDOfJP6XbSBkwqFZBv0saCw.jpg"
+      },
+      "quando": "2026-12-20T00:00:25.903118+00:00"
     },
     {
       "dados": {
@@ -2086,6 +2063,29 @@
         "foto": "https://cdn1.telesco.pe/file/W7-ibPjKjc3Uss274x3oOnsaSjOXv_eRtMRwcLlB8HoOTj63HkPf7su9ZTsYDwuUc0peeo61mm54KbBVuSL_iXpt229kiQmt_hOfr6gwXaUzQMq1rb7K4liFxIkJwAUjKEH9WnFSF3u4ldCnKS72nfBD74b95UiE_cJrAOF2NNaZqdTiiSm_0GKU_EQfzfE8jbjU-_tLz7Eo_8mUTXjEHK295J8_ir10zBCZOkefRk1D72h7TjKL_5NJJmB4AQSJ4BghIEzjdnIxCZqjnbXwUfh3YxuAcuOgtq1s3UowY7IKLT-2sO0OiDj8r_-_-yMur1K7YO6aY0na6o-xwxUfGQ.jpg"
       },
       "quando": "2026-12-19T23:40:22.444250+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Pad Gamer Extra Grande Viper Pro Python 900x300mm Para Melhor Desempenho Preto E Verde Preto E Verde",
+        "preco_de": null,
+        "preco_por": 32.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3690924394",
+      "loja": "mercadolivre",
+      "dado": [
+        "mouse-pad-gamer-extra-grande-viper-pro-python-900x300mm-para-melhor-desempenho-preto-e-verde",
+        "MLBU3690924394"
+      ],
+      "msg": {
+        "id": 505540,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMouse Pad Gamer Extra Grande Viper Pro Python 900x300mm Para Melhor Desempenho Preto E Verde Preto E Verde\n✅\nPor: R$32,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2z1ZGgN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Rc2WrYeerHlmCrRoat3APbEehWXaDkzDYBwW1wYkoHL5MwoPLqEJ7ACPYuWVUuYkMR7ylRLC1MrWyaRk-p3T4j0OioAt1SgeKTvmaTlDvwzbAP5cGOLyqPyY45HuB8qrFSw6pbKSnia0wNVrdTFG_Xwd3HikG-iDDydTnlaT6Y-7F1Bw1bgwH-AynMDx7dIAcJbnRu_qrRS5BekhNoJ7k0xleOol1KuDcRFAzvjr2T7Ut3ESzF4tH0I1JFz-nWYA17UNiYGI28ETafX8vPJLYJeNdhuDOY9wAkOSqEk7q2I3ne-2cXQNJBLv2pDYsrUJpenp26v46UjM-goWbozqxQ.jpg"
+      },
+      "quando": "2026-12-20T00:40:41.155987+00:00"
     },
     {
       "dados": {
@@ -2331,7 +2331,6 @@
     "ml:MLB-7069019464": "2026-12-16T01:00:16.785457+00:00",
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
-    "shopee:23598162509": "2026-12-13T00:40:20.180613+00:00",
     "ml:MLB59660744": "2026-12-13T01:00:26.428250+00:00",
     "ml:MLBU4398970403": "2026-12-13T01:20:28.402510+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
@@ -2665,7 +2664,8 @@
     "ml:MLBU3819661558": "2026-12-19T22:40:26.249109+00:00",
     "ml:MLB85063602": "2026-12-19T23:20:21.177361+00:00",
     "ml:MLBU5608062836": "2026-12-19T23:40:22.444250+00:00",
-    "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00"
+    "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
+    "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00"
   },
   "threads_postadas": [
     "t01",
