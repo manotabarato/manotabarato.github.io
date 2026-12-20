@@ -12,7 +12,7 @@
     "ofertasdodia": 505564,
     "cupomorg": 612,
     "tudonapromo": 115660,
-    "promodeal": 73630,
+    "promodeal": 73631,
     "grupotempromo": 240601,
     "grupodepromocoes1": 204172,
     "lobaopromo": 230095
@@ -45,7 +45,6 @@
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "amazon:B07FN1MZBH": "2026-12-15T11:50:17.618633+00:00",
-    "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
     "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
@@ -397,7 +396,8 @@
     "ml:MLBU4143489808": "2026-12-20T03:20:37.098683+00:00",
     "ml:MLB21030521": "2026-12-20T03:40:19.482518+00:00",
     "ml:MLB59660744": "2026-12-20T04:00:23.148622+00:00",
-    "shopee:58265912960": "2026-12-20T04:20:21.144633+00:00"
+    "shopee:58265912960": "2026-12-20T04:20:21.144633+00:00",
+    "ml:MLB79391475": "2026-12-20T04:40:33.637331+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -457,8 +457,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3894,
-      "aprovadas": 2286,
+      "lidas": 3895,
+      "aprovadas": 2287,
       "postadas": 29
     },
     "grupotempromo": {
@@ -477,15 +477,11 @@
       "desde": "2026-12-10",
       "lidas": 6473,
       "aprovadas": 3151,
-      "postadas": 229
+      "postadas": 230
     }
   },
-  "ultimo_post": "2026-12-20T04:20:21.144633+00:00",
+  "ultimo_post": "2026-12-20T04:40:33.637331+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -493,32 +489,13 @@
     {
       "loja": "shopee",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "LG UltraGear Monitor Gamer 27\" IPS 144Hz 1ms Full HD HDR10 27G411B",
-        "preco_de": 1039.0,
-        "preco_por": 674.0,
-        "desconto": 35,
-        "cupom": "MELIGARANTEHOJE",
-        "descricao": null
-      },
-      "chave": "ml:MLB79391475",
-      "loja": "mercadolivre",
-      "dado": [
-        "lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b",
-        "MLB79391475"
-      ],
-      "msg": {
-        "id": 230041,
-        "canal": "lobaopromo",
-        "texto": "144 QUADROS PRA VOCÊ NÃO PERDER A PARTIDA\n- Resgate o cupom: MELIGARANTEHOJE\n🖥️\nLG UltraGear Monitor Gamer 27\" IPS 144Hz 1ms Full HD HDR10 27G411B\n💵\nDe R$ 1.039 por R$ 674\n💵\nEm até 10x sem juros\nhttps://meli.la/1Ju7Ntm",
-        "foto": "https://cdn1.telesco.pe/file/QRm_VDEElypBQ5UvODheg8q2GtiJUlLjI6CLYDg5xYqJtU598f8sdUleC4IvZ_V2Nii1rFIX_8W8M0JyDbuz9fNU4v2UH-KH5Z8NKJSGmuNcKmxQQD5-_g9RK32wRtXx2hB6WswJwdX9ZsZMVzIx-hiUGpp-MLMSgx-J8oC4GAQUbpjSjSKmSzORmKaSotrdR9-WGU6DcdOxCmG5x4ZR5FA35AknfsO_D2_nx90YYeJPFLl5LH30nAF6w-a-HeR9HqrK28ykkw2wXSOh94iFrcFoIE_wHXqQMUVVYwzW9FCSbQAvRNCHMgBoLubTd-7zzFVGBVYp0ypezfkMVpeeLA.jpg"
-      },
-      "quando": "2026-12-20T00:50:22.830496+00:00"
-    },
     {
       "dados": {
         "nome": "Creatina Turbo Hardcore Monohidratada 300g Black Skull Sabor Laranja",
@@ -937,29 +914,6 @@
     },
     {
       "dados": {
-        "nome": "Calça Pantalona Duna Wide Leg Cintura Alta (várias cores)",
-        "preco_de": 79.0,
-        "preco_por": 29.0,
-        "desconto": 63,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3470488361",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-feminina-pantalona-duna-wide-leg-cintura-alta",
-        "MLB-3470488361"
-      ],
-      "msg": {
-        "id": 115645,
-        "canal": "tudonapromo",
-        "texto": "PANTALONA BARATINHA\nCalça Pantalona Duna Wide Leg Cintura Alta (várias cores)\n💵\nDe R$79 por R$29\n🛒\nhttps://meli.la/1XvhAtG",
-        "foto": "https://cdn1.telesco.pe/file/b7JtWkZRqkHNDgOQ8lkPMZMCKiMn5ajwoifyjWbUp74SFJbjowSXo5PiA6ApPjSrZ_W80NIJ85bybLfOO0Xe_UZ6R-DLRAgL1szvpTY-N9N4KOrEcF1pOl-CIFX-9fgzTTZHKXDDxECGJZ-gvyHZd2VMrlrn4T2A9zp4t9W8YQS5aYkEI96lkQveNL3XryS3wZkVz9YN9DX8jIL_4NFbasf091oFsBxF1QzxUfwI-0nuuvRVLxdk4-Y-CVFQPZCcR4L4TwknyOG8haLiAe_TWZAHTYyDVRWjBMrtL5c4zrWB65NhCvavO0U9MaxsKqaRVDjtDgOAWnXBxaghA4sKjQ.jpg"
-      },
-      "quando": "2026-12-19T22:40:26.249109+00:00"
-    },
-    {
-      "dados": {
         "nome": "Air Cooler Mach1 Boreal B50-argb 120mm Argb Preto",
         "preco_de": null,
         "preco_por": 96.0,
@@ -1092,26 +1046,6 @@
     },
     {
       "dados": {
-        "nome": "Hada Labo Cleasing Oil Gokujyun 200ml",
-        "preco_de": 94.0,
-        "preco_por": 52.65,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07ZD6R4QK",
-      "loja": "amazon",
-      "dado": "B07ZD6R4QK",
-      "msg": {
-        "id": 230089,
-        "canal": "lobaopromo",
-        "texto": "TIRA ATÉ A MAKE DE ONTEM\n🧴\nHada Labo Cleasing Oil Gokujyun 200ml\n💵\nDe R$ 94 por R$ 52,65 (-44%)\n↪️\nSelecione \"Programe e Poupe\" na Amazon\n👉\nhttps://amzlink.to/az03kCPlNN5wu",
-        "foto": "https://cdn1.telesco.pe/file/IN4--Ntu0U6w24TzF7zo0rGMBFQMqclu3bes9y_o8M73fbU5rXgZ7lBwchbTZJi6S4EsvqI-wIn6VXJEeeBGBk7oQ2cM_btYXcyOQ-eioPpo1x8-JKnHMTWpGVgahlWZrGPgsYlXcsT2t4PGg6t1Cpqnjp2vKKetb3W4raVaiWybSff9n8vL3IgWRGTGky9yAd35RTXnFQWXLSW5L4O273nQz346DcjnvSzPg7TIx62YSDjuGvv3HcCxEd03lnyek1Ki8vBok4vSIluysiKqNq2nM5oM19N-YX2oWONLICzzLV_mcYAGBqENfIclUUodSsAawiGFeRHhkc48kbkn3A.jpg"
-      },
-      "quando": "2026-12-20T04:00:23.148622+00:00"
-    },
-    {
-      "dados": {
         "nome": "Chaleira Elétrica Pratic Mondial 1200W CE-06",
         "preco_de": 190.0,
         "preco_por": 81.0,
@@ -1132,6 +1066,26 @@
         "foto": "https://cdn1.telesco.pe/file/Iv7Tmj_y23QxAozR5svzyt0TCb43wkA6h3JCubAnr60u0TpiZsdCMQeMyARlZXBt5JTgYGrnKy2l2OihSohBil-DHZ571_f3uwElh7QnbgudSHqmlN_BPDq6yl543FQMQ0iAoOxW4a7av39H7UVt6Ga0D2F8St-dFLQyGRwsneJ1cbU6seLUBYWNkRF7fN568S9y-13q1fEcRT1U1DVP7UuGYpLbb9zfnFf9OEEv4wKpJI7CZkjRtLAB8BYYCP0FqJ5CKZuPZqTdqHiILDNnyl_DKyVnT_0LbG546dUhk4bws70fSjtMRaUnKNk5YQrCohHmii4TUcWWCJ6XHbs1ow.jpg"
       },
       "quando": "2026-12-19T22:50:22.862920+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Hada Labo Cleasing Oil Gokujyun 200ml",
+        "preco_de": 94.0,
+        "preco_por": 52.65,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07ZD6R4QK",
+      "loja": "amazon",
+      "dado": "B07ZD6R4QK",
+      "msg": {
+        "id": 230089,
+        "canal": "lobaopromo",
+        "texto": "TIRA ATÉ A MAKE DE ONTEM\n🧴\nHada Labo Cleasing Oil Gokujyun 200ml\n💵\nDe R$ 94 por R$ 52,65 (-44%)\n↪️\nSelecione \"Programe e Poupe\" na Amazon\n👉\nhttps://amzlink.to/az03kCPlNN5wu",
+        "foto": "https://cdn1.telesco.pe/file/IN4--Ntu0U6w24TzF7zo0rGMBFQMqclu3bes9y_o8M73fbU5rXgZ7lBwchbTZJi6S4EsvqI-wIn6VXJEeeBGBk7oQ2cM_btYXcyOQ-eioPpo1x8-JKnHMTWpGVgahlWZrGPgsYlXcsT2t4PGg6t1Cpqnjp2vKKetb3W4raVaiWybSff9n8vL3IgWRGTGky9yAd35RTXnFQWXLSW5L4O273nQz346DcjnvSzPg7TIx62YSDjuGvv3HcCxEd03lnyek1Ki8vBok4vSIluysiKqNq2nM5oM19N-YX2oWONLICzzLV_mcYAGBqENfIclUUodSsAawiGFeRHhkc48kbkn3A.jpg"
+      },
+      "quando": "2026-12-20T04:00:23.148622+00:00"
     },
     {
       "dados": {
@@ -1732,6 +1686,29 @@
     },
     {
       "dados": {
+        "nome": "Celular Smartphone Realme C73 256GB 8GB Verde",
+        "preco_de": null,
+        "preco_por": 1139.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB62149637",
+      "loja": "mercadolivre",
+      "dado": [
+        "celular-smartphone-realme-c73-256gb-8gb-ram-dual-sim-120hz-6000mah-verde",
+        "MLB62149637"
+      ],
+      "msg": {
+        "id": 73631,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCelular Smartphone Realme C73 256GB 8GB Verde\nR$ 1.139,00\nhttps://meli.la/2vPuMaQ\nDOIS CHIPS NESTE CELULAR PARA TRABALHO E PESSOAL\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/WkR-LIqTn8BpkA_r96m9H7fKDnqAD2KwDJDQMpn6jyI9NggmymXvyq6CJHHDzsyhtHAUqdChM76Pi-zWbGtF4S61odJO1AosGQ5j0hoyrQeQJNWQvtqnU2cgW2mtgYPWBXCoCNLeQ_UFY9fmevAviSUcr0maf5G1Y1JEkuWYG_Hp_wZVzZWKvuowVgHOBwTQpB9311fMLTCYYHCC8SEWYf10R9ynHk4m3qRvHSxThb_o8U9xVQzIFkKdxnQUcktnJtIAi1LgjZFXAbHAWKbxDqjJ_b_BqUgC9GRN9Rgs0WCckIcX-PB4BW0geQXvhfEKZxk6XTQx8qZOKXOEVaTR4w.jpg"
+      },
+      "quando": "2026-12-20T04:40:33.637331+00:00"
+    },
+    {
+      "dados": {
         "nome": "Conjunto de Xícaras Chá 12 Peças 220ml Porcelana Mesa Posta Chá e Café Premium Xicara Pires Elegante",
         "preco_de": 148.91,
         "preco_por": 69.99,
@@ -2143,7 +2120,6 @@
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "amazon:B07FN1MZBH": "2026-12-15T11:50:17.618633+00:00",
-    "ml:MLBU5539429429": "2026-12-13T04:40:18.945433+00:00",
     "shopee:58214685287": "2026-12-13T09:00:24.246392+00:00",
     "ml:MLB77671691": "2026-12-13T09:20:15.440044+00:00",
     "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
@@ -2475,7 +2451,8 @@
     "ml:MLBU4143489808": "2026-12-20T03:20:37.098683+00:00",
     "ml:MLB21030521": "2026-12-20T03:40:19.482518+00:00",
     "ml:MLB59660744": "2026-12-20T04:00:23.148622+00:00",
-    "shopee:58265912960": "2026-12-20T04:20:21.144633+00:00"
+    "shopee:58265912960": "2026-12-20T04:20:21.144633+00:00",
+    "ml:MLB79391475": "2026-12-20T04:40:33.637331+00:00"
   },
   "threads_postadas": [
     "t01",
