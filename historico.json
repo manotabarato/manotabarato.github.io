@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46842,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505870,
+    "ofertasdodia": 505877,
     "cupomorg": 612,
     "tudonapromo": 115720,
-    "promodeal": 73860,
+    "promodeal": 73861,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204339,
-    "lobaopromo": 230346
+    "grupodepromocoes1": 204344,
+    "lobaopromo": 230354
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -51,7 +51,6 @@
     "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
     "ml:MLB64335558": "2026-12-18T15:40:25.173852+00:00",
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
-    "shopee:22599466714": "2026-12-13T19:40:16.035723+00:00",
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "amazon:B0CGF543R2": "2026-12-13T20:20:30.677858+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
@@ -399,7 +398,8 @@
     "ml:MLB68828807": "2026-12-20T18:00:25.040505+00:00",
     "ml:MLBU3974739496": "2026-12-20T18:20:39.845424+00:00",
     "shopee:45015513856": "2026-12-20T18:40:21.638854+00:00",
-    "shopee:45468100867": "2026-12-20T19:20:21.865614+00:00"
+    "shopee:45468100867": "2026-12-20T19:20:21.865614+00:00",
+    "ml:MLB64244402": "2026-12-20T19:40:24.298094+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -447,8 +447,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3644,
-      "aprovadas": 2086,
+      "lidas": 3649,
+      "aprovadas": 2091,
       "postadas": 133
     },
     "tudonapromo": {
@@ -459,7 +459,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4124,
+      "lidas": 4125,
       "aprovadas": 2444,
       "postadas": 30
     },
@@ -471,23 +471,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4219,
-      "aprovadas": 2206,
+      "lidas": 4224,
+      "aprovadas": 2207,
       "postadas": 91
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6724,
-      "aprovadas": 3307,
-      "postadas": 242
+      "lidas": 6732,
+      "aprovadas": 3314,
+      "postadas": 243
     }
   },
-  "ultimo_post": "2026-12-20T19:20:21.865614+00:00",
+  "ultimo_post": "2026-12-20T19:40:24.298094+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "academia"
-    },
     {
       "loja": "amazon",
       "categoria": "barbearia"
@@ -495,9 +491,36 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Whey Protein Concentrado 1kg Cookies & Cream Dark Lab",
+        "preco_de": 350.0,
+        "preco_por": 136.0,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB40183187",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-protein-concentrado-1kg-cookies-cream-dark-lab",
+        "MLB40183187"
+      ],
+      "msg": {
+        "id": 230351,
+        "canal": "lobaopromo",
+        "texto": "ESSE É GOSTOSO DEMAIS RAPAZES\n💪\nWhey Protein Concentrado 1kg Cookies & Cream Dark Lab\n💵\nDe R$ 350 por R$ 136 (-61%)\n👉\nhttps://meli.la/1dADdH4",
+        "foto": "https://cdn1.telesco.pe/file/MuXpJFbPJJUAkcJbQ7tmNlSr3z6Gb18NB5R-r3RJNdKQnFjZSVmJQcA1Y-Q-mcLnIchNgl0zf1SeTLzg_F3fOpGpW-Q4KINGhSVIHCQ-jfkBF6W16seKSy8tTPHtrRG-xgO53dPdRzK_uVA9FJmzQ2zp-sAkap4jPG9IKxj1Vtae2RoCnk_IoB3iVZ_ApazdtJ_cr845iHy2GJhTn4aoLrXuAbj1hvmx4OqS7b481G_ohO3CWMISLZ19PYcsWaDDNoybPSAPKHqLPtOaEaKzdrN0c_mIe-j8cHPwx6vT9ThuOnncnxsglZVYYuUq2asxpimwr1NtbGVJHGWE3jHuzQ.jpg"
+      },
+      "quando": "2026-12-20T19:40:24.298094+00:00"
+    },
     {
       "dados": {
         "nome": "Camiseta Dryfit Masculina Academia Treino Proteção Uv+",
@@ -1003,6 +1026,29 @@
     },
     {
       "dados": {
+        "nome": "Jogo 5 Panelas Antiaderentes Cerâmicas para Indução Trufa - Oikos",
+        "preco_de": 758.0,
+        "preco_por": 300.0,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB66698992",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-5-panelas-antiaderente-ceramico-inducao-trufa-oikos",
+        "MLB66698992"
+      ],
+      "msg": {
+        "id": 505872,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo 5 Panelas Antiaderentes Cerâmicas para Indução Trufa - Oikos\n❌\nDe: R$758,00\n✅\nPor: R$300,00\n🔻\n60% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1EnbGAY\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/OKGGnaLSkvKtx-REupft3B6FjuhrZzd0aVhAeLs4N1n472JevnCLZqSwjRg5Ev06LjAKw8DHnKj4Nh_zjOQ2LxEQvF6BBSJPjb0_tC0uXe2BxKS83wtD2cg9tI2UtQw247XY-eqweGbn9xOo8yiYqCv9aEr-JYzDX1PA1vSB3xDZ1qRJk9tkM_h4D7-jLhZ3Y1Yp66YNN_g8qD2J0sVTbHjrk95UwCu-qGuNCyGFewxy5MJ7s-bwqwFx-70jqZGz400LRN-bYSFiUlUfao5uDpL-DYeplGwbB1wALDgwpwG5KvT12YvNh2uOnONEIG28xijSXE4-h5k-WdblgkN_xg.jpg"
+      },
+      "quando": "2026-12-20T19:40:24.298094+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Conjunto Camiseta + Short Moletom Estampado Paris France",
         "preco_de": null,
         "preco_por": 52.12,
@@ -1181,29 +1227,6 @@
         "foto": "https://cdn1.telesco.pe/file/lHZN0f2KWWuVToMwHuBrXl84MxFvqtIq1SAetGcqLFe9CyWjw0nUZgo-bfFQALGSBKhHAre_1xJElYMGJDVqEhkVGCttGv-XCe5iLlZkqAglVR8rIZoW-nBFZB8Kwn07MUtRo2avULan4i8hX-Vk0j64NubJS0Bf319V-zjTzm6d6ESYKMQpHDkWhGboyId1pxbYZ6Zaa74iiZNvA9NMsd752VATuZibHPYkamIBVm6R65i2ZaA0PYRYJxe-rRV1jDxLOKQwYZGUDo7l2Yci9KGpTkDqTjKSuhPHXNVxDSZhz8vDU7PK3imm3r9OPp6QOCqdq0OWJIWXsujz3ZViPA.jpg"
       },
       "quando": "2026-12-20T18:40:21.638854+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de Som Philco PCX6700 Amplificada 650W Ex Bass",
-        "preco_de": 899.0,
-        "preco_por": 517.0,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB25748650",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-philco-pcx6700-amplificada-650w-ex-bass",
-        "MLB25748650"
-      ],
-      "msg": {
-        "id": 230184,
-        "canal": "lobaopromo",
-        "texto": "POTENTE PRA SUA RESENHA\n🔊\nCaixa de Som Philco PCX6700 Amplificada 650W Ex Bass\n💵\nDe R$ 899 por R$ 517 (-42%)\n👉\nhttps://meli.la/1RmiG5t",
-        "foto": "https://cdn1.telesco.pe/file/nlPYa1xJeVH-7aU1j6yVansCeLZ-lIceKX3nqt3UjovVDgUj05kR4aZQG_j_gG1MMAYk-9SWHRsP6-tzlE6PTmWGp2sR0IxCZaxAy-keD2cslmfwcabJWJahqcDni4UyM90ig-c4Un5OS1vCpwwxyV7QWwMq-1gTWBNTV9OG5fSWomX_-OfOtYKBqe_I4H3Bl_iK10qnlhAWUDJ5PVbFYRAxF2F5_Gyh29VK3qOd9UZIFBEr5UQJkaKk2EjqPumSPNH1Ot_4gCxeg9rpxMnpx2CKHciyd1mG47kBQBh4fbKrfGjCuiCwt_NErpnZqwLgECLdPPB1RDAPKJpv2rLd0g.jpg"
-      },
-      "quando": "2026-12-20T13:40:21.810488+00:00"
     },
     {
       "dados": {
@@ -1408,29 +1431,6 @@
         "foto": "https://cdn1.telesco.pe/file/OQL2Fcg74AsTXv_ht15SbG1x5q_1b_EIt4_7vCqNNYzG7RaY7-TgAjruHDzh48QtcWOqCwJxcRssIawQTmRPY-XchFqkBZWgYiLJ3T-CxwxbkVZDKOJxNWdQfSo43goxGX1lw4rCK1cL3MHNqPegqIXU1t0ui8LFV-SbXM1m-wyx78aNvRS_Q8OzGmsL46aIA8Nj4GrDEOf8I7O9-fG5EYCONKy2sU4DA030WpQs115d_O369rNQqU9eR45eI87O4ItDd1htx_0Ckk43egNaiJCd54N8r9qauWGZVAMDKC2M6pRAEXix2jy8TiKVR3oSqfDdT2FA1Qc2pt5yCoPKog.jpg"
       },
       "quando": "2026-12-20T17:01:36.279700+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suéter Masculino Lã Tricot Xadrez Manga Longa",
-        "preco_de": null,
-        "preco_por": 69.84,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4089204371",
-      "loja": "mercadolivre",
-      "dado": [
-        "sueter-masculino-l-tricot-manga-longa-xadrez-blusa-de-frio",
-        "MLB-4089204371"
-      ],
-      "msg": {
-        "id": 73860,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSuéter Masculino Lã Tricot Xadrez Manga Longa\nR$ 69,84\nhttps://meli.la/2w65C7w\nFRIO NÃO PASSA DO SEU XADREZ\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/DGXI5__Uy25A42DknWUmysMshOZP6SAp_QiEMOAFEg249iDggmuTnABQC7ccU3_BfcN2UgYLt9QT_SuTgYRWBtf6mlhpIhcK2-09p_AA95S11rWUyIoLGP_6lU5BR2H-XqW0FI7dc1hWF9z74y3ne3waI8Y8LTrqrOk6vlkDMqPC4IMS33VXr-cb0H3VAJOL6KUGWmZHBUIbdMJPqGiHO1yA3MxUQX9nahqS4f0q5Y46vb659N4byCb_xrX9lmH9H-km07XFGspvCvuu7fKmVT_LtVP25E6Tq_1qU8Y3w5AtS9n036UYA-j8eYnexHR7HJFqB3K_ycnJPHt_JxInLA.jpg"
-      },
-      "quando": "2026-12-20T19:30:24.332432+00:00"
     },
     {
       "dados": {
@@ -1831,7 +1831,7 @@
     {
       "dados": {
         "nome": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Preto",
-        "preco_de": 830.0,
+        "preco_de": 829.0,
         "preco_por": 359.0,
         "desconto": 57,
         "cupom": null,
@@ -1844,12 +1844,12 @@
         "MLB27957442"
       ],
       "msg": {
-        "id": 230298,
-        "canal": "lobaopromo",
-        "texto": "SEM ÓLEO NA SUA BATATA\n♨️\nFritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Preto\n💵\nDe R$ 830 por R$ 359 (-57%)\n👉\nhttps://meli.la/1FXHiiD",
-        "foto": "https://cdn1.telesco.pe/file/LUuxcv8aIl0yFVZwnk9EqDKHuFY7WhhIRahoZG27s88WOZUV_pmrarqNe14A6m2DYN6CZfY8uADBv7IyfXukHLZsAqr8EuZ88N15PgcoSDyEjv4XVm4Z460J4Y5Bn7GOmPqObMinLZN1ZH6hlEibHwjglDyH73BKoVtgxFO8cDw-pF2ZaKE-XD7rEyEgStMzcEsr2ev9wOaRgs_RtuGXVG1puTfAMBGOpVxXzq_Lw5jRD2e10edVKBvU64uO3oeQhMhttG8ar1BnpOGJCuCSzfW0PFI0ljVhPn_ugcOkpLBXa9I-xFQTCiF7KvbwMKbS1TX8PgKyOfe50OQ8yfmXHw.jpg"
+        "id": 505876,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Preto\n❌\nDe: R$829,00\n✅\nPor: R$359,00\n[no pix]\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/32NuvVV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ig4UlmESV3f7geSoj96mIFho9nOtC4ZBhE5eDNuqCjp-JZtwUIYM8EuU3hQedFK8hDL76su0EXwyxXKnN5BPzUJBZ4soIPkH9lIiTX8w2SYELHKzJ2HVLD6t-c4PS9P-CaJ8U7m5scAeLkZqeQVlx7sNrTIbAeoqXvYAmTET-JVEy4ae3BhXO6O9-AeQoUQT1myCAMH7uswRa-jsdCAUUfnJXel8sIA3WT_lmk0gcQpgbiIXEnhv0W1lCAE2xNDx8i0rNHzjP_BLo1uP7uDblp7OcVeWNiA_rty8UQQJNxjZOAZuHGFIS97E_tSCNdZrZ0HvkT0kpA1PcMTsYOOfeA.jpg"
       },
-      "quando": "2026-12-20T18:10:25.262614+00:00"
+      "quando": "2026-12-20T19:40:24.298094+00:00"
     },
     {
       "dados": {
@@ -2005,6 +2005,29 @@
         "foto": null
       },
       "quando": "2026-12-20T15:50:21.104888+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ventilador De Coluna Turbo Silencioso Baixo Consumo 110v",
+        "preco_de": 290.0,
+        "preco_por": 169.0,
+        "desconto": 42,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5378695662",
+      "loja": "mercadolivre",
+      "dado": [
+        "ventilador-de-coluna-turbo-silencioso-baixo-consumo-110v",
+        "MLBU5378695662"
+      ],
+      "msg": {
+        "id": 230350,
+        "canal": "lobaopromo",
+        "texto": "OLHA A FRESCAAAAAA\n🌀\nVentilador De Coluna Turbo Silencioso Baixo Consumo 110v\n💵\nDe R$ 290 por R$ 169 (-42%)\n👉\nhttps://meli.la/2UBHaPd",
+        "foto": "https://cdn1.telesco.pe/file/lAGdVBhjNPg5xZUNsS6_ovO8D5iELGYbNciacKg12PBGUrn-HL4x4NunXMCZi2yT2tsNEKbjBzdBiAFVIb8tVR4MasZ4TO1lTmWmMmJWo2rMHrvVxMYXPdj1wXSV2oRIVlc8YOmIz3Yejzeje_Q5xaj_n8LArt5B1uNrhQu6j8XMxmS77xEG5oEROc1pcqRDSa4oAKh2HhEFQZCl-zA1s39hY2k794JeNSm_DQITLQJ_TFKHZoPnYQINV6kylNoXE8IGX8t5mcOkg09MHIlhC3no-g-nnEoeNOQHVH3-qh0bBObj2JsFoOCCFzDuRDEWocj2fA3B-IbLaVMdrIFz9Q.jpg"
+      },
+      "quando": "2026-12-20T19:40:24.298094+00:00"
     },
     {
       "dados": {
@@ -2229,69 +2252,43 @@
     },
     {
       "dados": {
-        "nome": "Headset Gamer Sem Fio Redragon Zeus Pro H510-PRO",
-        "preco_de": null,
-        "preco_por": 277.0,
-        "desconto": null,
+        "nome": "Kit 08 Potes Herméticos Electrolux c/ Tampa",
+        "preco_de": 89.9,
+        "preco_por": 56.9,
+        "desconto": 37,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0CNKVYLF5",
+      "chave": "amazon:B09XJK1XS1",
       "loja": "amazon",
-      "dado": "B0CNKVYLF5",
+      "dado": "B09XJK1XS1",
       "msg": {
-        "id": 73790,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nHeadset Gamer Sem Fio Redragon Zeus Pro H510-PRO\nR$ 277,00\nhttps://www.amazon.com.br/dp/B0CNKVYLF5?tag=bsc034-20\nSEU JOGO, SEM FIO NO CAMINHO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/kFfS3oh-E58xxipruseH9zPN_dMwbBeB57QayXUP44nxpRY1sVe3Knr68X60-XibZi-C-Nr5PM0SWAoaqi8M6KdDdO6-8RNSeB_32EhWz1FV06TjdNUroRW_n9QdKNxNS7K8usO_21foiCJtOiQEi_54ofRLMmrFTylzWiFWO_dxr75MhI24gQoJtVfYm56_juoOtQ9snzfpF6ZaSO15BTBAKri-Z169XDZKhYEs0wRjgOPvYICEWaq5-v1Jmn4DCvDIVAjOewOOhkzAPyyioiHvd4DlLjQPfjDhkccS1CDRS0zjEGyOl62Ud-MvGg97BG5ENNnV-QFoAsk627HCWw.jpg"
+        "id": 230352,
+        "canal": "lobaopromo",
+        "texto": "POTE DE MARGARINA NÃO COMBINA COM SUA COZINHA\n🍲\nKit 08 Potes Herméticos Electrolux c/ Tampa\n💵\nDe R$ 89,90 por R$ 56,90 (-37%) no Pix\n👉\nhttps://amzlink.to/az0OYu39eUk1G",
+        "foto": "https://cdn1.telesco.pe/file/TmWp7ddF-umi8wx4BLIn84v0WK6MaZXuO6TmQoymIW0judNKW4ytCkHVYOaI9O-0koDkTN-Ij9sBy_uQSwrtgTaRJ0OGFWOkwhd4sZ3tJPDirK-5UKEzK0vDn6ly_WcorGEFTSAByn27gqawt8g-pUYRoouNemK0YrnY2kaCyacxebbbTaFlL2gONA8iH8cVV4T_iJbM3rwR26TOV-URCd9AVFsW4q3AT46rtnVu-IoJ_zMYImYGmkN5seT4ipIJBnYBkbjdrPxvPylsKUJ28_GuWx0ZN8VCfHl1_7J9AdFYA_FUCvEKTam3spLZoAwkCJxwqhUslOAiHX9XKHl0mA.jpg"
       },
-      "quando": "2026-12-20T17:01:36.279700+00:00"
+      "quando": "2026-12-20T19:40:24.298094+00:00"
     },
     {
       "dados": {
-        "nome": "Bolsa Mala De Mão 10kg Feminina Masculino De Bordo Viagem Cor Lilás",
-        "preco_de": 78.87,
-        "preco_por": 48.9,
-        "desconto": 38,
+        "nome": "Fritadeira Air Fryer Eos Chef Gourmet 6,2L 110V",
+        "preco_de": 299.0,
+        "preco_por": 188.53,
+        "desconto": 37,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB27858537",
-      "loja": "mercadolivre",
-      "dado": [
-        "bolsa-mala-de-mao-10kg-feminina-masculino-de-bordo-viagem-cor-lilas",
-        "MLB27858537"
-      ],
+      "chave": "amazon:B0DMPWTG5Z",
+      "loja": "amazon",
+      "dado": "B0DMPWTG5Z",
       "msg": {
-        "id": 204314,
-        "canal": "grupodepromocoes1",
-        "texto": "Bolsa Mala De Mão 10kg Feminina Masculino De Bordo Viagem Cor Lilás\n💵\nDE:\nDe R$ 78,87\n🔥\nPor:\nR$ 48,90\nhttps://meli.la/1yJ9neG\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/px_U4ckhyCxw04GEC_RaeTSr4n6FfMPDLFoiZZw1w2_HV943MiQFaBXKf_VveM00rRqfbVxs2_8oMWCwLmxJnJCfzh_fgN3EKOR3u5aBflvMZqXQJzIVQ-duv_EYvyEGZIVFKA2h14z--LP1G0bSz9C3ouIEkCCzPguFiX9Y65srqb9TOnMBzjbRL-vq8oHT0QuAoim6RChOb7tRK9UW41K78sHi1f8mxCmg9i3nl-NaD8Cz6MF6y3yhGgFyCefmrks0sY18UHCDjvD_ONpIk3zEI8B-Kfdj1PjypF-teqeGjPxjdO8jcrPvxT430gj5yIYpg31LsrN76EijgtINJQ.jpg"
+        "id": 230353,
+        "canal": "lobaopromo",
+        "texto": "FRITA TUDO E NÃO DEIXA CHEIRO DE ÓLEO NA CASA\n🍳\nFritadeira Air Fryer Eos Chef Gourmet 6,2L 110V\n💵\nDe R$ 299 por R$ 188,53 (-37%) no Pix\n👉\nhttps://amzlink.to/az0BVCSiBmDWp",
+        "foto": "https://cdn1.telesco.pe/file/RC4aXxp6NO1lVw-J_q5o4mh3xJi4NF4aIe7Ea5W67ndhJCnjHNKpgUf_913G1fqmw1Taro6oJGDUeEqmy7vpV54_S82wGdN8Zp1GGtZ1xydPJzQpMq7QWdtZSqYzpbUdP8IAuA6jNewRkx-_N-bWxhZtqCfaw7DpsVSl0HNSiIFy8-K0Rb1rBrDJHi9BvyXmMmMaDktabveeDNLmlt3PTAnInfRkImYEaxAhrURrgPvc0rowW34wrMn-5oro142yJfzgmUiiEEBUimZSwj-3OuBpVBRN9SBxfA6KgNHA36NH6fLd7d4-2sG7ZyNF1c1-F6auXvr0rKS7YP3PFsCMrw.jpg"
       },
-      "quando": "2026-12-20T18:50:23.321012+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gabinete Suspenso com Cuba de Apoio Retangular Armário de Banheiro Moderno Porta e Nicho - Blue Moby",
-        "preco_de": 399.98,
-        "preco_por": 199.99,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:56114193067",
-      "loja": "shopee",
-      "dado": [
-        "1650267515",
-        "56114193067"
-      ],
-      "msg": {
-        "id": 204298,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nGabinete Suspenso com Cuba de Apoio Retangular Armário de Banheiro Moderno Porta e Nicho - Blue Moby\n💵\nde:\nDe R$ 399,98\n🔥\nPor:\nR$ 199,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/3qPbF3v86n?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/D61vvP3xvO6VOxEyTOLTZylwThLg0GlKcSbbgQ2fuLI2Iy6H7WIJpnT1L5FUkKNYxa-aYCd-u5VjThBm95GJrjhRxBZJArmBnpy7qZ-MlB8Dj3Tm-K-O6abOeSqgarav8J7650cTJFGiSGbU7xI0SrOtw1WWq6pCsIyvVBqZfFfGe2RKzMCr3LwUkKFIOJX4jHLDUnyjW1my6mcutyUCqgTi0Tx7Ii9C7QiRPPP2PEhu7JZO_bKZWhKWhvdQYejSyK80RCedLW6dWuLzLaZ5qeIh2wuDRJOKkHqUbRs2eZci_l-WQq8ipWJ1q740MAqJGF8GLr1TqHZzxLSEjK0QnA.jpg"
-      },
-      "quando": "2026-12-20T18:10:25.262614+00:00"
+      "quando": "2026-12-20T19:40:24.298094+00:00"
     }
   ],
   "fila_postados": [
@@ -2361,7 +2358,6 @@
     "ml:MLB-3806655487": "2026-12-18T18:20:27.610238+00:00",
     "ml:MLB64335558": "2026-12-18T15:40:25.173852+00:00",
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
-    "shopee:22599466714": "2026-12-13T19:40:16.035723+00:00",
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "amazon:B0CGF543R2": "2026-12-13T20:20:30.677858+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
@@ -2691,7 +2687,8 @@
     "ml:MLB68828807": "2026-12-20T18:00:25.040505+00:00",
     "ml:MLBU3974739496": "2026-12-20T18:20:39.845424+00:00",
     "shopee:45015513856": "2026-12-20T18:40:21.638854+00:00",
-    "shopee:45468100867": "2026-12-20T19:20:21.865614+00:00"
+    "shopee:45468100867": "2026-12-20T19:20:21.865614+00:00",
+    "ml:MLB64244402": "2026-12-20T19:40:24.298094+00:00"
   },
   "threads_postadas": [
     "t01",
