@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15852,
+    "achadosdotb": 15854,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46843,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505989,
+    "ofertasdodia": 505995,
     "cupomorg": 612,
     "tudonapromo": 115744,
-    "promodeal": 73923,
+    "promodeal": 73926,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204412,
-    "lobaopromo": 230425
+    "grupodepromocoes1": 204419,
+    "lobaopromo": 230431
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -53,7 +53,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB54552603": "2026-12-13T22:40:20.203058+00:00",
     "ml:MLBU3487064882": "2026-12-13T23:00:20.699977+00:00",
     "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
     "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00",
@@ -401,7 +400,8 @@
     "shopee:58253894256": "2026-12-20T21:00:28.663241+00:00",
     "ml:MLB70105255": "2026-12-20T21:20:26.000257+00:00",
     "ml:MLB54256212": "2026-12-20T22:00:25.646107+00:00",
-    "ml:MLBU6309835871": "2026-12-20T22:20:20.811775+00:00"
+    "ml:MLBU6309835871": "2026-12-20T22:20:20.811775+00:00",
+    "ml:MLB63335606": "2026-12-20T22:40:36.745178+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -419,7 +419,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1432,
+      "lidas": 1434,
       "aprovadas": 425,
       "postadas": 6
     },
@@ -449,7 +449,7 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3737,
+      "lidas": 3740,
       "aprovadas": 2143,
       "postadas": 135
     },
@@ -461,8 +461,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4187,
-      "aprovadas": 2490,
+      "lidas": 4190,
+      "aprovadas": 2491,
       "postadas": 30
     },
     "grupotempromo": {
@@ -473,56 +473,33 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4292,
-      "aprovadas": 2249,
+      "lidas": 4299,
+      "aprovadas": 2251,
       "postadas": 92
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6803,
-      "aprovadas": 3356,
-      "postadas": 247
+      "lidas": 6809,
+      "aprovadas": 3358,
+      "postadas": 248
     }
   },
-  "ultimo_post": "2026-12-20T22:20:20.811775+00:00",
+  "ultimo_post": "2026-12-20T22:40:36.745178+00:00",
   "recentes": [
     {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
-    {
       "loja": "mercadolivre",
       "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Celular Samsung Galaxy A17 5G",
-        "preco_de": 1855.0,
-        "preco_por": 890.0,
-        "desconto": 52,
-        "cupom": "MELIZV",
-        "descricao": null
-      },
-      "chave": "ml:MLB63335606",
-      "loja": "mercadolivre",
-      "dado": [
-        "celular-samsung-galaxy-a17-5g-com-ia-128gb-4gb-ram-cam-de-50mp-tela-de-67-nfc-ip54-preto",
-        "MLB63335606"
-      ],
-      "msg": {
-        "id": 230418,
-        "canal": "lobaopromo",
-        "texto": "CELULAR TRAVANDO JA DEU NE\n📱\nCelular Samsung Galaxy A17 5G\n💵\nDe R$ 1.855 por R$ 890 (-52%)\n🎟️\nCupom:\nMELIZV\n👉\nhttps://meli.la/1puoLpu",
-        "foto": "https://cdn1.telesco.pe/file/Mh-ZDFeyL0GAHhuBoELCMBtzyHJnUTjIbC6UbOuyDzr_MQGmkh5HKPoq4hjE0AsNDhQS1Nn_7cocrbtftb8tbXigwDH4QrJ3DSr1wNdypnN0MOXySnmk5wD-ZKm7NyBvNEZAswPoPskz-QXJVYVbjVrQjb3wtjP4EI1Py3RXNSjPDgCno9ZpHvzIYcdsQ_unCWqJZoJHV6vN_0UeeYpcDgTQz4GQ-sXRpikpjSFxeB2m7nF4mM00XlpHJj_dvsNfKiKm3g640azCZNG6ryzhsmnY14-lzzWbynI5g-AIikol8j5od4H7Wi8kPREIgzpzjAA6qtlTP6pgIU4SLee5hg.jpg"
-      },
-      "quando": "2026-12-20T22:20:20.811775+00:00"
-    },
     {
       "dados": {
         "nome": "Ventilador Torre Silencioso com Controle Remoto 3 Velocidades Timer e Oscilação",
@@ -545,6 +522,29 @@
         "foto": "https://cdn1.telesco.pe/file/lT6L5-Ffs11siZd6UVaLqLdMl_cZrZsX1lYfY5b5S0obJFuGH_QUcvL_PduZCfCNRBtCU359M_rhCr0f46w8o87bJ7SkoPlyjS9S3cS6RNDSa-Zhp50ji8u5oyrkqkWmA_zH04zL_SMmGTlwzAxarWnmvFphchIcXGWybQ2T-S0E2p7FGELSegi6C6VKzUtkEwmoasu6LZI5D5--I-FMF-IyMS8_poul2YsqduvXT81fp4xgX8ddJOdmfqK3JZ9VK828vmBrmaSdEEEOTERZ1KOFiAtY2kCCttJc6vuXsIMSjaneydLTJJlrK-KFgdUzrcI7Floe82J01OpwRTQPYQ.jpg"
       },
       "quando": "2026-12-20T18:50:23.321012+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Flyer Runner Mesh Bdp Puma (4 CORES)",
+        "preco_de": 329.0,
+        "preco_por": 163.0,
+        "desconto": 50,
+        "cupom": "MELIZN",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3806655487",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-flyer-runner-mesh-bdp-puma",
+        "MLB-3806655487"
+      ],
+      "msg": {
+        "id": 204414,
+        "canal": "grupodepromocoes1",
+        "texto": "CORRE QUE NEM PUMA\nTênis Flyer Runner Mesh Bdp Puma (4 CORES)\n❌\nDe R$ 329\n🔥\nPor R$ 163 no Pix\n🏷\nUse o cupom:\nMELIZN\nCompre aqui:\nhttps://meli.la/1F8pHNM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/LMWwO-SbAbPo5kjolBXYLZ-1vavQovIkGF59-diEouZTWnb2xSb8lBzocv-JU9TyStPC7f9WXW2lSyPAm1xI5cHiFQ9mv24eJXB8lug6QOQd4eFfe31Cst3u8bXatift99zkTKxjxdcC7HBrxpg5oEGf7Pvh17LzfCFPKdhMuXZziJf0g36Ojgo1eqBkrWT0NQ-4sjvKbkhL2MIWKRC-O31SzMixXS-hwCdKH3TeCpSWnhbxx9PvMLUTPzbUdXHhjEuyouYA9TzjuGZuvm2TIe2PwSbsdZHnSgj-JnHmL1X0gQ4jxgyo12p7u0xOkzLj2Vt1vNaeXqswTmS-Rsa2yg.jpg"
+      },
+      "quando": "2026-12-20T22:40:36.745178+00:00"
     },
     {
       "dados": {
@@ -907,29 +907,6 @@
         "foto": "https://cdn1.telesco.pe/file/mT7L2-uAZKBx6ceUdH5mVJZO-Z_Wi-P9tbRnZT46dMWr3gbVkIJ78BtJRt_TcogDH0136QCzcIiwXy8xbYYpo9SacGHufOyu9w-pxxdoaPPOqPxtSMRQ2SEkzPDWeSagx1a3inquArJBsvGewjgl7rcu4U3D44C4CnOvQo0hgGN5Aqh0jKlp0dVIgVDJ0zNCPTdJBzxpXcPrqiW-ZnKxEOelzngdFdjinj-HSXANhVps5ujaI2S55wMRwuqo1S4bqw0rJw31PXEh34m9ifJgcY0CJdS8pYpLmkABDgy-XGahzfrKgYZM_aaYRq5VSz9uMS23B6-hlmExhpriSpO8nA.jpg"
       },
       "quando": "2026-12-20T21:00:28.663241+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 6 Camisetas Alpha",
-        "preco_de": null,
-        "preco_por": 124.0,
-        "desconto": null,
-        "cupom": "MELIZN",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4081012173",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-camisetas-mais-procuradas-alpha",
-        "MLB-4081012173"
-      ],
-      "msg": {
-        "id": 73923,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit 6 Camisetas Alpha\nR$ 124,00\nhttps://meli.la/2iDQ7jT\nUse o código: MELIZN\nTREINO PUXADO PEDE CAMISETA BOA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/s38PMogCi03l7SQ-pS_1w5-8zvGaQAaN7_RmGGyuPm043LZsFJ_I2NaIg2BTtF20hP9e3ZEVWUnTeecX41MiZd8hfuzXVDxCx0d_Yyo57jJ1VIN8oJRmGVL6IcfsgEk1JR2loCUQZkP90YksEkDAFDp-tkpeLxLzvBbqX0_IEDSljxkAW4sd6GRGjZj9LY7efdtKk76gKAz1v2HAtc6kebipKUv58PiCcPfyoaX4E_E36hMbz6ba64a2_IpM8_mBgIKhU-Heb6RoXnj6KNR5fmBuz8FygQxY50G2w9gPbvLXr4gzPBh1SjY8-AAgjaWxeFkKbmC72c4PRWF1kn1zVw.jpg"
-      },
-      "quando": "2026-12-20T22:30:22.092794+00:00"
     },
     {
       "dados": {
@@ -1923,6 +1900,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 5 Cuecas Boxer De Algodão Cordoba Masculino",
+        "preco_de": 120.0,
+        "preco_por": 56.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5202028964",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-cuecas-boxer-de-algodao-cordoba-masculino",
+        "MLBU5202028964"
+      ],
+      "msg": {
+        "id": 230428,
+        "canal": "lobaopromo",
+        "texto": "QUALIDADE É CORDOBA\n🩲\nKit 5 Cuecas Boxer De Algodão Cordoba Masculino\n💵\nDe R$ 120 por R$ 56 (-53%)\n👉\nhttps://meli.la/2SgwtD1",
+        "foto": "https://cdn1.telesco.pe/file/i1WtlZPURgP-dG6OafOYKhxm5kblJN5MFRKym_Et8OOnANxm2exctq2XMJsab8CRCM0rn0Xg2txDFkLH9wwW1keiwxmjr8i-9XnS5V56H3wG4dU_KFWaOijdKbboYA3dChyKZns2oeZBKQAzf-rvqKevOd0zAHU30aNFCQk_J5AXUY1EF2rv39kAnVJwnyUJ8pzgh82G7GIuRkv1fW54G5UGpWgFCtY7oDdU7yte4qoTMCMbhq6q3Jpf5UrThmsPf9_3TUwgyy23MQfV4pPHMALVCQlFUElTxjhlYgHe3zH6oRaF80kVTJOKjvQrgEVTXfTKaAvfKyq_ARlB-Cve2w.jpg"
+      },
+      "quando": "2026-12-20T22:40:36.745178+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
         "preco_de": 129.9,
         "preco_por": 49.99,
@@ -2055,6 +2055,29 @@
         "foto": "https://cdn1.telesco.pe/file/oGKF1jfJHkFBO9vkzXix5G7R-2va6fgw9Ay3m27ck8hjNf6lfPrASTbCvEPtwIe0nX8NeL9O--KBdbmuHgztkgbMj3STzRDXNGubkgA-unKZcFTCkZwtkzuX4egCjPD92ZOsGtg0zDyw74A5ppluKxs0gcpUyuQSqqCMxZknpnM4F8EO-RTiVmrkyDklw2GeTEm6dZigUdGI39srLEHq6vTqrVsqMzKAsE71BlLtSBVUmpLoHwfIkSVmObaysXkxvwTuZ3G_HXaz0RwPvwSFkHnTkkU8eNH0AL3sEpQCjwPvH4bVzNiIg1Xx4WPVEW0Jo3CblzrT8xiYntX8O1iZ4g.jpg"
       },
       "quando": "2026-12-20T18:10:25.262614+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Polo Aramis Masculina Basic Piquet Preta",
+        "preco_de": null,
+        "preco_por": 115.0,
+        "desconto": null,
+        "cupom": "MELIZN",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4013706753",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-polo-aramis-masculina-basic-piquet-preta",
+        "MLB-4013706753"
+      ],
+      "msg": {
+        "id": 73926,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamiseta Polo Aramis Masculina Basic Piquet Preta\nR$ 115,00\nhttps://meli.la/1Uy7ZQx\nUse o código: MELIZN\nPOLO PARA IR NO DATE COM ESTILO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/cCbJ3CH7zhXTxjBL34NJwurJ3cJ7m-nZQ7sATsTZUMSQ60KO2jrSxswOfup0zaw1EdIxHU-YIlaU8tQNC-UAMJRSsZBj_ehJ8HjG-2wkpGmhQaMFoOLOe_ml7IcFwZmn7PV5t-CN0vHTc3xnm5iN8d662bup3nAGAcCsVGWeAH-FeYxEcdvmV3p585jwO7mUjRZzoGZkm9IAxIn5ZpTnb500miH9_gVKLlsj1Dr245j9s8uq6dzqGAGImbv79G6sJlpu4BMc5yZ2FKWRhlZKy-SS7spsZx0J_xanUVKUJ0wxV39_pOV-wH45p1K8-wqnwBMwZOsaDlUt780J-g6U4g.jpg"
+      },
+      "quando": "2026-12-20T22:40:36.745178+00:00"
     },
     {
       "dados": {
@@ -2262,29 +2285,6 @@
         "foto": "https://cdn4.telesco.pe/file/RsiCU_rpOrEYKt5sLPtbF-1ZtmUy12egALAuIt5Uk17z5J5Zpb0ysvElsLyp3daKlfSeFgxo7rGj69PZStdoqLCsk6DmPNYEIcBYxOf-5JsWuyQ5ELGgKaXXGKcKczYLbh57rCW46UPaXRmF6GcUkXi3vY6aT-XuFZjmeWLlYthzX5J1fvVjjt2kc5Bk82eizTioc6NYVnqEru3g6dVp32fNByzv3TvPOHbK6fCGz6tr_KjPMxOn2OFnKDUjvY60qJeVHZYSfEvklZaw-6NOG5tz0Gf_b0CvmLMYEpIrUosGGB9DcnqjX97fRBH29CpyUYS-qLczZmJih_O5i4uqew.jpg"
       },
       "quando": "2026-12-20T22:00:25.646107+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 4 Cuecas Masculinas Boxer Cotton Calvin Klein",
-        "preco_de": 339.0,
-        "preco_por": 167.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU1110245428",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-cuecas-masculinas-boxer-cotton-calvin-klein",
-        "MLBU1110245428"
-      ],
-      "msg": {
-        "id": 230406,
-        "canal": "lobaopromo",
-        "texto": "ESSA É PRA EVENTOS ESPECIAIS\n🩲\nKit 4 Cuecas Masculinas Boxer Cotton Calvin Klein\n💵\nDe R$ 339 por R$ 167 (-51%)\n👉\nhttps://meli.la/1uinezp",
-        "foto": "https://cdn1.telesco.pe/file/HaPWC2KL3AtnFoOJ1HlbPjENaPBMdOrQWcpHXDonZoJI-1EySETr0Wq4g_zTuym5ZNLLpVNB26Zz-WUxj7wEDSdgxrvwGz9yzZmHjfMlUBqoM1sMOWtlhs87W6TtM8fLsthqyUrwsF1EB2xgVpBWzIdWk2u0r-49AVpHKXCgNhYwNjMsK8KbrptpluZ0lXjMPfMZyQmoVCVHeaup2if6p0TB-tODIB_-9Ep8RIDNBz2-RPbbpaCvlvnku9GYoIJzjEqfZGhJ7mSLJO_RNe-8kYubwPmPV04gVUlxuMixcVEfG4B0UkbKHu-dIi8jFTp1fNWJ1q3g_YehrdaIFDmJOg.jpg"
-      },
-      "quando": "2026-12-20T22:00:25.646107+00:00"
     }
   ],
   "fila_postados": [
@@ -2356,7 +2356,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB54552603": "2026-12-13T22:40:20.203058+00:00",
     "ml:MLBU3487064882": "2026-12-13T23:00:20.699977+00:00",
     "ml:MLB37007396": "2026-12-13T23:20:29.857474+00:00",
     "ml:MLBU3058722608": "2026-12-13T23:40:25.997079+00:00",
@@ -2686,7 +2685,8 @@
     "shopee:58253894256": "2026-12-20T21:00:28.663241+00:00",
     "ml:MLB70105255": "2026-12-20T21:20:26.000257+00:00",
     "ml:MLB54256212": "2026-12-20T22:00:25.646107+00:00",
-    "ml:MLBU6309835871": "2026-12-20T22:20:20.811775+00:00"
+    "ml:MLBU6309835871": "2026-12-20T22:20:20.811775+00:00",
+    "ml:MLB63335606": "2026-12-20T22:40:36.745178+00:00"
   },
   "threads_postadas": [
     "t01",
