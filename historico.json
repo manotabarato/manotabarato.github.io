@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46833,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505561,
+    "ofertasdodia": 505564,
     "cupomorg": 612,
     "tudonapromo": 115658,
-    "promodeal": 73614,
+    "promodeal": 73615,
     "grupotempromo": 240601,
-    "grupodepromocoes1": 204169,
-    "lobaopromo": 230054
+    "grupodepromocoes1": 204170,
+    "lobaopromo": 230055
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -45,7 +45,6 @@
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
-    "ml:MLB23930598": "2026-12-13T02:00:25.609489+00:00",
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
     "amazon:B07FN1MZBH": "2026-12-15T11:50:17.618633+00:00",
     "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
@@ -397,7 +396,8 @@
     "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
     "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00",
     "ml:MLB-4160515655": "2026-12-20T01:20:21.688781+00:00",
-    "ml:MLB61653700": "2026-12-20T01:40:45.291895+00:00"
+    "ml:MLB61653700": "2026-12-20T01:40:45.291895+00:00",
+    "ml:MLB43483575": "2026-12-20T02:00:38.031810+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -445,8 +445,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3421,
-      "aprovadas": 1946,
+      "lidas": 3424,
+      "aprovadas": 1947,
       "postadas": 122
     },
     "tudonapromo": {
@@ -457,8 +457,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3878,
-      "aprovadas": 2277,
+      "lidas": 3879,
+      "aprovadas": 2278,
       "postadas": 29
     },
     "grupotempromo": {
@@ -469,23 +469,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4049,
-      "aprovadas": 2100,
-      "postadas": 85
+      "lidas": 4050,
+      "aprovadas": 2101,
+      "postadas": 86
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6432,
-      "aprovadas": 3128,
+      "lidas": 6433,
+      "aprovadas": 3129,
       "postadas": 224
     }
   },
-  "ultimo_post": "2026-12-20T01:40:45.291895+00:00",
+  "ultimo_post": "2026-12-20T02:00:38.031810+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -493,32 +489,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Notebook ASUS Vivobook Go 15, Intel Celeron Dual Core N4500, 128GB, E510KA-BR808WS",
-        "preco_de": 7000.0,
-        "preco_por": 2299.0,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB43483575",
-      "loja": "mercadolivre",
-      "dado": [
-        "notebook-asus-vivobook-go-15-intel-celeron-dual-core-n4500-4gb-ram-128gb-emmc-windows-11-home-tela-156-led-star-black-e510ka-br808ws",
-        "MLB43483575"
-      ],
-      "msg": {
-        "id": 204094,
-        "canal": "grupodepromocoes1",
-        "texto": "BOM PREÇO NESSE ASUS VIVOBOOK\nNotebook ASUS Vivobook Go 15, Intel Celeron Dual Core N4500, 128GB, E510KA-BR808WS\nDe: R$ 7.000 Por: R$ 2.299 À vista\n💥\nLoja Oficial no ML:\nhttps://meli.la/1vYoKJj\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/B75ax16Ig4kkDIpwCZ7HKoANqg4ZlTnnsGyHNXojecjSQwgaSR_Dq9m3TmCbot7z9iHJ83v4Z2jXwjh50GlhvAqw5Jw9KSnPYYdubNxviTHP2giZsTjkbXBUUVbaFIOyV_fWI1MFK7sbOH2rkh2TvMRoOqNknRYh8KkrnGL2QbDFmPfKSVKS4qL_XMAXZJIYz4qetaBlGWqKUuEztMjYstgwr1RWZF_mEqwyBAuMR0aZ-Lis0Vg794z9wbY0wAZ8tG-SsMWlzSVtu9YKSgNJ2yzs8FzHX1Ms8SNC8xLBD9dHlTCAyLsSG8Bo6t3-emnCyC99b-E6smAznT8RYO-7tw.jpg"
-      },
-      "quando": "2026-12-19T21:20:21.018898+00:00"
-    },
     {
       "dados": {
         "nome": "Whey Max Titanium x Dr. Peanut (900g)",
@@ -831,6 +808,29 @@
         "foto": "https://cdn1.telesco.pe/file/Zny0Bf_s1E1lND1tWoCkrHnTmy_G_SrtdawQDOsYXnkvRfwe34FFlRgMV0SJ7dphOw4g-kmPEm6fGaaajm-2YZ-wsWkv7KuAXbzWZpkHhzFr0oc6YZ_gi8nEToNoKq-D0oWmQ-Zrqjpm3c9MMrguuleUtUoPqGMnT3BYkidFE6-5EAsFGqULg0PQNNJB_FVuGC7eez6ic_wWhwh70I-L76SK9-d11aRk-pyfGgCBgiMqTW9OK26Xt7Ehs1a1lLAVoOUsnKV8PUV4QZB7yXrhV0reZVkx9sjIyM62zbRGdx3hVrmCVHXIKywFRq32Qnhi-6uzbgDVu1zKShYDFUumdg.jpg"
       },
       "quando": "2026-12-19T22:00:27.318495+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Furadeira Martelete Elétrico Profissional 2 Baterias Bivolt",
+        "preco_de": null,
+        "preco_por": 252.44,
+        "desconto": null,
+        "cupom": "MELINOCARRINHO",
+        "descricao": null
+      },
+      "chave": "ml:MLB-6537633188",
+      "loja": "mercadolivre",
+      "dado": [
+        "furadeira-martelete-eletrico-profissional-2-baterias-bivolt",
+        "MLB-6537633188"
+      ],
+      "msg": {
+        "id": 73615,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFuradeira Martelete Elétrico Profissional 2 Baterias Bivolt\nR$ 252,44\nhttps://meli.la/32Q5DhC\nUse o código: MELINOCARRINHO\nMARTELETE PARA FURAR CONCRETO COM FORÇA NA OBRA\nTem cupom e achadinhos na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/GBcqIz2W0j5UBJcY0E6_XRmtBU_xtOJ6b8WPNtCre8h5zR3Xf4ck0g5HepVVscOiLo7L32ciQFdB6ibisYc0xRbhR3IfJNsVOHsZqZTq6-AmjBVOys48Nh5l-3c7Phuve5Tfxv8R1UXyljZdgma644s6U6E6ulh8yKs_d1bm44YPKBvntWjtM-rHHR9VD_HOENqGylixb9_IjqstxnMCDKbqmDtSuRRv8E5LOwvbYVm8KT6gvEIMQqJxhKD5DrhVAC7D4PowyoThEffHdKIu_QeucIGCyEZ_Y8BNU5-Hq3Z2PSy_rpX7XXeok1xgwUqqBuyVhR8K4lOip_aUffi5ow.jpg"
+      },
+      "quando": "2026-12-20T02:00:38.031810+00:00"
     },
     {
       "dados": {
@@ -1259,29 +1259,6 @@
         "foto": "https://cdn1.telesco.pe/file/hZI0WiR0TX3dZQFt-7fL70vzIOO3FbpH-iDz-t_-21iYRDBWvQMVEpKRBZEuPI3C6dZyaZaU_upUYTfWiI30bMENj--3LbNc7zlpJW4HZEv14QvdMXJ2gJx6Mvaf40GreLiLdJDanp6EsQZMBEe9bzS0PT1NpFxu7mC3WTQyQYGrx2O3SepQqYzZ5G3woRx4IEGUZDzUbXQYfpWkBPwPE7Q9jTbNjPyMQp8udgv5JM-A1ZIuTN6hdI5Xc0ntigM_ZiZMiZ0_nlqiiRXvC8BKjhn8hYnwwB5Ldb6ikAdWE-FDMAL-Nx8GGZDRqtAtY04YRPF28ipcpSfGKvpjGgFGJg.jpg"
       },
       "quando": "2026-12-20T01:40:45.291895+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Feminina Poliamida C/elastano Esportiva Slim Fit",
-        "preco_de": 89.0,
-        "preco_por": 36.0,
-        "desconto": 60,
-        "cupom": "MEUVALE",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4761059127",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-feminina-poliamida-celastano-esportiva-slim-fit",
-        "MLBU4761059127"
-      ],
-      "msg": {
-        "id": 229945,
-        "canal": "lobaopromo",
-        "texto": "MUITO BOA PRAS LOBAS TREINAREM PESADO\n👖\nCalça Feminina Poliamida C/elastano Esportiva Slim Fit\n💵\nDe R$ 89 por R$ 36 (-60%)\n🎟️\nResgate o cupom:\nMEUVALE\n👉\nhttps://meli.la/2bmHNGf",
-        "foto": "https://cdn1.telesco.pe/file/cDkpTJznNPagDMqrLDsUj51OoviL-3wPIa6v6UTjdHztK_Clc_xJM9Vl3ry7Z1W2NXyWakh5SpARjpoVBv_tz19Bc2pw4aQyJiQF--VBysU0EAzT_a-i3voiyjzD5qtpV7AmbR6qXUfbE2T-K9rFmPADY47Mya_o1-8DMzDcyzq1_D8ydKkedF6_G8DOB7Pvd3BiXTP4vTgKmSPudfUiz2BsAzkUHdf-_IgagUySB-IC9WmOFI9OIW9KWUTlRFyKok2JKVUe_Xclc1pLKUzcO5wosTEg4AaEJSh4AU4-FATc0doktX2n9OS2mhrfUTEcVguD8-XpPepmPHXVl3w9jg.jpg"
-      },
-      "quando": "2026-12-19T19:50:23.440331+00:00"
     },
     {
       "dados": {
@@ -1882,26 +1859,6 @@
     },
     {
       "dados": {
-        "nome": "Cadence Grill Elétrico Click, 1200W, GRL200, 220V",
-        "preco_de": 199.0,
-        "preco_por": 97.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FXBL52J6",
-      "loja": "amazon",
-      "dado": "B0FXBL52J6",
-      "msg": {
-        "id": 505367,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCadence Grill Elétrico Click, 1200W, GRL200, 220V\n❌\nDe: R$199,00\n🟢\nMenor preço dos últimos 16 dias\n✅\nPor: R$97,00\n🔻\n51% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0fdqwGHj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/EGhCqgYVYn06HYvzAQbEt87EssXYlwTTxBP39cqXWl_tAvjyLVyd7T8UHWU0kndW655OSVOXMSllcj0Qq3IA0iM258cJdaIxdEhYikuLMIdyFLojqtl9UNOoxrwWph9R9A3rMXxR9EoybGUf85mSZCGZqZK8r0d8zFVRsAJUJCom-QofonPiTJFdm_EqjcpGt0ck5z8_tLS67xH6HJXHfETalSLDMxjd_lIdJrSY52dN05Rph-KrnQ3QTddNf_pAFQlx6R50ZxdNKwb0jOeJmC-NoGVWwYm4dYLpJH4SPkhmCMqZjwYlCqJ10w781mAI7VpCprYOCaYf1IUpq1KvBQ.jpg"
-      },
-      "quando": "2026-12-19T20:00:24.422350+00:00"
-    },
-    {
-      "dados": {
         "nome": "Air Fryer Britânia 8L Redstone Visor Glass BAF80A",
         "preco_de": 499.83,
         "preco_por": 284.91,
@@ -2169,6 +2126,26 @@
     },
     {
       "dados": {
+        "nome": "e o bife também",
+        "preco_de": 104.99,
+        "preco_por": 72.32,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DLHKMDBY",
+      "loja": "amazon",
+      "dado": "B0DLHKMDBY",
+      "msg": {
+        "id": 230055,
+        "canal": "lobaopromo",
+        "texto": "TROCA ESSA AÍ QUE NEM O OVO AGUENTA\n🍳\ne o bife também\nFrigideira Rochedo Stone Pro 26cm\n💵\nDe R$ 104,99 por R$ 72,32 (-31%)\n👉\nhttps://amzlink.to/az0ePPSj6r8rt",
+        "foto": "https://cdn1.telesco.pe/file/bWUEmbuqoqwGzpAlKdH4d_rDp9KDwyJHqW6Xp_89Kt4tiisaJG8Uhj1FGd2BLVcWGzsJnkAx03FqecnLZw_8xe2f2DBqt-qTDAlLYNuoUJV7u5F2HziVg22LrseamYHl7cduxQs80UjgMA82VYrXLN7Y3MrP575mLffAopvPMYeOcZQivXuhbHNzWoynSpacEkJ5q_DIKuNoVGWv7qheTS_BBATXpnYUODHjrSVltyYkaqoi9nPFfNxOLh0YrbHKfc1jRZXdxUACQeFgDm-HbRVCNSQZk_FSd-YCZ_YAzBDxHPWJcUv6Cz6SBIUWRLcLglaWB0WF1-P-LWiUNavDIA.jpg"
+      },
+      "quando": "2026-12-20T02:00:38.031810+00:00"
+    },
+    {
+      "dados": {
         "nome": "Gran Turismo 7 Edição Padrão PlayStation 4",
         "preco_de": null,
         "preco_por": 105.0,
@@ -2272,6 +2249,29 @@
         "foto": "https://cdn4.telesco.pe/file/SbPJOxnYMwwrJ1i3VxPKDRqZiDImMQD1dKMsubQMghCsymnMTJw_Xv3y9uz0WEnxxwMs_iJ-OrYtF88kzbGoXjWjSDwMZtuvTtxKZm5b6Gd60yyxAvElcB_DpxNFmPCJ7m99MGc_zX4ud6qKGrVdeCuHECJzXzsU4HGYS3hn-Qk-KgKwQOvIksJY28_ASvoBpqAWsQNOO8YfoGv7CbthvPOz7ZnwCyKof8yQPv3atenn3uLBWIG4Pp97icySeYH6mFRIhNcuzE_x7Ft4HyLuZ2Gdt42khcwKPQoP17Keqxz_TsZQ827jQI3T0OZ86kvZK_Io76hpKjAyWWZkvLshug.jpg"
       },
       "quando": "2026-12-19T23:20:21.177361+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Capas de Almofada Natal Bordadas em Suede 45x45 - Decoração de Natalina",
+        "preco_de": null,
+        "preco_por": 49.8,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23999033068",
+      "loja": "shopee",
+      "dado": [
+        "1008979804",
+        "23999033068"
+      ],
+      "msg": {
+        "id": 204170,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nKit Capas de Almofada Natal Bordadas em Suede 45x45 - Decoração de Natalina\n🔥\nR$ 49,80\nhttps://s.shopee.com.br/6L6v9K5bst?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/WefgbPzf9ZfBUCOn5-ZXDulofPQZEludPxBP3B7aYoBthy-7NyfOITQdmVF0Wwx4OywtrbqPe_flBM1i4vLKR-X7iTar9sZE4zRUmRbh366kLD-sQ1ElFYcUbf50MEVD3p0PhuxNaoWG5ag8jK_uXPzOsINQCNH0XjTJ8IZN6o9vysL3weLAJZAgD2UdL1VE9be3fz1sPkAnGoDzDOeSlGTvObQ_k4vV68ISnsBKxfOBvnS3gIu6B2BkhelluUD4g8yvbq3mFslWQ-myZqzOt_AEuGj4fx96qtwDukdsa02vytEYAiMuMlclTDs62o0Y29BU2Z-Fdhtl2VO6yh6fpg.jpg"
+      },
+      "quando": "2026-12-20T02:00:38.031810+00:00"
     }
   ],
   "fila_postados": [
@@ -2332,7 +2332,6 @@
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
-    "ml:MLB23930598": "2026-12-13T02:00:25.609489+00:00",
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
     "amazon:B07FN1MZBH": "2026-12-15T11:50:17.618633+00:00",
     "ml:MLB41760982": "2026-12-13T03:00:21.678633+00:00",
@@ -2665,7 +2664,8 @@
     "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
     "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00",
     "ml:MLB-4160515655": "2026-12-20T01:20:21.688781+00:00",
-    "ml:MLB61653700": "2026-12-20T01:40:45.291895+00:00"
+    "ml:MLB61653700": "2026-12-20T01:40:45.291895+00:00",
+    "ml:MLB43483575": "2026-12-20T02:00:38.031810+00:00"
   },
   "threads_postadas": [
     "t01",
