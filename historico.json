@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46833,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 505550,
+    "ofertasdodia": 505556,
     "cupomorg": 612,
-    "tudonapromo": 115656,
-    "promodeal": 73610,
+    "tudonapromo": 115657,
+    "promodeal": 73611,
     "grupotempromo": 240601,
-    "grupodepromocoes1": 204163,
-    "lobaopromo": 230044
+    "grupodepromocoes1": 204166,
+    "lobaopromo": 230045
   },
   "postados": {
     "amazon:B0GTRNTYDH": "2026-12-13T04:20:31.407896+00:00",
@@ -44,7 +44,6 @@
     "ml:MLB-7069019464": "2026-12-16T01:00:16.785457+00:00",
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
-    "ml:MLBU4398970403": "2026-12-13T01:20:28.402510+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "ml:MLB23930598": "2026-12-13T02:00:25.609489+00:00",
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
@@ -396,7 +395,8 @@
     "ml:MLB85063602": "2026-12-19T23:20:21.177361+00:00",
     "ml:MLBU5608062836": "2026-12-19T23:40:22.444250+00:00",
     "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
-    "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00"
+    "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00",
+    "ml:MLB-4160515655": "2026-12-20T01:20:21.688781+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -444,19 +444,19 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3410,
-      "aprovadas": 1940,
+      "lidas": 3416,
+      "aprovadas": 1944,
       "postadas": 122
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1868,
+      "lidas": 1869,
       "aprovadas": 370,
       "postadas": 13
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 3874,
+      "lidas": 3875,
       "aprovadas": 2274,
       "postadas": 29
     },
@@ -468,23 +468,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4043,
-      "aprovadas": 2095,
+      "lidas": 4046,
+      "aprovadas": 2098,
       "postadas": 85
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6422,
-      "aprovadas": 3119,
-      "postadas": 222
+      "lidas": 6423,
+      "aprovadas": 3120,
+      "postadas": 223
     }
   },
-  "ultimo_post": "2026-12-20T01:00:25.692190+00:00",
+  "ultimo_post": "2026-12-20T01:20:21.688781+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -492,32 +488,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Chunky Feminino Casual Marrom Sola Tratorada Dia A Dia",
-        "preco_de": 199.0,
-        "preco_por": 106.0,
-        "desconto": 47,
-        "cupom": "SEMPREMODA",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4160515655",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-chunky-feminino-casual-marrom-sola-tratorada-dia-a-dia",
-        "MLB-4160515655"
-      ],
-      "msg": {
-        "id": 229964,
-        "canal": "lobaopromo",
-        "texto": "DÁ PRA LEVAR MAIS DE UMA COR DESSE PREÇO\n👟\nTênis Chunky Feminino Casual Marrom Sola Tratorada Dia A Dia\n💵\nDe R$ 199 por R$ 106 (-47%)\n🎟️\nResgate o cupom:\nSEMPREMODA\n👉\nhttps://meli.la/1j1K8ka",
-        "foto": "https://cdn1.telesco.pe/file/e3G41vmgwOSS91wncmLPE-Moz-7VRkjEDqgZhhOCvC7kI_n6eaZOzHHfwhb8SkYuBXjTsKhq-N0PkzT3vGLoi04uc_B6cAA2bT0xRy-9FbgrQNQL7YagGm4oX_Byr0V8PPYgP9sRUQ251N4YW7ilXHya3OwlVjL-4WegDfzgQomi2GpVXqIEy0nrw5qwDSO7iUN1ifjAiVl614OgsOCtM5GYTtkR70Gt1tdbaGL-iBfI2ogQUzbd_dJGXA_ZZSoi2_z51GnDagh4RWeDFILT1ojdlYPhHNnVBeWWzeqLao672ieV_Nvi2vm1nZb3m9bz72jd_Z3zjMNUF1vD8MFTiw.jpg"
-      },
-      "quando": "2026-12-19T20:50:23.733081+00:00"
-    },
     {
       "dados": {
         "nome": "Tenis De Crossfit Masculino Under Armour Tribase Cross 2 Se Cinza",
@@ -612,6 +589,29 @@
     },
     {
       "dados": {
+        "nome": "Taça Boca Torta  de Vidro 600ml 15x13cm para Sobremesas e Decoração",
+        "preco_de": 203.33,
+        "preco_por": 54.9,
+        "desconto": 73,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:50818435964",
+      "loja": "shopee",
+      "dado": [
+        "1802348245",
+        "50818435964"
+      ],
+      "msg": {
+        "id": 204164,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nTaça Boca Torta  de Vidro 600ml 15x13cm para Sobremesas e Decoração\n💵\nde:\nDe R$ 203,33\n🔥\nPor:\nR$ 54,90\n> COMPRE  AQUI ↓\nhttps://s.shopee.com.br/2BHM8fiI7J?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/rN8_bq_syNVlBukbvRd_-VDkpC1lDEN2W06iq81jjL12l3--yt13bQgpumsc7GCDiKApbHEZngaduKL02EvBqTkkveZgSKdAkSa9bcZhj_uHT2e5pNeQv1FnUdnW_iO3u0L_Hsfpz1KKVNjZqX576F4bwU4hNt6JkRm26PdnAAohL9C7prPBM5tx-jY_xYjlUE4lqDHJqiSKC-ramE_coRYyiycpUn8RllBEWQz6EfZyFN0KTrdwZzTyvyOPBPFFOttGX4aj3I1tisYYpIOxEHaa4kciCUk_jGiE548w0BrQbjSgR39SJVILrnIPWBWDarUqRIfS8s9Cq6vWT3cQHw.jpg"
+      },
+      "quando": "2026-12-20T01:20:21.688781+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 02 Chinelos Femininos Estampados ou 1 Par Azulejo – 33 a 39",
         "preco_de": 49.95,
         "preco_por": 19.98,
@@ -632,6 +632,26 @@
         "foto": "https://cdn1.telesco.pe/file/cYnuoYMln70Z_UVQoXTNFqF9Wtouksh6jjka6OTAhc3-KNGgtK1jT26pmNbeUVLuAT-uAkRPYYD5GWbS-DIoUjy3pgM_z4ROQs59UrC2SIbb6ev5_JwUNAjrGp8b3n-hkO4sWHfgnORz-AmHMB0JRnrM7TSEfJpX6PICsyqbUCzX-DuV1kGrOGw6yXAkXp2TgtSDNu3fkfEa9_lKppJeXSjrdMET-rJ_zqoxe1hX521hiqJi4SEYpK5aMW9oEW4XoHLHShyw_Om3ZaqpnbapVEjYixImMwJUhkAxLekre5cOOEJlt7p-SyYi0eZ2SeJAMyq18YHNyReoy15gCMVU9A.jpg"
       },
       "quando": "2026-12-20T01:10:23.179817+00:00"
+    },
+    {
+      "dados": {
+        "nome": "e o dentista sabe",
+        "preco_de": 272.47,
+        "preco_por": 114.44,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09DCZWN1K",
+      "loja": "amazon",
+      "dado": "B09DCZWN1K",
+      "msg": {
+        "id": 230045,
+        "canal": "lobaopromo",
+        "texto": "ESCOVA MANUAL NÃO DÁ MAIS\n💈\ne o dentista sabe\nEscova de Dente Elétrica Philips Colgate SonicPro 10 Bivolt\n💵\nDe R$ 272,47 por R$ 114,44 (-58%) em 3x\n👉\nhttps://amzlink.to/az0sTEl7glSN8",
+        "foto": "https://cdn1.telesco.pe/file/aKvHwsdDg0jZCCybK-Sp1eckhMimU7H5j8PTAkX_1cwsYzYSkF38uxGohhQS14pW-bkabz8HhnUIxDFnQUX-QGCI0QSG0-ayMbWwtrqRBdojDvagCMI_NAw6tMHKcFBoSdjzYXEvvWMnrzymWniX_-aCACjSCj7Aer6lkuB3SvY4v_C1XAHd0cgRIAO6LL8PfREeGRNGonYHefr5Nq11f0ykXcVdSu4dYdA3nizsUscs0gXWjBk7FNJy71pcjUNXapwp6hAgLR_KT-wPTz541cv8P_w2CJkLgQmdvWSr1odwpTJttwmktcBXrwIQjmeOATyyHB0DfWZlN8mqgHkQoA.jpg"
+      },
+      "quando": "2026-12-20T01:20:21.688781+00:00"
     },
     {
       "dados": {
@@ -810,29 +830,6 @@
     },
     {
       "dados": {
-        "nome": "Calça Legging Canelada Feminina Academia Sem Costura Fitness",
-        "preco_de": 89.99,
-        "preco_por": 50.15,
-        "desconto": 44,
-        "cupom": "MELIGARANTE15",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4045715621",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-legging-canelada-feminina-academia-sem-costura-fitness",
-        "MLBU4045715621"
-      ],
-      "msg": {
-        "id": 229933,
-        "canal": "lobaopromo",
-        "texto": "CADÊ AS LOBAS DA ACADEMIA?\n👖\nCalça Legging Canelada Feminina Academia Sem Costura Fitness\n💵\nDe R$ 89,99 por R$ 50,15 (-44%) no pix\n🎟️\nCUPOM MELIGARANTE15\n👉\nhttps://meli.la/1vtTRaK",
-        "foto": "https://cdn1.telesco.pe/file/KxYJ20bu1oHJk7W0jFh-EaV9BvOgnUGxDc9GEQD9ZvvGMNfC8nVh73n4kwa3-uEw33P_vvuxLO-PkxQtJZJcT2t4NCLjrd-M9fMO1tO4LtZc55Xa6cGQNFU9IUMi8G0uvi1xvvJeVGiRY_xNOZLZspDCPAofRmtV4qbh3qAAL7HMfzKuf1ptpAi41Wm4ocaRQU87_yQZEhynIVELxMp71epXdjTdDVbDZgVqSRMjdxX7IuclcNS10uktDP6HsrD92fLGgNaBPVX0iUtceMCxD_cQcltAwkwbjDlIdCK69hnem1tvplWhPBup5v27JA00UfEKb0p3SZpjkHzF9OQ1sw.jpg"
-      },
-      "quando": "2026-12-19T19:10:24.612636+00:00"
-    },
-    {
-      "dados": {
         "nome": "GameSir X5 Lite Controle para Celular USB-C, Gamepad Mobile para Android e iPhone 15/16, iPad Mini 7, Joystick com Hall Effect, Turbo, Plug and Play, Controle Gamer para COD Mobile, Genshin, Minecraft (Verde Mostarda)",
         "preco_de": null,
         "preco_por": 144.0,
@@ -985,26 +982,26 @@
     },
     {
       "dados": {
-        "nome": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
-        "preco_de": 899.0,
-        "preco_por": 507.0,
-        "desconto": 44,
+        "nome": "Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
+        "preco_de": null,
+        "preco_por": 749.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB51435621",
-      "loja": "mercadolivre",
+      "chave": "shopee:58275252194",
+      "loja": "shopee",
       "dado": [
-        "monitor-gamer-samsung-essential-s3-24-fhd-120-hz-hdmi-preto",
-        "MLB51435621"
+        "1929663743",
+        "58275252194"
       ],
       "msg": {
-        "id": 229931,
-        "canal": "lobaopromo",
-        "texto": "TELA NOVA QUE VOCÊ MERECE\n🖥️\nMonitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto\n💵\nDe R$ 899 por R$ 507 (-44%)\n👉\nhttps://meli.la/2uCnZWR",
-        "foto": "https://cdn1.telesco.pe/file/PKaxJRHA6AS5MmrxIgyrSAhdIJLi8Lhc4SK5t04X1a0wIX3_JFDd7utTlXA5wRnTozr_nbFNioaSr-AAheWMFQwThpxgM9uGImURUkkY81f_0oGnIVc4Je23hP59XlAHbiB2urA2X45FFYyn4ZvSXHwb-_T-cjH_iPxUv5V9AM1Xu3yUfk7UdR4LyuyI7LJUdaxli91dCdCtIR0MAmQNu5SX63859E8GG1llxfOx0no7Ky4kEXdfoP8A5XbCcef0HJeQ_wgU511Z_qM2M9enqgHaVfRpxoBzfDcbmtWqbC_tk3-zJSQ8RfwjOszWGcEIrOfvldE95bJvcpcYHUTFlA.jpg"
+        "id": 505555,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMonitor Gamer TCL 24G54 24\" Full HD Branco Bivolt\n✅\nPor: R$749,00\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6L6v6jV32W?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/SFcjeZc4wnEsuXg_YGJzbO4TQ9e_65ugqVZzt1tRPb_3Lg9iqHHEkl0VBoNrdR7cv1YJL8rwgMNRHlWsYOJt_3LDQmHLPbGpdjHy9JVYCSjJjJeOpr5pjA5-46b6wQfCmtvVKHZUuh2b4x2goiPBS99Mhsl1_PQXPRsYdgprPKdcfctsYLBbYSuW8fxNvJEHxaUKLe5B0wNSkLaM_XWDJzjSflAPZ7-0RCTcV-5JokaG0Nxmy_1MCRHwPa4MjFaFI0mRp-JQg2X_m6TJxSYfVaKluikHrECHyczryIBhwEv5I5gGYg7GcK7EMxvBCAOfBRY7oSyFtnas-dpmlR7rng.jpg"
       },
-      "quando": "2026-12-19T19:10:24.612636+00:00"
+      "quando": "2026-12-20T01:20:21.688781+00:00"
     },
     {
       "dados": {
@@ -2185,6 +2182,29 @@
     },
     {
       "dados": {
+        "nome": "Capa de Almofada Natal Bordado 45x45 - Árvore Sino Floco de Neve Verde  Sofá",
+        "preco_de": 73.24,
+        "preco_por": 52.0,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:44084313527",
+      "loja": "shopee",
+      "dado": [
+        "1874955246",
+        "44084313527"
+      ],
+      "msg": {
+        "id": 204165,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nCapa de Almofada Natal Bordado 45x45 - Árvore Sino Floco de Neve Verde  Sofá\n💵\nde:\nDe R$ 73,24\n🔥\nPor:\nR$ 52,00\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/BWHlC6Zj1?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/AXktLOObLUTOwVHHA8I40tx8c2OuAHzxJHcj-fRBbdUzuhzQMVWAzDkTs999koHcO_4Vzd3qdMKDshVMxd-xV4w6POV9fOuIOIisnl-iD4ddvkJ9KxHPBbU6OJ7rwhRugMMwMX_OrHwT609mMSy4QFqQH2YhJBUH9Q9zSrlCDM2N_P8wGzjmnAKPoOiNu1RikkgjJx6w6G-62acHJUiG8JrBGvjVaFBTJcy-vFM9T3zrlfkEnk7kdHY4My9-EBW_BpJpAAImfwcM-I7SmT5JWiB2WEU5B8ZKepKzAbaQKLT4LEbvZcEk_BmtP1YUuI2iLxeFp_ceJ7IBCsjhVcvCfw.jpg"
+      },
+      "quando": "2026-12-20T01:20:21.688781+00:00"
+    },
+    {
+      "dados": {
         "nome": "Varal Retratil Parede  Recolhível Retrátil  Roupa 30mt + Ganchos",
         "preco_de": 70.28,
         "preco_por": 49.9,
@@ -2208,63 +2228,46 @@
     },
     {
       "dados": {
-        "nome": "100 Polegadas Tela para Projetor Bettdow, 16:9 Tela Projetor, HD/4K Nítida Sem Reflexos Tela de Projeção Portátil, Ideal para Ambientes Domésticos, Escritórios, Flexível e portátil",
+        "nome": "Notebook VAIO FE16 Ryzen 5-5625U Linux 8GB RAM 512GB SSD 16\" IPS WUXGA Cinza Grafite",
         "preco_de": null,
-        "preco_por": 42.75,
+        "preco_por": 3297.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0H3432DXL",
-      "loja": "amazon",
-      "dado": "B0H3432DXL",
+      "chave": "shopee:58214650471",
+      "loja": "shopee",
+      "dado": [
+        "688161501",
+        "58214650471"
+      ],
       "msg": {
-        "id": 505546,
+        "id": 505551,
         "canal": "ofertasdodia",
-        "texto": "💥\n100 Polegadas Tela para Projetor Bettdow, 16:9 Tela Projetor, HD/4K Nítida Sem Reflexos Tela de Projeção Portátil, Ideal para Ambientes Domésticos, Escritórios, Flexível e portátil\n🔥\nPOUCAS UNIDADES\n✅\nPor: R$42,75\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0e5P5Hcc\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/lsQ18BhnV3UFQRZ7LnZAciFXnU8QpvR0Jycjn2YDMRKEdB_oVHFWZ4a3PIKVXJaCbGXAfQEFTDBcyhDK-2mS5x-qToQIL7W_YCPLmytA70xGIbAD3I7O33CmO-003Bs6S37v78OjTpNFlQ2vY3SPrJmLjMKQnTjMLO2O8DlM2fE1RH1c-c6E-PDuM7dGKJ0mNB1BrobS5NagWQJalvREGwsso4PPn1pmhQe3ajUiTcxNX_pi-gs1Jr_JiPgW_yOVqSlf6ZCrnzPlN7Mmus6pFDiM5if55xJ_H_d1t2CJpkbWrM6m1l63YbXeSQphIeJqBfZBc80BzoXtBPh96TOjTw.jpg"
+        "texto": "💥\nNotebook VAIO FE16 Ryzen 5-5625U Linux 8GB RAM 512GB SSD 16\" IPS WUXGA Cinza Grafite\n✅\nPor: R$3.297,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2LamKoPDSj?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/tojSwSyztURVS9f0pVF7RKBsFVmYrTChQzWQumdLeTFTRTMngzvf9BlfRIqucpSGrkNE5Qfv4O0fD6Mlf0CEQfLhT8hhja1a3aUiCynVSxCoF0wGWXp-NWHNOC_-7ND_hqNKPxp7o_ENlFhqRIGKaZ5J52GCkg-ChCggZO3-hvAUOCnQiktdNgSGxVWrURk2YHDqz7KCvWmlz8S1UjJoHNR_QghDJoMxFa6p9r6e_g3ync4Ec7S0Qp1PUzt3A-qQ8hmnIAHWZDujiRqvbeRE6fC7tp60-p29TrGPLTNBjyMHA0z7f12ZBKg09IPxzqw_UY84kIs_tlOwLC2hZVsqJA.jpg"
       },
-      "quando": "2026-12-20T01:10:23.179817+00:00"
+      "quando": "2026-12-20T01:20:21.688781+00:00"
     },
     {
       "dados": {
-        "nome": "Panela de Arroz Elétrica 1L Oster Bordô (OPAN310)",
+        "nome": "Webcam eMeet Nova 4K para PC",
         "preco_de": null,
-        "preco_por": 135.0,
+        "preco_por": 176.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0H34PP13B",
+      "chave": "amazon:B0CY2C7H6S",
       "loja": "amazon",
-      "dado": "B0H34PP13B",
+      "dado": "B0CY2C7H6S",
       "msg": {
-        "id": 505549,
+        "id": 505553,
         "canal": "ofertasdodia",
-        "texto": "💥\nPanela de Arroz Elétrica 1L Oster Bordô (OPAN310)\n✅\nPor: R$135,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0hfABKtX\n220v:\nhttps://link.amazon/B0hfABKtX\nhttps://link.amazon/B0gfQPaeV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "texto": "💥\nWebcam eMeet Nova 4K para PC\n✅\nPor: R$176,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0bTBJ9DN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
         "foto": null
       },
-      "quando": "2026-12-20T01:10:23.179817+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Motorola Razr 60 256GB 12GB RAM Azul Marinho",
-        "preco_de": null,
-        "preco_por": 2898.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0F8LJSC9B",
-      "loja": "amazon",
-      "dado": "B0F8LJSC9B",
-      "msg": {
-        "id": 505545,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMotorola Razr 60 256GB 12GB RAM Azul Marinho\n✅\nPor: R$2.898,00\n🟢\nMenor preço dos últimos 20 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B06kGSOCx\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/FbIx8CI3Zs8MmjyE3kPpF0wg-JFZtFm_c5zPdMc8m8zt5sk0E42oTZ6Lp75t1c_vyIbwF9g3kHwpQF0UlexeNtgkyoSalXjvBIl5MXe9bwlKIAvq1PN099waN4tp-8J-7PPQnT2doWf8Oi8BdIibo7ReeqQWw3IrMirwEAThhfP-9Q5nOWMr84ulJvOYo2bXJWK1Q3-VKUDdLd4YNtQaTl2t1zkSX6KbfdjY5z41dQzKFO2-hC9f56xi9Uaxj0llu2w3wI7d026HIb0UQF0p7ZaBApKH4_Bf0GMSXmWH3qrIv8D5iB4KM-5bMhHlNbH3ofv0rvo1swwcEeQqiW5j2g.jpg"
-      },
-      "quando": "2026-12-20T01:00:25.692190+00:00"
+      "quando": "2026-12-20T01:20:21.688781+00:00"
     }
   ],
   "fila_postados": [
@@ -2324,7 +2327,6 @@
     "ml:MLB-7069019464": "2026-12-16T01:00:16.785457+00:00",
     "ml:MLB-5857442960": "2026-12-16T12:40:20.390500+00:00",
     "amazon:B0D84WRDBB": "2026-12-15T14:40:15.952711+00:00",
-    "ml:MLBU4398970403": "2026-12-13T01:20:28.402510+00:00",
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "ml:MLB23930598": "2026-12-13T02:00:25.609489+00:00",
     "ml:MLBU5183707509": "2026-12-13T02:20:30.699141+00:00",
@@ -2657,7 +2659,8 @@
     "ml:MLB85063602": "2026-12-19T23:20:21.177361+00:00",
     "ml:MLBU5608062836": "2026-12-19T23:40:22.444250+00:00",
     "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
-    "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00"
+    "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00",
+    "ml:MLB-4160515655": "2026-12-20T01:20:21.688781+00:00"
   },
   "threads_postadas": [
     "t01",
