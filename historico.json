@@ -46,7 +46,6 @@
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "amazon:B07FN1MZBH": "2026-12-15T11:50:17.618633+00:00",
     "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
-    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
     "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00",
     "amazon:B07LFFGZ93": "2026-12-17T16:40:31.228676+00:00",
     "ml:MLBU3460372802": "2026-12-13T11:20:18.917813+00:00",
@@ -398,7 +397,8 @@
     "ml:MLB79391475": "2026-12-20T04:40:33.637331+00:00",
     "amazon:B0CMQW497D": "2026-12-20T09:00:27.807060+00:00",
     "ml:MLB47090831": "2026-12-20T09:20:32.586837+00:00",
-    "ml:MLB22897142": "2026-12-20T09:40:20.211040+00:00"
+    "ml:MLB22897142": "2026-12-20T09:40:20.211040+00:00",
+    "amazon:B07WXYXDF5": "2026-12-20T10:00:26.074467+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -424,7 +424,7 @@
       "desde": "2026-12-10",
       "lidas": 1230,
       "aprovadas": 606,
-      "postadas": 2
+      "postadas": 3
     },
     "achadinhos": {
       "desde": "2026-12-10",
@@ -481,12 +481,8 @@
       "postadas": 231
     }
   },
-  "ultimo_post": "2026-12-20T09:40:20.211040+00:00",
+  "ultimo_post": "2026-12-20T10:00:26.074467+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -494,49 +490,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Death Stranding Edição Padrão PlayStation 4",
-        "preco_de": null,
-        "preco_por": 59.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07WXYXDF5",
-      "loja": "amazon",
-      "dado": "B07WXYXDF5",
-      "msg": {
-        "id": 160572,
-        "canal": "nerdofertas",
-        "texto": "➡️\nDeath Stranding Edição Padrão PlayStation 4\n✅\nR$ 59\n😱\n😱\n🛒\nhttps://link.amazon/B01DvQDpw\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/QtYIhtEDFBTSvCzKGYQIDKx6Zwdtl5P2Vr4Qj1ejzecqmD_uT6k_sdu1zR5om6ZfhrMI7A9ZX3nIL2rRIJuY5ORXR7W19OHzuzt8MK0L7e-OkigvQ-FJgkJcGVplBM4s6D50I_wfn-MzneBxxfOHPbDy0Z9x-mQ0sRgjudpIPenbm1D_kVlKULIUEW8o6AImtH0zBztek5dXxXKz91bU6PJfsyKDb9h70n8iFm25hLP3s4xVzz1cNvOdjMfGufn7PzVDl4vYJteEDpUqlQIVfhEmmHBVJYtnTCjsOXrIMawNlfUoD0G345ztNOyR54siCJs9zMKuRvaixQTnB7jFyg.jpg"
-      },
-      "quando": "2026-12-20T09:00:27.807060+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Hada Labo Cleasing Oil Gokujyun 200ml",
-        "preco_de": 94.0,
-        "preco_por": 52.65,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07ZD6R4QK",
-      "loja": "amazon",
-      "dado": "B07ZD6R4QK",
-      "msg": {
-        "id": 230089,
-        "canal": "lobaopromo",
-        "texto": "TIRA ATÉ A MAKE DE ONTEM\n🧴\nHada Labo Cleasing Oil Gokujyun 200ml\n💵\nDe R$ 94 por R$ 52,65 (-44%)\n↪️\nSelecione \"Programe e Poupe\" na Amazon\n👉\nhttps://amzlink.to/az03kCPlNN5wu",
-        "foto": "https://cdn1.telesco.pe/file/IN4--Ntu0U6w24TzF7zo0rGMBFQMqclu3bes9y_o8M73fbU5rXgZ7lBwchbTZJi6S4EsvqI-wIn6VXJEeeBGBk7oQ2cM_btYXcyOQ-eioPpo1x8-JKnHMTWpGVgahlWZrGPgsYlXcsT2t4PGg6t1Cpqnjp2vKKetb3W4raVaiWybSff9n8vL3IgWRGTGky9yAd35RTXnFQWXLSW5L4O273nQz346DcjnvSzPg7TIx62YSDjuGvv3HcCxEd03lnyek1Ki8vBok4vSIluysiKqNq2nM5oM19N-YX2oWONLICzzLV_mcYAGBqENfIclUUodSsAawiGFeRHhkc48kbkn3A.jpg"
-      },
-      "quando": "2026-12-20T04:00:23.148622+00:00"
-    },
     {
       "dados": {
         "nome": "Perfume Joop! Le Bain Feminino 40 Ml - Selo Adipec",
@@ -642,29 +602,6 @@
     },
     {
       "dados": {
-        "nome": "Suporte Metal Para Banheiro Peças Preto Fosco De Parede Kit5",
-        "preco_de": 180.0,
-        "preco_por": 119.0,
-        "desconto": 34,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3981481049",
-      "loja": "mercadolivre",
-      "dado": [
-        "suporte-metal-para-banheiro-pecas-preto-fosco-de-parede-kit5",
-        "MLBU3981481049"
-      ],
-      "msg": {
-        "id": 230087,
-        "canal": "lobaopromo",
-        "texto": "ESSENCIAL PRO SEU BANHEIRO\n🧻\nSuporte Metal Para Banheiro Peças Preto Fosco De Parede Kit5\n💵\nDe R$ 180 por R$ 119 (-34%)\n👉\nhttps://meli.la/2f2cw4U",
-        "foto": "https://cdn1.telesco.pe/file/JQ6Cja6y1iFK9ohxYyt8mOnA3DbIfNf7kOPbt8PXKJwomFyn0xNQiHbt5i98PzIB0XtJhEy_0bnDxIUZ0yaew5gHymkt7785RGs1kfhsVtXXBLlpGLgdD0AWHCbid_bsN3xHIWf4Cdh1mQEVlmhBUOPROb78gFbJxJC_cn37alMuGpcB-wogSeHFTkEDchgJ2woQDH5R5jZu_-cbjq_TrWBlFXQJISjU1tbeWSWE-hyE5s91WFJMhcuLHv0yS1ntSIl6IG7aeaH3ZVUJuQjOkdFI-p9UHwq9Y3aFoQbO6j3EMZM-fYPmsHR4yMieqJGeFUVyzYLj4A0sEzrbQnHTbQ.jpg"
-      },
-      "quando": "2026-12-20T04:00:23.148622+00:00"
-    },
-    {
-      "dados": {
         "nome": "Celular Smartphone Realme C73 256GB 8GB Verde",
         "preco_de": null,
         "preco_por": 1139.0,
@@ -685,26 +622,6 @@
         "foto": "https://cdn4.telesco.pe/file/WkR-LIqTn8BpkA_r96m9H7fKDnqAD2KwDJDQMpn6jyI9NggmymXvyq6CJHHDzsyhtHAUqdChM76Pi-zWbGtF4S61odJO1AosGQ5j0hoyrQeQJNWQvtqnU2cgW2mtgYPWBXCoCNLeQ_UFY9fmevAviSUcr0maf5G1Y1JEkuWYG_Hp_wZVzZWKvuowVgHOBwTQpB9311fMLTCYYHCC8SEWYf10R9ynHk4m3qRvHSxThb_o8U9xVQzIFkKdxnQUcktnJtIAi1LgjZFXAbHAWKbxDqjJ_b_BqUgC9GRN9Rgs0WCckIcX-PB4BW0geQXvhfEKZxk6XTQx8qZOKXOEVaTR4w.jpg"
       },
       "quando": "2026-12-20T04:40:33.637331+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pote de Cotonetes Hastes Flexíveis 150 unidades",
-        "preco_de": null,
-        "preco_por": 9.97,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B00EIMPZ1A",
-      "loja": "amazon",
-      "dado": "B00EIMPZ1A",
-      "msg": {
-        "id": 230090,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE ACABA COTONETE TODO MÊS\n🧴\nPote de Cotonetes Hastes Flexíveis 150 unidades\n💵\nR$ 9,97 (Mínimo: 2 un.)\n↩️\nSelecione \"programe e poupe\" (cancele quando quiser)\n👉\nhttps://amzlink.to/az0jUJcZDVgZv",
-        "foto": "https://cdn1.telesco.pe/file/uWPkerYkg1j7EOze2ikBvLJqOOdKh9MacCoo9ocY3Y1dzT075mvrLlp_qPoebiOmhbS_R2gXEcalPtI-t0O7jP8UrrYVhz3EL1TKTr1PxjC3VIjuBnzylV5-jzcCO3io3xOX8U9q4fd2Vu15wZ2SLrmJomwuAE5zb3PApjkYAvbVh18lPzwqbD3cFjgMNN5EcONpEHEvvCHXn-xBDmDGGTY11KiggtfaW8w54lB4ul9-9GCVa2dq-C5VYX0F-1lkQNrHc8f1wmsVHujR2SU_7RuEHgYDOwC-ius4hGSR5geL_91a0IWREyEfZVd_GfSSXKzpQyY8xgXv8HhUtTpFGA.jpg"
-      },
-      "quando": "2026-12-20T04:00:23.148622+00:00"
     }
   ],
   "fila_postados": [
@@ -767,7 +684,6 @@
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "amazon:B07FN1MZBH": "2026-12-15T11:50:17.618633+00:00",
     "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
-    "amazon:B0FTFVQ3SN": "2026-12-13T10:00:20.102058+00:00",
     "ml:MLB68777247": "2026-12-13T10:20:25.689776+00:00",
     "amazon:B07LFFGZ93": "2026-12-17T16:40:31.228676+00:00",
     "ml:MLBU3460372802": "2026-12-13T11:20:18.917813+00:00",
@@ -1099,7 +1015,8 @@
     "ml:MLB79391475": "2026-12-20T04:40:33.637331+00:00",
     "amazon:B0CMQW497D": "2026-12-20T09:00:27.807060+00:00",
     "ml:MLB47090831": "2026-12-20T09:20:32.586837+00:00",
-    "ml:MLB22897142": "2026-12-20T09:40:20.211040+00:00"
+    "ml:MLB22897142": "2026-12-20T09:40:20.211040+00:00",
+    "amazon:B07WXYXDF5": "2026-12-20T10:00:26.074467+00:00"
   },
   "threads_postadas": [
     "t01",
