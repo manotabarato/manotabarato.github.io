@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15863,
+    "achadosdotb": 15865,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 506114,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 73983,
+    "promodeal": 73984,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204462,
-    "lobaopromo": 230513
+    "lobaopromo": 230518
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -78,7 +78,7 @@
     "shopee:20997608223": "2026-12-14T15:40:18.894686+00:00",
     "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00",
     "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00",
-    "ml:MLB-4307047663": "2026-12-14T16:40:27.567639+00:00",
+    "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
     "ml:MLB54497519": "2026-12-14T17:00:21.268168+00:00",
     "ml:MLBU3827063446": "2026-12-14T17:20:20.948943+00:00",
     "ml:MLBU3756851628": "2026-12-14T17:40:20.070849+00:00",
@@ -420,8 +420,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1443,
-      "aprovadas": 428,
+      "lidas": 1445,
+      "aprovadas": 429,
       "postadas": 6
     },
     "nerdofertas": {
@@ -462,8 +462,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4247,
-      "aprovadas": 2517,
+      "lidas": 4248,
+      "aprovadas": 2518,
       "postadas": 30
     },
     "grupotempromo": {
@@ -480,17 +480,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6891,
-      "aprovadas": 3401,
-      "postadas": 252
+      "lidas": 6896,
+      "aprovadas": 3405,
+      "postadas": 253
     }
   },
-  "ultimo_post": "2026-12-21T03:10:24.495460+00:00",
+  "ultimo_post": "2026-12-21T03:30:46.136123+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -498,6 +494,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
@@ -549,6 +549,26 @@
     },
     {
       "dados": {
+        "nome": "Adaptador USB Bluetooth 5.4 para PC e Laptop",
+        "preco_de": 149.99,
+        "preco_por": 41.0,
+        "desconto": 73,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FQGS3GYP",
+      "loja": "amazon",
+      "dado": "B0FQGS3GYP",
+      "msg": {
+        "id": 15864,
+        "canal": "achadosdotb",
+        "texto": "💻\nAdaptador USB Bluetooth 5.4 para PC e Laptop\n📉\n73% OFF\nDe R$ 149,99\nR$ 41,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/rox\n✨\nTecnologia Bluetooth 5.4 mais recente\n✨\nDesign compacto e plug-and-play\n✨\nGarantia de 18 meses\n✖️\nNão compatível com Windows 7 ou versões anteriores\n✖️\nNão suporta sistemas operacionais macOS ou Linux",
+        "foto": "https://cdn1.telesco.pe/file/ahofyCoeVShcs9iXaQH_YESdUIfiVyrSwEYcUZdWkQiYEFijqLp8q38_PceVT5aUKbJWtZ5BA4craYEQREK63jPI3Pj7rz5Si03O22vzaArJK_thbECAvYwxDSC_givSMT1mhWr1U4FhT6F8yodGYQfljumCu6WOZJU-7DtBvhgsdB5CSIl1U1qvo5Vq8ozgJxKw60Os-s8nKxXUN0CCNGvR_tu8Vl-KUvOynMdvyQW668oLIgdU7XWavLOjRDJmjJBBsDN8QWgXJveQbmI_swrKbeJyrQfpZfKAzuN6LICkMvQ2kOztfeJWBhUtAU3C2EFhAZTFFCVYSPWJxU25oQ.jpg"
+      },
+      "quando": "2026-12-21T03:30:46.136123+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fone JBL Wave Buds 2",
         "preco_de": 450.0,
         "preco_por": 279.0,
@@ -592,29 +612,6 @@
         "foto": "https://cdn1.telesco.pe/file/vFq6IyMJhX7MY55bxSVqYeQAMrSQ9l2BRDx2i3_OgoF9WDFqWfu2FawLsuO_fgjljYzRfK64vNSA4g0SRtU8uOKMAsX_plxvkrw6EwzPjFzPlW3hWkjMox9Jl-92b5WgaKMJbIvNpl8wmNiXdYqPrKaoVMGvheu8U77WuBX7VotDcupS5eGhTS13FNKM7YiNmaKirFjE87lRmzp5_nOK56NLhJo5ZN2MLsVBJXK2DtGxfO-7ZnRLlddsfhAcVzWkL_dRprItvenuS8OltHsTm5eLu47sg1nH1X8HcOBxIgVOmWuVH_mkreFCdwqOP6bCEU_5DF3piss4ShclQRftVQ.jpg"
       },
       "quando": "2026-12-20T22:50:28.481620+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Olevs Relógio Masculino Original Preto Aço Quartzo 3678",
-        "preco_de": 310.0,
-        "preco_por": 138.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3407537279",
-      "loja": "mercadolivre",
-      "dado": [
-        "olevs-relogio-masculino-original-preto-aco-quartzo-3678",
-        "MLBU3407537279"
-      ],
-      "msg": {
-        "id": 204373,
-        "canal": "grupodepromocoes1",
-        "texto": "ESSE AQUI TÁ ELEGANTE DEMAIS\nOlevs Relógio Masculino Original Preto Aço Quartzo 3678\n❌\nDe R$ 310\n🔥\nPor R$ 138\n🏷\nAtive R$ 10 OFF no anúncio\nCompre aqui:\nhttps://meli.la/2v5MeAU\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn4.telesco.pe/file/PXn3iag19UNV4uf1NMgFy_J-nSaD5e8ZJ_cOLESeTOhoXhq-uFMIt_6cJsJlSGqZVI-P-HWSISkPXKgehZ54GgP0ui0u9sDdungR8BglS2HYXKdOlbB9yEKIcdWqGmUlF9Z_GPptjZdclECmHjebiIyMyPpIx7RixaMkK1p44_YzgtbT8DXOmAIppDiLl1sOfAvqFZl2OPQEoD5ENIqYC9jtE732gjiHR7ijgDafYPtPh26rgVOCQYd_kA7SuNG262Cl-RykohigQYgmCKqA-2NlzpQWCy7-2IydGI-S3CeV5Tzqs1bk8OxMd5UQU7o3ZBYWonl73ACBW0ZLxsCl_Q.jpg"
-      },
-      "quando": "2026-12-20T21:20:26.000257+00:00"
     },
     {
       "dados": {
@@ -764,29 +761,6 @@
         "foto": "https://cdn1.telesco.pe/file/XA-zEw6rysgMXOGmXl3AUBMoRgVPBXoCfsYPvc3AO8HjoLX6aSoetuSrOur1sIsOG6pNN5I7qQFUneMq25spaPoUplDXOB2gla7o7HtuZvr9S7h7nyxvdRSqCvVed0zhCTpKa-SVVCWqcuON8lBmZ_zo3o2fLYDFm4VjiqvjTxlggHaIOr5146IYWhX2nYhuG698fSXUpV0i5lJV8GTjVmx2t6ocHt8RrbDPCmbdyKJhBQxT4SaKf4evxHwucnYV4BvFeAeyBVyPratVLmokzYSuDrakaFZQIE7GjgnF-fOLn_DBZ-pohl_jcB5lphEPKsu_b676mwXlVu8YpbSgIQ.jpg"
       },
       "quando": "2026-12-21T01:30:24.269963+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Philips Gamer Evnia 24 LED IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
-        "preco_de": null,
-        "preco_por": 521.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:47869012796",
-      "loja": "shopee",
-      "dado": [
-        "344381236",
-        "47869012796"
-      ],
-      "msg": {
-        "id": 46849,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor Philips Gamer Evnia 24 LED IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS\n✅\nR$ 521\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/5VXpq27aGm\nhttps://s.shopee.com.br/2VuEGWIrqI\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/Ll5Us3jz38CZfvL1bnIF3Dq1ckPHYYkTq10RI1D6Pv7mybFsCR3oYRtp-zX45guh-3FCAzBqbWtf5tA5oNo0VgZv_lzhQIQTIKpjkp5JtL_F837ZsywkBl77farYVXx99JNECnd79mgzzRHf_fGI7zHfNAzeHeXokKxAE3ZY73Ak46SLUW7qbHtR5uypnIrNmYR-WpZTZoap-L1s52eL3u7Qclhi_Tth1Kw_m0iLYVWilCO8mfFHvh1rW1a5YtOoGXt1kJ1MaJla3hsjxexKHEdM63HA3m8CR--7U594u8Uqk7wu_MV1XyVpeAj8uVkmg49TZm8cS0Ku_2s2uO0W9A.jpg"
-      },
-      "quando": "2026-12-21T03:20:25.570634+00:00"
     },
     {
       "dados": {
@@ -1054,6 +1028,29 @@
         "foto": "https://cdn1.telesco.pe/file/cpZTwxhAjzrwCPQWwgrHHsj5y2R1sw3alUvlIznxRKn0Do3o5Bo0uh7MxuPyGjdonoF4N71kyrbN6jSvMXC5bI7hNBWMAz10Saax1XyGszussVKDQxfb1Aifq7tXPGKq4eXu00CgVeXsFqIZyIbxb_Chf_LSaSZzSHK1GgXNThU2bys_R2JbdJ5NufxZ60zIGE2KztutE69Oo-pm39MRgsBekvo3mqbID2DE0D1C0Ij-YfkizyjvX5NOFYsYopmMzyokqevujuuWUwSTO17Wif5TywDBKesTtEFdIlIFDeUQNKtpe3NlTGCZNey_El-wJIkqTzdZ2sPeu06-4ixuWA.jpg"
       },
       "quando": "2026-12-20T22:00:25.646107+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone de Ouvido Bluetooth QCY HT05 MeloBuds ANC TWS 30h de Bateria IPX5",
+        "preco_de": null,
+        "preco_por": 259.1,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19897574",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-bluetooth-qcy-ht05-melobuds-anc-tws-com-cancelamento-ativo-de-ruido-40db-tecnologia-enc-com-6-microfones-30h-de-bateria-ipx5-e-type-c-cor-preto",
+        "MLB19897574"
+      ],
+      "msg": {
+        "id": 73984,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Bluetooth QCY HT05 MeloBuds ANC TWS 30h de Bateria IPX5\nR$ 259,10\nhttps://meli.la/2AS3TcU\nFONE SEM FIO QUE ABAFA O BARULHO DA RUA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/I86GGxed0Qr4R83XMyDx5ZYdHw8gBaeTdup_SbKk1YywKMKviclY088ukmXC48pjR3LMJ6XNdgRiLQPNq6gLKViabNwaiEwCdz0Vn0tCf4joWNPn0A2VrxSSSO8EpCjRCkSqTr-DPEqGryJxMFCqkvoiLi3Cck1uGrtOhfPrgxHOe7i7SMlOeqGOKwdn0WxH0uXgp66wvubb4LqRTMh-tJOVefnZWqX_Zvkv9d3JVu8VtQ7HMRh2LYCSHeX2eWjiIdgSednjgrWyp7u-mbCZkgYU9-JbpS97PtKvzf7YRvf9kdoE7LX3dDVhs3-GT9-v8XLX9dYbZI1yGsYueoQwaA.jpg"
+      },
+      "quando": "2026-12-21T03:30:46.136123+00:00"
     },
     {
       "dados": {
@@ -1614,6 +1611,29 @@
     },
     {
       "dados": {
+        "nome": "Monitor Philips Gamer Evnia 24 LED IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
+        "preco_de": null,
+        "preco_por": 521.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:47869012796",
+      "loja": "shopee",
+      "dado": [
+        "344381236",
+        "47869012796"
+      ],
+      "msg": {
+        "id": 46849,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor Philips Gamer Evnia 24 LED IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS\n✅\nR$ 521\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/5VXpq27aGm\nhttps://s.shopee.com.br/2VuEGWIrqI\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/Ll5Us3jz38CZfvL1bnIF3Dq1ckPHYYkTq10RI1D6Pv7mybFsCR3oYRtp-zX45guh-3FCAzBqbWtf5tA5oNo0VgZv_lzhQIQTIKpjkp5JtL_F837ZsywkBl77farYVXx99JNECnd79mgzzRHf_fGI7zHfNAzeHeXokKxAE3ZY73Ak46SLUW7qbHtR5uypnIrNmYR-WpZTZoap-L1s52eL3u7Qclhi_Tth1Kw_m0iLYVWilCO8mfFHvh1rW1a5YtOoGXt1kJ1MaJla3hsjxexKHEdM63HA3m8CR--7U594u8Uqk7wu_MV1XyVpeAj8uVkmg49TZm8cS0Ku_2s2uO0W9A.jpg"
+      },
+      "quando": "2026-12-21T03:20:25.570634+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mouse Gamer HyperX Pulsefire Core RGB 6200 DPI",
         "preco_de": null,
         "preco_por": 109.0,
@@ -1703,52 +1723,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 2 Camisetas Aramis Basic",
-        "preco_de": 499.0,
-        "preco_por": 199.0,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5952546794",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-camisetas-aramis-basic-lisa",
-        "MLBU5952546794"
-      ],
-      "msg": {
-        "id": 505944,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 2 Camisetas Aramis Basic\n❌\nDe: R$499,00\n✅\nPor: R$199,00\n🔻\n60% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1279uHw\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rAiUwLvCv-U4CbUduqdEzJBkQrVc5Cb2Oumjg79oFToWy27Bvj_AqTq2qGyHBa8qmIyId2QlgLZXw6i5lHah3o5JGJMAKM-Y3HhXyqBvpKq0wMgHsM8ZUdit9IdV9L6v0pnObuX2XqVm8HPofifMybTosco6-Z_M2OE0Y_zqha5X9nbRCfOeUaTETm-nJuf5YIxSZ_iRPnVy8g6gw4p3MNVp40nHyOcyClubECzyHUE7d6npsANj6QE5d7Pcbztj-4epuGY0gjIUhDSfHKa5GQ5MeLRRGysZNLZU7s4eCega6xWZnA85liVHveuy2vxAKDZZX3rC3LphevuyrSoaSg.jpg"
-      },
-      "quando": "2026-12-20T21:30:22.674342+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mini Compressor Digital Portátil para Pneus",
-        "preco_de": 159.0,
-        "preco_por": 45.83,
-        "desconto": 71,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB57490795",
-      "loja": "mercadolivre",
-      "dado": [
-        "mini-compressor-digital-portatil-bomba-de-encher-pneus-bola-inflavel-para-carro-moto-bicicleta-com-calibrador-de-ar-preto",
-        "MLB57490795"
-      ],
-      "msg": {
-        "id": 505945,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMini Compressor Digital Portátil para Pneus\n❗\n❌\nDe: R$159,00\n🟡\nPreço comum. Já esteve R$45,83 em dez\n✅\nPor: R$61,00\n🔻\n62% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2qyPUn3\nDe R$159 Apenas R$61 À vista Vendido por Loja Oficial no ML Clique no link:\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Qugj0DQw4-3jYUYPwn3zqJRWN7G97HfEuBkFZvNutDD2n8HkKf_kR6ZsGgVtjjzmGzdMItQRKM-ESgt6mP0xF-YV7Fc1xPuqBkbn5t2doIvYX-qAZQoDnWd-BBZh05SOMIR2YM9ETpLGCgWIHy5x_mPCRaLYH29wnG0JUSTBJ3uSW5hTg_iB6Vz9XG3x3f2cO0oeMajj_RqBgskFQjrN923GVW0aCYKubP0FUSvu0eHwTLEXavB4NgcECS1_cxTUES6yPAErzycMVMW6rXfW5EBv63FjVuHHazx4o1TJ9t0tLzi0ODIBKLkBqyQnnsau8HK4q6jEZcN6RqdTXyzqbQ.jpg"
-      },
-      "quando": "2026-12-20T21:30:22.674342+00:00"
-    },
-    {
-      "dados": {
         "nome": "Aparelho De Jantar E Chá 20 Peças Oxford Unni Solara",
         "preco_de": 499.83,
         "preco_por": 228.0,
@@ -1812,26 +1786,6 @@
         "foto": "https://cdn4.telesco.pe/file/DxOOyiVv9sITyGJ60vJF6zUny-wPnIanidRYl3HcvWsdcSpHw12GhekHjmMCfEA3KbwtTxOk-hVi6U9YY6WVwpTgo5ccEsVnV17-YZIZg02oLnaarjJQTZq2mhcm5kyL4q-oZgUTHl_7N-UuqOkqma-IqZzLuVJbE6Y02D0IpT9KDqjIJ9nVRPGpCn2K3UkVaQ0AnSPs3ElweOS-CscK0N3US1itTvmCg-Uxdohdv63L1joww8an8KLGMysjqi9KDyP7ayruz2-IpWVYoD0uVntjmCk2bXpopf2GbOfXK6nATU3v_lAQH7NGyC5Tuq3We466q4hc1d54sruVssCupw.jpg"
       },
       "quando": "2026-12-21T00:40:25.811534+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Water Cooler Gamdias Chione E4-360 V2 Preto ARGB 360mm",
-        "preco_de": null,
-        "preco_por": 386.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GRBWKY4W",
-      "loja": "amazon",
-      "dado": "B0GRBWKY4W",
-      "msg": {
-        "id": 73897,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nWater Cooler Gamdias Chione E4-360 V2 Preto ARGB 360mm\nR$ 386,00\nhttps://www.amazon.com.br/dp/B0GRBWKY4W?tag=bsc034-20\nTEMPERATURA SOB CONTROLE NO SEU GAMER\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/ekQ794hoLFOqLwzCd1zV8be0vKR48kzfAnngsM6jdRTQj6AX0SKNJomOixuGuA2QqFM0d_2t8EhE0bGLeMfwq1lQp48mpgCuofNFRo6QK67CN_YEbi5-ZSRLFoCjz-WNkS5AIJtqljZw0q5M2Wl7XwxhtHGXqZuJ00U6UBFjDf8du9zn6bwGyLfbwGJyguEh1JhIkAis8gDNNFFDztiUJaWkF9d0-WXLS8KgqvRZC0WNg2AhitmtSZ7GebdX95e3D6e5U_hNqC_ZNCKEptHbcF6QXdjy2o0ZkI8QjGpBuWrMe2ML-Wxte5ll4GbRIzWl8_GTk3WpDxQN7DTswkuoDw.jpg"
-      },
-      "quando": "2026-12-20T21:30:22.674342+00:00"
     },
     {
       "dados": {
@@ -2182,6 +2136,29 @@
     },
     {
       "dados": {
+        "nome": "Jogo De Panelas Cerâmica Antiaderente Indução Gas 10 Peças",
+        "preco_de": 789.0,
+        "preco_por": 465.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3544454559",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-panelas-ceramica-antiaderente-inducao-gas-10-pecas",
+        "MLBU3544454559"
+      ],
+      "msg": {
+        "id": 230517,
+        "canal": "lobaopromo",
+        "texto": "RENOVAR SUAS PANELAS VEIAS\n🥘\nJogo De Panelas Cerâmica Antiaderente Indução Gas 10 Peças\n💵\nDe R$ 789 por R$ 465 (-41%)\n🎟️\nAplique o cupom da loja\n👉\nhttps://meli.la/1iSN62f",
+        "foto": "https://cdn1.telesco.pe/file/I0UqvmG_-kljl9KZLA0B-BAKH6BIq6ke_-PHUiIK-TZTYCKADzbnoSi0KZem-YVRabWO6NliSNYjam1S_XOjz2Iwf73K19scJx6Xy7IF3nOuoRtEcJZAmraG8GCYMJLjQR6Mnxp1Wj_c2KFecXbKdGulCw087WFIpoBgwHseleZe53STOqWWDeJTMqEc74XQgoPVpYkPFHiTqRxgGIveClalhwF_pfs_VR37WiRQb3X0gP5hnoPA21vatScJczR4RANGFlmjUewKRBnxBjLDKK1IEnAiUfKFOo33PqXvxMxhbp_iQ_Y9sAHTBkEsrcoQeMEq0kk0WzfFe4_WzwWBEg.jpg"
+      },
+      "quando": "2026-12-21T03:30:46.136123+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Puma ESS Small NO. 1 Logo Leggings Feminino",
         "preco_de": null,
         "preco_por": 77.0,
@@ -2259,6 +2236,29 @@
         "foto": "https://cdn1.telesco.pe/file/a2Aar76j1Q9Sa5oJvMpYzHfwn95xYWbyoW-cGRKURPYayzYpKBX0Qmxqh_66nYFbJ1BZzC4o25etOGgYX5xa_d4HrZ6ZXv1ZhJzJvFwR__p2jd_YyOnHYGLTPt4G_-Ne4A5p1T65mgxIR90jIVgHU_IL8aj1hirQZ1gipyMtQTC_uk3MrJCxbAJE7wXeL4R3DU_Na7389ATBn6Wb2J22AqY1VyV-qMaWkd7gGOx7Y3WAfYiS5J9Omnw4zDwXxGPnlsdZUqXXMn6zQSCA2wxCy3ZlBsb4hkd6PMRW_qZKNjFh3K2OUT5Biex2SrrBj_E4sxtO6qqS-I7tKIQje8Kt-g.jpg"
       },
       "quando": "2026-12-21T03:10:24.495460+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Frigideira Cerâmica 24cm Antiaderente Indução + Espátula",
+        "preco_de": null,
+        "preco_por": 39.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6143169964",
+      "loja": "mercadolivre",
+      "dado": [
+        "frigideira-ceramica-24cm-antiaderente-inducao-espatula",
+        "MLBU6143169964"
+      ],
+      "msg": {
+        "id": 230516,
+        "canal": "lobaopromo",
+        "texto": "SEU OVO NÃO GRUDA MAIS\n🍳\nFrigideira Cerâmica 24cm Antiaderente Indução + Espátula\n💵\nPor: R$ 39\n👉\nhttps://meli.la/2WF2UZb",
+        "foto": "https://cdn1.telesco.pe/file/I-eNv7dzQ5jrqdUwLMGR0rhTAFQ5xempy02naj1eU6fU2fQlm_1tSB6rFT2EL8e0pauGNJ8fRuNJaFDL3mRJSakummovTd9U5Jeb9etC638BFtXcmJWFFgurX34boKn3rs97Q8TbtldwbO8nZc_zkEErcUmo9X5WuI3qfGa1lz3ABnfZXpf3HQ-KDqVplZjrwIlJT06Kt5EnTQ6kzIoFXU3346MPsWM-D8uIrnMJE5X9-1-19heZIhemy8XM1G8SYsgXiLGMgrQrSsio1X4aXYexfudjdSSVNPbyXnHdIputv7f7Rie9S0IxnlSivD4dO4XjdMrjNkZyw1I9wSqcrA.jpg"
+      },
+      "quando": "2026-12-21T03:30:46.136123+00:00"
     }
   ],
   "fila_postados": [
@@ -2354,7 +2354,7 @@
     "ml:MLB80630141": "2026-12-14T16:00:19.803893+00:00",
     "ml:MLB29010359": "2026-12-14T16:00:19.803893+00:00",
     "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00",
-    "ml:MLB-4307047663": "2026-12-14T16:40:27.567639+00:00",
+    "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
     "ml:MLB54497519": "2026-12-14T17:00:21.268168+00:00",
     "ml:MLBU3827063446": "2026-12-14T17:20:20.948943+00:00",
     "ml:MLBU3756851628": "2026-12-14T17:40:20.070849+00:00",
