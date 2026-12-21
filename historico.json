@@ -14,8 +14,8 @@
     "tudonapromo": 115761,
     "promodeal": 73980,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204460,
-    "lobaopromo": 230486
+    "grupodepromocoes1": 204461,
+    "lobaopromo": 230490
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -402,7 +402,8 @@
     "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00",
     "ml:MLB80245753": "2026-12-21T01:30:24.269963+00:00",
     "ml:MLB61642416": "2026-12-21T02:10:39.239616+00:00",
-    "shopee:53471480969": "2026-12-21T02:30:32.089244+00:00"
+    "shopee:53471480969": "2026-12-21T02:30:32.089244+00:00",
+    "ml:MLB-6823087460": "2026-12-21T02:50:32.671755+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -474,23 +475,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4340,
+      "lidas": 4341,
       "aprovadas": 2280,
       "postadas": 96
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6864,
-      "aprovadas": 3388,
-      "postadas": 250
+      "lidas": 6868,
+      "aprovadas": 3389,
+      "postadas": 251
     }
   },
-  "ultimo_post": "2026-12-21T02:30:32.089244+00:00",
+  "ultimo_post": "2026-12-21T02:50:32.671755+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -498,32 +495,13 @@
     {
       "loja": "shopee",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Estilo Urbano Trabalho Dia Sneaker Runway Masculino",
-        "preco_de": 140.0,
-        "preco_por": 72.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-6823087460",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-estilo-urbano-trabalho-dia-sneaker-runway-masculino",
-        "MLB-6823087460"
-      ],
-      "msg": {
-        "id": 230475,
-        "canal": "lobaopromo",
-        "texto": "BARATECO DEMAIS PRO SEU PÉ\n👟\nTênis Estilo Urbano Trabalho Dia Sneaker Runway Masculino\n💵\nDe R$ 140 por R$ 72 (-49%)\n👉\nhttps://meli.la/2zQfbMm",
-        "foto": "https://cdn1.telesco.pe/file/gRmjPJPnkxvYv6E1Dmi0jz92NHRly2HCa1FzdWvkgxgnqKPfIDtipPefjSbmTtjt4M6ihS0VSRGwKtrb2I8saaPwdxcRqyQfSChmpOirOQKvZMiaK87_kmbODDxSpsqtEQbN0DSbciBA0FXDDIuo55UhkQqri7mrW34lxDb0_Hconm3OejVLrJ6O0dAPei-ctP1dLC6Nu4vvUjPl6KZ4u57dxm8ivSmyr-huSPotE1g7iZO6VXCpuUxrZXJZUNbnw0Qce_J1f4cYOFtztKkgUqQCgWONatDAc94bNgF4lmR620wQ0TlTw_oA3VY8Xm17v-F6pnmBRAaxiPFqjqC8nw.jpg"
-      },
-      "quando": "2026-12-21T01:40:22.591029+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Casual Camurça Conforto Polo Wear (3 cores)",
@@ -618,29 +596,6 @@
     },
     {
       "dados": {
-        "nome": "Pasta de Amendoim com Whey Protein Dr. Peanut 250g - Bueníssimo",
-        "preco_de": 38.0,
-        "preco_por": 21.9,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB28052040",
-      "loja": "mercadolivre",
-      "dado": [
-        "pasta-de-amendoim-com-whey-protein-dr-peanut-250g-buenissimo",
-        "MLB28052040"
-      ],
-      "msg": {
-        "id": 230370,
-        "canal": "lobaopromo",
-        "texto": "NÃO TEM COMO COMER SÓ UMA COLHER\n💪\nPasta de Amendoim com Whey Protein Dr. Peanut 250g - Bueníssimo\n💵\nDe R$ 38 por R$ 21,90 (-42%)\n👉\nhttps://meli.la/2J1rALH",
-        "foto": "https://cdn1.telesco.pe/file/O_eBfyEAXYeb1jdPzTgN5ABXpCo6kuMZEPnN7MaQZ6SqxZeFJ9n0u2dEYEXRMcUGk9eH_NuwSykwGPyVCldk5Ty35K9uL2o3iGrYHCdxLpMEXiUajUITvHNiELqPITGjZCtXhG24rqHdT11rL0Kj0lc8hmizpl85Hews45Prpb_MbJUnpH8tP3SN74fRdYTuGdxBXFVeKifDG-466HYhlzT3VAy4ryB73XZWFbLYkXYxNEF7qv44U1CM1L27Z70dbGI14jB6690DxGmPPRlkWJhlUutmnhkifi238oqrVUnzcN1cdgtONrfA4HVrmsAujieThu71fvh2JbgYONgrXQ.jpg"
-      },
-      "quando": "2026-12-20T20:50:20.389589+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pré Treino Prohibido 360g Sabor Cotton Candy",
         "preco_de": 125.0,
         "preco_por": 78.0,
@@ -661,29 +616,6 @@
         "foto": "https://cdn4.telesco.pe/file/YgJJT0fxxl2LIE-zPelGQiVGVhKs165a0SjAF3izgbGUscRdmcoCVltkFT4ADYnQD9dPXHckT4B4fcEYYAP4Z-lrMjHPLmasc6MLRZ20jY4a5IcyiWLpBrkijeMFdj-l_X-SThaiCqzWeXmZdDPfNMkuSmSGbdoX-H7Xxj0JX063nBUZz7AepaHm_7nR1WEv5ogXlm3dxJIenEv-fHa8YlpeEK9WAqfX1Pyd8Cw8-rBTuf1B96zUfEL0q1so8EYVT8GTHRxxiOGURtbCSz1zaXTqZpdePxJC1bEE3bH4oxnwDI5ZG0Svo3d5cQkOSi9RzR9oMWBfRa6SG9KojDL1Jg.jpg"
       },
       "quando": "2026-12-20T22:00:25.646107+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Growth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva",
-        "preco_de": 115.0,
-        "preco_por": 69.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB54353527",
-      "loja": "mercadolivre",
-      "dado": [
-        "growth-pre-treino-300g-haze-mais-energia-no-treino-sabor-uva",
-        "MLB54353527"
-      ],
-      "msg": {
-        "id": 230375,
-        "canal": "lobaopromo",
-        "texto": "VAI TREINAR NO LEVINHO\n💪\nGrowth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva\n💵\nDe R$ 115 por R$ 69 (-40%)\n👉\nhttps://meli.la/1Sv3oGF",
-        "foto": "https://cdn1.telesco.pe/file/cZ--Qo_MJHN8eALl3uj9Opt8eE7k9fYA8hgFeN7_JT73ZfU_p_tWL1lT053CatYElD_jk1cO8_6b8MpcI23JES318tECyUYMAodjjKi2vmj39glCz36P5KZciAkYeSJ-srpiBFUgyYnXnifClTQeUsVVEcJZnOMLXzNZGtr0AG00RUrLv2NlXj5zPvip-xjg6mNru4635WIqJl3VWKfsYLUJDDmTb1DW3L0znlSKLniHP9G71oUEiUHNVi2GryIxmC_-_z6SXA2XX20v9y8TOVoOX_BfT7yVeCqz9Z38Rwwq4-m9oW0GiVVflubhVV90AXqunCtWvCLApWJ7Zrfudg.jpg"
-      },
-      "quando": "2026-12-20T20:50:20.389589+00:00"
     },
     {
       "dados": {
@@ -1014,6 +946,29 @@
         "foto": "https://cdn1.telesco.pe/file/SQrSBPNNJy-L1J0h7qJQm4RWEm-Zcr3hvQgEePCHQD7rDnARB2dWaJKpbeEUgmc9-jki8BGugGEXBgKFiMsE1ts5L9LHlgjgWKyZ0vjKMN0xMPUWPEguRMPT5q1aAXR-6DRWrK7vMh8ldvm0tyfniVgrz8Dy7_ILtALe5PZ9_upbIkg2VsQ_-VGIu9IAaIGdx_4K_83XO184RdwO00Srq6zZ3wDAuoBUYT9mdK05QDlNvQUhtx3fybyJfQy-jfaKe7__-Wxc9A18or9XdlMpAaVkF39kRvEOXyyhhAeKb4zd-p5r8RzRdGkzCtFpjVVB2rFMVesi0-YdKOHSiDrzAQ.jpg"
       },
       "quando": "2026-12-20T21:00:28.663241+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Escrivaninha Industrial Em L Berlim Mesa",
+        "preco_de": 400.0,
+        "preco_por": 199.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB50107005",
+      "loja": "mercadolivre",
+      "dado": [
+        "escrivaninha-industrial-em-l-berlim-mesa-escritorio-home-office-para-estudo-de-canto-em-mdf-cor-preto",
+        "MLB50107005"
+      ],
+      "msg": {
+        "id": 230488,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ ESTUDAR BEM\n🛋️\nEscrivaninha Industrial Em L Berlim Mesa\n💵\nDe R$ 400 por R$ 199 (-50%)\n👉\nhttps://meli.la/1ACefzV",
+        "foto": "https://cdn1.telesco.pe/file/YxI1p72l71NjCzVzkhTfTOY-2Ltw6TOAnE81JFyNgZxEBD70PLdR055URKPsQYtkjE2okx5EqrBOjRKQf2Cq1oqdhxQHu4lWwHO2h3r9H9LFUQB0zv7uBehZnBPUpT6HpnsJjYvGQfG8kyFZNHTih7BtTnhSaJk5HKfY2vJX32eM6seoAyzTV3BvtZxSMp6N4RPq2cGFfelsXECAbKmrHVnRi98ezXcBazMZFcNb0bnUS4RFVIEdkGnwCY4JELrs0LqI-13u2reLBcb3Ek90HcrracpvqOxPzK0jYAj0pn8Q8rHXCo_Xlxm9vc7CPzVD2IXt2tzlHrsKp-OfFqF7OA.jpg"
+      },
+      "quando": "2026-12-21T02:50:32.671755+00:00"
     },
     {
       "dados": {
@@ -1502,26 +1457,6 @@
         "foto": "https://cdn1.telesco.pe/file/svUZWCufkqG0tIIdo5y4Pz6KieMJEvjRwddxwHHXWZp3B9xms2gqfcycS9_gDLFHaDB1ffPh04rA6xvKVaiBIc3mqYOnJWQ4dFfof3PEoyW4iPNS4rtlDrYAVa0nhrmtCLp8yhW8bAkfvN4IlY5SpSR23dG8jRwbY6kOTe8ELiMnxoUd8IvyvNQjg35CxoFjvIdYmJeyOXvp4qkSRFDVUGbeCQK111MoTtZ3F0GkN4PyreHQi7BoRcSXuI54DOiBDzkQA9Eg2lSHMh3SB1GpEWOqLwiiTof5OdXroqDEqZebSsWkTy1mLmSI6D2VDAJjRLpL0RH1GVfPVysL9VlQxA.jpg"
       },
       "quando": "2026-12-20T22:00:25.646107+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone Baseus BP1: Som Potente e Resistente",
-        "preco_de": 159.0,
-        "preco_por": 119.5,
-        "desconto": 25,
-        "cupom": "PRIMEELETRO",
-        "descricao": null
-      },
-      "chave": "amazon:B0H2VC3YYP",
-      "loja": "amazon",
-      "dado": "B0H2VC3YYP",
-      "msg": {
-        "id": 15835,
-        "canal": "achadosdotb",
-        "texto": "🔊\nFone Baseus BP1: Som Potente e Resistente\n📉\n25% OFF\nDe R$ 159,00\nR$ 119,50\n🏷\nUse o cupom\nPRIMEELETRO\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/3jy\n✨\nCancelamento de ruído ativo (ANC)\n✨\nBateria de longa duração (até 55h total)\n✨\nResistência IP55 a água e poeira\n✖️\nANC reduz a autonomia pela metade\n✖️\nQualidade de som pode não ser a melhor em graves extremos",
-        "foto": "https://cdn1.telesco.pe/file/EoKjfZZ4RwdMIwFCiC1S2BJnzDsnKC26rwapGHmbM0sb-3ksxU9jYa5M28fle30D5uXMPzAiUolRJfM2l-_O1hhKCxTVPHmuIMVTGjDVZHURDonsA6dvuiO5ObkWFL6ymXMeq-9z-didEO-YL3nOC1wASjIjksK478HZ80Uvc6Aej6yBmtHw4MaQccvgtG9nCXsLQqu_XyJBDWf6BHGA3rvEScreFAfXDWjrbAJRXvJxzszXu2M3Wnn6jASD90r7nm58ubYEb7-PYg9BACA6Q2XX-WS60Mkf8skJ5T5_p67PIoz3D_v9fG-CqFocSrIg7P4hKBV52LbkkXobf4OJqw.jpg"
-      },
-      "quando": "2026-12-20T20:50:20.389589+00:00"
     },
     {
       "dados": {
@@ -2628,7 +2563,8 @@
     "ml:MLB80245753": "2026-12-21T01:30:24.269963+00:00",
     "amazon:B0D6NLHV8N": "2026-12-21T01:50:23.607758+00:00",
     "ml:MLB61642416": "2026-12-21T02:10:39.239616+00:00",
-    "shopee:53471480969": "2026-12-21T02:30:32.089244+00:00"
+    "shopee:53471480969": "2026-12-21T02:30:32.089244+00:00",
+    "ml:MLB-6823087460": "2026-12-21T02:50:32.671755+00:00"
   },
   "threads_postadas": [
     "t01",
