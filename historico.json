@@ -12,7 +12,7 @@
     "ofertasdodia": 506114,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 73989,
+    "promodeal": 73990,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204462,
     "lobaopromo": 230534
@@ -401,7 +401,8 @@
     "ml:MLB-6823087460": "2026-12-21T02:50:32.671755+00:00",
     "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
     "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
-    "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00"
+    "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
+    "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -461,8 +462,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4253,
-      "aprovadas": 2521,
+      "lidas": 4254,
+      "aprovadas": 2522,
       "postadas": 30
     },
     "grupotempromo": {
@@ -481,15 +482,11 @@
       "desde": "2026-12-10",
       "lidas": 6912,
       "aprovadas": 3414,
-      "postadas": 255
+      "postadas": 256
     }
   },
-  "ultimo_post": "2026-12-21T04:10:23.256190+00:00",
+  "ultimo_post": "2026-12-21T04:30:43.982627+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -497,32 +494,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Kit 3 Camiseta Dry Fit Masculina Academia Confortável",
-        "preco_de": 112.0,
-        "preco_por": 51.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4693633257",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-camiseta-dry-fit-masculina-academia-confortavel",
-        "MLBU4693633257"
-      ],
-      "msg": {
-        "id": 230530,
-        "canal": "lobaopromo",
-        "texto": "DRY FIT NÃO PODE FALTAR\n👕\nKit 3 Camiseta Dry Fit Masculina Academia Confortável\n💵\nDe R$ 112 por R$ 51 (-54%)\n👉\nhttps://meli.la/1CksG6V",
-        "foto": "https://cdn1.telesco.pe/file/ABAzF2TPgOPkVOTorTrNECuqW-ze1qvWWN_qFu0vfDNb68yDTG-8Yp9eWh_iFQb-VkS2P7dBf59bpn0Z90_6259OONxgdeC8QfN4CR4Rqdp6JIjefORx2m772sZjha7tVi-QBraCZS7Du_7_c_u33mNWKZ9liWNPJv8JWkh3zG51LsIq4nUr_rac2YdJ3bHuuO6fX_rB7TzlTmaLmQPuZU9vCdWr7PumTLluX1swdl_EF2IG9SEuFMDtMXZb-fUr3mGnpj4rARBs1NsIjdqN4R7UkP93_mr-g0rsuRUsLlLBtszuxGYi1r0GWIxwq1nnc_QwrmYV3IVn4AvXiYQRcg.jpg"
-      },
-      "quando": "2026-12-21T04:00:27.734472+00:00"
-    },
     {
       "dados": {
         "nome": "Fone de Ouvido Earbud Aiwa Bluetooth",
@@ -634,6 +612,29 @@
         "foto": "https://cdn1.telesco.pe/file/ahofyCoeVShcs9iXaQH_YESdUIfiVyrSwEYcUZdWkQiYEFijqLp8q38_PceVT5aUKbJWtZ5BA4craYEQREK63jPI3Pj7rz5Si03O22vzaArJK_thbECAvYwxDSC_givSMT1mhWr1U4FhT6F8yodGYQfljumCu6WOZJU-7DtBvhgsdB5CSIl1U1qvo5Vq8ozgJxKw60Os-s8nKxXUN0CCNGvR_tu8Vl-KUvOynMdvyQW668oLIgdU7XWavLOjRDJmjJBBsDN8QWgXJveQbmI_swrKbeJyrQfpZfKAzuN6LICkMvQ2kOztfeJWBhUtAU3C2EFhAZTFFCVYSPWJxU25oQ.jpg"
       },
       "quando": "2026-12-21T03:30:46.136123+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tv Stick Wi-fi Smart Tv Android Hdmi Tv Fire Tv Stick - Preto - Padrão",
+        "preco_de": null,
+        "preco_por": 147.16,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB61859724",
+      "loja": "mercadolivre",
+      "dado": [
+        "tv-stick-wi-fi-smart-tv-android-hdmi-tv-fire-tv-stick-preto-padrao",
+        "MLB61859724"
+      ],
+      "msg": {
+        "id": 73990,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTv Stick Wi-fi Smart Tv Android Hdmi Tv Fire Tv Stick - Preto - Padrão\nR$ 147,16\nhttps://meli.la/2AwoStp\nPLUGA NA TV E VIRA SMART COM STREAMING\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/cKaRXn1MRfbyKbi7k7VkafHz8SYLj6red7x261BfxLpyGb2I_7YU-YxGXuOW3twa-T8kOMJMoRPuwzEG6S5EpHFw9dE1U5_NuPCtMep1995mnJvVErhg37wZKfEE4QzBcPy2GaNQrGBvgWE6zhN8j_MmZEKMLwswtekqVArIYiuQ_kMwzjlyxvVVfz6cX89woPPcWp8pf3sTeHqTsKR0uMbIaJeoOwjakITxvQJLENR2QvBy79j_IvXab3OQQ_4fN_O0JdwajtkCoImzWwYxVQryv118wb888m_q6bmtnSZgJxDjUzDMCv62bssMj-Ow81y0lfuneRYHpCPHb0I8iw.jpg"
+      },
+      "quando": "2026-12-21T04:30:43.982627+00:00"
     },
     {
       "dados": {
@@ -1254,49 +1255,6 @@
         "foto": "https://cdn1.telesco.pe/file/qJUcfmrbkaK4l_L1J8W6YJxVElhTMfYi7eTsiqNCTHBk9HqXoQMXj8RMz_2L1ZqM0DcRtyq3qz5QiytDI3nSi4GBFEqE5iECuP4fziaG8ij9d9KGJBzi6aHuejJQM_nE2HemFIib7JbR7lL6Y-ZNlUH5bRXui5_aXHchQMCkYe9F9IgfJWU6Ofx_eI6Mg12cPoOSMu9nxwA-cVrQuoaSMgkYpd1zhqRo-5jj6zZ6t2Kzu50lMFIOJ3l_JM158EvW_YG1ApFIFWx2MEQ9gZZpsOMklZNrfWgihdu9NToPKKiyg6JM_20JE9wgXAz5qzbD7DloKYBNOvRQtD8r0KqUPg.jpg"
       },
       "quando": "2026-12-20T23:50:22.859577+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Multimídia 7pol 2din Mp5 Touch Screen Mirrorlink + Camera Ré",
-        "preco_de": 358.0,
-        "preco_por": 183.0,
-        "desconto": 49,
-        "cupom": "MELIZN",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3876641715",
-      "loja": "mercadolivre",
-      "dado": [
-        "multimidia-7pol-2din-mp5-touch-screen-mirrorlink-camera-re",
-        "MLBU3876641715"
-      ],
-      "msg": {
-        "id": 204410,
-        "canal": "grupodepromocoes1",
-        "texto": "MENOR PREÇO NESSA MULTIMÍDIA 2DIN\nMultimídia 7pol 2din Mp5 Touch Screen Mirrorlink + Camera Ré\nDe R$ 358 Por: R$ 183 À vista\n💥\nUse Cupom:\nMELIZN\n⚠️\nLoja verificada no ML:\nhttps://meli.la/1XGJjbT\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/j71Z2I8q1EFvKQR9bVWGyjvDpufPEY1aZKiCUbENAWCEhJH5jYLu_JGMYKpKcgNDtNEx7otSc0yMRfTUmo_jANsWyDx4L9X4LhWl7N5wF_qRQ52Ch3fTrU6n2Vnoqy4hcRvPs-oy3rRxBr3lf-4xrnOzafn1b5XGOek0rUfXmm4C6LSfWa_v-yR-yyblXRgbq7EZWh4LLTcyCFNZD3VQNuGOtU1A_KN670PmIyl_HAkVk7-L_QzgOJTng8e4xDiZzoe9_VI9Nd7ABMVJure0WMzvcL6_WC9Dba75yFm2nBq0Ya4jf4fj_VNLcgHHY4kF_-tM3-D6NgWEp1HUG_1z6A.jpg"
-      },
-      "quando": "2026-12-20T22:30:22.092794+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila Feminina notebook juvenil Wandinha 47261 (ROXA)",
-        "preco_de": null,
-        "preco_por": 42.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CFT7WQJQ",
-      "loja": "amazon",
-      "dado": "B0CFT7WQJQ",
-      "msg": {
-        "id": 160613,
-        "canal": "nerdofertas",
-        "texto": "➡️\nMochila Feminina notebook juvenil Wandinha 47261 (ROXA)\n✅\nR$ 42\n😱\n😱\n🛒\nhttps://link.amazon/B086FtW33\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/RWeS4AR99XpcQBICG_x_wsHXQFLrbV2664DD2qYSu6iC2feEv8rjQyqjSfsY2n4jRKecPInHG8dE3VmP2SamDapDlVsFPX_mhuTFHHsAZN6n27OaTucn3f_9Sc1Qd3ZewmfDZ-j_f7L-33gayo8z58mnzhrHyy3yhsU8dgzJS3BcdYoaGIPFbuo-J_IYytgeGU2ZfSGG42XVGpdeTct5RF1s5p5TFpY5fu5DMeeJ56MicAVnqBLjqj5EKbSVnRpqheqzlhYrHp82yJfsN98gsbmKetDvAZrlNi7AFyIkLy8OPzw-PXGTOLcjpMRu4Opk1MfE7TZNC0DnRubLuCYdhg.jpg"
-      },
-      "quando": "2026-12-20T22:30:22.092794+00:00"
     },
     {
       "dados": {
@@ -2445,7 +2403,8 @@
     "ml:MLB-6823087460": "2026-12-21T02:50:32.671755+00:00",
     "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
     "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
-    "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00"
+    "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
+    "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00"
   },
   "threads_postadas": [
     "t01",
