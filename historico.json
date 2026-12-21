@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15870,
+    "achadosdotb": 15872,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46849,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506133,
+    "ofertasdodia": 506136,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 74004,
+    "promodeal": 74005,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204489,
-    "lobaopromo": 230549
+    "grupodepromocoes1": 204494,
+    "lobaopromo": 230553
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -52,7 +52,7 @@
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
-    "amazon:B0BLSZW19L": "2026-12-14T11:20:21.442581+00:00",
+    "amazon:B0BLSZW19L": "2026-12-21T11:00:21.837590+00:00",
     "ml:MLB67348665": "2026-12-14T11:40:17.342865+00:00",
     "shopee:3580493544": "2026-12-14T12:00:18.215122+00:00",
     "ml:MLBU4020727182": "2026-12-14T12:20:18.828081+00:00",
@@ -420,8 +420,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1450,
-      "aprovadas": 429,
+      "lidas": 1452,
+      "aprovadas": 431,
       "postadas": 6
     },
     "nerdofertas": {
@@ -450,9 +450,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3859,
-      "aprovadas": 2219,
-      "postadas": 139
+      "lidas": 3862,
+      "aprovadas": 2221,
+      "postadas": 140
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -462,8 +462,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4268,
-      "aprovadas": 2530,
+      "lidas": 4269,
+      "aprovadas": 2531,
       "postadas": 32
     },
     "grupotempromo": {
@@ -474,23 +474,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4369,
-      "aprovadas": 2295,
+      "lidas": 4374,
+      "aprovadas": 2297,
       "postadas": 98
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6927,
-      "aprovadas": 3423,
+      "lidas": 6931,
+      "aprovadas": 3424,
       "postadas": 259
     }
   },
-  "ultimo_post": "2026-12-21T10:40:21.340611+00:00",
+  "ultimo_post": "2026-12-21T11:00:21.837590+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "shopee",
       "categoria": null
@@ -498,28 +494,32 @@
     {
       "loja": "mercadolivre",
       "categoria": null
+    },
+    {
+      "loja": "amazon",
+      "categoria": "churrasco"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Churrasqueira Elétrica de Mesa Elgin Bbq Show, 110V 42CHU2001000",
-        "preco_de": 239.0,
-        "preco_por": 82.0,
-        "desconto": 66,
+        "nome": "Caixa de Som Bluetooth I2GO 3 Angle Sound 12W RMS | Resistente à Água, Preto",
+        "preco_de": 199.0,
+        "preco_por": 109.0,
+        "desconto": 45,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0BLSZW19L",
+      "chave": "amazon:B0CKJZLPT9",
       "loja": "amazon",
-      "dado": "B0BLSZW19L",
+      "dado": "B0CKJZLPT9",
       "msg": {
-        "id": 506130,
+        "id": 506135,
         "canal": "ofertasdodia",
-        "texto": "💥\nChurrasqueira Elétrica de Mesa Elgin Bbq Show, 110V 42CHU2001000\n❌\nDe: R$239,00\n✅\nPor: R$82,00\n[no pix]\n🔻\n66% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0i9xtelw\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/MgkcptjYdKtXLb8y15QmxkflpABziJr-j2L23hMfpk82TozeLO-wRpb7tRl-fhQipFbXYSeKgdj0u4Z5A4YQNO-kWqsH4maOBUuaELVwXdTu8mLfpNyND6L6aUQ7T_rQa_8cZtGyY4wQbvNsjlJ5AQgrnC624FfnBQmh99j-HhBqbenjelw-wQ-A7TX74UFAiPZrR9FkSE2ird7Jj_D-8IPQ7AH_2J9ymCj0qcY6A6UoupHpBcExe6BxQffIsEVNwtsYYEAaY-VrKF0UJjY7oDyp1EKjpAiebPqkJcAY4yhCh8C2_a_uWuB9Fy2Q0VheqkG5ubCYQZAWfuOnVwUBlg.jpg"
+        "texto": "💥\nCaixa de Som Bluetooth I2GO 3 Angle Sound 12W RMS | Resistente à Água, Preto\n❌\nDe: R$199,00\n✅\nPor: R$109,00\n🔻\n45% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0gUpRsTe\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/W_0O9A5tdhaz66tjdUvw8DjbZEcR4PyeTQBHfG0Ch6A3ENjvCwxpUC3PBKyHsxVFdDhg83Lv7up5b5OTfM-hXcQd7qNaj7IauGE5oniY1M9Gg6ORvt6x3mQIKt7TJAJwEd5dd_xCul2vEsgpx3LYaOJE1XIb6V9QhyJti1kR_sCZSnmHuLJrOnpAdRpn-qjw5CGab1JA_0WDFuXfgF3vtHhxR0yA1uI4jiTmo-UFWUR8AjrKjlTzQh4Nm2Mm5ph_ko34qgBJsKnRo8mt3CtM-8imzPYxaVS1JonAnD4lA6sWElIQXdA_ApcdBCXFqqGvp5FtbjBRbacJaC4BP8mm-Q.jpg"
       },
-      "quando": "2026-12-21T10:50:37.241568+00:00"
+      "quando": "2026-12-21T11:00:21.837590+00:00"
     },
     {
       "dados": {
@@ -540,6 +540,52 @@
         "foto": "https://cdn1.telesco.pe/file/FPoE-bBfz2h7cv0rYmdSs28brY83pYWrgAX_gxXBV-T2RjtdYfmJDIk32Ds5U20jKqnKlXA8S0cXuSsW8QVM0v7J6NtwYzzCxMtfFlAgGGV57SQm0f9tvnXQ6KyXlzMOKjH-TyQ1o6ogYWBRFSizr7eUyu6c3l-Y61qkCAOO7whXXg9Lr4zCZjsP58ha9_z-XaCzEhPMBORY69U9xkDHYWhAa_Yg2Lsx9L2SQJ5eYir4giOcCRHkYA0gqnUNThdRwojenCWQiIcT6EPjNHGh2ri73YF1f5ZhGrKlY5e4UMx4C6pgxkx73RF0XW55sWQBM6NDb0HncGuef4JX2gr14w.jpg"
       },
       "quando": "2026-12-21T10:50:37.241568+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Air Fryer Dako 5 Litros Inox Digital 1700W Painel Touch 8 Funções e Cesto Antiaderente",
+        "preco_de": 596.46,
+        "preco_por": 232.62,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB37950056",
+      "loja": "mercadolivre",
+      "dado": [
+        "air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente",
+        "MLB37950056"
+      ],
+      "msg": {
+        "id": 204490,
+        "canal": "grupodepromocoes1",
+        "texto": "Air Fryer Dako 5 Litros Inox Digital 1700W Painel Touch 8 Funções e Cesto Antiaderente\n💵\nDE:\nDe R$ 596,46\n🔥\nPor:\nR$ 232,62\nhttps://meli.la/2D48iE2\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/izkeuB41gP0BtGjP0VcEdxt41b2A9olne0B2YXUq4sfEqzH6H8iL6KdBAqG1cWIji3cDnsgVQozzCvHqXYVq4zZXIUpB7ao2r472tB4Zo20BFD6rCNAuE687jsMBPI5Dp0GjrTnA4QJjDqiFK0oSCn5QDJ5c1PIG8yve71a6vQmc1t7NSqzNDgmP8Uu-532azzpZhYYd7LNDixfkHcz09SwSl33l0lpIuwkskV-wuaewM13sXy_sAIoVYP4qgCgAYfVd0ZU0-UpEFsui7tGZMQtltz2jseDXZWwEtTsj8_ohoJYcrttDNETnxDABYq0ZCJGJ7OfEx2FyY5aCpjEpmw.jpg"
+      },
+      "quando": "2026-12-21T11:00:21.837590+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cesto De Roupa Suja De Bambu Com Tampa E Alças 50 Litros Kontuz",
+        "preco_de": 116.33,
+        "preco_por": 34.9,
+        "desconto": 70,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB25294667",
+      "loja": "mercadolivre",
+      "dado": [
+        "cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz",
+        "MLB25294667"
+      ],
+      "msg": {
+        "id": 204491,
+        "canal": "grupodepromocoes1",
+        "texto": "MENOOOR PREÇO CORREEE \n🚨\n🚨\n😱\nCesto De Roupa Suja De Bambu Com Tampa E Alças 50 Litros Kontuz\n💵\nDE:\nDe R$ 116,33\n🔥\nPor:\nR$ 34,90\nhttps://meli.la/1CW244Q\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/sha5CgBYA3mAYm0po7bcaKqeFQhF5BC_QVEajsapJdl3BzhS8GtNaDilLKyNKm9e7_BgaJ7D6HoaiZpSbzl0wnDtg_9oaN-w7E_P2fjbR8MP1FlUPJHOZRzPvODN4IokdH69W7k4DIrH0WTHrurr8j4sZLZVJLREEsLKR7HPvFD8poST4T1wdb5NmR5ICpva2pIHbyd988gLIW9c_LgIu84BHFDB4tCziSmh81cVBSKX6aMgWLNrHlXTfoUhTX09OKB4iwuffXgC6tLyOGGwB9Xn5WwC_maBBQ4wrgwO2LuvVQrDeght7CYcsTZPt8ZBTxKRq702AQkdBIA_osImoA.jpg"
+      },
+      "quando": "2026-12-21T11:00:21.837590+00:00"
     },
     {
       "dados": {
@@ -566,29 +612,6 @@
     },
     {
       "dados": {
-        "nome": "Jaqueta Puffer Bobojaco",
-        "preco_de": 89.9,
-        "preco_por": 49.19,
-        "desconto": 45,
-        "cupom": "EXCLUSIVONOMELI",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3590687895",
-      "loja": "mercadolivre",
-      "dado": [
-        "jaqueta-bobojaco-blusa-frio-puffer-gominho-masculino-premium",
-        "MLBU3590687895"
-      ],
-      "msg": {
-        "id": 230547,
-        "canal": "lobaopromo",
-        "texto": "PARECE QUE VESTIU UM COBERTOR\n🧥\nJaqueta Puffer Bobojaco\n💵\nDe R$ 89,90 por R$ 49,19 (-45%)\n🎟️\nResgate os cupons:\nEXCLUSIVONOMELI\n+\nMELINOVALE\n👉\nhttps://meli.la/2gFpWoH",
-        "foto": "https://cdn1.telesco.pe/file/j8OOX7f_x3tIExN_rz1Ys6OMkofpdkqP2bwuEe_atqlQZg3jTVMVFwPXI_35jTnpIiUqHzYoluWVnKL-za6TflvMeb9KKmlzKtKJAZKlfgrLG9WBWE8Ny-L8P3IJ_h0xuZChc3V2caiVDCgXAfJv_0b1NrHYBmh9_rbg2slmM4TvEIpYtQjbFL2T-XJOzNKcuv9g0PK9T1wQIjgVPHNI25aJQKFIdZvfsfvOH79WndB0UBjeQIDJEYzjxaj7AGWZlq_v8uGfmgtvn0ZdOI9M9QfRjsZqisMN9R4dgqAKQVRbdzUMIrx7Bz9ZeqnIqt9n044eMgEf5utb6LR_ZmxgCg.jpg"
-      },
-      "quando": "2026-12-21T10:50:37.241568+00:00"
-    },
-    {
-      "dados": {
         "nome": "Calça Jeans Wide Leg Reta Cintura Alta",
         "preco_de": 109.0,
         "preco_por": 47.0,
@@ -609,6 +632,29 @@
         "foto": "https://cdn1.telesco.pe/file/MILNs4lpjgQfjpNdl5plJ3xeYfKxLCCWMRHS2LWHltYw3KkerD7BR3ixhKTtUUsRHbysMn89ReQD1xCp6wwqgu2IT30meMUSWgSGp6qwlb7ynAq6i1ORe0Vo0ZV94Cci-1GhrqEfudyZPJ7abuogoJnc_LXwJgUdbNKKL1rg8qTmET3FQ8TEOKV05bRNNE86uJfOHyNlTE2DLU13JUox-DgbOzxBUsRZlCGG-0_rkdKbdxrUbu_7FPhpUcR-c3B_QhFSx636hT7ZiGlDoctAF1IqpqziBKUkz41v-d5HdPmpbGh6Pwg9y83oVsd_IDSazfnLjzO9Dgi4HXDYV-t5EA.jpg"
       },
       "quando": "2026-12-21T10:40:21.340611+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 4 Fone De Ouvido Gatinho Caixa Som Relogio Lousa Magica Rosa",
+        "preco_de": null,
+        "preco_por": 112.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6183542759",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-4-fone-de-ouvido-gatinho-caixa-som-relogio-lousa-magica",
+        "MLBU6183542759"
+      ],
+      "msg": {
+        "id": 74005,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nKit 4 Fone De Ouvido Gatinho Caixa Som Relogio Lousa Magica Rosa\nR$ 112,99\nhttps://meli.la/1uaEBwp\nFONE DE GATINHO PARA AS ORELHAS DA SUA CRIANÇA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/cbAacUhPCQYsq4DonHs_-nHt8GD2Rq5RZnuIlkq7G3pm2QFiip5pB7KOZ_0Pi0aJwlSubD0_Fz-P0Z2UoMn12yXAtKtdzB7_7oV50GgH0IlQrUv-6VYJEAzyM-NNAJ2vc9M1vZ9lDhIfIlIBsKxzaEHgeNnCir0mFfriKTpXKjYsLCJoJPJkLlh4_NdnHbk6bM67QedsvRXgz44iPi-r5jKoCBkEGjS-7ibOAiIkpYsIYko96iNl5ti-EU5K1H2TxDjbRV7B_IttI_4wixSRA1KY49BeM8MOaLAe2uMltGtfGKMlOsUU5Dvg2A5a5TMOjVzj1XXLD05hXWWc2VNe7w.jpg"
+      },
+      "quando": "2026-12-21T11:00:21.837590+00:00"
     },
     {
       "dados": {
@@ -655,6 +701,29 @@
         "foto": "https://cdn4.telesco.pe/file/lrmZmHBwReInoboJl12QwqIUaJuNlaazpiLnGHaChQB0SOcoURcqbhj5MolEamrwHpFlte9Clc6ehLOFMUNDcfDHRgsrH7uRg7BIF1kmhcLiiX-bclaCqub7IVk3Y7e0a3uEp5AGa28ydALqRUXKvVmMQ53KWWAlPM9cwil-Supp-rKvvsPY_l8OlZ1cqIjdwhQA0YNU50_ckW_zvOMoiU4pwTeVMT2NiI5fTHWPh3qrP7mlag7tE412aUvvqQ7X6AIODa_UQML-5XpwBbjnktS4KxO_gy6gxFlAi0wvcA_b-t3kt-T6hWHcL1DfQkv6ZNmt5mjMr1b2XKpY9n5gHw.jpg"
       },
       "quando": "2026-12-21T10:30:26.199096+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jaqueta Puffer Bobojaco",
+        "preco_de": 89.9,
+        "preco_por": 49.19,
+        "desconto": 45,
+        "cupom": "EXCLUSIVONOMELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3590687895",
+      "loja": "mercadolivre",
+      "dado": [
+        "jaqueta-bobojaco-blusa-frio-puffer-gominho-masculino-premium",
+        "MLBU3590687895"
+      ],
+      "msg": {
+        "id": 230547,
+        "canal": "lobaopromo",
+        "texto": "PARECE QUE VESTIU UM COBERTOR\n🧥\nJaqueta Puffer Bobojaco\n💵\nDe R$ 89,90 por R$ 49,19 (-45%)\n🎟️\nResgate os cupons:\nEXCLUSIVONOMELI\n+\nMELINOVALE\n👉\nhttps://meli.la/2gFpWoH",
+        "foto": "https://cdn1.telesco.pe/file/j8OOX7f_x3tIExN_rz1Ys6OMkofpdkqP2bwuEe_atqlQZg3jTVMVFwPXI_35jTnpIiUqHzYoluWVnKL-za6TflvMeb9KKmlzKtKJAZKlfgrLG9WBWE8Ny-L8P3IJ_h0xuZChc3V2caiVDCgXAfJv_0b1NrHYBmh9_rbg2slmM4TvEIpYtQjbFL2T-XJOzNKcuv9g0PK9T1wQIjgVPHNI25aJQKFIdZvfsfvOH79WndB0UBjeQIDJEYzjxaj7AGWZlq_v8uGfmgtvn0ZdOI9M9QfRjsZqisMN9R4dgqAKQVRbdzUMIrx7Bz9ZeqnIqt9n044eMgEf5utb6LR_ZmxgCg.jpg"
+      },
+      "quando": "2026-12-21T10:50:37.241568+00:00"
     },
     {
       "dados": {
@@ -1037,6 +1106,46 @@
     },
     {
       "dados": {
+        "nome": "Tampa de Vinho Mimo Style: Frescor Garantido",
+        "preco_de": null,
+        "preco_por": 7.95,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BSLT7NV6",
+      "loja": "amazon",
+      "dado": "B0BSLT7NV6",
+      "msg": {
+        "id": 15871,
+        "canal": "achadosdotb",
+        "texto": "🛒\nTampa de Vinho Mimo Style: Frescor Garantido\n📉\n73% OFF\nR$ 7,95\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/a29",
+        "foto": "https://cdn1.telesco.pe/file/Ezb6a-UniKp4C42DkT651Vl4SpI6o9WkD1GmKCImIE7MFhSVhj7u-UO2FKusXZUAe_gib2SfzAX5FpwSpqO2rrxCNrGn0kR0kYVNCT7txxVZN-zwRESEQqEQ4c00iD2MU4T7GMzY2f9AMd1wtirhm-Lq7QFffxePpNC1pAvzjTCFajTeorL2Dxwny8t5xlaft3sDY6XOyB-nMY0BRwU6KVy1N00_TRgHSZr0pYywsIfEHuf6OmgHdSQRGT5rSILaoprWCK1lsdCn0RL0lOH5z4ZwaWJaZtTgs8sNaFqA6F72qZgAAHCfNgkJAmnGyqV9mDOmxLl5AiuNL7qxfEbD5w.jpg"
+      },
+      "quando": "2026-12-21T11:00:21.837590+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Câmera Intelbras iM6 E27 com Visão 360° e Noturno Colorido",
+        "preco_de": null,
+        "preco_por": 199.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DPJSL6N9",
+      "loja": "amazon",
+      "dado": "B0DPJSL6N9",
+      "msg": {
+        "id": 15872,
+        "canal": "achadosdotb",
+        "texto": "📷\nCâmera Intelbras iM6 E27 com Visão 360° e Noturno Colorido\n📉\n64% OFF\nR$ 199,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/g3x\n✨\nMonitoramento remoto via app Mibo Smart\n✨\nVisão 360° sem pontos cegos com giro controlado\n✨\nImagens coloridas à noite com tecnologia Full Color\n✖️\nDepende de conexão Wi-Fi estável para funcionamento remoto\n✖️\nPode exigir lâmpada E27 para instalação, limitando locais de uso",
+        "foto": "https://cdn1.telesco.pe/file/EshRdKEQxKHnjfTpYGJ-zlSziNfiyxamek3ElmHLUNr-O5b80XHxVDn79mXnqVAMbdFu8sIAM4TB3z7fsS_wjj6aXm5WItMA0k4E_4Cg6LtqjsZpt8yarnQ_7JBn0zIYSgZnSKVyI3LZeu1VePN7xcbpsszM5ux0nfvZ_LjtYH_aDEWS80m5qyvNwNBRbbRVHZvcrmTqRHp_lUnQGgff7KKt7C6_3IUeK_ivFEISaK4mOChGcWWczRQfNUfJpjR1R0n7FbTFLNPgdl4d-HsnksJnBRdfiMLmuynH8y05_Koh1LPxQTvByqPtN5ERI9eT1VEOAySExStf7SisSLGPdA.jpg"
+      },
+      "quando": "2026-12-21T11:00:21.837590+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mesa de Escritório Computador Regulável Manual Madeira Maciça",
         "preco_de": null,
         "preco_por": 341.0,
@@ -1149,6 +1258,29 @@
     },
     {
       "dados": {
+        "nome": "Apple iPhone 16 128GB 6,1\" 48MP iOS 5G",
+        "preco_de": null,
+        "preco_por": 4047.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58269195566",
+      "loja": "shopee",
+      "dado": [
+        "1929663743",
+        "58269195566"
+      ],
+      "msg": {
+        "id": 506136,
+        "canal": "ofertasdodia",
+        "texto": "💥\nApple iPhone 16 128GB 6,1\" 48MP iOS 5G\n✅\nPor: R$4.047,00\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7VIuEJ2U8y?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ZwILqs6a40Rpsr4VDKpNhVS5aLsNcYtmUxoBhXWVSDNTtWLYpjRn15HpedqJx4zkIYgdKJnY8GVpZ4w6WYgaHzd4aY_uhPQm1Suh-yshvca1q18jtMEYJT-ESF5GNmtaLMjIIl02-Ra6x20lc3IeFqRxPl2YREdsN8kgz_Ace-h0FBHekzmizsG0NzWvFfpCZV6eidmZVJZ4QnwXwSgRck4RqaZW-wTkp7IP9Wm4sM-XVBswM14voi_-71MdZH_TPxd8_IumYTLKipWCZjnbo419iFZ2lqq422RbWxzWZTEcb9saaVzZrZKFL1i3sR3jcyxKnh65M0F9htFCrm9gAg.jpg"
+      },
+      "quando": "2026-12-21T11:00:21.837590+00:00"
+    },
+    {
+      "dados": {
         "nome": "Xiaomi Poco C81 Pro 256gb 4gb Ram 6000mah Global + Brindes Verde",
         "preco_de": null,
         "preco_por": 1521.0,
@@ -1240,7 +1372,7 @@
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
-    "amazon:B0BLSZW19L": "2026-12-14T11:20:21.442581+00:00",
+    "amazon:B0BLSZW19L": "2026-12-21T11:00:21.837590+00:00",
     "ml:MLB67348665": "2026-12-14T11:40:17.342865+00:00",
     "shopee:3580493544": "2026-12-14T12:00:18.215122+00:00",
     "ml:MLBU4020727182": "2026-12-14T12:20:18.828081+00:00",
