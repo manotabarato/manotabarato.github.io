@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46844,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506059,
+    "ofertasdodia": 506066,
     "cupomorg": 612,
     "tudonapromo": 115753,
-    "promodeal": 73968,
+    "promodeal": 73969,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204441,
-    "lobaopromo": 230455
+    "grupodepromocoes1": 204443,
+    "lobaopromo": 230457
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -403,7 +403,8 @@
     "amazon:B0D6HPB6SF": "2026-12-20T23:10:25.789865+00:00",
     "amazon:B0D5BCR8KT": "2026-12-20T23:10:25.789865+00:00",
     "shopee:58266166128": "2026-12-20T23:50:22.859577+00:00",
-    "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00"
+    "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00",
+    "ml:MLBU5521660107": "2026-12-21T00:30:31.071972+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -451,9 +452,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3792,
-      "aprovadas": 2177,
-      "postadas": 137
+      "lidas": 3799,
+      "aprovadas": 2184,
+      "postadas": 138
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -463,7 +464,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4232,
+      "lidas": 4233,
       "aprovadas": 2509,
       "postadas": 30
     },
@@ -475,23 +476,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4321,
-      "aprovadas": 2266,
+      "lidas": 4323,
+      "aprovadas": 2267,
       "postadas": 94
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6833,
-      "aprovadas": 3369,
+      "lidas": 6835,
+      "aprovadas": 3371,
       "postadas": 248
     }
   },
-  "ultimo_post": "2026-12-21T00:10:23.854567+00:00",
+  "ultimo_post": "2026-12-21T00:30:31.071972+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "barbearia"
@@ -499,32 +496,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tenis Sandrini Aero Rush",
-        "preco_de": 199.0,
-        "preco_por": 78.0,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5521660107",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-sandrini-aero-rush-academia-confortavel",
-        "MLBU5521660107"
-      ],
-      "msg": {
-        "id": 506057,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTenis Sandrini Aero Rush\n❌\nDe: R$199,00\n✅\nPor: R$78,00\n🔻\n61% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ir5oyS\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/gjJlhS1hlDlGYJNkfOE4dOhLXi2EoqTMX5a5D1K5cbbnfoce3aJfy6EBLcblIuco-oPLMRldA2be51zKn9kUusuSxifjjoVG4LlRFvvBdkrKbt1z5KryYbphJDzwRdkhiNUT1NJyPhIv1y5DgaDNXEaD5fs6AgukNLQ2sVW7UHj_AYT_TUr7olLk5LWVz1rJe14LNDLuu5s8J6A5ItchzEX-QgmwM030JTeJt_bKbBpbIp_u7nZRjSO7qCm3rJ6hMKUkTWwdof6gJIfR2p6X43gZ2fe2SjoC3CAy5gk7IxWUqCu4P1dTW9IJNoTdQiClX1QV5FyQuekXAhjxG_bQgQ.jpg"
-      },
-      "quando": "2026-12-21T00:20:23.597407+00:00"
-    },
     {
       "dados": {
         "nome": "Cápsulas Lava Roupas com Fragrância Sabão em Cápsula com Amaciante Perfume Prolongado",
@@ -642,6 +620,29 @@
     },
     {
       "dados": {
+        "nome": "Ventilador de Teto Lâmpada LED 80W Com Controle Remoto 5 Hélices",
+        "preco_de": 91.0,
+        "preco_por": 59.0,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB79094180",
+      "loja": "mercadolivre",
+      "dado": [
+        "ventilador-de-teto-lampada-led-80w-com-controle-remoto-5-helices-luz-ajustavel-branco-soquete-e27-para-quarto-sala-cozinha-escritorio-ventilador-luminaria-de-teto-compacto-branco-commlite",
+        "MLB79094180"
+      ],
+      "msg": {
+        "id": 506062,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVentilador de Teto Lâmpada LED 80W Com Controle Remoto 5 Hélices\n❌\nDe: R$91,00\n✅\nPor: R$59,00\n🔻\n35% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1sow9Ny\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/h53bEdPrDSS2kvokJGCetXj6JULGrN-YTxEPrfEc8000x_mGEQiv_dUvKjAspv0U4Zfy1bcKZEdEqWFh6fUdu_vuHtcF6AcMU3_68s5Bc-Ac8UYj1oMl_LNwGkkJtM4qbUAFQE07i1lSwkOF5IfGfRDgCnmryIGYpcniVKEuOyNAbSEuSkL8s1T4QA8Hrh62fP-hWnE_aEEjWAuDBeJTlxHlxXmzPb665bzx9OcHXElgqgo74SczZFNW72d-1F6D6pDF8zpAlqhpen1RsUSZw0Y01f8VfIC-rLyb-do0MvQmY3HdaJrSR63UtZvW5uisu7OfoOpfDozPpsjWfEzOMw.jpg"
+      },
+      "quando": "2026-12-21T00:30:31.071972+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fone Baseus BP1: Som Potente e Resistente",
         "preco_de": 159.0,
         "preco_por": 119.5,
@@ -685,9 +686,9 @@
     },
     {
       "dados": {
-        "nome": "Creatina Black Skull Turbo em pó x 1kg",
-        "preco_de": 78.0,
-        "preco_por": 51.0,
+        "nome": "Creatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg",
+        "preco_de": 78.9,
+        "preco_por": 51.5,
         "desconto": 35,
         "cupom": null,
         "descricao": null
@@ -699,12 +700,12 @@
         "MLB19792679"
       ],
       "msg": {
-        "id": 506025,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCreatina Black Skull Turbo em pó x 1kg\n❌\nDe: R$78,00\n✅\nPor: R$51,00\n🔻\n35% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1vzSevB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ilEFXoLOKm3QtL1PhTDeSS9jBWQzLA5m9LLu6A3-IbX1EHDZhL1B-fLV3u1yOI-vEr61UaPLLHLd-BrfIjdu4U96JbsGTjONDjaLOxLLZdvAE7dwTBilKsDrePruyuvhkWKoaiqPc1Xne6EHELhLr8RuoeEYo5ZMM_7IXv4gNxD0iBTGD0P8S8uAbDe9sFRGUOTujPloO19Peokg-MKIWK53kVWBkyooJ2IP5vCNWlVBm_GELDA5w57T6YZHdDQZl8WnXtc2qaaNl6_PuixnKccW_D6Zi-5BChMLSfwbMjwfHV8UIMckKJ4zE2kWWTAqCgUW-wKuxJx_WeD4bqNLQA.jpg"
+        "id": 230456,
+        "canal": "lobaopromo",
+        "texto": "CAVEIRA PRETA NO POTE E MÚSCULO NO ESPELHO\n💪\nCreatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg\n💵\nDe R$ 78,90 por R$ 51,50 (-35%)\n👉\nhttps://meli.la/1abNfUf",
+        "foto": "https://cdn1.telesco.pe/file/oF8NnWa0Vkg9cVQ-CzZl6T9AKUjH1JCqyUD79_clQr-obxHOsZPaR4Qdln6Bt5bK0TKLy6ZoA8mn9PsUDeLRF6lIADl4ePgbK1c4HCdfkhujeAdnL1yKkLtM0jizBhmJhUMmjRw-yxkt0NdtEekfumYnIVOMTFIwNBby4f2RbbYlHjLlS4hEFRVWd5FiAYjHnWrsuXxRtrm0y6IQpOZsD8MjtYoUPfbhwBLVrtdVgPSIErWA_oRswEM6EJGFTH1a77mnnkGhkiPq3rrQyRj5UVw27ch5t_vrk3DPJaqHBLjRExOpRrEPO-Rb9dFbb3Vv2K1LEWJJj7MgPwx4uwgOFQ.jpg"
       },
-      "quando": "2026-12-20T23:30:23.749854+00:00"
+      "quando": "2026-12-21T00:30:31.071972+00:00"
     },
     {
       "dados": {
@@ -1259,6 +1260,52 @@
     },
     {
       "dados": {
+        "nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear",
+        "preco_de": 149.0,
+        "preco_por": 47.0,
+        "desconto": 68,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4689433023",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra",
+        "MLB-4689433023"
+      ],
+      "msg": {
+        "id": 506065,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 6 Cuecas Boxer Sem Costura Polo Wear\n❌\nDe: R$149,00\n🟡\nPreço comum. Já esteve R$47,00 em nov\n✅\nPor: R$58,00\n🔻\n61% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2v6yPi1\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/eyWHquqNC_KkFEz_NNm6qAkJPCup2LAdbvAWB99ARAUjwsWsRIULvTuNpeJHoaRiqYEfX03qYm143A40EaVMOy6PSPq0qvH9KY-q4dMsEZNCcj5IBM4q41AuPUyIuyUI8vjAqeUkmMmd6Ypm_9cyon4PTOcKkMEw7gZiX0-1gGsKNGniJQpg75l6ES-O4gEJfdeMol_6k1AlFO_DwfyhRjlLjIkKRa-udubKzp0cC2i9LdKbE3urkIyNQDdVEi4P3FmDx_kkUcfHQD3p39iz-_Pnsx33DcSg9vpX8jTZrrOtS2i6qurbcCQ5H9HSSiFP1Aooba4QQwVCWayIPVCwjQ.jpg"
+      },
+      "quando": "2026-12-21T00:30:31.071972+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Poltrona Inflável Comprateca com Pufe e Inflador 100 kg",
+        "preco_de": 199.0,
+        "preco_por": 65.0,
+        "desconto": 67,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB24673624",
+      "loja": "mercadolivre",
+      "dado": [
+        "poltrona-inflavel-comprateca-com-pufe-e-inflador-100-kg",
+        "MLB24673624"
+      ],
+      "msg": {
+        "id": 506066,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPoltrona Inflável Comprateca com Pufe e Inflador 100 kg\n❌\nDe: R$199,00\n✅\nPor: R$65,00\n🔻\n67% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2KxdwwZ\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nncq8uA32ht6wMT2MB8nqZWeJu2GPu41jS4yiQ2jA8zqsqn_MyBDEam1QBmPgqABfQ4CqyWdPGdwZGAjqX9XOL-4qLqhqUAbyIhBHn_I-qPJ5NrHBy37JN9fGTGPTCdkPUdRUJwM-lJuwG8YfgwM3piCpCCnsa7POrIAdIxxUpHkKe0Nqk9j6XvXzehO-77cP3jzEi_8-q2q96WUNjxu6PnidFlluxZ4tR1jyw6qVtVzADT6o3VP309LnGK3uAB80HNXUfkMSgz54D1tgvL37nTi5arukqp4Of01htxq_ZQeM-STFVLq7QQDWx_oQzUT-0mdvLgW23WENSPW7bL2TA.jpg"
+      },
+      "quando": "2026-12-21T00:30:31.071972+00:00"
+    },
+    {
+      "dados": {
         "nome": "NIVEA Desodorante Antitranspirante Aerossol Derma Protect Clinical 150ml, Defesa Intensa 96h, Controle de Suor Extremo, Toque Suave, Protege a Pele",
         "preco_de": null,
         "preco_por": 4.0,
@@ -1316,26 +1363,6 @@
         "foto": "https://cdn4.telesco.pe/file/Daxy6rmIxMYtlGN-Et4T9xpt9xd9dS9Ot_MjknKK7JHa4MNwMC3x9aEMFG7RkfcHXD2WfeAMDoOEPcAXEazoxGbVhgYgC89ERqbcKgNRfj1-CAR3fT6n49oGze6pCN8cb5rpYTHpzonewcgTn8-XGf1wUGGR8FlBP29KNQ9xfC-tPfEz4kKESRQP6RR-UDTeTdndHFXsZ5PD7VOSWouoEanLC7ThqORj033sw1-PZdlJA2kKmgrCtaM9ItyReAqPd2DqRkUbqUVHN5f1eY_5hI63UCM4HyRWAlRZlGbgi71cnegTLDrh60z3g5qbV2e6cJeM42jdHrIhyVh1nVwXHQ.jpg"
       },
       "quando": "2026-12-20T21:50:21.311283+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Positivo Vision C14 Lumina BAR Celeron,128GB Tela 14\"",
-        "preco_de": 2999.0,
-        "preco_por": 1763.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DJRWY29V",
-      "loja": "amazon",
-      "dado": "B0DJRWY29V",
-      "msg": {
-        "id": 505832,
-        "canal": "ofertasdodia",
-        "texto": "💥\nNotebook Positivo Vision C14 Lumina BAR Celeron,128GB Tela 14\"\n❌\nDe: R$2.999,00\n✅\nPor: R$1.763,00\n[no pix]\n🔻\n41% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dDbRx5Z\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/asF0jFm7hJ8JWer8N6FG6V5KskyR3n6-zpn8w0Oqwc9beg0LM2pLwp2X16YYH8DMVkwQc07ayFFdz5-cP2RHNie2zVKN6ewtlZjWwF7M9UwKItmIhJiFpl3CtI5evnBo8XkQRX3ys0oMwLwPy9PhVWTHiVxLYRaFl-eV7V6EBYxv6fVEP4lWSQK4u2F2bRstogg5kvdW-9dFsSbSd26njtHs3ohrvXQo4nqTyIoVgvvkhAtZtL1rPHDxOjNWKdmiUkpwlKMK4TjRnGue8CZH7hGDqXWEQ6-Go6XtqNCxp7Y1nSq3oTU9496n5zN09ssUzKAy3LEx2PJgeG3E94ZvEg.jpg"
-      },
-      "quando": "2026-12-20T18:30:26.088435+00:00"
     },
     {
       "dados": {
@@ -1698,6 +1725,29 @@
     },
     {
       "dados": {
+        "nome": "Camiseta Básica Feminina Algodão Mercado Livre Basics Cinza M",
+        "preco_de": null,
+        "preco_por": 44.85,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3993196600",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-basica-feminina-algodao-mercado-livre-basics",
+        "MLBU3993196600"
+      ],
+      "msg": {
+        "id": 73956,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamiseta Básica Feminina Algodão Mercado Livre Basics Cinza M\nR$ 44,85\nhttps://meli.la/1TDTvmj\nA BASE QUE COMBINA COM TUDO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/At6_D3IoYO1ZbDvowomvky3F092QSjGULTsu6c0cqzelhjDIjHlfKhGgkFHXJRKEWDPnKRoxFlZ1rVog96OGtOxOkVWSsQ1dn8wGLIsjAYcMKZWTSAf6ZZ-oYNp2XLfax8dWOYdi2CJalu174KC0Vee3bbpIoG_QxAJmCNVRzeb45bUlfYtQ7z-cdn_zcCsRC7uSBu0GtQRBtprfL4P2AwUl-1WeDgdSDpQJ75K5oP2-OKxi3VAD4jtjQWkHcl665wMklCj-PT0eAJTk8L_umGP_7ZM-f0JpAPXyDYlGOZYOuhHtALWYJF7OsJd9fDARiwnumqnJ6OWHMbs1Eya_hQ.jpg"
+      },
+      "quando": "2026-12-20T23:20:23.942635+00:00"
+    },
+    {
+      "dados": {
         "nome": "Camisa Polo Ogochi Slim Manga Curta",
         "preco_de": 189.0,
         "preco_por": 85.09,
@@ -1767,29 +1817,6 @@
     },
     {
       "dados": {
-        "nome": "Camiseta Básica Feminina Algodão Mercado Livre Basics Cinza M",
-        "preco_de": null,
-        "preco_por": 44.85,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3993196600",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-basica-feminina-algodao-mercado-livre-basics",
-        "MLBU3993196600"
-      ],
-      "msg": {
-        "id": 73956,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCamiseta Básica Feminina Algodão Mercado Livre Basics Cinza M\nR$ 44,85\nhttps://meli.la/1TDTvmj\nA BASE QUE COMBINA COM TUDO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/At6_D3IoYO1ZbDvowomvky3F092QSjGULTsu6c0cqzelhjDIjHlfKhGgkFHXJRKEWDPnKRoxFlZ1rVog96OGtOxOkVWSsQ1dn8wGLIsjAYcMKZWTSAf6ZZ-oYNp2XLfax8dWOYdi2CJalu174KC0Vee3bbpIoG_QxAJmCNVRzeb45bUlfYtQ7z-cdn_zcCsRC7uSBu0GtQRBtprfL4P2AwUl-1WeDgdSDpQJ75K5oP2-OKxi3VAD4jtjQWkHcl665wMklCj-PT0eAJTk8L_umGP_7ZM-f0JpAPXyDYlGOZYOuhHtALWYJF7OsJd9fDARiwnumqnJ6OWHMbs1Eya_hQ.jpg"
-      },
-      "quando": "2026-12-20T23:20:23.942635+00:00"
-    },
-    {
-      "dados": {
         "nome": "Aparelho De Jantar E Chá 20 Peças Oxford Unni Solara",
         "preco_de": 499.83,
         "preco_por": 228.0,
@@ -1810,6 +1837,29 @@
         "foto": "https://cdn1.telesco.pe/file/qJUcfmrbkaK4l_L1J8W6YJxVElhTMfYi7eTsiqNCTHBk9HqXoQMXj8RMz_2L1ZqM0DcRtyq3qz5QiytDI3nSi4GBFEqE5iECuP4fziaG8ij9d9KGJBzi6aHuejJQM_nE2HemFIib7JbR7lL6Y-ZNlUH5bRXui5_aXHchQMCkYe9F9IgfJWU6Ofx_eI6Mg12cPoOSMu9nxwA-cVrQuoaSMgkYpd1zhqRo-5jj6zZ6t2Kzu50lMFIOJ3l_JM158EvW_YG1ApFIFWx2MEQ9gZZpsOMklZNrfWgihdu9NToPKKiyg6JM_20JE9wgXAz5qzbD7DloKYBNOvRQtD8r0KqUPg.jpg"
       },
       "quando": "2026-12-20T23:50:22.859577+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Conjunto Arm Compact Top e Short (3 Cores)",
+        "preco_de": 149.0,
+        "preco_por": 71.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4206294213",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-academia-feminino-compact-top-e-short-arm",
+        "MLB-4206294213"
+      ],
+      "msg": {
+        "id": 230457,
+        "canal": "lobaopromo",
+        "texto": "TOP E SHORT PRA O PROJETO VERÃO NÃO FICAR SÓ NO PLANO\n👕\nConjunto Arm Compact Top e Short (3 Cores)\n💵\nDe R$ 149 por R$ 71 (-52%) até 3x\n🎟️\nResgate o cupom de R$ 3 OFF no anúncio\n👉\nhttps://meli.la/2z5VK8W",
+        "foto": "https://cdn1.telesco.pe/file/sBERmh8RNpeImf1NaRJhcj6vvDZR7jB_VMThR6An56SZtRzWKhzQ98ELM1OPJk6xav2cVlJcnCMexMN77tJrRnZJgmWfrM27rP2pu6dkx74gicymrp2rxYMqiNqMqfUyZ_WB3f1PC8deg5CGGmDqJ69eISS7Odk6UFNS4WBZobWRPNLtjose4MVxJ1iprWxHQDfMLYXIRNzqvtIsfgPgqpApY1MSbuM_fezTdYGAQdJLMPNZyWBB28x2tBK8cupjDk4MTmHkzkf5BPWWKwWFhbeoG8Z4dHFDGsPoElYXJSWWKxdFwF1G1Id7o9ECo7PZRaY8Lr9pNof7JC6o2GiymQ.jpg"
+      },
+      "quando": "2026-12-21T00:30:31.071972+00:00"
     },
     {
       "dados": {
@@ -1853,29 +1903,6 @@
         "foto": "https://cdn1.telesco.pe/file/b2WuSGcVpBJxg1ldEdf7gLAnKLEPuiuKqO5rpJxcp-a3BIcchnosXmD8hcJXwzBomYkShMMgGMPOjgsUphahf3nE1K5SQLikrQ62Vuf6RbOJqV9elLxmPCGiM7huVHU3OvCrXssXBwTXKSGeDxDzlhUZ7k5rXmUBaZCC8Wv32PBYTg_2ap18vTCufO90miGMMWlvYJ7AhBtucYS35mXYycgRO1brwcjmDRSPaAgUMez2OOe3OtQk6qMyqRafruQVL8B4ugywZNaj2kBJZOr9GYoJhnap_7j4HPUtEJxNUXBsk8vARs3ZDXryYlTxN_nSZJw9DmVqkRfis3Ejc4bibg.jpg"
       },
       "quando": "2026-12-20T18:40:21.638854+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Torneira Gourmet Luxo Flexível Cozinha Parede 2 Jatos",
-        "preco_de": 59.0,
-        "preco_por": 24.0,
-        "desconto": 59,
-        "cupom": "TUDOEMPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLB78772376",
-      "loja": "mercadolivre",
-      "dado": [
-        "torneira-gourmet-luxo-flexivel-cozinha-parede-2-jatos-pia-metal-cor-aco-inox-e-preto-12-polegadas-techome-variedades",
-        "MLB78772376"
-      ],
-      "msg": {
-        "id": 230312,
-        "canal": "lobaopromo",
-        "texto": "TORNEIRA NOVA TODA CHIQUE PRA SUA COZINHA\n🚰\nTorneira Gourmet Luxo Flexível Cozinha Parede 2 Jatos\n💵\nDe R$ 59 por R$ 24 (-59%)\n🎟️\nCupom:\nTUDOEMPROMO\n👉\nhttps://meli.la/1tjAYwG",
-        "foto": "https://cdn1.telesco.pe/file/t5HRpJE6efsKMf53pnQOzJqwuk6lbF0_1XdAvJdW5beiPeRlOu4yH1EXFxnSbUYkpntH_JHjbgoF9gMFLxNrFbir92AT-27P9P8T4csscTVKUdDCn-WHBXfh4CjmH50QwfZaGzweBRceU1bLKqpNoE9wJ3Mf0zQTquGC5pfkDRglE-BNgKzCAdQH7vu7IvHzHiSAv7WcFm5lvPDxBX9eO29p-Bd2uvhZcxaQn3bFtemSQVUIy_OyWIwArF-b8f9hJ35e6ibj632sUqSJ7p-aPZ9LQ6XhuXFZUvOvnwRTYiG0DKAkJ3eMsGeWA3-zMlwPS2RAYOysxSkFyR9CJJfpHQ.jpg"
-      },
-      "quando": "2026-12-20T18:20:39.845424+00:00"
     },
     {
       "dados": {
@@ -2258,29 +2285,6 @@
         "foto": "https://cdn1.telesco.pe/file/EG_ApAkEm6-93_QEBb8wPQW6w0e_DrF7ezoz60DEB4zBzpvICeSAyEQIU4CXS64NwLG0eRqmKHVnzqrTJCCD-G_o5voqiTMVdAJt5Y8kx22GMafWA8AnI1cmVHDpSmRun9OEfYpccaJKN7OqqBbGCRtugLwJQu3pTyJRaiYG4sHdSfIbzPJ3rykb0Wft6AIpSt5pzUQAlmvfoggwUlqZIrkNEndItQu5Xkmcju7a5JZswS6vJasyPCUvHR11rO4Fk9utGGxvQXLcJqqeGzXacBWqWz3yhWmg-n1-niOm2ILUznorTCffEHl-_UcPYiaoeqgDuFyEusp-V7zk4AoK6A.jpg"
       },
       "quando": "2026-12-20T19:20:21.865614+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Liquidificador Portátil Wap Blender Go Wbg600 700ml Com 4 Lâminas Em Inox E Trava De Segurança",
-        "preco_de": 367.14,
-        "preco_por": 179.9,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB57833378",
-      "loja": "mercadolivre",
-      "dado": [
-        "liquidificador-portatil-wap-blender-go-wbg600-700ml-com-4-laminas-em-inox-e-trava-de-seguranca",
-        "MLB57833378"
-      ],
-      "msg": {
-        "id": 204409,
-        "canal": "grupodepromocoes1",
-        "texto": "Liquidificador Portátil Wap Blender Go Wbg600 700ml Com 4 Lâminas Em Inox E Trava De Segurança\n💵\nDE:\nDe R$ 367,14\n🔥\nPor:\nR$ 179,90\nhttps://meli.la/2i4zNHn\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/rRgxoDi-y0u-neb8EgwUaN-n3OqiEPxu1cxsARrMWVL4IYshHedy7CAEtsFtXv4UIuOoyVQ6RM5DWQYIcZeAk8u1U9Rsm2nKy_1jgddw0joh0XQyRb8b2bP3n76v-uUuyMJOBcsiSVNex9Eq8pW40aMcENkS3gpiXNC1Q6_6VJrLZhBtTbXP2tWyWAB2PSPVIYfYksr_nDi5TYmoO3MQ0PafoRXw3g4RJIcrknH1vgIBor1uUo7iDebtlPIs1M3NGZnwGoF0U49DPiuNmkPfjWtGcJfkVXrEmGw_nROQTBuZfPhhKDDZCcFEYK1N_I0Lg40hZ3m4ci6rXEdJ-0-66Q.jpg"
-      },
-      "quando": "2026-12-20T22:30:22.092794+00:00"
     }
   ],
   "fila_postados": [
@@ -2681,7 +2685,8 @@
     "ml:MLB63335606": "2026-12-20T22:40:36.745178+00:00",
     "shopee:58258213086": "2026-12-20T23:00:22.914721+00:00",
     "shopee:58266166128": "2026-12-20T23:50:22.859577+00:00",
-    "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00"
+    "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00",
+    "ml:MLBU5521660107": "2026-12-21T00:30:31.071972+00:00"
   },
   "threads_postadas": [
     "t01",
