@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15933,
+    "achadosdotb": 15936,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46861,
     "ofertasrelampago": 62016,
-    "ofertasdodia": 506336,
+    "ofertasdodia": 506343,
     "cupomorg": 612,
     "tudonapromo": 115875,
-    "promodeal": 74173,
+    "promodeal": 74176,
     "grupotempromo": 240748,
-    "grupodepromocoes1": 204782,
-    "lobaopromo": 230767
+    "grupodepromocoes1": 204792,
+    "lobaopromo": 230771
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -54,7 +54,6 @@
     "amazon:B0BLSZW19L": "2026-12-21T11:00:21.837590+00:00",
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
     "shopee:23898692172": "2026-12-20T21:40:24.070502+00:00",
-    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00",
     "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
     "ml:MLB54497519": "2026-12-14T17:00:21.268168+00:00",
     "ml:MLBU3827063446": "2026-12-14T17:20:20.948943+00:00",
@@ -396,7 +395,8 @@
     "ml:MLB-2834342690": "2026-12-21T13:40:25.940323+00:00",
     "ml:MLB66770755": "2026-12-21T14:00:25.013319+00:00",
     "ml:MLBU3023535023": "2026-12-21T14:40:27.568567+00:00",
-    "ml:MLB69639878": "2026-12-21T15:40:25.749012+00:00"
+    "ml:MLB69639878": "2026-12-21T15:40:25.749012+00:00",
+    "shopee:23997821333": "2026-12-21T16:20:22.338566+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -414,7 +414,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1513,
+      "lidas": 1516,
       "aprovadas": 454,
       "postadas": 6
     },
@@ -444,9 +444,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3983,
-      "aprovadas": 2287,
-      "postadas": 144
+      "lidas": 3987,
+      "aprovadas": 2289,
+      "postadas": 145
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -456,8 +456,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4437,
-      "aprovadas": 2627,
+      "lidas": 4440,
+      "aprovadas": 2629,
       "postadas": 32
     },
     "grupotempromo": {
@@ -468,23 +468,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4662,
-      "aprovadas": 2443,
+      "lidas": 4672,
+      "aprovadas": 2447,
       "postadas": 103
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7144,
-      "aprovadas": 3524,
+      "lidas": 7148,
+      "aprovadas": 3527,
       "postadas": 263
     }
   },
-  "ultimo_post": "2026-12-21T16:00:40.844215+00:00",
+  "ultimo_post": "2026-12-21T16:20:22.338566+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
@@ -492,9 +488,59 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "academia"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Conjunto Bermuda Feminino Academia Blackout",
+        "preco_de": 93.63,
+        "preco_por": 33.7,
+        "desconto": 64,
+        "cupom": "MELIGARANTE35",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3891184302",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-bermuda-feminino-academia-blackout",
+        "MLB-3891184302"
+      ],
+      "msg": {
+        "id": 230770,
+        "canal": "lobaopromo",
+        "texto": "NO PRECINHO PRAS LOBAS DA ACADEMIA\n👚\nConjunto Bermuda Feminino Academia Blackout\n💵\nDe R$ 93,63 por R$ 33,70 (-64%) ou R$42,12 em outros meios\n🎟️\nCupom:\nMELIGARANTE35\n👉\nhttps://meli.la/1YL9yhw",
+        "foto": "https://cdn1.telesco.pe/file/s0vIdx_Ws6MKV5aN1Wo_nFmW5vH82jL0b3QvyqaRlClef2QVTMTH5N2TGpvGdQ2wZRTcPkvmAZqS6_MBcwf1Eiwk7hVLQEFkPNjD9AsH8725kudVMr-avy3EfG1y5xj8iMoP-kkguYfvLMeUWmBvdklmgcjw6ktef6gdy7SsMw1qVYt-HMVBhcwqfO1svnWaWNAp4L0k2KuyKi_rg5YK4F1c58Jps73nTQOa3OjNT-RIYWcAm_Y0PQv9IACXrkwbiYMLgiBJd6Os92XipyW6CF9UyxQmzCUycOVLMr2H8BoPfaaZbGgwvUTj14rQ9Nx0PjGJ9nDgs87XE8ffzKMyHw.jpg"
+      },
+      "quando": "2026-12-21T16:20:22.338566+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carregador Turbo Para iPhone",
+        "preco_de": 59.0,
+        "preco_por": 19.0,
+        "desconto": 68,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB70295753",
+      "loja": "mercadolivre",
+      "dado": [
+        "carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view",
+        "MLB70295753"
+      ],
+      "msg": {
+        "id": 204790,
+        "canal": "grupodepromocoes1",
+        "texto": "MAIS AGILIDADE NA HORA DE CARREGAR\nCarregador Turbo Para iPhone\nde R$ 59 por R$ 19 à vista\n💥\nLoja oficial no ML:\nhttps://meli.la/1eMAkCd\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Jtim0FFRCfVq6pTvhJTJ8305uTw5U3VviU01ac2nilKBg_wc3d7_7B9rcDV7aMXFozqqUf6DN6T0XDXypGoEu7EvIFdQHBDgpXd7Vlc42eOQauYdnFw1JKKilk7l7BttqdNa42puVJhFtFGOVgLExqa53KN59pTDJbzZu_X3o-C0iD0PP3zWlvu1t29gXQcwEpbVbFpaSF6RsWh9M2w4lKFf_5HOzblDeB4wfDEyHwrrc9YsqWgR1_tMribBUd9G6Zd7dNPAOy8bEBe4FTmM9K0Z2pXk99rUSW1PshZq70rL71J3T4FZ6i4uoyW8Ze7sEMKcKaKdiijf_SSQzBYkTw.jpg"
+      },
+      "quando": "2026-12-21T16:20:22.338566+00:00"
+    },
     {
       "dados": {
         "nome": "Lâmpada Abajur Mesa Com Barra Led Sensor Toque De Luz Quarto Sem  Fio 3 Cores Luminária LED Moderno",
@@ -830,6 +876,29 @@
         "foto": "https://cdn1.telesco.pe/file/K8UsfI_Qh9TD1QW_q2g6RTMWIjlUgNicDzt6OZPKp3SZr0_GMv1vGI-g83ucSlpmxaTjbGPRPLwEL-cfrlwcBYAaUKmSDfkCwdqkqVMSoMZkswd0lMhf40NQ97BbCGHGEPR3V5cS-GXVHmPBoLAlgTXgOPRw9wbcaR31MbJjCx1T-umS6Y7-T1xrrqvHFbP90qkWKAL21IJaRbHGZ3IsTkC8BLnpgJ9yo3IBfZQce1k7rmzAmzIRCwhuse1R6OY2dkTRvdOzX5Gq4vi3ZUaW5RhFJmYu9RFlUaoD4apoljF2OsxCsTmUuOobTNtN5Ceph3RRQURIbcKMrlqvEKQZqg.jpg"
       },
       "quando": "2026-12-21T12:10:24.333341+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 5 Camisetas Básicas Masculina Fit Esporte Dry Treino",
+        "preco_de": 164.65,
+        "preco_por": 67.05,
+        "desconto": 59,
+        "cupom": "MELIGARANTE35",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4992655006",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-camisetas-basicas-masculina-fit-esporte-dry-treino",
+        "MLBU4992655006"
+      ],
+      "msg": {
+        "id": 230768,
+        "canal": "lobaopromo",
+        "texto": "BORA TREINAR COM ROUPA NOVA\n👕\nKit 5 Camisetas Básicas Masculina Fit Esporte Dry Treino\n💵\nDe R$ 164,65 por R$ 67,05 (-59%) no pix ou R$77,05 em outros meios\n🎟️\nCupom:\nMELIGARANTE35\n👉\nhttps://meli.la/12upZtq",
+        "foto": "https://cdn1.telesco.pe/file/RAtmZS0OFs_bbcS1HGrZRCtlJ0e7upT_VuSIM6fa_9N2Yv6UL_0KpOUMHQYEa8_5QpqdH5SXCj68hijPoNr3QBmZSHWvczwcX1ptGnMg_wiG665qFDE5lK1-Albn_pY07yhNK2pG1nru2iBmxPpo7Say1bLyshENLSTR0_nQ6QvugKzL4Jlgni2gk-y4UMNngXEu5aHBM0B_YbWzU5CqWNXoz6BT9HFQ9wUDp1tYNbHXLVTVg5IHl1AD_7Xe7azVIqF49Q8Gof4HlU83rnKoKTaW65HLMm5MZ_CBF6xjwWewfkvvYDsqyNnVi6S63zk_iEDiX12AvFV8tacfOqRGcg.jpg"
+      },
+      "quando": "2026-12-21T16:20:22.338566+00:00"
     },
     {
       "dados": {
@@ -1258,6 +1327,26 @@
     },
     {
       "dados": {
+        "nome": "MONDIAL Multiprocessador Turbo Chef 9 em 1, Preto, 1000W, 220V - MPN-01-BF",
+        "preco_de": 549.0,
+        "preco_por": 271.0,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09NXHJCH3",
+      "loja": "amazon",
+      "dado": "B09NXHJCH3",
+      "msg": {
+        "id": 506342,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMONDIAL Multiprocessador Turbo Chef 9 em 1, Preto, 1000W, 220V - MPN-01-BF\n❌\nDe: R$549,00\n✅\nPor: R$271,00\n[no pix]\n🔻\n51% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03fV6bkV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lG36qXM5Svv0nEpf3-yuv0cFnd1rsA0PWQHDfa8n0fdG48jBXLLWDHCVz1_rMNo1xtVSm0DHVbvrHxFAYMYOm4OvekBSTwKONPRDEBbg_qBYji9Gqi7TvUIykFXpAdZlvTx4AP7vbfrvquMNYRaYarwqDNO6xNhKIGfHy69I55WtbzERtAvuPd69Mm4BJm3qQt3wGdhndqqhEC4Oh6ugMpbzsoFpULXtQNWZvS-ysKGkw38GRTIJy_j9M1qdsbHXTT5u-kjM3w-8yQTqGdoSfBomcgsypebc8exNd0PWz9G2UkxJ8RHzZeHfsww2_gj_vIS9b2VU-9CPHZweKtHz5g.jpg"
+      },
+      "quando": "2026-12-21T16:20:22.338566+00:00"
+    },
+    {
+      "dados": {
         "nome": "Camiseta Nike Dri-fit Seasonal Masculina Vermelho",
         "preco_de": 129.99,
         "preco_por": 79.99,
@@ -1462,6 +1551,26 @@
     },
     {
       "dados": {
+        "nome": "Jf Sb Go Blonder Lightening Shamp-245Ml, John Frieda",
+        "preco_de": 84.15,
+        "preco_por": 23.36,
+        "desconto": 72,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B01KZNQICA",
+      "loja": "amazon",
+      "dado": "B01KZNQICA",
+      "msg": {
+        "id": 506158,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJf Sb Go Blonder Lightening Shamp-245Ml, John Frieda\n❌\nDe: R$84,15\n✅\nPor: R$23,36\n🔻\n72% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B06oELx65\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/FGN5PzI4VDoGAD2Gpl9yQOJ3wYmDoHFAJzMns8UwtXeObkeEc3c0N_PRkRh7gkHhENk_eeyIlFgiU6_FUlarm_FjuxgyBUMbr1yJ2GFp2z7vtskFDC32biu4chOROOWYnHCDfKTVkQH685MRRzJe4uZpMwp2BBnNh74RGZOWBHbbwxQDESJCQfaAkh4Et16QWlDxsq2kfvlKK2wmhDZNPk_SlRORJnLNr5CWdPC7ux1dnJOCt1r804amFDMbcqReWB1IgWhuXPNuUvUpe0Rb2AI-w4xmzY7jheUV5EbUxckR9qh2buiXj9jKe6Nkkk8rxyQn_TBYxt8IUQp-z6V-Rw.jpg"
+      },
+      "quando": "2026-12-21T11:30:36.713352+00:00"
+    },
+    {
+      "dados": {
         "nome": "Boleira de Vidro Com Pé e Tampa Acrílica Gourmet Suporte Para Bolo Doces e Sobremesas - Ruvolo",
         "preco_de": 102.22,
         "preco_por": 46.0,
@@ -1482,26 +1591,6 @@
         "foto": "https://cdn1.telesco.pe/file/brqUaXFBqXewK76t5r0AGOwAtxMwSCL5FeZ26eIsOiu0mDa7Xo26OUUjOGm_vC0gLmJkWyhItwY_4FGnq6IUmOiyqMc5U1dAKBMl1a09axXw6MX8zM5VSPc8YehlsCDAha4ZkacJDJA7yneuyzdxw79KNY1yUNompxr8IvVh-S2qOA52kZunVomPiitNugxeXQHqPgvdUAPp9dXZadOGnFNv9WBzy_jI0LDKPTN-1N1RshG__3-BNj0075Z_X7pL9BIBZpAMHuIbbalKIpDw2c9nBWPM5ndapl8jDbCKcjchWTY0nTkyKJbWlFzzFdsF9Fe5PWjdKOe6NCbsuEFqMg.jpg"
       },
       "quando": "2026-12-21T13:30:22.235954+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jf Sb Go Blonder Lightening Shamp-245Ml, John Frieda",
-        "preco_de": 84.15,
-        "preco_por": 23.36,
-        "desconto": 72,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B01KZNQICA",
-      "loja": "amazon",
-      "dado": "B01KZNQICA",
-      "msg": {
-        "id": 506158,
-        "canal": "ofertasdodia",
-        "texto": "💥\nJf Sb Go Blonder Lightening Shamp-245Ml, John Frieda\n❌\nDe: R$84,15\n✅\nPor: R$23,36\n🔻\n72% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B06oELx65\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/FGN5PzI4VDoGAD2Gpl9yQOJ3wYmDoHFAJzMns8UwtXeObkeEc3c0N_PRkRh7gkHhENk_eeyIlFgiU6_FUlarm_FjuxgyBUMbr1yJ2GFp2z7vtskFDC32biu4chOROOWYnHCDfKTVkQH685MRRzJe4uZpMwp2BBnNh74RGZOWBHbbwxQDESJCQfaAkh4Et16QWlDxsq2kfvlKK2wmhDZNPk_SlRORJnLNr5CWdPC7ux1dnJOCt1r804amFDMbcqReWB1IgWhuXPNuUvUpe0Rb2AI-w4xmzY7jheUV5EbUxckR9qh2buiXj9jKe6Nkkk8rxyQn_TBYxt8IUQp-z6V-Rw.jpg"
-      },
-      "quando": "2026-12-21T11:30:36.713352+00:00"
     },
     {
       "dados": {
@@ -1726,6 +1815,26 @@
     },
     {
       "dados": {
+        "nome": "Mixer de Mão Elgin Power Inox 3 em 1 1000W 110V",
+        "preco_de": null,
+        "preco_por": 141.55,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GXL3NV84",
+      "loja": "amazon",
+      "dado": "B0GXL3NV84",
+      "msg": {
+        "id": 74174,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMixer de Mão Elgin Power Inox 3 em 1 1000W 110V\nR$ 141,55\nhttps://www.amazon.com.br/dp/B0GXL3NV84?tag=bsc034-20\nBATIDA PERFEITA SEM ESFORÇO\nReta final do Natal! Aproveite cupom e ofertas na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/cuOP7NZR9J4TpfcGmkO8ZZ6SI6ORT4MoizrPrbpyW2mQRheNEpUN4R4V1UwUiNLIF2XsNSm_cIKgGsihMaxSU17tBxYB6-A9jHH4oQesmOkqQaBXnAeYQKfAGS6omgHVhMN-uAESMkUigyVffKiDvuCfsNvgCFaoFSxnzHe7XW0ddIi_-A3y_0VgyKNrZX9-OE5VwJflxlbnkAEpLUMNmB53oaQEA0zwokppNeSqAaFsKYHcwK3zHUWZCsa_OBpTAbbuSN_dvAjnbxzpZ5BpClA2tuD-JXvdph4xgpIWhJLLWfOuK7ZnX1DVAKc4Q7YyZVMJ6P2ysfhfsN5q5UOdAA.jpg"
+      },
+      "quando": "2026-12-21T16:20:22.338566+00:00"
+    },
+    {
+      "dados": {
         "nome": "Óculos De Sol Quadrado Polarizado Proteção UV400 Masculino D'Alloro",
         "preco_de": 119.9,
         "preco_por": 75.67,
@@ -1746,26 +1855,6 @@
         "foto": "https://cdn1.telesco.pe/file/kC7edMlLO-iIt8oVBpcJIwOWC7qvBlOqormPXNQyyWCu9E4HHG-dZkxzp5_A-ABR2w6BVZyOvHaxlWQK5X5sZpRofUxC46SDGBYR-MXqd172xffClJxVbozRakAiQqkXscL9XixtR7jmmp6FlhmkWL3ROlyRVG3KLqfHyeVQ5jkqaGKHXhF7EWD1qETf_uWG1LiuAJDB7X-xmxxYUQLXGXuVD5JSSBsxKbDk_-PWcYyHbM4dKZL6MAWQa0M40G1H0ooRLAGHcLBn8Rv-5RqSHuTxn85JP31yURRWpjC2lUr190DpCosUcjcx2hf8TdM3aGvz7O5DJxPKKZpjqN-3cA.jpg"
       },
       "quando": "2026-12-21T13:50:22.340800+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mixer de Mão Elgin Power Inox 3 em 1 1000W 110V",
-        "preco_de": 239.0,
-        "preco_por": 127.41,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GXL3NV84",
-      "loja": "amazon",
-      "dado": "B0GXL3NV84",
-      "msg": {
-        "id": 506324,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMixer de Mão Elgin Power Inox 3 em 1 1000W 110V\n❌\nDe: R$239,00\n🟡\nPreço comum. Já esteve R$127,41 em nov\n✅\nPor: R$148,00\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dMzbz65\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-21T15:50:23.822253+00:00"
     },
     {
       "dados": {
@@ -2188,98 +2277,6 @@
         "foto": "https://cdn4.telesco.pe/file/sDKu4w60v5XQPM9g36fjAB8gKglUh4HOirapM1SAEK-NObUmq7jZA0_shWGHzrg42fyNZ5eKE7yJmJng3BSkVqqWWD7XbOoBzvx2ynIwdeHfslWFRzY63GjWYSXaompVgjbJtp9959EsUox4R_DUs75L29he4FSNRveTCGA87DN--Gxe1_QBYwKZQ1seppvN9PoCjR2G--17IzQi7a_hRBPTpO8RinIMixV7Gv7-ggdTt2WWT9U5QjNuE4HIlucYAFOW3I03t1tSyOOPjrNMVE6g9uuMGi6iV6Xo-RF3ScJYcs2OygocNf6m_Vc3Z9Hr90rG9S6F98ULcLB0FkWeRQ.jpg"
       },
       "quando": "2026-12-21T11:10:22.164878+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo de Xicara COM PIRES 12 Peças em Cerâmica Trio Matte 165ml Café Chá Louça",
-        "preco_de": 180.96,
-        "preco_por": 95.91,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:47768661119",
-      "loja": "shopee",
-      "dado": [
-        "1118637160",
-        "47768661119"
-      ],
-      "msg": {
-        "id": 204691,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nJogo de Xicara COM PIRES 12 Peças em Cerâmica Trio Matte 165ml Café Chá Louça\n💵\nde:\nDe R$ 180,96\n🔥\nPor:\nR$ 95,91\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/AKd6LBa7IT?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/tGh-YUHFxh0eTDz01t6nTFZjA7gxl2L8Vp0oZJ5GneKjo5K3D54PSmvW4eu_k0udwI4DHV4oCvjQRPT5lc0-AuHrYBxn8GrwcSX6lsvowLVU_4-ySXaNruh_stezv-eb69dc_vDges1e49Lh4Hz8FAzinLScXJKi2hhfujJmawDOAotnFYuynmEofjjlXyGdctf7S8DHlyyjDWBVL2XmdYWEW-UXCrr9jIxLKG8pK8Pow7BmqnvHZblEo_h6bF9sM-2PNjnb4I_eb6qmvAl3I7cEY7Eu647Lw_OiTsMf8xFQDHGtjuqLKG2lXorpIufzsB-wPYsOEUVWCOQa0584Jg.jpg"
-      },
-      "quando": "2026-12-21T14:30:49.062002+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Interruptor Inteligente Wi-Fi Touch 3 Botões Alexa Tuya",
-        "preco_de": 150.0,
-        "preco_por": 50.0,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB68010360",
-      "loja": "mercadolivre",
-      "dado": [
-        "interruptor-inteligente-de-3-botoes-touch-forestory-wi-fi-para-alexa-e-google-home",
-        "MLB68010360"
-      ],
-      "msg": {
-        "id": 506237,
-        "canal": "ofertasdodia",
-        "texto": "💥\nInterruptor Inteligente Wi-Fi Touch 3 Botões Alexa Tuya\n❌\nDe: R$150,00\n✅\nPor: R$50,00\n🔻\n67% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/16kzP5G\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/RuEfGxBIpc4kElxLjzvXcRMKOuBPD-n0GKHNBir-xwUxkh-qRjBW6hVkYEwO_-E7ffBIhi7JeOelYNXIFZXOkFIEMdOZQ5p-rMxRUR4lVKrvZHvG-Bajfurj1DL4smNjYv-jCAA3QufmOcJeEVohbP7JLdru2MnYS--eCByjZNgqT5vzdw7evruqm6cQh-XZrRUPcdhk1OQpQSaCaCuouzkDF5MTjEPUO3REASPewzL506h4pm9XoslLkzwVdPZ22WxFdR1wtCeMxxyqYJCbVby5vSHBOx0PGPj-tChfUnbKEnJypJAjxlCXAPUMOWO5uAwXx8F3Ov3TpdRPJeuexA.jpg"
-      },
-      "quando": "2026-12-21T13:30:22.235954+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Travesseiro Guwet Cervical Ortopédico Nasa",
-        "preco_de": 250.0,
-        "preco_por": 94.99,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5410876251",
-      "loja": "mercadolivre",
-      "dado": [
-        "travesseiro-guwet-japones-cervical-ortopedico-nasa-espuma",
-        "MLBU5410876251"
-      ],
-      "msg": {
-        "id": 230645,
-        "canal": "lobaopromo",
-        "texto": "ACORDAR COM DOR NO PESCOÇO JÁ DEU\n🛏️\nTravesseiro Guwet Cervical Ortopédico Nasa\n💵\nDe R$ 250 por R$ 94,99 (-62%) à vista\n👉\nhttps://meli.la/2a6Y3L2",
-        "foto": "https://cdn1.telesco.pe/file/UsRF5nFfVTPDJ0Rv8A7W5kZh-esmXkUqPGx-u0BrjgErTecYe7byUGd7ZaL9tlg7DmCWbP_jcSZK1mPFU_hONBbldsBoDadPFOt6XPcaanb3S0EGGXFlq-WHXnm9nAJjmEgCxOrUWAyhgUTYIlqaIoxPnTBZxnK52l669--7lwfJvn4-ZZ00thKgmnrJPCSey6fbmTWTXFNRReDu_sacluZG2YPmK1fBBCt9fcIjQ0RWoN0VyjHSp4wCv4AnF0xT5LBLFXPTcMtTeTnnaUQBX8K3mJIYw8QkhfIgXHiHIdFcTUGA5Go-_sm1m-T48fuN6liTsrIFGCDnK3PNGxuDHg.jpg"
-      },
-      "quando": "2026-12-21T13:30:22.235954+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Jean Paul Gaultier “Le Beau” Paradise Garden Eau de Parfum 75 ml Masculino",
-        "preco_de": 728.85,
-        "preco_por": 470.19,
-        "desconto": 35,
-        "cupom": "MELI3E",
-        "descricao": null
-      },
-      "chave": "ml:MLB34379269",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-75-ml-masculino",
-        "MLB34379269"
-      ],
-      "msg": {
-        "id": 204579,
-        "canal": "grupodepromocoes1",
-        "texto": "🚨\nO CUPOM VAI ESGOTAR RÁPIDO, CORRE!\nPerfume Jean Paul Gaultier “Le Beau” Paradise Garden Eau de Parfum 75 ml Masculino\n❌\nDe R$ 728,85\n🔥\nPor R$ 470,19\n🏷\nUse o cupom:\nMELI3E\nCompre aqui:\nhttps://meli.la/2kVQP1E\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/E6GHw3rAaj_Tpt-bVxgisFV3aD7BKr_D6uELF4yqoy0wbizix2SGyLPc3-L6h2PMNtgTAOUoJ5nJKPqSySOey3WXB_SgJe5YeelRgRRdefgcOcS6x05FyMlp82dmzb2KUMfixX9RTffk0tu_YkgKDLuoJCtSVAGG6oIv40qv2_2VAZdAehf9h18KomEmWYD_lObY69SPtzJxi6ZkazzNp0KTRT_EE_gySsFkEc0Zh4eG3Wc2K6BF180JtOYIJJPr03uoercVLxwQEg6WGhOVZVIHHSTQ-iuBgDNXb9QttrrtFLolwU67hJLcv8OH5eREEKfGd6VqZPjHd6-lBx9OgA.jpg"
-      },
-      "quando": "2026-12-21T12:50:21.631710+00:00"
     }
   ],
   "fila_postados": [
@@ -2354,7 +2351,6 @@
     "amazon:B0BLSZW19L": "2026-12-21T11:00:21.837590+00:00",
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
     "shopee:23898692172": "2026-12-20T21:40:24.070502+00:00",
-    "ml:MLBU3897266954": "2026-12-14T16:20:22.385331+00:00",
     "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
     "ml:MLB54497519": "2026-12-14T17:00:21.268168+00:00",
     "ml:MLBU3827063446": "2026-12-14T17:20:20.948943+00:00",
@@ -2678,7 +2674,8 @@
     "ml:MLB-2834342690": "2026-12-21T13:40:25.940323+00:00",
     "ml:MLB66770755": "2026-12-21T14:00:25.013319+00:00",
     "ml:MLBU3023535023": "2026-12-21T14:40:27.568567+00:00",
-    "ml:MLB69639878": "2026-12-21T15:40:25.749012+00:00"
+    "ml:MLB69639878": "2026-12-21T15:40:25.749012+00:00",
+    "shopee:23997821333": "2026-12-21T16:20:22.338566+00:00"
   },
   "threads_postadas": [
     "t01",
