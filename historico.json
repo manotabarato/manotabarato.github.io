@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15981,
+    "achadosdotb": 15983,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46862,
     "ofertasrelampago": 62017,
-    "ofertasdodia": 506481,
+    "ofertasdodia": 506486,
     "cupomorg": 612,
-    "tudonapromo": 115918,
-    "promodeal": 74297,
-    "grupotempromo": 240821,
-    "grupodepromocoes1": 204956,
-    "lobaopromo": 230903
+    "tudonapromo": 115921,
+    "promodeal": 74301,
+    "grupotempromo": 240824,
+    "grupodepromocoes1": 204959,
+    "lobaopromo": 230906
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -55,7 +55,6 @@
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
     "shopee:23898692172": "2026-12-20T21:40:24.070502+00:00",
     "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
-    "ml:MLBU2977604675": "2026-12-14T20:00:24.896359+00:00",
     "ml:MLB45863489": "2026-12-20T03:00:38.660371+00:00",
     "ml:MLB40182826": "2026-12-20T11:00:24.080548+00:00",
     "ml:MLB-3872187252": "2026-12-21T16:00:40.844215+00:00",
@@ -396,7 +395,8 @@
     "ml:MLB64896669": "2026-12-21T18:00:46.513665+00:00",
     "ml:MLB40367709": "2026-12-21T18:40:18.000705+00:00",
     "ml:MLB65333154": "2026-12-21T19:00:23.369115+00:00",
-    "ml:MLB69399299": "2026-12-21T19:20:23.221504+00:00"
+    "ml:MLB69399299": "2026-12-21T19:20:23.221504+00:00",
+    "amazon:B0FG7K23NS": "2026-12-21T20:00:23.905012+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -414,9 +414,9 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1561,
+      "lidas": 1563,
       "aprovadas": 476,
-      "postadas": 6
+      "postadas": 7
     },
     "nerdofertas": {
       "desde": "2026-12-10",
@@ -444,47 +444,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4056,
-      "aprovadas": 2333,
+      "lidas": 4061,
+      "aprovadas": 2336,
       "postadas": 146
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2130,
-      "aprovadas": 478,
+      "lidas": 2133,
+      "aprovadas": 479,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4561,
-      "aprovadas": 2685,
+      "lidas": 4565,
+      "aprovadas": 2687,
       "postadas": 32
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 1967,
+      "lidas": 1970,
       "aprovadas": 948,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4836,
-      "aprovadas": 2548,
+      "lidas": 4839,
+      "aprovadas": 2550,
       "postadas": 108
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7280,
+      "lidas": 7283,
       "aprovadas": 3591,
       "postadas": 266
     }
   },
-  "ultimo_post": "2026-12-21T19:40:26.986397+00:00",
+  "ultimo_post": "2026-12-21T20:00:23.905012+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -492,28 +488,35 @@
     {
       "loja": "mercadolivre",
       "categoria": "carro_moto"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Placa de Som USB Q-12 Profissional com Monitor",
-        "preco_de": 299.0,
-        "preco_por": 76.7,
-        "desconto": 74,
-        "cupom": "PRIMEELETRO",
+        "nome": "Tênis Asics Gel Revelation Original Couro Academia Caminhada",
+        "preco_de": 333.9,
+        "preco_por": 99.9,
+        "desconto": 70,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0FG7K23NS",
-      "loja": "amazon",
-      "dado": "B0FG7K23NS",
+      "chave": "ml:MLB-4656834259",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-asics-gel-revelation-original-couro-academia-caminhada",
+        "MLB-4656834259"
+      ],
       "msg": {
-        "id": 15974,
-        "canal": "achadosdotb",
-        "texto": "💻\nPlaca de Som USB Q-12 Profissional com Monitor\n📉\n74% OFF\nDe R$ 299,00\nR$ 76,70\n🏷\nUse o cupom\nPRIMEELETRO\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/sco\n✨\nControle de volume independente por canal\n✨\nSuporte a guitarra/baixo com medidor de ganho\n✨\nAlimentação USB 5V de alta velocidade\n✖️\nDescrição incompleta sem especificações técnicas detalhadas\n✖️\nPossível distorção em volume alto indicada pela luz vermelha",
-        "foto": "https://cdn1.telesco.pe/file/FS7ID-mlGsqYCG0wyETpsdkkGOqerlat10ZOTcGnxwFnbJjY6yJ4mcssn-ATP_7x-KKm4Kmu-eK3uqDUFfHxNiFFj7bth6K9VR9DHcKN5-u0zT2v9RHlBB3Sa707E2YpSOZqoPgvy5VL2wVim4CXwU--0A_NnYU4bbJcD9K7XHqPFwZ-Z5dkXrhvx5RgkZs9IizaFQsrU9MH9jDVSGd3oVd_CNpjI8aV25CtssdaKcjUSVTYLUktfI9sYDVVSvoduIxGkcS_yhZZBeAIoa3dmQM7F0GPoTGMvW8wX8BvHZYaUquiT3Hj2hGIGbcx1ouGJYkn1_CmKRsUtAJ5O4mwXg.jpg"
+        "id": 506482,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Asics Gel Revelation Original Couro Academia Caminhada\n❗\n❌\nDe: R$333,90\n✅\nPor: R$99,90\n🔻\n70% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1y8wAa9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Ps-4W2YCkm4S4raskAvpom3ycvc9neQGFgdK7Mq5dltdblHzMgBELFzZjNmiPe8-YUtJI_w57FKRG0CT4HD1no0TXvsRwzaXKiqmSFTTdV76Kz1WsRj3-pCkhjT8R3kgK5Er0M1J5iIYb-B80EMc1dQmy9FA2IpTeq3AHJNhmQTMbXcrsS2Bk6mIG6AKMRv0Sjccm-IELs7eaAB067ExuP684sWeNGHHa_JeLXm6_NqrfpUAlvIleXcYzqFs1ZgTKXCcSfb_Kf7A7uJH3eLLmprAHAajcrTFBMcS3892BkkvRRwbJZcO7s_RLO2pGZ0P2l8Ioz0nlRo6izP-vOJdOQ.jpg"
       },
-      "quando": "2026-12-21T19:20:23.221504+00:00"
+      "quando": "2026-12-21T20:00:23.905012+00:00"
     },
     {
       "dados": {
@@ -557,6 +560,26 @@
         "foto": "https://cdn1.telesco.pe/file/QO3nE1jt4PO6lIbtecjd6akQgOv7dDTV9sVpLPXwhuInRydi5NQrOTNxtQo4UVzlEZ-AfmfDnEVNAFZ_r8vBsNiPdL4D07I7-ek3uwB3gLlW1pbEOdpfWK_XKe7nHir2Nb_a2D2FyhjvYE33d8M-QjqBhzmjNIDJ4tgmS-220ckrOU2JxJb04YQ1NPprnshx8RYft9enwg7A9gSus02CEntb4OUvDn5t8pkfE5rFgxc1e8ClAUJt4RDKtdNE5FIewiBOCBVaRKqLTAwRhEsDfz6cqWnpUdKSusCrytwt2HYi23sDg08oLlvSqBPiojttB5Ioe7TDGnqKU85Z2te0tw.jpg"
       },
       "quando": "2026-12-21T17:50:21.056969+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Olympikus Rush (39 a 42)",
+        "preco_de": 399.0,
+        "preco_por": 186.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FP43DZCF",
+      "loja": "amazon",
+      "dado": "B0FP43DZCF",
+      "msg": {
+        "id": 115919,
+        "canal": "tudonapromo",
+        "texto": "CUSTO-BENEFÍCIO DA OLYMPIKUS\nTênis Olympikus Rush (39 a 42)\n💵\nDe R$399 por R$186 pix\n🛒\nhttps://link.tudonapromo.com/X9Jn57Yy",
+        "foto": "https://cdn1.telesco.pe/file/WmGUVRY5UMytSmZwpgAu24NVfIQtv4KbVBV2QT0WqdR_kmx21lIrsQR96i9ZQrebz2Cp-h63bEV0CjUEB30ygrP-cjk9qs6aNYP37X1ndG3stPePNSAM755ZfczBq9RALCnCWI7rqGitmsXCFWziSOkBlwyh4ov-PccCQ3fQHrvk_yRHQQQMludZVoRoRQya4mmQ26psk52CI-XWXCee3MaZ7gzQ8EJW95j4CivLVFgiO666PTZLAG4u2H5aBYuiqtW6wvKaCy6-wBm7k09qkAH-Xif-IkjxXwAnsN4ZoO5QUSDZYWjfr0FGH1DQiMn0sCyANAtRfHwHpn-MLIfCdA.jpg"
+      },
+      "quando": "2026-12-21T20:00:23.905012+00:00"
     },
     {
       "dados": {
@@ -1238,6 +1261,29 @@
     },
     {
       "dados": {
+        "nome": "Perfume Bidaya Aisha Princess EDP 100ml Feminino",
+        "preco_de": 387.0,
+        "preco_por": 230.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5820998593",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-bidaya-parfums-aisha-princess-edp-100ml-feminino",
+        "MLBU5820998593"
+      ],
+      "msg": {
+        "id": 204957,
+        "canal": "grupodepromocoes1",
+        "texto": "PARA AS PRINCESAS DO GRUPO\nPerfume Bidaya Aisha Princess EDP 100ml Feminino\n❌\nDe R$ 387\n🔥\nPor R$ 230\nLoja Oficial no ML:\nhttps://meli.la/2jzBFvV\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/uj4jGB2BWlT_LaNxliQrvxWerWtKk_fQA3ry-wGYfxGkFV9Dy7Vlt07bLT2zP5kL5go0Gt_OwxwtvSGcKlT9las3GdC4nJVGiirD99EKFTeeLjD3_qfjcq5Ps1RrwhkdAVwgezEO5GXsNKJv44CK-a0JitB3ZQ6dTML9SFPuJnwRasyscsekEZR1JrZpm17ODWBVp4hoCmxkL849gKdKjh-fuNj1ZIoBv55PJNHDZpbFcq2zfVc1LwQ1eAW9dFjhimtAr459Ruu63dt-ir843OpvGvGvqk2rD7LDHL_pVoQ4fqeNackPi9U7m_1JUBeW9oDgcGYFaASkIArs2PElSg.jpg"
+      },
+      "quando": "2026-12-21T20:00:23.905012+00:00"
+    },
+    {
+      "dados": {
         "nome": "Headset Gamer Havit H3: Tripla Conexão e Conforto",
         "preco_de": null,
         "preco_por": 178.94,
@@ -1832,23 +1878,26 @@
     },
     {
       "dados": {
-        "nome": "Enxaguante Bucal Colgate Plax Odor Control 1L",
-        "preco_de": null,
-        "preco_por": 18.14,
-        "desconto": null,
+        "nome": "Kit com 5 Cuecas Samba Canção Short Malha",
+        "preco_de": 88.0,
+        "preco_por": 38.0,
+        "desconto": 57,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0BF822DBD",
-      "loja": "amazon",
-      "dado": "B0BF822DBD",
+      "chave": "ml:MLBU5669545639",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-cueca-samba-cancao-short-masculino-pijama-conforto",
+        "MLBU5669545639"
+      ],
       "msg": {
-        "id": 74297,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nEnxaguante Bucal Colgate Plax Odor Control 1L\nR$ 18,14\nhttps://www.amazon.com.br/dp/B0BF822DBD?tag=bsc034-20\n🎟️\nAplique o cupom de R$0,85 OFF no anúncio\n_Pegue o cupom na página do produto antes de finalizar a compra._\nHÁLITO FRESCO O DIA TODO\nReta final do Natal! Aproveite cupom e ofertas na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/f4Z2u5aXFseoUV_bCOq4WiyXyzUl_GrpkoC5nfutHDm_c26KNRhYuuBKYLTv_rKtWhLlWe_QV420ln7qXDR1MJmv9yhSfW5qDBpvFANvjm8A9382bmjpyKb61cJUK0vXTEUuYBuSFn5v75K6pBWImZEb_J2acSxVqmEO7k0P4KSdyzAOXgeUeVnZaMsNmlXg8i5UlZjVdAoUKwbu5QzjyzqE4dNmrL_jCMTf-CHDHS9wcHA84aAOGex2vEg3nbqW0hJ5dNz-dppAtow018AbQBoiyxdbLteMUI1iEVapsE2z6vXHG8fj7iunCG-NTKBGKsmIX5SC0fECzARL0pFi9A.jpg"
+        "id": 506486,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 5 Cuecas Samba Canção Short Malha\n❌\nDe: R$88,00\n✅\nPor: R$38,00\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1iHMEcs\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/RBYP3Tc6ETPL1dDRBIUrYzniq9tD2YhyttOMbWpoMu6Hf9I4W42-FTBEEIfzhmT4DPWSie7yrNPSPFewcMhqzo0w4XeBRVtOakYzu5iZh1eWH7yqH5r87WGL_RNBbKgvJrcEtABU82nQZ8OkOfb1XxJOULA-FwdYUFkFc7UNoiLZmE1GzDEbZBnFBvgIXXcgDfXFx94afunI-eY-Son3QGpgFblsBmvtcIyZCzbN5PYdoIpJuLsH9JSOwBLt0zWVIsa6GdzeIQKtIxXC76VVVjWq5HcHHH-2KRcryBYPxraNrhXXkNbXKotBjN-FW4qNjxRxNSZJ1wVtEcZPDe1ZqA.jpg"
       },
-      "quando": "2026-12-21T19:50:27.039202+00:00"
+      "quando": "2026-12-21T20:00:23.905012+00:00"
     },
     {
       "dados": {
@@ -2231,52 +2280,6 @@
         "foto": "https://cdn1.telesco.pe/file/EjBtZTcWna46LUUZsR0dGTmLyTJHnM2SLzcdn1dqZqApfZtICAnSRZlM3i_zxM9azrgpghbMv5YtIbjVHypAej6vsyGpyjP_5NpdUcZ_3SY0fXTuAtGYR__d8aZJFX23LUP7pttyVIapww0Oj7x2RB2TZ82Xr5VsAaMIyKXuDsEPLnKBkwjEAghE4b2dcXsiDv23jJDzvwFiqKOYukr6T_HK_Jamc6zgoPVBkbgcG0plA1iyvNfvZRyggozML8fscNMBsatiNK1xfVu3vsFuC2f4jgwcBZo4Xf-h-xx_CDSXmEAeGN1Il7Gej3Ahg-A8Wbsd-yRGfP3oJFCVbFvpwA.jpg"
       },
       "quando": "2026-12-21T18:30:29.792069+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 4 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra",
-        "preco_de": 299.99,
-        "preco_por": 95.0,
-        "desconto": 68,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4024756477",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra",
-        "MLB-4024756477"
-      ],
-      "msg": {
-        "id": 230816,
-        "canal": "lobaopromo",
-        "texto": "LUPO É CONFORTO PURO\n🩲\nKit 4 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra\n💵\nDe R$ 299,99 por R$ 95 (-68%)\n👉\nhttps://meli.la/2uuWXBY",
-        "foto": "https://cdn1.telesco.pe/file/Ua8xV6NNvVppAt6yfSSovmXED8zbP815spzpYRonTuGpCGSE_4I_1lY_lpMjWp33rdzyWdtiPAGTzJtuKjJVdBWejMBu-YMfVkC1X1bjF171smyLu6IJ3YUab7nnHcqBPljLB2BJzjjQbSV5yJK2NGVj_1ChL9FWGayNf1qbj_xFujjbNDXVD2zG5ikBdr3b5lWb5DXhLIN-NymCP_ruHqzwy3_igHfH_nko_P35bmOT6s1ytzwKGLHN4Eb9ZjgBrKbp8JzBPxw74xQUjgd5j9JtRFggGtzjPaCS9VzMFEsYr876ZcSF21NRCGo1OivkJrDCy-vQKGLzMHlSfJUksQ.jpg"
-      },
-      "quando": "2026-12-21T17:30:24.589694+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo De 6 Taças De Cristal Resistente Titanium 615ml Conjunto Transparente Para Vinho Tinto Sidera Grande Capacidade Champanhe Pítia",
-        "preco_de": null,
-        "preco_por": 78.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB80774067",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-de-6-tacas-de-cristal-resistente-titanium-615ml-conjunto-transparente-para-vinho-tinto-sidera-grande-capacidade-champanhe-pitia",
-        "MLB80774067"
-      ],
-      "msg": {
-        "id": 240817,
-        "canal": "grupotempromo",
-        "texto": "Jogo De 6 Taças De Cristal Resistente Titanium 615ml Conjunto Transparente Para Vinho Tinto Sidera Grande Capacidade Champanhe Pítia\n🔥\nR$ 78,99\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/KZ2vJkZ1m7?r=1",
-        "foto": "https://cdn1.telesco.pe/file/HudbsyDn8nSFDv4vHFMveNW8qYf9wGm1JDpJEDfT0wyn1OOvDGCfLwcLx30CR3zTZdMjoiJMWUgxYuwDMDLZH-ROBx849NQJVdNn9zjWmrviTfiWgQDGTiAJVvr5ISH_H6a5NtSAMBi6tneAj5B46FrYaRFpULIUtxt9Mb5ecFQ335IUbjwvhX3iEtimR91YAx16HcE7yMdttkj5JMSTYSQHlGu9_SwreKbvZ6IA8Ru-WWJGWXIcJI0zW2Xm76f7j9YUEnYdWrl_7MgYOBGSFDUZ_OairesINrMP9-PcNwvbm-89Yt23a2gVdc29sexFDBlYdP7NCJ257ljvXCg9vA.jpg"
-      },
-      "quando": "2026-12-21T19:50:27.039202+00:00"
     }
   ],
   "fila_postados": [
@@ -2352,7 +2355,6 @@
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
     "shopee:23898692172": "2026-12-20T21:40:24.070502+00:00",
     "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
-    "ml:MLBU2977604675": "2026-12-14T20:00:24.896359+00:00",
     "ml:MLB45863489": "2026-12-20T03:00:38.660371+00:00",
     "ml:MLB40182826": "2026-12-20T11:00:24.080548+00:00",
     "ml:MLB-3872187252": "2026-12-21T16:00:40.844215+00:00",
@@ -2676,7 +2678,8 @@
     "ml:MLB40367709": "2026-12-21T18:40:18.000705+00:00",
     "ml:MLB65333154": "2026-12-21T19:00:23.369115+00:00",
     "ml:MLB69399299": "2026-12-21T19:20:23.221504+00:00",
-    "ml:MLB57490795": "2026-12-21T19:40:26.986397+00:00"
+    "ml:MLB57490795": "2026-12-21T19:40:26.986397+00:00",
+    "amazon:B0FG7K23NS": "2026-12-21T20:00:23.905012+00:00"
   },
   "threads_postadas": [
     "t01",
