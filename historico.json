@@ -12,7 +12,7 @@
     "ofertasdodia": 506114,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 73991,
+    "promodeal": 73992,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204462,
     "lobaopromo": 230534
@@ -401,7 +401,8 @@
     "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
     "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
     "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
-    "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00"
+    "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00",
+    "ml:MLB47519001": "2026-12-21T04:50:20.799034+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -461,7 +462,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4255,
+      "lidas": 4256,
       "aprovadas": 2523,
       "postadas": 30
     },
@@ -481,15 +482,11 @@
       "desde": "2026-12-10",
       "lidas": 6912,
       "aprovadas": 3414,
-      "postadas": 256
+      "postadas": 257
     }
   },
-  "ultimo_post": "2026-12-21T04:30:43.982627+00:00",
+  "ultimo_post": "2026-12-21T04:50:20.799034+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "gamer"
@@ -497,32 +494,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Fone de Ouvido Earbud Aiwa Bluetooth",
-        "preco_de": 170.0,
-        "preco_por": 109.0,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB47519001",
-      "loja": "mercadolivre",
-      "dado": [
-        "fone-de-ouvido-eardbud-aiwa-aws-eb-05-b-bluetooth-ipx4-24-horas-de-bateria",
-        "MLB47519001"
-      ],
-      "msg": {
-        "id": 230482,
-        "canal": "lobaopromo",
-        "texto": "AGORTA SEU TREINO RENDE\n🎧\nFone de Ouvido Earbud Aiwa Bluetooth\n💵\nDe R$ 170 por R$ 109 (-36%)\n👉\nhttps://meli.la/2N93XsM",
-        "foto": "https://cdn1.telesco.pe/file/Ru_vk5kHDohepqyKI8sOkMfA_QgHNAhoo9S0rQ4wxov1RieQARy3Co5aB6FqBw6P76excZJahvUgXQ3loOdOhReL-FaUg0epZRuLj_TavoJH6_p-3xcjr5zJ2CSrivGs0SF59Kfpkq6M-O4klSTRBm248_Mgv1EkO2nCKfpYldUN_abW6iD78wTumpbx9NgtRYtuuOZGWMsWXnMhzaIwKioO7GsD4LGTk4i0poMUcPLx_s3iAM2qwYlE0ue6fHd1PH4oIc4KZy2LDTVdUgsRFr1QIatFcTTtWPlktOjOJm4IlFbAKmLSARAvCSzk2lGK9QEAVrRh_GXfy6cB4egSlQ.jpg"
-      },
-      "quando": "2026-12-21T02:40:23.861526+00:00"
-    },
     {
       "dados": {
         "nome": "Adaptador USB Bluetooth 5.4 para PC e Laptop",
@@ -591,6 +569,26 @@
     },
     {
       "dados": {
+        "nome": "Bettdow SmartWatch, relógio smartwatch com 1.91\" tela touch e IA, à prova d'água IP68, relógio feminino e masculino com 100+ modos esportivos, faz e recebe ligações (preto)",
+        "preco_de": null,
+        "preco_por": 129.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DCK1M2G2",
+      "loja": "amazon",
+      "dado": "B0DCK1M2G2",
+      "msg": {
+        "id": 204462,
+        "canal": "grupodepromocoes1",
+        "texto": "⌚\nBettdow SmartWatch, relógio smartwatch com 1.91\" tela touch e IA, à prova d'água IP68, relógio feminino e masculino com 100+ modos esportivos, faz e recebe ligações (preto)\n💰\nR$ 129,00 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n⌚\nCompre aqui:\nhttps://cacadordelinks.com.br/p/p6j73cyp\n⏰\nNa nossa conferência às 23:56 estava esse preço. Pode variar por conta, região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/PBVqXy6_IwSWbRM5rZtSKNIxvm9gmpFFi0mCc8h4JPkPX4lsqjjWiXIvido9dIW_20PJHazYRhw0Opi1-yjqi73uBk0cPuJ38RCK5903P4_iI75DFmDEbcRDHiRBqd24q3En-itFqxN2dlC-nG1a9S5yS7iFrI4ne9ISiE2ZlOxd88TxOmg2qk1BB-Tg7CirJlq0msvwlvyC0yWMFk2ifvZWvKldV2ZZDCE5bu-U26AhAbZzJFYWzY0rX-3E0XzQasyF0ZaHMecGM5rMlk_iAQwq1LkFOcL1UniL8y3UGVoHHmFQ8hbEEOgv7yaYZqFS_LOQORaB9Kf2q3gufgfV_A.jpg"
+      },
+      "quando": "2026-12-21T03:00:34.361274+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fone De Ouvido Aurafit X6 C/cancelamento De Ruído Adaptativo",
         "preco_de": null,
         "preco_por": 131.0,
@@ -611,26 +609,6 @@
         "foto": "https://cdn4.telesco.pe/file/XhV15H0V2iCtYQqiZULtv6kEUDxTp-ynjXrCz96mOZWYTG7Q_35BD0ePFJWZxCf8YgzI_xnpUK6ZUatQhr3QI8M5qDGkDwE1CzACypjis_vWFkJmNYiw_MTWlfM88PaRZvC9UEaKAiJUNuh_Xo4dCL-l4MFndsIdmJbca9dWOdRbIU6dcblnyzBmFTiPO8D2OBHpEIV7-IdDJsiMlFziLTRXYLXjMwAF34RBZ0qVu-YlDFbHGJb_MbMwGsE_en2Lv_dVmuT553jZIrUuf85XppCgCDd7wxnQUGtnKzRT2WWreTkOOipkzbvoOKUlvhN0ifzq8-ygf41gTMg-w8aUsQ.jpg"
       },
       "quando": "2026-12-21T04:10:23.256190+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bettdow SmartWatch, relógio smartwatch com 1.91\" tela touch e IA, à prova d'água IP68, relógio feminino e masculino com 100+ modos esportivos, faz e recebe ligações (preto)",
-        "preco_de": null,
-        "preco_por": 129.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DCK1M2G2",
-      "loja": "amazon",
-      "dado": "B0DCK1M2G2",
-      "msg": {
-        "id": 204462,
-        "canal": "grupodepromocoes1",
-        "texto": "⌚\nBettdow SmartWatch, relógio smartwatch com 1.91\" tela touch e IA, à prova d'água IP68, relógio feminino e masculino com 100+ modos esportivos, faz e recebe ligações (preto)\n💰\nR$ 129,00 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n⌚\nCompre aqui:\nhttps://cacadordelinks.com.br/p/p6j73cyp\n⏰\nNa nossa conferência às 23:56 estava esse preço. Pode variar por conta, região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/PBVqXy6_IwSWbRM5rZtSKNIxvm9gmpFFi0mCc8h4JPkPX4lsqjjWiXIvido9dIW_20PJHazYRhw0Opi1-yjqi73uBk0cPuJ38RCK5903P4_iI75DFmDEbcRDHiRBqd24q3En-itFqxN2dlC-nG1a9S5yS7iFrI4ne9ISiE2ZlOxd88TxOmg2qk1BB-Tg7CirJlq0msvwlvyC0yWMFk2ifvZWvKldV2ZZDCE5bu-U26AhAbZzJFYWzY0rX-3E0XzQasyF0ZaHMecGM5rMlk_iAQwq1LkFOcL1UniL8y3UGVoHHmFQ8hbEEOgv7yaYZqFS_LOQORaB9Kf2q3gufgfV_A.jpg"
-      },
-      "quando": "2026-12-21T03:00:34.361274+00:00"
     },
     {
       "dados": {
@@ -1845,29 +1823,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 5 Cuecas Boxer De Algodão Cordoba Masculino",
-        "preco_de": 120.0,
-        "preco_por": 56.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5202028964",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-5-cuecas-boxer-de-algodao-cordoba-masculino",
-        "MLBU5202028964"
-      ],
-      "msg": {
-        "id": 230428,
-        "canal": "lobaopromo",
-        "texto": "QUALIDADE É CORDOBA\n🩲\nKit 5 Cuecas Boxer De Algodão Cordoba Masculino\n💵\nDe R$ 120 por R$ 56 (-53%)\n👉\nhttps://meli.la/2SgwtD1",
-        "foto": "https://cdn1.telesco.pe/file/i1WtlZPURgP-dG6OafOYKhxm5kblJN5MFRKym_Et8OOnANxm2exctq2XMJsab8CRCM0rn0Xg2txDFkLH9wwW1keiwxmjr8i-9XnS5V56H3wG4dU_KFWaOijdKbboYA3dChyKZns2oeZBKQAzf-rvqKevOd0zAHU30aNFCQk_J5AXUY1EF2rv39kAnVJwnyUJ8pzgh82G7GIuRkv1fW54G5UGpWgFCtY7oDdU7yte4qoTMCMbhq6q3Jpf5UrThmsPf9_3TUwgyy23MQfV4pPHMALVCQlFUElTxjhlYgHe3zH6oRaF80kVTJOKjvQrgEVTXfTKaAvfKyq_ARlB-Cve2w.jpg"
-      },
-      "quando": "2026-12-20T22:40:36.745178+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 2 Calça Pantalona Alfaiataria",
         "preco_de": 129.0,
         "preco_por": 65.0,
@@ -2425,7 +2380,8 @@
     "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
     "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
     "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
-    "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00"
+    "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00",
+    "ml:MLB47519001": "2026-12-21T04:50:20.799034+00:00"
   },
   "threads_postadas": [
     "t01",
