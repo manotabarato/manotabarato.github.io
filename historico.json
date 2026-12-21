@@ -5,17 +5,17 @@
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160631,
+    "nerdofertas": 160632,
     "achadinhos": 58483,
     "ninjaofertas": 46849,
     "ofertasrelampago": 62004,
     "ofertasdodia": 506114,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 73984,
+    "promodeal": 73985,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204462,
-    "lobaopromo": 230518
+    "lobaopromo": 230524
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -52,7 +52,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
     "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
     "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
     "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
@@ -426,7 +425,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1287,
+      "lidas": 1288,
       "aprovadas": 641,
       "postadas": 4
     },
@@ -462,8 +461,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4248,
-      "aprovadas": 2518,
+      "lidas": 4249,
+      "aprovadas": 2519,
       "postadas": 30
     },
     "grupotempromo": {
@@ -480,8 +479,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6896,
-      "aprovadas": 3405,
+      "lidas": 6902,
+      "aprovadas": 3410,
       "postadas": 253
     }
   },
@@ -501,6 +500,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Tênis Casual Camurça Conforto Polo Wear (3 cores)",
+        "preco_de": 299.0,
+        "preco_por": 157.0,
+        "desconto": 47,
+        "cupom": "MELIZN",
+        "descricao": null
+      },
+      "chave": "ml:MLB-5215649175",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-casual-camurca-conforto-polo-wear",
+        "MLB-5215649175"
+      ],
+      "msg": {
+        "id": 230436,
+        "canal": "lobaopromo",
+        "texto": "ESSE AQUI COMBINA ATÉ COM CALÇA SOCIAL\n👟\nTênis Casual Camurça Conforto Polo Wear (3 cores)\n💵\nDe R$ 299 por R$ 157 (-47%)\n🎟️\nResgate o cupom:\nMELIZN\n👉\nhttps://meli.la/1R7GCUD",
+        "foto": "https://cdn1.telesco.pe/file/vFq6IyMJhX7MY55bxSVqYeQAMrSQ9l2BRDx2i3_OgoF9WDFqWfu2FawLsuO_fgjljYzRfK64vNSA4g0SRtU8uOKMAsX_plxvkrw6EwzPjFzPlW3hWkjMox9Jl-92b5WgaKMJbIvNpl8wmNiXdYqPrKaoVMGvheu8U77WuBX7VotDcupS5eGhTS13FNKM7YiNmaKirFjE87lRmzp5_nOK56NLhJo5ZN2MLsVBJXK2DtGxfO-7ZnRLlddsfhAcVzWkL_dRprItvenuS8OltHsTm5eLu47sg1nH1X8HcOBxIgVOmWuVH_mkreFCdwqOP6bCEU_5DF3piss4ShclQRftVQ.jpg"
+      },
+      "quando": "2026-12-20T22:50:28.481620+00:00"
+    },
     {
       "dados": {
         "nome": "Monitor MSI MAG 275QF E20 27\" WQHD 200Hz",
@@ -592,72 +614,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Casual Camurça Conforto Polo Wear (3 cores)",
-        "preco_de": 299.0,
-        "preco_por": 157.0,
-        "desconto": 47,
-        "cupom": "MELIZN",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5215649175",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-casual-camurca-conforto-polo-wear",
-        "MLB-5215649175"
-      ],
-      "msg": {
-        "id": 230436,
-        "canal": "lobaopromo",
-        "texto": "ESSE AQUI COMBINA ATÉ COM CALÇA SOCIAL\n👟\nTênis Casual Camurça Conforto Polo Wear (3 cores)\n💵\nDe R$ 299 por R$ 157 (-47%)\n🎟️\nResgate o cupom:\nMELIZN\n👉\nhttps://meli.la/1R7GCUD",
-        "foto": "https://cdn1.telesco.pe/file/vFq6IyMJhX7MY55bxSVqYeQAMrSQ9l2BRDx2i3_OgoF9WDFqWfu2FawLsuO_fgjljYzRfK64vNSA4g0SRtU8uOKMAsX_plxvkrw6EwzPjFzPlW3hWkjMox9Jl-92b5WgaKMJbIvNpl8wmNiXdYqPrKaoVMGvheu8U77WuBX7VotDcupS5eGhTS13FNKM7YiNmaKirFjE87lRmzp5_nOK56NLhJo5ZN2MLsVBJXK2DtGxfO-7ZnRLlddsfhAcVzWkL_dRprItvenuS8OltHsTm5eLu47sg1nH1X8HcOBxIgVOmWuVH_mkreFCdwqOP6bCEU_5DF3piss4ShclQRftVQ.jpg"
-      },
-      "quando": "2026-12-20T22:50:28.481620+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg",
-        "preco_de": 78.9,
-        "preco_por": 51.5,
-        "desconto": 35,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB19792679",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-black-skull-caveira-preta-turbo-em-po-sem-sabor-x-1kg",
-        "MLB19792679"
-      ],
-      "msg": {
-        "id": 230456,
-        "canal": "lobaopromo",
-        "texto": "CAVEIRA PRETA NO POTE E MÚSCULO NO ESPELHO\n💪\nCreatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg\n💵\nDe R$ 78,90 por R$ 51,50 (-35%)\n👉\nhttps://meli.la/1abNfUf",
-        "foto": "https://cdn1.telesco.pe/file/oF8NnWa0Vkg9cVQ-CzZl6T9AKUjH1JCqyUD79_clQr-obxHOsZPaR4Qdln6Bt5bK0TKLy6ZoA8mn9PsUDeLRF6lIADl4ePgbK1c4HCdfkhujeAdnL1yKkLtM0jizBhmJhUMmjRw-yxkt0NdtEekfumYnIVOMTFIwNBby4f2RbbYlHjLlS4hEFRVWd5FiAYjHnWrsuXxRtrm0y6IQpOZsD8MjtYoUPfbhwBLVrtdVgPSIErWA_oRswEM6EJGFTH1a77mnnkGhkiPq3rrQyRj5UVw27ch5t_vrk3DPJaqHBLjRExOpRrEPO-Rb9dFbb3Vv2K1LEWJJj7MgPwx4uwgOFQ.jpg"
-      },
-      "quando": "2026-12-21T00:30:31.071972+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatina Monohidratada 1kg em Pó Sem Sabor 4Well Creatina monohidratada pura 1kg em embalagem grande, laudos laboratoriais de qualidade e dosador incluso.",
-        "preco_de": null,
-        "preco_por": 47.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BSY1VBQ7",
-      "loja": "amazon",
-      "dado": "B0BSY1VBQ7",
-      "msg": {
-        "id": 160620,
-        "canal": "nerdofertas",
-        "texto": "➡️\nCreatina Monohidratada 1kg em Pó Sem Sabor 4Well Creatina monohidratada pura 1kg em embalagem grande, laudos laboratoriais de qualidade e dosador incluso.\n✅\nR$ 47\n😱\n😱\n🛒\nhttps://link.amazon/B0dX895ox\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/dFpMy3gagtGYPLu2xVZFJMwsj8lh2XFtyQKX10OYgZ0HCOv5BUfTsZm3I8Q_xN3A9tFzu41QU4oKccUhglRgYz7GNuKjUvctew0i_N73Rlcna4kGmMwfQJVXH0AH3tvMBjDE41P8A4XuaGCwnU-TQJzrGzTiBTFy_wLv0OLvzO9pKEkveOTreIAkKyEES9XpAGV8uzfJNjFo7A96EqulWFfXQddQAVlCP8iDZT8r4xtz3lt1NOXDTTFirofBWROZHVv8BL0EioLBc3y1BoXH1J_1wJXZBRn6VBwFgyixX5Cj7qLAxuMaGc5F0mEfpZ5VWK4TcZsPXtZM-yMUrgM08Q.jpg"
-      },
-      "quando": "2026-12-21T03:00:34.361274+00:00"
-    },
-    {
-      "dados": {
         "nome": "Bettdow SmartWatch, relógio smartwatch com 1.91\" tela touch e IA, à prova d'água IP68, relógio feminino e masculino com 100+ modos esportivos, faz e recebe ligações (preto)",
         "preco_de": null,
         "preco_por": 129.0,
@@ -698,6 +654,29 @@
     },
     {
       "dados": {
+        "nome": "Monitor TCL 25\" Gamer FHD QD MINI LED 300Hz",
+        "preco_de": 1984.0,
+        "preco_por": 1167.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:45867755711",
+      "loja": "shopee",
+      "dado": [
+        "344381236",
+        "45867755711"
+      ],
+      "msg": {
+        "id": 230521,
+        "canal": "lobaopromo",
+        "texto": "O PIOR DA SUA PARTIDA NÃO PODE SER A TELA\n🖥️\nMonitor TCL 25\" Gamer FHD QD MINI LED 300Hz\n💵\nDe R$ 1.984 por R$ 1.167 (-41%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/8Ks1EfmlOh\nProduto\n👉\nhttps://s.shopee.com.br/2VuEHx9Nn1",
+        "foto": "https://cdn1.telesco.pe/file/s16zbELD2hblpfpYdjqmKESgBMGb7fknp94DN5BwUuqhroFM1r9nFkIG9WEVtkEGYXcJfBioIKaQQTpLLHHeSApyiURTIoBGwXlAeMm1hTs84s01Agpv321I0s-GX_1ZD8RMviabkRF4DZH60aG3npsaDTDZr0iWmnqeBysUe9WKPrrmVzjbeEy_mbKV2y2web9oBE31l0cr1wBmjWU9VZDPRSBUOI1-64UG9fHJowBdsqyMfpcIkM2qxnsxw2DLgTRN18kAxF6i-yHLQENBhPYKZ46z_rdy3Kn9S0j3Mxy5hvnad6BXwXTfnnjlYu5AV62EkMZ9kydHaBcphkhwjg.jpg"
+      },
+      "quando": "2026-12-21T03:40:20.913686+00:00"
+    },
+    {
+      "dados": {
         "nome": "Power Bank 50000mAh e 66W COM LANTERNA e cabos",
         "preco_de": null,
         "preco_por": 152.0,
@@ -718,49 +697,6 @@
         "foto": "https://cdn1.telesco.pe/file/PjIEjqMtnbzz8oDsKeCzCaY0BFwS1D98u5N5YDIhUR8SyJvKkhDsymSnI5EZT9GYAT4ewmgqxLULkht1iLx5MQzkuwSZcj9GrzlVWqI0Mby1VaLj7dAk0vvV6_4uGkxKm0WHHO8qBbJBRwSCCOagveUIG-u_Pu3yHZUVXeC7qTedvm_GVuoudwkFUlIhEcC5NG4vIz6UWVXYtiWrvo8Tmz6l65191UndQPzY3oy1S3HKzOf72o36-ur_Jb9sKWXz0PrZ9IHONji5IE5G0ho30synIbjyd72BQViRSYQREnlXv7UHnqcnhkucwIQ6fyyKwEKoevA_oJppQsW5m9jF4w.jpg"
       },
       "quando": "2026-12-21T01:50:23.607758+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pré Treino Prohibido 360g Sabor Cotton Candy",
-        "preco_de": 125.0,
-        "preco_por": 78.0,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB21140487",
-      "loja": "mercadolivre",
-      "dado": [
-        "pre-treino-prohibido-360g-sabor-cotton-candy-formula-avancada-contendo-creatina-beta-alanina-taurina-l-tirosina-l-alanina-cafeina-arginina-e-palatinose-extra-forte",
-        "MLB21140487"
-      ],
-      "msg": {
-        "id": 204397,
-        "canal": "grupodepromocoes1",
-        "texto": "Pré Treino Prohibido 360g Sabor Cotton Candy\n❌\nDe R$ 125\n🔥\nPor R$ 78\nLoja Oficial no ML:\nhttps://meli.la/2t8fToy\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn4.telesco.pe/file/YgJJT0fxxl2LIE-zPelGQiVGVhKs165a0SjAF3izgbGUscRdmcoCVltkFT4ADYnQD9dPXHckT4B4fcEYYAP4Z-lrMjHPLmasc6MLRZ20jY4a5IcyiWLpBrkijeMFdj-l_X-SThaiCqzWeXmZdDPfNMkuSmSGbdoX-H7Xxj0JX063nBUZz7AepaHm_7nR1WEv5ogXlm3dxJIenEv-fHa8YlpeEK9WAqfX1Pyd8Cw8-rBTuf1B96zUfEL0q1so8EYVT8GTHRxxiOGURtbCSz1zaXTqZpdePxJC1bEE3bH4oxnwDI5ZG0Svo3d5cQkOSi9RzR9oMWBfRa6SG9KojDL1Jg.jpg"
-      },
-      "quando": "2026-12-20T22:00:25.646107+00:00"
-    },
-    {
-      "dados": {
-        "nome": "[RECORRÊNCIA] +Mu Cappuccino com Whey 200g",
-        "preco_de": null,
-        "preco_por": 37.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07ML5P2LM",
-      "loja": "amazon",
-      "dado": "B07ML5P2LM",
-      "msg": {
-        "id": 506101,
-        "canal": "ofertasdodia",
-        "texto": "💥\n[RECORRÊNCIA] +Mu Cappuccino com Whey 200g\n✅\nPor: R$37,90\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01081bmJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/XA-zEw6rysgMXOGmXl3AUBMoRgVPBXoCfsYPvc3AO8HjoLX6aSoetuSrOur1sIsOG6pNN5I7qQFUneMq25spaPoUplDXOB2gla7o7HtuZvr9S7h7nyxvdRSqCvVed0zhCTpKa-SVVCWqcuON8lBmZ_zo3o2fLYDFm4VjiqvjTxlggHaIOr5146IYWhX2nYhuG698fSXUpV0i5lJV8GTjVmx2t6ocHt8RrbDPCmbdyKJhBQxT4SaKf4evxHwucnYV4BvFeAeyBVyPratVLmokzYSuDrakaFZQIE7GjgnF-fOLn_DBZ-pohl_jcB5lphEPKsu_b676mwXlVu8YpbSgIQ.jpg"
-      },
-      "quando": "2026-12-21T01:30:24.269963+00:00"
     },
     {
       "dados": {
@@ -893,6 +829,29 @@
         "foto": "https://cdn4.telesco.pe/file/i9EsoJ-It5_T7PY63qSdhJv0cJE5XEpFdVsDroXpgES50fRHvBzkM-Atbd2kJiEwanYuInfQ6xbE9vF1AIc-cs_bpWrZFz-WtLn3MXn4os20_hfXSSUlkDScJ01CjizYhkZpXfpnqcm24vR8b9gHfM3I2E9-M-7pWVriCWShsYQd2hm8XDcNH4fKTE8KLGjoPJWDckrTdn23xvf6ZH5WSoVcm3DDPksgyEKAIHQfmbGcEznRFQVORGGlLIJEWD_KV9_wRjrVqrOFfvSsEf6mxsTFbCXIiva_QfLkwDyqmzlObFtSpUQvGHNiuEki_pyOKpWbNWitZ4ge9Du-aovRew.jpg"
       },
       "quando": "2026-12-21T00:10:23.854567+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis adidas Adizero Drive Rc Masculino Corrida Maratona Rosa E Preto",
+        "preco_de": 899.99,
+        "preco_por": 592.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5990995199",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-adidas-adizero-drive-rc-masculino-corrida-maratona",
+        "MLBU5990995199"
+      ],
+      "msg": {
+        "id": 506083,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis adidas Adizero Drive Rc Masculino Corrida Maratona Rosa E Preto\n❌\nDe: R$899,99\n✅\nPor: R$592,00\n🔻\n34% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2wa1goz\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Lz1EgDk5FDNHokFLTwvXOcGbu4fl2BInTQAPZoSvTfnb0Vg2y33KdeidUjFgc0BsBVoCXpJmKwXIa22srZ5w2nfNRKRD0L1ZUfO323VyIKGoZeVUgvawZMISIGXnPBwqwnbk7U4RZEuMsyBq6QxzLjsQYedpkwomBKcOyACZbxV-aPRX3F1E9fdI1o04NRb49xsG-o7fT8IICdRZLHEnKmIYlMFWDi1aaNODvi0HMKGv7zOXpFiJA99Mbwxl04n2IbFy6DCfsnOA6u49Dgnhx4RMiBKhPwjpm7xn31kdcqwRxRpNtOjmjH6z1MHZL1Mn8ZDd1LIik5ZZo0HtKzy9cQ.jpg"
+      },
+      "quando": "2026-12-21T01:00:28.143349+00:00"
     },
     {
       "dados": {
@@ -1054,26 +1013,6 @@
     },
     {
       "dados": {
-        "nome": "Pasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g",
-        "preco_de": null,
-        "preco_por": 35.7,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CN9NZB43",
-      "loja": "amazon",
-      "dado": "B0CN9NZB43",
-      "msg": {
-        "id": 73955,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nPasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g\nR$ 35,70\nhttps://www.amazon.com.br/dp/B0CN9NZB43?tag=bsc034-20\nPROTEÍNA QUE VIRA SOBREMESA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Q2HVb9-GcTGXDt30Dh5d2Ucv3tgPT-JHjVXJsustkNWMBCoghSXYz0_YZOIMaJQMnhMQrGShjs3r-xAeEWoaEi6w_3aGAZKbf3-q4As4ccU0g9FdZRnjeDJkSNAIpZYSRgsCJAe8a2vL9VnFKla3r_R3xvky3xNhHGVLzHBDoAgTIMVPt3ERdtuI1z4qndnBaYV-TComMmMZE5o1ZVKO_gUVshWllDain1Ja5OnwACJwouXxFO95lkr9OM4YmYNZ16fBZcF7aRbHuUFHWcInUVNuTP3R8Odk9V9Wkq5wVpE96q7ulfJ0SLIKvCYKDv2akeCnOITSOWVA0XRHgBC3Wg.jpg"
-      },
-      "quando": "2026-12-20T23:20:23.942635+00:00"
-    },
-    {
-      "dados": {
         "nome": "Fruteira de Acrílico Transparente Borda Dourada 25,5cm Premium | Tigela Fruteira Grande Decorativa para Mesa Cozinha",
         "preco_de": 49.8,
         "preco_por": 24.9,
@@ -1143,6 +1082,26 @@
     },
     {
       "dados": {
+        "nome": "Mochila Ecko EK2162 Preta",
+        "preco_de": null,
+        "preco_por": 39.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D2LKW1C7",
+      "loja": "amazon",
+      "dado": "B0D2LKW1C7",
+      "msg": {
+        "id": 505999,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMochila Ecko EK2162 Preta\n✅\nPor: R$39,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B036wryDC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-20T22:50:28.481620+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mochila Feminina notebook juvenil Wandinha 47261 (ROXA)",
         "preco_de": null,
         "preco_por": 42.0,
@@ -1209,6 +1168,29 @@
     },
     {
       "dados": {
+        "nome": "Creatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg",
+        "preco_de": 78.9,
+        "preco_por": 51.5,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19792679",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-black-skull-caveira-preta-turbo-em-po-sem-sabor-x-1kg",
+        "MLB19792679"
+      ],
+      "msg": {
+        "id": 230456,
+        "canal": "lobaopromo",
+        "texto": "CAVEIRA PRETA NO POTE E MÚSCULO NO ESPELHO\n💪\nCreatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg\n💵\nDe R$ 78,90 por R$ 51,50 (-35%)\n👉\nhttps://meli.la/1abNfUf",
+        "foto": "https://cdn1.telesco.pe/file/oF8NnWa0Vkg9cVQ-CzZl6T9AKUjH1JCqyUD79_clQr-obxHOsZPaR4Qdln6Bt5bK0TKLy6ZoA8mn9PsUDeLRF6lIADl4ePgbK1c4HCdfkhujeAdnL1yKkLtM0jizBhmJhUMmjRw-yxkt0NdtEekfumYnIVOMTFIwNBby4f2RbbYlHjLlS4hEFRVWd5FiAYjHnWrsuXxRtrm0y6IQpOZsD8MjtYoUPfbhwBLVrtdVgPSIErWA_oRswEM6EJGFTH1a77mnnkGhkiPq3rrQyRj5UVw27ch5t_vrk3DPJaqHBLjRExOpRrEPO-Rb9dFbb3Vv2K1LEWJJj7MgPwx4uwgOFQ.jpg"
+      },
+      "quando": "2026-12-21T00:30:31.071972+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ventilador de Teto Lâmpada LED 80W Com Controle Remoto 5 Hélices",
         "preco_de": 91.0,
         "preco_por": 59.0,
@@ -1229,6 +1211,26 @@
         "foto": "https://cdn1.telesco.pe/file/h53bEdPrDSS2kvokJGCetXj6JULGrN-YTxEPrfEc8000x_mGEQiv_dUvKjAspv0U4Zfy1bcKZEdEqWFh6fUdu_vuHtcF6AcMU3_68s5Bc-Ac8UYj1oMl_LNwGkkJtM4qbUAFQE07i1lSwkOF5IfGfRDgCnmryIGYpcniVKEuOyNAbSEuSkL8s1T4QA8Hrh62fP-hWnE_aEEjWAuDBeJTlxHlxXmzPb665bzx9OcHXElgqgo74SczZFNW72d-1F6D6pDF8zpAlqhpen1RsUSZw0Y01f8VfIC-rLyb-do0MvQmY3HdaJrSR63UtZvW5uisu7OfoOpfDozPpsjWfEzOMw.jpg"
       },
       "quando": "2026-12-21T00:30:31.071972+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina Monohidratada 1kg em Pó Sem Sabor 4Well Creatina monohidratada pura 1kg em embalagem grande, laudos laboratoriais de qualidade e dosador incluso.",
+        "preco_de": null,
+        "preco_por": 47.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BSY1VBQ7",
+      "loja": "amazon",
+      "dado": "B0BSY1VBQ7",
+      "msg": {
+        "id": 160620,
+        "canal": "nerdofertas",
+        "texto": "➡️\nCreatina Monohidratada 1kg em Pó Sem Sabor 4Well Creatina monohidratada pura 1kg em embalagem grande, laudos laboratoriais de qualidade e dosador incluso.\n✅\nR$ 47\n😱\n😱\n🛒\nhttps://link.amazon/B0dX895ox\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/dFpMy3gagtGYPLu2xVZFJMwsj8lh2XFtyQKX10OYgZ0HCOv5BUfTsZm3I8Q_xN3A9tFzu41QU4oKccUhglRgYz7GNuKjUvctew0i_N73Rlcna4kGmMwfQJVXH0AH3tvMBjDE41P8A4XuaGCwnU-TQJzrGzTiBTFy_wLv0OLvzO9pKEkveOTreIAkKyEES9XpAGV8uzfJNjFo7A96EqulWFfXQddQAVlCP8iDZT8r4xtz3lt1NOXDTTFirofBWROZHVv8BL0EioLBc3y1BoXH1J_1wJXZBRn6VBwFgyixX5Cj7qLAxuMaGc5F0mEfpZ5VWK4TcZsPXtZM-yMUrgM08Q.jpg"
+      },
+      "quando": "2026-12-21T03:00:34.361274+00:00"
     },
     {
       "dados": {
@@ -1364,6 +1366,29 @@
     },
     {
       "dados": {
+        "nome": "Pré Treino Prohibido 360g Sabor Cotton Candy",
+        "preco_de": 125.0,
+        "preco_por": 78.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB21140487",
+      "loja": "mercadolivre",
+      "dado": [
+        "pre-treino-prohibido-360g-sabor-cotton-candy-formula-avancada-contendo-creatina-beta-alanina-taurina-l-tirosina-l-alanina-cafeina-arginina-e-palatinose-extra-forte",
+        "MLB21140487"
+      ],
+      "msg": {
+        "id": 204397,
+        "canal": "grupodepromocoes1",
+        "texto": "Pré Treino Prohibido 360g Sabor Cotton Candy\n❌\nDe R$ 125\n🔥\nPor R$ 78\nLoja Oficial no ML:\nhttps://meli.la/2t8fToy\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn4.telesco.pe/file/YgJJT0fxxl2LIE-zPelGQiVGVhKs165a0SjAF3izgbGUscRdmcoCVltkFT4ADYnQD9dPXHckT4B4fcEYYAP4Z-lrMjHPLmasc6MLRZ20jY4a5IcyiWLpBrkijeMFdj-l_X-SThaiCqzWeXmZdDPfNMkuSmSGbdoX-H7Xxj0JX063nBUZz7AepaHm_7nR1WEv5ogXlm3dxJIenEv-fHa8YlpeEK9WAqfX1Pyd8Cw8-rBTuf1B96zUfEL0q1so8EYVT8GTHRxxiOGURtbCSz1zaXTqZpdePxJC1bEE3bH4oxnwDI5ZG0Svo3d5cQkOSi9RzR9oMWBfRa6SG9KojDL1Jg.jpg"
+      },
+      "quando": "2026-12-20T22:00:25.646107+00:00"
+    },
+    {
+      "dados": {
         "nome": "Marvel's Wolverine - PlayStation 5",
         "preco_de": null,
         "preco_por": 196.23,
@@ -1427,6 +1452,26 @@
         "foto": "https://cdn1.telesco.pe/file/Vimuk3lq5kSfHjryLFW7GOR-KMAcLHd7vZ9035VF_0Xt5NYv1ow2Uby9Goyzv1olSY54N4PqKckRq7CboKOkYUlActG6CW1C1XyC0h3ZpPYll35VdV4zGsNIFFp_oXrJ8yjwnWLqjBNl-ewrw1KNUn3r8mw8WXVtA7u4YSM4xC8XEoC5oiLDJxid6QC5wgk77AQa2Gaq8cRAVo3CcS16Bd_HAdzqrnUTbCGKZkGpB8TWjFgW9nFrM9j5La-9nT1CIp4yXGz6rBG43iIHRf4pfS-6Ja7zfFWtEvgknWfsIyVeQMuUQyUF1_-zHjdqIUE9V_HtCtGC9mJnHaeJY8PjBw.jpg"
       },
       "quando": "2026-12-20T23:00:22.914721+00:00"
+    },
+    {
+      "dados": {
+        "nome": "[RECORRÊNCIA] +Mu Cappuccino com Whey 200g",
+        "preco_de": null,
+        "preco_por": 37.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07ML5P2LM",
+      "loja": "amazon",
+      "dado": "B07ML5P2LM",
+      "msg": {
+        "id": 506101,
+        "canal": "ofertasdodia",
+        "texto": "💥\n[RECORRÊNCIA] +Mu Cappuccino com Whey 200g\n✅\nPor: R$37,90\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01081bmJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/XA-zEw6rysgMXOGmXl3AUBMoRgVPBXoCfsYPvc3AO8HjoLX6aSoetuSrOur1sIsOG6pNN5I7qQFUneMq25spaPoUplDXOB2gla7o7HtuZvr9S7h7nyxvdRSqCvVed0zhCTpKa-SVVCWqcuON8lBmZ_zo3o2fLYDFm4VjiqvjTxlggHaIOr5146IYWhX2nYhuG698fSXUpV0i5lJV8GTjVmx2t6ocHt8RrbDPCmbdyKJhBQxT4SaKf4evxHwucnYV4BvFeAeyBVyPratVLmokzYSuDrakaFZQIE7GjgnF-fOLn_DBZ-pohl_jcB5lphEPKsu_b676mwXlVu8YpbSgIQ.jpg"
+      },
+      "quando": "2026-12-21T01:30:24.269963+00:00"
     },
     {
       "dados": {
@@ -1654,29 +1699,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis adidas Adizero Drive Rc Masculino Corrida Maratona Rosa E Preto",
-        "preco_de": 899.99,
-        "preco_por": 592.0,
-        "desconto": 34,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5990995199",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-adidas-adizero-drive-rc-masculino-corrida-maratona",
-        "MLBU5990995199"
-      ],
-      "msg": {
-        "id": 506083,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis adidas Adizero Drive Rc Masculino Corrida Maratona Rosa E Preto\n❌\nDe: R$899,99\n✅\nPor: R$592,00\n🔻\n34% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2wa1goz\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Lz1EgDk5FDNHokFLTwvXOcGbu4fl2BInTQAPZoSvTfnb0Vg2y33KdeidUjFgc0BsBVoCXpJmKwXIa22srZ5w2nfNRKRD0L1ZUfO323VyIKGoZeVUgvawZMISIGXnPBwqwnbk7U4RZEuMsyBq6QxzLjsQYedpkwomBKcOyACZbxV-aPRX3F1E9fdI1o04NRb49xsG-o7fT8IICdRZLHEnKmIYlMFWDi1aaNODvi0HMKGv7zOXpFiJA99Mbwxl04n2IbFy6DCfsnOA6u49Dgnhx4RMiBKhPwjpm7xn31kdcqwRxRpNtOjmjH6z1MHZL1Mn8ZDd1LIik5ZZo0HtKzy9cQ.jpg"
-      },
-      "quando": "2026-12-21T01:00:28.143349+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 5 Camisetas Alpha Dry-Fit",
         "preco_de": 249.0,
         "preco_por": 124.0,
@@ -1746,6 +1768,26 @@
     },
     {
       "dados": {
+        "nome": "LEGO Super Mario Game Boy 421 Peças",
+        "preco_de": 559.99,
+        "preco_por": 329.99,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DX3J6MT7",
+      "loja": "amazon",
+      "dado": "B0DX3J6MT7",
+      "msg": {
+        "id": 230519,
+        "canal": "lobaopromo",
+        "texto": "ESSE É PRA QUEM CRESCEU SOPRANDO FITA\n🎮\nLEGO Super Mario Game Boy 421 Peças\n💵\nDe R$ 559,99 por R$ 329,99 (-41%) em 6x\n👉\nhttps://amzlink.to/az02DZqa2iUsx",
+        "foto": "https://cdn1.telesco.pe/file/egu2Lfi21e8HCVE0XutJOW6RzPzGIX5MgqQhfzQV-i4tiS8oD5sotWUsbKfu9sl79CMVgrrcftJfdM7kkkkWiN9fwp7DaTPPMVO4CLdhRFh8ntmuZ4WFsiSqHRIlqcOhUc3WSBoZ2Z7oSr5QLydkAOrfYbfeDnY3skSfYskUQPtPiDVI4RzpGN9iS-Mydx_p8zp9rv6ZSu6bWJNsJdozkkA4SMk3ciK7lLxmZNFchm-vm5wL2eypVBp0MbC8btRDukp0Elcmevy6PwMClArWvqoir6Mi8k-HidsTq_aQdeJvzML9MHe9CzuHGNz4gxzDOn4qGZY7aEpe4YVH6OWVPA.jpg"
+      },
+      "quando": "2026-12-21T03:40:20.913686+00:00"
+    },
+    {
+      "dados": {
         "nome": "Multimídia 7pol 2din Mp5 Touch Screen Mirrorlink + Camera Ré",
         "preco_de": 358.0,
         "preco_por": 183.0,
@@ -1786,6 +1828,26 @@
         "foto": "https://cdn4.telesco.pe/file/DxOOyiVv9sITyGJ60vJF6zUny-wPnIanidRYl3HcvWsdcSpHw12GhekHjmMCfEA3KbwtTxOk-hVi6U9YY6WVwpTgo5ccEsVnV17-YZIZg02oLnaarjJQTZq2mhcm5kyL4q-oZgUTHl_7N-UuqOkqma-IqZzLuVJbE6Y02D0IpT9KDqjIJ9nVRPGpCn2K3UkVaQ0AnSPs3ElweOS-CscK0N3US1itTvmCg-Uxdohdv63L1joww8an8KLGMysjqi9KDyP7ayruz2-IpWVYoD0uVntjmCk2bXpopf2GbOfXK6nATU3v_lAQH7NGyC5Tuq3We466q4hc1d54sruVssCupw.jpg"
       },
       "quando": "2026-12-21T00:40:25.811534+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g",
+        "preco_de": null,
+        "preco_por": 35.7,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CN9NZB43",
+      "loja": "amazon",
+      "dado": "B0CN9NZB43",
+      "msg": {
+        "id": 73955,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPasta de Amendoim Dr. Peanut c/ Whey Bombom Italiano 600g\nR$ 35,70\nhttps://www.amazon.com.br/dp/B0CN9NZB43?tag=bsc034-20\nPROTEÍNA QUE VIRA SOBREMESA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Q2HVb9-GcTGXDt30Dh5d2Ucv3tgPT-JHjVXJsustkNWMBCoghSXYz0_YZOIMaJQMnhMQrGShjs3r-xAeEWoaEi6w_3aGAZKbf3-q4As4ccU0g9FdZRnjeDJkSNAIpZYSRgsCJAe8a2vL9VnFKla3r_R3xvky3xNhHGVLzHBDoAgTIMVPt3ERdtuI1z4qndnBaYV-TComMmMZE5o1ZVKO_gUVshWllDain1Ja5OnwACJwouXxFO95lkr9OM4YmYNZ16fBZcF7aRbHuUFHWcInUVNuTP3R8Odk9V9Wkq5wVpE96q7ulfJ0SLIKvCYKDv2akeCnOITSOWVA0XRHgBC3Wg.jpg"
+      },
+      "quando": "2026-12-20T23:20:23.942635+00:00"
     },
     {
       "dados": {
@@ -1901,26 +1963,6 @@
     },
     {
       "dados": {
-        "nome": "Mochila Ecko EK2162 Preta",
-        "preco_de": null,
-        "preco_por": 39.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0D2LKW1C7",
-      "loja": "amazon",
-      "dado": "B0D2LKW1C7",
-      "msg": {
-        "id": 505999,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMochila Ecko EK2162 Preta\n✅\nPor: R$39,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B036wryDC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-20T22:50:28.481620+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit Com 5 Camisetas Básicas Hering",
         "preco_de": 249.0,
         "preco_por": 139.0,
@@ -1941,29 +1983,6 @@
         "foto": "https://cdn1.telesco.pe/file/kokJ9l36H7OsQ5ufZ-UtNfgAM4ilCnJ3D9b5Y6LlfEHTwneJT-bb7FmYlZ0ZhqcGYJYmJhnw79AHWPIXrvLrvg0QPx5gHSvgXOv7MqUXrMXBdQjV-TikuxEUpLw2_bpJAJA7Mt3JAeCWYOGm8U5POAGHfN-ka5bIYL0duW_ZPVqxC8HEU5rDko5IGtBbjLAZT-1tfrtANPAEv6vhW7OCuTVqwlhadg8yZmbiL3jkIFZCZ1YIyA6B42N4Ba54BGVIe0bXtm1lObLapdJLxTkqeUFzivvaSE5wjoeWQs5z6webYj4mAFg_QttGjg0wyv3laTvIDLo5XVvKJkO9oesxvg.jpg"
       },
       "quando": "2026-12-21T02:40:23.861526+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatina Soldiers Nutrition 1kg",
-        "preco_de": null,
-        "preco_por": 67.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB18725310",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-soldiers-nutrition-em-po-sem-sabor-x-1kg",
-        "MLB18725310"
-      ],
-      "msg": {
-        "id": 230394,
-        "canal": "lobaopromo",
-        "texto": "TREINO SEM CREATINA É SÓ CAMINHADA\n💪\nCreatina Soldiers Nutrition 1kg\n💵\nR$ 67,90\n👉\nhttps://meli.la/1eiBkAu",
-        "foto": "https://cdn1.telesco.pe/file/Q-z22CsgVNjhu5VbqUUoTkrceYG_-BW29OV4bgnKP_6pTFvtOgGq0lAKfhfALErZ42Mm0Eqz4XGVvL30UsPZO67b4uPm-8hGbhYYG6ROWchkZbKFVkHAHkvq0pT8WXkg61fCDaU2h8CLQNmQgCQ-HTMbj5IQUJVCEi-Rap0R-_B7zSiv0BuHOYf_nKFwxoE31ZpRS6prfSjoUrJamDRkhuTMLXZmpGoej4N8yWrgzSQLsXTalA97IbbnKV-_JFUYwq1L3tukt7XM2QrXWA09FCjaC4V1NyMnVtaYzaq_Kd7mTkCHzN3UUuYCJ40Q93Rd1LTaBB2js9CBEJvsioLxuw.jpg"
-      },
-      "quando": "2026-12-20T21:50:21.311283+00:00"
     },
     {
       "dados": {
@@ -2136,6 +2155,75 @@
     },
     {
       "dados": {
+        "nome": "Monitor Gamer ASUS ROG Strix XG27ACS 27\" QHD 180Hz 1ms",
+        "preco_de": null,
+        "preco_por": 1134.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58269985912",
+      "loja": "shopee",
+      "dado": [
+        "1930141978",
+        "58269985912"
+      ],
+      "msg": {
+        "id": 230520,
+        "canal": "lobaopromo",
+        "texto": "180 FRAMES PRA VOCÊ NUNCA MAIS CULPAR O LAG\n🖥️\nMonitor Gamer ASUS ROG Strix XG27ACS 27\" QHD 180Hz 1ms\n💵\nR$ 1.134\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/4qI942J1HG\nProduto\n👉\nhttps://s.shopee.com.br/50bZGLINwH",
+        "foto": "https://cdn1.telesco.pe/file/MRWJcm9kXCo2rt_s-R1TgvvJy2kMZeND0bdO1wUadXbZJCKIrBl4JnJOOmD_Nk7i0fOvr2oSBi2sATtrbRaK8wVVSSeEnLSAngSUO8nMd0HTzjCUoP4CppAHP3JgavzLvtuDJ8pQhUOBvcDKy6uJ5zxDKtGb9tb3YbQR5nNsQsLYUSNB9s0JmC6xFBuT7Gu55ihNY1okxXTb-qfjrFpScHl8tB7airvLs8g93tVdzhQUvlBtyxd28u_6qz7EcCrNOHfQrofgp24ZF0yrVq-XmmE1LSl_2-eA0B0NIXZp_qu5TshrdbjYOfeGidM7K8sOTBCYMZ_EPRY48_PUY2G4_Q.jpg"
+      },
+      "quando": "2026-12-21T03:40:20.913686+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Piscina Inflável Redonda de 6700 Litros Azul com Kit de Reparo",
+        "preco_de": 800.0,
+        "preco_por": 441.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB78356278",
+      "loja": "mercadolivre",
+      "dado": [
+        "piscina-inflavel-redonda-de-6700-litros-azul-com-kit-de-reparo",
+        "MLB78356278"
+      ],
+      "msg": {
+        "id": 230522,
+        "canal": "lobaopromo",
+        "texto": "TE SALVA DO CALORÃO\n🤽‍♀️\nPiscina Inflável Redonda de 6700 Litros Azul com Kit de Reparo\n💵\nDe R$ 800 por R$ 441 (-45%)\n🎟️\nAplique o cupom da loja\n👉\nhttps://meli.la/2Ub7skJ",
+        "foto": "https://cdn1.telesco.pe/file/Q0RtNjEO22D2MzuNX1yBKkdkekQVSyKxGhPp5jCv3uvvT7Cc30keujeyq1MxUCe5gxuNLoXaMJGSJGvqWC8W1oXLXiidinzMv8DWxSXV73NYmtCNM_FczSiewMZVUe8cq09e9To_K9w7ijXxFeRkSljQ_BGK7lIwjcPyfO7E1QuYfK9xIPHdr91-jm215HRUs1MzxmtL3VyzNB1cS2BKEmUX2evxOkGeqNXZEVxm2Ry2AcVENbMcRC6ppeY0abfCbyg69SYr56IDNR1baRH2zUKsYFt6PyMljl1O3MNM-PUrulZNrdK5AEBs6E_9DZ9CTDpPQbJUcF7ujzbn5CVtwg.jpg"
+      },
+      "quando": "2026-12-21T03:40:20.913686+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional",
+        "preco_de": 78.0,
+        "preco_por": 51.0,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3668109961",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-camisetas-basicas-masculina-dry-fit-lisa-tradicional",
+        "MLBU3668109961"
+      ],
+      "msg": {
+        "id": 230524,
+        "canal": "lobaopromo",
+        "texto": "KIT QUE NÃO PODE FALTAR\n👕\nKit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional\n💵\nDe R$ 78 por R$ 51 (-35%)\n👉\nhttps://meli.la/1TVBdmu",
+        "foto": "https://cdn1.telesco.pe/file/t22kffQmU3thhFh78zcJLAKgPpixd0EjIWBLsmUS9unBbecBdDbYm00T0LYzhF2reGTRrfTgmKsv1NSzFV0d5jphSwzQw5hbkRZwkiYzZp-ktq8KcM0GbgExuC2-uMfmleMSbP8Aka630CDpMOWJcKP67TLwwIYNV5NFOIzaeP1drKI_Y4-4qRRkEMl6J0GDO9E-L_rwZ64p20Xy05pm4ozmVrrI_NyLrp7U8iqnN8D3H_WHJXcdP6PSko2JBptahLHzWRaiCA8_Wts3StJC10YK8HV7--bIj2ak14fwFMbtntk0xfHBxBuLhCvkSSQjeDzqdQ1EJXPr9CKf30irtQ.jpg"
+      },
+      "quando": "2026-12-21T03:40:20.913686+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo De Panelas Cerâmica Antiaderente Indução Gas 10 Peças",
         "preco_de": 789.0,
         "preco_por": 465.0,
@@ -2159,106 +2247,26 @@
     },
     {
       "dados": {
-        "nome": "Calça Puma ESS Small NO. 1 Logo Leggings Feminino",
+        "nome": "Creatina Soldiers Nutrition 1kg",
         "preco_de": null,
-        "preco_por": 77.0,
+        "preco_por": 67.9,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0DX2HV91D",
-      "loja": "amazon",
-      "dado": "B0DX2HV91D",
-      "msg": {
-        "id": 160621,
-        "canal": "nerdofertas",
-        "texto": "➡️\nCalça Puma ESS Small NO. 1 Logo Leggings Feminino\n✅\nR$ 77\n😱\n😱\n🛒\nhttps://link.amazon/B0hrB1SNT\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/LTjLF_c6DA3w-XD0GwCPhRis5gJt5FILtX71Put-q3aGHzCvhi3x08kpo4b0mIWXIdltX9YRruDuuJb_s0uQXP26KmFvEv5n5f3NOtFL5D6sSCfx_XtN_Ba2VSwaMooco6r3bb9E84tOzG4awEH5kx2eFB4msUu_HJtBhzhxQOjmEJFOnlNMtNUGW4pGc_5DD2pBUGYa4hu0yRDjMGxvt9CX01wV_ufdcAwzled_CjTdNJ6hS9MridYR72ABA7gudh8mTYRSdje_rxKk2M85P8aUVggy3HFjHHp-vfETI9xnyKGCJkt40JJQ8d41a5IXePemwflSZ4490rvBA37Yiw.jpg"
-      },
-      "quando": "2026-12-21T03:10:24.495460+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 5 Pares De Meias Unissex Hering Cano Médio",
-        "preco_de": null,
-        "preco_por": 23.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0B88Y5TZF",
-      "loja": "amazon",
-      "dado": "B0B88Y5TZF",
-      "msg": {
-        "id": 160622,
-        "canal": "nerdofertas",
-        "texto": "➡️\nKit 5 Pares De Meias Unissex Hering Cano Médio\n✅\nR$ 23\n😱\n😱\n🛒\nhttps://link.amazon/B0d8S7hjA\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/T4AK8Iyqxqv82UVfoKaq83Xyb4dNEc2-4cMdq-4DnaQDdmWwAeEwTBBV-XnbhdjtdTta6lWKCdHbh1wpf5J1-UfSJImdfauJES9IFtoAahQuFGwyacuLtKWKhMIFj2kS20jJ5RkTKKIS7Psiyt8nwujc5LWlZnqsuIHYCv9Bonj92ptTFjjl2Evs23VwdR2O1Boxx8nUaVJNWOjvQZMAjSYEzoq0L5UEJky-YibpmUbe6XgqNeqH0HgVhlV3Xtl1VoTbpCBfqWa9mPSVuCzAx5bmY-CkNn3Ps9zhcM-KxaB-GzMDNnEv7VXvH6OAJvYoty0lmp0Ne8kjxIHmEi8gww.jpg"
-      },
-      "quando": "2026-12-21T03:10:24.495460+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camisa Puma Polo Essentials No. 1 Logo Masculina",
-        "preco_de": null,
-        "preco_por": 104.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0D2RL2BNS",
-      "loja": "amazon",
-      "dado": "B0D2RL2BNS",
-      "msg": {
-        "id": 160623,
-        "canal": "nerdofertas",
-        "texto": "➡️\nCamisa Puma Polo Essentials No. 1 Logo Masculina\n✅\nR$ 104\n😱\n😱\n🛒\nhttps://link.amazon/B0ip656Ef\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/a1vfXJLWrbYHaGFYQgs4x7kq182vGIV7WxdR26Sf6gV-GiqjqHqmj-6_tBVrNHwGlfR2Gfb00r_ix1-LGnv3M-zZ5rGIrCaHBEIzjrmzRQUxxw6q7UV1xeAgAWLqHED9YAtHP3gNyF9pvsmBjr8dGCL-Jr6kOq0Gbz8aN740_ZVgNS1-u4BfeaMxB-hbuO3HSfR-yxHcodVxfbE1Bjg6rmcCUguhrhA5gMmtU5TU2x6qF339OMrxZsABN6mMQo2rDmznqSJmU4kYt2Y4_VpeLU9CagwQ8twma1s5JkQqjas0X4aVGMYH-0-fOvvoCnwc6u3JqHrKYZDxIxTMRx4Jig.jpg"
-      },
-      "quando": "2026-12-21T03:10:24.495460+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Árvore de natal nevada 1,80m, 1100Galhos, Árvore de Natal luxo Completa arvore de natal bem cheia, árvore de natal ornamentada, arvore de natal luxo premium",
-        "preco_de": null,
-        "preco_por": 254.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HDYDQ3G4",
-      "loja": "amazon",
-      "dado": "B0HDYDQ3G4",
-      "msg": {
-        "id": 160624,
-        "canal": "nerdofertas",
-        "texto": "➡️\nÁrvore de natal nevada 1,80m, 1100Galhos, Árvore de Natal luxo Completa arvore de natal bem cheia, árvore de natal ornamentada, arvore de natal luxo premium\n✅\nR$ 254\n😱\n😱\n🏷\nResgate o cupom do anúncio\n🛒\nhttps://link.amazon/B0fhVYS7O\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/a2Aar76j1Q9Sa5oJvMpYzHfwn95xYWbyoW-cGRKURPYayzYpKBX0Qmxqh_66nYFbJ1BZzC4o25etOGgYX5xa_d4HrZ6ZXv1ZhJzJvFwR__p2jd_YyOnHYGLTPt4G_-Ne4A5p1T65mgxIR90jIVgHU_IL8aj1hirQZ1gipyMtQTC_uk3MrJCxbAJE7wXeL4R3DU_Na7389ATBn6Wb2J22AqY1VyV-qMaWkd7gGOx7Y3WAfYiS5J9Omnw4zDwXxGPnlsdZUqXXMn6zQSCA2wxCy3ZlBsb4hkd6PMRW_qZKNjFh3K2OUT5Biex2SrrBj_E4sxtO6qqS-I7tKIQje8Kt-g.jpg"
-      },
-      "quando": "2026-12-21T03:10:24.495460+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Frigideira Cerâmica 24cm Antiaderente Indução + Espátula",
-        "preco_de": null,
-        "preco_por": 39.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU6143169964",
+      "chave": "ml:MLB18725310",
       "loja": "mercadolivre",
       "dado": [
-        "frigideira-ceramica-24cm-antiaderente-inducao-espatula",
-        "MLBU6143169964"
+        "creatina-soldiers-nutrition-em-po-sem-sabor-x-1kg",
+        "MLB18725310"
       ],
       "msg": {
-        "id": 230516,
+        "id": 230394,
         "canal": "lobaopromo",
-        "texto": "SEU OVO NÃO GRUDA MAIS\n🍳\nFrigideira Cerâmica 24cm Antiaderente Indução + Espátula\n💵\nPor: R$ 39\n👉\nhttps://meli.la/2WF2UZb",
-        "foto": "https://cdn1.telesco.pe/file/I-eNv7dzQ5jrqdUwLMGR0rhTAFQ5xempy02naj1eU6fU2fQlm_1tSB6rFT2EL8e0pauGNJ8fRuNJaFDL3mRJSakummovTd9U5Jeb9etC638BFtXcmJWFFgurX34boKn3rs97Q8TbtldwbO8nZc_zkEErcUmo9X5WuI3qfGa1lz3ABnfZXpf3HQ-KDqVplZjrwIlJT06Kt5EnTQ6kzIoFXU3346MPsWM-D8uIrnMJE5X9-1-19heZIhemy8XM1G8SYsgXiLGMgrQrSsio1X4aXYexfudjdSSVNPbyXnHdIputv7f7Rie9S0IxnlSivD4dO4XjdMrjNkZyw1I9wSqcrA.jpg"
+        "texto": "TREINO SEM CREATINA É SÓ CAMINHADA\n💪\nCreatina Soldiers Nutrition 1kg\n💵\nR$ 67,90\n👉\nhttps://meli.la/1eiBkAu",
+        "foto": "https://cdn1.telesco.pe/file/Q-z22CsgVNjhu5VbqUUoTkrceYG_-BW29OV4bgnKP_6pTFvtOgGq0lAKfhfALErZ42Mm0Eqz4XGVvL30UsPZO67b4uPm-8hGbhYYG6ROWchkZbKFVkHAHkvq0pT8WXkg61fCDaU2h8CLQNmQgCQ-HTMbj5IQUJVCEi-Rap0R-_B7zSiv0BuHOYf_nKFwxoE31ZpRS6prfSjoUrJamDRkhuTMLXZmpGoej4N8yWrgzSQLsXTalA97IbbnKV-_JFUYwq1L3tukt7XM2QrXWA09FCjaC4V1NyMnVtaYzaq_Kd7mTkCHzN3UUuYCJ40Q93Rd1LTaBB2js9CBEJvsioLxuw.jpg"
       },
-      "quando": "2026-12-21T03:30:46.136123+00:00"
+      "quando": "2026-12-20T21:50:21.311283+00:00"
     }
   ],
   "fila_postados": [
@@ -2329,7 +2337,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB66895259": "2026-12-14T03:40:20.634614+00:00",
     "amazon:B0CJT7RXLM": "2026-12-14T04:00:23.780238+00:00",
     "ml:MLBU3700485654": "2026-12-14T04:20:18.418222+00:00",
     "ml:MLBU4472765562": "2026-12-14T04:40:31.620936+00:00",
