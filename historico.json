@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46844,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506066,
+    "ofertasdodia": 506072,
     "cupomorg": 612,
     "tudonapromo": 115753,
-    "promodeal": 73969,
+    "promodeal": 73970,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204443,
-    "lobaopromo": 230457
+    "lobaopromo": 230460
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -53,7 +53,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00",
     "ml:MLB-3670578339": "2026-12-14T01:00:22.178341+00:00",
     "ml:MLB-4056488811": "2026-12-14T01:40:14.684201+00:00",
     "ml:MLB70040495": "2026-12-14T02:00:25.551277+00:00",
@@ -452,8 +451,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3799,
-      "aprovadas": 2184,
+      "lidas": 3805,
+      "aprovadas": 2188,
       "postadas": 138
     },
     "tudonapromo": {
@@ -464,8 +463,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4233,
-      "aprovadas": 2509,
+      "lidas": 4234,
+      "aprovadas": 2510,
       "postadas": 30
     },
     "grupotempromo": {
@@ -482,8 +481,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6835,
-      "aprovadas": 3371,
+      "lidas": 6838,
+      "aprovadas": 3373,
       "postadas": 248
     }
   },
@@ -503,6 +502,52 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Smartwatch Aurafit G12, Gps, Resistência À Água 3atm, Preto",
+        "preco_de": 419.0,
+        "preco_por": 228.77,
+        "desconto": 45,
+        "cupom": "ECONOMIZEI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4199778997",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartwatch-aurafit-g12-gps-resistencia-agua-3atm-preto",
+        "MLBU4199778997"
+      ],
+      "msg": {
+        "id": 230438,
+        "canal": "lobaopromo",
+        "texto": "CORRE QUE TÁ BARATO\n⌚\nSmartwatch Aurafit G12, Gps, Resistência À Água 3atm, Preto\n💵\nDe R$ 419 por R$ 228,77 (-45%) em 6x\n🎟️\nCupom:\nECONOMIZEI\n👉\nhttps://meli.la/2DhGURz",
+        "foto": "https://cdn1.telesco.pe/file/BPTeTfeoaNJzS7r98rVqMSZdvbZYuPYwuUN5Pel6iFxtTsFBBvK49nQjp0qpLYRK62ChiiGyaJ58f4AcG6e8yxqUc01mwdKaO2MeQDpI8GkxTeTgMzudeYN-P8o-qOo7gDvCJz9CF9nRB92tcc-HxIU6qEXfj2b_rh58oUbCwqPEMha00S2LizBFx-SlaVF9V-CMVrzRbnXA05PbQqRqnX3TSmn2WNw-hEbHmIkueW1SH-KyUgLtkjynqeByqt6covB7PKrGA77GJtL0SqJtfqAJiErEwmCa1MVZ67OVmIMuPa0cqVjca3_b0F0Ay3Mt9YaQ_XdI61LfOa6md7032Q.jpg"
+      },
+      "quando": "2026-12-20T22:50:28.481620+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Gabinete Gamer Pichau Pouter 4B",
+        "preco_de": 394.14,
+        "preco_por": 262.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22099006912",
+      "loja": "shopee",
+      "dado": [
+        "627750190",
+        "22099006912"
+      ],
+      "msg": {
+        "id": 230459,
+        "canal": "lobaopromo",
+        "texto": "SEU PC MERECE UMA CASA NOVA\n🖥️\nGabinete Gamer Pichau Pouter 4B\n💵\nDe R$ 394,14 por R$ 262,00 (-34%)\n👉\nhttps://s.shopee.com.br/1BOqVN5R2Q?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/gnJpKZjUL0EtOdXQMAN6FeSogBgao4iMqfap_gjGeu88pKxnw37Cp5hnisd9sA1oKiytweVCdAIp1vbdHWs7QurCJ7FovGZ379FKDmzw41CDtUGwvWj3EHx5l4b5ebXXGERf0xbYooRHgU6dtBUaxZhjVe-EYNcKqhnX5qIGeXJ5xqr8sH0g-qQ9NZaM8uE-4KPPcftDuAewzS-ReIlpLhJN6GAQsiZbhLKubg9-D3bxMkIZ-RPJ6dAIxRmAQ8nVS3sfgw0z-zB3c1hvpUNWPpu0ejtN7iWXFIvTQJTr-H86RyE52exR2muC5s1JGFcftkzjQbZEOP1m7RQnnEK33Q.jpg"
+      },
+      "quando": "2026-12-21T00:40:25.811534+00:00"
+    },
     {
       "dados": {
         "nome": "Cápsulas Lava Roupas com Fragrância Sabão em Cápsula com Amaciante Perfume Prolongado",
@@ -574,29 +619,6 @@
     },
     {
       "dados": {
-        "nome": "Smartwatch Aurafit G12, Gps, Resistência À Água 3atm, Preto",
-        "preco_de": 419.0,
-        "preco_por": 228.77,
-        "desconto": 45,
-        "cupom": "ECONOMIZEI",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4199778997",
-      "loja": "mercadolivre",
-      "dado": [
-        "smartwatch-aurafit-g12-gps-resistencia-agua-3atm-preto",
-        "MLBU4199778997"
-      ],
-      "msg": {
-        "id": 230438,
-        "canal": "lobaopromo",
-        "texto": "CORRE QUE TÁ BARATO\n⌚\nSmartwatch Aurafit G12, Gps, Resistência À Água 3atm, Preto\n💵\nDe R$ 419 por R$ 228,77 (-45%) em 6x\n🎟️\nCupom:\nECONOMIZEI\n👉\nhttps://meli.la/2DhGURz",
-        "foto": "https://cdn1.telesco.pe/file/BPTeTfeoaNJzS7r98rVqMSZdvbZYuPYwuUN5Pel6iFxtTsFBBvK49nQjp0qpLYRK62ChiiGyaJ58f4AcG6e8yxqUc01mwdKaO2MeQDpI8GkxTeTgMzudeYN-P8o-qOo7gDvCJz9CF9nRB92tcc-HxIU6qEXfj2b_rh58oUbCwqPEMha00S2LizBFx-SlaVF9V-CMVrzRbnXA05PbQqRqnX3TSmn2WNw-hEbHmIkueW1SH-KyUgLtkjynqeByqt6covB7PKrGA77GJtL0SqJtfqAJiErEwmCa1MVZ67OVmIMuPa0cqVjca3_b0F0Ay3Mt9YaQ_XdI61LfOa6md7032Q.jpg"
-      },
-      "quando": "2026-12-20T22:50:28.481620+00:00"
-    },
-    {
-      "dados": {
         "nome": "Olevs Relógio Masculino Original Preto Aço Quartzo 3678",
         "preco_de": 310.0,
         "preco_por": 138.0,
@@ -638,6 +660,29 @@
         "canal": "ofertasdodia",
         "texto": "💥\nVentilador de Teto Lâmpada LED 80W Com Controle Remoto 5 Hélices\n❌\nDe: R$91,00\n✅\nPor: R$59,00\n🔻\n35% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1sow9Ny\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/h53bEdPrDSS2kvokJGCetXj6JULGrN-YTxEPrfEc8000x_mGEQiv_dUvKjAspv0U4Zfy1bcKZEdEqWFh6fUdu_vuHtcF6AcMU3_68s5Bc-Ac8UYj1oMl_LNwGkkJtM4qbUAFQE07i1lSwkOF5IfGfRDgCnmryIGYpcniVKEuOyNAbSEuSkL8s1T4QA8Hrh62fP-hWnE_aEEjWAuDBeJTlxHlxXmzPb665bzx9OcHXElgqgo74SczZFNW72d-1F6D6pDF8zpAlqhpen1RsUSZw0Y01f8VfIC-rLyb-do0MvQmY3HdaJrSR63UtZvW5uisu7OfoOpfDozPpsjWfEzOMw.jpg"
+      },
+      "quando": "2026-12-21T00:30:31.071972+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg",
+        "preco_de": 78.9,
+        "preco_por": 51.5,
+        "desconto": 35,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19792679",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-black-skull-caveira-preta-turbo-em-po-sem-sabor-x-1kg",
+        "MLB19792679"
+      ],
+      "msg": {
+        "id": 230456,
+        "canal": "lobaopromo",
+        "texto": "CAVEIRA PRETA NO POTE E MÚSCULO NO ESPELHO\n💪\nCreatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg\n💵\nDe R$ 78,90 por R$ 51,50 (-35%)\n👉\nhttps://meli.la/1abNfUf",
+        "foto": "https://cdn1.telesco.pe/file/oF8NnWa0Vkg9cVQ-CzZl6T9AKUjH1JCqyUD79_clQr-obxHOsZPaR4Qdln6Bt5bK0TKLy6ZoA8mn9PsUDeLRF6lIADl4ePgbK1c4HCdfkhujeAdnL1yKkLtM0jizBhmJhUMmjRw-yxkt0NdtEekfumYnIVOMTFIwNBby4f2RbbYlHjLlS4hEFRVWd5FiAYjHnWrsuXxRtrm0y6IQpOZsD8MjtYoUPfbhwBLVrtdVgPSIErWA_oRswEM6EJGFTH1a77mnnkGhkiPq3rrQyRj5UVw27ch5t_vrk3DPJaqHBLjRExOpRrEPO-Rb9dFbb3Vv2K1LEWJJj7MgPwx4uwgOFQ.jpg"
       },
       "quando": "2026-12-21T00:30:31.071972+00:00"
     },
@@ -686,29 +731,6 @@
     },
     {
       "dados": {
-        "nome": "Creatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg",
-        "preco_de": 78.9,
-        "preco_por": 51.5,
-        "desconto": 35,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB19792679",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-black-skull-caveira-preta-turbo-em-po-sem-sabor-x-1kg",
-        "MLB19792679"
-      ],
-      "msg": {
-        "id": 230456,
-        "canal": "lobaopromo",
-        "texto": "CAVEIRA PRETA NO POTE E MÚSCULO NO ESPELHO\n💪\nCreatina Black Skull Caveira Preta Turbo Em Pó Sem Sabor 1kg\n💵\nDe R$ 78,90 por R$ 51,50 (-35%)\n👉\nhttps://meli.la/1abNfUf",
-        "foto": "https://cdn1.telesco.pe/file/oF8NnWa0Vkg9cVQ-CzZl6T9AKUjH1JCqyUD79_clQr-obxHOsZPaR4Qdln6Bt5bK0TKLy6ZoA8mn9PsUDeLRF6lIADl4ePgbK1c4HCdfkhujeAdnL1yKkLtM0jizBhmJhUMmjRw-yxkt0NdtEekfumYnIVOMTFIwNBby4f2RbbYlHjLlS4hEFRVWd5FiAYjHnWrsuXxRtrm0y6IQpOZsD8MjtYoUPfbhwBLVrtdVgPSIErWA_oRswEM6EJGFTH1a77mnnkGhkiPq3rrQyRj5UVw27ch5t_vrk3DPJaqHBLjRExOpRrEPO-Rb9dFbb3Vv2K1LEWJJj7MgPwx4uwgOFQ.jpg"
-      },
-      "quando": "2026-12-21T00:30:31.071972+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pré Treino Prohibido 360g Sabor Cotton Candy",
         "preco_de": 125.0,
         "preco_por": 78.0,
@@ -732,26 +754,26 @@
     },
     {
       "dados": {
-        "nome": "Tênis New Balance Fresh Foam 680v8 Cinza Escuro Masculino",
-        "preco_de": 600.0,
-        "preco_por": 310.0,
-        "desconto": 48,
+        "nome": "Escrivaninha Industrial 110cm  Mesa Estudo Pés Em Aço Aparador Cantinho Do Café home office notebok computador",
+        "preco_de": 178.87,
+        "preco_por": 127.0,
+        "desconto": 29,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-6200850866",
-      "loja": "mercadolivre",
+      "chave": "shopee:58257899649",
+      "loja": "shopee",
       "dado": [
-        "tnis-new-balance-fresh-foam-680v8-cinza-escuro-masculino",
-        "MLB-6200850866"
+        "734749452",
+        "58257899649"
       ],
       "msg": {
-        "id": 230380,
-        "canal": "lobaopromo",
-        "texto": "PRA CORRER SEM DOER OS PÉS\n👟\nTênis New Balance Fresh Foam 680v8 Cinza Escuro Masculino\n💵\nDe R$ 600 por R$ 310 (-48%)\n👉\nhttps://meli.la/25Homqr",
-        "foto": "https://cdn1.telesco.pe/file/SQrSBPNNJy-L1J0h7qJQm4RWEm-Zcr3hvQgEePCHQD7rDnARB2dWaJKpbeEUgmc9-jki8BGugGEXBgKFiMsE1ts5L9LHlgjgWKyZ0vjKMN0xMPUWPEguRMPT5q1aAXR-6DRWrK7vMh8ldvm0tyfniVgrz8Dy7_ILtALe5PZ9_upbIkg2VsQ_-VGIu9IAaIGdx_4K_83XO184RdwO00Srq6zZ3wDAuoBUYT9mdK05QDlNvQUhtx3fybyJfQy-jfaKe7__-Wxc9A18or9XdlMpAaVkF39kRvEOXyyhhAeKb4zd-p5r8RzRdGkzCtFpjVVB2rFMVesi0-YdKOHSiDrzAQ.jpg"
+        "id": 204370,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nEscrivaninha Industrial 110cm  Mesa Estudo Pés Em Aço Aparador Cantinho Do Café home office notebok computador\n💵\nde:\nDe R$ 178,87\n🔥\nPor:\nR$ 127,00\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/2qX4GAiXzn?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/MgNUInObmDz41HmKtI5hpvSUO7Bf07U67bwr79AoNdgvFO1MNPEW0CqQw69NxQeBH_kUZrToOhKbyibPsO0lIE098ER-CLK1UlR3E_gW3vmLDK_dDRwTN2wPbx5oYW_Y_xRJBz9uoNMaWXW-LgaM6jhysYRjQWPRks50gx_mw8uipiMJyOSQUOHj3PoI4kDNSvxfxraoIh97IrZUJVh8uLe92ow3TpjPB71qHQy-JiWmHNzcMogkxRTRZSH3cS0eDdZQ0uRbcCEfqWJSfVdQOCFP9KiQUsYiJ0SWh3gdWrxxNzpLgTz_G5lXio77pfoQKWp7yWkjsOh9ijo_7zBeNQ.jpg"
       },
-      "quando": "2026-12-20T21:00:28.663241+00:00"
+      "quando": "2026-12-20T21:10:20.756387+00:00"
     },
     {
       "dados": {
@@ -844,26 +866,23 @@
     },
     {
       "dados": {
-        "nome": "Smartphone OPPO A6t 128GB 12GB RAM",
-        "preco_de": 1499.0,
-        "preco_por": 743.25,
-        "desconto": 50,
+        "nome": "Fone de Ouvido Bluetooth soundcore P30i da Anker com ANC",
+        "preco_de": null,
+        "preco_por": 198.55,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB75697418",
-      "loja": "mercadolivre",
-      "dado": [
-        "smartphone-oppo-a6t-128gb-12gb-ram-4gb-8gb-ram-virtual-bateria-gigante-6500-mah-camera-ai-violeta",
-        "MLB75697418"
-      ],
+      "chave": "amazon:B0CRTYZG5C",
+      "loja": "amazon",
+      "dado": "B0CRTYZG5C",
       "msg": {
-        "id": 505833,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSmartphone OPPO A6t 128GB 12GB RAM\n❌\nDe: R$1.499,00\n🔴\nAcima do preço comum (R$743,25): se puder, espere\n✅\nPor: R$854,10\n[no pix]\n🔻\n43% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2JyMHVQ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/udWEpl8YeYhWHUnTtOZg0ogSlkD0wNcULeKMZGZrUbnZd0OqGAEFhgOPXceaJANpGQrOtrugpDjGUzWm08q-nQWnBo0ZsRJDmjMwkle-60z0Lbn8oxfDrcb9TyRmgOnHNUwTG-csIn--l7TXVqiRHNUX4ldSg9SSLN9DdOD5WgKNwxjJSqjRDZig_d7avxcfvi-p13J4F3DB1k3zbt70CG8FP_DZgM1cYrUa_EBjXtpkYEhutmezzISSNICfB1jSek74YvgSMg3YdXiLSvcpVrRzjF7n_sCA0aD5zRfFhp-R2LllNVtjcGjuHDx2Bf1uNzF-_4h3YKCcGx8jyuAI6g.jpg"
+        "id": 73967,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Bluetooth soundcore P30i da Anker com ANC\nR$ 198,55\nhttps://link.amazon/B0fuHFamr\nFONE SEM FIO COM CANCELAMENTO DE RUÍDO PARA O DIA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/i9EsoJ-It5_T7PY63qSdhJv0cJE5XEpFdVsDroXpgES50fRHvBzkM-Atbd2kJiEwanYuInfQ6xbE9vF1AIc-cs_bpWrZFz-WtLn3MXn4os20_hfXSSUlkDScJ01CjizYhkZpXfpnqcm24vR8b9gHfM3I2E9-M-7pWVriCWShsYQd2hm8XDcNH4fKTE8KLGjoPJWDckrTdn23xvf6ZH5WSoVcm3DDPksgyEKAIHQfmbGcEznRFQVORGGlLIJEWD_KV9_wRjrVqrOFfvSsEf6mxsTFbCXIiva_QfLkwDyqmzlObFtSpUQvGHNiuEki_pyOKpWbNWitZ4ge9Du-aovRew.jpg"
       },
-      "quando": "2026-12-20T18:40:21.638854+00:00"
+      "quando": "2026-12-21T00:10:23.854567+00:00"
     },
     {
       "dados": {
@@ -887,26 +906,6 @@
         "foto": "https://cdn1.telesco.pe/file/RxNX9Wh65H4P6sh70DS-_kWIxRPNjsV0S0KhdJx2oG1fBWR1m5shAvqIDFuulAPhsUaYf34RY3k3GQF2JtUaNAZf1R6EHVTSnuC3w2Y7zV32myND2fS7eXQ3hOO2TlTQQNbbi6uuJXv1euDztEdRjwX-3CQr_N2XthEqsz9eJf1WR9s-PoBZkEZKq7MzO5yhitwNWJwtFonm07DWslrfIU95uNpq_CxBzc-uY72KTo7JVEMaVZLgLK_ZrWrU3tzCzHiDdxeyFSyubaTlpzM47rET0KEbL8QpdKPr3oVtWioh5e4qIZFxdfIDvHee3B9i7zJuYG4CXra0Ya9Jt8X3WA.jpg"
       },
       "quando": "2026-12-21T00:20:23.597407+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fone de Ouvido Bluetooth soundcore P30i da Anker com ANC",
-        "preco_de": null,
-        "preco_por": 198.55,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CRTYZG5C",
-      "loja": "amazon",
-      "dado": "B0CRTYZG5C",
-      "msg": {
-        "id": 73967,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nFone de Ouvido Bluetooth soundcore P30i da Anker com ANC\nR$ 198,55\nhttps://link.amazon/B0fuHFamr\nFONE SEM FIO COM CANCELAMENTO DE RUÍDO PARA O DIA\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/i9EsoJ-It5_T7PY63qSdhJv0cJE5XEpFdVsDroXpgES50fRHvBzkM-Atbd2kJiEwanYuInfQ6xbE9vF1AIc-cs_bpWrZFz-WtLn3MXn4os20_hfXSSUlkDScJ01CjizYhkZpXfpnqcm24vR8b9gHfM3I2E9-M-7pWVriCWShsYQd2hm8XDcNH4fKTE8KLGjoPJWDckrTdn23xvf6ZH5WSoVcm3DDPksgyEKAIHQfmbGcEznRFQVORGGlLIJEWD_KV9_wRjrVqrOFfvSsEf6mxsTFbCXIiva_QfLkwDyqmzlObFtSpUQvGHNiuEki_pyOKpWbNWitZ4ge9Du-aovRew.jpg"
-      },
-      "quando": "2026-12-21T00:10:23.854567+00:00"
     },
     {
       "dados": {
@@ -1062,26 +1061,6 @@
         "foto": "https://cdn1.telesco.pe/file/jN4FpASxZyZB1O-DnOvNBYI7Zfhdl5W0TIVpHqrEkYeVPYbK9NL7H68BftRoFvhfp9ZUujiEM-zOdt1tP_KdrexTAs-l8W3vNjjjNRBoFgt6r6H_sjBFPMyg1xwAXMzvRpzEpCmGN0qH9CDN89wHGeXPf0Ext6Zd46zw2BrcW_ky_jGpVuCdBwi2jWoASmg8P2C2VntaGCuZR8kgO1MbHZEgWoXnBKXIKtfkxAtPetSoY-auhgZl1HSzQamCz5Xwjnbr4i3EUPYIMXOlvBw-jKgFVu2ZDAWNS36QqhbhFzOKyesEi9W6QgUaEp35h7ArU3zKRyJQAwq1o_Hj-wcuCw.jpg"
       },
       "quando": "2026-12-20T22:20:20.811775+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila Ecko EK2162 Preta",
-        "preco_de": null,
-        "preco_por": 39.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0D2LKW1C7",
-      "loja": "amazon",
-      "dado": "B0D2LKW1C7",
-      "msg": {
-        "id": 505999,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMochila Ecko EK2162 Preta\n✅\nPor: R$39,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B036wryDC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-20T22:50:28.481620+00:00"
     },
     {
       "dados": {
@@ -1389,29 +1368,6 @@
     },
     {
       "dados": {
-        "nome": "Camiseta Polo Aramis Masculina Basic Piquet Preta",
-        "preco_de": null,
-        "preco_por": 115.0,
-        "desconto": null,
-        "cupom": "MELIZN",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4013706753",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-polo-aramis-masculina-basic-piquet-preta",
-        "MLB-4013706753"
-      ],
-      "msg": {
-        "id": 73926,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCamiseta Polo Aramis Masculina Basic Piquet Preta\nR$ 115,00\nhttps://meli.la/1Uy7ZQx\nUse o código: MELIZN\nPOLO PARA IR NO DATE COM ESTILO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/cCbJ3CH7zhXTxjBL34NJwurJ3cJ7m-nZQ7sATsTZUMSQ60KO2jrSxswOfup0zaw1EdIxHU-YIlaU8tQNC-UAMJRSsZBj_ehJ8HjG-2wkpGmhQaMFoOLOe_ml7IcFwZmn7PV5t-CN0vHTc3xnm5iN8d662bup3nAGAcCsVGWeAH-FeYxEcdvmV3p585jwO7mUjRZzoGZkm9IAxIn5ZpTnb500miH9_gVKLlsj1Dr245j9s8uq6dzqGAGImbv79G6sJlpu4BMc5yZ2FKWRhlZKy-SS7spsZx0J_xanUVKUJ0wxV39_pOV-wH45p1K8-wqnwBMwZOsaDlUt780J-g6U4g.jpg"
-      },
-      "quando": "2026-12-20T22:40:36.745178+00:00"
-    },
-    {
-      "dados": {
         "nome": "Taça Boca Torta de Vidro 600ml 15x13cm para Sobremesas e Decoração",
         "preco_de": 203.33,
         "preco_por": 54.9,
@@ -1432,6 +1388,29 @@
         "foto": "https://cdn1.telesco.pe/file/R4sR5_rr-O1vvSFXOufB44ZJwN9FG6V2yfLhgJRrdfp0R0YOoUjfVz_cHsdkqOafrs5gv5agDonrzEH0v_TQjDv1k-AvunvQ49SczWzRCsj5sR4HOG8PnzezH_ZVEOOTHBkHyO87bV_8C7ZNdv6ycHJPqUCqV6C75JrgJoSvj6D9ciLdJ4eeeuvfqHGPaJzip4SLVQuerrwdw-cQYnCt4o40brvhunJ1Eg9AVMSZANmDahoXhcqsY3k30YQ6-_z9apIreq2xLpUL5WTe4UbU3gSCKpBFJZYLVwCrg5WDj1kUrife2skOe26CiD4quOS3W1dF_tHju4xCZgN06XUgrg.jpg"
       },
       "quando": "2026-12-20T19:30:24.332432+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis New Balance Fresh Foam 680v8 Cinza Escuro Masculino",
+        "preco_de": 600.0,
+        "preco_por": 310.0,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-6200850866",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-new-balance-fresh-foam-680v8-cinza-escuro-masculino",
+        "MLB-6200850866"
+      ],
+      "msg": {
+        "id": 230380,
+        "canal": "lobaopromo",
+        "texto": "PRA CORRER SEM DOER OS PÉS\n👟\nTênis New Balance Fresh Foam 680v8 Cinza Escuro Masculino\n💵\nDe R$ 600 por R$ 310 (-48%)\n👉\nhttps://meli.la/25Homqr",
+        "foto": "https://cdn1.telesco.pe/file/SQrSBPNNJy-L1J0h7qJQm4RWEm-Zcr3hvQgEePCHQD7rDnARB2dWaJKpbeEUgmc9-jki8BGugGEXBgKFiMsE1ts5L9LHlgjgWKyZ0vjKMN0xMPUWPEguRMPT5q1aAXR-6DRWrK7vMh8ldvm0tyfniVgrz8Dy7_ILtALe5PZ9_upbIkg2VsQ_-VGIu9IAaIGdx_4K_83XO184RdwO00Srq6zZ3wDAuoBUYT9mdK05QDlNvQUhtx3fybyJfQy-jfaKe7__-Wxc9A18or9XdlMpAaVkF39kRvEOXyyhhAeKb4zd-p5r8RzRdGkzCtFpjVVB2rFMVesi0-YdKOHSiDrzAQ.jpg"
+      },
+      "quando": "2026-12-20T21:00:28.663241+00:00"
     },
     {
       "dados": {
@@ -1518,29 +1497,6 @@
         "foto": "https://cdn1.telesco.pe/file/Vimuk3lq5kSfHjryLFW7GOR-KMAcLHd7vZ9035VF_0Xt5NYv1ow2Uby9Goyzv1olSY54N4PqKckRq7CboKOkYUlActG6CW1C1XyC0h3ZpPYll35VdV4zGsNIFFp_oXrJ8yjwnWLqjBNl-ewrw1KNUn3r8mw8WXVtA7u4YSM4xC8XEoC5oiLDJxid6QC5wgk77AQa2Gaq8cRAVo3CcS16Bd_HAdzqrnUTbCGKZkGpB8TWjFgW9nFrM9j5La-9nT1CIp4yXGz6rBG43iIHRf4pfS-6Ja7zfFWtEvgknWfsIyVeQMuUQyUF1_-zHjdqIUE9V_HtCtGC9mJnHaeJY8PjBw.jpg"
       },
       "quando": "2026-12-20T23:00:22.914721+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Escrivaninha Industrial 110cm  Mesa Estudo Pés Em Aço Aparador Cantinho Do Café home office notebok computador",
-        "preco_de": 178.87,
-        "preco_por": 127.0,
-        "desconto": 29,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58257899649",
-      "loja": "shopee",
-      "dado": [
-        "734749452",
-        "58257899649"
-      ],
-      "msg": {
-        "id": 204370,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nEscrivaninha Industrial 110cm  Mesa Estudo Pés Em Aço Aparador Cantinho Do Café home office notebok computador\n💵\nde:\nDe R$ 178,87\n🔥\nPor:\nR$ 127,00\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/2qX4GAiXzn?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/MgNUInObmDz41HmKtI5hpvSUO7Bf07U67bwr79AoNdgvFO1MNPEW0CqQw69NxQeBH_kUZrToOhKbyibPsO0lIE098ER-CLK1UlR3E_gW3vmLDK_dDRwTN2wPbx5oYW_Y_xRJBz9uoNMaWXW-LgaM6jhysYRjQWPRks50gx_mw8uipiMJyOSQUOHj3PoI4kDNSvxfxraoIh97IrZUJVh8uLe92ow3TpjPB71qHQy-JiWmHNzcMogkxRTRZSH3cS0eDdZQ0uRbcCEfqWJSfVdQOCFP9KiQUsYiJ0SWh3gdWrxxNzpLgTz_G5lXio77pfoQKWp7yWkjsOh9ijo_7zBeNQ.jpg"
-      },
-      "quando": "2026-12-20T21:10:20.756387+00:00"
     },
     {
       "dados": {
@@ -1656,29 +1612,6 @@
     },
     {
       "dados": {
-        "nome": "Short Masculino Bermuda 2 Bolsos Zíper",
-        "preco_de": null,
-        "preco_por": 49.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3872187252",
-      "loja": "mercadolivre",
-      "dado": [
-        "short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina",
-        "MLB-3872187252"
-      ],
-      "msg": {
-        "id": 73962,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nShort Masculino Bermuda 2 Bolsos Zíper\nR$ 49,99\nhttps://meli.la/2kEZma1\nCORRE SEM MEDO DE PERDER O CELULAR\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/P9esuuOcGV6IzZy_8kasvvvec9Egc2FTZysFkLBN4DriHQcuzzz8fWGINbCqjM2-q15SsECETHN8n1uHkkoz2mK_ngmg1XVa62NRtuBcrRw48ClCvdirTlnRuS58kLbcjC8EfDGe77DhC8Db3ZDkHMvUoZqzLBBZd5fAUOZI1ra5KRO8dXnyOx_UPBMPvuleGn5kHva5lLbZlXsviuItgVgcnlYsGFFIjo56C-2M_oiX8Ezd-Z9MPIkn1vQ3V7FD4NtrFYTtps1OV0bwQEa4Uy7u8DlsoofNoWjFaxFLBt8dru9ulm3X9fyT5xtag9oFBXRiaixsGP740D8xG3MNzA.jpg"
-      },
-      "quando": "2026-12-20T23:40:33.853275+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 10 Cuecas Slip Algodão Básicas Com Elástico Logo Mash",
         "preco_de": 240.0,
         "preco_por": 68.0,
@@ -1720,29 +1653,6 @@
         "canal": "promodeal",
         "texto": "-Anúncio\nSuporte Articulado Monitor 13 a 32 Zinnia Nimbo 110 Branco\nR$ 109,00\nhttps://meli.la/1EWUmyy\nMESA LIVRE E TELA NO LUGAR CERTO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
         "foto": "https://cdn4.telesco.pe/file/XJNXY_z9p-uP8v-suHOJNVvft-CRPQsLlzRkN7WMRERAYo_0HfE2rQMJxSLH-ALGcwdUKZ8EpryRN3XNoEBt9ObOZ10hb-5dn-VesOki56aVYk2LZvWZ3yutEPkKiN-bCAMaCzIlSxdLhckRbdA_4Pa4zfLImPoIehNyrMz8zaAVgHfdPFQGZJQqiC_uGF4Ou9Vf5wz5kPpW1CMFNyapbeV_KUHq6UgYY1NPKK7QDn9dM2V-a3KFGON31zJjo89BC51AwnGV6YqfW5P3Ai8Ye5alL3nZH49ixuinVaFR1KWqq09db0BuKUURatoW8XHlJiZY03cSrU7zs7pB9PMJfA.jpg"
-      },
-      "quando": "2026-12-20T23:20:23.942635+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Básica Feminina Algodão Mercado Livre Basics Cinza M",
-        "preco_de": null,
-        "preco_por": 44.85,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3993196600",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-basica-feminina-algodao-mercado-livre-basics",
-        "MLBU3993196600"
-      ],
-      "msg": {
-        "id": 73956,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCamiseta Básica Feminina Algodão Mercado Livre Basics Cinza M\nR$ 44,85\nhttps://meli.la/1TDTvmj\nA BASE QUE COMBINA COM TUDO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/At6_D3IoYO1ZbDvowomvky3F092QSjGULTsu6c0cqzelhjDIjHlfKhGgkFHXJRKEWDPnKRoxFlZ1rVog96OGtOxOkVWSsQ1dn8wGLIsjAYcMKZWTSAf6ZZ-oYNp2XLfax8dWOYdi2CJalu174KC0Vee3bbpIoG_QxAJmCNVRzeb45bUlfYtQ7z-cdn_zcCsRC7uSBu0GtQRBtprfL4P2AwUl-1WeDgdSDpQJ75K5oP2-OKxi3VAD4jtjQWkHcl665wMklCj-PT0eAJTk8L_umGP_7ZM-f0JpAPXyDYlGOZYOuhHtALWYJF7OsJd9fDARiwnumqnJ6OWHMbs1Eya_hQ.jpg"
       },
       "quando": "2026-12-20T23:20:23.942635+00:00"
     },
@@ -1886,23 +1796,23 @@
     },
     {
       "dados": {
-        "nome": "Whisky Buchanan's Deluxe 12 Anos 750ml",
+        "nome": "Smartphone Motorola Moto G77 5G 256GB 8GB RAM Verde Escuro",
         "preco_de": null,
-        "preco_por": 112.19,
+        "preco_por": 2099.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B001QZ5GUW",
+      "chave": "amazon:B0GLS8QF4B",
       "loja": "amazon",
-      "dado": "B001QZ5GUW",
+      "dado": "B0GLS8QF4B",
       "msg": {
-        "id": 505836,
-        "canal": "ofertasdodia",
-        "texto": "💥\nWhisky Buchanan's Deluxe 12 Anos 750ml\n✅\nPor: R$112,19\n🟢\nMenor preço dos últimos 20 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00vV7esn\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/b2WuSGcVpBJxg1ldEdf7gLAnKLEPuiuKqO5rpJxcp-a3BIcchnosXmD8hcJXwzBomYkShMMgGMPOjgsUphahf3nE1K5SQLikrQ62Vuf6RbOJqV9elLxmPCGiM7huVHU3OvCrXssXBwTXKSGeDxDzlhUZ7k5rXmUBaZCC8Wv32PBYTg_2ap18vTCufO90miGMMWlvYJ7AhBtucYS35mXYycgRO1brwcjmDRSPaAgUMez2OOe3OtQk6qMyqRafruQVL8B4ugywZNaj2kBJZOr9GYoJhnap_7j4HPUtEJxNUXBsk8vARs3ZDXryYlTxN_nSZJw9DmVqkRfis3Ejc4bibg.jpg"
+        "id": 73970,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartphone Motorola Moto G77 5G 256GB 8GB RAM Verde Escuro\nR$ 2.099,00\nhttps://link.amazon/B08qasvtG\nCÂMERA DE ALTA QUALIDADE PARA CAPTAR CADA MOMENTO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/DxOOyiVv9sITyGJ60vJF6zUny-wPnIanidRYl3HcvWsdcSpHw12GhekHjmMCfEA3KbwtTxOk-hVi6U9YY6WVwpTgo5ccEsVnV17-YZIZg02oLnaarjJQTZq2mhcm5kyL4q-oZgUTHl_7N-UuqOkqma-IqZzLuVJbE6Y02D0IpT9KDqjIJ9nVRPGpCn2K3UkVaQ0AnSPs3ElweOS-CscK0N3US1itTvmCg-Uxdohdv63L1joww8an8KLGMysjqi9KDyP7ayruz2-IpWVYoD0uVntjmCk2bXpopf2GbOfXK6nATU3v_lAQH7NGyC5Tuq3We466q4hc1d54sruVssCupw.jpg"
       },
-      "quando": "2026-12-20T18:40:21.638854+00:00"
+      "quando": "2026-12-21T00:40:25.811534+00:00"
     },
     {
       "dados": {
@@ -2035,6 +1945,26 @@
         "foto": "https://cdn1.telesco.pe/file/fk3pXAGD78TnoVW1gDhpHWqZpZK-gdt1u9NAfLPbhOFNmx8zfE-z8kcdtG4PKxyndvFIY4N5gsid0PQ_vP1nyl1faM61ko1nuFOoRwPgj54KmcdYLQ1rK0NnZiKrDm4IbUoDhY9L1gaxId_LvqfJJCqG_QkOBTKeTcWcRyoKTgHa9Q-Rct2J5ZTAEQ6ywFCuuBifZooTSaWKhf9yepB0-RvZ2PlIy7RDCmztuA5ZXHRVcPpZ7n8bJLEI6ToD9iXoHaROBVENzPCis7HIOgHc_nEFD0wYIMLAl9PoVBjMeU2uU4qdWgOgVCMNfPTYkPDavH6_4upsgtml09C38ImLOA.jpg"
       },
       "quando": "2026-12-20T19:20:21.865614+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mochila Ecko EK2162 Preta",
+        "preco_de": null,
+        "preco_por": 39.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D2LKW1C7",
+      "loja": "amazon",
+      "dado": "B0D2LKW1C7",
+      "msg": {
+        "id": 505999,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMochila Ecko EK2162 Preta\n✅\nPor: R$39,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B036wryDC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-20T22:50:28.481620+00:00"
     },
     {
       "dados": {
@@ -2173,6 +2103,29 @@
     },
     {
       "dados": {
+        "nome": "Cooktop De Indução 2 Boca Preto Com Trava De Segurança Painel Touch Screen",
+        "preco_de": 749.0,
+        "preco_por": 339.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB41647823",
+      "loja": "mercadolivre",
+      "dado": [
+        "cooktop-de-inducao-2-boca-preto-com-trava-de-seguranca-painel-touch-screen",
+        "MLB41647823"
+      ],
+      "msg": {
+        "id": 506069,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCooktop De Indução 2 Boca Preto Com Trava De Segurança Painel Touch Screen\n❌\nDe: R$749,00\n✅\nPor: R$339,00\n🔻\n55% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1VmRmTy\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/eQf21RRU7sCflfIDciy926W9Ig-7o2V6a2VZT90ZJLgebjRWeTIbmQnASidaGkj03ScCSKUEVcUoeRiCmyfRpE1rqBHl0qUuNBWJOnAc73-kXSxviSA8b-k2rA_tS83A_U1yulrTWct8D9lRvbhDjmeWuEtkT3WTwTa0EJcnPifhOWjCgQyuhIgQbO5l-6rHZk1OPUQzP8NJFLuss1h2FHqmhu1dvcGIqDVzcWL9M7R4mT883eHCO6KMNB37E-aX433p5rATC_Rwu-P9URyWN2MDnliJeKCbnDNWY_zbUQF82DrE4kiaDGKNZPs4UA1CR8Px8RCWpuIt7FsR6CMIew.jpg"
+      },
+      "quando": "2026-12-21T00:40:25.811534+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo 5 Panelas Antiaderentes Cerâmicas para Indução Trufa - Oikos",
         "preco_de": 758.0,
         "preco_por": 300.0,
@@ -2242,6 +2195,29 @@
     },
     {
       "dados": {
+        "nome": "Camiseta Polo Aramis Masculina Basic Piquet Preta",
+        "preco_de": null,
+        "preco_por": 115.0,
+        "desconto": null,
+        "cupom": "MELIZN",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4013706753",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-polo-aramis-masculina-basic-piquet-preta",
+        "MLB-4013706753"
+      ],
+      "msg": {
+        "id": 73926,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamiseta Polo Aramis Masculina Basic Piquet Preta\nR$ 115,00\nhttps://meli.la/1Uy7ZQx\nUse o código: MELIZN\nPOLO PARA IR NO DATE COM ESTILO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/cCbJ3CH7zhXTxjBL34NJwurJ3cJ7m-nZQ7sATsTZUMSQ60KO2jrSxswOfup0zaw1EdIxHU-YIlaU8tQNC-UAMJRSsZBj_ehJ8HjG-2wkpGmhQaMFoOLOe_ml7IcFwZmn7PV5t-CN0vHTc3xnm5iN8d662bup3nAGAcCsVGWeAH-FeYxEcdvmV3p585jwO7mUjRZzoGZkm9IAxIn5ZpTnb500miH9_gVKLlsj1Dr245j9s8uq6dzqGAGImbv79G6sJlpu4BMc5yZ2FKWRhlZKy-SS7spsZx0J_xanUVKUJ0wxV39_pOV-wH45p1K8-wqnwBMwZOsaDlUt780J-g6U4g.jpg"
+      },
+      "quando": "2026-12-20T22:40:36.745178+00:00"
+    },
+    {
+      "dados": {
         "nome": "Luminária Lustre Teto Moderno Pendente Para Sala 6 Lâmpadas",
         "preco_de": 115.99,
         "preco_por": 48.0,
@@ -2285,6 +2261,29 @@
         "foto": "https://cdn1.telesco.pe/file/EG_ApAkEm6-93_QEBb8wPQW6w0e_DrF7ezoz60DEB4zBzpvICeSAyEQIU4CXS64NwLG0eRqmKHVnzqrTJCCD-G_o5voqiTMVdAJt5Y8kx22GMafWA8AnI1cmVHDpSmRun9OEfYpccaJKN7OqqBbGCRtugLwJQu3pTyJRaiYG4sHdSfIbzPJ3rykb0Wft6AIpSt5pzUQAlmvfoggwUlqZIrkNEndItQu5Xkmcju7a5JZswS6vJasyPCUvHR11rO4Fk9utGGxvQXLcJqqeGzXacBWqWz3yhWmg-n1-niOm2ILUznorTCffEHl-_UcPYiaoeqgDuFyEusp-V7zk4AoK6A.jpg"
       },
       "quando": "2026-12-20T19:20:21.865614+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Short Masculino Bermuda 2 Bolsos Zíper",
+        "preco_de": null,
+        "preco_por": 49.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3872187252",
+      "loja": "mercadolivre",
+      "dado": [
+        "short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina",
+        "MLB-3872187252"
+      ],
+      "msg": {
+        "id": 73962,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nShort Masculino Bermuda 2 Bolsos Zíper\nR$ 49,99\nhttps://meli.la/2kEZma1\nCORRE SEM MEDO DE PERDER O CELULAR\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/P9esuuOcGV6IzZy_8kasvvvec9Egc2FTZysFkLBN4DriHQcuzzz8fWGINbCqjM2-q15SsECETHN8n1uHkkoz2mK_ngmg1XVa62NRtuBcrRw48ClCvdirTlnRuS58kLbcjC8EfDGe77DhC8Db3ZDkHMvUoZqzLBBZd5fAUOZI1ra5KRO8dXnyOx_UPBMPvuleGn5kHva5lLbZlXsviuItgVgcnlYsGFFIjo56C-2M_oiX8Ezd-Z9MPIkn1vQ3V7FD4NtrFYTtps1OV0bwQEa4Uy7u8DlsoofNoWjFaxFLBt8dru9ulm3X9fyT5xtag9oFBXRiaixsGP740D8xG3MNzA.jpg"
+      },
+      "quando": "2026-12-20T23:40:33.853275+00:00"
     }
   ],
   "fila_postados": [
@@ -2356,7 +2355,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB80776826": "2026-12-14T00:40:17.741086+00:00",
     "ml:MLB-3670578339": "2026-12-14T01:00:22.178341+00:00",
     "ml:MLB-4056488811": "2026-12-14T01:40:14.684201+00:00",
     "ml:MLB70040495": "2026-12-14T02:00:25.551277+00:00",
