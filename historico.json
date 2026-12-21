@@ -5,17 +5,17 @@
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160615,
+    "nerdofertas": 160616,
     "achadinhos": 58483,
     "ninjaofertas": 46844,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506098,
+    "ofertasdodia": 506101,
     "cupomorg": 612,
-    "tudonapromo": 115755,
-    "promodeal": 73973,
+    "tudonapromo": 115761,
+    "promodeal": 73974,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204455,
-    "lobaopromo": 230466
+    "grupodepromocoes1": 204456,
+    "lobaopromo": 230474
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -403,7 +403,8 @@
     "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00",
     "ml:MLBU5521660107": "2026-12-21T00:30:31.071972+00:00",
     "shopee:22099006912": "2026-12-21T00:50:25.572027+00:00",
-    "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00"
+    "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00",
+    "ml:MLB80245753": "2026-12-21T01:30:24.269963+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -427,7 +428,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1271,
+      "lidas": 1272,
       "aprovadas": 634,
       "postadas": 4
     },
@@ -451,19 +452,19 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3830,
-      "aprovadas": 2202,
+      "lidas": 3833,
+      "aprovadas": 2205,
       "postadas": 139
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 1967,
-      "aprovadas": 409,
+      "lidas": 1973,
+      "aprovadas": 412,
       "postadas": 16
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4237,
+      "lidas": 4238,
       "aprovadas": 2512,
       "postadas": 30
     },
@@ -475,23 +476,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4335,
-      "aprovadas": 2276,
+      "lidas": 4336,
+      "aprovadas": 2277,
       "postadas": 95
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6844,
-      "aprovadas": 3376,
-      "postadas": 248
+      "lidas": 6852,
+      "aprovadas": 3381,
+      "postadas": 249
     }
   },
-  "ultimo_post": "2026-12-21T01:10:27.134152+00:00",
+  "ultimo_post": "2026-12-21T01:30:24.269963+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "gamer"
@@ -499,9 +496,56 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "[RECORRÊNCIA] +Mu Cappuccino com Whey 200g",
+        "preco_de": null,
+        "preco_por": 37.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07ML5P2LM",
+      "loja": "amazon",
+      "dado": "B07ML5P2LM",
+      "msg": {
+        "id": 506101,
+        "canal": "ofertasdodia",
+        "texto": "💥\n[RECORRÊNCIA] +Mu Cappuccino com Whey 200g\n✅\nPor: R$37,90\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01081bmJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/XA-zEw6rysgMXOGmXl3AUBMoRgVPBXoCfsYPvc3AO8HjoLX6aSoetuSrOur1sIsOG6pNN5I7qQFUneMq25spaPoUplDXOB2gla7o7HtuZvr9S7h7nyxvdRSqCvVed0zhCTpKa-SVVCWqcuON8lBmZ_zo3o2fLYDFm4VjiqvjTxlggHaIOr5146IYWhX2nYhuG698fSXUpV0i5lJV8GTjVmx2t6ocHt8RrbDPCmbdyKJhBQxT4SaKf4evxHwucnYV4BvFeAeyBVyPratVLmokzYSuDrakaFZQIE7GjgnF-fOLn_DBZ-pohl_jcB5lphEPKsu_b676mwXlVu8YpbSgIQ.jpg"
+      },
+      "quando": "2026-12-21T01:30:24.269963+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa De Som Portatil Inova Caixinha",
+        "preco_de": 144.0,
+        "preco_por": 78.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB61642416",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-portatil-inova-caixinha-com-rgb-tws-recarregavel-subwoofer-potente-caixas-bluetooth-ideal-festas-ao-ar-livre-e-uso-diario-preto",
+        "MLB61642416"
+      ],
+      "msg": {
+        "id": 230474,
+        "canal": "lobaopromo",
+        "texto": "PRA OUVIR A RESENHA DOS AMIGOS NOVA\n🔊\nCaixa De Som Portatil Inova Caixinha\n💵\nDe R$ 144 por R$ 78 (-46%)\n👉\nhttps://meli.la/2M4YFFA",
+        "foto": "https://cdn1.telesco.pe/file/EM48bDwYB9eWy1EsWYCHX6osOU6Ma6D6m72eHoJRLUL8URDZ3bFu7EKiK6VCmBi40K3QslChybvqBWdMlsTDdKv7u7o4Y0ZmI7BiOrL9jmpKZN30WiiLTEegFBaGkkTa5kCu8O7cUyATEv6r7qm42t0pY0GMOOPj3xTwMkau6k07BKUzGE3doIBtrckMLx8vMQGSvKa0J8antTPGcaN5Yw20Aemepk-mbksqqyy5EzCpQ5PqzHeJn3PHuEvNT8kaec-bkano3InIrIgq5pn4P-jju2Q7T0lwtzIGz_wRHBctsJ3djiszYlddMpc193fs93JjcVL5oY8eLFdZOgEkQw.jpg"
+      },
+      "quando": "2026-12-21T01:30:24.269963+00:00"
+    },
     {
       "dados": {
         "nome": "Cápsulas Lava Roupas com Fragrância Sabão em Cápsula com Amaciante Perfume Prolongado",
@@ -570,6 +614,26 @@
         "foto": "https://cdn1.telesco.pe/file/vFq6IyMJhX7MY55bxSVqYeQAMrSQ9l2BRDx2i3_OgoF9WDFqWfu2FawLsuO_fgjljYzRfK64vNSA4g0SRtU8uOKMAsX_plxvkrw6EwzPjFzPlW3hWkjMox9Jl-92b5WgaKMJbIvNpl8wmNiXdYqPrKaoVMGvheu8U77WuBX7VotDcupS5eGhTS13FNKM7YiNmaKirFjE87lRmzp5_nOK56NLhJo5ZN2MLsVBJXK2DtGxfO-7ZnRLlddsfhAcVzWkL_dRprItvenuS8OltHsTm5eLu47sg1nH1X8HcOBxIgVOmWuVH_mkreFCdwqOP6bCEU_5DF3piss4ShclQRftVQ.jpg"
       },
       "quando": "2026-12-20T22:50:28.481620+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone de Ouvido Gamer JBL Quantum 100M2",
+        "preco_de": 219.0,
+        "preco_por": 138.0,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D6NLHV8N",
+      "loja": "amazon",
+      "dado": "B0D6NLHV8N",
+      "msg": {
+        "id": 115756,
+        "canal": "tudonapromo",
+        "texto": "HEADSET GAMER DA JBL\nFone de Ouvido Gamer JBL Quantum 100M2\n💵\nDe R$219 por R$138 pix\n🛒\nhttps://link.tudonapromo.com/2DSoL5aW",
+        "foto": "https://cdn1.telesco.pe/file/YDKzl5U_yzkLiyV9Ni_4fSU701h1gRLv4RvtlOroOYxQy2FT4nZBHIVS7fIB_O2mhlMfSTkqlMBbuYnCX5ErgVMCBduVFAWkrluLtqNLKpWGdMCkmXSxTJYh4sDcJtzh9Oj62QF9yyuEkj6Z0oWsWTNXJtHvjXBEvawtrZpZHNs0d1YXvwsOOyiNm1Bu-yvgXMyfc70ZgKU_mLiNyxMHOkrCb-dmEnirw1eUuHEQPScmAVcnFSmdIKW7KPuDsYZGwHukRr1wx-Mf0Elrt7WtDb67ZraMfOxBNnDp3tQ7pbnj3jMzaWqlTDwyhbJUYL2ADr1iecRoIBjeQSCcVv-_dA.jpg"
+      },
+      "quando": "2026-12-21T01:30:24.269963+00:00"
     },
     {
       "dados": {
@@ -929,6 +993,29 @@
     },
     {
       "dados": {
+        "nome": "Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz Branco Amarelo Bivolt",
+        "preco_de": 89.78,
+        "preco_por": 43.99,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:19697980846",
+      "loja": "shopee",
+      "dado": [
+        "392202270",
+        "19697980846"
+      ],
+      "msg": {
+        "id": 204456,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nVentilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz Branco Amarelo Bivolt\n💵\nde:\nDe R$ 89,78\n🔥\nPor:\nR$ 43,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/8Ks160oVea?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Xew4qzDAK40vA0U8RXw9fNZpGfKBJUmeZ5QpZVdrw52DRdjuGBQz2wSXbatdHRlKxPFVfdddA_u1FRGrXj4RGmYfadDJJwYHd87M81uKW-y_Y7bktcJ4CrMtiBOlzyqVHlpKBsKNuT8wqs3YpeWpIsaL6CfNc3tIZgnXvcV0gCoImZhxtA6h-ZjC1UDL25BA2zQtJ91NTUYSz-nrbo0QL8oD_ru4uQbNK5E5-ge668OOac2ZOnNaj_qxPoWJnh1kwwl1hpB2k9wnc6_XOFX0xNiiVUfA-vgNzDhJ6uFmDPfclrJLiSe998IeUEp08WyCbq_1_Pc0uK2nHPRsJToh_w.jpg"
+      },
+      "quando": "2026-12-21T01:30:24.269963+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit de Escovas de Limpeza 4 Unidades Bettanin",
         "preco_de": 146.56,
         "preco_por": 46.9,
@@ -1015,6 +1102,29 @@
     },
     {
       "dados": {
+        "nome": "Poltrona Inflável com Pufe",
+        "preco_de": 199.0,
+        "preco_por": 65.74,
+        "desconto": 67,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB24673624",
+      "loja": "mercadolivre",
+      "dado": [
+        "poltrona-inflavel-comprateca-com-pufe-e-inflador-100-kg",
+        "MLB24673624"
+      ],
+      "msg": {
+        "id": 230465,
+        "canal": "lobaopromo",
+        "texto": "SONEQUINHA DE TARDE AGORA TEM LUGAR CERTO\n🛋️\nPoltrona Inflável com Pufe\n💵\nDe R$ 199 por R$ 65,74 (-67%)\n👉\nhttps://meli.la/2V9DNwJ",
+        "foto": "https://cdn1.telesco.pe/file/NeyU_XQdXE00DaLDiMeyOpNxTBqeUOBbzCuhLe7AVoR45zykX8njyow0QNpBC0ediWY-krUcpwBTmub0_8uEcf1NTX5YrqxZXBvaru-ik6zS52lr1wVR85qN-WmWTKluveCtfwVb2HxXIL6vmXBTxexhv3TeC1MFAuiphYzbMnXVl36BEX-P95RSOtjypHEik_dqUafLpNlI2iGj0K6higkaS0xMnq8PGwXfEFa-aChu62Zb1XUSM78QsJAdDPytJ28J_LYFPMlydXTJt4PLyGFeQhmOAWcmaqwvBi_qdpWlIAKj6luLt40T1862h3uvpLeIDtmiW8YU4d8zicu4sQ.jpg"
+      },
+      "quando": "2026-12-21T01:20:22.518496+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mesa Lateral Redonda Pequena Mármore 2 Prateleiras Moderna Minimalista",
         "preco_de": 297.79,
         "preco_por": 96.75,
@@ -1078,29 +1188,6 @@
         "foto": "https://cdn1.telesco.pe/file/RWeS4AR99XpcQBICG_x_wsHXQFLrbV2664DD2qYSu6iC2feEv8rjQyqjSfsY2n4jRKecPInHG8dE3VmP2SamDapDlVsFPX_mhuTFHHsAZN6n27OaTucn3f_9Sc1Qd3ZewmfDZ-j_f7L-33gayo8z58mnzhrHyy3yhsU8dgzJS3BcdYoaGIPFbuo-J_IYytgeGU2ZfSGG42XVGpdeTct5RF1s5p5TFpY5fu5DMeeJ56MicAVnqBLjqj5EKbSVnRpqheqzlhYrHp82yJfsN98gsbmKetDvAZrlNi7AFyIkLy8OPzw-PXGTOLcjpMRu4Opk1MfE7TZNC0DnRubLuCYdhg.jpg"
       },
       "quando": "2026-12-20T22:30:22.092794+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Poltrona Inflável com Pufe",
-        "preco_de": 199.0,
-        "preco_por": 65.74,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB24673624",
-      "loja": "mercadolivre",
-      "dado": [
-        "poltrona-inflavel-comprateca-com-pufe-e-inflador-100-kg",
-        "MLB24673624"
-      ],
-      "msg": {
-        "id": 230465,
-        "canal": "lobaopromo",
-        "texto": "SONEQUINHA DE TARDE AGORA TEM LUGAR CERTO\n🛋️\nPoltrona Inflável com Pufe\n💵\nDe R$ 199 por R$ 65,74 (-67%)\n👉\nhttps://meli.la/2V9DNwJ",
-        "foto": "https://cdn1.telesco.pe/file/NeyU_XQdXE00DaLDiMeyOpNxTBqeUOBbzCuhLe7AVoR45zykX8njyow0QNpBC0ediWY-krUcpwBTmub0_8uEcf1NTX5YrqxZXBvaru-ik6zS52lr1wVR85qN-WmWTKluveCtfwVb2HxXIL6vmXBTxexhv3TeC1MFAuiphYzbMnXVl36BEX-P95RSOtjypHEik_dqUafLpNlI2iGj0K6higkaS0xMnq8PGwXfEFa-aChu62Zb1XUSM78QsJAdDPytJ28J_LYFPMlydXTJt4PLyGFeQhmOAWcmaqwvBi_qdpWlIAKj6luLt40T1862h3uvpLeIDtmiW8YU4d8zicu4sQ.jpg"
-      },
-      "quando": "2026-12-21T01:20:22.518496+00:00"
     },
     {
       "dados": {
@@ -1239,6 +1326,29 @@
     },
     {
       "dados": {
+        "nome": "Mixer Oster Processador Versátil Black 3 Em 1",
+        "preco_de": 500.0,
+        "preco_por": 219.0,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2799703975",
+      "loja": "mercadolivre",
+      "dado": [
+        "mixer-oster-processador-versatil-black-3-em-1",
+        "MLBU2799703975"
+      ],
+      "msg": {
+        "id": 230472,
+        "canal": "lobaopromo",
+        "texto": "TRITURA DE 3 FORMAS\n🌀\nMixer Oster Processador Versátil Black 3 Em 1\n💵\nDe R$ 500 por R$ 219 (-56%)\n👉\nhttps://meli.la/1yM3zKY",
+        "foto": "https://cdn1.telesco.pe/file/mbNmBFRqx0akBTdegen_Nu2-Ye1R8oTLODmAvBYud-vhP6snAtYorXTopZxGHgfJXOLg1mkKbB4yYqckLOVItkyujdDIm3H6NneWzY1wHTJ4hdEblXZs-8FIicTDUtMO84Lz_jcfY-ACnuOXko0i0yLFZ2-EnoAg51rDO21LbhzHRyNA0ckDLYHt_g2K0jmQj_gH9TCkjNLVn0qRyArM9II_D0l8ngkPDE6UchMdf53FVHKimWcE8cqqGM4W3VzDF3N5FnkTkONnGlAnchFp09G-tR1RnX-YWuIHqfH7vJdntolQ0NCWne3qs9ISiOQzfwqe0YsKeuS_EAvgceLZ5Q.jpg"
+      },
+      "quando": "2026-12-21T01:30:24.269963+00:00"
+    },
+    {
+      "dados": {
         "nome": "Capacete Moto Aberto Pro Tork New Liberty Three Amarelo Tamanho 56 Desenho Solid Viseira Cristal",
         "preco_de": 179.0,
         "preco_por": 123.9,
@@ -1287,8 +1397,8 @@
       "dados": {
         "nome": "Kit 5 Camisetas Alpha Dry-Fit",
         "preco_de": 249.0,
-        "preco_por": 110.0,
-        "desconto": 56,
+        "preco_por": 124.0,
+        "desconto": 50,
         "cupom": null,
         "descricao": null
       },
@@ -1299,12 +1409,12 @@
         "MLB-3981079177"
       ],
       "msg": {
-        "id": 506086,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 5 Camisetas Alpha Dry-Fit\n❌\nDe: R$249,00\n🔴\nAcima do preço comum (R$110,00): se puder, espere\n✅\nPor: R$122,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ijRYgh\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/DiUVfd_H5kmQUAFbiF3ihac-fiUqwiJ2IaTnc28HDTg2vHqkiYnkxxzLd2j4x7o-uUffCAfaWGHQmFVwpweL06oCymYhQa384EwgjBVXeimwxWi9dKKlsYJo9gIoVoSCr5FWKJajZgj37XRWgW6fB1kiCRAI2OCUIq7nOpuDUPW79LfXGF6VB-UprGouGB-BRIcZK0v3cfK-ZJtWMii14FK2sWcONjVWQ2-e4YGTMXtOLy9SZZVC9RWIfZ9cfL665KuQTF9q2dWbKr4mJ06UR15rq5mNXL1qOsDtXtfsQ2ACmuxL5ie4dvmF8OSlfCoLLSgCxs-7t5EzBhBtXX8oEA.jpg"
+        "id": 115757,
+        "canal": "tudonapromo",
+        "texto": "UMA PRA CADA DIA DE TREINO\nKit 5 Camisetas Alpha Dry-Fit\n💵\nDe R$249 por R$124\n🛒\nhttps://meli.la/2nULwjW",
+        "foto": "https://cdn1.telesco.pe/file/lCBhTakNpKIj5NsgZP-CuYfXSp4J0m77lvtZzKvAp5lf-7q9Qdmie21LqY19fxSsZ9yf5OtwYzjSFxP-HPaOskjWtTbBYBinQMsL9MVYS0VVB8alPeZv7MdideWxzMJdaSGu0TGFvB8EPWWPKQnLqcS3FlE9MYlapMCq09xQVVgparZWU6vkPLGFSK4Ty7UysGZugg9972IkEgFyIzIfygBH7NhlV9HE88INY5RBVNrEoiCB5hLcyxrUumaNCDqqG0pFnc0WfJLx-33vMrggBokBpYnyyNv510pMOaiz__ZjYtm9QDTS1mKJieY31c4rf3iOpWhCuObYwB1arpuNag.jpg"
       },
-      "quando": "2026-12-21T01:10:27.134152+00:00"
+      "quando": "2026-12-21T01:30:24.269963+00:00"
     },
     {
       "dados": {
@@ -1690,7 +1800,7 @@
     },
     {
       "dados": {
-        "nome": "Conjunto Arm Compact Top e Short (3 Cores)",
+        "nome": "Conjunto Fitness Arm (3 cores)",
         "preco_de": 149.0,
         "preco_por": 71.0,
         "desconto": 52,
@@ -1704,12 +1814,12 @@
         "MLB-4206294213"
       ],
       "msg": {
-        "id": 230457,
-        "canal": "lobaopromo",
-        "texto": "TOP E SHORT PRA O PROJETO VERÃO NÃO FICAR SÓ NO PLANO\n👕\nConjunto Arm Compact Top e Short (3 Cores)\n💵\nDe R$ 149 por R$ 71 (-52%) até 3x\n🎟️\nResgate o cupom de R$ 3 OFF no anúncio\n👉\nhttps://meli.la/2z5VK8W",
-        "foto": "https://cdn1.telesco.pe/file/sBERmh8RNpeImf1NaRJhcj6vvDZR7jB_VMThR6An56SZtRzWKhzQ98ELM1OPJk6xav2cVlJcnCMexMN77tJrRnZJgmWfrM27rP2pu6dkx74gicymrp2rxYMqiNqMqfUyZ_WB3f1PC8deg5CGGmDqJ69eISS7Odk6UFNS4WBZobWRPNLtjose4MVxJ1iprWxHQDfMLYXIRNzqvtIsfgPgqpApY1MSbuM_fezTdYGAQdJLMPNZyWBB28x2tBK8cupjDk4MTmHkzkf5BPWWKwWFhbeoG8Z4dHFDGsPoElYXJSWWKxdFwF1G1Id7o9ECo7PZRaY8Lr9pNof7JC6o2GiymQ.jpg"
+        "id": 115760,
+        "canal": "tudonapromo",
+        "texto": "CONJUNTINHO DA ARM\nConjunto Fitness Arm (3 cores)\n💵\nDe R$149 por R$71\n🛒\nhttps://meli.la/24HRCPT\n🏷️\nAplique o cupom de R$3 do anúncio\n(aparece abaixo do valor)",
+        "foto": "https://cdn1.telesco.pe/file/P_LVrP4C66P8kTIowp6fEulgaA8I91pedGVZt4ko0HKPAhZ9uDwIiLZjfB9xvjkmcSI3oge-9hD7TU72qopese45MIshqNz3YK16-QD97ewiFp4PiT_D5Yf8jFoUQOKLw_2LakSmo9K1L1B_cuSK9YI8jiqv_KdZNCjYtJjfj6nyLN-bBX2Mck3ClazZXmFpW4Va8nfYPGRWDppZ_7vrjDG2UD3ExeXJcDz7timDXE-yKhIaJnB-ovqj4F7reRQDcbgGbsUgtAXFmjRMPdiMHbBrJFbL_bgaUtUmhEWOkELzrblre5vTxXDwimcMr5DMhgnqC-565P31EqKcALMKjw.jpg"
       },
-      "quando": "2026-12-21T00:30:31.071972+00:00"
+      "quando": "2026-12-21T01:30:24.269963+00:00"
     },
     {
       "dados": {
@@ -2169,118 +2279,6 @@
         "foto": "https://cdn1.telesco.pe/file/B4z5oVQUujR7EeIbAxGg8IZegLKhTP5Iza_hOtX669snPqxsoGkHLDUJqAlqL9YJvFQtT1FOacZyf0WSf0ZVQzNxXXRRugJRzXNgfP-B5j1gsatQTohrkDtDcIxe8qED61Is8ZtnYpb-J-cuPmMbG27ipZOrx4LPdvELl86MWrwck00XM5N3PUzLQAHV4UM2mfw3HEgO-8qG6C25yVzOo7pozrVsZ4GgRFLsrz8bDandyjfPFMwG7lHkuk2WXxaJhF8rExIGxLvgZ1Vt8uoMR3zdaNODfHi4GhSpi5QhYKaICu0k_M95KgHO6-O7DjiV1sEhDBobfioJILd4KEtmVg.jpg"
       },
       "quando": "2026-12-21T00:00:47.261041+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Polo Aramis Masculina Basic Piquet Preta",
-        "preco_de": null,
-        "preco_por": 115.0,
-        "desconto": null,
-        "cupom": "MELIZN",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4013706753",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-polo-aramis-masculina-basic-piquet-preta",
-        "MLB-4013706753"
-      ],
-      "msg": {
-        "id": 73926,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCamiseta Polo Aramis Masculina Basic Piquet Preta\nR$ 115,00\nhttps://meli.la/1Uy7ZQx\nUse o código: MELIZN\nPOLO PARA IR NO DATE COM ESTILO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/cCbJ3CH7zhXTxjBL34NJwurJ3cJ7m-nZQ7sATsTZUMSQ60KO2jrSxswOfup0zaw1EdIxHU-YIlaU8tQNC-UAMJRSsZBj_ehJ8HjG-2wkpGmhQaMFoOLOe_ml7IcFwZmn7PV5t-CN0vHTc3xnm5iN8d662bup3nAGAcCsVGWeAH-FeYxEcdvmV3p585jwO7mUjRZzoGZkm9IAxIn5ZpTnb500miH9_gVKLlsj1Dr245j9s8uq6dzqGAGImbv79G6sJlpu4BMc5yZ2FKWRhlZKy-SS7spsZx0J_xanUVKUJ0wxV39_pOV-wH45p1K8-wqnwBMwZOsaDlUt780J-g6U4g.jpg"
-      },
-      "quando": "2026-12-20T22:40:36.745178+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Rasasi Hawas For Him Masculino EDP 100ml",
-        "preco_de": null,
-        "preco_por": 188.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3758648651",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-rasasi-hawas-for-him-masculino-edp-100ml",
-        "MLBU3758648651"
-      ],
-      "msg": {
-        "id": 506097,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Rasasi Hawas For Him Masculino EDP 100ml\n✅\nPor: R$188,00\n🟡\nPreço comum. Já esteve R$151,00 em dez\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2Gt4bw6\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/WeclJN3S9naf_d1tOVuI3Vc4euqifRemSyABByNfZsjZ5I8F8hlXC92AAvfxWSoVVoXkwmJYfFuZLbuhAhnoMEYCtoJuOmS1ga1yUHCNIfcsd6AVD_NiurE0QXVe6rlkAGVTMMvtgu8e0F-hEy8kNyMnE5oKZNfKWq_EYfJzBTM6dD4afI5CRgLv1NRpdqmjCNe8PznwRmATmzRYyjMgCIZRZ3UiQ465lDKR6g0iakSyVbMu9F64zZvNcsuj76dSWCb-xzWFkfg2nc5DTtgnWPce-vzaYto6eKvvz8ZD1uDJ8Te55rHHd_Xsn_prG8nRtBkoL7hH5JaleATvoCBCuA.jpg"
-      },
-      "quando": "2026-12-21T01:20:22.518496+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle sem fio PlayStation DualSense – Edição Limitada Black: Ghost of Yōtei",
-        "preco_de": null,
-        "preco_por": 489.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G154TXGX",
-      "loja": "amazon",
-      "dado": "B0G154TXGX",
-      "msg": {
-        "id": 506041,
-        "canal": "ofertasdodia",
-        "texto": "💥\nControle sem fio PlayStation DualSense – Edição Limitada Black: Ghost of Yōtei\n✅\nPor: R$489,00\n🤏🏽\n[em até 9x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03TjWvOB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/mhmWuLIvOBUoaSWJ2ycvj7vLKnGlAPYo6neaO9doXAuFtOLxVJWu2NUuJFjzBptkYQH_GtkwUsLDKHX960q2Ht2Rgk-XwYKmPYKyTzlUph8F4yTTw8os5xBIJHg9uy6TzOtIM12Squ-AaRKbjg8_zNaSAIf7R1pZ_dAmiM7w007eVaSo2XHZE7TxpZgfoDWuXCtWzTTC9KOm67n9aa9YEha8m_d-EpO8kwsH5dOq9Dw7hqKQ_wmP4AZfg24m03dClOujanAkW7Whvyphtzlbm8uGtudtmYJJ7l55iv0RedBEsw4MFkQaglvjmcnpba3Aa_n0-IyjBFYAgCe__NpoLQ.jpg"
-      },
-      "quando": "2026-12-21T00:00:47.261041+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suporte Articulado Monitor 13 a 32 Zinnia Nimbo 110 Branco",
-        "preco_de": null,
-        "preco_por": 109.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB50243717",
-      "loja": "mercadolivre",
-      "dado": [
-        "suporte-articulado-para-monitor-13-a-32-pistao-a-gas-ajustavel-zinnia-nimbo-110-branco",
-        "MLB50243717"
-      ],
-      "msg": {
-        "id": 73954,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSuporte Articulado Monitor 13 a 32 Zinnia Nimbo 110 Branco\nR$ 109,00\nhttps://meli.la/1EWUmyy\nMESA LIVRE E TELA NO LUGAR CERTO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/XJNXY_z9p-uP8v-suHOJNVvft-CRPQsLlzRkN7WMRERAYo_0HfE2rQMJxSLH-ALGcwdUKZ8EpryRN3XNoEBt9ObOZ10hb-5dn-VesOki56aVYk2LZvWZ3yutEPkKiN-bCAMaCzIlSxdLhckRbdA_4Pa4zfLImPoIehNyrMz8zaAVgHfdPFQGZJQqiC_uGF4Ou9Vf5wz5kPpW1CMFNyapbeV_KUHq6UgYY1NPKK7QDn9dM2V-a3KFGON31zJjo89BC51AwnGV6YqfW5P3Ai8Ye5alL3nZH49ixuinVaFR1KWqq09db0BuKUURatoW8XHlJiZY03cSrU7zs7pB9PMJfA.jpg"
-      },
-      "quando": "2026-12-20T23:20:23.942635+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Short Feminino Plus Size",
-        "preco_de": null,
-        "preco_por": 40.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5200080414",
-      "loja": "mercadolivre",
-      "dado": [
-        "short-feminino-plus-size-saida-de-praia-soltinho-c-elastano",
-        "MLBU5200080414"
-      ],
-      "msg": {
-        "id": 506094,
-        "canal": "ofertasdodia",
-        "texto": "💥\nShort Feminino Plus Size\n✅\nPor: R$40,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ig5tpo\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/oL9LhQerUaBFJQgrHUaBvdJjH9J8fDvsPflDKLjhDO-l8ybblcPN-5E7t9xE5G3wyks8WkPG4uQulSHCuRDS2NWjpnmCXX5LUU_jN6sknicTRoEU4hLG6t9xw_xoTWBMaf5WMtlRlnK7G9YXEjWvGuvCX8ICXsjsUJWnM3WwdV3-io6d4HHbcsZ7EI7bWF779M735qU1W2jUGvnC_94ILHVfVtOxE5r_ei7rszshuzptyX4YrPbLFquvNzFS4ERQT-4_j305kySmWju-RyADEgrkBcixqD06GWw6SWSC-9OJJsSZNYEU0mOnV81ff_0rxvlPtX3schR2OgR-VRxcbg.jpg"
-      },
-      "quando": "2026-12-21T01:20:22.518496+00:00"
     }
   ],
   "fila_postados": [
@@ -2681,7 +2679,8 @@
     "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00",
     "ml:MLBU5521660107": "2026-12-21T00:30:31.071972+00:00",
     "shopee:22099006912": "2026-12-21T00:50:25.572027+00:00",
-    "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00"
+    "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00",
+    "ml:MLB80245753": "2026-12-21T01:30:24.269963+00:00"
   },
   "threads_postadas": [
     "t01",
