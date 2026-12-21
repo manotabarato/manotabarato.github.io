@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15857,
+    "achadosdotb": 15858,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46844,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506085,
+    "ofertasdodia": 506091,
     "cupomorg": 612,
     "tudonapromo": 115755,
     "promodeal": 73972,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204448,
-    "lobaopromo": 230463
+    "grupodepromocoes1": 204452,
+    "lobaopromo": 230464
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -403,7 +403,8 @@
     "shopee:58266166128": "2026-12-20T23:50:22.859577+00:00",
     "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00",
     "ml:MLBU5521660107": "2026-12-21T00:30:31.071972+00:00",
-    "shopee:22099006912": "2026-12-21T00:50:25.572027+00:00"
+    "shopee:22099006912": "2026-12-21T00:50:25.572027+00:00",
+    "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -421,7 +422,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1437,
+      "lidas": 1438,
       "aprovadas": 426,
       "postadas": 6
     },
@@ -451,8 +452,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3817,
-      "aprovadas": 2193,
+      "lidas": 3823,
+      "aprovadas": 2198,
       "postadas": 139
     },
     "tudonapromo": {
@@ -475,23 +476,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4328,
-      "aprovadas": 2271,
-      "postadas": 94
+      "lidas": 4332,
+      "aprovadas": 2274,
+      "postadas": 95
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6841,
-      "aprovadas": 3374,
+      "lidas": 6842,
+      "aprovadas": 3375,
       "postadas": 248
     }
   },
-  "ultimo_post": "2026-12-21T00:50:25.572027+00:00",
+  "ultimo_post": "2026-12-21T01:10:27.134152+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "ferramentas"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -499,32 +496,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Polo Wear Camurça Casual",
-        "preco_de": 299.0,
-        "preco_por": 154.0,
-        "desconto": 48,
-        "cupom": "MELIZN",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5256505083",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-casual-camurca-premium-polo-wear-preto",
-        "MLB-5256505083"
-      ],
-      "msg": {
-        "id": 204421,
-        "canal": "grupodepromocoes1",
-        "texto": "ESSE TÊNIS POR R$150 VAI ACABAR RÁPIDO\nTênis Polo Wear Camurça Casual\nDe: R$ 299 Por: R$ 154 À vista\n💥\nUse o cupom:\nMELIZN\n⚠️\nLoja oficial Polo Wear no ML:\nhttps://meli.la/1e6EtMA\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/j3Pzqhp_67ZKF9L9zZ6bA73PieZ6n4rkPh7qt7MTzNqm5ne7b6PaEDITgh-bvhkLDqi1jGjaiJZqbdmZutoIibsNudwfneo30KwJp5Fwp6dRDdTn2RE3nxwUU9H-WQ0fXufzPGn5ssKskACbNmVSb0H5sGpKLSkpzUojK4d48-4EWKEXw849YpIEBY4cdOPdO5S4jTRfpdYlEYQi2QLxxyQm0PS9Ff5rVDIPYZCTsYRHwYXN7dn4oUhO33mu92hjIG06LU5xkF9DFXkATTK4XtlYB_XebScXC8ngJi55qq69MU7PA58OHdhRlHXivbsXyi6WOa0j24TVUJOr2C7vlg.jpg"
-      },
-      "quando": "2026-12-20T22:50:28.481620+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Casual Camurça Conforto Polo Wear (3 cores)",
@@ -665,29 +643,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Feminino Ortopedico Caminhada Academia Espumado Leve",
-        "preco_de": 78.0,
-        "preco_por": 52.0,
-        "desconto": 33,
-        "cupom": "TUDOEMPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5057795450",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-feminino-ortopedico-caminhada-academia-espumado-leve",
-        "MLB-5057795450"
-      ],
-      "msg": {
-        "id": 230337,
-        "canal": "lobaopromo",
-        "texto": "NESSE PRECINHO É PRA LEVAR\n👟\nTênis Feminino Ortopedico Caminhada Academia Espumado Leve\n💵\nDe R$ 78 por R$ 52 (-33%)\n🎟️\nCupom:\nTUDOEMPROMO\n👉\nhttps://meli.la/1TY3J82",
-        "foto": "https://cdn1.telesco.pe/file/daeDjG82tyNIaw43BAXXTogMiUn8Shtf7Y10ND9iqu_e5pn2s-aeTJ6AYZgUusZ7HEFV6AoFeA55-eMXPhHNgugfEmrnFBSyJkImjD0fmCinJ1FuugR4i_kAh1zYGWFF4Jl3ocz1cgUBux0-KKDC-hDSPxEnMpQr5pEJG-DQ-bsGDXgOere7w77UtwdCN3TcNAcI1FSocLOCKOVUKB31jvGH9X-mbSfWu8n-sXJtqZKZJF8nDibUWzgZjWwbTmOlHesQYee58KvbyDIma-4jWA-vumFMPyz7aWegYo1Qe3AehrUb2N0wOpD7Ua9bqyW_8uVKr4H92ZpDMmZbrn3pBg.jpg"
-      },
-      "quando": "2026-12-20T19:10:21.297453+00:00"
-    },
-    {
-      "dados": {
         "nome": "Chocochilli Gloss Fran By Franciny Ehlke",
         "preco_de": 57.9,
         "preco_por": 18.9,
@@ -748,6 +703,29 @@
         "foto": "https://cdn1.telesco.pe/file/eEcjmI7fqgTSlwL5EqXWQdFQ1UkWvj2ku1TVruWG_ohBBUjoykAEb7UpacXwHUv5ttmUkr_XYgUffUUV39LVin6sgo6vjI0C8lKQmvwfXx_E0GE0D6RRTG6DWKgbSUYf-eUetSe7atlB6_yfm-A1wxSD_DIJJdDPdcDzeP77zXtEGVnYdAE3_Osvp5BSimOrLNflpOPUKbQA6HWyAaj2sgVhgsNsLAtzBf5LazKgy0hrrlB8vSXIImnGW2qKaLk8SjMbXmWoacR8qFv-2vjGvLQ4PcorzKWjMMm7U3L4uOleOSTO0ZL_Mi0guErcNR7q4soqukBwEP5-IpBB9oD2LA.jpg"
       },
       "quando": "2026-12-21T00:50:25.572027+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bandeja Orgânica Espelhada 13x20cm Decorativa Banheiro Luxo Moldura  Preta",
+        "preco_de": 44.85,
+        "preco_por": 18.39,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5705165095",
+      "loja": "mercadolivre",
+      "dado": [
+        "bandeja-organica-espelhada-13x20cm-decorativa-banheiro-luxo",
+        "MLBU5705165095"
+      ],
+      "msg": {
+        "id": 204449,
+        "canal": "grupodepromocoes1",
+        "texto": "Bandeja Orgânica Espelhada 13x20cm Decorativa Banheiro Luxo Moldura  Preta\n💵\nDE:\nDe R$ 44,85\n🔥\nPor:\nR$ 18,39\nhttps://meli.la/1jVMEHf\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/tzaNw1yS7MoXQgsBeKVz687FfBsb2ZNbWLfUmrVjXNOLQlqX9BRL9vcY2-LSOPyxazpSAIx87hGLL9wPFRjVlH_nZUjXtmyVTQZRhpVIGPQVd_lZpPrFICSrX4JmpGVKXc2sQSnls8rSJyV9Sei2rntx-jFCeYJdbS8lCAAvGnS_o3sZZ8a5RY-c4te90hZcVSw0p5pxMxyQpdG-DWvOuK9zADxhsuLEYwi2JPXaySg3acTJT0S6HGvSWCKDXeIb6kcZCN1hidJLRfn7nEsqufb0M5Q2I_0azWvm9k6fRiGTVCF1OZfrMh4AcmyRGJ-_6klLNiUvsOUxbaClN3fYew.jpg"
+      },
+      "quando": "2026-12-21T01:10:27.134152+00:00"
     },
     {
       "dados": {
@@ -840,6 +818,29 @@
         "foto": "https://cdn1.telesco.pe/file/eVlr7cpAidPhYqwJZDbYNrPKKMTy0A8ELcFIjq0qcNMAvOrRtuG6ICza0nd-vj7LqBZrE9xd0LyZ1ZdQCfhIurVFknBa6LNXivQFaYwR5Lk419cxbx2U2Y6Ho1npIfZLlM4Y5Lso8ISpgKm_LBsGG44UZ4QKCsnCadOsbqy4lDgFG3L077GZjhuCiYDXURyE7mn96rMJmOYApy1kikWx8-N8offrsgHwBisgIGucDN_F-0P4mD4OFamuYn9HV6BSIGjtEaWD5eLr471Ow0qk_OXX1_YoU5w7XeQEEXF9BczMPYfpg5PcvH41wlfnoWzHLpf6_tgWzzqInMCflPAjpA.jpg"
       },
       "quando": "2026-12-20T20:30:24.832342+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 5 Camisetas Alpha Dry-Fit",
+        "preco_de": 249.0,
+        "preco_por": 110.0,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3981079177",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-camisetas-dry-all-black-alpha",
+        "MLB-3981079177"
+      ],
+      "msg": {
+        "id": 506086,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 5 Camisetas Alpha Dry-Fit\n❌\nDe: R$249,00\n🔴\nAcima do preço comum (R$110,00): se puder, espere\n✅\nPor: R$122,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ijRYgh\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/DiUVfd_H5kmQUAFbiF3ihac-fiUqwiJ2IaTnc28HDTg2vHqkiYnkxxzLd2j4x7o-uUffCAfaWGHQmFVwpweL06oCymYhQa384EwgjBVXeimwxWi9dKKlsYJo9gIoVoSCr5FWKJajZgj37XRWgW6fB1kiCRAI2OCUIq7nOpuDUPW79LfXGF6VB-UprGouGB-BRIcZK0v3cfK-ZJtWMii14FK2sWcONjVWQ2-e4YGTMXtOLy9SZZVC9RWIfZ9cfL665KuQTF9q2dWbKr4mJ06UR15rq5mNXL1qOsDtXtfsQ2ACmuxL5ie4dvmF8OSlfCoLLSgCxs-7t5EzBhBtXX8oEA.jpg"
+      },
+      "quando": "2026-12-21T01:10:27.134152+00:00"
     },
     {
       "dados": {
@@ -975,6 +976,29 @@
         "foto": "https://cdn1.telesco.pe/file/j3saneECV8Fwcr45NV6lYE8J2R3rflMHm_35bfrdzsUwFUZZtGo0PX7FGMRNJF5GXGDjLe8Iyy0Iekf4FPM99vJAHplO-z_PNPAT6G5I1qtsTMrJb7V0nvJBvEY_94xH7j_XrPB4NvJFVq1la387PGd3N3iSjjWMd3KTaD7K9aqrqIcLiMiQu_YpH7wCp53DFfyKkSSMM6SmDoO7ONTDB08CXCj1xb-gu_cc22fNVP8OPP4DHF627OseAGA-GL20b-lnFK8KtyZlhnUww2I5DuI7nK05YodX0kLd_6yNMISaZq8SE_JldG9zBm5z_S6XUmHyjS9R7sFD2YkSAZmK8g.jpg"
       },
       "quando": "2026-12-20T19:50:25.834681+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Chuveiro Ducha Lorenzetti Loren Shower Eletrônico Branco 6800w 220V",
+        "preco_de": 256.89,
+        "preco_por": 120.01,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19765518",
+      "loja": "mercadolivre",
+      "dado": [
+        "chuveiro-ducha-lorenzetti-loren-shower-eletronico-branco-6800w-220v",
+        "MLB19765518"
+      ],
+      "msg": {
+        "id": 204450,
+        "canal": "grupodepromocoes1",
+        "texto": "Chuveiro Ducha Lorenzetti Loren Shower Eletrônico Branco 6800w 220V\n💵\nDE:\nDe R$ 256,89\n🔥\nPor:\nR$ 120,01\nhttps://meli.la/2Zm2hfJ\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/b7JOYGAIoe0o-5bWRxJtYSbC3e16FUc6b_kvgUrZClbjKk31yp0qkyPhTOVXQsgH5CFE6AeXptfZe2EPMih__fTiPm4n2dMX9tpwQJKTSQmshA9t8I3BLF9XjiI9OrXe95I_u5_1brRR1KwR4c8Gcw9-mmZSH5bM2agBo55oEsUbh4rMTyOU_6OZSHOhJd7_mFPtKrkVHaNB_GzGRNUCfHno7nTrQDdIKcBDWPCxNE2dumenyXlXbB2nF3QzHyJqTf89c-cCyj6JkWN6XKSZioT_RcWCNM8bg7QpQ81VKxVMWXGHfV6pMDuJhydUPtmb0G2tIcIgYqKsOQGnnr4N9A.jpg"
+      },
+      "quando": "2026-12-21T01:10:27.134152+00:00"
     },
     {
       "dados": {
@@ -1791,26 +1815,6 @@
     },
     {
       "dados": {
-        "nome": "Mouse Gamer HyperX Pulsefire Core RGB 6200 DPI",
-        "preco_de": null,
-        "preco_por": 109.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07H3GFJJ2",
-      "loja": "amazon",
-      "dado": "B07H3GFJJ2",
-      "msg": {
-        "id": 506054,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMouse Gamer HyperX Pulsefire Core RGB 6200 DPI\n✅\nPor: R$109,00\n🟡\nPreço comum. Já esteve R$67,91 em nov\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iHxAsnT\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/gIyeEq824ZPjcZwwk6GJKs_be1WRMJh39V5I046gwyOOi3pKcRKj0ipCaYnuRt4tqZ8Mqxy6Xc9dKDKMBzX67gI52o0sTyjz6Ntvs8u0BbDx5H-_6gcIoIrWtUL4aQmoNVDCYm7KYhqgPHyUeBVUBKTw5uoJMtcek-gunIGDmcBfHmnilXhhnBDJq-NcRzPwIYukSj1oFOLJegrfSrevz33My_zWFShSInxOyt1Y5bSi8PlBejhOfBAYxOPiV_-gjGdtqLZBs6iiVKp0OV8egHzjfRHGeXLvekLVuqme093dM_ahSete7ulyJHAf5hGA4hNy1PiZ7jLVGhfLLYx5MA.jpg"
-      },
-      "quando": "2026-12-21T00:20:23.597407+00:00"
-    },
-    {
-      "dados": {
         "nome": "Electrolux Kit 10 Potes Herméticos de Plástico Cinza, 9,15L, Safelock",
         "preco_de": 189.9,
         "preco_por": 87.77,
@@ -1828,6 +1832,26 @@
         "foto": "https://cdn1.telesco.pe/file/cCXBKmg6qBl-UdoktEpqVa-KozSb3JCYt_CSypYUxw9z0E7-AEyMb_Ec17OSNGSQxUIhC-EGk-iXmAcO1iU2IXoQG5itn5_2oB4WjM8ymOdNN4jdiLpOugTmqzujtPFskgfh-mm5UcuZdTbexwoDwB0CsWndBJB64YgyF-OKzL-yopskyVDnpB0zznewrIWdmZEZg0p9JQv2I50PwuqFtf14hmLls15RWqzXdKz-4Qc8q3RyhPnlAYRzPrLZ9wY54g3_he-S_7uTa_1ZZz0GkYz4nCYwzE7mlcMPiVkQ7zG6T-V7q_pE98_XseA7BSzKNRzb-5xKvMwYQRRfQzfiFw.jpg"
       },
       "quando": "2026-12-20T20:10:23.556435+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Gamer HyperX Pulsefire Core RGB 6200 DPI",
+        "preco_de": null,
+        "preco_por": 109.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07H3GFJJ2",
+      "loja": "amazon",
+      "dado": "B07H3GFJJ2",
+      "msg": {
+        "id": 506054,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMouse Gamer HyperX Pulsefire Core RGB 6200 DPI\n✅\nPor: R$109,00\n🟡\nPreço comum. Já esteve R$67,91 em nov\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iHxAsnT\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/gIyeEq824ZPjcZwwk6GJKs_be1WRMJh39V5I046gwyOOi3pKcRKj0ipCaYnuRt4tqZ8Mqxy6Xc9dKDKMBzX67gI52o0sTyjz6Ntvs8u0BbDx5H-_6gcIoIrWtUL4aQmoNVDCYm7KYhqgPHyUeBVUBKTw5uoJMtcek-gunIGDmcBfHmnilXhhnBDJq-NcRzPwIYukSj1oFOLJegrfSrevz33My_zWFShSInxOyt1Y5bSi8PlBejhOfBAYxOPiV_-gjGdtqLZBs6iiVKp0OV8egHzjfRHGeXLvekLVuqme093dM_ahSete7ulyJHAf5hGA4hNy1PiZ7jLVGhfLLYx5MA.jpg"
+      },
+      "quando": "2026-12-21T00:20:23.597407+00:00"
     },
     {
       "dados": {
@@ -2003,6 +2027,29 @@
         "foto": "https://cdn1.telesco.pe/file/lFPUPbB0L9rSXnrhxM6iXrcgp2iwSsea68a4KMnTIo5AanNcW1ria5Ln4Y4wt9uTmD-ggs9Lifd-WtuWbLZEC2ctHL5GhbgqLLRTlanGu6ll42oMf5xowXediWhVuApSzRiDtccrL4_0lm5yNekgYNFzVnKlC-juH8IJl3EwNsWvyPT8pGbSnFktjJJ7uDbDLTHDbuMz6jneBgqnmjHgFcEgm75ilBIRGcFs2e0NA3MoeQSdGcHTVXr8Eg9BeRUe3WoXK_PxXSHRBmRiNFjc_iFpGD0yTGy_dF48j3Aa8aL62vplZtl7w5MROCRHQhJamqn3UbYRWkKT3TBsRGA_hA.jpg"
       },
       "quando": "2026-12-20T20:40:17.901917+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Short Feminino Plus Size",
+        "preco_de": 64.9,
+        "preco_por": 40.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5200080414",
+      "loja": "mercadolivre",
+      "dado": [
+        "short-feminino-plus-size-saida-de-praia-soltinho-c-elastano",
+        "MLBU5200080414"
+      ],
+      "msg": {
+        "id": 230464,
+        "canal": "lobaopromo",
+        "texto": "PERNA DE FORA E CALOR NENHUM TE PEGA\n🩳\nShort Feminino Plus Size\n💵\nDe R$ 64,90 por R$ 40 (-38%)\n🎟️\nResgate o cupom no anúncio\n👉\nhttps://meli.la/1R3fUij",
+        "foto": "https://cdn1.telesco.pe/file/E-cODbe_Y83OOl_S0Qd7nXh0bqMo0DUBLOOlrNRfzgclOIqLCUYFpvsZKMMCKQwWldFG5iBXE-K11AwSauFFkA2OAiZof2hPylQImWImdsrkcJMNb_yy80wYl4La6CgAVnc18U25DyZK5eW2mu6pCmHIhE4Elg6WF1AfiI-rl5TUzmLO7O9-P2rhj-ucrp4SMHo3up2ChXEwoZ_nzCt7riIwuUdaSN4UmDipLQIM55nf4bwuDaQj-v6cUjwlxkYf2XlHhn5O0YY-ZLEunKfVg7jbcDnEQc34X1BveeDH9csN3n9HGqBV2IZ5KCvc4Cd12bIZbXAB8TOg2c_RpGjy6g.jpg"
+      },
+      "quando": "2026-12-21T01:10:27.134152+00:00"
     },
     {
       "dados": {
@@ -2238,49 +2285,6 @@
         "foto": "https://cdn1.telesco.pe/file/mhmWuLIvOBUoaSWJ2ycvj7vLKnGlAPYo6neaO9doXAuFtOLxVJWu2NUuJFjzBptkYQH_GtkwUsLDKHX960q2Ht2Rgk-XwYKmPYKyTzlUph8F4yTTw8os5xBIJHg9uy6TzOtIM12Squ-AaRKbjg8_zNaSAIf7R1pZ_dAmiM7w007eVaSo2XHZE7TxpZgfoDWuXCtWzTTC9KOm67n9aa9YEha8m_d-EpO8kwsH5dOq9Dw7hqKQ_wmP4AZfg24m03dClOujanAkW7Whvyphtzlbm8uGtudtmYJJ7l55iv0RedBEsw4MFkQaglvjmcnpba3Aa_n0-IyjBFYAgCe__NpoLQ.jpg"
       },
       "quando": "2026-12-21T00:00:47.261041+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Metaphor: Refantazio PS5 na Amazon",
-        "preco_de": null,
-        "preco_por": 159.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DGLX2Y5S",
-      "loja": "amazon",
-      "dado": "B0DGLX2Y5S",
-      "msg": {
-        "id": 15838,
-        "canal": "achadosdotb",
-        "texto": "🎮\nMetaphor: Refantazio PS5 na Amazon\n📉\n15% OFF\nR$ 159,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/adw\n✨\nEnredo épico de fantasia com toque político\n✨\nSistema de combate com 'Arquétipos' mágicos\n✨\nExcelente custo-benefício por R$ 159,90\n✖️\nGênero pode não agradar todos os públicos\n✖️\nPreço pode variar sem aviso prévio",
-        "foto": "https://cdn1.telesco.pe/file/oZlK_B_hrYV5kyNFPqmqiRZFMLsUEZ24eh42iTKB6zJQJiU1PycsKwJlCKqg5iH4oXfLUHdIw3xT7ua1nBww6bccrTWceblKrWl-gt7OXwF-Mk5Rx3OTZCX5FxSLfh7xSYU_Ky9i7BKdqveq4bsLIPRHLcfbPqlf6C8mXtwSTrA_v1kWYo-BxWAEVl-qREHhV2lCulevc7DlssXsajL1IblEaAIDBtfyqCYk5bzmEERFOaES3vjXRFetPGc65Kqdfz_tAVjot5UXIPYwAkWcBcxAKi9GCG4HQ2fkwfLl4I8rvhpatQaIvnFXCSToCmE_XRNFWzbie607wk75MB-1DA.jpg"
-      },
-      "quando": "2026-12-20T21:00:28.663241+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Boleira Com Tampa Redonda 29Cm Proteçao Anti Insetos Decoraçao Mesa Doces Festas Aniversarios Frutas",
-        "preco_de": 39.16,
-        "preco_por": 23.89,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22199399667",
-      "loja": "shopee",
-      "dado": [
-        "1673612411",
-        "22199399667"
-      ],
-      "msg": {
-        "id": 204448,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nBoleira Com Tampa Redonda 29Cm Proteçao Anti Insetos Decoraçao Mesa Doces Festas Aniversarios Frutas\n💵\nde:\nDe R$ 39,16\n🔥\nPor:\nR$ 23,89\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/80FAfJKMTr?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/AY_946qEpCT_SbOXCuk6qV_Ubv9xQ2SwlwTEPDKhPb_lpibpj0G-GJRXl9SAr1lzSa5L5ROz5Nyn1dt_-8jBcrPZuv8NFp6SQ7RU0ekaqNa_5bnfw9CRoQgnNbP27p-fVoyemPvyBz04slSiEgpVbfWSNY4-calJZhhjI0m_D0YMEj1t2W0Qa-wU2-OAmXmjN9jNz9SwKs9KfsBLxqhCbZcgy4W6gPhNRp-wQHiu0p7Zsyn9vR-YTxj3cO-twlMAJL9Gn3mwUJ0_ghJWzfIof13dGvNdB9C7nOQo7i6-ELW9CeZ-iJ23MWy1zNk0MUUiOTS0AAtjazRJpKGVlUdFzw.jpg"
-      },
-      "quando": "2026-12-21T01:00:28.143349+00:00"
     }
   ],
   "fila_postados": [
@@ -2681,7 +2685,8 @@
     "shopee:58266166128": "2026-12-20T23:50:22.859577+00:00",
     "ml:MLB78796303": "2026-12-21T00:10:23.854567+00:00",
     "ml:MLBU5521660107": "2026-12-21T00:30:31.071972+00:00",
-    "shopee:22099006912": "2026-12-21T00:50:25.572027+00:00"
+    "shopee:22099006912": "2026-12-21T00:50:25.572027+00:00",
+    "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00"
   },
   "threads_postadas": [
     "t01",
