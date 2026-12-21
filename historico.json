@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46844,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506106,
+    "ofertasdodia": 506113,
     "cupomorg": 612,
     "tudonapromo": 115761,
-    "promodeal": 73975,
+    "promodeal": 73976,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204458,
-    "lobaopromo": 230478
+    "grupodepromocoes1": 204460,
+    "lobaopromo": 230479
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -206,7 +206,7 @@
     "shopee:48568273832": "2026-12-19T21:00:24.205849+00:00",
     "ml:MLB57473901": "2026-12-16T22:40:16.237295+00:00",
     "amazon:B0CKKN7GLT": "2026-12-16T23:00:18.491504+00:00",
-    "amazon:B0D6NLHV8N": "2026-12-16T23:00:18.491504+00:00",
+    "amazon:B0D6NLHV8N": "2026-12-21T01:50:23.607758+00:00",
     "amazon:B0DCK1M2G2": "2026-12-16T23:00:18.491504+00:00",
     "ml:MLB66772165": "2026-12-16T23:20:17.527758+00:00",
     "amazon:B09RFZ7DC7": "2026-12-16T23:40:16.672066+00:00",
@@ -451,19 +451,19 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3837,
-      "aprovadas": 2206,
+      "lidas": 3842,
+      "aprovadas": 2209,
       "postadas": 139
     },
     "tudonapromo": {
       "desde": "2026-12-10",
       "lidas": 1973,
       "aprovadas": 412,
-      "postadas": 16
+      "postadas": 17
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4239,
+      "lidas": 4240,
       "aprovadas": 2513,
       "postadas": 30
     },
@@ -475,53 +475,33 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4338,
-      "aprovadas": 2279,
+      "lidas": 4340,
+      "aprovadas": 2280,
       "postadas": 95
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6856,
+      "lidas": 6857,
       "aprovadas": 3384,
       "postadas": 249
     }
   },
-  "ultimo_post": "2026-12-21T01:30:24.269963+00:00",
+  "ultimo_post": "2026-12-21T01:50:23.607758+00:00",
   "recentes": [
     {
-      "loja": "shopee",
+      "loja": "mercadolivre",
+      "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
       "categoria": "gamer"
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Fone de Ouvido Gamer JBL Quantum 100M2",
-        "preco_de": 219.0,
-        "preco_por": 138.0,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0D6NLHV8N",
-      "loja": "amazon",
-      "dado": "B0D6NLHV8N",
-      "msg": {
-        "id": 115756,
-        "canal": "tudonapromo",
-        "texto": "HEADSET GAMER DA JBL\nFone de Ouvido Gamer JBL Quantum 100M2\n💵\nDe R$219 por R$138 pix\n🛒\nhttps://link.tudonapromo.com/2DSoL5aW",
-        "foto": "https://cdn1.telesco.pe/file/YDKzl5U_yzkLiyV9Ni_4fSU701h1gRLv4RvtlOroOYxQy2FT4nZBHIVS7fIB_O2mhlMfSTkqlMBbuYnCX5ErgVMCBduVFAWkrluLtqNLKpWGdMCkmXSxTJYh4sDcJtzh9Oj62QF9yyuEkj6Z0oWsWTNXJtHvjXBEvawtrZpZHNs0d1YXvwsOOyiNm1Bu-yvgXMyfc70ZgKU_mLiNyxMHOkrCb-dmEnirw1eUuHEQPScmAVcnFSmdIKW7KPuDsYZGwHukRr1wx-Mf0Elrt7WtDb67ZraMfOxBNnDp3tQ7pbnj3jMzaWqlTDwyhbJUYL2ADr1iecRoIBjeQSCcVv-_dA.jpg"
-      },
-      "quando": "2026-12-21T01:30:24.269963+00:00"
-    },
     {
       "dados": {
         "nome": "Caixa De Som Portatil Inova Caixinha",
@@ -768,6 +748,29 @@
         "foto": "https://cdn1.telesco.pe/file/O_eBfyEAXYeb1jdPzTgN5ABXpCo6kuMZEPnN7MaQZ6SqxZeFJ9n0u2dEYEXRMcUGk9eH_NuwSykwGPyVCldk5Ty35K9uL2o3iGrYHCdxLpMEXiUajUITvHNiELqPITGjZCtXhG24rqHdT11rL0Kj0lc8hmizpl85Hews45Prpb_MbJUnpH8tP3SN74fRdYTuGdxBXFVeKifDG-466HYhlzT3VAy4ryB73XZWFbLYkXYxNEF7qv44U1CM1L27Z70dbGI14jB6690DxGmPPRlkWJhlUutmnhkifi238oqrVUnzcN1cdgtONrfA4HVrmsAujieThu71fvh2JbgYONgrXQ.jpg"
       },
       "quando": "2026-12-20T20:50:20.389589+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Power Bank 50000mAh e 66W COM LANTERNA e cabos",
+        "preco_de": null,
+        "preco_por": 152.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58268891676",
+      "loja": "shopee",
+      "dado": [
+        "1930975536",
+        "58268891676"
+      ],
+      "msg": {
+        "id": 506110,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPower Bank 50000mAh e 66W COM LANTERNA e cabos\n✅\nPor: R$152,00\n🎟\nANTES\n🎟️\nresgate seus Cupons\nhttps://s.shopee.com.br/5frFw9YKti?lp=aff\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5LENmJTlkU?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/PjIEjqMtnbzz8oDsKeCzCaY0BFwS1D98u5N5YDIhUR8SyJvKkhDsymSnI5EZT9GYAT4ewmgqxLULkht1iLx5MQzkuwSZcj9GrzlVWqI0Mby1VaLj7dAk0vvV6_4uGkxKm0WHHO8qBbJBRwSCCOagveUIG-u_Pu3yHZUVXeC7qTedvm_GVuoudwkFUlIhEcC5NG4vIz6UWVXYtiWrvo8Tmz6l65191UndQPzY3oy1S3HKzOf72o36-ur_Jb9sKWXz0PrZ9IHONji5IE5G0ho30synIbjyd72BQViRSYQREnlXv7UHnqcnhkucwIQ6fyyKwEKoevA_oJppQsW5m9jF4w.jpg"
+      },
+      "quando": "2026-12-21T01:50:23.607758+00:00"
     },
     {
       "dados": {
@@ -2675,7 +2678,8 @@
     "ml:MLBU5521660107": "2026-12-21T00:30:31.071972+00:00",
     "shopee:22099006912": "2026-12-21T00:50:25.572027+00:00",
     "ml:MLB-5256505083": "2026-12-21T01:10:27.134152+00:00",
-    "ml:MLB80245753": "2026-12-21T01:30:24.269963+00:00"
+    "ml:MLB80245753": "2026-12-21T01:30:24.269963+00:00",
+    "amazon:B0D6NLHV8N": "2026-12-21T01:50:23.607758+00:00"
   },
   "threads_postadas": [
     "t01",
