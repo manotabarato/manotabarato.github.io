@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46849,
     "ofertasrelampago": 62004,
-    "ofertasdodia": 506120,
+    "ofertasdodia": 506127,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 74002,
+    "promodeal": 74003,
     "grupotempromo": 240660,
-    "grupodepromocoes1": 204475,
-    "lobaopromo": 230539
+    "grupodepromocoes1": 204482,
+    "lobaopromo": 230543
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -52,7 +52,6 @@
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
-    "shopee:22593542520": "2026-12-14T10:40:17.036486+00:00",
     "amazon:B0BLSZW19L": "2026-12-14T11:20:21.442581+00:00",
     "ml:MLB67348665": "2026-12-14T11:40:17.342865+00:00",
     "shopee:3580493544": "2026-12-14T12:00:18.215122+00:00",
@@ -402,7 +401,8 @@
     "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00",
     "ml:MLBU3945391895": "2026-12-21T09:20:21.662529+00:00",
     "amazon:B0F62G4ZW5": "2026-12-21T09:40:22.418103+00:00",
-    "shopee:29141404746": "2026-12-21T10:20:25.959095+00:00"
+    "shopee:29141404746": "2026-12-21T10:20:25.959095+00:00",
+    "ml:MLB-5501381464": "2026-12-21T10:40:21.340611+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -450,8 +450,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 3849,
-      "aprovadas": 2213,
+      "lidas": 3854,
+      "aprovadas": 2216,
       "postadas": 139
     },
     "tudonapromo": {
@@ -462,8 +462,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4266,
-      "aprovadas": 2528,
+      "lidas": 4267,
+      "aprovadas": 2529,
       "postadas": 32
     },
     "grupotempromo": {
@@ -474,29 +474,29 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4355,
-      "aprovadas": 2291,
-      "postadas": 97
+      "lidas": 4362,
+      "aprovadas": 2294,
+      "postadas": 98
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6917,
-      "aprovadas": 3416,
+      "lidas": 6921,
+      "aprovadas": 3418,
       "postadas": 259
     }
   },
-  "ultimo_post": "2026-12-21T10:20:25.959095+00:00",
+  "ultimo_post": "2026-12-21T10:40:21.340611+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": null
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
     },
     {
       "loja": "shopee",
+      "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
       "categoria": null
     }
   ],
@@ -526,33 +526,33 @@
     },
     {
       "dados": {
-        "nome": "Escorredor de Louça Inoxidável 2 Andares",
-        "preco_de": null,
-        "preco_por": 78.99,
-        "desconto": null,
-        "cupom": null,
+        "nome": "Jaqueta Bobojaco Blusa Frio Puffer Gominho Masculino Premium",
+        "preco_de": 99.0,
+        "preco_por": 49.0,
+        "desconto": 51,
+        "cupom": "EXCLUSIVONOMELI",
         "descricao": null
       },
-      "chave": "ml:MLB75732433",
+      "chave": "ml:MLBU3590687895",
       "loja": "mercadolivre",
       "dado": [
-        "escorredor-de-louca-inoxidavel-2-andares-drenagem-automatica-bandeja-grande-360o-organizador-pia-com-porta-talheres-tigelas-pratos-vyrox",
-        "MLB75732433"
+        "jaqueta-bobojaco-blusa-frio-puffer-gominho-masculino-premium",
+        "MLBU3590687895"
       ],
       "msg": {
-        "id": 506119,
-        "canal": "ofertasdodia",
-        "texto": "💥\nEscorredor de Louça Inoxidável 2 Andares\n✅\nPor: R$78,99\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1BW3Si5\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/dkHi5-I4FyP4Z9ddGg5EC8LVeNYDbGfWn4VVrFTjuA9f_TCmHHCC-Z0KKhcqV3P6RlBEKwIYI8xH2qoBHyZ0hgZ27hb__9XryyWUoH5uBQWtt1_cmv5FEIu5wZNbb9T6qM9xzH_mOiAFSTUSmBY1T-8aSEYIx56TKSONE6jN2WhA65vFWW_Bb8NeUxJtd742vt6MqXugJgphzNlkrjKwN6NSQSGHNpCMAwEc1dDAT4u5VL4M9yytCrKYG0U60aj-5IdlEvcoEA9bAVRMEnDiVPFOVJBEi9qYdQhgWh46ZRLMTpNidVmpcP_HC1KDqW1MZ6s7siBZnARJf9WG5q5PMQ.jpg"
+        "id": 204479,
+        "canal": "grupodepromocoes1",
+        "texto": "PREÇÃO\n‼️\nBAIXOU MAIS O BOBOJACO MAIS VENDIDO\nJaqueta Bobojaco Blusa Frio Puffer Gominho Masculino Premium\nDe: R$ 99 Por: R$ 49 À vista\n💥\nUse o cupom:\nEXCLUSIVONOMELI\nou MELINOVALE\n⚠️\nLoja verificada no ML:\nhttps://meli.la/2Z11aF9\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Wuo_ENv_Q5c2817ug5AxOpEN-s3YGxD0A_cG6TtGbrAmcZ5JdCOuvxhPix_t6aeGjyHE6SKjudVNgQ03iiYxKb2s2PFiujjpdD6wavir-vUh8uXY4js-dLrHJLITKLt4tBad9p4xTKVexXvFTpXysuTXfoBcakEY1K2-wbYkcOYpcTbDOiIV4dsahAQFVgLxvKXtGgDyeDVnauFql0ehz6wFkpR1d4YIxUqYToT0QMcH6J0i5sXDBWg8ZhZW-Sq261hl1HvLGyyjg10tt_uRjS0HmEXOb8wa8uMYwGJRlFtQj0DDA4KdklBnWpRJBdsYZ621TJfHeoC1XSf2qubeUA.jpg"
       },
-      "quando": "2026-12-21T10:30:26.199096+00:00"
+      "quando": "2026-12-21T10:40:21.340611+00:00"
     },
     {
       "dados": {
         "nome": "Calça Jeans Wide Leg Reta Cintura Alta",
         "preco_de": 109.0,
-        "preco_por": 47.9,
-        "desconto": 56,
+        "preco_por": 47.0,
+        "desconto": 57,
         "cupom": null,
         "descricao": null
       },
@@ -563,12 +563,12 @@
         "MLB-3392296475"
       ],
       "msg": {
-        "id": 230536,
-        "canal": "lobaopromo",
-        "texto": "ESSA AQUI COMBINA COM QUALQUER BLUSINHA\n👖\nCalça Jeans Wide Leg Reta Cintura Alta\n💵\nDe R$ 109 por R$ 47,90 (-56%)\n👉\nhttps://meli.la/31xsgiS",
-        "foto": "https://cdn1.telesco.pe/file/dWTaJ2bcY3c4P8SogSwA4Xm4b0lEQkEZE_oA47AMcl8kx8OP-1mkELYHU9h3nOAau4qvWJPid6owH8A0W1gOVMAvI0lOqPVsluzzPMyX2RDz2jxiA9977DxgzyCMZP6ceJ-jXXF5nRn1E5BZaP1P61zyZFN5UApiahy-6Xu6pleOO_Pfd10alDFYzU0fjepxhyfnnrdk_p4vZjLGZ5Du1vWsHWuoQF1qmnleDhvalvntFzKNNHyv0oNDmcyUQb0W37L5kvmW38rMMp5ohPOij7HP733_XBR0S3BEAEqyeQRu9RRarm1Yw-YC3O6TpfTm1lBi-M8jPCHFFuXe9Cn9cQ.jpg"
+        "id": 506121,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCalça Jeans Wide Leg Reta Cintura Alta\n❌\nDe: R$109,00\n✅\nPor: R$47,00\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2gahnMW\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/MILNs4lpjgQfjpNdl5plJ3xeYfKxLCCWMRHS2LWHltYw3KkerD7BR3ixhKTtUUsRHbysMn89ReQD1xCp6wwqgu2IT30meMUSWgSGp6qwlb7ynAq6i1ORe0Vo0ZV94Cci-1GhrqEfudyZPJ7abuogoJnc_LXwJgUdbNKKL1rg8qTmET3FQ8TEOKV05bRNNE86uJfOHyNlTE2DLU13JUox-DgbOzxBUsRZlCGG-0_rkdKbdxrUbu_7FPhpUcR-c3B_QhFSx636hT7ZiGlDoctAF1IqpqziBKUkz41v-d5HdPmpbGh6Pwg9y83oVsd_IDSazfnLjzO9Dgi4HXDYV-t5EA.jpg"
       },
-      "quando": "2026-12-21T10:20:25.959095+00:00"
+      "quando": "2026-12-21T10:40:21.340611+00:00"
     },
     {
       "dados": {
@@ -618,6 +618,49 @@
     },
     {
       "dados": {
+        "nome": "Philips Walita, Liquidificador Série 3000 Turbo, 110V, Preto, 1000W - HR2270/91",
+        "preco_de": 249.0,
+        "preco_por": 124.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CX1TKC62",
+      "loja": "amazon",
+      "dado": "B0CX1TKC62",
+      "msg": {
+        "id": 506122,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPhilips Walita, Liquidificador Série 3000 Turbo, 110V, Preto, 1000W - HR2270/91\n❌\nDe: R$249,00\n🟢\nMenor preço dos últimos 17 dias\n✅\nPor: R$124,00\n🔻\n50% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B07xVt2iR\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lkqod3NPU0ycwrmfdcNfEa8t-b-UzgkqHzwa_UYvrpkdDtMSUXRVzkPEdX35fOX8wOtu-VGWNonCTKyYrqmjFjjq5YTJUCYemeyN860ah6bF11TW1AXlJDItVQY8RqDVUnNPDchb08u5MdvfgSgReH1A70sDEt3P281gLXlTJGalr8ZqCTFPH8eZNSgLs4sBDIrmUB11O5IDMadgeCHSmk-_rbkQ1WB3KuXqw8n8qleR3djntroBnTLzIUBN8l-H3CWCrJ2hBU7scv4-is9vOcvuk0MaMN5Yr2mCppdwsH3nAcBXGorrG2bhZ7lSeBs3Z7FjjX5lLqzpteUFSzDiJA.jpg"
+      },
+      "quando": "2026-12-21T10:40:21.340611+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tinta Acrílica Anti Mofo Parede Unilar",
+        "preco_de": 299.0,
+        "preco_por": 150.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4929160994",
+      "loja": "mercadolivre",
+      "dado": [
+        "tinta-acrilica-anti-mofo-parede-unilar-escolha-a-sua-cor",
+        "MLB-4929160994"
+      ],
+      "msg": {
+        "id": 506127,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTinta Acrílica Anti Mofo Parede Unilar\n❌\nDe: R$299,00\n🔴\nAcima do preço comum (R$150,00): se puder, espere\n✅\nPor: R$167,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2zr3Bmz\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/f324VLR2bQ1JQ6UmadOVplq6-7mslgrIgkMak9O7vyW890Qd3QOlJAG4gCz_d7D1kUEyB1CshlUQj_bXBRGbzZqfXhJqFvRjfdI2xgQNegRVXK-uzH2M-BF73onsmnNRcuEZFUas5MJ4NAEMpWuWJTTWojpQS6PHMRlvwx2YPBqVw-s59g3C5l_lrb73WId9EU2n20AkEfhOIctr9flDJp6XLkx3VTv9c_y2GbZTMO6K_vS5bix1IomTQTQ4-iW1kE1GlLNVlnXIHrxd2cb50i8hmvILnbJatF_MORt-yMMHUbfRfEW2RFVjSnpuiyLXeUTLZMCuBda0t3UPt5UPVQ.jpg"
+      },
+      "quando": "2026-12-21T10:40:21.340611+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo 6 Taças Vidro Abelha Favo Relevo 300ml  Hauskraft Bee Trasparente",
         "preco_de": 88.2,
         "preco_por": 49.98,
@@ -641,26 +684,26 @@
     },
     {
       "dados": {
-        "nome": "Tv Stick Wi-fi Smart Tv Android Hdmi Tv Fire Tv Stick - Preto - Padrão",
-        "preco_de": null,
-        "preco_por": 147.16,
-        "desconto": null,
+        "nome": "Aspirador de Pó e Água WAP GTW Inox 1400W 127V",
+        "preco_de": 429.0,
+        "preco_por": 249.39,
+        "desconto": 42,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB61859724",
+      "chave": "ml:MLB6339958",
       "loja": "mercadolivre",
       "dado": [
-        "tv-stick-wi-fi-smart-tv-android-hdmi-tv-fire-tv-stick-preto-padrao",
-        "MLB61859724"
+        "aspirador-de-po-e-agua-wap-gtw-inox-12-1400w-127v-q11-aco-inoxidavelpretoamar",
+        "MLB6339958"
       ],
       "msg": {
-        "id": 73990,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nTv Stick Wi-fi Smart Tv Android Hdmi Tv Fire Tv Stick - Preto - Padrão\nR$ 147,16\nhttps://meli.la/2AwoStp\nPLUGA NA TV E VIRA SMART COM STREAMING\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/cKaRXn1MRfbyKbi7k7VkafHz8SYLj6red7x261BfxLpyGb2I_7YU-YxGXuOW3twa-T8kOMJMoRPuwzEG6S5EpHFw9dE1U5_NuPCtMep1995mnJvVErhg37wZKfEE4QzBcPy2GaNQrGBvgWE6zhN8j_MmZEKMLwswtekqVArIYiuQ_kMwzjlyxvVVfz6cX89woPPcWp8pf3sTeHqTsKR0uMbIaJeoOwjakITxvQJLENR2QvBy79j_IvXab3OQQ_4fN_O0JdwajtkCoImzWwYxVQryv118wb888m_q6bmtnSZgJxDjUzDMCv62bssMj-Ow81y0lfuneRYHpCPHb0I8iw.jpg"
+        "id": 230540,
+        "canal": "lobaopromo",
+        "texto": "SUGA ATÉ A ÁGUA DO CHÃO QUE O COPO DERRUBOU\n🧹\nAspirador de Pó e Água WAP GTW Inox 1400W 127V\n💵\nDe R$ 429 por R$ 249,39 (-42%)\n👉\nhttps://meli.la/2MAmga8",
+        "foto": "https://cdn1.telesco.pe/file/rnPtvRIv6pywcKaSe-C2ssRAVLMTv1lwnad4ynB4dirKAWdGjjwRqApftu4cFxOa1303WXm1MwAgB3-0XCWuSQy2QK0uRSiwOmfAWainxBdTntAtUIKtnawozudL1ioIekoexp__eiBDnE5q-xdNueq7rDiIPO6nZnYhXoX-4g9iIRwULjPiwuHZ5IqtgQXD2Ji_sEsA-LAxNTaDhE6psZ_cZU0Ha1kvDtPgagYxBYtG7IWWUDp6IGSnJB-h-KXXsTmFa2tZVCFfG8Ia5IGRdeFFQZ0VZ_spNt6SL9QlpsfYNGzhSo-hGj34c3xYEdcszkTHLTI4b3PIVat9bEJGPA.jpg"
       },
-      "quando": "2026-12-21T04:30:43.982627+00:00"
+      "quando": "2026-12-21T10:40:21.340611+00:00"
     },
     {
       "dados": {
@@ -707,6 +750,26 @@
         "foto": "https://cdn1.telesco.pe/file/kq-QWypgeNyKD6nFPnVz1gTLgOLjC5BNwPIaJJNl4Zk8lufiDr9QWTJx3KcUZbrz9Yl62EPmaNUd5VjHvf14a6K9uTSYJgB2D_WPJX37MyXB2GVzhjn7MW_XzHiiLiMzQDDkjGxYMimJONE1u2M6MLn7vk6MCyLywee8mBqDVUA5OezhniTP7Z8_K4xJzdjaMfbuTu62r1HW3TDqXMMsgskoocjgTiu72B31AXosoCUekkJQocpT_TL_A_cCJjhI0kfA63UWibPsRGViqrvAkErOL3fVunXFOoh-gWmhRYwqGWyFqsGB1naeIXjm29YQP3cbATsIOYKj3KB3JxJwmw.jpg"
       },
       "quando": "2026-12-21T10:30:26.199096+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone Samsung Galaxy S25 Edge 5G 512GB Titanio Prata",
+        "preco_de": null,
+        "preco_por": 4206.6,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0F8PHM63K",
+      "loja": "amazon",
+      "dado": "B0F8PHM63K",
+      "msg": {
+        "id": 74003,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartphone Samsung Galaxy S25 Edge 5G 512GB Titanio Prata\nR$ 4.206,60\nhttps://link.amazon/B06kqwML8\nGALAXY PRA LEVAR NO BOLSO E USAR O DIA INTEIRO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/lQ_deB5cMfln8fNsYD85lK1wUWAZoZm1CZWZcp4eRIUwfteHf5TiEB5LXf9c67bjnuEyamKOSNV3QeTx9-jvEzsdeqw4vmuSLFHRFNwW6FUs6QKN6u8ldszs397ueZrsRA9TdsCEuQVaGXK_TCJ9UFBbD42fhivG0E0--lgonslQ_ASpF4suqtIfcgXsP_NmmB0frjm42y2Rkod39iueTNEn7RnkOxcBuQbOON0HECIAm8HIQqa-9E5nXCX8kxMdKXUHEHR-cL3kLYrEzusHXlu44S7ce1FRHF8FOlGBziUCaUKf9dWIlFYLfZYDGmkw-7aGyRTDtgluS7ANMvG2Ow.jpg"
+      },
+      "quando": "2026-12-21T10:40:21.340611+00:00"
     },
     {
       "dados": {
@@ -776,6 +839,52 @@
         "foto": "https://cdn1.telesco.pe/file/VP-0plJ1knO5RQUXi3EBt9utWTwBdIp85_kU_HRNRcBMqxyCQ_3H16oewge7nQVBxCDarSOt3tCnQgWYAGkho-aU8MEWOAFBsMAq_vrydemxMg7B8Y9AZWtkmjWiEzE7hNC2LeG_P1ON6oni5V_qsTWGm4R8qGOrqySOYIBwr-6dqNljgZiXq5qatsBXwWazJjckjiP23dIamfwzE90gxHnNfkfrkLvSyZmeXhdYjUstaU9jNHpuCghvSwuxjmKA00elCZd0flBVtOEv3AfnB4SRvpRdggXpz4YjriS6zA6Hq3bSIWH9ooiRnkrssWuv4744CuSfdTxS3SFx5tu2vA.jpg"
       },
       "quando": "2026-12-21T10:20:25.959095+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Braé Essential Oil Blend Reparação e Proteção Térmica 60ml",
+        "preco_de": null,
+        "preco_por": 59.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB23637314",
+      "loja": "mercadolivre",
+      "dado": [
+        "oleo-capilar-brae-essential-oil-blend-60ml-reparador-protetor-termico",
+        "MLB23637314"
+      ],
+      "msg": {
+        "id": 230542,
+        "canal": "lobaopromo",
+        "texto": "A CHAPINHA NÃO VAI MAIS TE JUDIAR\n🧴\nBraé Essential Oil Blend Reparação e Proteção Térmica 60ml\n💵\nR$ 59\n👉\nhttps://meli.la/22Z5kvo",
+        "foto": "https://cdn1.telesco.pe/file/gLdhh6KCTMb8FsvVPwzqJxPhF6hSyOARmk8ykDBV9ALj7nOsePHXOwjx-pw2ZOnHI_a3y09bYPRtiWv3admoY4F8iwY2Er58I_0S-84GNKy7Q9T_qriw1qqv1ZQebOU4Ub7zOrER3QVonQ_tBtfKZd_0zFOXzdRpEA5DorFUBEbRisoVEfkghUSYzXBwgsBkzA8lV8HGgFEJF896O2P66WqgOz678TjCGzSjf6qmEwiMK6yxEceJ3yIvLSMEnGb3Qc4QZfkJndCBK87jMQzfppDuTPgpo2PHUW4_0xrquohWENvglfHIjR_szalEWkRNZHxFKD65j1aZpICN0VRbmA.jpg"
+      },
+      "quando": "2026-12-21T10:40:21.340611+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Escorredor de Louça Inoxidável 2 Andares",
+        "preco_de": null,
+        "preco_por": 78.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB75732433",
+      "loja": "mercadolivre",
+      "dado": [
+        "escorredor-de-louca-inoxidavel-2-andares-drenagem-automatica-bandeja-grande-360o-organizador-pia-com-porta-talheres-tigelas-pratos-vyrox",
+        "MLB75732433"
+      ],
+      "msg": {
+        "id": 506119,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEscorredor de Louça Inoxidável 2 Andares\n✅\nPor: R$78,99\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1BW3Si5\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/dkHi5-I4FyP4Z9ddGg5EC8LVeNYDbGfWn4VVrFTjuA9f_TCmHHCC-Z0KKhcqV3P6RlBEKwIYI8xH2qoBHyZ0hgZ27hb__9XryyWUoH5uBQWtt1_cmv5FEIu5wZNbb9T6qM9xzH_mOiAFSTUSmBY1T-8aSEYIx56TKSONE6jN2WhA65vFWW_Bb8NeUxJtd742vt6MqXugJgphzNlkrjKwN6NSQSGHNpCMAwEc1dDAT4u5VL4M9yytCrKYG0U60aj-5IdlEvcoEA9bAVRMEnDiVPFOVJBEi9qYdQhgWh46ZRLMTpNidVmpcP_HC1KDqW1MZ6s7siBZnARJf9WG5q5PMQ.jpg"
+      },
+      "quando": "2026-12-21T10:30:26.199096+00:00"
     },
     {
       "dados": {
@@ -888,6 +997,29 @@
         "foto": "https://cdn4.telesco.pe/file/mT6uNpZwfyX4sfZVrwdsyrbdC3hNo_FjKH6olfox_B1jC1VI92N-H66ax66RjAuWaNfYTGHuMlZQjT8Z28sxgiP9FweHomDjgk5Aw4AC_tKHYrZMfhnWJZKF4AUfNO_TjYG2ZYR6ZG6lYtE63M4cuswVAIeSDNrGDhfkrhnCTuTYMjdM7V5tJYDsqwONXasCwTS67qahCC3_SIhxtiF6QGK20D7ulWlzRktwOJd5uexycxM05H49PyDLws-LZhOxHHEaQNUIt6UoATC68ok88wMR7iAoLl-RVfFb4rZ_gFXD4JCEhdaYc5TWvytO2Wa2Z7kvG5NeP9Brcqde1Et3xw.jpg"
       },
       "quando": "2026-12-21T10:10:23.159325+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mesa de Escritório Computador Regulável Manual Madeira Maciça",
+        "preco_de": null,
+        "preco_por": 341.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:41536488404",
+      "loja": "shopee",
+      "dado": [
+        "1807752749",
+        "41536488404"
+      ],
+      "msg": {
+        "id": 204477,
+        "canal": "grupodepromocoes1",
+        "texto": "MEU HOME OFFICE ACABA DE SUBIR DE NÍVEL.\nMesa de Escritório Computador Regulável Manual Madeira Maciça\nPor R$ 341 no pix\n💥\nLoja oficial na Shopee:\nhttps://s.shopee.com.br/50bZjHJAwj?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/eKviuR6CwlmymNS5GEd7y03xpdyj4G7tAcp962WWWyS6XE0FQBEb75zdGIapLJi-uu-1WkF9Sq54yYCk_eP0hdeAdGnynIVXGc595x7xIOCVNQIGA2fVPtEs-z30DckEXBSSl_iQ1zAZHMxwiJFew6ltDGHK9bkixs1reNE7Cx7usn-w0Lab2DODL93Nk0pBHlYa9cLCJWNDBx_rsPccpyUMZgH1nNPDmPnMOwcIKyh6Odmirmoz-m5XtKvoNWwcz-SrHxCxu2-SSaaRCYPfc0ThHVFrFw1VLpMT6WCzNbHYE8QAKvY0F3Qg9SqmOfR8TK0q7yGSsTNeQQbuxbGyHg.jpg"
+      },
+      "quando": "2026-12-21T10:40:21.340611+00:00"
     }
   ],
   "fila_postados": [
@@ -959,7 +1091,6 @@
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
-    "shopee:22593542520": "2026-12-14T10:40:17.036486+00:00",
     "amazon:B0BLSZW19L": "2026-12-14T11:20:21.442581+00:00",
     "ml:MLB67348665": "2026-12-14T11:40:17.342865+00:00",
     "shopee:3580493544": "2026-12-14T12:00:18.215122+00:00",
@@ -1288,7 +1419,8 @@
     "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00",
     "ml:MLBU3945391895": "2026-12-21T09:20:21.662529+00:00",
     "amazon:B0F62G4ZW5": "2026-12-21T09:40:22.418103+00:00",
-    "shopee:29141404746": "2026-12-21T10:20:25.959095+00:00"
+    "shopee:29141404746": "2026-12-21T10:20:25.959095+00:00",
+    "ml:MLB-5501381464": "2026-12-21T10:40:21.340611+00:00"
   },
   "threads_postadas": [
     "t01",
