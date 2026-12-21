@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15965,
+    "achadosdotb": 15967,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160665,
+    "nerdofertas": 160666,
     "achadinhos": 58483,
     "ninjaofertas": 46862,
     "ofertasrelampago": 62016,
-    "ofertasdodia": 506426,
+    "ofertasdodia": 506433,
     "cupomorg": 612,
-    "tudonapromo": 115904,
-    "promodeal": 74266,
-    "grupotempromo": 240801,
-    "grupodepromocoes1": 204898,
-    "lobaopromo": 230857
+    "tudonapromo": 115909,
+    "promodeal": 74271,
+    "grupotempromo": 240807,
+    "grupodepromocoes1": 204908,
+    "lobaopromo": 230866
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -55,7 +55,6 @@
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
     "shopee:23898692172": "2026-12-20T21:40:24.070502+00:00",
     "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
-    "ml:MLB45974443": "2026-12-14T18:40:29.716196+00:00",
     "amazon:B07G7KBWBW": "2026-12-14T19:20:18.643069+00:00",
     "ml:MLBU2977606495": "2026-12-14T19:40:31.396717+00:00",
     "ml:MLBU2977604675": "2026-12-14T20:00:24.896359+00:00",
@@ -396,7 +395,8 @@
     "ml:MLB74001251": "2026-12-21T17:00:22.859625+00:00",
     "ml:MLB-4208552841": "2026-12-21T17:20:37.838844+00:00",
     "amazon:B07Z55NZ7G": "2026-12-21T17:40:21.374863+00:00",
-    "ml:MLB64896669": "2026-12-21T18:00:46.513665+00:00"
+    "ml:MLB64896669": "2026-12-21T18:00:46.513665+00:00",
+    "ml:MLB40367709": "2026-12-21T18:40:18.000705+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -414,13 +414,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1545,
+      "lidas": 1547,
       "aprovadas": 470,
       "postadas": 6
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1318,
+      "lidas": 1319,
       "aprovadas": 653,
       "postadas": 4
     },
@@ -444,47 +444,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4030,
-      "aprovadas": 2318,
+      "lidas": 4032,
+      "aprovadas": 2320,
       "postadas": 146
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2116,
-      "aprovadas": 469,
+      "lidas": 2121,
+      "aprovadas": 471,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4530,
-      "aprovadas": 2665,
+      "lidas": 4535,
+      "aprovadas": 2667,
       "postadas": 32
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 1947,
-      "aprovadas": 936,
+      "lidas": 1953,
+      "aprovadas": 940,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4778,
-      "aprovadas": 2510,
+      "lidas": 4788,
+      "aprovadas": 2515,
       "postadas": 105
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7234,
-      "aprovadas": 3572,
-      "postadas": 265
+      "lidas": 7243,
+      "aprovadas": 3577,
+      "postadas": 266
     }
   },
-  "ultimo_post": "2026-12-21T18:20:24.757067+00:00",
+  "ultimo_post": "2026-12-21T18:40:18.000705+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
@@ -492,32 +488,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Whey Protein Concentrado 1kg Dark Lab Sabor Baunilha",
-        "preco_de": 319.0,
-        "preco_por": 126.0,
-        "desconto": 61,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB40367709",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-protein-concentrado-1kg-dark-lab-sabor-baunilha",
-        "MLB40367709"
-      ],
-      "msg": {
-        "id": 230857,
-        "canal": "lobaopromo",
-        "texto": "VARIOS SABORES PRA ESCOLHER\n💪\nWhey Protein Concentrado 1kg Dark Lab Sabor Baunilha\n💵\nDe R$ 319 por R$ 126 (-61%)\n🎟️\nCupom por seguir a loja\n👉\nhttps://meli.la/1NMsUaf",
-        "foto": "https://cdn1.telesco.pe/file/uIxR1ZQbNhmd5YPO2LB8stUri_ybzkE3-uz0H0pGXMQOjy9QvsFv5wPY9bBvMc04E4earHo-C6kNJ9gLAVt_jKURjpNBqn0pXf_LjmkRyFxigfgUFA5d7ZfT1jrU96I51Z5CYTZtoLbauVhyKxk87LNXTS4oGUeh_mmTdfwsZC1yoep6hE6jBu_Wnu6Zz2dsS3vtbbsD22DY4xeS67oZp8iwvM6f1YaaUIoFWS_a5OBwR7OmTR_V1zG9ryTLZPn4IG8uZbllf4frUv-H4go838oa2ZL_SH6wwBsQeA0PPGiMkyqNxBg0vYkHILXnBJH2Awj9JyOwnCYsMDF_VwXu0w.jpg"
-      },
-      "quando": "2026-12-21T18:30:29.792069+00:00"
-    },
     {
       "dados": {
         "nome": "Carregador De Bateria Inteligente 12v Automotivo",
@@ -606,6 +583,29 @@
         "foto": "https://cdn1.telesco.pe/file/oXuh8O9ZXWTAdJY_oNYWMDOohkVpao7FerLgElguu4NZV_WJQxQ4fUeFrTvX9MFdqFDSHK2e9S7TbRYyxVkMsNhWavLY1mFew1XkiiuOf6jdKouqOAFDCbaxe8Er9mNutr3_0eVhpjcecLQ1u0RrkWoqamQ8534TRvjV6BNw0wX_krrQJ0LodjWIHsj6FLugMT_otnuK4M0Zyk7uw4ZyL0FONv_FeCAw0Lm6Nj7w2HHxzIGHblyZsNKE43ismwcBt0Ki45syvmjfYVWsfrwLK_7AcyNg-pz2lL1aL81swDIgWwMAbpFJWXRtaxeO2eX9eN_SPovDpLqHGlJQ-J5E5g.jpg"
       },
       "quando": "2026-12-21T17:50:21.056969+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina 300g Monohidratada Dark Lab Refil Sem Sabor",
+        "preco_de": 78.0,
+        "preco_por": 37.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB79071289",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-300g-monohidratada-dark-lab-refil-sem-sabor",
+        "MLB79071289"
+      ],
+      "msg": {
+        "id": 230858,
+        "canal": "lobaopromo",
+        "texto": "TEM QUE TOMAR VOCE SABE\n💪\nCreatina 300g Monohidratada Dark Lab Refil Sem Sabor\n💵\nDe R$ 78 por R$ 37 (-53%)\n👉\nhttps://meli.la/2WTZdgf",
+        "foto": "https://cdn1.telesco.pe/file/M8wuk28sWpmXgYhm5kFvexrI_B4kgmskioY2pFdWLkqqjqX7E7LJZ4xNC46wv3zXL7Mndp9i8_kjAQULq9Y6uEQuzpnPuxBzbUt2BJ6-E2BYDquIw3CZMsjkFWbmO8kAR0f5JpLG-LWHYZ80aP8iGr8VrAAnibO14BbMY3BmTIsTIGlHpdHmBFykGHCebw2iARf649BH-xDAYLxc1ThjyfirtQEt8VdGy4p4KY65UPriRo_-GZokj_GlxS8YScxoEYwCTnQQ2mOlcnpiZRF3AImd2tkEy2cB8yYzsTGKiJGVJeYpYLLy-3UAIju_SkM5m30jc8-S7sYyVvRJUMqaKQ.jpg"
+      },
+      "quando": "2026-12-21T18:40:18.000705+00:00"
     },
     {
       "dados": {
@@ -1083,6 +1083,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 4 Capas De Almofada 40x40 Suede Decorativa Sala Sofá Quarto Cama Macia com Zíper",
+        "preco_de": 129.67,
+        "preco_por": 38.9,
+        "desconto": 70,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58218308123",
+      "loja": "shopee",
+      "dado": [
+        "680536747",
+        "58218308123"
+      ],
+      "msg": {
+        "id": 204908,
+        "canal": "grupodepromocoes1",
+        "texto": "🔥\nKit 4 Capas De Almofada 40x40 Suede Decorativa Sala Sofá Quarto Cama Macia com Zíper\n💵\nde:\nDe R$ 129,67\n🔥\nPor:\nR$ 38,90\n> COMPRE AQUI  ↓\nhttps://s.shopee.com.br/AKd6cWNpk9?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Ycdz1dxzsnqaTYmFveRvs7Y0qXSd6Bg8uCf8rQRdRVF_EFLWSHLs725O-q8MC_FfldMCOsnFt_30ziqDyJxxlpBveNtzyO5j-aWIx7JKXnGykRPjvR7-d9W5Syi3hlqKhA0Av2BPqZcI0Fhf9aky2xXIegFtNR2mOFB-MOITMLzOKNlJRLoGTQ4imZvqLugr-0Ig8R21JOMtvyGJ7YzlEA-IzXr3aqldawRTMxv7aYmhsVkShTyfAPVw4H1TSmJ9TKY2vKxweFUIjzze0bbHulRcXXJfmRS6E8h6D7Djbw6_DP-SIZMjF4HQSCGTtUGBPAfqAzuz15OddHdEdlcOHQ.jpg"
+      },
+      "quando": "2026-12-21T18:40:18.000705+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo De Toalhas Karsten 100% Algodão Floral Grossa 4 Peças Yuna",
         "preco_de": 353.63,
         "preco_por": 137.75,
@@ -1103,29 +1126,6 @@
         "foto": "https://cdn1.telesco.pe/file/WCqNmluDo2yrFQ-jK0bKX8cE2DRxPc3iDg0KzFQe1fLZPVSEGB12e1oi43eI7oa6li2ofYyOIHKkinKOPCfwdndMP4l0mOzWXlcYPEHQw4kpySR_NGXh53DtYavccmtwd_cUWiwRUC_kZ8_MMzr4v91QcYpbLNZLLLRRSi4lHmGwpPujFZOSUn37jZt4fY2hWFDPK8bN3rWdnnUwSuyVWxCYO3aypcH26n7ESpmLfgDu95LB8lLropjv2OhMNmx8urXQEp8EklNw5A9CeRLN6_5nK9wqfiHqH3-vC2AxiDpg6ZT4cB3yLjQfQmZEk4yoIR3V613qkdtOZKeIsLxAxQ.jpg"
       },
       "quando": "2026-12-21T18:00:46.513665+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-        "preco_de": 2707.0,
-        "preco_por": 1035.0,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB52053098",
-      "loja": "mercadolivre",
-      "dado": [
-        "samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite",
-        "MLB52053098"
-      ],
-      "msg": {
-        "id": 230602,
-        "canal": "lobaopromo",
-        "texto": "PARCELADO DE 12X FICA AINDA MELHOR\n⌚\nSamsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite\n💵\nDe R$ 2.707 por R$ 1.035 (-62%) em 12x\n👉\nhttps://meli.la/2GXVEYX",
-        "foto": "https://cdn1.telesco.pe/file/rIaJg5GEThw6U1m-vlofW1z6SijkTwh6U9I-XHNxmkYROdgoK7klPvdj1cdGUPNJKJGtHKEMmE9hrXi-598EmALSFCBp2t6p2hAwyp6brlJUUye3uJFmxlk59hFZ73ADJdfy2thqFnQlj4toCvbA2fCsmUzRo_WUz9I98t8tBNutSIlc5z-CO2Zl5lf8lsoffwhtseaLMsjtxMIQASemHLAeVqHN5x57D2TPJO8Sy0sln3ahZ1L60oPfeaHDnO5wsvfsY1eECHa85rdOnyZmTDAlR79wB8i9RY3NdLEZRl5A1dcpZSxbAlZrd09N9-gV1LZP8Hd3eIscoShjpGIwrg.jpg"
-      },
-      "quando": "2026-12-21T12:30:40.543035+00:00"
     },
     {
       "dados": {
@@ -1241,6 +1241,26 @@
     },
     {
       "dados": {
+        "nome": "Mouse Gamer Logitech G305 Sem Fio",
+        "preco_de": null,
+        "preco_por": 170.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07GPRWFC5",
+      "loja": "amazon",
+      "dado": "B07GPRWFC5",
+      "msg": {
+        "id": 15960,
+        "canal": "achadosdotb",
+        "texto": "💻\nMouse Gamer Logitech G305 Sem Fio\n📉\n36% OFF\nR$ 170,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/x0d\n✨\nSensor HERO de alta precisão e eficiência energética\n✨\nConexão LIGHTSPEED com 1ms de resposta para jogos\n✨\nDesign compacto e durável, ideal para portabilidade\n✖️\nUtiliza pilha AA, sem bateria recarregável\n✖️\nTamanho pequeno pode não ser confortável para mãos grandes",
+        "foto": "https://cdn1.telesco.pe/file/iY8lhicxV3tyTPu33up97vSV6PJD-H9VMsNp8svXk7mIpomta9rlFIdU-gxxpfvi9OrfeiIoIv4tqd9460_3xjNUbqYHDH4NqYREt3ThXItE3ymMOM1UPOcIb4ifGnkjeSyJU7-9fA5cH7wd51nhmdLWepgB4xDZ8k2LtxaD-NZy1UdvSB8EXJrbMIQJbucvxlqFGnyo18wwE557ca50zmEMgNJnzYO-9Q0kOCA7wE67AuYXWkiAw6b0N-YTWY6OQI3Kdx71dUGruFjPWrA-ioFIYWrgU9iM1L-yQQ_yzfqL7PSv-LNw_F8VbQnpOVY7sVVoilAdqJZg3sqtKXDXdw.jpg"
+      },
+      "quando": "2026-12-21T18:10:40.397354+00:00"
+    },
+    {
+      "dados": {
         "nome": "2 EM 1 Escova de Silicone para Vaso Sanitário - Base de Banheiro Privada, Alta Eficiência",
         "preco_de": 35.11,
         "preco_por": 15.8,
@@ -1287,26 +1307,6 @@
     },
     {
       "dados": {
-        "nome": "Mouse Gamer Logitech G305 Sem Fio",
-        "preco_de": null,
-        "preco_por": 170.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07GPRWFC5",
-      "loja": "amazon",
-      "dado": "B07GPRWFC5",
-      "msg": {
-        "id": 15960,
-        "canal": "achadosdotb",
-        "texto": "💻\nMouse Gamer Logitech G305 Sem Fio\n📉\n36% OFF\nR$ 170,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/x0d\n✨\nSensor HERO de alta precisão e eficiência energética\n✨\nConexão LIGHTSPEED com 1ms de resposta para jogos\n✨\nDesign compacto e durável, ideal para portabilidade\n✖️\nUtiliza pilha AA, sem bateria recarregável\n✖️\nTamanho pequeno pode não ser confortável para mãos grandes",
-        "foto": "https://cdn1.telesco.pe/file/iY8lhicxV3tyTPu33up97vSV6PJD-H9VMsNp8svXk7mIpomta9rlFIdU-gxxpfvi9OrfeiIoIv4tqd9460_3xjNUbqYHDH4NqYREt3ThXItE3ymMOM1UPOcIb4ifGnkjeSyJU7-9fA5cH7wd51nhmdLWepgB4xDZ8k2LtxaD-NZy1UdvSB8EXJrbMIQJbucvxlqFGnyo18wwE557ca50zmEMgNJnzYO-9Q0kOCA7wE67AuYXWkiAw6b0N-YTWY6OQI3Kdx71dUGruFjPWrA-ioFIYWrgU9iM1L-yQQ_yzfqL7PSv-LNw_F8VbQnpOVY7sVVoilAdqJZg3sqtKXDXdw.jpg"
-      },
-      "quando": "2026-12-21T18:10:40.397354+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 3 Short Mauricinho Linho Masculino Bermuda Verão Praia",
         "preco_de": 129.9,
         "preco_por": 78.87,
@@ -1327,6 +1327,26 @@
         "foto": "https://cdn1.telesco.pe/file/F4_ooJe8vhCNfN1l1PUgDpT2oCA1ZYZV1iszDDRXG0QrxBSsP3-EOv3EVPa5-MOLF_zrkZ7M5RyKDRCsUQ19SJTs25ICJsSJPRtAGqKtUN5EQNbCK6YUjLyR3B4LI89Ht6gaenT2wuOjod1Mk2K0MqkoAiLianPvoyzTsMWl0oMibef_2dsDc6F-IKczP2Io5rfIpB6SKL7CEo6auHlKG5Lx7hUAZ7Gr51Z0-HeNnNTeEpSu2UqnJlbJXaZ3xc4wMybjhjUnbsaDXwHcZjUbnv7jz5SLxp3KK2JXweXTLVgLQDsicu8EadVWZU2xTW9I5RtrFMllbschQtY7E-dklg.jpg"
       },
       "quando": "2026-12-21T18:20:24.757067+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pack Nestlé Purina Friskies Ração Para Gatos Adultos Salmão Ao Molho",
+        "preco_de": 57.44,
+        "preco_por": 27.07,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08T1TYQ71",
+      "loja": "amazon",
+      "dado": "B08T1TYQ71",
+      "msg": {
+        "id": 230863,
+        "canal": "lobaopromo",
+        "texto": "SEU GATO VAI PARAR DE MIAR NA SUA ORELHA\n🐶\nPack Nestlé Purina Friskies Ração Para Gatos Adultos Salmão Ao Molho\n💵\nDe R$ 57,44 por R$ 27,07 (-53%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0AMYq0rt8kz",
+        "foto": "https://cdn1.telesco.pe/file/vSWywYcClfKB1RW5CK6tL0t7UXabGY-abPwaM1LLPB36JhYvW0EVieGHAWzNbSRqrfBOWG2Jg1Gt-4kqBqqhoTmI-17-LUwdzK0KQKEIxhWDk5ZM1_h-r2lMiifje5Vw3JYukRRxcVZSluxZ-atrJMmayhjALTDGVWMKalh2QO_MK3URcXJJfGmQ0Rc_3lQ_jBBkgZaacG2yOzif9LeDyIh48XeX5a52ZM4hPpgDe-hD3BVbuaw95ogXRdr-vMtCFTcvUECipX0bUF_iu4G-nS8-UzOf_PLu2ITB2u8ahSteZcvwqsV-jH4bIN9KPai9aAMtKdWXMwLvL3vsM_C3pg.jpg"
+      },
+      "quando": "2026-12-21T18:40:18.000705+00:00"
     },
     {
       "dados": {
@@ -1551,6 +1571,29 @@
     },
     {
       "dados": {
+        "nome": "Webcam Full HD 1080p com Microfone",
+        "preco_de": 89.0,
+        "preco_por": 33.0,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB53218854",
+      "loja": "mercadolivre",
+      "dado": [
+        "webcam-full-hd-1080p-com-microfone-usb-plug-play-foco-automatico-para-pc-notebook-zoom-teams-meet-skype-youtube-discord-e-mais-ideal-para-home-office-reunioes-e-videochamadas",
+        "MLB53218854"
+      ],
+      "msg": {
+        "id": 506433,
+        "canal": "ofertasdodia",
+        "texto": "💥\nWebcam Full HD 1080p com Microfone\n❌\nDe: R$89,00\n✅\nPor: R$33,00\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1XZR1sc\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/vsCtxH0KG9mXsWMzD45r2UA5t2EPSS8_v-R8ZD08EUq4BVIXNQHjJRlUfW-mEt8dVJGBQX1bR3kxfkACfsKcVdY-57YRA17KSRILWw0gB2neqmnAaEQexw2zJvHY6ShVO501wkp9lLa_tshoT1X3_YRZ-YG1jMKQsJGy_2gjQ1URJVQaN4wak4mXJ_NWk61eDkhoJB5byOIb6E4jMTj-TgWJiiejIP8h8pwgNODxFPeBYUvWvucTHK_4D7Xow1iOpn81y-obxyzfUnyoJV4m5FORuDzTDu42ivrrMBcDvf2VzO9JZIsEG9rBhGpCgvEiHbkov7Jq2iHyhLVCpE7M_g.jpg"
+      },
+      "quando": "2026-12-21T18:40:18.000705+00:00"
+    },
+    {
+      "dados": {
         "nome": "Pista De Carrinho Dinossauro Com Luz 277 Peças",
         "preco_de": 299.0,
         "preco_por": 87.0,
@@ -1617,29 +1660,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis 460 V4 New Balance",
-        "preco_de": 399.0,
-        "preco_por": 229.0,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4209395791",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-new-balance-460-v4-todo-preto-masculino-original-macio",
-        "MLB-4209395791"
-      ],
-      "msg": {
-        "id": 204712,
-        "canal": "grupodepromocoes1",
-        "texto": "DE NB NO PÉ\nTênis 460 V4 New Balance\nDisponível em 2 cores\n❌\nDe R$ 399\n🔥\nPor R$ 229\nDisponível no ML:\nhttps://meli.la/1g4evQX\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/RB66XAX-0LD-s-MoVL7sduRlIFkxMSyEdt2g57hkLRjgXU6WjACvvhBUdOeQZjdNRGQPOusgysvYYY2MnAKZn1tG8U0H8nkzwMEcVonC79Gp3j9HCyKctzNDwfvz6JNOPiDHUyB04tFLHNoUbntKjjxgt0pV17K7G2C0S_fH2467JldJBYU9j6y-Zc-l4fqR8QgYmkSCsEkcnpwJr6SSoNmZSEtzc0rR2D3bfxbvua3PpbJKu61RbVRoV6MvTEU7ds600OVkvUtXBV_yXXmJ9boaVzxeoX-MNOi1i31Hz-TDzas_i1oZrOitAKp7qiluyZo1ep_WrR0I4twkJOtYlQ.jpg"
-      },
-      "quando": "2026-12-21T15:00:22.502405+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit com 2 Cuecas Low Rise Trunk Calvin Klein",
         "preco_de": 249.0,
         "preco_por": 67.0,
@@ -1660,6 +1680,29 @@
         "foto": "https://cdn1.telesco.pe/file/hwZA_UhRV1T30jn3gkgtqaKXABAFAq5gPkJw1GYt8MFQASFTXLaTEJLIAUizX0V5xZrZvCoR-e8_ZyD34BH6aWPr5fH0Kzs-VSPwY3TKdhiLv-gV33Vtcsg-k2762wzWG0On6gHW1duoulFkmQZa2SQ_ALHcsRGMHKvjcwrbypSTDLabwihmKHvJ67-vi4AVGQgF4nFpxa2wy3gVVbieHZ_tvZZ7WfFS2EKEOpvxT5Cxd0AFcIODymLcNliOq8hqWbE9CkRPU5IZX2sDfLtP5k3ZtMQLGMk-S4yxXWrDJslINFU7YeRJKopnlK1zw9yYLUutfa9gtb8TYCQ_KHmBBg.jpg"
       },
       "quando": "2026-12-21T18:30:29.792069+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis 460 V4 New Balance",
+        "preco_de": 399.0,
+        "preco_por": 229.0,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4209395791",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-new-balance-460-v4-todo-preto-masculino-original-macio",
+        "MLB-4209395791"
+      ],
+      "msg": {
+        "id": 204712,
+        "canal": "grupodepromocoes1",
+        "texto": "DE NB NO PÉ\nTênis 460 V4 New Balance\nDisponível em 2 cores\n❌\nDe R$ 399\n🔥\nPor R$ 229\nDisponível no ML:\nhttps://meli.la/1g4evQX\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/RB66XAX-0LD-s-MoVL7sduRlIFkxMSyEdt2g57hkLRjgXU6WjACvvhBUdOeQZjdNRGQPOusgysvYYY2MnAKZn1tG8U0H8nkzwMEcVonC79Gp3j9HCyKctzNDwfvz6JNOPiDHUyB04tFLHNoUbntKjjxgt0pV17K7G2C0S_fH2467JldJBYU9j6y-Zc-l4fqR8QgYmkSCsEkcnpwJr6SSoNmZSEtzc0rR2D3bfxbvua3PpbJKu61RbVRoV6MvTEU7ds600OVkvUtXBV_yXXmJ9boaVzxeoX-MNOi1i31Hz-TDzas_i1oZrOitAKp7qiluyZo1ep_WrR0I4twkJOtYlQ.jpg"
+      },
+      "quando": "2026-12-21T15:00:22.502405+00:00"
     },
     {
       "dados": {
@@ -1703,29 +1746,6 @@
         "foto": "https://cdn4.telesco.pe/file/nXXlWwso1K-6m_xb_9Y0DUZ-pPnQRyMrZk3PISaK-2HZevmHDn1gC873rnlV5uHiAuPR2TK6r7dKYXRasS1hioZD32cgJda52RuIdR-NVWbFLQEMEeNY7Jrn9REQH0ms9S4gZNsy_PcawlGl2cN1BN-xSn-lPwHCkoszdjOEX--C8uGU1QMaljoXBrVdizWqR35Gh36Tt75DYxfLrvvYuQGfR0HsWm_vkIZtML-bBryCATHmv4VnMa8pAlIFWkcRWP0EJhLTKu6ooyl35bhp56H6OTBUiAeUEJvM9qAGzE9qV1kZLLRWPdvDQ6JgMmdihSCWT9Rnv65ci4ellnpNEg.jpg"
       },
       "quando": "2026-12-21T15:50:23.822253+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mini Compressor Digital Portátil Bomba de Encher Pneus Bola Inflável para Carro, Moto e Bicicleta com Calibrador de Ar Preto",
-        "preco_de": null,
-        "preco_por": 61.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB57490795",
-      "loja": "mercadolivre",
-      "dado": [
-        "mini-compressor-digital-portatil-bomba-de-encher-pneus-bola-inflavel-para-carro-moto-bicicleta-com-calibrador-de-ar-preto",
-        "MLB57490795"
-      ],
-      "msg": {
-        "id": 74262,
-        "canal": "promodeal",
-        "texto": "🔥\nMini Compressor Digital Portátil Bomba de Encher Pneus Bola Inflável para Carro, Moto e Bicicleta com Calibrador de Ar Preto\n✅\nPOR R$ 61,00\nCompre aqui:\nhttps://meli.la/1FB8LRd\n🏆\nAmazon Prime\ncom 30 dias grátis:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime\nReta final do Natal! Aproveite cupom e ofertas na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/UDGC5fLf-V3o0D9VHSBIypvFZtCLeS40huoIV65edSSIdYC7jUsIJyR7u9AehN1ahRlAIibgfKTOopwVUU-I2zKN-nlGJZ3eyILd5GN-pchOfwoA1T-Ehi3WMVqVKNX7A290VJQwP99nOjGlYTwzRsTbcmvzdJdxXXg6nBaYt99m9Gg7AB844IsK3sQuTmMJ6PmzXu-3Fl3n-a1lO5f2Yf0ZwSABmF6nZi_u9pcLBmJqRhg9jHyQLBxLfbyRZRMWN8KiGNw8vbHaJlt8cjtD0lVsHXT9PR2Cs6KpvaxVzu2OsVwVvTyATmggc7PSGukFKBgoTb1oyluGpgInM160uA.jpg"
-      },
-      "quando": "2026-12-21T18:30:29.792069+00:00"
     },
     {
       "dados": {
@@ -1818,6 +1838,26 @@
         "foto": "https://cdn1.telesco.pe/file/mr0dz0Dw-qP6lu65QKlHQxWSbhZdgNqSMgZaN07CPa-P2N754K4a2XtSJs29uylrHvwHCSVbWbyU4r4zvCmSxJAPjpzHz0r3vfWWrZKH6TBES0l-O1eNTHgmm3-Txg5JC7wpjDfbESXiM0oL-C-MFwlme3FmDNiLMCd__75qskg1Uj81di1uCNSc722xcK3P4YLlMn56--yyh5KXXPJmbmylQi1FVVz8Nouh4oiriOwHedfWLgen2igc42MF0QMT1AvfLhwq8cZ8gRcwejJwNM5Gnodf12KKpmIed1hcFM_gKEja9N9fbr6J7mNoEaByBNFYdJY4DlraYYArnlA_Tg.jpg"
       },
       "quando": "2026-12-21T17:50:21.056969+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Torradeira Oster 220V",
+        "preco_de": null,
+        "preco_por": 90.15,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0B729QD5Y",
+      "loja": "amazon",
+      "dado": "B0B729QD5Y",
+      "msg": {
+        "id": 74269,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTorradeira Oster 220V\nR$ 90,15\nhttps://www.amazon.com.br/dp/B0B729QD5Y?tag=bsc034-20\nCONFIRA ESTA OFERTA\nReta final do Natal! Aproveite cupom e ofertas na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Uid-6EhOetHqKxiZCXjVbdXLwYYOxjAcyB3TrxPZ6ZhVZj6U3YNaXY6zutJgK3o2Uxlj2QnGfPstdErjBReDW8YhBpvrC_y5rrcs0TryLN5BTrISkRU0L6TRNTS6d-4XaOBvWVl6Kkb9ubJ_fHsJ_eOm460MS7TzsecSxX1STnnZMZH139-H2PVjzoodHJtmPY-Fku2QgOJmqmOZBHMHHusyFAswPaTudmEoh4kgtz5YuBEYdW_hqInS2NRzICsLkaNv5b0sHY9O7kigP-vE7GYPrSAvNl2x6dEHMVzcZMpe_ZUtpEPbKHdg46jAio6qsZ27eo2mZJArMUffTzrBVQ.jpg"
+      },
+      "quando": "2026-12-21T18:40:18.000705+00:00"
     },
     {
       "dados": {
@@ -2117,26 +2157,26 @@
     },
     {
       "dados": {
-        "nome": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco",
-        "preco_de": 633.81,
-        "preco_por": 422.01,
-        "desconto": 33,
-        "cupom": "MELI3E",
+        "nome": "Mini Compressor Digital Portátil para Pneus",
+        "preco_de": 159.0,
+        "preco_por": 61.0,
+        "desconto": 62,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB33997846",
+      "chave": "ml:MLB57490795",
       "loja": "mercadolivre",
       "dado": [
-        "controle-sem-fio-sony-dualsense-para-playstation-5-cor-branco-cfi-zct1w",
-        "MLB33997846"
+        "mini-compressor-digital-portatil-bomba-de-encher-pneus-bola-inflavel-para-carro-moto-bicicleta-com-calibrador-de-ar-preto",
+        "MLB57490795"
       ],
       "msg": {
-        "id": 230601,
-        "canal": "lobaopromo",
-        "texto": "QUER UM DESSE AQUI NOVO NÉ?\n🎮\nControle Sem Fio Sony DualSense para PlayStation 5 Cor Branco\n💵\nDe R$ 633,81 por R$ 422,01 (-33%) em 12x\n🎟️\nCupom:\nMELI3E\n👉\nhttps://meli.la/2MW933r",
-        "foto": "https://cdn1.telesco.pe/file/R2S5rsHarAQS-LqKMfYq4hn23HoyVbNTUNBfJWAXNpH-20_GHxgZ1T5f7Dyt8wthl8WD3j0e2R6t1oGLoZeuMyijphdG7QF6mKwWw9YREFiZB5vtINntQi1hv0jw9gxK6rWhmWY-RBSf-GPLOUId3KkDrFh3nixjtq4HKT0f28-3WyTSkyh5-0KHoreiq2_giIu5sTqgooAdCfv_4MtsljzgIVjnE1reqU-H-BRzXXJoLkoXZ5B2RVajVU28lGs_RHx3izZvh_JB-gpNkAvAazibF25Mt6R85vIJjxDkW4y4SzJYPtsZuejhvxxeDNzu62IMitYkwZCUqIh23VFevQ.jpg"
+        "id": 115907,
+        "canal": "tudonapromo",
+        "texto": "ISSO AQUI SALVA DEMAIS\nMini Compressor Digital Portátil para Pneus\n💵\nDe R$159 por R$61\n🛒\nhttps://meli.la/129Xerb",
+        "foto": "https://cdn1.telesco.pe/file/UBms9BEeaL0LQLDNk7dQCVDfTpHaqIepOM9JNB-G_2rLq1vxfvRAIKKAUOsPTT78bamRfOzBa_LBAxudNF1YcFcfGunsk6hQKSTU4CN7-1UEFcqTI_rbkEV1r7SQw8LUfxscZY9B3Q6g_7GTxDQdxGTJ7GwcbegG_4NNemQLQA8V-7U38P-in_Bg-VRFULJeOAi1ZLljjcUKc5Zp5k1OLBO6xmoSbY4Df43fYAHzpQRITxI8tYHbkXUMdn735sZ1DvLTbPuR8mgJ-2M-vr_7Vl_uZ8uvHtgdJrYeQexmsLeFmVb8CNHLm3guqf3fQUirgCYCRJeL7m7lc5ylHRPJGg.jpg"
       },
-      "quando": "2026-12-21T12:30:40.543035+00:00"
+      "quando": "2026-12-21T18:40:18.000705+00:00"
     },
     {
       "dados": {
@@ -2252,52 +2292,6 @@
         "foto": "https://cdn1.telesco.pe/file/BHUrCqBhT0dbZncp75a2jWOux5k6AeATw_r9KESsz40Z25KaFQTS5L7OTX4oTCKg99BseCIhSzNFqj21XCf0X90U9I5ecxWXOufIRBGsukdnYeE8ZdoxdBuaKUWhsrPVHQfIKnYyg5WY13lt-LXfbRUlI4EWyDd8vIO0m3iqxPGu9b-44AKukmaiKZ2LrPEagew9xr67EOh-niVjQfnpXKqbnrwOuiC0nXfaW1cwY4oUaogTYNzbFrB4O3bsxd5TQc_JHaFp8PfhAEXktciBAhh9RU0ZVCqv7-v8KrWtbRrfNvYICy3jGVD2lKwoQuYTDFvAXcIEBUF9BDGfoM3vsQ.jpg"
       },
       "quando": "2026-12-21T17:00:22.859625+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Faca Profissional Artesanal Churrasco Super Personalizada",
-        "preco_de": null,
-        "preco_por": 78.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3913100403",
-      "loja": "mercadolivre",
-      "dado": [
-        "faca-profissional-artesanal-churrasco-super-personalizada",
-        "MLBU3913100403"
-      ],
-      "msg": {
-        "id": 204867,
-        "canal": "grupodepromocoes1",
-        "texto": "AFIADA IGUAL LÍNGUA DE SOGRA\nFaca Profissional Artesanal Churrasco Super Personalizada\n🔥\nPor R$ 78 à vista\nLoja verificada no ML:\nhttps://meli.la/2LFH9sz\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/AwOzBd0ZvXiQoYXWED2CXJbORiyeIAxWYGrG2Y2onFCxFY93TnMEAin4afROJHvp7YUJ96eDKUSDWVUd6Q2OhhswopmNTJahnPOF2eQ3SlvZzpVDW_S55lCaImjOFjsG21k_BgRK_og6wz4kUwllH70nEUVajeUfq6EWTakjMQAWDnMcvwJXlrzeiqNkPYNcxAd36hLyOJxLiKlbJ3fzQmVWsGlW92_f58DtDb1CFGdzHUfvwaK2Xe5pxv6-1sn1p6bXz3UAMf_5Zlc5TbhfVqetDv-BzonDaqamqnOJ1L5rwiSTrAe9hsYSgdC-sAjhS6EaEvZohViyVDZvn0sz9A.jpg"
-      },
-      "quando": "2026-12-21T18:10:40.397354+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Carrinho Rally Jipe Max 4x4 Off Road Recarregável Kizumba",
-        "preco_de": 149.0,
-        "preco_por": 64.0,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB61884199",
-      "loja": "mercadolivre",
-      "dado": [
-        "carrinho-controle-remoto-rally-jipe-max-carro-grande-bateria-recarregavel-off-road-com-amortecedores-4x4-brinquedo-kizumba",
-        "MLB61884199"
-      ],
-      "msg": {
-        "id": 506386,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCarrinho Rally Jipe Max 4x4 Off Road Recarregável Kizumba\n❌\nDe: R$149,00\n🟡\nPreço comum. Já esteve R$64,00 em dez\n✅\nPor: R$69,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/141VYGt\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/A9ICo58dsHlMTOuhC7DoX0AYjX634zvtel-17u3XPr3y-AcjX-iHTvNuaAzW7vvWo6YomlaV4jlZb0V5TkptN-CTXglhWlJl8nFJr49bNnRbalJKi5hZUK5fbSxUbbw0m1SuRK543NCP1dGhfQpCXB3CK0TMD40deiAXfQv8YQzhGTLa6cAcqVFE47XMncoDSHG2AQL9x-v89-0zJkUWaY8djMk8csvuBAOAUNF9E5O4Id1O6JXXEIp5v3NKN7luUARLMZwn6QtnvQQobvHwNEwT1FuvdjPGosJTS7P3Zd0UTZ0Iy9LP2Oo_pErfcfUHkdJLrhVjwzio3KqYZv29kg.jpg"
-      },
-      "quando": "2026-12-21T17:30:24.589694+00:00"
     }
   ],
   "fila_postados": [
@@ -2373,7 +2367,6 @@
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
     "shopee:23898692172": "2026-12-20T21:40:24.070502+00:00",
     "ml:MLB-4307047663": "2026-12-21T03:30:46.136123+00:00",
-    "ml:MLB45974443": "2026-12-14T18:40:29.716196+00:00",
     "amazon:B07G7KBWBW": "2026-12-14T19:20:18.643069+00:00",
     "ml:MLBU2977606495": "2026-12-14T19:40:31.396717+00:00",
     "ml:MLBU2977604675": "2026-12-14T20:00:24.896359+00:00",
@@ -2696,7 +2689,8 @@
     "ml:MLB74001251": "2026-12-21T17:00:22.859625+00:00",
     "ml:MLB-4208552841": "2026-12-21T17:20:37.838844+00:00",
     "amazon:B07Z55NZ7G": "2026-12-21T17:40:21.374863+00:00",
-    "ml:MLB64896669": "2026-12-21T18:00:46.513665+00:00"
+    "ml:MLB64896669": "2026-12-21T18:00:46.513665+00:00",
+    "ml:MLB40367709": "2026-12-21T18:40:18.000705+00:00"
   },
   "threads_postadas": [
     "t01",
