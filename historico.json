@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 15867,
+    "achadosdotb": 15868,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 506114,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 73987,
+    "promodeal": 73988,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204462,
-    "lobaopromo": 230532
+    "lobaopromo": 230534
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -401,7 +401,8 @@
     "shopee:53471480969": "2026-12-21T02:30:32.089244+00:00",
     "ml:MLB-6823087460": "2026-12-21T02:50:32.671755+00:00",
     "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
-    "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00"
+    "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
+    "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -419,7 +420,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1447,
+      "lidas": 1448,
       "aprovadas": 429,
       "postadas": 6
     },
@@ -461,8 +462,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4251,
-      "aprovadas": 2520,
+      "lidas": 4252,
+      "aprovadas": 2521,
       "postadas": 30
     },
     "grupotempromo": {
@@ -479,17 +480,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 6910,
-      "aprovadas": 3413,
-      "postadas": 254
+      "lidas": 6912,
+      "aprovadas": 3414,
+      "postadas": 255
     }
   },
-  "ultimo_post": "2026-12-21T03:50:25.177520+00:00",
+  "ultimo_post": "2026-12-21T04:10:23.256190+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -497,32 +494,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Monitor MSI MAG 275QF E20 27\" WQHD 200Hz",
-        "preco_de": 2343.0,
-        "preco_por": 1062.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58273283720",
-      "loja": "shopee",
-      "dado": [
-        "1552226494",
-        "58273283720"
-      ],
-      "msg": {
-        "id": 230508,
-        "canal": "lobaopromo",
-        "texto": "SEU INIMIGO NÃO VAI MAIS CULPAR O MONITOR\n🖥️\nMonitor MSI MAG 275QF E20 27\" WQHD 200Hz\n💵\nDe R$ 2.343 por R$ 1.062 (-55%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/5AuzRC1AhN\nProduto\n👉\nhttps://s.shopee.com.br/3LTLFp8HxZ",
-        "foto": "https://cdn1.telesco.pe/file/bCaS6EjbKnN_fxtyhoCCGB6ujBn46XQFcQwBZsVmaXNE04XUZ8eW_1MbXKVgjjnGeAEKiIGnqL3baISctEV3t1EnCsl4iSNnhyjlgxwMn8gA6nx-Ii2pZdHou3e2Umy5Dx0MyfWSW5f1mpJAwz7LH2HFEd_RolyoLCi_DhIh4dUMOnB_-RmhOE11Z8GYerWKACPZrhi4R0v3v1ln9BZZDFXNp0blCgbqQLCEX31WFd3nSPH8pxcXPP4WyfBikMr32IT7Anmko4HfjCQegV9AvZQxaryvYabKsCGm5mlGNmR7Q21JUcSIk9mkWhVOH3RlW6-sAfGxqeGTDq5ZZMeNDQ.jpg"
-      },
-      "quando": "2026-12-21T03:20:25.570634+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 3 Camiseta Dry Fit Masculina Academia Confortável",
@@ -677,6 +655,29 @@
         "foto": "https://cdn1.telesco.pe/file/PBVqXy6_IwSWbRM5rZtSKNIxvm9gmpFFi0mCc8h4JPkPX4lsqjjWiXIvido9dIW_20PJHazYRhw0Opi1-yjqi73uBk0cPuJ38RCK5903P4_iI75DFmDEbcRDHiRBqd24q3En-itFqxN2dlC-nG1a9S5yS7iFrI4ne9ISiE2ZlOxd88TxOmg2qk1BB-Tg7CirJlq0msvwlvyC0yWMFk2ifvZWvKldV2ZZDCE5bu-U26AhAbZzJFYWzY0rX-3E0XzQasyF0ZaHMecGM5rMlk_iAQwq1LkFOcL1UniL8y3UGVoHHmFQ8hbEEOgv7yaYZqFS_LOQORaB9Kf2q3gufgfV_A.jpg"
       },
       "quando": "2026-12-21T03:00:34.361274+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone De Ouvido Aurafit X6 C/cancelamento De Ruído Adaptativo",
+        "preco_de": null,
+        "preco_por": 131.0,
+        "desconto": null,
+        "cupom": "CORREPROAPP30",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4983230780",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-aurafit-x6-ccancelamento-de-ruido-adaptativo",
+        "MLBU4983230780"
+      ],
+      "msg": {
+        "id": 73988,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone De Ouvido Aurafit X6 C/cancelamento De Ruído Adaptativo\nR$ 131,00\nhttps://meli.la/2KMJqaD\nUse o código: CORREPROAPP30\nCANCELA O BARULHO AO SEU REDOR NO FONE DE OUVIDO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/XhV15H0V2iCtYQqiZULtv6kEUDxTp-ynjXrCz96mOZWYTG7Q_35BD0ePFJWZxCf8YgzI_xnpUK6ZUatQhr3QI8M5qDGkDwE1CzACypjis_vWFkJmNYiw_MTWlfM88PaRZvC9UEaKAiJUNuh_Xo4dCL-l4MFndsIdmJbca9dWOdRbIU6dcblnyzBmFTiPO8D2OBHpEIV7-IdDJsiMlFziLTRXYLXjMwAF34RBZ0qVu-YlDFbHGJb_MbMwGsE_en2Lv_dVmuT553jZIrUuf85XppCgCDd7wxnQUGtnKzRT2WWreTkOOipkzbvoOKUlvhN0ifzq8-ygf41gTMg-w8aUsQ.jpg"
+      },
+      "quando": "2026-12-21T04:10:23.256190+00:00"
     },
     {
       "dados": {
@@ -1314,26 +1315,6 @@
     },
     {
       "dados": {
-        "nome": "Whisky Jack Daniel's Honey Tennessee Whiskey 700ml",
-        "preco_de": null,
-        "preco_por": 88.65,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0089E2OJE",
-      "loja": "amazon",
-      "dado": "B0089E2OJE",
-      "msg": {
-        "id": 160609,
-        "canal": "nerdofertas",
-        "texto": "➡️\nWhisky Jack Daniel's Honey Tennessee Whiskey 700ml\n✅\nR$ 88,65\n😱\n😱\n🛒\nhttps://link.amazon/B0fjHOVpP\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/AnDySCre7Ifgc1wb6Jd9asHmqJC0SPRNxL7wGNMT95jznITVDBHo1J6KKC96KE3plLvXXBE7aXzMcj5bV_D6mNbDrvxtfVPdejrVhmjxBrblZRTtA7YgbxGgbR06MscdQF_IEUbnYVwwR5Rg-lTMK0UwZJqBBFSji3wzoH3PuwBaJolkCgt1hrwP0ebLQw2E_Gbwl-7TeMVY-gcidrtXaooZZCTjtnSvC04t-0u7IRxuK-KpzleCa2mZxT0lsR_weQvhuP9VKZDl_nG0B4gdWLra5J1XdcdXs8PrJXPTaNdW8HyKgEm7q_5WvrQtMRHS-zTPTKlN02kTAnhBEiJDdA.jpg"
-      },
-      "quando": "2026-12-20T22:10:20.789044+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear",
         "preco_de": 149.0,
         "preco_por": 47.0,
@@ -1512,6 +1493,29 @@
         "foto": "https://cdn1.telesco.pe/file/qbjXecV9TfjR4pRoNl07k66cxK0guMIrfd6W0UyZjcj8i7vp-b254Z62GtisWKbSBRGm8TJCiRANqSXqXCbSyYfitEQ-2gElpr5FfRFoqliYjS18ubd7XE-Kgr1aUsPl2qzK98im0ITFPjW0IXjBgIvb0BBOOtFSVnJaqvHEDyXimstSkVX6JvGIxoSTG4tkomZ-vWGGIa631QYrARwgmbyV64nUjibhkuMMeIplZguY7662lDGQW61h39_61byAdX32xEQVLnohqsSgTNFk9EjcT6oeGvZ6AEgUq6ehtHbf8bNe5b08xc2x4dgGyPauPs9lThCKKHWgakIF64yChA.jpg"
       },
       "quando": "2026-12-21T00:50:25.572027+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jogo Toalhas Banho Grossas Macias Algodão 4pç",
+        "preco_de": 139.9,
+        "preco_por": 74.79,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4125132275",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes",
+        "MLB-4125132275"
+      ],
+      "msg": {
+        "id": 230534,
+        "canal": "lobaopromo",
+        "texto": "NÃO PRECISA MAIS SE ENXUGAR COM A CAMISETA\n🧺\nJogo Toalhas Banho Grossas Macias Algodão 4pç\n💵\nDe R$ 139,90 por R$ 74,79 (-47%)\n👉\nhttps://meli.la/12fZ6La",
+        "foto": "https://cdn1.telesco.pe/file/Vn7dXqE8SG81zPqKgW68uGjMdg6xFNTMetIXMZiLEPnDzZSjuL-YiOZFMDH30WD6djfge2nAfAmLFkVvUAK1h7t6PlzQ-DInYWla35gxIgNg_8Wn9nIvxaSX730E00-6hI7rMBJkBav394X3DP2QC-DZ_gQ3vWTuU0j3Fsztwz_JpkdS13JPv4E3nooiElf0tLgbArw1vKYExta248atR1qLkw2Q-xIFthwzSOldPpj7ylesQnZvCDK4OzPCkdmp9dhsSej4mwh6Dj83FbhE8YFhj_1krKUFOh3kYsMpQZswwazSB7V-d8YiFMNHG8Qj_60NUAjcm8Ls0RN-OkAhsw.jpg"
+      },
+      "quando": "2026-12-21T04:10:23.256190+00:00"
     },
     {
       "dados": {
@@ -2511,7 +2515,8 @@
     "shopee:53471480969": "2026-12-21T02:30:32.089244+00:00",
     "ml:MLB-6823087460": "2026-12-21T02:50:32.671755+00:00",
     "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
-    "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00"
+    "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
+    "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00"
   },
   "threads_postadas": [
     "t01",
