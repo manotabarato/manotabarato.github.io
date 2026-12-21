@@ -12,7 +12,7 @@
     "ofertasdodia": 506114,
     "cupomorg": 612,
     "tudonapromo": 115763,
-    "promodeal": 73995,
+    "promodeal": 73996,
     "grupotempromo": 240660,
     "grupodepromocoes1": 204462,
     "lobaopromo": 230534
@@ -51,7 +51,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00",
     "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00",
     "ml:MLB54486096": "2026-12-14T10:00:23.290259+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
@@ -402,7 +401,8 @@
     "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
     "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00",
     "ml:MLB47519001": "2026-12-21T04:50:20.799034+00:00",
-    "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00"
+    "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00",
+    "ml:MLBU3945391895": "2026-12-21T09:20:21.662529+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -462,9 +462,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4259,
+      "lidas": 4260,
       "aprovadas": 2524,
-      "postadas": 30
+      "postadas": 31
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -485,12 +485,8 @@
       "postadas": 258
     }
   },
-  "ultimo_post": "2026-12-21T09:00:34.976230+00:00",
+  "ultimo_post": "2026-12-21T09:20:21.662529+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -498,32 +494,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "ferramentas"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Carrinho De Ferramentas Aberto Forte P/ Mecânico Organizador",
-        "preco_de": null,
-        "preco_por": 197.06,
-        "desconto": null,
-        "cupom": "SUPERPROMO15",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3945391895",
-      "loja": "mercadolivre",
-      "dado": [
-        "carrinho-de-ferramentas-aberto-forte-p-mecanico-organizador",
-        "MLBU3945391895"
-      ],
-      "msg": {
-        "id": 73991,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCarrinho De Ferramentas Aberto Forte P/ Mecânico Organizador\nR$ 197,06\nhttps://meli.la/2CM2Dmx\nUse o código: SUPERPROMO15\nFERRAMENTAS TODAS À MÃO NA OFICINA DO MECÂNICO\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/OAQ_MwmkBVo9eh01lDDLhQ5yPxF_kphMcE5wAL1hNzuNbFlXYXYxnWzuWv8z0PqrTyMjobeUWTtOfeXoEKHBR69oIlU9FTdCDuneDPwQuou_HeRb-Kw4llGz6dvJ9_uHZ48LIkX7xFm3BQ22sfhItmUPDIDyu3hgaTIWj0ixzpelC6ZldkxEpylqi7ljF1LKwFfcOHvRHP0pYIxhY6AZKQJgWzoeQ4NdO05MnnUV5G812YHYLXeJdlsFkoX4HtzUkuEk_cO0OwqZzhBfokxq6xJywcPyLLFtq7c9zAqUPDTYyV5tnng0gnNl8ahYKK41W1CMZmFQStFA4Tbgsz9LNQ.jpg"
-      },
-      "quando": "2026-12-21T04:40:24.942074+00:00"
-    },
     {
       "dados": {
         "nome": "Adaptador USB Bluetooth 5.4 para PC e Laptop",
@@ -566,29 +543,6 @@
         "foto": "https://cdn4.telesco.pe/file/mImRJILGXOoZafP12TexOEezZP2AGXmwmCfadaXJ5dy46WjnieCSDR7L7hsz2x4J6mqx_zDZB1yUzC10XrcOju9lraT3hueFv2F5IY0J57gpuNPiYF5YxQ-RgKAOiK0c6o8T6UhmzpU3sLtC7vd_6vUIO0N-ddC9qzsMFHyza96LM9WTqVjJHPnXWTaVCTL4C8PoEl8iYxM9Eaz3BnQTEDKhWc7mp9VPAUIJpGC8VdUfBb3qXRSESqq9WKFNNhhigJ0kiNkQrDN0qGib7LOSUztZ8YDqcQz1TbfCNY7XJsuJU0kMU_kT5tQModL1AWmNXLiG2DTK66MTbNTQhMZ8Fw.jpg"
       },
       "quando": "2026-12-21T09:00:34.976230+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Parafusadeira Mackie Sem Fio com 2 Baterias e Maleta de Acessórios",
-        "preco_de": null,
-        "preco_por": 99.88,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB74159344",
-      "loja": "mercadolivre",
-      "dado": [
-        "parafusadeira-com-2-baterias-e-maleta-de-acessorios-mackie-sem-fio-recarregavel-com-luz-de-led-uso-domestico",
-        "MLB74159344"
-      ],
-      "msg": {
-        "id": 73982,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nParafusadeira Mackie Sem Fio com 2 Baterias e Maleta de Acessórios\nR$ 99,88\nhttps://meli.la/2zm8QXF\nDUAS BATERIAS PRA TERMINAR O TRABALHO SEM PARAR\nBora pagar menos? Tem cupom e achadinhos na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/m_xobLyDEx8fvveDHr5Ut_iaRUUK7OIvX-B92346r9uYQmNwn-EjGCCM8w0KnhA6y4ZvKzMFk9C8M_QySgvEaNIvkr4ylJHiKOOihPVpijCipKuMb1nUJ050yxSIKLKsytRmwUuPLvEY3mPlwWgghephrv0zXAUtiqsltiIBEbGwxiUqd0ffIGlB4mWKoQrlqcGlUcdwQKFdzJGN9kGHccr4oGd5qYnuTjJCdcCPuFN9y8pBh0ruEBusrFfRNjrx9cgUlRyGlFLQ7ninGisgIcV4qmRmscfc5RyiD5ZLFsciq1sModHARD-aLsD22ELYRp2Xs9mZPx7b7Imz33aozg.jpg"
-      },
-      "quando": "2026-12-21T03:10:24.495460+00:00"
     },
     {
       "dados": {
@@ -856,29 +810,6 @@
     },
     {
       "dados": {
-        "nome": "Monitor Gamer LG 25\" 25G523B-B IPS 200Hz FHD Preto Bivolt",
-        "preco_de": 893.0,
-        "preco_por": 685.0,
-        "desconto": 23,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58275086578",
-      "loja": "shopee",
-      "dado": [
-        "822103155",
-        "58275086578"
-      ],
-      "msg": {
-        "id": 230502,
-        "canal": "lobaopromo",
-        "texto": "ESSE ACHADO TÁ VALENDO MUITO\n🖥️\nMonitor Gamer LG 25\" 25G523B-B IPS 200Hz FHD Preto Bivolt\n💵\nDe R$ 893 por R$ 685 (-23%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/2VuEG9jpFf\nProduto\n👉\nhttps://s.shopee.com.br/20xxfElf04",
-        "foto": "https://cdn1.telesco.pe/file/NiHgOjKuqpkGyyierC_prNTgOU4Iyn8y4IuKr9DkibDp9328Qm6-_dPLt3LgvjmfPtFjj0vno-Ph9o0ZREW75DBPPOQGhab93V2m43cRse8yx41KBLrD5I8WX3VI5v-a9yDAJa7RsmPbaOuR3KZu1eOe3_KsP8IReG6pF60-UKid9ChULcZCLJ6tO7-TYypzzr2QZZqz7KzpjjnE4-HT8kC3BjyQ8Vl_uYKhoiFZ1T6I39-_PGwrScC1wf7nuVlxG214fEMTatv83te1B-jQ4lLOc4SY_g-weRR4hK_wH1z5gU_6x6-nStXxS8nrjdxjXttFAbIpL_9KYG6Xfnyw1g.jpg"
-      },
-      "quando": "2026-12-21T03:10:24.495460+00:00"
-    },
-    {
-      "dados": {
         "nome": "Monitor Philips Gamer Evnia 24 LED IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
         "preco_de": null,
         "preco_por": 521.0,
@@ -1015,7 +946,6 @@
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
     "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
-    "ml:MLB-4002586369": "2026-12-14T09:20:32.176210+00:00",
     "ml:MLBU4295245031": "2026-12-14T09:40:28.309072+00:00",
     "ml:MLB54486096": "2026-12-14T10:00:23.290259+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
@@ -1345,7 +1275,8 @@
     "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
     "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00",
     "ml:MLB47519001": "2026-12-21T04:50:20.799034+00:00",
-    "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00"
+    "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00",
+    "ml:MLBU3945391895": "2026-12-21T09:20:21.662529+00:00"
   },
   "threads_postadas": [
     "t01",
