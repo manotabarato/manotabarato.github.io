@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16103,
+    "achadosdotb": 16104,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46867,
     "ofertasrelampago": 62020,
-    "ofertasdodia": 506884,
+    "ofertasdodia": 506887,
     "cupomorg": 612,
     "tudonapromo": 116053,
-    "promodeal": 74550,
+    "promodeal": 74553,
     "grupotempromo": 240940,
-    "grupodepromocoes1": 205308,
-    "lobaopromo": 231287
+    "grupodepromocoes1": 205310,
+    "lobaopromo": 231291
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -67,7 +67,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "ml:MLB53768796": "2026-12-15T15:20:17.688706+00:00",
     "ml:MLBU3853750797": "2026-12-15T15:40:19.688498+00:00",
     "ml:MLBU5665321860": "2026-12-15T16:20:16.461659+00:00",
     "ml:MLBU3767682752": "2026-12-15T16:40:22.825452+00:00",
@@ -403,7 +402,8 @@
     "shopee:46555441248": "2026-12-22T13:20:21.737146+00:00",
     "ml:MLBU3933437717": "2026-12-22T13:40:42.775631+00:00",
     "shopee:54166806189": "2026-12-22T14:20:25.950465+00:00",
-    "shopee:23299143621": "2026-12-22T15:00:27.574552+00:00"
+    "shopee:23299143621": "2026-12-22T15:00:27.574552+00:00",
+    "ml:MLBU3950107202": "2026-12-22T15:20:24.701539+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -421,7 +421,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1682,
+      "lidas": 1683,
       "aprovadas": 515,
       "postadas": 7
     },
@@ -451,8 +451,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4365,
-      "aprovadas": 2506,
+      "lidas": 4366,
+      "aprovadas": 2507,
       "postadas": 164
     },
     "tudonapromo": {
@@ -463,8 +463,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4814,
-      "aprovadas": 2826,
+      "lidas": 4817,
+      "aprovadas": 2828,
       "postadas": 35
     },
     "grupotempromo": {
@@ -475,23 +475,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5188,
-      "aprovadas": 2743,
+      "lidas": 5190,
+      "aprovadas": 2745,
       "postadas": 119
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7663,
-      "aprovadas": 3799,
-      "postadas": 279
+      "lidas": 7667,
+      "aprovadas": 3800,
+      "postadas": 280
     }
   },
-  "ultimo_post": "2026-12-22T15:00:27.574552+00:00",
+  "ultimo_post": "2026-12-22T15:20:24.701539+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -499,32 +495,13 @@
     {
       "loja": "shopee",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Masculino Grand Court Alpha adidas",
-        "preco_de": 599.99,
-        "preco_por": 290.0,
-        "desconto": 52,
-        "cupom": "SNEAKERS",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3950107202",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-grand-court-alpha-adidas",
-        "MLBU3950107202"
-      ],
-      "msg": {
-        "id": 231278,
-        "canal": "lobaopromo",
-        "texto": "ESTILOSO DEMAIS ESSE DA ADIDAS\n👟\nTênis Masculino Grand Court Alpha adidas\n💵\nDe R$ 599,99 por R$ 290 (-52%)\n🎟️\nCupom SNEAKERS no anúncio\nLoja oficial Adidas no ML\n👉\nhttps://meli.la/2QSi6Fp",
-        "foto": "https://cdn1.telesco.pe/file/rlrScAG8wD_AcHPnswuVS2c25k0CJOAHd0rsd0V-tUXXTuN17ddWpa5IlypIxpW5xWZ815D-QjyIMMl2rtuwsZRMI6cEJl89fXeqCUtVLFIqmah3MWuImxYJK7nDbtzChH64rd46zXNkWpD_R5ZMrSifA8_GtqiE6gORkln3jHb1e6qfRngjEpIo-qIP6VhIexHdceUtOC7TxcTQZeOQZmU0gCregTjV0ul69lIAib5VMRMfLRZSfEF8xdreLLpHVkIA08iwZe13KQA8U_vNjIfDonVQTf32vteVqAUpO0HAK13Z4fjqMKhO0vxbM41jpuL75DZbBH2iMz3DyMgf6w.jpg"
-      },
-      "quando": "2026-12-22T14:50:23.580937+00:00"
-    },
     {
       "dados": {
         "nome": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
@@ -2135,6 +2112,29 @@
     },
     {
       "dados": {
+        "nome": "Colchão Inflável Queen Duplo Elétrico Com 2 Travesseiro",
+        "preco_de": 459.0,
+        "preco_por": 272.0,
+        "desconto": 41,
+        "cupom": "41MELI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3570913174",
+      "loja": "mercadolivre",
+      "dado": [
+        "colchao-inflavel-queen-duplo-eletrico-com-2-travesseiro",
+        "MLBU3570913174"
+      ],
+      "msg": {
+        "id": 205310,
+        "canal": "grupodepromocoes1",
+        "texto": "MENOR PREÇO\n‼️\nCOLCHÃO QUEEN + BOMBA E ACESSÓRIOS\nColchão Inflável Queen Duplo Elétrico Com 2 Travesseiro\nDe: R$ 459 Por: R$ 272 À vista\n💥\nUse o cupom:\n41MELI\n⚠️\nLoja verificada no ML:\nhttps://meli.la/1FZaKan\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/cpHVnKy4aS7zTtnToLdwf-PKRMkuZJKBo3W23gSOnqt0kaFN8c28__0Qh5hFPxUBUesdhzf7fwL4u35ds9kqJjLuJ_ICLXhfkAWcnuX3EHHLsUlvhT7piSlG3ntEaFQLh9zckPnA01zxnP4izhnw9CF1Ee_wUHoaRaOBSV4kB5J0UboQRAVUYnwDZ02Z2ARBMe4JxIU1hzCbOTsUvq7tD4-fz4wVU3MIMyUOhSidbuxrvteMgJQWhWm-G6hktau8uulcyFt7NjfIEPPJuuoBMK6g4t9ao2chWtXJuotmocOYdy1GXRKLlrcgVLkeiCq0DFz8KxgByNKrsfLcGywdFQ.jpg"
+      },
+      "quando": "2026-12-22T15:20:24.701539+00:00"
+    },
+    {
+      "dados": {
         "nome": "Basike Caixa de Som Bluetooth Portátil 80W RMS",
         "preco_de": null,
         "preco_por": 274.0,
@@ -2363,7 +2363,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "ml:MLB53768796": "2026-12-15T15:20:17.688706+00:00",
     "ml:MLBU3853750797": "2026-12-15T15:40:19.688498+00:00",
     "ml:MLB1019713876": "2026-12-15T16:00:22.274459+00:00",
     "ml:MLBU5665321860": "2026-12-15T16:20:16.461659+00:00",
@@ -2689,7 +2688,8 @@
     "shopee:46555441248": "2026-12-22T13:20:21.737146+00:00",
     "ml:MLBU3933437717": "2026-12-22T13:40:42.775631+00:00",
     "shopee:54166806189": "2026-12-22T14:20:25.950465+00:00",
-    "shopee:23299143621": "2026-12-22T15:00:27.574552+00:00"
+    "shopee:23299143621": "2026-12-22T15:00:27.574552+00:00",
+    "ml:MLBU3950107202": "2026-12-22T15:20:24.701539+00:00"
   },
   "threads_postadas": [
     "t01",
