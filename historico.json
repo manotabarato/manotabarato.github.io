@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46869,
     "ofertasrelampago": 62020,
-    "ofertasdodia": 507193,
+    "ofertasdodia": 507199,
     "cupomorg": 612,
-    "tudonapromo": 116121,
-    "promodeal": 74751,
+    "tudonapromo": 116122,
+    "promodeal": 74753,
     "grupotempromo": 241037,
-    "grupodepromocoes1": 205545,
-    "lobaopromo": 231549
+    "grupodepromocoes1": 205548,
+    "lobaopromo": 231554
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -66,7 +66,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB-4411313115": "2026-12-15T23:40:22.029700+00:00",
     "ml:MLB-5300413598": "2026-12-15T23:50:20.166154+00:00",
     "ml:MLB-4318346457": "2026-12-15T23:50:20.166154+00:00",
     "ml:MLBU5855751461": "2026-12-15T23:50:20.166154+00:00",
@@ -257,7 +256,7 @@
     "ml:MLB-4045030911": "2026-12-19T22:20:25.666191+00:00",
     "ml:MLBU3819661558": "2026-12-19T22:40:26.249109+00:00",
     "ml:MLB85063602": "2026-12-19T23:20:21.177361+00:00",
-    "ml:MLBU5608062836": "2026-12-19T23:40:22.444250+00:00",
+    "ml:MLBU5608062836": "2026-12-22T23:40:30.622980+00:00",
     "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
     "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00",
     "ml:MLB-4160515655": "2026-12-20T01:20:21.688781+00:00",
@@ -449,20 +448,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4570,
-      "aprovadas": 2640,
+      "lidas": 4573,
+      "aprovadas": 2643,
       "postadas": 171
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2331,
+      "lidas": 2332,
       "aprovadas": 583,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5015,
-      "aprovadas": 2938,
+      "lidas": 5017,
+      "aprovadas": 2940,
       "postadas": 36
     },
     "grupotempromo": {
@@ -473,23 +472,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5425,
-      "aprovadas": 2868,
-      "postadas": 125
+      "lidas": 5428,
+      "aprovadas": 2870,
+      "postadas": 126
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7924,
-      "aprovadas": 3950,
+      "lidas": 7929,
+      "aprovadas": 3953,
       "postadas": 288
     }
   },
-  "ultimo_post": "2026-12-22T23:20:21.555329+00:00",
+  "ultimo_post": "2026-12-22T23:40:30.622980+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -497,32 +492,13 @@
     {
       "loja": "amazon",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Whey One Refil 900g + Creatina Monohidratada 300g Dark Lab",
-        "preco_de": 155.0,
-        "preco_por": 78.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5608062836",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-one-protein-sache-refil-900g-chocolate-creatina-monohidratada-100-pura-300g-refil-dark-lab",
-        "MLBU5608062836"
-      ],
-      "msg": {
-        "id": 205483,
-        "canal": "grupodepromocoes1",
-        "texto": "AGORA EU VIRO MAROMBA\nWhey One Refil 900g + Creatina Monohidratada 300g Dark Lab\nde R$ 155 por R$ 78 à vista\n💥\nLoja oficial Dark Lab no ML:\nhttps://meli.la/1zUrGzs\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/X159hZW7cq8hjKxrDU-j59hfxDtzjOwkIyy0zX90quwaMaZ6saY7-FdiYDOMkY1oIZ5RPw9PjDAR6tG1YKbBtqnlpKEs1eaDESEhZyYmKAN3NJwSfFIrajlFX2_RTqJQOty7pniQBI6kTJWvVAiCO0RUJBAGe7x2Yap8PPd3FhQ9jMcrUTk6cwjXLZZbEIcPPTofGexUIZZdfSepkT6wpW5ynizKwk81G3IMzgTvvqojXgtsV8vsKNtiISWvcRVYg5B6jfJh2fh-j1K5y4bOvcriYHlKHATTlEqnrQnIHmaj_TeGwF8dcbOmkj_LQxgtqIZVzG0iedaeUDEmF1jhzw.jpg"
-      },
-      "quando": "2026-12-22T21:00:25.090409+00:00"
-    },
     {
       "dados": {
         "nome": "Whey Fort 3W Cookies & Cream 900g Vitafor",
@@ -660,6 +636,26 @@
         "foto": "https://cdn1.telesco.pe/file/QKvBJB_Z3lznliAHKQleSYlqgpIPacachblzn7qR51hxCtNXI4zrhvFHeUvJQRV9x5jnRE802THAyDsq-OzK9RuPS5k1NEmsXFOlYP9QtGoXXeJ0iCvvzCOpC0FILYgrXXB6I6NHyg_tzyZoWXhPSyTHSpID3KRaeznBdug18ONBmZzbwBMYeMcmLd0rZkIBdyJjQUHE6CCS6oYsMHPMBlzlnwPkQE11-XFRxyHLuDAn6ANKwU7MRnf3j2AF-_vJ_W91YIxnRTEdO8qI4vtxE6qrYJbvzZf23WFE_q_rQqkvR02JylbFNZXgdohuBcAbww3CB3Qer3ZQA_d1BCb2WQ.jpg"
       },
       "quando": "2026-12-22T23:20:21.555329+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Soldiers Nutrition Creatina Monohidratada 500g",
+        "preco_de": 78.9,
+        "preco_por": 44.9,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BL579H1Z",
+      "loja": "amazon",
+      "dado": "B0BL579H1Z",
+      "msg": {
+        "id": 507199,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSoldiers Nutrition Creatina Monohidratada 500g\n❌\nDe: R$78,90\n✅\nPor: R$44,90\n🔻\n43% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01js1Gi1\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/bdBddM7s8vtc_pz3t7Un3oMg5h8tbucsUb7FomqSH_OYasPNU7C4D9xyDzWcHWw4MLgV05j83QAVscI0EDWJKTeCWDf5F8hKaae4R3f-SQrOuU0epOQSDIQ1UBFYwt0CktV78mPZQmAZv4Kt6dl7VRn_B3IAfIoE9DQckefNGH1PVSnIS2pz7PCOfEqYDFcjnFokzax-zbDYDQnynsZ56GWo9ylVyFoZdAtFkkWrj4bC8py_SATeK0X0rGF7-bm2TUTTnXpKz8IDiEUqIoLw1cMNSguKHKwIe5kI5QL9rlDA7OtLpGMXd9eYHBcPz0gFX3-XN4vcqCn5mrtGXu2oEw.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
     },
     {
       "dados": {
@@ -959,6 +955,75 @@
     },
     {
       "dados": {
+        "nome": "Tênis Chuck Taylor Cano Curto All Star Converse",
+        "preco_de": 259.0,
+        "preco_por": 197.0,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2967995306",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-chuck-taylor-cano-curto-all-star-converse",
+        "MLBU2967995306"
+      ],
+      "msg": {
+        "id": 231552,
+        "canal": "lobaopromo",
+        "texto": "ESSE NUNCA SAI DE MODA\n👟\nTênis Chuck Taylor Cano Curto All Star Converse\n💵\nDe R$ 259 por R$ 197 (-24%)\n🎟️\nCupom: Resgate 20% OFF em Converse\n👉\nhttps://meli.la/2f95TDs",
+        "foto": "https://cdn1.telesco.pe/file/PYqY4xmaGOnOPOs9SXoVRUQD29a1UXMf-gc2EHDvcvNJ0cCG0QIXIQ3_SkSjEwBMTT8lmdycEJqafX1h-2WZmdSm3n1yo0-VyQfqWqj_ZXZemSoOrpDGZWvIXU4_vGWfVeyqokJHha7galwYPkXYXOp8B_xOPQ44piHoSc34kb4JzSaFto3nDkGF6qTJQPQK2XY-7CvAPwUUk4tU437N8nxslTxRbYQ67SQBBStbRv2QSscPA8ghIBxbcJsXKZm8odT4pCQtpW0M6UdvILkzzkFDQ_6CIu4_cYyfYrkjyO3d_zQx9uJGg7WLNyf5bsG3gq9tzlEosVud9taJr2PJZg.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Converse Sem Gênero Taylor Ct0004 Lt",
+        "preco_de": 279.0,
+        "preco_por": 212.0,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2967995348",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-converse-sem-genero-taylor-ct0004-lt",
+        "MLBU2967995348"
+      ],
+      "msg": {
+        "id": 231554,
+        "canal": "lobaopromo",
+        "texto": "CANO ALTO PRA QUEM CURTE\n👟\nTênis Converse Sem Gênero Taylor Ct0004 Lt\n💵\nDe R$ 279 por R$ 212 (-24%)\n🎟️\nCupom: Resgate 20% OFF em Converse\n👉\nhttps://meli.la/16mMTrx",
+        "foto": "https://cdn1.telesco.pe/file/lnb-On_mth9Pns_FoiZFxzJSv1DndXZ96v4zXU802En-78f3lJnQorCRzp0ZuU-wX5LNEXPjhVW_V0aV0aGtktNXPLkAbCN_mkBbcMG7gt8NusUN3j_IrPmjgIhq_i0KSOJgzrmJ5Z4x-eXTN_5Ia-jAnr7eeu5Kl8Vo7aSdzzMuGkfMNDuzdRGjpUWpfzyuO0rS5r-w_FGYd2QAnOA7AkaOc9oTE_0gdSevrEShmzIo7D7U-b0aQZH_6f9RL1SmDiKIfxb3uNOzt0d5pwuirXIo4i_M1boBMQ4pqokWnBuagJLATLtT-dFdgZmVoN_wEUNPQGLqGi0gRKFVN5g2pw.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
+        "preco_de": 249.75,
+        "preco_por": 94.91,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:21999190719",
+      "loja": "shopee",
+      "dado": [
+        "811879342",
+        "21999190719"
+      ],
+      "msg": {
+        "id": 205547,
+        "canal": "grupodepromocoes1",
+        "texto": "OPORTUNIDADE DO DIA!\n🔥\nMixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360\n💥\nde:\nDe R$ 249,75\n💰\nPor:\nR$ 94,91\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/3B9y0pFcwb?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/U91QOnCAhkIt5_ewu5pneb8cEGjl-ORiyNxcHwpRnPuz_-i40SsW6P8XO5aTj7_13iTy8UdXxVyuPcFZZRYGlTrV_YATM3yB9J3osCa6Ao7cx3D9CH5nDV2iI9TcQUajrjHGx15LYvalYEA5Vp3yWsG4qQ7gwiAGihrXnd08Le9q0ryDDSQH1Lw_PnfY4Xuv6SxtSuzdWLaZejF801n8unkJEkpr4TGtu9MylaQzdShPExcOgQvKuTM-qATYCW-txbLeKqkDXgXBd7UbnipfBwKtTkd9lTKjGTw2qCTRiYcB4QEVtyy99X6ZvRMmd7Mr-xEmOdeiRy3M5_WaJtW77g.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
         "nome": "Dora Aventureira - Pelúcia Interativa - Macaco Botas - 4798",
         "preco_de": 492.0,
         "preco_por": 99.0,
@@ -979,6 +1044,29 @@
         "foto": "https://cdn1.telesco.pe/file/Np0PLc9UCbo9jVgyZeZquUdL86M1iH3SVncxid9aiprTWwf_RFpoN6lC6Pdyao11UNhaQwIhLvjXatpXSyRPEpVSG0mWuKRSB6aPbSTbAc1jOHPRE9b_yshmftYOv0zFgL7SaeYuj6GMybIuPlQ_XHxs3rW8694fj-iYt_G8gUoE1y9pA0otQjr-V7CPy4jLA2IttS2ac6CyZE8Bk4uVb4LzkhvKWxRke3p4eKU0lodOeHjASQdmmGVWNuMVH9w7ltKGbpUEeJUaEK-E67fVC885Dlo2WZk93CUSettoc59bNWRGUtYby6eH02FqpIGwZg6Keps3FGMcJsmSHWkZiA.jpg"
       },
       "quando": "2026-12-22T23:20:21.555329+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit de Pesca Completo Pescamping com 3 Varas Telescópicas e 3 Molinetes de Fibra de Vidro, Maleta e Acessórios",
+        "preco_de": 377.9,
+        "preco_por": 155.0,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB50127725",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-de-pesca-completo-pescamping-com-3-varas-telescopicas-e-3-molinetes-de-fibra-de-vidro-maleta-e-acessorios",
+        "MLB50127725"
+      ],
+      "msg": {
+        "id": 507197,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit de Pesca Completo Pescamping com 3 Varas Telescópicas e 3 Molinetes de Fibra de Vidro, Maleta e Acessórios\n❌\nDe: R$377,90\n✅\nPor: R$155,00\n🔻\n59% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2TULKsG\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/TCXx_dmW007bBwIQOVmGuPAitxKC4toaS64x8UN8mUMhXqgjzrq4YPJSP92G2mzsY0qNWLtCd5k2veOLxGSDcmd3Po3JM-iuFMXA4UbkOArdkC3QKD4LAjT3gIYmAhspNK_wRiKW7I21K0NYK5PjP3fxrk47vErfd-4KJsptLfD7s__kjUVrx4Jgmx_HUSCnhVAujsRy_Rmxb0y9Sb0XrMwCXLeV9UZoqfguNPrvFAwd_uOI4mB75i85A2exyvnaTLW8dIOp4GqjItLoZj6ZWNHTVL0Sx9NGElIBvCpqM1bWwPPCMDmI9UUA_myrt6CvD8CUBs8E4jPfadZShzPgIA.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
     },
     {
       "dados": {
@@ -1189,29 +1277,6 @@
     },
     {
       "dados": {
-        "nome": "Carregador Portátil 20000mAh Bahrein Power Bank Universal",
-        "preco_de": 108.9,
-        "preco_por": 66.9,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB24099360",
-      "loja": "mercadolivre",
-      "dado": [
-        "carregador-portatil-20000mah-bahrein-power-bank-universal-power-bank-carga-rapida-com-display-bahrein-compativel-com-todos-celulares-iphone-android-ios-apple-xiaomi-samsung-motorola",
-        "MLB24099360"
-      ],
-      "msg": {
-        "id": 231445,
-        "canal": "lobaopromo",
-        "texto": "CORRE QUE TÁ VALENDO A PENA ESSE POWER BANK\n🔋\nCarregador Portátil 20000mAh Bahrein Power Bank Universal\n💵\nDe R$ 108,90 por R$ 66,90 (-39%)3 no pix ou R$76,90 em outros meios\n👉\nhttps://meli.la/1fTsZqQ",
-        "foto": "https://cdn1.telesco.pe/file/P14bV-1UdLpCbEbA5FDNJ4VPxCcjDUjTHAJUdZBs6gj8rX5Jt4rAJGPOzUntOvT20z6QQLopK1U_urdmLyhgzcn6XcNVkRN_K9ms90gWqfSCt6Z7K0D3RLhbvVPuPWYoKBnEf0cxVzi-a6Red35SJ1fivOZ2DYpk1lt0r3HnmQHC2utWtgbSCAmyW5Rd-IvDdMhUbNwxTqmRJCmcnyatStI_OsZ4VGUmwfg8Dj3DjAwUthsHGNxj7o6wbpvVnc8VE132fJ6pHf-oT-V2ATD_X7xFqOAvkkRnW7DOfzOXnPlqPwYmpdYWO7n1AO38SuJw4GzZzEA2jAGNi8qIGP6oLA.jpg"
-      },
-      "quando": "2026-12-22T19:50:24.342786+00:00"
-    },
-    {
-      "dados": {
         "nome": "Short Cinta Modeladora- roupa intima/ Com 4 Palas / não enrola",
         "preco_de": 59.34,
         "preco_por": 18.99,
@@ -1232,6 +1297,29 @@
         "foto": "https://cdn1.telesco.pe/file/MjmHYd8fv-eQL9r4gTTZs16BOKEdAKgWPjal4ksVIhKKSGWZQ7j69KSjT4WnhSB610PzW6nN_zKWYG1ElugNEKEAayWA4aBVs4N7qiBA7eZkRqvo7s3xovraTajRlYn8-y_C6vVfiCuKaI2qzmr1JALz8NAYZ05O_oSFKGyre0EyCJnydL07MNzImWdW62_hGkqNDj5pB8WZ0DO6OT82wfc3xSfGg68aiANIoMxEQnYH8JHA1X1hKk9L7x7DwBfTYbWnnuW6dr4PTQ7HC8Nm1pl1_MS7QPnXhvsLMvfD45G7b8TfZQORXvSQsE6XjdgQjzjgpeURp8qjeXJXcMvBzg.jpg"
       },
       "quando": "2026-12-22T21:40:24.192914+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carregador Portátil 20000mAh Bahrein Power Bank Universal",
+        "preco_de": 108.9,
+        "preco_por": 66.9,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB24099360",
+      "loja": "mercadolivre",
+      "dado": [
+        "carregador-portatil-20000mah-bahrein-power-bank-universal-power-bank-carga-rapida-com-display-bahrein-compativel-com-todos-celulares-iphone-android-ios-apple-xiaomi-samsung-motorola",
+        "MLB24099360"
+      ],
+      "msg": {
+        "id": 231445,
+        "canal": "lobaopromo",
+        "texto": "CORRE QUE TÁ VALENDO A PENA ESSE POWER BANK\n🔋\nCarregador Portátil 20000mAh Bahrein Power Bank Universal\n💵\nDe R$ 108,90 por R$ 66,90 (-39%)3 no pix ou R$76,90 em outros meios\n👉\nhttps://meli.la/1fTsZqQ",
+        "foto": "https://cdn1.telesco.pe/file/P14bV-1UdLpCbEbA5FDNJ4VPxCcjDUjTHAJUdZBs6gj8rX5Jt4rAJGPOzUntOvT20z6QQLopK1U_urdmLyhgzcn6XcNVkRN_K9ms90gWqfSCt6Z7K0D3RLhbvVPuPWYoKBnEf0cxVzi-a6Red35SJ1fivOZ2DYpk1lt0r3HnmQHC2utWtgbSCAmyW5Rd-IvDdMhUbNwxTqmRJCmcnyatStI_OsZ4VGUmwfg8Dj3DjAwUthsHGNxj7o6wbpvVnc8VE132fJ6pHf-oT-V2ATD_X7xFqOAvkkRnW7DOfzOXnPlqPwYmpdYWO7n1AO38SuJw4GzZzEA2jAGNi8qIGP6oLA.jpg"
+      },
+      "quando": "2026-12-22T19:50:24.342786+00:00"
     },
     {
       "dados": {
@@ -1818,6 +1906,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Teclado e Mouse AOC KM460 USB 1200DPI",
+        "preco_de": null,
+        "preco_por": 89.41,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58221938119",
+      "loja": "shopee",
+      "dado": [
+        "1930141978",
+        "58221938119"
+      ],
+      "msg": {
+        "id": 507195,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Teclado e Mouse AOC KM460 USB 1200DPI\n✅\nPor: R$89,41\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2LapUyMpwD?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lk83pTxWgxOnOKwnGXsV0JUAKxWg4Z1obubqlbriqFx7uDLt_-c0k-h30Qmofy1wIJn9DLSuGyvlvPVCxpWQnimgb8_heH2S3tlT-2ktyAmXmxa81J8UZ4KsBk-nJR1RG3_c2YdRIOcsh0gmU2h-oaakMsgMQE6NNBNjswVZ1I6lTbcNnY5tqYuhJLttPgrsFnj1fMn-Hqh2E09gpbz-TFj0eqZ8EwBu1qsC0IP0jXtMZQ7zjzCDR4a_Iq9VBDTALEWJPAMhyQ_uozQZikBIf-HBcDf4Jtf6YckrqGCLaYEuEfMzGFMt6idW2nWFSGQYhN_PoOzfBR0Lds7_-MqLlg.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
         "nome": "Samsung Galaxy Buds Core",
         "preco_de": 399.0,
         "preco_por": 173.0,
@@ -1921,6 +2032,26 @@
         "foto": "https://cdn1.telesco.pe/file/gyPrrntarRlVlu2K_fiHHKWDy05j0Uh3zOE06ZCb2B6HX2A8kfIamibeyjupjznwRzGFsjGELjKJNvyTZCKu26BAbAlywI_Fj_ECaO4fkMUTmk8xu4ZZKzKJQzIrKsyx3Ba5y-oOk9ff2cIHy5Ylg9M7rSLnbPKrY4TdAYbLs_tDcajAzT1jHp3nDvkLleDeE9AdMWe-BNlmaR5lqU0cdVtjIn4c4eV44iX4NRQmYpCYbGGcRosVkulB6Zx4c9yGrkDToArYfXTQpG2r669YrLjQnNd-9Q9p_wzZOgmlfcai0-62tYlfSQc18ZMudEM5k9VvjpKG-KpoFnJ9a8v7WA.jpg"
       },
       "quando": "2026-12-22T20:10:20.033480+00:00"
+    },
+    {
+      "dados": {
+        "nome": "WAP Umidificador de Ar AIR FLOW 4L Bivolt",
+        "preco_de": null,
+        "preco_por": 116.91,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08FXYKYLW",
+      "loja": "amazon",
+      "dado": "B08FXYKYLW",
+      "msg": {
+        "id": 74752,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nWAP Umidificador de Ar AIR FLOW 4L Bivolt\nR$ 116,91\nhttps://www.amazon.com.br/dp/B08FXYKYLW?tag=bsc034-20\n🎟️\nResgate o cupom 10% off no app\n_Pegue o cupom na página do produto antes de finalizar a compra._\nAR MAIS LEVE PARA SUA CASA\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/PkBoIst5GcNazkUAQIUF32P5n-wSZRiabPwFlAoidaW5wY-SWM3TdYTPe9LOXGYEsOwyly8A2NYv_Yfv8uPCF1qtdIAeKfgfywULN3gf7xIa0xtjXvPkdJGrABJD_IeCeuVZQzKDRBkKaMh9S-4YiQVRn1rMs_jmYHL2L3T7ASSCdbn6xxWD8fDI00ahVzeElvyPeDadzDrX4vQ85RU0l1iQ1-j0dEDJ4-gnVHeX8b59aRiWcpJeQaExZuL1UIpqt4CpoWzeCM2MAvRQSQcL_BEluoKjjSCpa8ecRT3u5sbF0v7g7CjTqVL54Cqfsit3VRGNKaWFDPnNeMg6Zyzwbg.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
     },
     {
       "dados": {
@@ -2141,126 +2272,6 @@
         "foto": "https://cdn4.telesco.pe/file/g9z-yt8xiK8_ZDtDNR_6giYk-G05draKl1wFZATGg2Y-bwucoNtk4iDseGuK62e25fwEOzjhRPtOEKYYGRVWRn7AknBB_VycL18IgAAVVlgAcOoQlEYkE8sSDpKaYZ-b9dxEIwYYPHpDhT_TL9KL9Gm7eDqoGRA9yx8crgLy62gXIVcWOHBIFfJenAtQFxMY6FbfelhPLNE0xvxxlEl6fnJLTaRHfyYoxW9PtXfurBTVxgRjTlzUwAqW1s5MWiAdJmWwjaGjolhG9sDNvIbcs-V0saquOAD7msA-kI2lX8XqQwywivY_M6OFZ0kR-AyVws8ChzfosuoFxjaQ1tQ0UQ.jpg"
       },
       "quando": "2026-12-22T21:30:26.176111+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Ventilador Torre Hivento 127V com Controle",
-        "preco_de": null,
-        "preco_por": 240.08,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FLPWHJ74",
-      "loja": "amazon",
-      "dado": "B0FLPWHJ74",
-      "msg": {
-        "id": 74704,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nVentilador Torre Hivento 127V com Controle\nR$ 240,08\nhttps://www.amazon.com.br/dp/B0FLPWHJ74?tag=bsc034-20\nCALOR NÃO PASSA DA PORTA\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/j6NkNmvNlhxCozTWD5525oPrle-5cWGjtJbF973jAyk_pjJw8bPmaulPND1i8P8xw-HA9zJvM0UVyY4vnFvrkXiCMrutVDzJuMMv9wHM2ojpwp-TZhzBLPF6myb3aKXgXLjnWc-4sa_ySkXv8oTvJMUe5ZQ2J78AKCWa4gDd_PxwbgLkCYvLn1ruaegSO3-FCgiIwxeXP2ChlaYOQYl2kAMunX-g9uswvCnsteWbw77ElypuuwUHxjUJ0TwwYO7y_9VrNCCB2kAlT1XusPGPaZOA6iNfx1of8lAKEerOs4QSlupCDR215lBcCb0PtLCvgTKWN7cw-PeHiVL2YrumwQ.jpg"
-      },
-      "quando": "2026-12-22T21:20:23.802444+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Gamer Logitech G305 LIGHTSPEED Sem Fio Branco",
-        "preco_de": null,
-        "preco_por": 163.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09HZF2NDR",
-      "loja": "amazon",
-      "dado": "B09HZF2NDR",
-      "msg": {
-        "id": 74689,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMouse Gamer Logitech G305 LIGHTSPEED Sem Fio Branco\nR$ 163,00\nhttps://www.amazon.com.br/dp/B09HZF2NDR?tag=bsc034-20\nCONFIRA ESTA OFERTA\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/bUZuiaR_zee2kGP3DfLbXlTvJWkMg_PRxV-kBy9ZPEYmnO9z8_NeoQ49J7FajZcMF5w4ohl46GdtB7BWvj6lYxHbnQ-TgnNIQ4kJhUswResiPoKixfv7YLTjNcNR-aHcW4dd314ELOiraWPxKoSvDxk7yoRwMwTJcIEOjrZdExv5QSUMJNPDyrpsh507MmB4vHMJPNJChkLLyoTe9WxWY3CrlnUMtF1p5Lat-533Z0Q_8Lg4DqxxbwEIekpo6bKPph_Gp4MbLj8WyC_8vmFMnAPiJ8t2FouXLv3kBQF7lEmYbLv8Y1qEi9lh5GMCbcSH581GqeOt66H-M2tUDJHUuQ.jpg"
-      },
-      "quando": "2026-12-22T21:00:25.090409+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de Som Philips Party Speaker TAX4000 1500W",
-        "preco_de": null,
-        "preco_por": 747.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FK1JG2TT",
-      "loja": "amazon",
-      "dado": "B0FK1JG2TT",
-      "msg": {
-        "id": 16170,
-        "canal": "achadosdotb",
-        "texto": "🔊\nCaixa de Som Philips Party Speaker TAX4000 1500W\n📉\n32% OFF\nR$ 747,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/cmb\n✨\nGraves potentes e sem distorção com 1500W\n✨\nSom nítido com woofers e tweeters dedicados\n✨\nConectividade versátil e portabilidade com alça\n✖️\nAlimentação por tomada, sem bateria interna\n✖️\nEntrada para microfone e guitarra incompleta na descrição",
-        "foto": "https://cdn1.telesco.pe/file/Bxv7IFc_sAxSvgazwtQIwWEykobYJxIcuteUyQJru0iELnw91ESIRQ51JP0cemc343Xxeva7mGsCwVBPpSE12n9YEThPIph-WRPhPdBeWvg77ZlZsfVAQXIff2KSJ2q8-ynfKYEORDQpOl5uTh0Ull8aJeBKr3j0ZwSiQBbm3m50jgHkdy2X5cGn_mgeLb0NFUkh7nI-dXntySD-02EoI0eJvoiVYZrqofLpvE2eDJue4VIq7KG41L7unXl-F3Y0LWjebXF3D-cfDbYQO8ZvKM2JYuFgFHEjVn5glUB0TP11hdr1wRi1GOoD4BQHGiKUPIiTxmzgP4Og1djnAXslww.jpg"
-      },
-      "quando": "2026-12-22T23:10:23.232966+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Teclado sem fio Logitech Pebble Keys 2 K380s Bluetooth Grafite",
-        "preco_de": null,
-        "preco_por": 183.34,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CJ3WFW9H",
-      "loja": "amazon",
-      "dado": "B0CJ3WFW9H",
-      "msg": {
-        "id": 74660,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nTeclado sem fio Logitech Pebble Keys 2 K380s Bluetooth Grafite\nR$ 183,34\nhttps://link.amazon/B03mcQszN\nTECLADO BLUETOOTH PARA TROCAR DE APARELHO COM UM TOQUE\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/NicvwGMUeDWnZUC_wHWfQn4g1w-Ew9JZZq9IE5VyIWWKGeQgQJZyzJa-jJqivAMhhdE8CFOXUeNaYmdc3ntdXPbuFyrVnZks34LVKdtNRvL29sKYfwWDNrK4gJaLYKuPYaDEsUjxq6mmwJQZbrYSHUKpMUSJhz_tVEIY62AsWtJILnf3kLpspba8EdczKbHSkZsf_DHDgkysxzi0gv0_AGNo6AfMAc9LHZ60D8s4krsntV_rau5Kg7KGqgUOCjNYNH6gQdXvm8RfkxeMrL4Q6oNS0qa1zHTuRzbZqpi3oBi7t3rwwvmZqjFyCYGT1Ew3Cp0fz5yARIzZzRXpS9ne6w.jpg"
-      },
-      "quando": "2026-12-22T19:40:24.296803+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor LG UltraGear 32\" VA FHD 144Hz 1ms HDR10 32G403B",
-        "preco_de": null,
-        "preco_por": 939.65,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HB77TFGY",
-      "loja": "amazon",
-      "dado": "B0HB77TFGY",
-      "msg": {
-        "id": 74730,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMonitor LG UltraGear 32\" VA FHD 144Hz 1ms HDR10 32G403B\nR$ 939,65\nhttps://link.amazon/B09D3NkAD\nMONITOR DE JOGO COM IMAGEM CLARA NA MESA DO QUARTO\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/fV_jUJwDp3CX5rtvNhcOvBbHZLi1wx7YdffwNejNp2PkWERLot5CzHsOI9rDK563MCQGE6LCkIlVwVPrdkKc1L5O4aAcmCF2jhhvGofaPansPKNiqHaEeBYWe31Qk_WEwDl1bmWUPxvJyZHpuob-2iOVp4VJJcUk5hLR2JQX58UDMEkvu1nfqjfDPIeQY2h9X8VhWnB6fTj7IcNTaFUJVlyj2NEIaFmBoHXGCAUjbbHtGZkiB_k7mYoxjy20v6i-8pdm_sy9kEn_uOZMw-Udi7ww1Yj7yyW7YYZhaKssWCfq8jp0EeO-qlvWV4T6X4abqDFdxLkOzlsK1-PAFBxMcw.jpg"
-      },
-      "quando": "2026-12-22T22:30:26.308903+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle GameSir Nova Lite Bluetooth 2.4G Sem Fio Hall Effect Rosa",
-        "preco_de": null,
-        "preco_por": 153.4,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DQY5B679",
-      "loja": "amazon",
-      "dado": "B0DQY5B679",
-      "msg": {
-        "id": 74656,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nControle GameSir Nova Lite Bluetooth 2.4G Sem Fio Hall Effect Rosa\nR$ 153,40\nhttps://link.amazon/B05ESeilG\nCONTROLE ROSA PRA JOGAR NO PC E NO CELULAR\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/UVpx5bQlMbCcel4PhtdA-9Ez7BjoQhClot0rSg3Iav_jHqMhcUHA5nMgBSlH7lu5R5pMnF4juy9rXeQS1USbqj1yT1g0LLg-kHrDClAj3fuwVOWsXjmvTbUMHqmhle3A8T-Up84ieebldEiv2dPGDcUx-FooehA935sUGL7ocYYQCfIhYOatM5I2K8R0fE8CwK5VFD57nwPmZzBTTbMAY_Bkm_u3ujPqWEmy8lpFlXRP7kaY00S_BLGs09ie1R_Lm130WFKoAfZcoJnk7rRR6WrppBI_t-KjQeO8YVzwxcUnbUbllVS3laORhxIJeUH6Vyu_CINlRcnWSg4J682y-Q.jpg"
-      },
-      "quando": "2026-12-22T19:30:27.042613+00:00"
     }
   ],
   "fila_postados": [
@@ -2346,7 +2357,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB-4411313115": "2026-12-15T23:40:22.029700+00:00",
     "ml:MLBU6123430327": "2026-12-16T00:20:16.768394+00:00",
     "ml:MLB80498647": "2026-12-16T00:40:18.931708+00:00",
     "ml:MLB18628781": "2026-12-16T01:20:19.714902+00:00",
@@ -2526,7 +2536,7 @@
     "ml:MLB-4045030911": "2026-12-19T22:20:25.666191+00:00",
     "ml:MLBU3819661558": "2026-12-19T22:40:26.249109+00:00",
     "ml:MLB85063602": "2026-12-19T23:20:21.177361+00:00",
-    "ml:MLBU5608062836": "2026-12-19T23:40:22.444250+00:00",
+    "ml:MLBU5608062836": "2026-12-22T23:40:30.622980+00:00",
     "ml:MLB-2147554247": "2026-12-20T00:20:36.028360+00:00",
     "ml:MLB57362486": "2026-12-20T00:40:41.155987+00:00",
     "ml:MLB-4160515655": "2026-12-20T01:20:21.688781+00:00",
