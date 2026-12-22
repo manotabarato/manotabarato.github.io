@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46862,
     "ofertasrelampago": 62017,
-    "ofertasdodia": 506726,
+    "ofertasdodia": 506732,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74428,
+    "promodeal": 74429,
     "grupotempromo": 240848,
-    "grupodepromocoes1": 205104,
-    "lobaopromo": 231123
+    "grupodepromocoes1": 205109,
+    "lobaopromo": 231128
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -42,7 +42,7 @@
     "amazon:B07LFFGZ93": "2026-12-17T16:40:31.228676+00:00",
     "ml:MLB27290865": "2026-12-16T10:40:19.012969+00:00",
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
-    "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
+    "ml:MLB67146264": "2026-12-22T10:40:21.314913+00:00",
     "ml:MLB-3806655487": "2026-12-20T23:30:23.749854+00:00",
     "ml:MLB64335558": "2026-12-18T15:40:25.173852+00:00",
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
@@ -64,7 +64,6 @@
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
-    "ml:MLB39321766": "2026-12-15T10:40:32.586846+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
     "ml:MLB59251129": "2026-12-15T12:30:22.699201+00:00",
     "ml:MLB-2096199252": "2026-12-15T12:50:18.024591+00:00",
@@ -452,8 +451,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4255,
-      "aprovadas": 2441,
+      "lidas": 4260,
+      "aprovadas": 2443,
       "postadas": 158
     },
     "tudonapromo": {
@@ -464,7 +463,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4692,
+      "lidas": 4693,
       "aprovadas": 2758,
       "postadas": 35
     },
@@ -476,23 +475,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4984,
-      "aprovadas": 2643,
-      "postadas": 112
+      "lidas": 4989,
+      "aprovadas": 2645,
+      "postadas": 113
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7499,
-      "aprovadas": 3720,
+      "lidas": 7504,
+      "aprovadas": 3722,
       "postadas": 278
     }
   },
-  "ultimo_post": "2026-12-22T10:20:22.505437+00:00",
+  "ultimo_post": "2026-12-22T10:40:21.314913+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -500,31 +495,32 @@
     {
       "loja": "mercadolivre",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Ventilador de Coluna Pedestal 6 Pás",
-        "preco_de": null,
-        "preco_por": 193.0,
-        "desconto": null,
+        "nome": "Protetor Diário Carefree Pack 80 un. c/ Fragrância",
+        "preco_de": 33.09,
+        "preco_por": 14.24,
+        "desconto": 57,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU5965666615",
-      "loja": "mercadolivre",
-      "dado": [
-        "ventilador-de-coluna-pedestal-6-pas-preto-altura-ajustavel",
-        "MLBU5965666615"
-      ],
+      "chave": "amazon:B07F1X5GSR",
+      "loja": "amazon",
+      "dado": "B07F1X5GSR",
       "msg": {
-        "id": 506725,
-        "canal": "ofertasdodia",
-        "texto": "💥\nVentilador de Coluna Pedestal 6 Pás\n✅\nPor: R$193,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1v2GfAy\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/t40vjhykoakTh9oyh8Zia42IER3LqIAXuXjY7DOUEZV6V_uL3d-oN438b2zsO_GKiUe0-GBwK63XVHIPjrz5R6O8BxzuZarr3EuZ0aSTso2PrX7pP2A0dwd9doFZfZzFvcbPVmxzxyfEkCShzJOF0oCpzfXR1EsExvyKPZ-SLvGzfuXoUd3IlY8lvyAb3I8jZDhf9RtboLWHZbAmIa-1adTOgnlVfe8qWk3RJGAiS5sITdvqj4XmHaWPcOz_Ey4FetHTPgQf1VZeCQeHk18AOQcKK2nCJE1fiJZLk9p4Q8wFL5cNe8aD-1maQER0uXh-h24IADeXfw-tLdGCN0yyGw.jpg"
+        "id": 231125,
+        "canal": "lobaopromo",
+        "texto": "80 PROTETORES E O MÊS TÁ RESOLVIDO\n🧴\nProtetor Diário Carefree Pack 80 un. c/ Fragrância\n💵\nDe R$ 33,09 por R$ 14,24 (-57%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\nOferta regional, verifique se está disponível para você\n👉\nhttps://amzlink.to/az0B71nB6z7Qk",
+        "foto": "https://cdn1.telesco.pe/file/Es9bDDA1FmG0W_FrVMdf2FdY3Lyj3W_X5klxfFJh-G7ymJRijRM_mgbqitEl_iUXYwAV8gCB_-JS0a9FQd-TDlthAe4VUJqcosScODN3iIN1Oo891OcX5T6eljcK05KcRdx0AxBYahLwNlV9nJ3A2q4Xx0e1gZiScDjUyjFYqW-Vo4qDgvgoxPoaylFcziyjdPWpaTyZ3X9uwjWjzusdprGu-_Gsh_9ODEfy21rsIACShKz18evO-DzAIyu-lr1IH5WsoMni7mHmkvTd3SvFiChU1iq4vTf116Hwn8Uy6flAtek0QrgKkS-L9CV4KdX_bFmIP8nakfNYeGeHosCdag.jpg"
       },
-      "quando": "2026-12-22T10:30:22.479605+00:00"
+      "quando": "2026-12-22T10:40:21.314913+00:00"
     },
     {
       "dados": {
@@ -568,6 +564,49 @@
         "foto": "https://cdn4.telesco.pe/file/MFdne8awBgONsAh11xVLI4muWHDczHM5mCol7tyJ7l4rtFhxVlUt6XRFaB-5ZkfGfe2yyDYio2sJSnhu28jJ-k67LM4hDQPB-nhnF8gapiAu_IZA2WXDqNkWYLdR6ujMP5gyBMpbJxVJIuALnbtUTCSOeA6miHKKYffkdGLZSrsRnOtEQEQqnG5e8jNdRLctMnHk2pVChF_Y6GAXTJWAocxs5o0apjmGm171Ex8yBgFOPRBkUMkzrc4Tin6LJfGbmEb9_zTSrVkWSHMCdqxrWB9wBApNxqAdPcN2sdmNkXqfayzQaCqCorg2PCWZ8wB0IotAnZH5a-93_Jf3QD9CHw.jpg"
       },
       "quando": "2026-12-22T04:50:23.763830+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ração Úmida Friskies Gatos Adultos Sabor Peru ao Molho Pack 15 un.",
+        "preco_de": 53.85,
+        "preco_por": 33.36,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08T22ZF9G",
+      "loja": "amazon",
+      "dado": "B08T22ZF9G",
+      "msg": {
+        "id": 231128,
+        "canal": "lobaopromo",
+        "texto": "O BICHANO COME MELHOR QUE EU\n🐶\nRação Úmida Friskies Gatos Adultos Sabor Peru ao Molho Pack 15 un.\n💵\nDe R$ 53,85 por R$ 33,36 (-38%) à vista\n↩️\nPrograme e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0kEUJAC8PLh",
+        "foto": "https://cdn1.telesco.pe/file/jIFA_kxgN23J8ir0z-bL1NHvjMjc11CAodSHKMW_TneN6-KoNUhNh5tpzgVbVXVl1WCqjOwXERlL4c9DaBE3rvAWOtJuFaC9D3nJmTvyERWADUmcqRsIKr11dGnNy0zzAEJICxxPYPEP23qNNQ-aak9FLrjSnSkANKjkg5IwmtJmIj2kdOcmDqGslVAU51R6F3t_Qn_XmVwY66sWm7l5jMvrJ_0X7XZIRlHRB7mmB4yWV9NZEQb-pkEP0o3WFQZu8fKYQTX8qKWpgiOQKhApcSpWnEOby7-SlHKNI1xNFD5hMGgs6o-uGTeZHHi9o7ccNQV4nwlgVuJUZJ7Yg5cu4w.jpg"
+      },
+      "quando": "2026-12-22T10:40:21.314913+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jogo De Toalhas Tóquio G3 5 Peças Branco Altenburg",
+        "preco_de": 169.0,
+        "preco_por": 92.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB53199202",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-toalhas-toquio-g3-5-pecas-branco-altenburg",
+        "MLB53199202"
+      ],
+      "msg": {
+        "id": 506731,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo De Toalhas Tóquio G3 5 Peças Branco Altenburg\n❌\nDe: R$169,00\n✅\nPor: R$92,00\n[no pix]\n🔻\n46% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1QyCXaS\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/rvuIhcQ2ig2w745U_hsntDimgNp1ExAjlJyjjT2xAG__Mew4vZc8lxgi4YYV5mSdaHin8YkxexM3ZiPnQX9cPC5B_fvE4TvnjNMc8Bqi33Tvmuue-12JVm0qUe_b2hZladKUsFHP75GzGpQYYhg21Bhw7s4r037-z0ULixzWUMzwdohSMK5USmbwQl1o7BVXZzq59tq2g-JYZYzpUspfi63bH_5UpHNXwZkDO8oZ8ua1q3oHeUUgp-EOUTQ-cjD_09Bke57UJpuozest_W_90tfzG6UoQgkmn1azQ2xtUPmy2skgcLYuO0vrDzCVXwgT82gMralaRGcm_NQkujVXrQ.jpg"
+      },
+      "quando": "2026-12-22T10:40:21.314913+00:00"
     },
     {
       "dados": {
@@ -637,6 +676,29 @@
     },
     {
       "dados": {
+        "nome": "Humidificador e Difusor Ultrassônico 500ml",
+        "preco_de": 80.62,
+        "preco_por": 49.49,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB28258604",
+      "loja": "mercadolivre",
+      "dado": [
+        "humidificador-500ml-haromatizador-difusor-ultrassonico-grande",
+        "MLB28258604"
+      ],
+      "msg": {
+        "id": 506730,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHumidificador e Difusor Ultrassônico 500ml\n❌\nDe: R$80,62\n✅\nPor: R$49,49\n🔻\n39% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1MMG7Y2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/rAubR6RTcOJQDoInWSwX1zAn5o2BraDHofTH62mE5t1D0EOPL_cTdjy-GcufqgNSSmQyYeOiFqDWhCXIksGX4eG5Ee6lKdrQj_1Xq-b-zL93w1rSxBXPwi_R6dmVYkUPgUXoX9MeL9RcIYXYU9_lGzFP943-rMjJYZHjpKkA9P6jMQYS_JkDQpD2-9cUHnrjKk7Dhp1fehRVxncRk4m_Nc3ENlhCQ513GDRHxvdBfstBIDKUXdmjrbZvSqMRaeAmXWUcrQVqqzdaY_619UHfPkJRZKMsWvAna6N7JaVAvkBMr4BNQPN6W6w7KWKyeleTpDNvbA0nh-ZfWljGJo--iw.jpg"
+      },
+      "quando": "2026-12-22T10:40:21.314913+00:00"
+    },
+    {
+      "dados": {
         "nome": "Harpic Power Plus Gel Desinfetante e Desodorizador Sanitário Marine 200ml",
         "preco_de": null,
         "preco_por": 7.0,
@@ -677,26 +739,26 @@
     },
     {
       "dados": {
-        "nome": "Smart TV LG UHD AI UA75 65 polegadas HDR10 Pro webOS 25",
+        "nome": "Ventilador de Coluna Pedestal 6 Pás",
         "preco_de": null,
-        "preco_por": 3499.0,
+        "preco_por": 193.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB53610161",
+      "chave": "ml:MLBU5965666615",
       "loja": "mercadolivre",
       "dado": [
-        "smart-tv-lg-uhd-ai-ua75-65-polegadas-hdr10-pro-processador-7-ai-ger8-webos-25",
-        "MLB53610161"
+        "ventilador-de-coluna-pedestal-6-pas-preto-altura-ajustavel",
+        "MLBU5965666615"
       ],
       "msg": {
-        "id": 74416,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmart TV LG UHD AI UA75 65 polegadas HDR10 Pro webOS 25\nR$ 3.499,00\nhttps://meli.la/2KCX5Kv\nTV GRANDE PARA ASSISTIR FILMES NA SALA DE CASA\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/So2N_4UCUiIt6ibEjdWKyJd5rzpjBi7dR-1MayQRrTXOkZi0oq2FTsfnA_YdZ-xHjLpN3eHbw57cHePlqqAnoxTvIDcZ6RmrR3lO8pHW5dd6ThLgFIxefLhd5kycDyFJe_frjj8YaMeHp-uNxBbiMdWMUnuOXuC6sR-H0jQU_wE_BzfjxZ51Sv9WbfgqvZnP3-Hh83T2Db-ypMLpOQ-N2QzYcsV7NGIcmITAaJHL3rJJn3JYAqURzXEleTyvWnEDlwbYEwoAXpgRWrZlmHcZnlVF48v-b8thi-mqA_x5s39C_d0iFOUIrz30gTcxa3cfB2pnoP3xop6FlEzv7gRzkw.jpg"
+        "id": 506725,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVentilador de Coluna Pedestal 6 Pás\n✅\nPor: R$193,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1v2GfAy\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/t40vjhykoakTh9oyh8Zia42IER3LqIAXuXjY7DOUEZV6V_uL3d-oN438b2zsO_GKiUe0-GBwK63XVHIPjrz5R6O8BxzuZarr3EuZ0aSTso2PrX7pP2A0dwd9doFZfZzFvcbPVmxzxyfEkCShzJOF0oCpzfXR1EsExvyKPZ-SLvGzfuXoUd3IlY8lvyAb3I8jZDhf9RtboLWHZbAmIa-1adTOgnlVfe8qWk3RJGAiS5sITdvqj4XmHaWPcOz_Ey4FetHTPgQf1VZeCQeHk18AOQcKK2nCJE1fiJZLk9p4Q8wFL5cNe8aD-1maQER0uXh-h24IADeXfw-tLdGCN0yyGw.jpg"
       },
-      "quando": "2026-12-22T04:30:27.246663+00:00"
+      "quando": "2026-12-22T10:30:22.479605+00:00"
     },
     {
       "dados": {
@@ -720,26 +782,6 @@
         "foto": "https://cdn4.telesco.pe/file/u0whi3vxVAjdhAdB-f95OF948Ca5ob-t77WYMkMzTlHyDWS9iAF_NXbhHTBv2S42udLgZ7qxD0Cdn82TewfkCPJyunvWaYgdw7D2MPAaFWjkMUj1V9hnVdwlTQwAppTfGtWa0CIi53Ou_oIwyOFcJNS4HPnd0rKWCJg99rihMRvKiudnwwHPqeu5OpK5LFW6l0RhKC1vQt2qDm8G_GzsSAJfxlgNMR-B1XI47IQ1wtFW_GF3tYwsVD1vrfRN7p077m0IdBdvSulkkQTcJdV6q8Gj2sVZBpVZkZQ3vQRNnGCkIi62Z-00KJyjIvp7QcpSehsD4wv6T2g-RbKubHsEag.jpg"
       },
       "quando": "2026-12-22T10:00:24.263812+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Loja oficial da Amazon",
-        "preco_de": null,
-        "preco_por": 80.73,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CJT5FJ97",
-      "loja": "amazon",
-      "dado": "B0CJT5FJ97",
-      "msg": {
-        "id": 205099,
-        "canal": "grupodepromocoes1",
-        "texto": "CAFÉ ESPECIAL\n☕\nKit 4 Pacotes Café Especial Torrado e Moído Coffee Mais 100% Arábica (4x250g)\n🔥\nPor R$ 80,73\nLoja oficial da Amazon:\nhttps://cacadordelinks.com.br/p/7l907wa4\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/aGMsm4dO_SSkbhVjfaOtgZpBxewYi1junoUBN3X2jQzEXidDtmBxf9XubAd6wzy5YOx6Jx1734URGm7T9ibolySQQKw36ljpXMcyeFe_TKrrZfWK5uHka6n5-rPSOdAbtvE1szKrTXU08LBmwr0ukBozdPu3wZTin6bQcjA7wH4zMPGv_kb5731lFxn9bgRKWLK2yVNo7tbkNmBn_AKUmmOy1KuzwbrRVZvxRopeQOSpeljsAQPEOuOKy8Xm3CB2QV39KSl29ZDc5sHkAEMrWlw8D8Tba_jZ9IRHB-oEtkbh9_AvA3FgJfC2rR0W2pFU5t7fsF-IDSBnB3JzyUf9zA.jpg"
-      },
-      "quando": "2026-12-22T04:40:19.928873+00:00"
     },
     {
       "dados": {
@@ -825,7 +867,7 @@
     "amazon:B07LFFGZ93": "2026-12-17T16:40:31.228676+00:00",
     "ml:MLB27290865": "2026-12-16T10:40:19.012969+00:00",
     "ml:MLB-4182420507": "2026-12-17T10:20:22.988793+00:00",
-    "ml:MLB67146264": "2026-12-18T11:40:21.927451+00:00",
+    "ml:MLB67146264": "2026-12-22T10:40:21.314913+00:00",
     "ml:MLB-3806655487": "2026-12-20T23:30:23.749854+00:00",
     "ml:MLB64335558": "2026-12-18T15:40:25.173852+00:00",
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
@@ -847,7 +889,6 @@
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
-    "ml:MLB39321766": "2026-12-15T10:40:32.586846+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
     "ml:MLB59251129": "2026-12-15T12:30:22.699201+00:00",
     "ml:MLB-2096199252": "2026-12-15T12:50:18.024591+00:00",
