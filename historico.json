@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16054,
+    "achadosdotb": 16055,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74402,
+    "promodeal": 74403,
     "grupotempromo": 240848,
-    "grupodepromocoes1": 205093,
-    "lobaopromo": 231048
+    "grupodepromocoes1": 205095,
+    "lobaopromo": 231050
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -401,7 +401,8 @@
     "shopee:58257776035": "2026-12-22T00:40:24.405294+00:00",
     "ml:MLB-5352056568": "2026-12-22T01:20:24.221979+00:00",
     "ml:MLB25943491": "2026-12-22T01:40:23.251065+00:00",
-    "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00"
+    "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00",
+    "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -419,7 +420,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1634,
+      "lidas": 1635,
       "aprovadas": 503,
       "postadas": 7
     },
@@ -461,7 +462,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4666,
+      "lidas": 4667,
       "aprovadas": 2742,
       "postadas": 32
     },
@@ -473,23 +474,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4973,
-      "aprovadas": 2635,
+      "lidas": 4975,
+      "aprovadas": 2637,
       "postadas": 111
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7424,
-      "aprovadas": 3674,
-      "postadas": 271
+      "lidas": 7426,
+      "aprovadas": 3675,
+      "postadas": 272
     }
   },
-  "ultimo_post": "2026-12-22T02:00:23.213808+00:00",
+  "ultimo_post": "2026-12-22T02:20:22.824911+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -497,29 +494,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Garrafa Térmica de Plástico Nórdica Wolff 1L",
-        "preco_de": 91.6,
-        "preco_por": 38.87,
-        "desconto": 58,
-        "cupom": "WOLFF20OFF",
-        "descricao": null
-      },
-      "chave": "amazon:B09CC39PR1",
-      "loja": "amazon",
-      "dado": "B09CC39PR1",
-      "msg": {
-        "id": 231048,
-        "canal": "lobaopromo",
-        "texto": "COM ESSE DESCONTO SEU CAFÉ NÃO ESFRIA MAIS\n🫙\nGarrafa Térmica de Plástico Nórdica Wolff 1L\n💵\nDe R$ 91,60 por R$ 38,87 (-58%)\n🎟️\nResgate o cupom:\nWOLFF20OFF\n👉\nhttps://amzlink.to/az0PdZn4FMWJ9",
-        "foto": "https://cdn1.telesco.pe/file/Ohe8RqfpBiPXz5XsOCx5gbGNs0-UktgobJQ75hIcy6VjKU3Q4lFC5pm4yPvef7ovo7SqBwQuhx434VcllaLdTElijSg5YPgA5o_fxyZIvbmuARiBld-9yRTBCwdezAUfnCRaYIDm-fCc2nDqFRXQ3d3ndBN0AdAvJ0PyFoq6wP1r0mQgXmHOEdoxx64YHJ6hUU5uBLCHMQ87ttQTbmT8nE-kZgWRGlv9BcUGwNRNlwp70N_vWs9K9tzFSjX-mRvq_hA8HcvvoHqGmFRkG3XjdscgUNB8ooSXN6madjfeoXhqzgigNmGUf-h6zheB29U9fu_6b6vyd7vC2WI_EbeMhA.jpg"
-      },
-      "quando": "2026-12-22T02:10:32.005559+00:00"
-    },
     {
       "dados": {
         "nome": "Colmeia Organizadora Gavetas Divisórias Organizador de Guarda Roupas Peças Intimas Meias Gaveta",
@@ -2164,6 +2145,29 @@
     },
     {
       "dados": {
+        "nome": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Cor Preto",
+        "preco_de": 829.0,
+        "preco_por": 359.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB21394493",
+      "loja": "mercadolivre",
+      "dado": [
+        "fritadeira-air-fry-oven-bfr2100p-12-litros-1800w-britania-cor-preto",
+        "MLB21394493"
+      ],
+      "msg": {
+        "id": 231049,
+        "canal": "lobaopromo",
+        "texto": "ESSA AIR FRYER É SONHO DE CONSUMO\n💨\nFritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Cor Preto\n💵\nDe R$ 829 por R$ 359 (-57%)\n👉\nhttps://meli.la/1ot1M9U",
+        "foto": "https://cdn1.telesco.pe/file/CbTw0X6x82dAofyPsRu2m7lNf8aU5vlDW-UR7Qijmm4X9GLY4yTMo6CWeeM3I7pSkmTCpMHb6UZFsrpUmbgV6zyBFtcmKuy6WHsrTsdwclTj8oH28bgWody8sxWFvtk5DSrpn6EWJJATHV19ubpwbd9olAgdHR_xaCIvCBtAUXrh1aQPq4yinWYmEXdcEIllLOBl_xpJdG086zgXzmGduHc9Zb0V9Nw7JbsEJrm0WBGl_6ZwZs7zWgg36n3hT2534U9jcsYly1xIAM0ef4EdOIR-uY99Y1Rl34G1wBmCyn-4TJkJso1AZYLS-f4k2J3NtDu7GEdtwpp5bfNmL8Z-Zw.jpg"
+      },
+      "quando": "2026-12-22T02:20:22.824911+00:00"
+    },
+    {
+      "dados": {
         "nome": "Torneira Cascata Banheiro Monocomando Misturador Lavatórios Acabamento",
         "preco_de": 140.0,
         "preco_por": 67.0,
@@ -2682,7 +2686,8 @@
     "shopee:58257776035": "2026-12-22T00:40:24.405294+00:00",
     "ml:MLB-5352056568": "2026-12-22T01:20:24.221979+00:00",
     "ml:MLB25943491": "2026-12-22T01:40:23.251065+00:00",
-    "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00"
+    "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00",
+    "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00"
   },
   "threads_postadas": [
     "t01",
