@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46868,
     "ofertasrelampago": 62020,
-    "ofertasdodia": 506985,
+    "ofertasdodia": 506993,
     "cupomorg": 612,
-    "tudonapromo": 116078,
-    "promodeal": 74626,
-    "grupotempromo": 240960,
-    "grupodepromocoes1": 205416,
-    "lobaopromo": 231390
+    "tudonapromo": 116081,
+    "promodeal": 74632,
+    "grupotempromo": 240969,
+    "grupodepromocoes1": 205421,
+    "lobaopromo": 231400
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -66,7 +66,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "ml:MLBU3933342996": "2026-12-15T18:20:16.574727+00:00",
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
     "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00",
     "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00",
@@ -402,7 +401,8 @@
     "ml:MLB19792491": "2026-12-22T17:00:48.699460+00:00",
     "ml:MLB42316962": "2026-12-22T17:20:23.501257+00:00",
     "ml:MLB-4153231781": "2026-12-22T17:40:23.571143+00:00",
-    "shopee:21399678748": "2026-12-22T18:00:45.146872+00:00"
+    "shopee:21399678748": "2026-12-22T18:00:45.146872+00:00",
+    "ml:MLB6204289": "2026-12-22T18:20:25.567116+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -450,47 +450,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4426,
-      "aprovadas": 2552,
+      "lidas": 4428,
+      "aprovadas": 2554,
       "postadas": 166
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2288,
+      "lidas": 2291,
       "aprovadas": 560,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4890,
-      "aprovadas": 2855,
+      "lidas": 4896,
+      "aprovadas": 2859,
       "postadas": 35
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2105,
-      "aprovadas": 1015,
+      "lidas": 2114,
+      "aprovadas": 1018,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5296,
-      "aprovadas": 2805,
+      "lidas": 5301,
+      "aprovadas": 2807,
       "postadas": 122
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7766,
-      "aprovadas": 3857,
-      "postadas": 282
+      "lidas": 7776,
+      "aprovadas": 3864,
+      "postadas": 283
     }
   },
-  "ultimo_post": "2026-12-22T18:00:45.146872+00:00",
+  "ultimo_post": "2026-12-22T18:20:25.567116+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -498,6 +494,10 @@
     {
       "loja": "shopee",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
@@ -664,6 +664,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Ferramentas 200 Peças c/ Maleta Titanium - Chaves, Alicates, Martelos, Serra - Aço Carbono - DIY Oficina Casa",
+        "preco_de": null,
+        "preco_por": 62.69,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB35200276",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-ferramentas-200-pecas-c-maleta-titanium-chaves-alicates-martelos-serra-aco-carbono-diy-oficina-casa",
+        "MLB35200276"
+      ],
+      "msg": {
+        "id": 240964,
+        "canal": "grupotempromo",
+        "texto": "Kit essencial pra toda casa!\nKit Ferramentas 200 Peças c/ Maleta Titanium - Chaves, Alicates, Martelos, Serra - Aço Carbono - DIY Oficina Casa\n🔥\nR$ 62,69\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/wOFD3kw8B7?r=1",
+        "foto": "https://cdn1.telesco.pe/file/AiO1aogUQzwjLF5hGPvqqhtqTImqIahD_dhdY4yXPm7j3VXJMogifku0yHGf3DeMAD5ROCLE7JYx0ngE6UFk5b6rbmsZey-V1ifU1Gk7AzlENDpdGFNmFODNBFcipQgNGmvrBaopW_Xvubxvz-EZAotQ0LboPfolw6Hx1bMvpqvy8cg4adQcqDxEc3wr3WQG3_HjObKIklB6BT7ryNyHgyVepsQIaaiuW4iURl3BdVak7CmoP9IVJY5CefrvO3L69JJunU48LHholuIVd0mVmTXvd5ty9BXD2r-ZcZvm0aUIxY0WY5SZEgrsGqHmT4U1eRiSZp6Chx1DKnz9HRIzxg.jpg"
+      },
+      "quando": "2026-12-22T18:20:25.567116+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Ferramentas 200 Peças com Maleta Titanium",
         "preco_de": 129.0,
         "preco_por": 62.0,
@@ -682,29 +705,6 @@
         "canal": "ofertasdodia",
         "texto": "💥\nKit Ferramentas 200 Peças com Maleta Titanium\n❌\nDe: R$129,00\n✅\nPor: R$62,00\n🔻\n52% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1oQ2uVh\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/kXBX_eyPGnUZtK89dwbb57gwSwPXGewOORy5VmMr1ypmYD3r6cqQF4CCHEt74RRVeTj5rvMt4Wcbo3CBEFFAeiMg5hMpvbnodq3kK2ge-VUKzddBvbekKe5-eQgZAkvRyGac2iYJS1f40LsjZbu9K4WZTSEK6CVfQNplfY8vq2GixyqgKH8125vU6S4-ahg2IgHwd46fUlsYMILxFrmiqU47PmsyZDi0zTB1uvYAzDFA3Nqj9JxV4OhfSt9XphMG54uftKEVIJfwENvf5qlIcJkPknLUZW27vde9k96pQg_JbRneBcf8sXeD9kncVhcjB5cHhg1QyPQ50iYhx-FlMA.jpg"
-      },
-      "quando": "2026-12-22T17:30:24.516187+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Ferramentas 200 Peças com Maleta Titanium",
-        "preco_de": 129.0,
-        "preco_por": 62.0,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB35200276",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-ferramentas-200-pecas-c-maleta-titanium-chaves-alicates-martelos-serra-aco-carbono-diy-oficina-casa",
-        "MLB35200276"
-      ],
-      "msg": {
-        "id": 116070,
-        "canal": "tudonapromo",
-        "texto": "TODA CASA PRECISA DESSE KIT\nKit Ferramentas 200 Peças com Maleta Titanium\n💵\nDe R$129 por R$62\n🛒\nhttps://meli.la/1VobAVE",
-        "foto": "https://cdn1.telesco.pe/file/tHxtOJaaFqeqQtUCsXeB0wf7FC26fhfj5FwfXbD2Lh41gz6pUspOp1PgvKcU4fauBKWUOgE0MYGI4D3SU1hHKVh-C2HwEW5cx_xWcunMep7Wr9b95QuuYXh8AmdprAMApYypfBRE65IJSH-zWeZ74pbC0Sr9UKZGLp3fa6IrGikwYRMMo4HZlnxPQ4GgamnOVp-sQhaF6iJw3gQ3raC86LsWtOa2HS8aRuCYInwydWS9IkGBNSxVxQ4juCRjKM4z5lhVeqOZ1EIalNm_Fd1XfcZ1fCXo7BBDHMboXXtTGtpMpKuQ5hEzEZKIqBnUNjvwi17Zae2vjeRbnGgTWv83Tw.jpg"
       },
       "quando": "2026-12-22T17:30:24.516187+00:00"
     },
@@ -776,10 +776,10 @@
     },
     {
       "dados": {
-        "nome": "Creatina Growth 500g",
-        "preco_de": 120.0,
-        "preco_por": 59.0,
-        "desconto": 51,
+        "nome": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 500g",
+        "preco_de": null,
+        "preco_por": 59.9,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -790,12 +790,12 @@
         "MLB66637233"
       ],
       "msg": {
-        "id": 205323,
-        "canal": "grupodepromocoes1",
-        "texto": "POTÃO DE CREATINA DA GROWTH\nCreatina Growth 500g\n❌\nDe R$ 120\n🔥\nPor R$ 59 à Vista\nLoja Oficial Growth no ML:\nhttps://meli.la/2Z3suM5\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Fmek4g_QRcM97SykZWFCHHpI_5CEchKOZfZkaxNmsU3cYkRda7If09JR1L7xoJy8MPfiH-VIaG3WWzfgk7M9kVuyzbSCIINmwTGWHy27247IGk8joN50BNeg7i7rkrwkM8QJ8fFSIQhNLZjQx_0DQCq6tDSQLf_pIzQiv5JZfC6LLA9TQa98PWIBxnFUpWROru_SCGIcZgj58e2tDNnQMIEUh9PGUKpFy0aj-5nkYksmAyKqFgO1jbaCancD-jIh0oaH5JCooXwdYHON61ZYq7IDTeclHYx_AyEJtq2fbV-utU-hUzdmTWRZ2LWsQgEPngS2bPF51P450qWlKbpJ4w.jpg"
+        "id": 240967,
+        "canal": "grupotempromo",
+        "texto": "BAIXOU! 500G DA GROWTH!\n💪🏻\nCreatina Growth Supplements Monohidratada em pó Sem sabor x 500g\n🔥\nR$ 59,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/125vN7X3lq?r=1",
+        "foto": "https://cdn1.telesco.pe/file/EL7JGBRyO63-9AOyfhPW9IogheVVOYrFw0w8T1U77LJnS3erT58LkhsigIQbkDsy1v-M_ZYjs3zen6qW4_5mITThlDMM5TprAM-N7y_wGDlUTdFNT6eO1dWNcUrZPAYTClS-Bnn-66XRFEv14xbAjsV5jKAkoJZfTOol4hAIMMemwNBbpj3cvIfgGt-9rUWIP4m-289cIQHOoJ3d5DU5wiYMBECechTUPI4riRkawNrYPRzsBbl58JjKlQEy88No51UJWRhPgYGSz6oK4C4vFMOFMBmr_nP98it9B4zaTLwjseigtGq_XEzAZEpQIM6JKVgWDRltJKZVk7c5aHdAKQ.jpg"
       },
-      "quando": "2026-12-22T15:40:37.888399+00:00"
+      "quando": "2026-12-22T18:20:25.567116+00:00"
     },
     {
       "dados": {
@@ -960,6 +960,29 @@
     },
     {
       "dados": {
+        "nome": "Whey Protein Adaptogen Science Tasty Gourmet 3w Em Pó Sabor Original X",
+        "preco_de": 320.0,
+        "preco_por": 198.55,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB61630221",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sabor-original-x-900g",
+        "MLB61630221"
+      ],
+      "msg": {
+        "id": 231391,
+        "canal": "lobaopromo",
+        "texto": "ESSE AQUI É WHEY DE QUALIDADE\n💪\nWhey Protein Adaptogen Science Tasty Gourmet 3w Em Pó Sabor Original X\n💵\nDe R$ 320 por R$ 198,55 (-38%) no pix ou R$209 em outros meios\n👉\nhttps://meli.la/2LVEPGT",
+        "foto": "https://cdn1.telesco.pe/file/BC9INNZtHqZHwWGWDWbs04J71ScMUvlAw-NraGxr7akdX9bP6D1KprGrQUEA1_vya0ywTqVjMuENHjKKkKsZZXoIKC1Bm2XvATSh92aaQkIIl3cMqu1ZG_mexWwQTXIeIHo-zoEHuZsV-gg3pePX-QO-AUz24s0y_JevPQOi8iUDWyo0CkGxv84whZCGo6XNQRCsgo3PIY5zDSNVVEioCVm2XBeTzbyILt8FcbK4jBvhvKk0HFty_6fpEkkENnSA_ykT0bGSv53r63LZohbtz68G_9WnSihNBsRrpzXpYV3UajuTtozihWt76q8iM5gHsjicCvCgdg34vsYgerCEtA.jpg"
+      },
+      "quando": "2026-12-22T18:20:25.567116+00:00"
+    },
+    {
+      "dados": {
         "nome": "Basic Whey 1kg Growth Supplements",
         "preco_de": 104.9,
         "preco_por": 59.99,
@@ -1052,29 +1075,6 @@
     },
     {
       "dados": {
-        "nome": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
-        "preco_de": 199.0,
-        "preco_por": 98.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB6087974",
-      "loja": "mercadolivre",
-      "dado": [
-        "proteina-max-titanium-whey-pro-concentrado-em-po-sabor-baunilha-x-1kg",
-        "MLB6087974"
-      ],
-      "msg": {
-        "id": 231164,
-        "canal": "lobaopromo",
-        "texto": "POTAO ENORME\n💪\nProteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg\n💵\nDe R$ 199 por R$ 98 (-51%)\n👉\nhttps://meli.la/2bgriKg",
-        "foto": "https://cdn1.telesco.pe/file/odIf9KxX76oYCzDMGiX81iRx4l2eGnxvOBJYcd-78MdcphEzOxcauhIFIttAjv7Audo9ecGzwyycWO6AS3j-MawoIPamVp30vCE6l4lDave61IJD_RiERw3mk_9ASFrtILIwW_hxkZbuVMXmr43MMWuSwoSq8WTXw8h3Qym4ARMuGYLXs9Pb62XhYfnzKOPPS9z-GwbU-30XWoDMArzqgPBrYxnTNrJ_9Ing7UXwlI8KLV2Uw3OrYXuNIuE7hHlETgAcQrq0rV4VMFZTY-xolOJQW3iX7AU8ZKWFSkobs2pbfdP4-CAY_jhQiGx4ANxLIYsC9dIACzD9XR6i7l6CeQ.jpg"
-      },
-      "quando": "2026-12-22T12:20:23.228562+00:00"
-    },
-    {
-      "dados": {
         "nome": "Alfajor Dr. Peanut 12 Unidades Cookies & Cream com Whey Protein 35g",
         "preco_de": 140.0,
         "preco_por": 78.0,
@@ -1098,6 +1098,29 @@
     },
     {
       "dados": {
+        "nome": "Perfume Club De Nuit Intense Armaf EDT 105ml Masculino",
+        "preco_de": null,
+        "preco_por": 190.3,
+        "desconto": null,
+        "cupom": "MELIJFT",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3782392794",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-club-de-nuit-intense-da-armaf-edt-105ml-masculino",
+        "MLBU3782392794"
+      ],
+      "msg": {
+        "id": 74627,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Club De Nuit Intense Armaf EDT 105ml Masculino\nR$ 190,30\nhttps://meli.la/2TKLnHr\nUse o código: MELIJFT\nPARA RECEBER ELOGIOS NO ENCONTRO\nCompras de última hora? Bora aproveitar cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Tr9UMy89Mnzf2VlXNGyU0XupeWCeTdoZA_ypq5-ieKw9e7o-t7zZIPCfto3vrTl9cWVSvJfHP5qyueAViZ5KKj2LfYq9FlZZdHHZTjML4_O60DUcW1zlVuUvqZSK4Cl02rAU5Wq6nT6uncQO3IGVjJNg8sDEfin09vWDn1RBY9JlxHEhQ8MTJkYDHkHGH4XThOSxbMRKGT3p5rsHIteRbkV7WUhVJNVBjYSDv7Lq3chbNRzBdHYQvrXSxH0KhVEHFO2ii-Vmva7e9o_OIicRVx8WpfXtQiQOXYr9KWXu7aeMR6dxBsQS2eaSmNMXV7w9t_h6375vlt5E8GEixyKXCA.jpg"
+      },
+      "quando": "2026-12-22T18:20:25.567116+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Adidas Questar 3",
         "preco_de": 599.0,
         "preco_por": 222.0,
@@ -1118,6 +1141,29 @@
         "foto": "https://cdn1.telesco.pe/file/TF33tuytYhfu1dHVv83oRXmOY89LzkhuJ99jROYPQHoI76oNPKVR05HhQ2Yc6kXyW2wZ0vlgLrCVhLcq-0Zy9tO7KuBQ7_GdwqaZfTXN2IXrsP8H7fFCj7uUfBnynJqInwDpZWb71VMAtQWDWCnpCnKy8UYkGPKxvHJMaiO3tGA7p5Au36ZdzKTwc1cnFi7w62WDQx5w8zhrQi_isMOTZQwx6ZSwW9e45v9VjIYL3O_GtjyqYsLp7j_je2ad6cW-qCp5D9h9A-ogjkGfTrUWwSXurHApsVIrjPmh2e8hMu4ILzBpVFHwn-ELK9SI37afvghn5ITfF6V81db114hPJw.jpg"
       },
       "quando": "2026-12-22T13:10:24.435473+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Lattafa Asad EDP 100ml",
+        "preco_de": null,
+        "preco_por": 182.99,
+        "desconto": null,
+        "cupom": "1MELIW",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3063059862",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-asad-lataffa-100ml-eau-de-parfum-original-edp",
+        "MLBU3063059862"
+      ],
+      "msg": {
+        "id": 74632,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Lattafa Asad EDP 100ml\nR$ 182,99\nhttps://meli.la/2K49A9p\nUse o código: 1MELIW\nPERFUME QUE DEIXA RASTRO NA SALA\nCompras de última hora? Bora aproveitar cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/qFYoG-bQAe03_hVHjguq-hcz3BswI1MKJX3gdEvOpScpI6ZMWosVDd_gTfNxZaGkSrGKSXFmP_3rUZH0XZAnfwQt2yG9iUHqIt4Zcb3ORmeFTYHOBtiNI5MysV8fGoWc7Gz_bYL1UssWStp-yyu3RwYrhEYXbfddvllSjbVrGISpnxLyIfLvNU8haW7lXs_lV4hMFOVv1DughfIrBniY72qudQk4dr9ygYG1obkD_fC4UEHHeNLPTDeZri-Fnnb0FUMyPNYNIeyzlqPMvv-ZsLAe9lxBXSWf_vp0dOmCyXl9Vd0W2DmeFl3wUjPWGyegGjCE7ZDoLy3fJ1J4HsA0mA.jpg"
+      },
+      "quando": "2026-12-22T18:20:25.567116+00:00"
     },
     {
       "dados": {
@@ -1190,26 +1236,26 @@
     },
     {
       "dados": {
-        "nome": "Kit 6 Pares Meias Lupo Cano Curto Academia Algodão",
-        "preco_de": 103.1,
-        "preco_por": 57.0,
-        "desconto": 45,
-        "cupom": null,
+        "nome": "Escrivaninha Industrial Em L Berlim De Canto Em MDF Cor Preto",
+        "preco_de": 399.0,
+        "preco_por": 159.0,
+        "desconto": 60,
+        "cupom": "MELIJFT",
         "descricao": null
       },
-      "chave": "ml:MLB-889450652",
+      "chave": "ml:MLB61999619",
       "loja": "mercadolivre",
       "dado": [
-        "kit-6-pares-meias-lupo-cano-curto-academia-algodo",
-        "MLB-889450652"
+        "mesa-escrivaninha-em-l-de-canto-berlim-para-escritorio-e-home-office-com-espaco-para-computador-cor-preto",
+        "MLB61999619"
       ],
       "msg": {
-        "id": 231173,
-        "canal": "lobaopromo",
-        "texto": "PRA NAO FALTAR MAIS\n🧦\nKit 6 Pares Meias Lupo Cano Curto Academia Algodão\n💵\nDe R$ 103,10 por R$ 57 (-45%)\n👉\nhttps://meli.la/2DR9mDM",
-        "foto": "https://cdn1.telesco.pe/file/rHS-AP1Y6FV8PRickA3ZsFKlS9OlXe2o7igtLcBe8pn6iWS3JEPIqZ7b9nbJXuHNQR9YVDZB20fdYf2px-E_aRh9qidrpYaKTalgIzEJZZYHnRuWgZa4zkiaKg74x53_4GNDymhamMq_lno0-7JERJNr_yeg-h1ALWDiV7H74UgDuWILcw762NyxkQOO6FIe6i6fqMLYHSRM9VRLGc2gzJ7xN6mYLFg7uJpO1U9PLUHt0-MQMTDHBs2wIn4pWsE7ODvAk_cWyPezfdiv8eW5g8UOyWJQKNOZKuFn0389qNo9Dqu0gJc4ajCSWi-SB-v4zlrVqiGr3Lxl3a7DGexPbA.jpg"
+        "id": 205419,
+        "canal": "grupodepromocoes1",
+        "texto": "PREÇÃO\n‼️\nMESA EM L BERLIM MAXI DO BRASIL\nEscrivaninha Industrial Em L Berlim De Canto Em MDF Cor Preto\nDe: R$ 399 Por: R$ 159 À vista\n💥\nUse o cupom:\nMELIJFT\n⚠️\nLoja Verificada no ML:\nhttps://meli.la/2Tb3LuS\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Yd0KUOLxi2Q65_v0udBmLbP5mqzYKGPYZW2Lj_redUMOj93QGtpZGgb3-Oi8BMYTL3QfmU0hQiyVQNY7B2Pt4QBXnqHO_omCVKuuXOND-lv2jaHuVzkUpBnut7F7zpYnOoeSQ0pEBpBiV_hTBA-G7_XMvaVH8kHEhbVNPx5hqIdHM50FxEU6iSZF774lgQuL27MRHVpLf7FCMFAd3UStEEy7uZjfJ5Dol2wJsaH_AWjzZQx5jT42bwCaQdqgpqzyli7xyDWaQA1nXqAasPvyabfSu9CnMz1ZOXSrQ7ldlmZ4-kbenlFmWO3kQgWS49zQkn-y7UnJXxb_DxZrteu4hA.jpg"
       },
-      "quando": "2026-12-22T12:20:23.228562+00:00"
+      "quando": "2026-12-22T18:20:25.567116+00:00"
     },
     {
       "dados": {
@@ -1558,29 +1604,6 @@
     },
     {
       "dados": {
-        "nome": "Óculos De Sol Redondo Masculino Feminino Premium Luxo Old Uv",
-        "preco_de": 99.0,
-        "preco_por": 67.0,
-        "desconto": 32,
-        "cupom": "FORTUNAVERAO20",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4847076445",
-      "loja": "mercadolivre",
-      "dado": [
-        "oculos-de-sol-redondo-masculino-feminino-premium-luxo-old-uv",
-        "MLBU4847076445"
-      ],
-      "msg": {
-        "id": 205339,
-        "canal": "grupodepromocoes1",
-        "texto": "VOU USAR ESSE NA PRAIA\nÓculos De Sol Redondo Masculino Feminino Premium Luxo Old Uv\nDe R$ 99 Por: R$ 67 à vista\n💥\nUse o cupom:\nFORTUNAVERAO20\n⚠️\nloja oficial no ML:\nhttps://meli.la/1hjGhkR\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/u5R_B0pAq8lSLOzoyX0PVJC0ty0u_Q25Hzy5wfmGg7LBztaymH3za33JvdxASi99AMh2CpuFFxIkkUeJ91ad3lGJRplqgpqxgM9Us8q4V-j5WML2piVXen--lqC8JnXNFVRTX4NG22rUlblP26jyGkeQbThzCSab5fufwJzV5vqhYhIkJ94T1mI7HcJlQDM_CNkqBElzgXcFEAIz-XHWWWyDsOTW7ia54tHg9PVLDYZI3ub3nJEzx3WuY1VWxRC6MmXWnq1iI5Br8IVRBANtfRvlWyHV4xQISw9ADKnwNRfoldMogK_gs-oPDvjbeokwW_kWp8C7BAfxasbIa5liog.jpg"
-      },
-      "quando": "2026-12-22T16:00:26.357661+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 5 Camisetas Dry Básicas Masculina Fit Esporte Treino",
         "preco_de": 167.0,
         "preco_por": 75.57,
@@ -1601,6 +1624,29 @@
         "foto": "https://cdn1.telesco.pe/file/J0GojLeZlpSH409fT4b6M2rswtLJ7M3LLQVZQvy1U5_H75oqKLCHleYQieQrhbnMV1lhCvHevhPeBVbDxU8Ec1j8TYQwFwW7BRlwC-4nJRN-BQBxSbxJBGuNgof1usSzQFAoX70b73DyrX7zKNcYRW4uNpafs84sGMlkKYO8INBJmJFChTbuaAid_Xnj6-tPGHIwQOBb0WLKLOxdtlp4SPZLVRiW6jpwt2QDyDL5eQCHCJ1whCzUAqAQyBkw5bYwMrd0-2O9gR5Xo8DJi-H-roFJNjjtjkY5ZlI75Oe3sYuyUPRlEiVSSrq0CmP6csgrMeDbxYRcoK8H7zFlDki6cQ.jpg"
       },
       "quando": "2026-12-22T17:00:48.699460+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Óculos De Sol Redondo Masculino Feminino Premium Luxo Old Uv",
+        "preco_de": 99.0,
+        "preco_por": 67.0,
+        "desconto": 32,
+        "cupom": "FORTUNAVERAO20",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4847076445",
+      "loja": "mercadolivre",
+      "dado": [
+        "oculos-de-sol-redondo-masculino-feminino-premium-luxo-old-uv",
+        "MLBU4847076445"
+      ],
+      "msg": {
+        "id": 205339,
+        "canal": "grupodepromocoes1",
+        "texto": "VOU USAR ESSE NA PRAIA\nÓculos De Sol Redondo Masculino Feminino Premium Luxo Old Uv\nDe R$ 99 Por: R$ 67 à vista\n💥\nUse o cupom:\nFORTUNAVERAO20\n⚠️\nloja oficial no ML:\nhttps://meli.la/1hjGhkR\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/u5R_B0pAq8lSLOzoyX0PVJC0ty0u_Q25Hzy5wfmGg7LBztaymH3za33JvdxASi99AMh2CpuFFxIkkUeJ91ad3lGJRplqgpqxgM9Us8q4V-j5WML2piVXen--lqC8JnXNFVRTX4NG22rUlblP26jyGkeQbThzCSab5fufwJzV5vqhYhIkJ94T1mI7HcJlQDM_CNkqBElzgXcFEAIz-XHWWWyDsOTW7ia54tHg9PVLDYZI3ub3nJEzx3WuY1VWxRC6MmXWnq1iI5Br8IVRBANtfRvlWyHV4xQISw9ADKnwNRfoldMogK_gs-oPDvjbeokwW_kWp8C7BAfxasbIa5liog.jpg"
+      },
+      "quando": "2026-12-22T16:00:26.357661+00:00"
     },
     {
       "dados": {
@@ -1693,49 +1739,6 @@
         "foto": "https://cdn1.telesco.pe/file/EomWIVYBiff2FE0hCeGmqBnR4tOa7sBBN5fDcwe5-B6jH6teF6aR3BEwHkSk1wy1NxfSXcfEiB7czW1nkC-ajLtqpdL5UvhoYe0I-1iMvZEX7h3iLbRIcJGyAVXB5eksqTiikZ2VDHOL8eVWZRACFbuhNnmh3fmvDF01pPHL-vwRMPYeeqE6Z62rjAWew1-s79vg0QyLoZvKXc7rvfDrHQI1-iRa0jbGETmbUhFtrSsGwazUNCkob_8ygJrlMnmN3vd1Gub5qwGhRsJNwGIPDBvziaxnBcLszXIJw8gBgIHjIJwzTOTDUgvJqTa9HViCrRTVyE2H-UiswzE2MfW2nw.jpg"
       },
       "quando": "2026-12-22T16:00:26.357661+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Buchanan's Whisky Escocês Blended Deluxe Garrafa 750ml",
-        "preco_de": 159.0,
-        "preco_por": 104.0,
-        "desconto": 35,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B001QZ5GUW",
-      "loja": "amazon",
-      "dado": "B001QZ5GUW",
-      "msg": {
-        "id": 205165,
-        "canal": "grupodepromocoes1",
-        "texto": "AQUI EU JÁ GARANTI O DO ANO NOVO\nBuchanan's Whisky Escocês Blended Deluxe Garrafa 750ml\n❌\nDe R$ 159\n🔥\nPor R$ 104 em 3x\nCompre aqui:\nhttps://cacadordelinks.com.br/p/nudvmi8f\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/E2SPuPEQMTSUpxpCxtHiI6NABVdQn9hoDjy-_YlMwekZvi0c1Oqc-4l52gGoJES9S6Y2BpW07etPlbXTmu3tSPsI3uQSnowYWUo764Kn_KsywVdT52_7uRd4Bwiar3P9TFBvLyHqCy2qwBcP0GTp0neH0uJafoTA65OxkY0z133WMn39BmEKEEpMd47MmdE38tBue4o4MZADcs-5j70i6PLEDtT_1IqaR56qvwReDWekVvxja8wP6oKoDNhKyxDQuvTRvldkTP3-3IqBuCRsLYOVUqjtHPhRQORJd65-XW8iIzh555VE9Vu1CnO3IagF5NlxSj49-_iS07YRS1at6Q.jpg"
-      },
-      "quando": "2026-12-22T12:20:23.228562+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Versace Eros Energy Pour Homme EDP 200ml",
-        "preco_de": 997.0,
-        "preco_por": 529.0,
-        "desconto": 47,
-        "cupom": "MELI5L",
-        "descricao": null
-      },
-      "chave": "ml:MLB43774625",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-versace-eros-energy-edp-masculino-200ml-citrico-frutado",
-        "MLB43774625"
-      ],
-      "msg": {
-        "id": 205167,
-        "canal": "grupodepromocoes1",
-        "texto": "VERSACE NO PRECINHO\nPerfume Versace Eros Energy Pour Homme EDP 200ml\n❌\nDe R$ 997\n🔥\nPor R$ 529\n🏷\nUse o cupom:\nMELI5L\nLoja Verificada no ML:\nhttps://meli.la/1ceVCJY\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/JGOiZSEXgMo2bMHkkgrfGhZObq85siecFQsn1G82xnIuTM4suhESuEPDcYYwwvlz43kDivwQAJiAq_ivn-HegTsrFeiIOK4K8110c3wxgWVGiegYECLnaq23KBq0ECjWYuGYSJ9eIbh59hP_sg3NMsycGHE4FUn_OGfkMRoTa-ePY1TK57aDiyPZLSXk_NOc8MRZQACZrlzW5TuC_HDW_FWaW_gqQHHoQ285chyQOaRRwBjC0swwKOKffI3ILdS6qSCYx9_sAv2YZom-QyCtpTWsPlmnR6TqO53l0uBa_aPViQRwCw2o1jgKZ0IldWcHyuwErc0h9D2u68Mx831jvQ.jpg"
-      },
-      "quando": "2026-12-22T12:20:23.228562+00:00"
     },
     {
       "dados": {
@@ -1986,6 +1989,29 @@
     },
     {
       "dados": {
+        "nome": "Aspirador De Água e Pó Wap Gtw 10 Compacto 1400w 10 Litros Amarelo",
+        "preco_de": 529.9,
+        "preco_por": 245.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB8923630",
+      "loja": "mercadolivre",
+      "dado": [
+        "aspirador-de-agua-e-po-wap-gtw-10-compacto-1400w-10-litros-amarelo",
+        "MLB8923630"
+      ],
+      "msg": {
+        "id": 231394,
+        "canal": "lobaopromo",
+        "texto": "PARCELADO FICA AINDA MELHOR\n💨\nAspirador De Água e Pó Wap Gtw 10 Compacto 1400w 10 Litros Amarelo\n💵\nDe R$ 529,90 por R$ 245 (-54%) em 12x\n👉\nhttps://meli.la/17wf5vW",
+        "foto": "https://cdn1.telesco.pe/file/kDYMl1spF2A6UMP4VCOtw5RdxOEvPaeNRgZdZ-creYW4Hx5d1lTMIL-B4dLzEf8DihXJq1p65TI5ajFFUVdNbewW3GxpBIHgSVTCnqdjI_z4zR89Y07afqBDphFNal7f0AimqWZXicI6tRhXuLleYHeTu1UpXApm2Uh3KBPRDVjf-DkYE02usgQK3Px8eoErvZ2rGkwwRXfhqLfnAHWl9TVJcUXjtRENgjEkhu_Ug96sfY9v9wUq4d_-JnkDMWfrepviAKZLxcK-7g2dZWNCPQXCpS3omaVS4njGF6ci7sjlw4OAKeO0CeZ8sUqyPzh4OYmV6WpwOr4jE0lwuIuKAw.jpg"
+      },
+      "quando": "2026-12-22T18:20:25.567116+00:00"
+    },
+    {
+      "dados": {
         "nome": "[Mídia Física] Horizon Zero Dawn Remastered via Amazon",
         "preco_de": 199.0,
         "preco_por": 87.0,
@@ -2003,6 +2029,26 @@
         "foto": "https://cdn1.telesco.pe/file/LSWSRmChkqv12G_4V3Gmd2xRG62CE4tOvo650oV0F0bjJm_x9btus7tuQZ66ZCUfWDA6BQmiQMSXRkbbs9hqievqN-dSGFrmWhgD_GdD9j-SiCrGPbl6qAJsJrEyKZbEhRLjmkSyDx0YCQDzbXamvR5SGShE0_9hc949pyK9s9gZVTw3B0SHNWZa7jZRhafL_p3cX7UbPgORiN4o8_W3HNprPJv_eUOmxJN39A9YdxkBHfu2fHSUlWqezGZy5X8wrscz0TMwf8-QjqCxvHq5MGT56T0R9_Ml3oHlnhJCk4Hcio9dhOTs_45MtjkNgP6kjmnDvLKiMBBjPYroUVvcTw.jpg"
       },
       "quando": "2026-12-22T16:50:25.092705+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Nivea Sun Protetor Solar Facial Toque Seco FPS 70 40ml",
+        "preco_de": null,
+        "preco_por": 24.65,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BD6755LC",
+      "loja": "amazon",
+      "dado": "B0BD6755LC",
+      "msg": {
+        "id": 74628,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nNivea Sun Protetor Solar Facial Toque Seco FPS 70 40ml\nR$ 24,65\nhttps://www.amazon.com.br/dp/B0BD6755LC?tag=bsc034-20\nPELE SEM BRILHO O DIA TODO\nCompras de última hora? Bora aproveitar cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/dBTrRqJzbBTk8JGb1h9vV5kI1Nxyq4KtGkKF3pwB59-EfXql8NoHe8n9eSn1nAWwGlC8EZsrcO9yy319Q2GgpcqnaB9ddkzkfaPD5KreO-As9afwt3ZZtJCG4QmQ2hrPJgPORAJ0LjTCnM5vI2Taf-XGCD30fs4k_AjsFyrE72Ns5T-BFxJPb0cj-g-IMuyvVFvQUdeByN5lOuAPdBAzDQrQ58eiRSqjICby_PO5hItz8vVAtEEDRcoJ2LN0CO4THRZ2sa5cyihtApaCBy9zVz8SFfHeSgfHjdy7_xylKgjUgVChGfTqp4fzXLa-kJB7bgdpT44euWy0iXLpgw-9bw.jpg"
+      },
+      "quando": "2026-12-22T18:20:25.567116+00:00"
     },
     {
       "dados": {
@@ -2063,26 +2109,6 @@
         "foto": "https://cdn1.telesco.pe/file/k3rJ1AArBzTDm_4u4Kr7S8koJvqlvkg5LlADvvEvaxPSS1o6Rq8lp59u4I2zYY3JAdsgG-XL0tJFk_hK4D8Rq63QzN7PcVTRXFTbMKLJcxvrnFkc-mgHgLm5osZuuD1DIo_Gy4yPSHHxJaSDM3ojXbNcCaRviMCtRA8cnJyRJPvJ1iTmjbsdZTTwH4L2_wdt7Mj_WdbuXB8DRnp9UtP6CoIQ9B7Syp8OYAeq4HMmG-O_-dDDo3cOl3gAUAKQdOyyQDbOBFdDs4qG5IkCljD3_VtGkg8rMOQ3IJHIybPtnqxa_Rp7lutrjVIXBP9ivwkhsopQgVzB5d4h9zH589BLAA.jpg"
       },
       "quando": "2026-12-22T14:50:23.580937+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Extrator de Sucos Turbo Premium Mondial 250W Bivolt",
-        "preco_de": null,
-        "preco_por": 135.15,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0764H7W59",
-      "loja": "amazon",
-      "dado": "B0764H7W59",
-      "msg": {
-        "id": 74622,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nExtrator de Sucos Turbo Premium Mondial 250W Bivolt\nR$ 135,15\nhttps://www.amazon.com.br/dp/B0764H7W59?tag=bsc034-20\nSUCO FRESCO TODA MANHÃ, SEM ESFORÇO\nCompras de última hora? Bora aproveitar cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/DG1TFohZwPbQwNWP9q7-yefzJRqL1pcSIJ9f9nQpvEN_unMYMdBpUw_k30uW1EnhrtRre97AnAocfQIVSDDHZ2NkyOkjnMHli_UawzXj77uUze0dX6CObJbqXO7Gu2QqunBZXFS42wwuJ9jtZm_YFmy-czKKmprClLYPMcuIHySkM29KAuJCrOI5RgMdQ6UdOipPQQq-8s2H4JZaYpkgMPcFJf_eW3fC2W6Oyz_6rk8ai1NxSWos3zIqShDQx8gAfuQSnekm3y5OuigkwUU_mgREZxnB6BToyFCvx3b4mtb7Zd0M4EoAZCdVjhNUSdSohWVoxAXyb6tqtbw_aYipvw.jpg"
-      },
-      "quando": "2026-12-22T18:10:26.068387+00:00"
     },
     {
       "dados": {
@@ -2212,10 +2238,10 @@
     },
     {
       "dados": {
-        "nome": "Tomada Inteligente 16A Bivolt Smart Plug",
-        "preco_de": 78.0,
+        "nome": "Tomadas Inteligente WiFi 16A Bivolt Smart Plug Com Monitoramento De Energia Compatível Alexa GoogleHome Tuya Smart Life Controle Remoto App Automação ...",
+        "preco_de": null,
         "preco_por": 42.0,
-        "desconto": 46,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -2226,12 +2252,12 @@
         "MLB68020194"
       ],
       "msg": {
-        "id": 116078,
-        "canal": "tudonapromo",
-        "texto": "ESSA TOMADA É MAIS INTELIGENTE QUE VOCÊ\nTomada Inteligente 16A Bivolt Smart Plug\n💵\nDe R$78 por R$42\n🛒\nhttps://meli.la/1WRhcoK",
-        "foto": "https://cdn1.telesco.pe/file/E7i1Qwilokm7Y5EWWi7qT0RdjwN2fxZaxTpPHgeGn0K0SGBhXtyr3I1pUQK8CtzttwaPO9clEFiteWwrOjpiZc_Fmw-waykJ-IK6G2t26gxM4Ck4rPTNlieyKS3eCFvwye5vUE-stT8ivvb_XZxgvgw3vgQ8QG_cS9lXu_CgtfbD_TFgeqw80wZgqwsofytsN6WCI-p7hJKROSX3671Ua_YEpjpfRxaHRmlfL07xRDHEYd6xup2DQ9NWwvbxdow7XGgDA4SQbdYp7Ye3MgJp26aKAFWASFQLz3KKCfmAgKp8dUzzHAVUq8FrSpBoV9cs5d2T53mgbh14EQH8LGHjUw.jpg"
+        "id": 240962,
+        "canal": "grupotempromo",
+        "texto": "Tomadas Inteligente WiFi 16A Bivolt Smart Plug Com Monitoramento De Energia Compatível Alexa GoogleHome Tuya Smart Life Controle Remoto App Automação ...\n🔥\nR$ 42,00\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/oZUQvnJtJa?r=1",
+        "foto": "https://cdn1.telesco.pe/file/q2VZD78VzgrWCBZC3hlo6TgmdYCaPi0-w7Wngis78YPEn6E85hi4sH5lWAqx2yemIFmrlENi1HKC_Lvp5xtcvaoQtR9jcDoa5c8UtyiLz4g5_2Ms4eTIft63KmVts8Ex3rxGNrcrX2aZkeqtbnuXNAdabTvtwi3BeYRqAw6U561vJXAVPnNLRsKkvz9Q2CrlSApsmvSBsUEG7jXkTTO_uY_8JFxkAdif2NrjzuPN0eO78kNEyKV0jNtmBJ6UrAp-w2h3x4NvO9RPOS3vn2geCLj_gUknnAdSjj9qfzjjAp_2oxMc234G7e94MowTWD-Emwtl9ExegTcbOtzaLuXspA.jpg"
       },
-      "quando": "2026-12-22T18:10:26.068387+00:00"
+      "quando": "2026-12-22T18:20:25.567116+00:00"
     },
     {
       "dados": {
@@ -2272,29 +2298,6 @@
         "foto": "https://cdn1.telesco.pe/file/VDGDiVtLcuDhJfhGHCDPJOBli4HruCxoCr7-5RauEjuQ8lvN_SnFs_ZM61zni-jF3haXJCDjoa7iGEo8Qi1aGiXnh0p3yLFF2DwFKM8ahvu6ZJepum0DiWfY01csnfXGLa-CQ-Vnr6FLFbJRSvSl6GRrMFPB1A1AeVCwaHlSJi4T7923ZSig70Zl4QDLR3oFRrSIuTQWdltOPIiqplA7xOZcvBSdNywZKLbljvqECvGl1o49wgXHuoZe17KZ-OYIZAHsm6Yu9NPMrLyhiX9uB26CTkJpnR9_Bwx1qSjKc0LsJo7YeS9jReGM8tm5JQtTK2xz2nFhq2Vaa_jdOdhvTw.jpg"
       },
       "quando": "2026-12-22T14:40:36.817788+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Polo Poliamida Tecnológica Premium Anti Odor Masculino",
-        "preco_de": 149.99,
-        "preco_por": 94.99,
-        "desconto": 37,
-        "cupom": "SUPERVANTAGEM",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4756713575",
-      "loja": "mercadolivre",
-      "dado": [
-        "polo-poliamida-tecnologica-premium-anti-odor-masculino",
-        "MLBU4756713575"
-      ],
-      "msg": {
-        "id": 231389,
-        "canal": "lobaopromo",
-        "texto": "CAMISA POLO PRA SAIR NO ESTILO\n👕\nPolo Poliamida Tecnológica Premium Anti Odor Masculino\n💵\nDe R$ 149,99 por R$ 94,99 (-37%) no pix ou R$104,99 em outros meios\n🎟️\nCupom:\nSUPERVANTAGEM\n👉\nhttps://meli.la/12AerFu",
-        "foto": "https://cdn1.telesco.pe/file/dQvN8VZ7e1MTZ7rA8VZoZi2xJ_wQyUq-afalR1O2GM3-Oyok8rFrc0lvRz7qEvjHYCdOp1qEMLi-FGsFCKwuhSFID0ZVl0rcYa7Gqmm7jRNzYrtXA0Jn_eljIIYYhPF3bWURAQkST_iW75_U8oEmWTuZdBs3jxYViGj4yz3iAtqDkjNc7QMugXdm04g98L4Zo1u02dsH7wY8jccARh8AxKGItZfMH7g-2tZ3l23el8a58F8mYyrlzzwzV7LbW6L7-ZHJ-ImldpvhMAvwXHU9kE5hPXMj3Fh4EFoxKIGCepHw0ap6dN41OqJuTVhIQ1uUaDRXDO5H0UtQopBXr08QKA.jpg"
-      },
-      "quando": "2026-12-22T18:10:26.068387+00:00"
     }
   ],
   "fila_postados": [
@@ -2380,7 +2383,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "ml:MLBU3933342996": "2026-12-15T18:20:16.574727+00:00",
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
     "ml:MLB-5277588776": "2026-12-15T19:20:18.175833+00:00",
     "ml:MLB-5619491852": "2026-12-15T19:40:21.932600+00:00",
@@ -2705,7 +2707,8 @@
     "ml:MLB19792491": "2026-12-22T17:00:48.699460+00:00",
     "ml:MLB42316962": "2026-12-22T17:20:23.501257+00:00",
     "ml:MLB-4153231781": "2026-12-22T17:40:23.571143+00:00",
-    "shopee:21399678748": "2026-12-22T18:00:45.146872+00:00"
+    "shopee:21399678748": "2026-12-22T18:00:45.146872+00:00",
+    "ml:MLB6204289": "2026-12-22T18:20:25.567116+00:00"
   },
   "threads_postadas": [
     "t01",
