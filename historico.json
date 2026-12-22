@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16145,
+    "achadosdotb": 16147,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46868,
     "ofertasrelampago": 62020,
-    "ofertasdodia": 507050,
+    "ofertasdodia": 507055,
     "cupomorg": 612,
-    "tudonapromo": 116091,
-    "promodeal": 74666,
+    "tudonapromo": 116093,
+    "promodeal": 74671,
     "grupotempromo": 240980,
-    "grupodepromocoes1": 205463,
-    "lobaopromo": 231445
+    "grupodepromocoes1": 205467,
+    "lobaopromo": 231450
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -65,7 +65,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00",
     "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00",
     "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00",
     "ml:MLBU3938350639": "2026-12-15T21:20:22.369213+00:00",
@@ -400,7 +399,8 @@
     "shopee:21399678748": "2026-12-22T18:00:45.146872+00:00",
     "ml:MLB6204289": "2026-12-22T18:20:25.567116+00:00",
     "shopee:23193689334": "2026-12-22T19:00:44.638523+00:00",
-    "amazon:B0HM797Q8D": "2026-12-22T19:40:24.296803+00:00"
+    "amazon:B0HM797Q8D": "2026-12-22T19:40:24.296803+00:00",
+    "ml:MLBU3647423785": "2026-12-22T20:00:27.805746+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -418,8 +418,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1723,
-      "aprovadas": 532,
+      "lidas": 1725,
+      "aprovadas": 533,
       "postadas": 8
     },
     "nerdofertas": {
@@ -448,20 +448,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4464,
-      "aprovadas": 2575,
+      "lidas": 4469,
+      "aprovadas": 2576,
       "postadas": 168
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2301,
-      "aprovadas": 567,
+      "lidas": 2303,
+      "aprovadas": 568,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4930,
-      "aprovadas": 2880,
+      "lidas": 4935,
+      "aprovadas": 2884,
       "postadas": 35
     },
     "grupotempromo": {
@@ -472,23 +472,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5343,
-      "aprovadas": 2828,
+      "lidas": 5347,
+      "aprovadas": 2831,
       "postadas": 124
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7820,
-      "aprovadas": 3887,
-      "postadas": 283
+      "lidas": 7825,
+      "aprovadas": 3890,
+      "postadas": 284
     }
   },
-  "ultimo_post": "2026-12-22T19:40:24.296803+00:00",
+  "ultimo_post": "2026-12-22T20:00:27.805746+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -496,6 +492,10 @@
     {
       "loja": "amazon",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
@@ -846,6 +846,29 @@
     },
     {
       "dados": {
+        "nome": "Barra Fixa de Parede Pull-up",
+        "preco_de": 235.9,
+        "preco_por": 119.9,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU1417690491",
+      "loja": "mercadolivre",
+      "dado": [
+        "barra-fixa-de-parede-pull-up-modelo-externo-interno-completa",
+        "MLBU1417690491"
+      ],
+      "msg": {
+        "id": 231441,
+        "canal": "lobaopromo",
+        "texto": "AGORA VOCÊ FICA LARGO SEM PAGAR MENSALIDADE\n💪\nBarra Fixa de Parede Pull-up\n💵\nDe R$ 235,90 por R$ 119,90 (-49%) à vista\nLoja Oficial BARRAFIXA no ML\n👉\nhttps://meli.la/2MZs2sH",
+        "foto": "https://cdn1.telesco.pe/file/enGtkSl3T69CbpGpIogwYSoa_hv4YJj2dJpFn2W3imYXvT4jTKT-gMhY97CU4Ds15pIxmmKYES_sIQukSnNO4qpQDH2dzKzLl9SPi0aG33KNCYqgCZhTRDsthUwGZSY2zOIEjk-aqw7TQsvf3Ox7BFhpEJTuaek9yIyt3Z-0sd1-SUjmeZ8prF6wUvyU02xtWBEdZT202snOIwfZCosz1WIYUWJG5ugy0tZz5tuYKduTWDlxC38K1D19QKdhNhtJoZSn1XBeRlaJEtzyShJHZld_NwZKboAd_OfnHUCODBnXV4qyN9w618Hj2DOOwR0mL7ut6WAKzWqojL4_aUTa6g.jpg"
+      },
+      "quando": "2026-12-22T19:50:24.342786+00:00"
+    },
+    {
+      "dados": {
         "nome": "Camiseta Dry Fit Antiodor Koenig (6 cores)",
         "preco_de": 49.0,
         "preco_por": 26.0,
@@ -1007,29 +1030,6 @@
     },
     {
       "dados": {
-        "nome": "Mochila De Lona Alta Qualidade C/repartição De Notebook Resi",
-        "preco_de": 66.0,
-        "preco_por": 36.96,
-        "desconto": 44,
-        "cupom": "MOMENTOPROMO",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4881977187",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-de-lona-alta-qualidade-creparticao-de-notebook-resi",
-        "MLBU4881977187"
-      ],
-      "msg": {
-        "id": 231326,
-        "canal": "lobaopromo",
-        "texto": "JÁ TROCA SUA MOCHILA FURADA\n🎒\nMochila De Lona Alta Qualidade C/repartição De Notebook Resi\n💵\nDe R$ 66 por R$ 36,96 (-44%) no pix\n🎟️\nCupom:\nMOMENTOPROMO\n👉\nhttps://meli.la/2mmv3XV",
-        "foto": "https://cdn1.telesco.pe/file/XxDMEkKmf0S5fA5f-1cqxiEiM4HmvlPCsodhPAyI7yM8nqFJHYgTE_aZyEIHCKZ8NU_fwnmegwGEo1a0N1N4tSSCRUsgu2NZXDADh98Z38ojD02TuHuqYQaJeYUBH7ZVkPoai7Htn0qb2HxyvxMC1CYj6AMIj3cpwPTewqxjZuv9tYvBdm_jeHSJWhSmhkyGyTYaqnidd6zxio9rGkAIGQVE1tX0uaU7hYkU2HIt5FtQTazb8dWuBlOhoT98HaNd-yuUfJMs3zRq0wi7wIQlNOL27gEYhnc7DK_tXP2OeqeYoTa5fG3yBncO5st3GzkfhPDXZ_GRakXdv29wwHQoXA.jpg"
-      },
-      "quando": "2026-12-22T16:30:22.444959+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis De Corrida Feminino Questar 4 adidas",
         "preco_de": 599.99,
         "preco_por": 327.0,
@@ -1050,6 +1050,29 @@
         "foto": "https://cdn1.telesco.pe/file/ugCdPd9x43Q6gnArsiXlpkKH7u9LgV1znB15F9teMJ22tPqOZPkyD8sFXK56KXM_qjIHP32YqwhG1lVfIzS_CVfwl_3hFsxGiPElBjCZrmaMI4iqQFJr2PynERC4cH2aEWs90bsMzvqcpcB53rYdt8jZ_mep8mYYgEDEllWQJAHtnXOtKyVKl8J-t5rG7eOBGV6DZh5lwnfcgYuVVsxfLT4NAgD6J0TaQDZNptC-x-453YqkRC2KmLiMXaaT1xczjsJ0FGK8sds6WjUgEV-xlq7Eitg5x2hsOQAN0rSZfFFrdi7RxVsNsgZ5UfzZoPuC7UjXi1rNEyinn-s9NVuJGA.jpg"
       },
       "quando": "2026-12-22T14:20:25.950465+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mochila De Lona Alta Qualidade C/repartição De Notebook Resi",
+        "preco_de": 66.0,
+        "preco_por": 36.96,
+        "desconto": 44,
+        "cupom": "MOMENTOPROMO",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4881977187",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-de-lona-alta-qualidade-creparticao-de-notebook-resi",
+        "MLBU4881977187"
+      ],
+      "msg": {
+        "id": 231326,
+        "canal": "lobaopromo",
+        "texto": "JÁ TROCA SUA MOCHILA FURADA\n🎒\nMochila De Lona Alta Qualidade C/repartição De Notebook Resi\n💵\nDe R$ 66 por R$ 36,96 (-44%) no pix\n🎟️\nCupom:\nMOMENTOPROMO\n👉\nhttps://meli.la/2mmv3XV",
+        "foto": "https://cdn1.telesco.pe/file/XxDMEkKmf0S5fA5f-1cqxiEiM4HmvlPCsodhPAyI7yM8nqFJHYgTE_aZyEIHCKZ8NU_fwnmegwGEo1a0N1N4tSSCRUsgu2NZXDADh98Z38ojD02TuHuqYQaJeYUBH7ZVkPoai7Htn0qb2HxyvxMC1CYj6AMIj3cpwPTewqxjZuv9tYvBdm_jeHSJWhSmhkyGyTYaqnidd6zxio9rGkAIGQVE1tX0uaU7hYkU2HIt5FtQTazb8dWuBlOhoT98HaNd-yuUfJMs3zRq0wi7wIQlNOL27gEYhnc7DK_tXP2OeqeYoTa5fG3yBncO5st3GzkfhPDXZ_GRakXdv29wwHQoXA.jpg"
+      },
+      "quando": "2026-12-22T16:30:22.444959+00:00"
     },
     {
       "dados": {
@@ -1185,29 +1208,6 @@
         "foto": "https://cdn1.telesco.pe/file/EomWIVYBiff2FE0hCeGmqBnR4tOa7sBBN5fDcwe5-B6jH6teF6aR3BEwHkSk1wy1NxfSXcfEiB7czW1nkC-ajLtqpdL5UvhoYe0I-1iMvZEX7h3iLbRIcJGyAVXB5eksqTiikZ2VDHOL8eVWZRACFbuhNnmh3fmvDF01pPHL-vwRMPYeeqE6Z62rjAWew1-s79vg0QyLoZvKXc7rvfDrHQI1-iRa0jbGETmbUhFtrSsGwazUNCkob_8ygJrlMnmN3vd1Gub5qwGhRsJNwGIPDBvziaxnBcLszXIJw8gBgIHjIJwzTOTDUgvJqTa9HViCrRTVyE2H-UiswzE2MfW2nw.jpg"
       },
       "quando": "2026-12-22T16:00:26.357661+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Barra Fixa de Parede Pull-up",
-        "preco_de": 235.9,
-        "preco_por": 119.9,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU1417690491",
-      "loja": "mercadolivre",
-      "dado": [
-        "barra-fixa-de-parede-pull-up-modelo-externo-interno-completa",
-        "MLBU1417690491"
-      ],
-      "msg": {
-        "id": 231441,
-        "canal": "lobaopromo",
-        "texto": "AGORA VOCÊ FICA LARGO SEM PAGAR MENSALIDADE\n💪\nBarra Fixa de Parede Pull-up\n💵\nDe R$ 235,90 por R$ 119,90 (-49%) à vista\nLoja Oficial BARRAFIXA no ML\n👉\nhttps://meli.la/2MZs2sH",
-        "foto": "https://cdn1.telesco.pe/file/enGtkSl3T69CbpGpIogwYSoa_hv4YJj2dJpFn2W3imYXvT4jTKT-gMhY97CU4Ds15pIxmmKYES_sIQukSnNO4qpQDH2dzKzLl9SPi0aG33KNCYqgCZhTRDsthUwGZSY2zOIEjk-aqw7TQsvf3Ox7BFhpEJTuaek9yIyt3Z-0sd1-SUjmeZ8prF6wUvyU02xtWBEdZT202snOIwfZCosz1WIYUWJG5ugy0tZz5tuYKduTWDlxC38K1D19QKdhNhtJoZSn1XBeRlaJEtzyShJHZld_NwZKboAd_OfnHUCODBnXV4qyN9w618Hj2DOOwR0mL7ut6WAKzWqojL4_aUTa6g.jpg"
-      },
-      "quando": "2026-12-22T19:50:24.342786+00:00"
     },
     {
       "dados": {
@@ -1392,6 +1392,29 @@
         "foto": "https://cdn1.telesco.pe/file/kdUe7BsxpfEPteqlvNCNjvzhxJDCBfque2OoiT26SD9H_DSPu3NcP_VRNP72rsEIlZCDFr1VLwmqB6SrJptMSQ98Z9BO6rR6y8QHxjU5e65J9MaCTbFYtuqyW3oZEJTQuTr8vbagFv0F1pzw9XYygbf0DBWAiSPf7hj_iJ47WziTuKA2BqSsE6ciCUdN1TQQAF6z5b88b7r0nIP0zkKGqGXgFbMEju9sl-M2kHLFoBP8orv34_wcw6I8M0d-2c2lxHwEIgOIZwS5wrHp6WFHV-ysrdepPu7nzn8QKLMYgv4XLJpuAQzJRtxFdlmDDb3j1TWj-M8FFRKrwsCvtVBWQw.jpg"
       },
       "quando": "2026-12-22T14:40:36.817788+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tomada Inteligente Wi-Fi Neo Smart  Home Avant 20A Alexa Google",
+        "preco_de": 99.79,
+        "preco_por": 47.9,
+        "desconto": 52,
+        "cupom": "AVANT25OFF",
+        "descricao": null
+      },
+      "chave": "ml:MLB63044222",
+      "loja": "mercadolivre",
+      "dado": [
+        "tomada-inteligente-wi-fi-neo-smart-home-avant-20a-alexa-google",
+        "MLB63044222"
+      ],
+      "msg": {
+        "id": 205464,
+        "canal": "grupodepromocoes1",
+        "texto": "Tomada Inteligente Wi-Fi Neo Smart  Home Avant 20A Alexa Google\n💵\nDE:\nDe R$ 99,79\n🔥\nPor:\nR$ 47,90\nhttps://meli.la/1AupNoz\n🎟️\nCUPOM:\nAVANT25OFF\n(25% OFF) · R$ 35,92 com cupom\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/EgCCLH6KolryfVqzYUyoY3wi3YLWZbKe0H2WsyzC-DWwpIjd3oGBltNKvz_3KjUuzfNUjL3xSZq0IHnja-M_h5QKrV3TK34Pr2j1pmHyw5hBrfyOB-XIL1FBC0mRNAwkGeDMWAOAEBSd9DZ7ynBlZLCsqkeHpdf5RXXd5QYI8cfxPuvhHIzlmqDgnivX6fhUOy9URMtHMgkQ03xp9u8DaAGRkbp0DF65YYckamWVQBlFYncOmFUay6DO0pRR4Co6OZczjjUicgSzVhg3Y1Wmz9ze_yfwax-cF_wb7F2o0CNP9mSGImMmvz6qMTB3VpUQzuMuKbkZXT2KucUaIDTccg.jpg"
+      },
+      "quando": "2026-12-22T20:00:27.805746+00:00"
     },
     {
       "dados": {
@@ -1740,6 +1763,52 @@
     },
     {
       "dados": {
+        "nome": "Bolsa Feminina Baguete Verniz Ombro e Mão Alça Ajustável",
+        "preco_de": null,
+        "preco_por": 37.46,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5205067645",
+      "loja": "mercadolivre",
+      "dado": [
+        "bolsa-feminina-baguete-verniz-ombro-e-mo-alca-ajustavel",
+        "MLB-5205067645"
+      ],
+      "msg": {
+        "id": 74667,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBolsa Feminina Baguete Verniz Ombro e Mão Alça Ajustável\nR$ 37,46\nhttps://meli.la/1xsDj2o\nLEVE TUDO COM ESTILO\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/R7kVt4yjlg8aljaSfS8rhRO9LzvHL5pdxuFlpUQ8InrEZ0uq_2fg-X1oGydEJFgU9kgqm78I8emqBSeTAquo2_P1mEeVGflB4goEch-2Vt2YytfUttjhhFoK99qDTTnkxxjKyw-NzcXFTHIuh0wLo0zos1mfKqOyFRCa3zZwyrxnUiaT3zzRasDkvh41DG8FKcJFVMR3QxVyNtCi-ZObkaIdujUiiLkH-9EpKqo_tK0mH99JgNjALB_q4Y6We-vy2Y-KlrlKIo5ShC3OfDzCQfhVw8u6iO37QNaJ3i6gs2JaYoefq0Ap7FvxC0HgFLV28obVxY_92vCQhGrNwCoasA.jpg"
+      },
+      "quando": "2026-12-22T20:00:27.805746+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Macaquinho Fitness Feminino Curto Com Bolso Atletyca (P e M) - (Mercado Livre)",
+        "preco_de": 99.0,
+        "preco_por": 47.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4063600941",
+      "loja": "mercadolivre",
+      "dado": [
+        "macaquinho-fitness-feminino-curto-com-bolso-atletyca",
+        "MLBU4063600941"
+      ],
+      "msg": {
+        "id": 205466,
+        "canal": "grupodepromocoes1",
+        "texto": "Macaquinho Fitness Feminino Curto Com Bolso Atletyca (P e M) - (Mercado Livre)\nDe: R$ 99,00\nPor R$ 47,00\n🎟\nAplique o cupom abaixo  do valor\n💳\nà vista\n🔗\nhttps://meli.la/2WKqNqh\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/QZ9eEPxegyfK6-QjOsWTPy70GHwC4nx1URoYqK3_QyvJeVOEDH-se6pvkISje2ur7qIOw4kDCTQgEXQ9PLbJafc0mdqjj376TmGyUgDhJNscYJm27tvMIyd8c1gf-29p0CyVwWXNBew-p7GxsxmNmZOI3H5pLk0esrXyASGZHgHvoDW-2C_ecPAqe8kXdef82JCLfU06EQHhuIaegm8ZDTxYG5ichIKNiVE8YRk5T_RxhqENJlEXUEHHVRRnnUrcHWjutYi_IQdllCuQ04NWuG2-R3xxt3ae4vxsN3i6MlQ5xQnkEJG3ixqiUywQuuTyPx-WDvum5M8F3qdLrFwdVg.jpg"
+      },
+      "quando": "2026-12-22T20:00:27.805746+00:00"
+    },
+    {
+      "dados": {
         "nome": "Capa Protetora Colchão Box Casal Matelado Impermeável (11 Cores)",
         "preco_de": 78.0,
         "preco_por": 33.0,
@@ -1970,6 +2039,49 @@
     },
     {
       "dados": {
+        "nome": "Nivea Sun Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml",
+        "preco_de": 50.0,
+        "preco_por": 20.0,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BD6755LC",
+      "loja": "amazon",
+      "dado": "B0BD6755LC",
+      "msg": {
+        "id": 116093,
+        "canal": "tudonapromo",
+        "texto": "PRECINHO NESSE PROTETOR SOLAR\nNivea Sun Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml\n💵\nDe R$50 por R$20\n🛒\nhttps://link.tudonapromo.com/9CUq3cko\n🏷️\nSelecione \"programe e poupe\" +\nDesconto aparece SOMENTE na finalização do pedido",
+        "foto": "https://cdn1.telesco.pe/file/fGkKE38srnOCYaqplNK1QbsPFWEKFWev-ga-Kai66EpvGTXrafDKFdIkUCLcr39FCRxP_xc-Ck6woadFszLgGU8UR8nvR7Acn59ql7gDOI5lFOMz5dQraKH2yi_SKm3YLVMCILHe2PMI-i-yu-BlOs6z2cLQzsL0sDh4DdHDjgOKZLqaOyJL6pI0ZAIAk8AxLlHpGsxOj1sjL2OA4advGW0tIcMGU1wdtKNy9XNfBtFA5MJHR5KKAE9Ap4s0gyMHTVXD9I7xAaFH6EvWUv9dCn2OD0fm6seq3GUWiCG1msJTvxzpsn_4kl8hIYpUm-MPTsUpH_Rq1pJVKyqXwM5kxw.jpg"
+      },
+      "quando": "2026-12-22T20:00:27.805746+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Vittak Barra Fixa para Porta Ajustável de Aço Prateado",
+        "preco_de": 59.0,
+        "preco_por": 45.0,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB37965210",
+      "loja": "mercadolivre",
+      "dado": [
+        "vittak-barra-fixa-para-porta-ajustavel-de-aco-prateado",
+        "MLB37965210"
+      ],
+      "msg": {
+        "id": 205465,
+        "canal": "grupodepromocoes1",
+        "texto": "CHEGA DE DESCULPAS PARA NÃO TREINAR\nVittak Barra Fixa para Porta Ajustável de Aço Prateado\nDe R$ 59 Por R$ 45 à vista\n💥\nLoja oficial no ML:\nhttps://meli.la/23ExJNH\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/cI4psqZYjXiymEbkZ6JF0scD_G8WD8MSPP8SYUXbRYAj8VmQ5-8pCH5BneyB84Ue2aQ-KMHWYeMxaSboT1kyQaaUcb_k3zznjGRftSTjrxi0y5z5aSzodc4N1akFWcvpUPOTZ4eBB5M5JD1XnAwl5VnUOyBieEpT68yQNUjRXPU9dJA7bxPJq2ziI6MIdb0b-XoK3hsCdLfhXjs_CPDpaM1f81zD-3AZM0DCZ51-HVmVjtUNmIc9e4iLOMTR7VMHkTN_VG-YTDJj-AP-lA8JCnHhVztZ95dhqJNQtCfm71Z6qrF6JQ2mF9Pqe0OhzbCog1Axi0nFqYrN1sLzmv0oWw.jpg"
+      },
+      "quando": "2026-12-22T20:00:27.805746+00:00"
+    },
+    {
+      "dados": {
         "nome": "Penteadeira Blum com 5 Gavetas 3 Nichos e Espelho",
         "preco_de": 1004.0,
         "preco_por": 449.0,
@@ -2193,106 +2305,6 @@
         "foto": "https://cdn1.telesco.pe/file/fbj31pCxp3rO6gkimTLHxlkAzMYjpPYwRz9KEoG74pU7KcoHWKa9Xjh2CyFXa1pM4hIrVLmbqzxqvw5eSheTOBffiaSXLFVJoQBLlsIPg3J7zjTQrQgh-nConbByiY8alZYUbDg58dt0uGn-gwXbQRLPQ7epWPRfx9lduONXrqk7Fk6naG-MGbWeTQormfvk0mPx8RHFsV8YgnxvSvDWppLUZZfEVQoFO2TOFNjXaOYlFJf40HV0das-fL5_VXrP18k794td_TTiHbaGbfXpQVW0V7RLVbKHKdOsRpkSm3UUbo5S0dTiEk1H7ZyTfrCw18kkaDWFhR7UkA3m_qHctg.jpg"
       },
       "quando": "2026-12-22T18:40:22.499201+00:00"
-    },
-    {
-      "dados": {
-        "nome": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3 Kit 13 Acessórios",
-        "preco_de": null,
-        "preco_por": 144.5,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09V1SM8QB",
-      "loja": "amazon",
-      "dado": "B09V1SM8QB",
-      "msg": {
-        "id": 74579,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nWAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3 Kit 13 Acessórios\nR$ 144,50\nhttps://link.amazon/B0aD85ZUQ\nFURO E APERTO NA OBRA SEM FIO E SEM TOMADA\nCompras de última hora? Bora aproveitar cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/dBGncpb-wGbA0XJCBWoX6ljsR8tzjN2iKnBqZ05nGJf7SsBoGnlb1S0AJonKFi47_TdqDmXKYjja3k7evUPNlpCGh0NSun7aMyczt9bpfQQ2U_nf15aty40SjQSSQ1NKP7vFt5cApKDlWKEqqNCxPcj08UhC2jiPRhsaNArsBHoIIxsrp4rAFlk4HEOCVqTjPQQQs0S7199erkFnLopvgNhAdRKorfrckP4TkUSfQEOJeUex2NMPliQe-A52gbfFOZ7Nyi__whAJCsKAfaR9i6VDBwzP3bmjRz5zBXy1OPLzyQLPNsE7ilCTOiJxwck41G5EzVdeMjSd1lgkNZwMpg.jpg"
-      },
-      "quando": "2026-12-22T16:10:36.999619+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Boneco Marvel Olympus Homem Aranha Hasbro",
-        "preco_de": 79.0,
-        "preco_por": 39.0,
-        "desconto": 51,
-        "cupom": "15MARVEL",
-        "descricao": null
-      },
-      "chave": "amazon:B08H6V6XRH",
-      "loja": "amazon",
-      "dado": "B08H6V6XRH",
-      "msg": {
-        "id": 116036,
-        "canal": "tudonapromo",
-        "texto": "TODO MUNDO GOSTA DO MIRANHA\nBoneco Marvel Olympus Homem Aranha Hasbro\n💵\nDe R$79 por R$39 pix\n🛒\nhttps://link.tudonapromo.com/8f87wHsp\n🏷️\nUse o cupom\n15MARVEL\n(SÓ NO APP) + Selecione PIX",
-        "foto": "https://cdn1.telesco.pe/file/k3rJ1AArBzTDm_4u4Kr7S8koJvqlvkg5LlADvvEvaxPSS1o6Rq8lp59u4I2zYY3JAdsgG-XL0tJFk_hK4D8Rq63QzN7PcVTRXFTbMKLJcxvrnFkc-mgHgLm5osZuuD1DIo_Gy4yPSHHxJaSDM3ojXbNcCaRviMCtRA8cnJyRJPvJ1iTmjbsdZTTwH4L2_wdt7Mj_WdbuXB8DRnp9UtP6CoIQ9B7Syp8OYAeq4HMmG-O_-dDDo3cOl3gAUAKQdOyyQDbOBFdDs4qG5IkCljD3_VtGkg8rMOQ3IJHIybPtnqxa_Rp7lutrjVIXBP9ivwkhsopQgVzB5d4h9zH589BLAA.jpg"
-      },
-      "quando": "2026-12-22T14:50:23.580937+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Saponáceo Cremoso Cif, 450ml",
-        "preco_de": 22.4,
-        "preco_por": 12.0,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07DTNB6SY",
-      "loja": "amazon",
-      "dado": "B07DTNB6SY",
-      "msg": {
-        "id": 507024,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSaponáceo Cremoso Cif, 450ml\n❌\nDe: R$22,40\n🔴\nAcima do preço comum (R$12,00): se puder, espere\n✅\nPor: R$13,99\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B07MWarYU\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/pPfHIsk50lCjOcYkd0pDp8uNTdvybbzDNnFht2VanhHB6pYV66oFAJ5-JPRuB4ApuACtn5eS4nrDNCnToFSxblqC0jfjb9tDfy7SqKcUK5Jb3Bbd2d0QYHmiJ5b2mVQjjQJN4MWZBUh7d0szbDog1OTRhfnf3_xaTJiY85qA5CwCIb8X8SaVryOEerFcK1R-P998OO4SYWAYzOiDMhHzfG9GGVPYi0lhg4ltJC_h3_RWCkMY9diA_ZRN_WmYzE_WE-wTPaj6HDGK0qi6_LCOsFFbaIDP7QgdAXIPim5_CwBEsEn6VOONLtVyvJzPm8zaaFDDUr2UDlPj1rRYaGbBwA.jpg"
-      },
-      "quando": "2026-12-22T19:20:27.851310+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo de Panelas Brinox 4 Peças com Fundo de Indução Antiaderente",
-        "preco_de": 941.0,
-        "preco_por": 436.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BWVPYM13",
-      "loja": "amazon",
-      "dado": "B0BWVPYM13",
-      "msg": {
-        "id": 231412,
-        "canal": "lobaopromo",
-        "texto": "O ALMOÇO DE DOMINGO MERECE PANELA DIREITA\n🍳\nJogo de Panelas Brinox 4 Peças com Fundo de Indução Antiaderente\n💵\nDe R$ 941 por R$ 436 (-54%) no Pix\n👉\nhttps://amzlink.to/az0ozAfIx2H9S",
-        "foto": "https://cdn1.telesco.pe/file/Es3TH4nNX8_cVnI-zHYQ7AX421xPl-ywBGLC8zVAhkkiVzTVdRCGTqqT35Uzx7wIqEc5n6ydEqXdhXvhTv88ASNkpZzGKNYMf-CN6sW_ZZGNRJ8QdrD-amRR89Xuqc3AZBMa4HA609bb4ABOde73U8mBj-dAkF_I62K5ybxSALaVCBU5NNP0bvw1Yk9SPT9bCDMuQD_l0MRZPr2xhuLis61SGHLC9FAZuPtG9kFyFdFY3U4LQb5WsG4uv-3Nb73hbnsqsAABJ0ujiuRNFuVn9XIZ5O98exy9PQDzJVbfXc13f-cpnPm4N_DLkrhunaRG62GAOO7fb8qi4cBwDLXTuA.jpg"
-      },
-      "quando": "2026-12-22T19:00:44.638523+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mixer Multifuncional 3 em 1 Oster Black, OMIX500, 127V",
-        "preco_de": 249.0,
-        "preco_por": 135.0,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H34RKBWQ",
-      "loja": "amazon",
-      "dado": "B0H34RKBWQ",
-      "msg": {
-        "id": 507007,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMixer Multifuncional 3 em 1 Oster Black, OMIX500, 127V\n❌\nDe: R$249,00\n✅\nPor: R$135,00\n[no pix]\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0j58cCPd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-22T18:50:21.594789+00:00"
     }
   ],
   "fila_postados": [
@@ -2377,7 +2389,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "shopee:41854306396": "2026-12-15T20:00:29.628786+00:00",
     "ml:MLBU3897268818": "2026-12-15T20:20:18.043022+00:00",
     "ml:MLB18522997": "2026-12-15T20:40:21.938492+00:00",
     "ml:MLBU3938350639": "2026-12-15T21:20:22.369213+00:00",
@@ -2701,7 +2712,8 @@
     "shopee:21399678748": "2026-12-22T18:00:45.146872+00:00",
     "ml:MLB6204289": "2026-12-22T18:20:25.567116+00:00",
     "shopee:23193689334": "2026-12-22T19:00:44.638523+00:00",
-    "amazon:B0HM797Q8D": "2026-12-22T19:40:24.296803+00:00"
+    "amazon:B0HM797Q8D": "2026-12-22T19:40:24.296803+00:00",
+    "ml:MLBU3647423785": "2026-12-22T20:00:27.805746+00:00"
   },
   "threads_postadas": [
     "t01",
