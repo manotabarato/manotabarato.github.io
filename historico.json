@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46869,
     "ofertasrelampago": 62020,
-    "ofertasdodia": 507152,
+    "ofertasdodia": 507160,
     "cupomorg": 612,
-    "tudonapromo": 116114,
-    "promodeal": 74731,
+    "tudonapromo": 116117,
+    "promodeal": 74735,
     "grupotempromo": 241037,
-    "grupodepromocoes1": 205526,
-    "lobaopromo": 231532
+    "grupodepromocoes1": 205535,
+    "lobaopromo": 231539
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -43,7 +43,7 @@
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
-    "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
+    "ml:MLB-2665876730": "2026-12-22T22:40:46.407589+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
     "amazon:B0BLSZW19L": "2026-12-21T11:00:21.837590+00:00",
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
@@ -66,7 +66,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLBU5310637717": "2026-12-15T22:40:17.144266+00:00",
     "ml:MLB77714402": "2026-12-15T23:00:33.075792+00:00",
     "ml:MLB-4007383271": "2026-12-15T23:20:19.335739+00:00",
     "ml:MLB-4411313115": "2026-12-15T23:40:22.029700+00:00",
@@ -450,20 +449,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4539,
-      "aprovadas": 2624,
+      "lidas": 4546,
+      "aprovadas": 2629,
       "postadas": 170
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2324,
-      "aprovadas": 580,
+      "lidas": 2327,
+      "aprovadas": 582,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4995,
-      "aprovadas": 2927,
+      "lidas": 4999,
+      "aprovadas": 2929,
       "postadas": 36
     },
     "grupotempromo": {
@@ -474,23 +473,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5406,
-      "aprovadas": 2866,
+      "lidas": 5415,
+      "aprovadas": 2868,
       "postadas": 125
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7907,
-      "aprovadas": 3937,
-      "postadas": 287
+      "lidas": 7914,
+      "aprovadas": 3942,
+      "postadas": 288
     }
   },
-  "ultimo_post": "2026-12-22T22:20:25.806344+00:00",
+  "ultimo_post": "2026-12-22T22:40:46.407589+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -498,32 +493,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Kit 4 Camisas Dry Fit Academia Esportiva Com Proteção Uv",
-        "preco_de": 235.0,
-        "preco_por": 99.99,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2665876730",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-camisas-dry-fit-academia-esportiva-com-proteco-uv",
-        "MLB-2665876730"
-      ],
-      "msg": {
-        "id": 231529,
-        "canal": "lobaopromo",
-        "texto": "TODO MUNDO TEM QUE TER ESSAS\nKit 4 Camisas Dry Fit Academia Esportiva Com Proteção Uv\n💵\nDe R$ 235 por R$ 99,99 (-57%)\n👉\nhttps://meli.la/2Nw6Ene",
-        "foto": "https://cdn1.telesco.pe/file/b1vhlwPPWrlpzHnkwRIV9JRwDG1k-SCDh9mqC314Zk8ILZTLHY_ejipe_epPMxKymaMIIET3PkGNUQmjkc5dVJO_Q60QXxrod9V26FzVyasPgBLSbq71pwO7hkkmuwf_2IhGZ7uzd8G0eTi-svvjL6G4L9jf8v3fdyeV1VNEAL__CJJ4GFwhZYs2Cjt--AedlTVvrgRP717E0AdyTbLT5a666DoH1vFvFfpIlhE0bMJGG2sqZdSzTHaavmSrv7Dr0KFbQj34e9jgrt6S6rSXk2TcFK9fa4qs3EjUYdH4hQ6aTWBd5EDFAmS7uSZdrq0YIjN19hHACyloGfJ1FjVcdQ.jpg"
-      },
-      "quando": "2026-12-22T22:30:26.308903+00:00"
-    },
     {
       "dados": {
         "nome": "Whey One Refil 900g + Creatina Monohidratada 300g Dark Lab",
@@ -546,6 +522,29 @@
         "foto": "https://cdn1.telesco.pe/file/X159hZW7cq8hjKxrDU-j59hfxDtzjOwkIyy0zX90quwaMaZ6saY7-FdiYDOMkY1oIZ5RPw9PjDAR6tG1YKbBtqnlpKEs1eaDESEhZyYmKAN3NJwSfFIrajlFX2_RTqJQOty7pniQBI6kTJWvVAiCO0RUJBAGe7x2Yap8PPd3FhQ9jMcrUTk6cwjXLZZbEIcPPTofGexUIZZdfSepkT6wpW5ynizKwk81G3IMzgTvvqojXgtsV8vsKNtiISWvcRVYg5B6jfJh2fh-j1K5y4bOvcriYHlKHATTlEqnrQnIHmaj_TeGwF8dcbOmkj_LQxgtqIZVzG0iedaeUDEmF1jhzw.jpg"
       },
       "quando": "2026-12-22T21:00:25.090409+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED",
+        "preco_de": 299.0,
+        "preco_por": 163.0,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB11259956",
+      "loja": "mercadolivre",
+      "dado": [
+        "mouse-gamer-sem-fio-logitech-g305-lightspeed-com-6-botoes-programaveis-e-ate-12000-dpi-branco",
+        "MLB11259956"
+      ],
+      "msg": {
+        "id": 507153,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMouse Gamer Sem Fio Logitech G305 LIGHTSPEED\n❌\nDe: R$299,00\n✅\nPor: R$163,00\n[no pix]\n🔻\n45% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2v7gQ4o\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/P5mQnxYlrqI90BpodUp23gkZLCFeytYhaDjl32RoTWSnay4k0LrKYGBVfR-mhoD3Df0hzOT1EHQRICGLtu_ovJcPZvyTaIMGmLIN4AIu9323Xlntcb6ocE4SGnSsHhuhUmOTSBtOIX3-rzDu0XNDdi8bCB-enBw9Cg6XOiaTdWKtE62e3agy0OTwOJo8bHfeeurS3nX7et2hb-bE3teHYgwOdli_i9N43x56JYXOJIC2lpMsgUzmjVZt8uqnjvVGQviGAXNnIt3ti_JNc7Ml52y5-3jP2otvT4rPO6wK8hWSBBst-_35UEjaelMEf8xA4pDV1b0IWLC8pBqXZENonQ.jpg"
+      },
+      "quando": "2026-12-22T22:40:46.407589+00:00"
     },
     {
       "dados": {
@@ -572,29 +571,6 @@
     },
     {
       "dados": {
-        "nome": "Almofada De Gel Para Assento De Moto Com Conforto Extra",
-        "preco_de": 122.0,
-        "preco_por": 76.0,
-        "desconto": 38,
-        "cupom": "DESCONTOAQUI",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3541288404",
-      "loja": "mercadolivre",
-      "dado": [
-        "almofada-de-gel-para-assento-de-moto-com-conforto-extra",
-        "MLBU3541288404"
-      ],
-      "msg": {
-        "id": 231493,
-        "canal": "lobaopromo",
-        "texto": "VAI FICAR MAIS CONFORTÁVEL\n🏍️\nAlmofada De Gel Para Assento De Moto Com Conforto Extra\n💵\nDe R$ 122 por R$ 76 (-38%)\n🎟️\nCupom:\nDESCONTOAQUI\n👉\nhttps://meli.la/1qejNoM",
-        "foto": "https://cdn1.telesco.pe/file/uXKRW1prw8KboV1q3yQPoEKIqic3YKz53lVlKQThUzJ06-Sfm9eXOdPJaMIIrzEgd2vG9XOQ9gNkDfl7XBZpdgLwEJNJ1f4YTycmM5MStzMTh1e2ujpP5PpKAQgkgZNr1ylgbGY_svqlnkg1lu_kkNOJDiY8SNDhs3PWXv5cNNWAL7p3TENr0V0n0F86-26odrluYmIhGUPQMTfDSEEBg11Kik9_eQ6allhZ-tge-Q7b4W17p0A7eaJW1r3GcjrFKCZjMqS6lRSErf1n7CnzYM3SBn0iaq34BLPzB5ZdKOjZ6M_k3yaw4HKhBXHWX9UIYdopcMJn6P1gYlV7OM6U-A.jpg"
-      },
-      "quando": "2026-12-22T21:20:23.802444+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis Esportivo Feminino Academia Corrida Conforto E Estilo",
         "preco_de": 78.9,
         "preco_por": 42.46,
@@ -615,6 +591,29 @@
         "foto": "https://cdn1.telesco.pe/file/O44iTlHJAKWSxAQ1kz0lOixv5qN_Q8ZDFLGPhbTc0dtg8t2ChG_eVKX3Qujv6xaJzdvRAbqvWTq7E_f-7HOenOIvRDdcIITbi_ZNWaqtKNAIGIVj8jsXkornAUeimhnBsKdqBu62K8g22hxnHbdreqmY2TUmO9Xa1Gw_f7J-86O33Qot8kuqvZghyV9xi33DeWgsEJMo2Z7BItqo9omT3yd4C5oo6tXOW439k0rufnOvNw0aRXzoFDqERdxDU6t9ZaFmVKbRa88NRLXd9DAE3KugcfoTXjMRjqNMwAwze5ggutfuwhmmuBnN1gam3rb7mDYBjR284Tjsq0lgSlaVWg.jpg"
       },
       "quando": "2026-12-22T18:10:26.068387+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Almofada De Gel Para Assento De Moto Com Conforto Extra",
+        "preco_de": 122.0,
+        "preco_por": 76.0,
+        "desconto": 38,
+        "cupom": "DESCONTOAQUI",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3541288404",
+      "loja": "mercadolivre",
+      "dado": [
+        "almofada-de-gel-para-assento-de-moto-com-conforto-extra",
+        "MLBU3541288404"
+      ],
+      "msg": {
+        "id": 231493,
+        "canal": "lobaopromo",
+        "texto": "VAI FICAR MAIS CONFORTÁVEL\n🏍️\nAlmofada De Gel Para Assento De Moto Com Conforto Extra\n💵\nDe R$ 122 por R$ 76 (-38%)\n🎟️\nCupom:\nDESCONTOAQUI\n👉\nhttps://meli.la/1qejNoM",
+        "foto": "https://cdn1.telesco.pe/file/uXKRW1prw8KboV1q3yQPoEKIqic3YKz53lVlKQThUzJ06-Sfm9eXOdPJaMIIrzEgd2vG9XOQ9gNkDfl7XBZpdgLwEJNJ1f4YTycmM5MStzMTh1e2ujpP5PpKAQgkgZNr1ylgbGY_svqlnkg1lu_kkNOJDiY8SNDhs3PWXv5cNNWAL7p3TENr0V0n0F86-26odrluYmIhGUPQMTfDSEEBg11Kik9_eQ6allhZ-tge-Q7b4W17p0A7eaJW1r3GcjrFKCZjMqS6lRSErf1n7CnzYM3SBn0iaq34BLPzB5ZdKOjZ6M_k3yaw4HKhBXHWX9UIYdopcMJn6P1gYlV7OM6U-A.jpg"
+      },
+      "quando": "2026-12-22T21:20:23.802444+00:00"
     },
     {
       "dados": {
@@ -661,10 +660,10 @@
     },
     {
       "dados": {
-        "nome": "Relógio Champion Elegance Masculino",
-        "preco_de": 399.0,
+        "nome": "Relógio Masculino Champion CN27670T Cor da Correia Prateado com Fundo Preto Prova D´Agua 50 Metros Minimalista",
+        "preco_de": null,
         "preco_por": 169.99,
-        "desconto": 57,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -675,12 +674,12 @@
         "MLB25469678"
       ],
       "msg": {
-        "id": 231459,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE VIVE CHEGANDO ATRASADO\n⌚\nRelógio Champion Elegance Masculino\n💵\nDe R$ 399 por R$ 169,99 (-57%) à vista\nLoja Oficial RBM Relógios no ML\n👉\nhttps://meli.la/2EHr3TY",
-        "foto": "https://cdn1.telesco.pe/file/G59vuPqIYsWEfZY4j3Eyl2sacc6rGVaz7PMqrOP_nsGnpL4BiNcmuQBIyCiTUjxI8FpcbBfqhaprJXG3Zx0hZoMiUAcqhYreZAKF4OYNr9l8HoSwkEfVT7y20ZOaL2rtxo_aeTsJUK4pX_HnhfWHcrV73X2Cyn2PE6ZJWLHx2bVI_76ceCkPLDfw3anKYhdEMrFajeaMqlPWL4C21A3NV-KsNopHHk3L3NAmLYFfrdTDbSrmcLqqzCS8DzatmkeoQlhIrGidyv1AGn12FuxqGpdDVNJle9rT8DuOFDqJIwrI3mxR1ngBJF1KEF3owiJUqGTiPM_QTtrypwuGycEu6g.jpg"
+        "id": 205535,
+        "canal": "grupodepromocoes1",
+        "texto": "⌚\nRelógio Masculino Champion CN27670T Cor da Correia Prateado com Fundo Preto Prova D´Agua 50 Metros Minimalista\n💰\nR$ 169,99 no Pix\n⌚\nCompre aqui:\nhttps://meli.la/1yPvUyS\n⏰\nNa nossa conferência às 19:35 estava esse preço. Pode variar por conta, região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/koMl6ymbaxvowKz9AhizzmFrMmHuyheK-LU_PlNllqeUs3kzvIrd9yK6-l-9WD34nNv4oeH9ueal9LVM3p3eC4pTLenubHWRyL9iDSQrCi78EULMIo0En-TmlThjCPnL4ctWmwBl9klCG8T7qqn1u-5d-T-rCuz7nvwjakzhWWZ05jL_wCtdJM-Bs2alDeIHNlFBHEY-KFl5Rg8qnIMuh8D8NKsXCvo3-DTMITmNfM9rpgqXpiPmz9ULRzbrpVFkdCcQ2jDxx4evxLruPIoV9ZtdsPvG96qgTSLNN6UppdDWAXbCDXykbhsKhPZuzAkA6ZYjeiaSkJU7NRcRdkGUZw.jpg"
       },
-      "quando": "2026-12-22T20:20:24.055613+00:00"
+      "quando": "2026-12-22T22:40:46.407589+00:00"
     },
     {
       "dados": {
@@ -724,6 +723,26 @@
         "foto": "https://cdn1.telesco.pe/file/MqT1BlIad6x2AcGdE8YAIMLNe1Hlh9NFfpOrwVcKvQE1EVnp7fzi8W52owdWAU__sl7XHm7YqDKTrCgVpKXKP_msisxbzWJ8tg6ELa6vCc0XUDWbRUXI3XTg8kYavR-IKbdzDoJZhJcZsg700-lqyFNkN9v2qtSnYTyKVsG1-ywyjkgb_Fu3ZHqeU1qnYvjYduFYmG15vfkrhIaI2I10Yd6FsWFPj2Z3wcY3-H2S_Dr3w_LXBvCEZ-xwUVppFJ6yBqFdG8h5KUpz7jxikXReWm1878LAHFAMPV_iC5vuMWZ9RgXafFblbGRI11nfTB7fkcD1q5mw7leRuY0TrGYY8Q.jpg"
       },
       "quando": "2026-12-22T16:50:25.092705+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Nivea Men Creme 4 em 1 30g",
+        "preco_de": 39.0,
+        "preco_por": 9.0,
+        "desconto": 77,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07Y29XTVQ",
+      "loja": "amazon",
+      "dado": "B07Y29XTVQ",
+      "msg": {
+        "id": 507155,
+        "canal": "ofertasdodia",
+        "texto": "💥\nNivea Men Creme 4 em 1 30g\n❌\nDe: R$39,00\n🟢\nMenor preço dos últimos 17 dias\n✅\nPor: R$9,00\n🔻\n77% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dqyIYqx\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/BtkeLzCqSUUe65lkEsQ5U92AWthyRkI47XFVQ46IABUVKNivMriWCjAHS2PMcTZUK95SkbU7O1fNj78LyTnPU8FUmm_m0-hqkGnYwnGAhRHbMJs84WEwMCL6naG9epiBRXT0RKhjc7P5EK8QijMvBtdt_2vdD2QzVZRGkan70cy98-tCoW-EJp7QN5V0Dfn3zylgT_uBJgjs9pHpmmMtjTL1xkurSH-OXW3w1nkEelEmDw_RALOUqtGYcbLniGbISicGx_LLm3AIJZzGCd44x_FoSQVE8VFvtSW6Ss_FW2GB-qCsXSnnWgBp_C8xzjHPCiOjWePIsU9BXcBckUYU2g.jpg"
+      },
+      "quando": "2026-12-22T22:40:46.407589+00:00"
     },
     {
       "dados": {
@@ -879,6 +898,52 @@
         "foto": "https://cdn1.telesco.pe/file/N06DWrCeyWdRSvOrSrOtEwj7DLuo5XOM91-QxqjcCYKKjjcvF2Y5OfyRCvFVktZZ2G8JmN79-h7YJ6YXuGGWjuE-c63jmWI6D1tKeSelpgvwXDj9pGbgoHlmdQf0UMMOyGonnLAoYrPFBgPpZ4yVCckEm11JRnx35wbxwcAVeWYhwJneWg96WnG-iA4x36JSrz2cG-4S7JbRDjFu2opDjOf5uWuqLZ4-IWViOwPbv0yg6dQdYgQogoc9SuRz6uBRkrneogn_jealgLLIM_X7zEBDIahc9SIYMYBgo77DeMOnqtTEndDeXVh6LF8O_p5ZlbRaZ9Ctzvp0kpcIkJFH7w.jpg"
       },
       "quando": "2026-12-22T22:20:25.806344+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Com 4 Ganchos Adesivos De Aço Inoxidável Fosco Preto Aikzik",
+        "preco_de": 99.0,
+        "preco_por": 34.0,
+        "desconto": 66,
+        "cupom": "SUPERPROMO35",
+        "descricao": null
+      },
+      "chave": "ml:MLB70259855",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-com-4-ganchos-adesivos-de-aco-inoxidavel-fosco-preto-aikzik",
+        "MLB70259855"
+      ],
+      "msg": {
+        "id": 231534,
+        "canal": "lobaopromo",
+        "texto": "PRA PENDURAR TEUS PANOS DE PRATO\n🪝\nKit Com 4 Ganchos Adesivos De Aço Inoxidável Fosco Preto Aikzik\n💵\nDe R$ 99 por R$ 34 (-66%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/1PF93vP",
+        "foto": "https://cdn1.telesco.pe/file/jWLbNprXyXHrHzBskM1FCfSTLSyJFY7KGN4dXYIIpWPMNy1s2pEvI9UfwPzILogbJvfFWFghGPU5lNlFC58AbnBp6PfLaqSpIo3EqLTs0w2jFn5zOn5pBvLnGv0gAv48jF4R7JtW3SeNIMreew0ZwqdhmIhyBfdtbS8hP9dqWYCgwT6cXdDAPSOuXkE2mwlYUAGjMFl1F7LAlDiCveB4nTIR-d9Nu6mQeCDGW8ECp3B8ciNMKDFqcRR__YWeqecA0FjDpAFflIaUY_KJ6MSVVlRCN1Yzp1r7PE1Ygd9uwPAEAToXzabRlYu5fdk5eRnGl-dAzlaO9K-_ioOq5O4KbQ.jpg"
+      },
+      "quando": "2026-12-22T22:40:46.407589+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Torneira de Cozinha Preta Fosca Inox Bica Alta Giratória 360° Água",
+        "preco_de": 179.0,
+        "preco_por": 68.0,
+        "desconto": 62,
+        "cupom": "SUPERPROMO35",
+        "descricao": null
+      },
+      "chave": "ml:MLB64811094",
+      "loja": "mercadolivre",
+      "dado": [
+        "torneira-de-cozinha-preta-fosca-inox-bica-alta-giratoria-360-agua-fria-com-arejador",
+        "MLB64811094"
+      ],
+      "msg": {
+        "id": 231537,
+        "canal": "lobaopromo",
+        "texto": "FOSCA É CHIQUE DEMAIS\n🚰\nTorneira de Cozinha Preta Fosca Inox Bica Alta Giratória 360° Água\n💵\nDe R$ 179 por R$ 68 (-62%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/1ALfYMF",
+        "foto": "https://cdn1.telesco.pe/file/qyl2qtcUq_cE_DdA6Vldn5yU7xn-Day5iXjMyvUDqHlVRGLyQcaOgcHbcUQIzZq58JngCE6LpsmVEAat9_jNymI-mMEHAuuBpNd5Lb6CmfruSIj-VZwYtp_CrOBV4YX3ED-eR2D7wRUZMFJEem16IUaGHP2tVo2xbPItOUNzWOILm-Srf9RFw3s6mKod7JHb0Ou-mqgQNW66Rf5M9TTU8YK2la_SWHm5vHrjQJQl6FY-tb9w-hIqLYZuiZ4S_DL6nBsZmZNTRPMfXDXAa_cK7d9_o98LGhh1UY2LrPnCApi3foDs7oo27in-UWu6yKC_WgG_J1lCZF361KQM9xzpsg.jpg"
+      },
+      "quando": "2026-12-22T22:40:46.407589+00:00"
     },
     {
       "dados": {
@@ -1103,6 +1168,26 @@
     },
     {
       "dados": {
+        "nome": "Suporte TV Fixo Universal 10\" a 71\"",
+        "preco_de": null,
+        "preco_por": 8.55,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07X43HTB5",
+      "loja": "amazon",
+      "dado": "B07X43HTB5",
+      "msg": {
+        "id": 74723,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSuporte TV Fixo Universal 10\" a 71\"\nR$ 8,55\nhttps://www.amazon.com.br/dp/B07X43HTB5?tag=bsc034-20\nPARE DE DEPENDER DO CHÃO\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/gEMD3TcXjjSZq96mke8DiB_TjEFK6O9-r5yrIDaZ3QWmg2VQkImWFn0Q06VOA7LR-7PC0ZiXZVhMa1J-i3GaWh4go0p7RhtpgeuIlmez740diPFoHGG81tHx2L7LeVyb3QvDbaf_vxRQEpYIrJoYGXh_IWSAJPcjgj-VWEDYSHdkw8NcIpXOjEuM6FG1HIJwHfmyLFKnnfDtSGwDO-gtcsmufW28WHIJAPQTU2OPsZOJNh84BSL2WOyBUlsH_Db4119Fsr0QjGyjNSOAm-NqG0BUg7p4e-McLNi9i-bNZwJUDmqoVZVaa11CNkeqPZfV94T2-WQQPsHjaS1aJV8btw.jpg"
+      },
+      "quando": "2026-12-22T22:10:19.708508+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Under Armour Tribase Reps 2",
         "preco_de": 499.0,
         "preco_por": 275.0,
@@ -1123,26 +1208,6 @@
         "foto": "https://cdn1.telesco.pe/file/lY3w6ajxMaRv-V5ScgbZI04fPot5buffniy8TS-j21P8N2_RWwxSrMpraeN9CcE1z-LcEFUUq9MHheUUR3vO68JKBrOXr5Ycujk1HdEO_kkazLLJiXRu9SJ1_MbfhHngIJUcYgeMdxCJGwHb9OOkM2QT4_Y9Sn8t3MMDLQfkKROtDsCet2oE22H9s3rkKg_7u2clWcDcmoQbduwCLvNdoZEErWYnE2ywez-7F21E1pKsDJNc06-AhAfsqWZTLLR_YVspaDHt_7c63w4QfLIqGrZPUmUDqWFzyttqtU1gGHsvFWFlgWw214PfHoEX_Wg5008Eo-MCFZajdYSXtqVBlw.jpg"
       },
       "quando": "2026-12-22T20:20:24.055613+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suporte TV Fixo Universal 10\" a 71\"",
-        "preco_de": null,
-        "preco_por": 8.55,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07X43HTB5",
-      "loja": "amazon",
-      "dado": "B07X43HTB5",
-      "msg": {
-        "id": 74723,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSuporte TV Fixo Universal 10\" a 71\"\nR$ 8,55\nhttps://www.amazon.com.br/dp/B07X43HTB5?tag=bsc034-20\nPARE DE DEPENDER DO CHÃO\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/gEMD3TcXjjSZq96mke8DiB_TjEFK6O9-r5yrIDaZ3QWmg2VQkImWFn0Q06VOA7LR-7PC0ZiXZVhMa1J-i3GaWh4go0p7RhtpgeuIlmez740diPFoHGG81tHx2L7LeVyb3QvDbaf_vxRQEpYIrJoYGXh_IWSAJPcjgj-VWEDYSHdkw8NcIpXOjEuM6FG1HIJwHfmyLFKnnfDtSGwDO-gtcsmufW28WHIJAPQTU2OPsZOJNh84BSL2WOyBUlsH_Db4119Fsr0QjGyjNSOAm-NqG0BUg7p4e-McLNi9i-bNZwJUDmqoVZVaa11CNkeqPZfV94T2-WQQPsHjaS1aJV8btw.jpg"
-      },
-      "quando": "2026-12-22T22:10:19.708508+00:00"
     },
     {
       "dados": {
@@ -1407,6 +1472,52 @@
         "foto": "https://cdn1.telesco.pe/file/Ry6CViYaAbah-rkUfCUiEzIqWni51WLthq5ZSyEQx097DYU6uYMSUaBLrQv_X6YI_zI5-IC0lJeObio3MyN5RBh93JIyjyRpabMMVyz4zghqdErpNIWOYBTs1KoBhsG1Hq0X5DCmEXIf66kHgMZCkvvGzhjPHfKNitYichF9OTJXf_c68POZByXnAEZ1Q-DAeZjX4LzgvwOLL0NOqowLUYSrbXMygHLW5ccpR6qzfZQ1F2PVIdziS0_3kRB_lxNpEOieaGdT0-_7ccrT5K24D6T2YbNQZfmqCUcrZUhne2Lgm3PmuLdvQeyY0GQ0fY6A72UBEAPS2pj3wSIps_opTA.jpg"
       },
       "quando": "2026-12-22T22:10:19.708508+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lisinha Sérum Popozuda Pós Depilação Pele Macia Pelos Finos",
+        "preco_de": 197.0,
+        "preco_por": 39.73,
+        "desconto": 80,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3934177328",
+      "loja": "mercadolivre",
+      "dado": [
+        "lisinha-serum-popozuda-pos-depilacao-pele-macia-pelos-finos",
+        "MLBU3934177328"
+      ],
+      "msg": {
+        "id": 507158,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLisinha Sérum Popozuda Pós Depilação Pele Macia Pelos Finos\n❌\nDe: R$197,00\n✅\nPor: R$39,73\n🔻\n80% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/329ZF16\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/CmTeRgUK70_Hr2W8gO7cjUmHiMiM0DRjsh6tZpH-OK797_ntwRJfydYLeze4WS7Vyc8DDTGLXtztmZakFHKZ7O1notiZ8SSzfVP3OwNESe0XG15JrtHdY7mcJRzTjummsWqUuFDg0rKkikYuOmntbGlMexBxPXXzchyFEERW62z2dZys8BvKqeWe6NGrS1iDISPCLbNvy_W2lqW3xPCq0thzsswHRm7LrSoxo2SvzZYcIk17v5SXfQySh32oycQm0eZR8de0TxTtrLygP07eRvCemksyjoes5Idt0WoG1ITsaWAJG7-jpjIYSKbQHSOkFFBOLNRg8rrYgmGzI7IrGg.jpg"
+      },
+      "quando": "2026-12-22T22:40:46.407589+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Massageador Pistola Elétrica Profissional",
+        "preco_de": 79.0,
+        "preco_por": 29.59,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3906385947",
+      "loja": "mercadolivre",
+      "dado": [
+        "massageador-pistola-eletrica-profissional-muscular-portatil",
+        "MLBU3906385947"
+      ],
+      "msg": {
+        "id": 231539,
+        "canal": "lobaopromo",
+        "texto": "DOR NAS COSTAS NÃO COMBINA COM ESSE PREÇO\n💪\nMassageador Pistola Elétrica Profissional\n💵\nDe R$ 79 por R$ 29,59 (-63%)\n👉\nhttps://meli.la/2zbvMV2",
+        "foto": "https://cdn1.telesco.pe/file/JIyusFjU2sqO6em7U9sTiSlTJ_tVBbONkjzocwyqZZyvpV1q49wmzvUDjzmAgctofmxvTdZDXbttEI0AqZEzuMciNpfprkGfsN_zM6Wd9yrqa57RraOmhhViib0DZIoxudoIAZXEuseCokrkRcaj5CaqRZmH-wEuVJgtBpapeVLeyZLDDJQrC9MrVvq3aAA3A1D4QMMSXuSqdYTJoB6VQ7ES1N3T-6wqk8VCMZXdTLYQHG4DsuAEozqvgXnbS8KvMGH_WyIzxuq59eYqBAL-UdNlzc3fuZKlIDoXFYRxM4OW5rIWRgn0px-8dQ31R1FzvCIQegA9hkvfe5USKp4XLQ.jpg"
+      },
+      "quando": "2026-12-22T22:40:46.407589+00:00"
     },
     {
       "dados": {
@@ -1800,6 +1911,29 @@
     },
     {
       "dados": {
+        "nome": "Camisa para Verão Texturizada Old Money",
+        "preco_de": 109.0,
+        "preco_por": 49.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4219145499",
+      "loja": "mercadolivre",
+      "dado": [
+        "camisa-masculina-para-vero-texturizada-calor-old-money",
+        "MLB-4219145499"
+      ],
+      "msg": {
+        "id": 507160,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamisa para Verão Texturizada Old Money\n❌\nDe: R$109,00\n✅\nPor: R$49,00\n🔻\n55% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2XDcAZj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/MNRikYDsWj2yvjBJtheqW9BiEVzyWDIXsWNZyUgYWkWmu6wQU6h408X349YyrpEVj_2A3WXZbt3oJEw-42L_Cha71Lpw_8sbm9AcBy5diwJaMMhoIG22jFNTjLvjtQu35I0GVPqDDukdc9MW36mpJfWY08I4HypnZUipvN4zOwyRgWSAbEHLZbSQfMNbKHoQMaaExPWVWSmGeKYO3Q5mvVNKBPEpNA21dxGgL9V3gD1Bfih26Ev6P8tJ7K_X-h-DifBe659uKiMyOrUruRPg10Khrozu4O-pDZc2PMG0SaaDdVE02I7zgn3jU6ZkICvnP2qXQQFV5017YtNHfeJDfw.jpg"
+      },
+      "quando": "2026-12-22T22:40:46.407589+00:00"
+    },
+    {
+      "dados": {
         "nome": "Nicho Suporte De Microondas Forno Organizador Suspenso Para Cozinha",
         "preco_de": 327.09,
         "preco_por": 179.9,
@@ -2136,138 +2270,6 @@
         "foto": "https://cdn1.telesco.pe/file/JJDjsAPqOPayYkFRElD_bgKWfPw6ztqpEqyIqeU2g1DxmSQ2NK9Lkpf1GyjU6fV0R6TxaW7PYKcb00Ur7ZGnHXsYM60IzoOv3UYa0sAUPLJze_3ENWVrbs2C6h9pw-sZWM7_CpGIGIRZGZHb9Y-ENshANgLzbdgF0SAW3oaCkK935AhoF1ubcAnnu9rnxxR9Mv-yGzVtG7GyaVCuY0pB1nqv-Lvf_w425FiEbqLeNdRnj_3uzpeNy8LYrO0O8cJeX3ZijEA3SlJX9VC8vASnGHFBGIcey6miH2J_49sHljwVcrYqqE2njxUsvwsn8-9svWKcuouf4KaHnLfBBZjNkg.jpg"
       },
       "quando": "2026-12-22T19:40:24.296803+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Oreo Biscoito Recheado Mini Original Display Com 10 Unidades De 35G",
-        "preco_de": 36.9,
-        "preco_por": 21.23,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B088RKG4M2",
-      "loja": "amazon",
-      "dado": "B088RKG4M2",
-      "msg": {
-        "id": 507148,
-        "canal": "ofertasdodia",
-        "texto": "💥\nOreo Biscoito Recheado Mini Original Display Com 10 Unidades De 35G\n❌\nDe: R$36,90\n🔴\nAcima do preço comum (R$21,23): se puder, espere\n✅\nPor: R$23,99\n🔻\n35% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dgEFj95\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/bi7wm1JIVmDr682nQUNSkS4XhDCCStPM8Dp9kEKFQdTryFCVAJo-zAA5KUSZcZTXsAoOg2zm1s-C8NXU_VnXUUEw4_wu5HaH5gyN-4CZsx4XJiEvLYzi2he6WpDy_Jx6Nte-B7GWg2DlPmig4TW3IOAzbteXVRqsvLT6OtiAEFlBjvw_glfIhLGJXg58VMEvDjiXE52QfDudaPBEb7rc6na748eklI_Y2QeBVQ_loHkXMKhZ7fXsqYb1eZcnjyFZdSEX4kpO2ecKDrbpB08Yzj3-bb18DVUEwn5WlKe7YeQN3PYzB1-pW2L94pH8iM8jlx-GIE6gZQcJaV6FG6rM5A.jpg"
-      },
-      "quando": "2026-12-22T22:30:26.308903+00:00"
-    },
-    {
-      "dados": {
-        "nome": "[Mídia Física] Horizon Zero Dawn Remastered via Amazon",
-        "preco_de": 199.0,
-        "preco_por": 87.0,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DJMLBPS1",
-      "loja": "amazon",
-      "dado": "B0DJMLBPS1",
-      "msg": {
-        "id": 506937,
-        "canal": "ofertasdodia",
-        "texto": "💥\n[Mídia Física] Horizon Zero Dawn Remastered via Amazon\n🇧🇷\n❌\nDe: R$199,00\n🟢\nMenor preço dos últimos 22 dias\n✅\nPor: R$87,00\n🔻\n56% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02utpVT6\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/LSWSRmChkqv12G_4V3Gmd2xRG62CE4tOvo650oV0F0bjJm_x9btus7tuQZ66ZCUfWDA6BQmiQMSXRkbbs9hqievqN-dSGFrmWhgD_GdD9j-SiCrGPbl6qAJsJrEyKZbEhRLjmkSyDx0YCQDzbXamvR5SGShE0_9hc949pyK9s9gZVTw3B0SHNWZa7jZRhafL_p3cX7UbPgORiN4o8_W3HNprPJv_eUOmxJN39A9YdxkBHfu2fHSUlWqezGZy5X8wrscz0TMwf8-QjqCxvHq5MGT56T0R9_Ml3oHlnhJCk4Hcio9dhOTs_45MtjkNgP6kjmnDvLKiMBBjPYroUVvcTw.jpg"
-      },
-      "quando": "2026-12-22T16:50:25.092705+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Aparador de Pelos Classic Mondial Preto/Prata Bivolt TR-01",
-        "preco_de": null,
-        "preco_por": 23.2,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB27019453",
-      "loja": "mercadolivre",
-      "dado": [
-        "aparador-de-pelos-classic-mondial-pretoprata-bivolt-tr-01",
-        "MLB27019453"
-      ],
-      "msg": {
-        "id": 241002,
-        "canal": "grupotempromo",
-        "texto": "Aparador de Pelos Classic Mondial Preto/Prata Bivolt TR-01\n🔥\nR$ 23,20\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/fRVwevfzHb?r=1",
-        "foto": "https://cdn1.telesco.pe/file/XZhv0hHDy49OGVmfsGr31v0xZVgeNNVs7uj5kZhT9tbl714Hc9skuqWBxAXvokpdwDamDRceU4_a8MGO-GVcZIoU048rbCl5ccDsiAaoaU4gbfQMIYGZXPeYlBkYefz6roDLuz1yUOaoqpivQtkPT4patY-o1Jo6UYevV6vplkM9-yzMVBHAcLKDIM0QvCgt9feAIp30DtUUj_jOqRL0qlD7H0gy3qY6PyguDOwnJHDP9_q_XKzJJS0l27DNtr7oFhAjsQXzP_1p2ckzVzbtzPwKSAWN6OJF0AElrnZCkECrPrh1-9FKQNQSeO0L58yLv6vdJPAAfHHGRULrZwblLA.jpg"
-      },
-      "quando": "2026-12-22T21:10:20.569285+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camisa Social Slim Fit",
-        "preco_de": 129.0,
-        "preco_por": 56.0,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3951803775",
-      "loja": "mercadolivre",
-      "dado": [
-        "camisa-social-masculina-slim-premium-manga-longa-curta",
-        "MLB-3951803775"
-      ],
-      "msg": {
-        "id": 507068,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamisa Social Slim Fit\n❌\nDe: R$129,00\n✅\nPor: R$56,00\n[no pix]\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1d3ci45\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/mvYiFMH2RliDmxpeXaiJAp22vqVSosxsvPzkqVen6di6vNIqfvKW6EnZl8tMDVpKMU9q7-TFogcBVR5bg18bUU9Bu45AThvRL_RynCzChfAd3LWLi_aqCyCiL3BA2BgOWyQYewKlAvC2Se5CDf24wn6zADTUWSZxH-WFFQ2MT6VJCt-ipK-wQB4dn5Udai7Lxj6e6Wm7vpozmZEXZbAsA3Koq9fntuG5Xeuws3d5znbUJ3_sKL0HJlgx7ttMBGL-k9ehLkJWcYcAh09_ZgLFwuwzQqnwePS0Sf1xWd3dgt3PfKB4Fo8zs42gAtZmgLIyjg53QtiKy9GgdvPGOfJNBw.jpg"
-      },
-      "quando": "2026-12-22T20:30:31.547537+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Esmerilhadeira Angular Corte E Desbaste 115mm 850w Makita",
-        "preco_de": 479.9,
-        "preco_por": 292.0,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4746424594",
-      "loja": "mercadolivre",
-      "dado": [
-        "esmerilhadeira-angular-corte-e-desbaste-115mm-850w-makita",
-        "MLB-4746424594"
-      ],
-      "msg": {
-        "id": 231352,
-        "canal": "lobaopromo",
-        "texto": "ESSA É A DA BOA\nEsmerilhadeira Angular Corte E Desbaste 115mm 850w Makita\n💵\nDe R$ 479,90 por R$ 292 (-39%)\n👉\nhttps://meli.la/2b7gkHb",
-        "foto": "https://cdn1.telesco.pe/file/WubKbhr-TI4wlrEbD6KT5CJNuhYWypxPoc2tV20v1IUpZwg74jkG4lBlP-0BrsYc_wUxzChOi0GPQs64HCvz12B4zWj3jDZhkJPBx6FzBTBKXJ8LSE0xvXJZLJShZwLwS8w0VpTmW-AYkqhwSUw4SUCDnOVPoyaqfNM-fxbXisfc0tv4zYdmdCwU1V_2Qugw3lzwEzshFJ22iRlyYTLdFQNXeLn2ws2BPwbFPRDkJVc_dDdIjl709iFaWuwlrf2witQofgEIyleerHTJwURBeUBBRTqIIr4utrfBKcjjZi1ogADBXhgp3zDk0Xgk8kBzlwFOm8aTUTIbIToWZXTrfg.jpg"
-      },
-      "quando": "2026-12-22T17:20:23.501257+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo De Toalhas 4 peças Tóquio Banho Altenburg",
-        "preco_de": null,
-        "preco_por": 74.92,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB50518048",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-de-toalhas-4-pecas-toquio-banho-altenburg",
-        "MLB50518048"
-      ],
-      "msg": {
-        "id": 241037,
-        "canal": "grupotempromo",
-        "texto": "4 Peças Altenburg!\nJogo De Toalhas 4 peças Tóquio Banho Altenburg\n🔥\nR$ 74,92\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/1SRJYu9C6w?r=1",
-        "foto": "https://cdn1.telesco.pe/file/SxCd42DL5MDMZw4zQMbHH-Ek78oxnUmJzMiLuK0Vnrs0t-cTYk1r4QNcv4ur3bV6WYi_SEBB1Z_zjah8-sL6DgI1bGHswF73bpdpR0SC8SqXH0_CfSljJJutwN0wIcKXGuU5BbulW4RjzpcDDy2a4XgDZ6_ufdxQ6f9I-XN7e5rwDAWu-dgCMiqGafq2AlwCYhNb3FAqOYox8ZntQ6v1O3stw_37bjXWc5tzROXWlU1eiibH-T3G9RTWz5_4iLlwISYda9YsRL76PEnXBM7D14DZz3T3Ve_ee3y0mwEZ654ZIiYK62NZwKBeNvGoAUKuwwJ887Zr57QsCmVtGvwTDQ.jpg"
-      },
-      "quando": "2026-12-22T22:30:26.308903+00:00"
     }
   ],
   "fila_postados": [
@@ -2332,7 +2334,7 @@
     "ml:MLB-6485174168": "2026-12-19T20:40:25.463506+00:00",
     "ml:MLB-3986358867": "2026-12-17T12:40:16.208586+00:00",
     "ml:MLB-5375344732": "2026-12-19T23:00:23.897442+00:00",
-    "ml:MLB-2665876730": "2026-12-19T14:40:23.916732+00:00",
+    "ml:MLB-2665876730": "2026-12-22T22:40:46.407589+00:00",
     "ml:MLB79094093": "2026-12-17T10:40:17.561562+00:00",
     "amazon:B0BLSZW19L": "2026-12-21T11:00:21.837590+00:00",
     "ml:MLB74159344": "2026-12-18T14:20:24.001191+00:00",
@@ -2353,7 +2355,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLBU5310637717": "2026-12-15T22:40:17.144266+00:00",
     "ml:MLB77714402": "2026-12-15T23:00:33.075792+00:00",
     "ml:MLB-4007383271": "2026-12-15T23:20:19.335739+00:00",
     "ml:MLB-4411313115": "2026-12-15T23:40:22.029700+00:00",
