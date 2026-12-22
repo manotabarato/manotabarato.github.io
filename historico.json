@@ -5,17 +5,17 @@
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160691,
+    "nerdofertas": 160693,
     "achadinhos": 58483,
     "ninjaofertas": 46862,
     "ofertasrelampago": 62017,
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74410,
+    "promodeal": 74411,
     "grupotempromo": 240848,
     "grupodepromocoes1": 205098,
-    "lobaopromo": 231097
+    "lobaopromo": 231099
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -401,7 +401,8 @@
     "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00",
     "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
     "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
-    "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00"
+    "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
+    "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -425,8 +426,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1344,
-      "aprovadas": 662,
+      "lidas": 1346,
+      "aprovadas": 663,
       "postadas": 4
     },
     "achadinhos": {
@@ -451,7 +452,7 @@
       "desde": "2026-12-10",
       "lidas": 4251,
       "aprovadas": 2440,
-      "postadas": 156
+      "postadas": 157
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -461,8 +462,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4674,
-      "aprovadas": 2747,
+      "lidas": 4675,
+      "aprovadas": 2748,
       "postadas": 32
     },
     "grupotempromo": {
@@ -479,17 +480,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7473,
-      "aprovadas": 3702,
+      "lidas": 7475,
+      "aprovadas": 3704,
       "postadas": 275
     }
   },
-  "ultimo_post": "2026-12-22T03:20:21.402822+00:00",
+  "ultimo_post": "2026-12-22T03:40:23.136766+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -497,101 +494,13 @@
     {
       "loja": "shopee",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Lampada Inteligente Soquete Gu10 Wifi+bluetooth Hi Geonav",
-        "preco_de": 109.0,
-        "preco_por": 28.0,
-        "desconto": 74,
-        "cupom": "LIQUIDA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3447955678",
-      "loja": "mercadolivre",
-      "dado": [
-        "lampada-inteligente-soquete-gu10-wifibluetooth-hi-geonav",
-        "MLBU3447955678"
-      ],
-      "msg": {
-        "id": 231011,
-        "canal": "lobaopromo",
-        "texto": "SUA CASA INTELIGENTE\n💡\nLampada Inteligente Soquete Gu10 Wifi+bluetooth Hi Geonav\n💵\nDe: R$109 por R$28\n*CUPOM: LIQUIDA\nresgate 30% off\nhttps://meli.la/2VmL4yF",
-        "foto": "https://cdn1.telesco.pe/file/VDz8sfQ-Tz1Nl0tWPrIdcSR5nex2J4xBVPQxGTijrNH5e0RUUxyREhmcg6ACBnNeJetRN815vyFoEywAT9-EcxqyS6lyVAmp6xs-ZQtyD26Hh6Iqs2BvM5wnNmpuuxM3yHYNtzuYIRGc6LseR5BgTvwmV7xXFOq-EBHz-5wPx-n786QVCsLbnK9XwitJC374g872tAK2zWY2U0ldYXhipY4Ta4SHpudHmD3cFdkrRkRBRP1MG8z2r_C7PvB03InS-HGVsGK6P_qJtaiMpNBme_0FqHHMVdmFpmoEEpz49duiWFbb53qkQYPyMDPgHxsiB2MAoQ-zXO6Grt74X0GX0w.jpg"
-      },
-      "quando": "2026-12-22T00:10:23.194676+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caneta Pencil Digital Para iPad Capacitiva Stylus Geonav",
-        "preco_de": 199.0,
-        "preco_por": 64.0,
-        "desconto": 68,
-        "cupom": "LIQUIDA",
-        "descricao": null
-      },
-      "chave": "ml:MLB50194648",
-      "loja": "mercadolivre",
-      "dado": [
-        "caneta-pencil-digital-para-ipad-capacitiva-stylus-geonav",
-        "MLB50194648"
-      ],
-      "msg": {
-        "id": 231013,
-        "canal": "lobaopromo",
-        "texto": "PRA ESCREVER NO SEU IPAD\n✍️\nCaneta Pencil Digital Para iPad Capacitiva Stylus Geonav\n💵\nDe R$ 199 por R$ 64 (-68%)\n🎟️\nCupom:\nLIQUIDA\nresgate 30% off\n👉\nhttps://meli.la/2Btyovw",
-        "foto": "https://cdn1.telesco.pe/file/Dxz6NPedPIKxGEK5Y-JE6iwsTy3xt1F42LcB2YlCG0M9-wZ4gkCpncZVBqJ4xNn9ZwuwHSQYpxHdceGa25v0E3PjMtRbKUxGtw8SUpCb4JQHRDKSySdViG8cyn8Wrv58f9UvotO3aJnzuvmvv6NRed1XXHu0Pje4K_V07ycmh_P1MC2u8NVlnYHjRV72Iyqo_IBOpFIyjccFkWt-U8b0So7QQvJgW_17aXwIqRResBYbYZ6nHpc01QHOqCA2qNw-DaqgJIGhXimzuL2NtKg2-BpfMYIHbJzLBpIzNdCUpUqIv9zmBmM_pDaT49Dfqnnn5n4CGUOrcOepOt3LmjaDuA.jpg"
-      },
-      "quando": "2026-12-22T00:10:23.194676+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 4 Suportes De Parede - Porta Toalha / Gancho Cabide",
-        "preco_de": 32.0,
-        "preco_por": 12.0,
-        "desconto": 62,
-        "cupom": "SUPERPROMO35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3936405736",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-suportes-de-parede-porta-toalha-gancho-cabide",
-        "MLBU3936405736"
-      ],
-      "msg": {
-        "id": 231004,
-        "canal": "lobaopromo",
-        "texto": "CHEGA DE TOALHA ESPALHADA POR AÍ\n🧖\nKit 4 Suportes De Parede - Porta Toalha / Gancho Cabide\n💵\nDe R$ 32 por R$ 12 (-63%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/1zp2QQs",
-        "foto": "https://cdn1.telesco.pe/file/qINe9DRYZdIYbWP-38IK_LMvDxr2IiPex3vba3F6luVm6laojw5hEJCQcyL7BMsnLDeqS7JWXpN_owTmgRxhC2Gjmi6CY85YkwvzLZh4cMY0aAXFNVRJtrFdF_HabaxbusY0VpULWAUlWfSbQI1OKCOoXF9OJLpVJrf5xRWmRFueDm0899XL4iwp9rwxqHaAnvKv8P308_J3iSpDws3qeX0f4OgUw_xsto0azgM9vUiAHJb4j8GnCNdcc_0rEBmuo9JMd4lc_i0cdpZcBKfZ2v0u3Dg-6-bfu2yDywu5RJ-EQQc84wu02zua2_QDjKQ4xv2zwuiu_nQVBVxuX6t1vw.jpg"
-      },
-      "quando": "2026-12-21T23:50:23.356261+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bermuda Térmica Anti Assadura com Bolso",
-        "preco_de": 66.0,
-        "preco_por": 37.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4184437127",
-      "loja": "mercadolivre",
-      "dado": [
-        "bermuda-termica-anti-assadura-esportiva-sem-costura-bolso",
-        "MLB-4184437127"
-      ],
-      "msg": {
-        "id": 506608,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBermuda Térmica Anti Assadura com Bolso\n❌\nDe: R$66,00\n✅\nPor: R$37,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1wvJ44y\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UmltlAZYf5QU0L0VXdl9j6wlnKS-FJFp95eBPICUNTm4ohbVFey8DlW86pwom5OLt04qa5jtZd-Iw66SrL9bq5y6tKU2dCmxl97gXZpOaXpSsB4aRNxR_YHmANv7RzexT5wxWl11vL4gRbqFR18Vlh6s0wWboQUTZfC-vi8bURrT7vZxec9GGWcjbxKppXpFQ55bYf_1eMfIqLdRaL0OVg3ONelPRm3ZpE8M1j9KYDd6mDO-GRAgIop4IiZwXS3rXbhae6Q-LMA0KyohaU3__nTYteN46hB0Me84SrcfEZZmhzzzxtsZcqrFyeWLPkwbpmwfbi52EqUJqtecL9GJUg.jpg"
-      },
-      "quando": "2026-12-21T23:00:29.525439+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 4 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra",
@@ -1513,29 +1422,6 @@
     },
     {
       "dados": {
-        "nome": "Caixa de Som Portátil JBL Boombox 4 Preta Bluetooth 210W RMS",
-        "preco_de": 3429.9,
-        "preco_por": 1906.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23998942849",
-      "loja": "shopee",
-      "dado": [
-        "411081274",
-        "23998942849"
-      ],
-      "msg": {
-        "id": 231073,
-        "canal": "lobaopromo",
-        "texto": "SEM MÚSICA NÃO TEM ROLÊ\n🔊\nCaixa de Som Portátil JBL Boombox 4 Preta Bluetooth 210W RMS\n💵\nDe R$ 3.429,90 por R$ 1.906,00 (-44%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/6AnYDU8mM8\nCompre aqui\n👉\nhttps://s.shopee.com.br/8fUtC4zC31?lp=aff",
-        "foto": "https://cdn1.telesco.pe/file/eApk9T8SWUl44bljFNOomq-QxmNOP7lSQleA47l1nv-_MHXXwjqTUTbkWbT1QL2cILKZZ5PxPpwOWjgkOJMFvj3KNElBxtcuRvVNtSFsPcc5GnPwwYC9zn_ZuLdtCxaey0OckEkrVNz4dNjOWKZLvmgxFX5oDjN2OMF4dBGB7b4YpF4vZmy7EbjUftbcaupdgxXd7cxkc9knSXfACbeuFzkzsHaKHrVKPERT-l4sRlF_zb1qFRABOLGoFVzL8dDgUbY_0OvmN-DxGwelED_guBuWxetY37--z5ka1riyMEADCX3mFM6Va6dEE0WzQWxicv5Pm6fzF84I6s8aFvCp8Q.jpg"
-      },
-      "quando": "2026-12-22T03:10:42.490868+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tablet Samsung Galaxy Tab S10 FE WiFi",
         "preco_de": 4799.0,
         "preco_por": 2909.0,
@@ -1556,6 +1442,29 @@
         "foto": "https://cdn1.telesco.pe/file/SgYhmsOpVrLrOlpRg2oUBfVDb21yVw4XnOh8Gd5oIICBkGVWXOIasJ-qhKTSdBIUIATWe2SNdtd_PmrerRg0o2Pbhh-rqB_uZj-shqTypCuHeJZKwaaLseGRb7F-odYnU5A_ZmUOR8dLfcIiDMVn_3Cu6wfEfKARuqteyfYjeFnsS5uqB1AgZrA5ApCzq77NLxLj86fcqQ2hyfDAUXdrAeugiShbRiXVNiNBRO3b_K8WNjKXaPsr8RT7ovfxyyoe8UqWn1VSIshfnt98cPNf49oil7IhZLqB5Pz_CkrecGMnTpN55mX1boFxbseJfBdFuOAdjnV2Q9Io2qn6zKZiYA.jpg"
       },
       "quando": "2026-12-22T01:00:47.271486+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de Som Portátil JBL Boombox 4 Preta Bluetooth 210W RMS",
+        "preco_de": 3429.9,
+        "preco_por": 1906.0,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23998942849",
+      "loja": "shopee",
+      "dado": [
+        "411081274",
+        "23998942849"
+      ],
+      "msg": {
+        "id": 231073,
+        "canal": "lobaopromo",
+        "texto": "SEM MÚSICA NÃO TEM ROLÊ\n🔊\nCaixa de Som Portátil JBL Boombox 4 Preta Bluetooth 210W RMS\n💵\nDe R$ 3.429,90 por R$ 1.906,00 (-44%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/6AnYDU8mM8\nCompre aqui\n👉\nhttps://s.shopee.com.br/8fUtC4zC31?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/eApk9T8SWUl44bljFNOomq-QxmNOP7lSQleA47l1nv-_MHXXwjqTUTbkWbT1QL2cILKZZ5PxPpwOWjgkOJMFvj3KNElBxtcuRvVNtSFsPcc5GnPwwYC9zn_ZuLdtCxaey0OckEkrVNz4dNjOWKZLvmgxFX5oDjN2OMF4dBGB7b4YpF4vZmy7EbjUftbcaupdgxXd7cxkc9knSXfACbeuFzkzsHaKHrVKPERT-l4sRlF_zb1qFRABOLGoFVzL8dDgUbY_0OvmN-DxGwelED_guBuWxetY37--z5ka1riyMEADCX3mFM6Va6dEE0WzQWxicv5Pm6fzF84I6s8aFvCp8Q.jpg"
+      },
+      "quando": "2026-12-22T03:10:42.490868+00:00"
     },
     {
       "dados": {
@@ -2276,6 +2185,75 @@
         "foto": "https://cdn1.telesco.pe/file/VMfnWglCVFjYZgw-7t3KZN8NpYoSXcyat_4y64C-0XY0OddKQ5YP9UM6tjsAYsFt7ztNOkaNxg0AOBjebqvqtjrZ3_Zjf3QSltstySlZvBBEmUsMoR77YPi68K6F7aPHm85yRIfZjw558WhNWxFVbyB5Ayl5h6FzgphjwLNHpUK1pFMqSm11sFYyLkN28A0e_sWlNM9OCBBmQzmKAMF6oBWTx5NsNYFdCc3ODmi7oPrV3KLQW1XW6tpzkAGquHNtHh4_RuFihdF4SnE5Gw09qh86nGx2JGCNgTnoeM6KMeqh9DfWz8jglK7xQEn7R4fIGqvok2IctW2Y9GKV646nIw.jpg"
       },
       "quando": "2026-12-22T00:50:25.514812+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Notebook VAIO FE16 Intel Core i5-1334U 16GB RAM 256GB SSD Tela 16\"",
+        "preco_de": null,
+        "preco_por": 4499.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB64247291",
+      "loja": "mercadolivre",
+      "dado": [
+        "notebook-vaio-fe16-intel-core-i5-1334u-windows-11-home-16gb-ram-256gb-ssd-tela-16-ips-wuxga-antirreflexo-cinza-grafite-vjfe62f11x-b1711h",
+        "MLB64247291"
+      ],
+      "msg": {
+        "id": 74411,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nNotebook VAIO FE16 Intel Core i5-1334U 16GB RAM 256GB SSD Tela 16\"\nR$ 4.499,00\nhttps://meli.la/2MzRkn9\nARQUIVOS ORGANIZADOS NUM NOTEBOOK PARA O DIA INTEIRO\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Bv3bfEQ_IsrTIVv4VmGeEIRWOmTdOY1b_ixXiqLtf1epiZ306Tgh7dRKNFLdIc-GuntZdASovICq4IuW4el5Y_gmEBudl3ab9IuHTMHzxwqVI5nBRsFPtV5ty6Ks8uzywUlMEoZHBDx51UcXVmOsHt4pAW4CKgsicAnqQDLccs5_Rf1qoQYZNdImuv7u42FwCF3PWnlTuLfF_bFId9ZFdr6nD4V0dIyM822b1Exj72IA82RAq7GEwBXQC53Ervsa5fbTX9gaq3hIU0Wo29dW5NFpBtl_KYbqcWvyDuhnQ7eehcgF_IoxPydLc5_qVZrbeVtXOGPy5bUaSrZ6xtSb9g.jpg"
+      },
+      "quando": "2026-12-22T03:40:23.136766+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cordão Pisca Pisca 50m com 500 Leds 8 Funções (2 Cores)",
+        "preco_de": null,
+        "preco_por": 68.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB80000801",
+      "loja": "mercadolivre",
+      "dado": [
+        "cordao-pisca-pisca-50m-com-500-leds-8-funcoes-branco-frio-bivolt-para-decoracao-natal-laruno",
+        "MLB80000801"
+      ],
+      "msg": {
+        "id": 231099,
+        "canal": "lobaopromo",
+        "texto": "SUA ÁRVORE TÁ PELADA E O NATAL TÁ CHEGANDO\n💡\nCordão Pisca Pisca 50m com 500 Leds 8 Funções (2 Cores)\n💵\nR$ 68,90\n🎟️\nResgate o cupom de 15% OFF no anúncio\n👉\nhttps://meli.la/2L1x291",
+        "foto": "https://cdn1.telesco.pe/file/BJe7_KbAqDjMJEDfMVhFaiBNvyjPdSYqWCkzNgIT1Q7SJRN_LgNbBRLgZaydxWt-eFLnAQcjp2dPh8IeAPkMbOykDHSxd8Iin9GTSxNgpXDj2B-h8fy4GudLpdOwrHIxftxoIah7T8agPQCQGwGTxIutSW5WvBXe6McKcVUgAWQxbihBZyV88HL_Q5TDpjKlIr-2xnGS3lYFAh4TJ0l1wUOoBx3IA75xkKwFQkqN7Yzk_2tAatxYgVLA0NlcEhFOYWgm8TsvhpN05cxklfUKeaIE9cdM7tUV3dYWStmEC8qIGBl5Kucjz2Xt0B2tQQNubIEQkInnlIkeZ-n966_TQw.jpg"
+      },
+      "quando": "2026-12-22T03:40:23.136766+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cadeira Gamer TGT Heron TC3, Preto e Vermelho, TGT-HRTC3-BLRD",
+        "preco_de": null,
+        "preco_por": 399.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58201644897",
+      "loja": "shopee",
+      "dado": [
+        "627750190",
+        "58201644897"
+      ],
+      "msg": {
+        "id": 160693,
+        "canal": "nerdofertas",
+        "texto": "➡️\nCadeira Gamer TGT Heron TC3, Preto e Vermelho, TGT-HRTC3-BLRD\n✅\nR$ 399\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/5q8wdanlzc\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/J7Q820N7zpTkB5JUI7KP1sgNMUmLL6oP-4xo2IgfZIlub6cw063Csk1VkNak2ZM4gJNfFYoDCPPK7iUyNI8En1Qs4Jwr_Xu4YEnLN2-XVvtLdLlH4idC28GzLCcm7u8gxFySuuZX5kW3xTytfLWmRuPE2uamPFf_qVhdQoBWuFYleCZT-2EQOlhMNsSaSMGqkUZ8zZVXxRrx9dtf6UXUXVFeOrDFbEP6qdsDOPEPjCZ0i1Fh3dLJLKi9xKyfOhQCDUdfQxCv-8ETL6ZMaEdhSzzZTJRJqFBBBc9JQJiZNqvTDYo0vbFhhXKB5lT5J1gfOg6yx9KY6h7pjFdngMfOug.jpg"
+      },
+      "quando": "2026-12-22T03:40:23.136766+00:00"
     }
   ],
   "fila_postados": [
@@ -2682,7 +2660,8 @@
     "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00",
     "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
     "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
-    "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00"
+    "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
+    "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00"
   },
   "threads_postadas": [
     "t01",
