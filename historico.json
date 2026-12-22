@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16069,
+    "achadosdotb": 16070,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160699,
+    "nerdofertas": 160700,
     "achadinhos": 58483,
     "ninjaofertas": 46863,
     "ofertasrelampago": 62017,
-    "ofertasdodia": 506796,
+    "ofertasdodia": 506800,
     "cupomorg": 612,
-    "tudonapromo": 115982,
-    "promodeal": 74473,
-    "grupotempromo": 240876,
-    "grupodepromocoes1": 205184,
-    "lobaopromo": 231183
+    "tudonapromo": 115987,
+    "promodeal": 74480,
+    "grupotempromo": 240881,
+    "grupodepromocoes1": 205189,
+    "lobaopromo": 231193
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -182,7 +182,7 @@
     "ml:MLB-4113792113": "2026-12-17T17:40:16.417533+00:00",
     "shopee:58268511234": "2026-12-17T18:00:23.213016+00:00",
     "ml:MLBU3357506591": "2026-12-17T18:40:23.394717+00:00",
-    "ml:MLB24028629": "2026-12-20T01:00:25.692190+00:00",
+    "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
     "shopee:55518900902": "2026-12-17T19:20:25.014090+00:00",
     "ml:MLB66140783": "2026-12-17T20:20:22.849570+00:00",
     "ml:MLB-4930586574": "2026-12-17T20:40:20.477164+00:00",
@@ -423,14 +423,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1649,
+      "lidas": 1650,
       "aprovadas": 507,
       "postadas": 7
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1352,
-      "aprovadas": 664,
+      "lidas": 1353,
+      "aprovadas": 665,
       "postadas": 4
     },
     "achadinhos": {
@@ -453,47 +453,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4311,
-      "aprovadas": 2474,
+      "lidas": 4313,
+      "aprovadas": 2476,
       "postadas": 162
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2194,
-      "aprovadas": 511,
+      "lidas": 2199,
+      "aprovadas": 514,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4737,
-      "aprovadas": 2782,
+      "lidas": 4744,
+      "aprovadas": 2788,
       "postadas": 35
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2021,
-      "aprovadas": 977,
+      "lidas": 2026,
+      "aprovadas": 979,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5064,
-      "aprovadas": 2678,
+      "lidas": 5069,
+      "aprovadas": 2680,
       "postadas": 114
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7559,
-      "aprovadas": 3751,
-      "postadas": 278
+      "lidas": 7569,
+      "aprovadas": 3756,
+      "postadas": 279
     }
   },
-  "ultimo_post": "2026-12-22T12:20:23.228562+00:00",
+  "ultimo_post": "2026-12-22T12:40:23.996711+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -501,9 +497,36 @@
     {
       "loja": "shopee",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Tênis Nike Ebernon Low",
+        "preco_de": 399.0,
+        "preco_por": 149.99,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6361231831",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-nike-ebernon-low-masculino",
+        "MLBU6361231831"
+      ],
+      "msg": {
+        "id": 231193,
+        "canal": "lobaopromo",
+        "texto": "ESSE DA NIKE NÃO TEM ERRO\n👟\nTênis Nike Ebernon Low\n💵\nDe R$ 399 por R$ 149,99 (-62%) no Pix\n👉\nhttps://meli.la/1siFtcu",
+        "foto": "https://cdn1.telesco.pe/file/hmmaRpyFUVp5b9bRXgpOZXYiMnb7Te_zMWqaITaNX2M6DxkM2nDIG3LkIkAaPqHPFg7koU5FomPsSLqkbF_ctAbw-rKVnYXmUSoGY8QUQxe4rYHAHe_6TbAwGtKLIvFU3bwxmLikhkMJm45bXqm3g90PrUKkNSo_FoTxGuSWz7-c5J9DSOAQ2VLR-5tc6MrLUMXHIHCeD61nk1QjQyu3eaAKvnL4X_8FNUU3MjLB46MT5bmFLsdBWxb-j5pj1kPdeO33SCt8Z5jX2xyljKymjEy9Y-jWMpvc3yron7dfyeUT7wum9l5XeB2ZeToP_-7rZJ0ili-97UQT4LhrvrIuGw.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
+    },
     {
       "dados": {
         "nome": "Perfume Magnético Masculino Midnight Blue Attraction 100 Ml",
@@ -684,29 +707,6 @@
         "foto": "https://cdn1.telesco.pe/file/rHS-AP1Y6FV8PRickA3ZsFKlS9OlXe2o7igtLcBe8pn6iWS3JEPIqZ7b9nbJXuHNQR9YVDZB20fdYf2px-E_aRh9qidrpYaKTalgIzEJZZYHnRuWgZa4zkiaKg74x53_4GNDymhamMq_lno0-7JERJNr_yeg-h1ALWDiV7H74UgDuWILcw762NyxkQOO6FIe6i6fqMLYHSRM9VRLGc2gzJ7xN6mYLFg7uJpO1U9PLUHt0-MQMTDHBs2wIn4pWsE7ODvAk_cWyPezfdiv8eW5g8UOyWJQKNOZKuFn0389qNo9Dqu0gJc4ajCSWi-SB-v4zlrVqiGr3Lxl3a7DGexPbA.jpg"
       },
       "quando": "2026-12-22T12:20:23.228562+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Loja Oficial Jean Paul Gaultier no ML",
-        "preco_de": 588.0,
-        "preco_por": 419.0,
-        "desconto": 29,
-        "cupom": "MELI5L",
-        "descricao": null
-      },
-      "chave": "ml:MLB34379269",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-75-ml-masculino",
-        "MLB34379269"
-      ],
-      "msg": {
-        "id": 115980,
-        "canal": "tudonapromo",
-        "texto": "IDEAL PROS DIAS QUENTES\nLoja Oficial Jean Paul Gaultier no ML\nPerfume Jean Paul Gaultier Le Beau Paradise Garden EDP 75ml\n💵\nDe R$588 por R$419\n🛒\nhttps://meli.la/1NY4Yf1\n🏷️\nUse o cupom\nMELI5L",
-        "foto": "https://cdn1.telesco.pe/file/Trjy5tGhoVCOt1wVUPUxtWLxcoDEO4dzXXMtKH-qY7FVaH90ljDnIkxhy3tM4v1S6JKNkrU-T4coXAjolZC6F0abzBZU7LyM058TWoSSfv8Aj_L-IHExHU1wrp8O6-HRcPzVfEB8bY1QQDZwQJ48IYWobTL0EOg2JVm26yPIDU8RjaSJ1ThQXeDoyxFUy7oQlVSyJEKdSFz8idRWbXAfbEe3taK_HENBoAeRdAnUUlbN-aAfn5LV3T9U1JbRzu9uHp2srbf5mEFIRFXpGKu0cVf5iAsLYrC-vqBQvMg8eMCs8u0CVIoKCMmfS82iG7nKDa6LtKsUZL6O7TbsoG0L2g.jpg"
-      },
-      "quando": "2026-12-22T12:30:25.474426+00:00"
     },
     {
       "dados": {
@@ -894,6 +894,29 @@
     },
     {
       "dados": {
+        "nome": "Jaqueta Para Homem Rowers Inverno Manga Longa",
+        "preco_de": 249.99,
+        "preco_por": 82.49,
+        "desconto": 67,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2368250849",
+      "loja": "mercadolivre",
+      "dado": [
+        "jaqueta-para-homem-rowers-inverno-manga-longa",
+        "MLBU2368250849"
+      ],
+      "msg": {
+        "id": 506800,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJaqueta Para Homem Rowers Inverno Manga Longa\n❌\nDe: R$249,99\n✅\nPor: R$82,49\n🔻\n67% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2hqEWFM\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/hTJLVdZawWq5nZ8jL_e9yrQXfdL2xIcBNtmK1AcKrFDAYuxHX5VVTUzf3fgh_1YT-Rq5gPq6DQopoR9Dd5Txvkqh0rGDUtFTP9SLZQe8rQCs38a5i1h3wFHFUuYAzQYTFrazEHDe2TreARvqE73rcBzCSefFRiCe6Nyt_bTWMDbyH73Eh4vhQ5UhWfCl4oYpMdmszdmm9WTxV2vC8jdqIG1HEhiOUFOAESYkGPK1T-bOI-igDDZTjU0JDNeHxplXmzyUrSKwitWgH4bBIuc-9w3KYsxnq7bCiFz3fSVkZRCl55MfEgbq4nKhBGzYOhsUp3BwjjU_3_TLvrz8lMdUEw.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
+    },
+    {
+      "dados": {
         "nome": "Basic Whey 1kg Growth Supplements Sabor Chocolate",
         "preco_de": 104.0,
         "preco_por": 69.0,
@@ -997,6 +1020,29 @@
         "foto": "https://cdn1.telesco.pe/file/ZLmqh-zBTSxbQT5yMAMP3cjcHVB4NRiN1EOQSrLwuYH3D8ZJ7hdjbOmadz4zYwOWpp36DBF16KEJkQSQt7HxjfHB2LlyBoCPmPZmuA4LrqZY9CrPtLdpvHvmiFd-6odwvj1kUFQOm98CyASx7n4iPiHjTE3eMt6Qn-O9CHw-t2FI10Eym1oLu3LY-nkxz2YVyrltJ2ffac5F2cUQey_gPuvwi3i3yo67QxMwayUPYkRRiqeSfgsoDL5opES0MTIUerowdOM5VZiv9NrXbgdhZVvYqi-kCof5y9ZboTd54fEcHdJCrEdV02xMxlTIxOs3Eele8-TZaTLOCrojt_Lr3w.jpg"
       },
       "quando": "2026-12-22T11:50:26.096524+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Controle Gamer Thrustmaster Heart Com Antidrift",
+        "preco_de": null,
+        "preco_por": 213.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-7853176478",
+      "loja": "mercadolivre",
+      "dado": [
+        "game-control-thrustmaster-heart-com-antidrift-preto",
+        "MLB-7853176478"
+      ],
+      "msg": {
+        "id": 160700,
+        "canal": "nerdofertas",
+        "texto": "➡️\nControle Gamer Thrustmaster Heart Com Antidrift\n✅\nR$ 213\n😱\n😱\n🛒\nhttps://meli.la/2eeuxYv\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/Wp9IRlhtOr9fAlTSbO5CPuPsztscwnpccYWu3cc5iryFffCzjTQefGEUjXnqhkwq2AEQjgCWVVUEGN4CBaQHkJkfaFBxVrhzK5lT3yLJRo443gx9ftImoR7DiQNv3W-gDwYwZd1Tv_CkepISVtIZTp4jtz6xNah0wCPHwsupwWeynrwnDBdOenmDHjl6lcRXZSwpFOyJP75tRD10YvKpHkGlhtDjZb0f6O-aYgI-PnJtJVHvSrtORskbLcpfJ5i6IP9ubMQWwlyHEU1aEE7RLmWnGXCTj4cPDPl0vWAWj0hKHt6tuRwSqybac31ME2iYzqWd3Qxe4MUVaNUtLK35Mw.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
     },
     {
       "dados": {
@@ -1350,6 +1396,29 @@
     },
     {
       "dados": {
+        "nome": "Mulheres com Deus - 365 Dias de Fé - Devocional",
+        "preco_de": 40.24,
+        "preco_por": 16.9,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:41158748466",
+      "loja": "shopee",
+      "dado": [
+        "482840775",
+        "41158748466"
+      ],
+      "msg": {
+        "id": 506797,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMulheres com Deus - 365 Dias de Fé - Devocional\n❌\nDe: R$40,24\n✅\nPor: R$16,90\n🔻\n58% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/4qIBFqrtQN?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/UTeXe0wijYrT-Qv87jEVVNBLx-DK-BXCKA7OU6opKauxeGapZVjWlOM0FpLn7jGw1cPN-iyPSvJNmbs5ZjBArxNoszmWyos19VmDM4kP3nLNKKoVrUaYaP3fn9kgGNqt2rMHuESoycdTjRwhm2nxwH8vpRVpPbeIvbS_1jf9t9Six0aurtRya57WcxWMgYmg7V3si47dL_FcK1iR-a1Th2Ng2jaoJzydhuO3eBnPXOmmsSIYkS5uEVvvmm4JPQU29khSZoZjS0il4rP1g0hgxS3BlyuXr9fW2o2Ap8-v0OTPJq67Can74wiR4Ld6DwOGIIz6HpewbAWx6f_QqEOGTA.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smartphone Motorola Moto G37 5G 64GB Rosa",
         "preco_de": null,
         "preco_por": 854.0,
@@ -1459,6 +1528,29 @@
     },
     {
       "dados": {
+        "nome": "Short GKD Sem Costura Zero Transparência",
+        "preco_de": null,
+        "preco_por": 24.74,
+        "desconto": null,
+        "cupom": "LEVEAGORA",
+        "descricao": null
+      },
+      "chave": "ml:MLB-6258109596",
+      "loja": "mercadolivre",
+      "dado": [
+        "short-gkd-sem-costura-na-frente-zero-transparncia-original",
+        "MLB-6258109596"
+      ],
+      "msg": {
+        "id": 74477,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nShort GKD Sem Costura Zero Transparência\nR$ 24,74\nhttps://meli.la/1ABLrrg\nUse o código: LEVEAGORA ou VOLTAAQUI\nTREINO SEM TRANSPARÊNCIA NENHUMA\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/iXStbRw9DC4AOffCP_uRcAV09_Xbq-bhb8LlldiRRI-JstcGajnX5LtjDA5OWzvHveQboSrUMQ8VLDOADDfrX2plAbHFHKVQf0kE3rzYXjSbSlN_zk_aGW7lXL49bVEmrz8Bnn_Mo7GK3NDBHrHOoZJTV7h1Ezeu2ptNcZm0qkBT6zA1LEDL3TQ2IxNJImnIDw8SD8cgynjiHGTmY4UOwfxf0zm8FPpl4QCpUQUNcd867g1gbRApUyAGfTwQSo2kiDEMfITZRtHjTmt49CpbHtPuEmuTErEZ-rYMTQD3D1sOj1l1R3p8ErKXOMFUa7rK_1aSJ2OtnfG75N9Ye0yimQ.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Jean Paul Gaultier Divine Couture Edp 50ml Feminino",
         "preco_de": 799.0,
         "preco_por": 639.0,
@@ -1477,29 +1569,6 @@
         "canal": "grupodepromocoes1",
         "texto": "ÚLTIMO LANÇAMENTO DO JEAN PAUL\nPerfume Jean Paul Gaultier Divine Couture Edp 50ml Feminino\n❌\nDe R$ 799\n🔥\nPor R$ 639 em 10x\n🏷\nUse o cupom:\nMELI5L\nLoja Oficial Jean Paul Gaultier no ML:\nhttps://meli.la/1q92dJR\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
         "foto": "https://cdn1.telesco.pe/file/Z0sD-e7kI9IKfoed4_4wQvAyfqwXBEnhZw8_-h5W4Q2Myad_9nsVKyzMLLsTte9v_P9wENiwe7oBx5JnDWWGTlkOFN7L_x3x_MCYKjqNZGG179920ZQ1qskev1TV3ye0cjlqzTp7MZpvvlaci7R6UDrtuVGmH9t2vfIUixgImcPHMEVNhpsHcOsYNhowaKrbS2Ekay21weENfHU_e0fFxKudvuGzchYniB7p1pFjieYGV8W5JW6xKj63DazxrI8E0uNZOwTvCJegzpIjK8RX_0awBYUUU9ijaxaZJovbTM-g6sSoihxIhtwLuO_dCqKSJYGXTOM3M9gr2TIpws7r7Q.jpg"
-      },
-      "quando": "2026-12-22T12:20:23.228562+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Short Gkd Zero Transparência",
-        "preco_de": 39.0,
-        "preco_por": 24.0,
-        "desconto": 38,
-        "cupom": "LEVEAGORA",
-        "descricao": null
-      },
-      "chave": "ml:MLB-6258109596",
-      "loja": "mercadolivre",
-      "dado": [
-        "short-gkd-sem-costura-na-frente-zero-transparncia-original",
-        "MLB-6258109596"
-      ],
-      "msg": {
-        "id": 205157,
-        "canal": "grupodepromocoes1",
-        "texto": "CADÊ AS RATINHAS DE ACADEMIA\nShort Gkd Zero Transparência\n❌\nDe R$ 39\n🔥\nPor R$ 24\n🏷\nUse o cupom:\nLEVEAGORA\nou VOLTAAQUI\nLoja Oficial GKD no ML:\nhttps://meli.la/2bkKDAT\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/jAmDpLeNtWGrSCWpHsBePdJkaG6qkR0UA0uo0mi853AYVHYx0tAx5d-d7-ZhfI_Lhvt7hRBbg8W-zHkRUDs_nUHFbNj9PhE0R_IaNJXzAMVafW2ZWIajlGTi67Z8x2aNVRTQo_mHHJmAVmrLfPlS4B1D8_UMlHPYi6Y5rd09z2jB4c0eG3mS8SSrD-78I0uZ_FMW8QPmODnf_AT6r53JpGLyui4M0fWEdY5W5nSSt2-TeRCa4p-1D6NxwC8gDL-NX9k9q1M8wa_0jHX84dwofSVUyX3kt00X3pXYp8qlSyOBNvOSw7WOg1kiXPrsMFjRVQp4qmk4M_oGUIhl8_AJ5A.jpg"
       },
       "quando": "2026-12-22T12:20:23.228562+00:00"
     },
@@ -1706,6 +1775,29 @@
     },
     {
       "dados": {
+        "nome": "Ventilador Mallory Coluna Éolo 40cm Cor Da Estrutura Preto Cor Das Pás",
+        "preco_de": 311.96,
+        "preco_por": 184.8,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB25554105",
+      "loja": "mercadolivre",
+      "dado": [
+        "ventilador-mallory-coluna-eolo-40cm-cor-da-estrutura-preto-cor-das-pas-grafite-diametro-40-cm-6-pas",
+        "MLB25554105"
+      ],
+      "msg": {
+        "id": 231184,
+        "canal": "lobaopromo",
+        "texto": "JÁ VAI TE AJUDAR NESSE CALOR\n💨\nVentilador Mallory Coluna Éolo 40cm Cor Da Estrutura Preto Cor Das Pás\n💵\nDe R$ 311,96 por R$ 184,80 (-41%) em 12x\n👉\nhttps://meli.la/1qQqrhv",
+        "foto": "https://cdn1.telesco.pe/file/VBH-Lr_ihsmekfeq_vliwK0nCiTcGCKMWZZSlId3NU_ZQAVV5I__VoE11R1AUFMmDer_Ht9yukgUBTRrxHMbh_AR6MPNkbwKmXwln1RQYM0gp2GAd8Qy0Wy9Ifa1brO1OYhdPeJ-XEpirYHWhw-b6LURCCp0DwoMycs89MzsKPY4HSbho5uZ0X-7Jg20rIx9NxiuhPGQhWXWkm7OKT1wTkunA2BiCLR1RaX0_kqvLmMzYNqwh8aGGJNrRjmqQDP_0VzhfF_y6XfxzKzZDnHIiiQI_FlR6ZAj_FIqC-rIK5_ytMS7wh1_KNQG5H9xvwjMLXRh_aUQCVcXHtixnvtaRA.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo De Toalhas Tóquio G3 5 Peças Branco Altenburg",
         "preco_de": 169.0,
         "preco_por": 92.0,
@@ -1749,6 +1841,52 @@
         "foto": "https://cdn1.telesco.pe/file/O5t9xhuJt-i1XhWYgQ9tHgnEcoRpUmXzXvDgarfRL0hh5m5mV0qm9J-nPNCtS5ppc43desUWdgLpVLIsMVw8_bPoePIMbZdK4dZimh3lxRfpzWdgyvBwnUOr6UA574mZXycLPgP9HHwU3jPJtiQZEqofKpuVt9YG3hhyuRGTcz2yyFLwp80lHzBmYjGYCxu1LpOAQEq6t1U0eJ_P6GSHELxFNsqwQy6B74xYaWRldMHZEkFfYok-mWvNRSXxaIFDMxcA4ql7v2pyRQlGRSmLixLfidsG1tuJqzGJxxpe09gzWhoMdOi_wpt3tVw3OptRXJQ0MZJbUea7xan6ShdHGg.jpg"
       },
       "quando": "2026-12-22T12:10:23.379436+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartwatch Samsung Galaxy Watch 8 40mm Prateado",
+        "preco_de": null,
+        "preco_por": 1061.08,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB52053574",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartwatch-samsung-galaxy-watch-8-40mm-prateado-com-bluetooth-e-wi-fi",
+        "MLB52053574"
+      ],
+      "msg": {
+        "id": 74479,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartwatch Samsung Galaxy Watch 8 40mm Prateado\nR$ 1.061,08\nhttps://meli.la/1Cv9Sut\nTREINO E ROTINA NO CONTROLE\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/XG72ZBSg-TfzNU1CffcRY7DXdzjIGS59HMEE1HsxDlcQO3oSD3yUgfrbhVeJxEJCYKRRoAxYQyXjZ6vSSAn5ppw6QrOnSf_vKvqqT2WD3Ne-UeccAeVHcCZE9tRYCgkbdh6xoaaRIMU1xEBsk2ZoL8ciPNt1wVf3-VNoYZDcmu84W2kviDqkiLcorjGnW-yU6fNcQeIMpt0y8EUhWv4SXdMWslw9BBCbEdTo-q-JLxgVv2s948QbQ8-R08Kw3FGovLRJt2yMd7FdEKZtGlUKNPdC9v36AAA3MlH1bl5-bkkI7l6SCr1LtS-naRrf9INLuQNcWNNefrcmenFsggPGMg.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Micro-ondas Electrolux Branco 23L Efficient ME23B",
+        "preco_de": 699.0,
+        "preco_por": 420.0,
+        "desconto": 40,
+        "cupom": "MELI5L",
+        "descricao": null
+      },
+      "chave": "ml:MLB19617679",
+      "loja": "mercadolivre",
+      "dado": [
+        "micro-ondas-electrolux-branco-23l-efficient-me23b",
+        "MLB19617679"
+      ],
+      "msg": {
+        "id": 205187,
+        "canal": "grupodepromocoes1",
+        "texto": "AGORA FICOU FÁCIL ESQUENTAR A MARMITA\nMicro-ondas Electrolux Branco 23L Efficient ME23B\nDe R$ 699 Por R$ 420 no pix\n💥\nUse o cupom:\nMELI5L\n⚠️\nLoja oficial no ML:\nhttps://meli.la/2LBgjBg\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/NMgY2h7xV8hFU6_nhqzlvXUmljFpG4Obekq5v91YPQz40F8u3ruTcYQ-EFcS96TnN4gQoFQqmkgIkc5-9SWtWwJmD5fmAieUTGE8i8s-UITWJkX9fMkEh3WJZOVC6VfpXp2EIAOxL7Zahz3NXfvhqB2YipCWIwH_jTLlva6Edd4jNXB_eMRjFfpd0gg-0ebrd-vzDkI_bw_TwSlKwEYctpMVKSv4X-ikAnJcZ58oItzv_BI_mJy012ShuOamThaBxPWpCS5BNBzuy0geFBH5r6NL2wX6NK0mGsu_jqYlWuBYY3pnIBqLskIBOLIVVs5281T7ZgMe1eZXmmkkxFfbyw.jpg"
+      },
+      "quando": "2026-12-22T12:40:23.996711+00:00"
     },
     {
       "dados": {
@@ -1976,23 +2114,26 @@
     },
     {
       "dados": {
-        "nome": "Britânia Panificadora, Multipane, 550W, Branco, 110v, Metal e Plástico",
-        "preco_de": 792.0,
-        "preco_por": 426.0,
-        "desconto": 46,
+        "nome": "Calça Linho Social Casual (5 cores)",
+        "preco_de": null,
+        "preco_por": 45.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B076XY1QRQ",
-      "loja": "amazon",
-      "dado": "B076XY1QRQ",
+      "chave": "ml:MLB-4282750307",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-linho-masculino-social-casual-cbolsos-tecido-premium",
+        "MLB-4282750307"
+      ],
       "msg": {
-        "id": 506737,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBritânia Panificadora, Multipane, 550W, Branco, 110v, Metal e Plástico\n❌\nDe: R$792,00\n✅\nPor: R$426,00\n[no pix]\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00SWk6Ys\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/R8UQkRuYHHajQVRv6bzE-SyS60VxnSpnIx1HZwfQ6PnQpwRG1r9UpR26VOTRhM-yPvqpJWt5II2HqTb7mDEUa6muxTrrXcrGpXlX6THyiA616S9-wYIgQAShZr27zzofTnnPMa1YH1s7UiDiWAsT0ZYdMMz8O-s3Vx0NRuBPzv8OM3RjG421fP8rsboYgjOzSyf5h_OfzFFrM4A8_t4vuEDkcRUqEyWJA8VYVif6b_KE8jB4-FiqYZcEZ2Cw6DtacKelzSbCG9DQRd8suxxa20yxpru5N4uG6QKK3ZIlntkpClzscZgR2aHjwfFxI7MKK7Vr1oVVVCF9cquDJR1ywA.jpg"
+        "id": 115987,
+        "canal": "tudonapromo",
+        "texto": "JÁ TO PREPARADO PRO RÉVEILLON\nCalça Linho Social Casual (5 cores)\n💵\nR$45\n🛒\nhttps://meli.la/1Se6GJj",
+        "foto": "https://cdn1.telesco.pe/file/fu-fTa1BtfnOSl6Km98oXYsE1dZouOVKIwfDVXZ8qea4Nw88la_bVPVuSTE6mFmzjIGbaazxs-N90nQ8EnUmuPSIctuQZSc-0zLduPEkPDBid1lJEzubrdubCwe-AQikVx6J3_mNkBuRndyL0LV9MOalm0hpBZuv_s0S8GzO4TEfKtoVxfsPH0KoBvc6BbH3hYGIVbd2sseJArNtDhVNzjUWQLAMi_cH5exkwsr6QiToARytfQFfK3zyv2RuxFhidg8jUDoKKzR37JJbDXaJHkGuLD4RVsUOwVkDNUjwa6L2pEP7C7sGKY_R-7u6v9m5j8tttGmi3cL5PZCNXW97zQ.jpg"
       },
-      "quando": "2026-12-22T10:50:24.538567+00:00"
+      "quando": "2026-12-22T12:40:23.996711+00:00"
     },
     {
       "dados": {
@@ -2016,6 +2157,26 @@
         "foto": "https://cdn1.telesco.pe/file/rAubR6RTcOJQDoInWSwX1zAn5o2BraDHofTH62mE5t1D0EOPL_cTdjy-GcufqgNSSmQyYeOiFqDWhCXIksGX4eG5Ee6lKdrQj_1Xq-b-zL93w1rSxBXPwi_R6dmVYkUPgUXoX9MeL9RcIYXYU9_lGzFP943-rMjJYZHjpKkA9P6jMQYS_JkDQpD2-9cUHnrjKk7Dhp1fehRVxncRk4m_Nc3ENlhCQ513GDRHxvdBfstBIDKUXdmjrbZvSqMRaeAmXWUcrQVqqzdaY_619UHfPkJRZKMsWvAna6N7JaVAvkBMr4BNQPN6W6w7KWKyeleTpDNvbA0nh-ZfWljGJo--iw.jpg"
       },
       "quando": "2026-12-22T10:40:21.314913+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Britânia Panificadora, Multipane, 550W, Branco, 110v, Metal e Plástico",
+        "preco_de": 792.0,
+        "preco_por": 426.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B076XY1QRQ",
+      "loja": "amazon",
+      "dado": "B076XY1QRQ",
+      "msg": {
+        "id": 506737,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBritânia Panificadora, Multipane, 550W, Branco, 110v, Metal e Plástico\n❌\nDe: R$792,00\n✅\nPor: R$426,00\n[no pix]\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00SWk6Ys\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/R8UQkRuYHHajQVRv6bzE-SyS60VxnSpnIx1HZwfQ6PnQpwRG1r9UpR26VOTRhM-yPvqpJWt5II2HqTb7mDEUa6muxTrrXcrGpXlX6THyiA616S9-wYIgQAShZr27zzofTnnPMa1YH1s7UiDiWAsT0ZYdMMz8O-s3Vx0NRuBPzv8OM3RjG421fP8rsboYgjOzSyf5h_OfzFFrM4A8_t4vuEDkcRUqEyWJA8VYVif6b_KE8jB4-FiqYZcEZ2Cw6DtacKelzSbCG9DQRd8suxxa20yxpru5N4uG6QKK3ZIlntkpClzscZgR2aHjwfFxI7MKK7Vr1oVVVCF9cquDJR1ywA.jpg"
+      },
+      "quando": "2026-12-22T10:50:24.538567+00:00"
     },
     {
       "dados": {
@@ -2122,161 +2283,6 @@
         "foto": null
       },
       "quando": "2026-12-22T11:40:22.793623+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Lava-Roupas em Pó Omo Puro Cuidado 2kg",
-        "preco_de": 35.53,
-        "preco_por": 23.99,
-        "desconto": 32,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HD2DR2YP",
-      "loja": "amazon",
-      "dado": "B0HD2DR2YP",
-      "msg": {
-        "id": 231148,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE NÃO QUER ROUPA COM CHEIRO DE ESQUECIDA\n🧺\nLava-Roupas em Pó Omo Puro Cuidado 2kg\n💵\nDe R$ 35,53 por R$ 23,99 (-32%)\n👉\nhttps://amzlink.to/az049LRmfQ4O2",
-        "foto": "https://cdn1.telesco.pe/file/mEqjzS4q3-xWYl798ZdbxaONQej6D_6Op-TEKoY3eBtGNjv64IMoTcadumgcrOQeT9uZdRFiQmnRapx4p1-kSC1rc6KV7khpMuGL8NWdgNWunbMjQ_cz7zjgm-HUVaDNboq4UUWS2KD4YUdWYmFnQ2DDGEBM72p3GBIJcwS1C--gKUe6_1W5HBycEyyTMNQsOd5RyoQSoyAa0uTS2xZ65MuEK89tOmPcQYK4F3zYbwDO5P72E_k4GQV8KWdBpaJvZuvKCxxv55y-V88T5QTb75s7vPGJOp96RAziS_DpyNuIXeOeg62UJCLcTbx5oqPMnA18dtsoDsZ2C81HTFDG1A.jpg"
-      },
-      "quando": "2026-12-22T11:40:22.793623+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122",
-        "preco_de": null,
-        "preco_por": 1388.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58270550521",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "58270550521"
-      ],
-      "msg": {
-        "id": 506773,
-        "canal": "ofertasdodia",
-        "texto": "💥\nVolante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122\n✅\nPor: R$1.388,00\n🟢\nMenor preço dos últimos 17 dias\n🎟\nResgate o cupom no link abaixo! aqui:\nhttps://s.shopee.com.br/3LTNPvfZS4?lp=aff\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9fNPi3EdYz?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rYL9FZADFNwHu96L28pZ0YHk5EvvMl2tMc7UwG1qEWvpzsuf1VM6IBfC7pq1fV-5ofYPDFq5ROLWTWqAasF46BqP9R57Dk7N2KajgydesCpjDYtffnV-uimQHEkXU3hM0wNkJPxdrKUH4OnNcaCVL6xbMR0Sl1SS0tsBUIzan8aTYmILo9BYZES3f2E-zMbkzBlO_E9M6zIVW7A_ut7vE4FKl0E7cUWxeyq4wSAAjnLjmwaSeLo39SLUIj_ctUsrwtkMStr3Jh7h8wnivC7Z4OdSTE3wR74DcTy2ptY3XQa6d9Nly1zCT1fXeTk7wXSObTR_JpmtdCnybl-K4PMjOA.jpg"
-      },
-      "quando": "2026-12-22T11:50:26.096524+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml",
-        "preco_de": 149.95,
-        "preco_por": 91.17,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58221688546",
-      "loja": "shopee",
-      "dado": [
-        "1614205847",
-        "58221688546"
-      ],
-      "msg": {
-        "id": 506784,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 2x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml\n❌\nDe: R$149,95\n✅\nPor: R$91,17\n🔻\n39% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9KkaaaMPQw?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-22T12:10:23.379436+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Talheres 30 Peças Inoxidável Faqueiro",
-        "preco_de": 99.0,
-        "preco_por": 69.3,
-        "desconto": 30,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3957198585",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-talheres-30-pecas-jogo-de-talheres-inoxidavel-faqueiro",
-        "MLBU3957198585"
-      ],
-      "msg": {
-        "id": 231135,
-        "canal": "lobaopromo",
-        "texto": "CHEGA DE COMER DE GARFO EMPRESTADO\n🍲\nKit Talheres 30 Peças Inoxidável Faqueiro\n💵\nDe R$ 99 por R$ 69,30 (-30%)\n👉\nhttps://meli.la/1cX8WwZ",
-        "foto": "https://cdn1.telesco.pe/file/aQ7moCcm-6hG1U9rhmQ6ymcKidPgElwLWo65NrZHnF446psTxkCE97CI__ykU_tWQ7EcQYT6sJWPx0c_-XupJx8SZBt6aWZ6eNf9m7kV6G2lXtPHmriKE19efAu7YJbFiDUsjULYa4Y9Ox94lkPByPw8cWls-zEMvBhCk51TRdlNPxMZajv1MB4PfXI5cgtSa8afCzlpIferF3joYc89YX1zYaCQhE_P01EOAZmQXCmV1yS1zxdAhLCWrNOywixTB1exODTvVsUj6tgJz9n0x7LiH6aG-t634LWMbMqTruO9l0p3mbS48r30nvWqIe6XhnLZXO8_MwEmquLSB4PoZg.jpg"
-      },
-      "quando": "2026-12-22T11:00:24.621621+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Assine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS",
-        "preco_de": 581.0,
-        "preco_por": 366.0,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CDR1SKHR",
-      "loja": "amazon",
-      "dado": "B0CDR1SKHR",
-      "msg": {
-        "id": 506746,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKIT COM PANELAS DE QUALIDADE É TRAMONTINA\n❌\nDe: R$581,00\n✅\nPor: R$366,00\n🔻\n37% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0gWK1Fap\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\n⚡️\nProdutos em ALTA\n👇🏼\nhttps://cupom.cc/Ijoj1SbP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/aXQv_kYuGQbLFgZh4BnHmqlWSl5w4zZW7aDrE404_pGx5bD5XYMYQdzyJL_shy9Vs0WCD8KNx7Pkf5C-gQM_klRu6v4H0Do1lqZv-zKEdxJHEJ-r7Dy8gxIjFGUS9McyCOSE9QFNz6_1T4pad_4G0zbnK0sWMV_S1JNm3UpZ6z05Gs153NX0dluvrnuRIlPjgWmMvp1UYPFwqQCS20U-8j85DL61fwVxuXFqQEMES2dOlrhyPUQZhOSQCIhCeKvQTu-KmXoXM_ObwZLiWlgMwmiP5pWGp1ahc8QnVwHNy-ubwy8HMqu9-ZSmYym16YLePc3eDH_HvPJWPrRWu_zoWQ.jpg"
-      },
-      "quando": "2026-12-22T11:00:24.621621+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 10 Pares Meia Soquete Invisível Algodão Mash",
-        "preco_de": null,
-        "preco_por": 39.65,
-        "desconto": null,
-        "cupom": "MELICOMPRAS",
-        "descricao": null
-      },
-      "chave": "ml:MLBU772984894",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-10-pares-meia-invisivel-soquete-algodao-confortavel-mash",
-        "MLBU772984894"
-      ],
-      "msg": {
-        "id": 74473,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit 10 Pares Meia Soquete Invisível Algodão Mash\nR$ 39,65\nhttps://meli.la/2poLC6y\nUse o código: MELICOMPRAS ou POUPEMELI ou BARATOAGORA\nPÉS LEVES O DIA INTEIRO\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/uma5xKnpx-_O50kRsIWKLoK8V4QqpGKZpW9Wq6ILzC7iTeg8ezvjfhYaFHnTU1-PqsM9dhUj8EW9xw-0wAbVkIymGTys8EPFrccc0YqLKbAT8Xptx3d2dgKl1C5RGGh62rkIqmeshoTn-tAc51KEnuyr5nksjdk8mB07ViGLFuLq-C_BnAPqShLn18DPD2wpoh7POMpGCx8yuxzsn_-8VN3LyQ6szxPlwPeeB8AMzSvd4Px_mGPtE45gFHJta5HAUm12XQJixee5VlAkKlqq1lnT4qKVBN8H0KF5RmqC9KPss8rz1pEhwdJ_gyBEJVaRRzH-79L792MhOqXOVLQbqA.jpg"
-      },
-      "quando": "2026-12-22T12:30:25.474426+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Micro-ondas Electrolux Efficient 20L Branco",
-        "preco_de": null,
-        "preco_por": 405.0,
-        "desconto": null,
-        "cupom": "MELI5L",
-        "descricao": null
-      },
-      "chave": "ml:MLB76780230",
-      "loja": "mercadolivre",
-      "dado": [
-        "micro-ondas-electrolux-efficient-20l-branco-funcao-descongelar-e-receitas-pre-programadas-me20b",
-        "MLB76780230"
-      ],
-      "msg": {
-        "id": 74469,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMicro-ondas Electrolux Efficient 20L Branco\nR$ 405,00\nhttps://meli.la/2KbsHyy\nUse o código: MELI5L\nCOZINHA PRONTA EM MENOS TEMPO\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/QPKnE6AsTcUiUKBsd9UoDr260q_LgHn-uulUa_spePdkzcN03GKSJQGjdHrKfw5eMgXomqClEQ7c7DwgmGW9iiN_2Rv1vuyoCw9H5heJAiqT5hamsPhNwUXCVoTNl4UG0GSeLbxxaYYP1MhgMZlCX6x4iqnJLPyv_kbOdE8GxoYqP9Iow4e0K1sTw3ikVceZM3vGc6N6XAt9sqzCTHVFO4X5dmoPQVjKpuenjj08PmSTNCGMaK4NT1Wbv5y5jCuV4BLUjfikzqDfnEt5M3bs0BQQfNGqsQZeq0qFSw9TdUn80N1HecjGoDDYkJfbRdEmBQJm6XlwJYQeP3aiPNsszg.jpg"
-      },
-      "quando": "2026-12-22T12:30:25.474426+00:00"
     }
   ],
   "fila_postados": [
@@ -2465,7 +2471,7 @@
     "ml:MLB-4113792113": "2026-12-17T17:40:16.417533+00:00",
     "shopee:58268511234": "2026-12-17T18:00:23.213016+00:00",
     "ml:MLBU3357506591": "2026-12-17T18:40:23.394717+00:00",
-    "ml:MLB24028629": "2026-12-20T01:00:25.692190+00:00",
+    "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
     "shopee:55518900902": "2026-12-17T19:20:25.014090+00:00",
     "ml:MLB66140783": "2026-12-17T20:20:22.849570+00:00",
     "ml:MLB-4930586574": "2026-12-17T20:40:20.477164+00:00",
