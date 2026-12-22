@@ -12,9 +12,9 @@
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74416,
+    "promodeal": 74417,
     "grupotempromo": 240848,
-    "grupodepromocoes1": 205098,
+    "grupodepromocoes1": 205099,
     "lobaopromo": 231113
   },
   "postados": {
@@ -64,7 +64,6 @@
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
-    "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
     "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
     "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00",
@@ -403,7 +402,8 @@
     "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
     "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00",
     "shopee:23395023935": "2026-12-22T04:00:25.818223+00:00",
-    "amazon:B0GTRNTYDH": "2026-12-22T04:20:22.444296+00:00"
+    "amazon:B0GTRNTYDH": "2026-12-22T04:20:22.444296+00:00",
+    "shopee:23998942849": "2026-12-22T04:40:19.928873+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -463,8 +463,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4680,
-      "aprovadas": 2751,
+      "lidas": 4681,
+      "aprovadas": 2752,
       "postadas": 32
     },
     "grupotempromo": {
@@ -475,23 +475,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4978,
-      "aprovadas": 2638,
+      "lidas": 4979,
+      "aprovadas": 2639,
       "postadas": 112
     },
     "lobaopromo": {
       "desde": "2026-12-10",
       "lidas": 7489,
       "aprovadas": 3715,
-      "postadas": 276
+      "postadas": 277
     }
   },
-  "ultimo_post": "2026-12-22T04:20:22.444296+00:00",
+  "ultimo_post": "2026-12-22T04:40:19.928873+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": null
@@ -499,32 +495,13 @@
     {
       "loja": "amazon",
       "categoria": "academia"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Caixa de Som Portátil JBL Boombox 4 Preta Bluetooth 210W RMS",
-        "preco_de": 3429.9,
-        "preco_por": 1906.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23998942849",
-      "loja": "shopee",
-      "dado": [
-        "411081274",
-        "23998942849"
-      ],
-      "msg": {
-        "id": 231073,
-        "canal": "lobaopromo",
-        "texto": "SEM MÚSICA NÃO TEM ROLÊ\n🔊\nCaixa de Som Portátil JBL Boombox 4 Preta Bluetooth 210W RMS\n💵\nDe R$ 3.429,90 por R$ 1.906,00 (-44%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/6AnYDU8mM8\nCompre aqui\n👉\nhttps://s.shopee.com.br/8fUtC4zC31?lp=aff",
-        "foto": "https://cdn1.telesco.pe/file/eApk9T8SWUl44bljFNOomq-QxmNOP7lSQleA47l1nv-_MHXXwjqTUTbkWbT1QL2cILKZZ5PxPpwOWjgkOJMFvj3KNElBxtcuRvVNtSFsPcc5GnPwwYC9zn_ZuLdtCxaey0OckEkrVNz4dNjOWKZLvmgxFX5oDjN2OMF4dBGB7b4YpF4vZmy7EbjUftbcaupdgxXd7cxkc9knSXfACbeuFzkzsHaKHrVKPERT-l4sRlF_zb1qFRABOLGoFVzL8dDgUbY_0OvmN-DxGwelED_guBuWxetY37--z5ka1riyMEADCX3mFM6Va6dEE0WzQWxicv5Pm6fzF84I6s8aFvCp8Q.jpg"
-      },
-      "quando": "2026-12-22T03:10:42.490868+00:00"
-    },
     {
       "dados": {
         "nome": "Versace Crystal Noir Eau de Toilette 30ml Perfume Feminino",
@@ -2192,10 +2169,10 @@
     },
     {
       "dados": {
-        "nome": "Kit 4 Cafés Especiais em Grãos Coffee+ 250g cada",
-        "preco_de": 119.0,
+        "nome": "Loja oficial da Amazon",
+        "preco_de": null,
         "preco_por": 80.73,
-        "desconto": 32,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -2203,12 +2180,12 @@
       "loja": "amazon",
       "dado": "B0CJT5FJ97",
       "msg": {
-        "id": 231108,
-        "canal": "lobaopromo",
-        "texto": "4 CAFÉS PRA NINGUÉM ACORDAR DE MAU HUMOR\n☕\nKit 4 Cafés Especiais em Grãos Coffee+ 250g cada\n💵\nDe R$ 119 por R$ 80,73 (-32%) no Pix ou 84,98 até 2x\n👉\nhttps://amzlink.to/az0rINRwp20c4",
-        "foto": "https://cdn1.telesco.pe/file/hG-F9q-ECDPnmupIO4bez8Rs6tm9dVjkekLPqWHhpZxYvt_TxS9CIyyZPvgCrFB5nVNEbqyYBg5j30iiIkRCqdC4M3vJeMTFHNKWl2JC9RQXiNMu8pqbkMwuUEZ6tQBzI9vbWVH8IR5rUajy5FWOfdB2JuRoJLSFmGfs9fmn2LNx2pQ4ZXhQknx73eKe3pm4dluVG-OyLCv2BlwPtUOIzXWenm0wjpWUGV1gGIZXU0Lk2BIrEW2DI6KtpPRQj8gLDkRgJAy7p8lElKZGkd3eqrQjinitYjdayP09xtFBAD-B-pzqb6Gh0-ahoUFjffb49p4fbZFIZFbkwv5GWfAWag.jpg"
+        "id": 205099,
+        "canal": "grupodepromocoes1",
+        "texto": "CAFÉ ESPECIAL\n☕\nKit 4 Pacotes Café Especial Torrado e Moído Coffee Mais 100% Arábica (4x250g)\n🔥\nPor R$ 80,73\nLoja oficial da Amazon:\nhttps://cacadordelinks.com.br/p/7l907wa4\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/aGMsm4dO_SSkbhVjfaOtgZpBxewYi1junoUBN3X2jQzEXidDtmBxf9XubAd6wzy5YOx6Jx1734URGm7T9ibolySQQKw36ljpXMcyeFe_TKrrZfWK5uHka6n5-rPSOdAbtvE1szKrTXU08LBmwr0ukBozdPu3wZTin6bQcjA7wH4zMPGv_kb5731lFxn9bgRKWLK2yVNo7tbkNmBn_AKUmmOy1KuzwbrRVZvxRopeQOSpeljsAQPEOuOKy8Xm3CB2QV39KSl29ZDc5sHkAEMrWlw8D8Tba_jZ9IRHB-oEtkbh9_AvA3FgJfC2rR0W2pFU5t7fsF-IDSBnB3JzyUf9zA.jpg"
       },
-      "quando": "2026-12-22T04:00:25.818223+00:00"
+      "quando": "2026-12-22T04:40:19.928873+00:00"
     },
     {
       "dados": {
@@ -2333,7 +2310,6 @@
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
-    "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
     "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
     "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00",
@@ -2657,7 +2633,8 @@
     "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
     "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00",
     "shopee:23395023935": "2026-12-22T04:00:25.818223+00:00",
-    "amazon:B0GTRNTYDH": "2026-12-22T04:20:22.444296+00:00"
+    "amazon:B0GTRNTYDH": "2026-12-22T04:20:22.444296+00:00",
+    "shopee:23998942849": "2026-12-22T04:40:19.928873+00:00"
   },
   "threads_postadas": [
     "t01",
