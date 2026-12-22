@@ -2,9 +2,17 @@
 # Pode editar à vontade pelo próprio GitHub (ícone de lápis). Vale na próxima rodada.
 
 amazon_tag: manotabarato-20
+amazon_tags:                        # tag por canal, para ver no painel de onde veio a venda (11/12)
+  x: manotabarato-20
+  tg: manotabarato-tg-20
+  site: manotabarato-site-20
 shopee_afiliado_id: "18365211432"   # usado enquanto a Open API da Shopee não sai
 ml_afiliado:                        # do link gerado no portal de afiliados do Mercado Livre
   matt_word: manotabarato
+  matt_words:                       # etiqueta por canal (criadas 22/12 no Administrador de etiquetas)
+    x: manotabaratox
+    tg: manotabaratotg
+    site: manotabaratosite
   matt_tool: "61327151"
 
 # Lojas que o bot converte (true = liga, false = desliga)

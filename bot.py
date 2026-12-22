@@ -331,8 +331,10 @@ def resolver_link(url):
     return None
 
 
-def link_afiliado(asin):
-    return f"https://www.amazon.com.br/dp/{asin}?tag={CONFIG['amazon_tag']}"
+def link_afiliado(asin, canal=None):
+    # tag por canal (x, tg, site...) para saber de onde veio a venda; sem tag do canal usa a geral
+    tag = (CONFIG.get("amazon_tags") or {}).get(canal) or CONFIG["amazon_tag"]
+    return f"https://www.amazon.com.br/dp/{asin}?tag={tag}"
 
 
 # ---- Shopee
@@ -556,9 +558,11 @@ def resolver_ml_na_pagina(url, nome):
     return slug, mlb
 
 
-def link_ml(slug, mlb):
+def link_ml(slug, mlb, canal=None):
     ml = CONFIG["ml_afiliado"]
-    afiliado = f"?matt_word={ml.get('matt_word', '')}&matt_tool={ml['matt_tool']}"
+    # etiqueta por canal (criadas no Administrador de etiquetas do ML); sem etiqueta do canal usa a geral
+    word = (ml.get("matt_words") or {}).get(canal) or ml.get("matt_word", "")
+    afiliado = f"?matt_word={word}&matt_tool={ml['matt_tool']}"
     if mlb.startswith("MLB-"):  # anúncio avulso
         return f"https://produto.mercadolivre.com.br/{mlb}-{slug}-_JM{afiliado}"
     tipo = "up" if mlb.startswith("MLBU") else "p"
@@ -602,11 +606,12 @@ def produto_da_mensagem(msg, nome=""):
     return None
 
 
-def link_final(loja, dado):
+def link_final(loja, dado, canal=None):
+    """canal: "x", "tg" ou "site" (rastreio de vendas por origem)."""
     if loja == "amazon":
-        return link_afiliado(dado)
+        return link_afiliado(dado, canal)
     if loja == "mercadolivre":
-        return link_ml(*dado)
+        return link_ml(*dado, canal=canal)
     return link_shopee(*dado)
 
 
@@ -1284,7 +1289,7 @@ def montar_thread(item, candidatas, agora):
         linhas.append(linha)
         if conf.get("cupom"):
             linhas.append(f"🎟 Cupom: {conf['cupom']}")
-        linhas.append(f"👉 {link_final(c[2], c[3])}")
+        linhas.append(f"👉 {link_final(c[2], c[3], 'x')}")
         texto = "\n".join(linhas)
         if tamanho_x(texto) > 280 and frase:
             texto = texto.replace(frase + "\n\n", "")
@@ -1550,7 +1555,7 @@ def atualizar_vitrine(candidatas, agora):
             continue  # reprovada e o canal não mandou de novo depois disso
         if not e or e.get("reprovada_em"):
             try:
-                link = link_final(loja, dado)
+                link = link_final(loja, dado, "site")
             except Exception as erro:
                 log(f"    vitrine: sem link para {chave} ({erro})")
                 continue
@@ -1632,6 +1637,10 @@ def gerar_site(agora=None):
             continue
         shutil.copy2(PASTA_THUMBS / e["thumb"], PASTA_SAIDA / "thumbs" / e["thumb"])
         d = e["dados"]
+        try:  # refaz o link com a etiqueta do site (entradas antigas guardavam a geral)
+            e["link"] = link_final(e["loja"], e["dado"], "site")
+        except Exception:
+            pass
         ofertas.append({
             "nome": d["nome"], "de": d.get("preco_de"), "por": d["preco_por"], "off": d.get("desconto"),
             "cupom": d.get("cupom"), "loja": e["loja"], "link": e["link"], "foto": "thumbs/" + e["thumb"],
@@ -1760,12 +1769,13 @@ def rodada(teste=False):
                 continue  # não deu pra abrir a página: fica guardada e tenta depois
             dados = dados_conferidos(dados, conf)
         try:
-            link = link_final(loja, dado)
+            link = link_final(loja, dado, "x")
+            link_tg = link_final(loja, dado, "tg")
         except Exception as e:
             log(f"  Falha ao gerar o link de {chave}: {e}")
             continue
         texto = montar_post(dados, link, msg["texto"], loja)
-        legenda_tg, botao_tg = montar_post_telegram(dados, link, loja)
+        legenda_tg, botao_tg = montar_post_telegram(dados, link_tg, loja)
         chamada = chamada_x()
         if teste:
             print("-" * 40)
