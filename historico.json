@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16055,
+    "achadosdotb": 16056,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160689,
+    "nerdofertas": 160690,
     "achadinhos": 58483,
     "ninjaofertas": 46862,
     "ofertasrelampago": 62017,
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74408,
+    "promodeal": 74409,
     "grupotempromo": 240848,
     "grupodepromocoes1": 205098,
-    "lobaopromo": 231083
+    "lobaopromo": 231090
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -62,7 +62,6 @@
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
-    "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
@@ -401,7 +400,8 @@
     "ml:MLB25943491": "2026-12-22T01:40:23.251065+00:00",
     "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00",
     "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
-    "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00"
+    "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
+    "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -419,14 +419,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1635,
+      "lidas": 1636,
       "aprovadas": 503,
       "postadas": 7
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1342,
-      "aprovadas": 660,
+      "lidas": 1343,
+      "aprovadas": 661,
       "postadas": 4
     },
     "achadinhos": {
@@ -461,8 +461,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4672,
-      "aprovadas": 2746,
+      "lidas": 4673,
+      "aprovadas": 2747,
       "postadas": 32
     },
     "grupotempromo": {
@@ -479,17 +479,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7459,
-      "aprovadas": 3695,
-      "postadas": 274
+      "lidas": 7466,
+      "aprovadas": 3700,
+      "postadas": 275
     }
   },
-  "ultimo_post": "2026-12-22T03:00:27.094606+00:00",
+  "ultimo_post": "2026-12-22T03:20:21.402822+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": null
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -497,6 +493,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
@@ -740,6 +740,49 @@
     },
     {
       "dados": {
+        "nome": "Amiibo Princesa Peach via Shopee",
+        "preco_de": 249.0,
+        "preco_por": 100.0,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58221968665",
+      "loja": "shopee",
+      "dado": [
+        "1859059069",
+        "58221968665"
+      ],
+      "msg": {
+        "id": 506607,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAmiibo Princesa Peach via Shopee\n✈\n❌\nDe: R$249,00\n✅\nPor: R$100,00\n[no pix]\n🔻\n60% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5frHLZ9bMz?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/mDhobkoLDfkteVmvhdRwPq88lCu268KTqifUMY5nAPegnrNS0VpPH-5qUI309193PxWarYgvieu1PSbF0YqEMM0EAZLWglphODkWADQmsGoo2VjF1aU0WY0MhLu7mp86yUdZn713PSe5M3zmzjJKD9YXVFy25S415e21JnkqSlwTsVv7uvROo1TdcTQo9HNxqKFPpvEu99jVwgYNYGaKwyqxfvEWmDQe4nFAJJ7hzR3_Gxr08iwitvvunrNmbTjswEjupIq55YVZhOUFM6kye_Mf1LqSJElZP4-kED-xReEgPtmqsCzpJe3K7shZ3IgUwbgCLeNPp-CkS8ORNGiW3w.jpg"
+      },
+      "quando": "2026-12-21T23:00:29.525439+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Simulador de corridas realista e online",
+        "preco_de": 399.9,
+        "preco_por": 139.9,
+        "desconto": 65,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09C4T66X3",
+      "loja": "amazon",
+      "dado": "B09C4T66X3",
+      "msg": {
+        "id": 16019,
+        "canal": "achadosdotb",
+        "texto": "🎮\nGran Turismo 7 PS5 Standard por R$ 139,90\n📉\n70% OFF\nDe R$ 399,90\nR$ 119,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/5oj\n✨\nSimulador de corridas realista e online\n✨\nAmpla variedade de carros para colecionar e personalizar\n✨\nGráficos impressionantes na PS5\n✖️\nExige conexão online constante para muitos modos\n✖️\nProgressão pode ser lenta para alguns jogadores",
+        "foto": "https://cdn1.telesco.pe/file/cU2Wn_L5xBhfaecQty-BJlQbIxtzR-JZMSdfO1cRoCPbq687PESTSV1hU0EwwpAVDhj_Ln-g2_IHkRQSh5G8FiERzzqbzLpB2c7SaTQEKLy_BfXjUAywuWiftmvEvGVqh93-0en-k06KZrIaCzaklO88Zf1k-3Ehr3rRYlqCW4Lnlylmav87p1S-o5hgbuhcN1fduiU61Xa8i1ycI7zhsj2zhOPrwa0VcFIFQKk3jsFZG_rgoxFDCrsGZPNqu9TAkxYyPPs8B-xIXCwW3SHOQ1wNNVpc_S3uI_YVxMRVdI7mjFg3z46iFztn76b5frpcza78rceFuvqseQC-V0igWA.jpg"
+      },
+      "quando": "2026-12-21T23:00:29.525439+00:00"
+    },
+    {
+      "dados": {
         "nome": "Lampada Inteligente Soquete Gu10 Wifi+bluetooth Hi Geonav",
         "preco_de": 109.0,
         "preco_por": 28.0,
@@ -786,46 +829,26 @@
     },
     {
       "dados": {
-        "nome": "Amiibo Princesa Peach via Shopee",
-        "preco_de": 249.0,
-        "preco_por": 100.0,
-        "desconto": 60,
-        "cupom": null,
+        "nome": "Kit 4 Suportes De Parede - Porta Toalha / Gancho Cabide",
+        "preco_de": 32.0,
+        "preco_por": 12.0,
+        "desconto": 62,
+        "cupom": "SUPERPROMO35",
         "descricao": null
       },
-      "chave": "shopee:58221968665",
-      "loja": "shopee",
+      "chave": "ml:MLBU3936405736",
+      "loja": "mercadolivre",
       "dado": [
-        "1859059069",
-        "58221968665"
+        "kit-4-suportes-de-parede-porta-toalha-gancho-cabide",
+        "MLBU3936405736"
       ],
       "msg": {
-        "id": 506607,
-        "canal": "ofertasdodia",
-        "texto": "💥\nAmiibo Princesa Peach via Shopee\n✈\n❌\nDe: R$249,00\n✅\nPor: R$100,00\n[no pix]\n🔻\n60% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5frHLZ9bMz?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/mDhobkoLDfkteVmvhdRwPq88lCu268KTqifUMY5nAPegnrNS0VpPH-5qUI309193PxWarYgvieu1PSbF0YqEMM0EAZLWglphODkWADQmsGoo2VjF1aU0WY0MhLu7mp86yUdZn713PSe5M3zmzjJKD9YXVFy25S415e21JnkqSlwTsVv7uvROo1TdcTQo9HNxqKFPpvEu99jVwgYNYGaKwyqxfvEWmDQe4nFAJJ7hzR3_Gxr08iwitvvunrNmbTjswEjupIq55YVZhOUFM6kye_Mf1LqSJElZP4-kED-xReEgPtmqsCzpJe3K7shZ3IgUwbgCLeNPp-CkS8ORNGiW3w.jpg"
+        "id": 231004,
+        "canal": "lobaopromo",
+        "texto": "CHEGA DE TOALHA ESPALHADA POR AÍ\n🧖\nKit 4 Suportes De Parede - Porta Toalha / Gancho Cabide\n💵\nDe R$ 32 por R$ 12 (-63%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/1zp2QQs",
+        "foto": "https://cdn1.telesco.pe/file/qINe9DRYZdIYbWP-38IK_LMvDxr2IiPex3vba3F6luVm6laojw5hEJCQcyL7BMsnLDeqS7JWXpN_owTmgRxhC2Gjmi6CY85YkwvzLZh4cMY0aAXFNVRJtrFdF_HabaxbusY0VpULWAUlWfSbQI1OKCOoXF9OJLpVJrf5xRWmRFueDm0899XL4iwp9rwxqHaAnvKv8P308_J3iSpDws3qeX0f4OgUw_xsto0azgM9vUiAHJb4j8GnCNdcc_0rEBmuo9JMd4lc_i0cdpZcBKfZ2v0u3Dg-6-bfu2yDywu5RJ-EQQc84wu02zua2_QDjKQ4xv2zwuiu_nQVBVxuX6t1vw.jpg"
       },
-      "quando": "2026-12-21T23:00:29.525439+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Simulador de corridas realista e online",
-        "preco_de": 399.9,
-        "preco_por": 139.9,
-        "desconto": 65,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09C4T66X3",
-      "loja": "amazon",
-      "dado": "B09C4T66X3",
-      "msg": {
-        "id": 16019,
-        "canal": "achadosdotb",
-        "texto": "🎮\nGran Turismo 7 PS5 Standard por R$ 139,90\n📉\n70% OFF\nDe R$ 399,90\nR$ 119,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/5oj\n✨\nSimulador de corridas realista e online\n✨\nAmpla variedade de carros para colecionar e personalizar\n✨\nGráficos impressionantes na PS5\n✖️\nExige conexão online constante para muitos modos\n✖️\nProgressão pode ser lenta para alguns jogadores",
-        "foto": "https://cdn1.telesco.pe/file/cU2Wn_L5xBhfaecQty-BJlQbIxtzR-JZMSdfO1cRoCPbq687PESTSV1hU0EwwpAVDhj_Ln-g2_IHkRQSh5G8FiERzzqbzLpB2c7SaTQEKLy_BfXjUAywuWiftmvEvGVqh93-0en-k06KZrIaCzaklO88Zf1k-3Ehr3rRYlqCW4Lnlylmav87p1S-o5hgbuhcN1fduiU61Xa8i1ycI7zhsj2zhOPrwa0VcFIFQKk3jsFZG_rgoxFDCrsGZPNqu9TAkxYyPPs8B-xIXCwW3SHOQ1wNNVpc_S3uI_YVxMRVdI7mjFg3z46iFztn76b5frpcza78rceFuvqseQC-V0igWA.jpg"
-      },
-      "quando": "2026-12-21T23:00:29.525439+00:00"
+      "quando": "2026-12-21T23:50:23.356261+00:00"
     },
     {
       "dados": {
@@ -849,29 +872,6 @@
         "foto": "https://cdn1.telesco.pe/file/UmltlAZYf5QU0L0VXdl9j6wlnKS-FJFp95eBPICUNTm4ohbVFey8DlW86pwom5OLt04qa5jtZd-Iw66SrL9bq5y6tKU2dCmxl97gXZpOaXpSsB4aRNxR_YHmANv7RzexT5wxWl11vL4gRbqFR18Vlh6s0wWboQUTZfC-vi8bURrT7vZxec9GGWcjbxKppXpFQ55bYf_1eMfIqLdRaL0OVg3ONelPRm3ZpE8M1j9KYDd6mDO-GRAgIop4IiZwXS3rXbhae6Q-LMA0KyohaU3__nTYteN46hB0Me84SrcfEZZmhzzzxtsZcqrFyeWLPkwbpmwfbi52EqUJqtecL9GJUg.jpg"
       },
       "quando": "2026-12-21T23:00:29.525439+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 4 Suportes De Parede - Porta Toalha / Gancho Cabide",
-        "preco_de": 32.0,
-        "preco_por": 12.0,
-        "desconto": 62,
-        "cupom": "SUPERPROMO35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3936405736",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-4-suportes-de-parede-porta-toalha-gancho-cabide",
-        "MLBU3936405736"
-      ],
-      "msg": {
-        "id": 231004,
-        "canal": "lobaopromo",
-        "texto": "CHEGA DE TOALHA ESPALHADA POR AÍ\n🧖\nKit 4 Suportes De Parede - Porta Toalha / Gancho Cabide\n💵\nDe R$ 32 por R$ 12 (-63%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/1zp2QQs",
-        "foto": "https://cdn1.telesco.pe/file/qINe9DRYZdIYbWP-38IK_LMvDxr2IiPex3vba3F6luVm6laojw5hEJCQcyL7BMsnLDeqS7JWXpN_owTmgRxhC2Gjmi6CY85YkwvzLZh4cMY0aAXFNVRJtrFdF_HabaxbusY0VpULWAUlWfSbQI1OKCOoXF9OJLpVJrf5xRWmRFueDm0899XL4iwp9rwxqHaAnvKv8P308_J3iSpDws3qeX0f4OgUw_xsto0azgM9vUiAHJb4j8GnCNdcc_0rEBmuo9JMd4lc_i0cdpZcBKfZ2v0u3Dg-6-bfu2yDywu5RJ-EQQc84wu02zua2_QDjKQ4xv2zwuiu_nQVBVxuX6t1vw.jpg"
-      },
-      "quando": "2026-12-21T23:50:23.356261+00:00"
     },
     {
       "dados": {
@@ -1383,6 +1383,26 @@
     },
     {
       "dados": {
+        "nome": "Controle DualSense Edição Adamantium Wolverine",
+        "preco_de": null,
+        "preco_por": 489.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HF1XHJ4X",
+      "loja": "amazon",
+      "dado": "B0HF1XHJ4X",
+      "msg": {
+        "id": 16038,
+        "canal": "achadosdotb",
+        "texto": "🎮\nControle DualSense Edição Adamantium Wolverine\n📉\n18% OFF\nR$ 489,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t70\n✨\nResposta tátil imersiva\n✨\nGatilhos adaptáveis para sensação de força\n✨\nMicrofone integrado para chat online\n✖️\nPreço elevado (R$ 489,99)\n✖️\nDisponibilidade limitada por ser edição especial",
+        "foto": "https://cdn1.telesco.pe/file/eMIJwrWOEB5cUxm26vwHehcRUzo_7lmevqf7iZsTyh07TkTLB5eNTBdM8dRwXlQ1dME7mjJaVrKlgd7GRS2SF3LmnD8uY9ajeJy7k5jZyrONRfTzdRN9BIP2-ncuit-1KVmsqzBB6lT86atwmbGa7TP-GiAGyCAbDHGxDk9iuMGN5CZkMmvTdsNkSwVOMpimZoSxukJaZUPuDoZ8Fda8cucrrYBtoNSwQUogz7FeJkV50iRKQarhfMvun_bCparZfosWw2AWY7BkGVav5ElV62ukVRWp2tfUeBTeiBrL_auayf3IPVUvzTft9pwlPyLGcWBFUmZnAv3DleL06E_jZA.jpg"
+      },
+      "quando": "2026-12-22T00:30:24.680603+00:00"
+    },
+    {
+      "dados": {
         "nome": "Processador de Áudio Digital Automotivo Stetsom STX2448",
         "preco_de": null,
         "preco_por": 273.06,
@@ -1403,26 +1423,6 @@
         "foto": "https://cdn4.telesco.pe/file/ISAZOXycW5tDVHpWMHK-sRHxRq1ikLTWmnY8VQhh1OIbT5oi7xd4M8issr9Ce8yGmLZk-m8xaQVS2Bk0UM4fTuY27i7JOuffnOjzrxxvfN_269ZIQBmxHdDs26OiUnn5ZMLHd2pJiBgplLFXeJ36ejecgVvboRINmEh53abIsYrRJaJw6if7H37LgEVPbTr1lwOQKHKH7L6pYluN7iRSJIOP5fnjCLBGltqzUpeJBPAaW2se7tRkx-Ho34c8BLo1q3osJ1AQgnHqHRpNhSPpfHgHTua15jcBwk8OB50J6mpA583AfxGZxHR7CTzZwgH3R5G2YK7QXnigEW5Mlpx1Wg.jpg"
       },
       "quando": "2026-12-22T01:40:23.251065+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle DualSense Edição Adamantium Wolverine",
-        "preco_de": null,
-        "preco_por": 489.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HF1XHJ4X",
-      "loja": "amazon",
-      "dado": "B0HF1XHJ4X",
-      "msg": {
-        "id": 16038,
-        "canal": "achadosdotb",
-        "texto": "🎮\nControle DualSense Edição Adamantium Wolverine\n📉\n18% OFF\nR$ 489,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t70\n✨\nResposta tátil imersiva\n✨\nGatilhos adaptáveis para sensação de força\n✨\nMicrofone integrado para chat online\n✖️\nPreço elevado (R$ 489,99)\n✖️\nDisponibilidade limitada por ser edição especial",
-        "foto": "https://cdn1.telesco.pe/file/eMIJwrWOEB5cUxm26vwHehcRUzo_7lmevqf7iZsTyh07TkTLB5eNTBdM8dRwXlQ1dME7mjJaVrKlgd7GRS2SF3LmnD8uY9ajeJy7k5jZyrONRfTzdRN9BIP2-ncuit-1KVmsqzBB6lT86atwmbGa7TP-GiAGyCAbDHGxDk9iuMGN5CZkMmvTdsNkSwVOMpimZoSxukJaZUPuDoZ8Fda8cucrrYBtoNSwQUogz7FeJkV50iRKQarhfMvun_bCparZfosWw2AWY7BkGVav5ElV62ukVRWp2tfUeBTeiBrL_auayf3IPVUvzTft9pwlPyLGcWBFUmZnAv3DleL06E_jZA.jpg"
-      },
-      "quando": "2026-12-22T00:30:24.680603+00:00"
     },
     {
       "dados": {
@@ -1495,6 +1495,26 @@
     },
     {
       "dados": {
+        "nome": "I2GO, Carregador Portátil (Power Bank), Pocket, 5000mAh, Não Necessita Cabos, Modelo USB-C",
+        "preco_de": null,
+        "preco_por": 97.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CKK4XLTB",
+      "loja": "amazon",
+      "dado": "B0CKK4XLTB",
+      "msg": {
+        "id": 205087,
+        "canal": "grupodepromocoes1",
+        "texto": "🔋\nI2GO, Carregador Portátil (Power Bank), Pocket, 5000mAh, Não Necessita Cabos, Modelo USB-C\n💰\nR$ 97\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔋\nCompre aqui:\nhttps://cacadordelinks.com.br/p/bwhnd7n5\n⏰\nPreço visto às 22:49 na nossa conta. Na sua, pode mudar conforme região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/u96kKOK5iGyg3AXYEVnobudLD8KFGHKMbEKUpWvYslSfGp7c06P9aIVIZ6L6ptyaFLDjA3DEITyBzGrF7EtckR-dUlCt4FtoPLkp_bFfjPERatbGeHocSnFRJ2Zo-tcnvkdiwyNLC8fOVVyTGlGp4W6-MA89ArXjoJqPAvJeph1ed127d1fscksBmeJxF3Ceoyt1CHscxGu8uKipDQ9ny-tPgt-h-TgHowTdHQ-6brzEU_NLQIeO4i5IdguVh8Z7D2D7fr6FuYsEcje5EAiNRP69oa8Z5eomDdoNSY9M68hmFbG_pTTMxU98ZFYlbpgXLFqaBsJfV_ZNbnIwoWMMIg.jpg"
+      },
+      "quando": "2026-12-22T02:00:23.213808+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer ASUS ROG Strix XG27ACS 27\" QHD 180Hz 1ms",
         "preco_de": null,
         "preco_por": 1143.0,
@@ -1515,26 +1535,6 @@
         "foto": "https://cdn1.telesco.pe/file/lrc9bLmRU6vMOjmEA0RRa96UADjHhVeA3iJzKuGXIlOWjFSKTLyWi2rT5Vp_qSQEa0YbNRCc_5IN_sEV0GvTuas4_bO70PdyMP-qO3Yp1rT6dxhh0ShFiluk9w3L5WvbsCS2zKSneIpZR6U196bE47ysmhhMTyqTNagOpMVpCUuu_IgMh2UzEMN0DPoohsW0Lskk7T0XGso1YqInUMXbMaPoMuTmAXg-u7gjq0w8cq5JYGybwfyg1SsNQg955V652tjvDm1GH5ILekIPudxG0xQfQOspMgUvOkkRu83JLpCXvlufDzjUM_myV1xvGE0UJoUXS_GWGkyRMlYEmqliJw.jpg"
       },
       "quando": "2026-12-22T03:10:42.490868+00:00"
-    },
-    {
-      "dados": {
-        "nome": "I2GO, Carregador Portátil (Power Bank), Pocket, 5000mAh, Não Necessita Cabos, Modelo USB-C",
-        "preco_de": null,
-        "preco_por": 97.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CKK4XLTB",
-      "loja": "amazon",
-      "dado": "B0CKK4XLTB",
-      "msg": {
-        "id": 205087,
-        "canal": "grupodepromocoes1",
-        "texto": "🔋\nI2GO, Carregador Portátil (Power Bank), Pocket, 5000mAh, Não Necessita Cabos, Modelo USB-C\n💰\nR$ 97\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔋\nCompre aqui:\nhttps://cacadordelinks.com.br/p/bwhnd7n5\n⏰\nPreço visto às 22:49 na nossa conta. Na sua, pode mudar conforme região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/u96kKOK5iGyg3AXYEVnobudLD8KFGHKMbEKUpWvYslSfGp7c06P9aIVIZ6L6ptyaFLDjA3DEITyBzGrF7EtckR-dUlCt4FtoPLkp_bFfjPERatbGeHocSnFRJ2Zo-tcnvkdiwyNLC8fOVVyTGlGp4W6-MA89ArXjoJqPAvJeph1ed127d1fscksBmeJxF3Ceoyt1CHscxGu8uKipDQ9ny-tPgt-h-TgHowTdHQ-6brzEU_NLQIeO4i5IdguVh8Z7D2D7fr6FuYsEcje5EAiNRP69oa8Z5eomDdoNSY9M68hmFbG_pTTMxU98ZFYlbpgXLFqaBsJfV_ZNbnIwoWMMIg.jpg"
-      },
-      "quando": "2026-12-22T02:00:23.213808+00:00"
     },
     {
       "dados": {
@@ -2164,6 +2164,29 @@
     },
     {
       "dados": {
+        "nome": "guarda roupa e tv no mesmo lugar",
+        "preco_de": 1133.0,
+        "preco_por": 849.0,
+        "desconto": 25,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB20564901",
+      "loja": "mercadolivre",
+      "dado": [
+        "guarda-roupa-casal-6-portas-2-gavetas-porto-branco-moveis-carraro",
+        "MLB20564901"
+      ],
+      "msg": {
+        "id": 231087,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM TEM POUCO ESPAÇO\n🪑\nguarda roupa e tv no mesmo lugar\n📺\nJANTAR EM FAMÍLIA TÁ GARANTIDO\nGuarda Roupa Casal 6 Portas 2 Gavetas Porto Branco Móveis Carraro\n💵\nDe R$ 1.133 por R$ 849 (-25%)\n🎟️\nCupom: Resgate R$80 OFF e cupom por seguir a loja.\n👉\nhttps://meli.la/2m9WsYB",
+        "foto": "https://cdn1.telesco.pe/file/HZgIjLcPmHYoROQc5oaC3EegqS207lgYCJZK7wtjfbjqQvNlSHXZwy3DZstrnmx5n07LO343CCybl42SkMJwYWSawmglcuSxXSCZsQNkqTGDXeg_rhyJtSEe7Zmc4vOC32QsUq4thkaC6M7MCk9ZhkpJ1j6hpaiTLh7qT59wWOG8QxEkw1QsBpaTlH6jIjem8GSJT7x_ecBT5HwBvObxeibPqVEbyucKZz1PRUuSVYa60ZhNt5-kU53DYIGqIC1ZL4msrufl1i_VQwBr1DmUbN6bp4vlcaG_PQ1rruTPWR6l1vNf2O-7hragaFcwefQWIQEEjFju6EfftLaILTrJUg.jpg"
+      },
+      "quando": "2026-12-22T03:20:21.402822+00:00"
+    },
+    {
+      "dados": {
         "nome": "Penteadeira Camarim 6gavetas Espelho E Vidro Nanda Mobikasa Cor Branco",
         "preco_de": 1803.0,
         "preco_por": 889.0,
@@ -2210,6 +2233,29 @@
     },
     {
       "dados": {
+        "nome": "Conjunto Sala De Jantar 4 Cadeiras Madu Carraro Nogal Rosê Rose",
+        "preco_de": 1759.0,
+        "preco_por": 899.0,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB74903592",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-sala-de-jantar-4-cadeiras-madu-carraro-nogal-rose-rose",
+        "MLB74903592"
+      ],
+      "msg": {
+        "id": 231085,
+        "canal": "lobaopromo",
+        "texto": "JANTAR EM FAMÍLIA TÁ GARANTIDO\n🪑\nConjunto Sala De Jantar 4 Cadeiras Madu Carraro Nogal Rosê Rose\n💵\nDe R$ 1.759 por R$ 899 (-49%)\n🎟️\nCupom: Resgate R$80 OFF e cupom por seguir a loja.\n👉\nhttps://meli.la/2FiChwV",
+        "foto": "https://cdn1.telesco.pe/file/DCbzRLzvux2B64_mWo1CbRpqRvTszfJgNwm1D494GrVGhrG57z3QKwVeVWhvUQcrv6JU9DNPJ4a4522QrcfOAK1xRxmQBafdyTF2ZUMSMz1dsH4kWwKssq8y2LbP7RTwI44_jWtYpIT0ySbn-vSu1NOYyJWOxzXEoELvw-qGpn7hosE3S-Je6CC1XBfxt9hLNXal4jmhlkI4pQKomN_QUuaYVuiRrWnG6JUrZgKDwTaTcQakgDYPyy0IYxQOsqC07IKyteyYsyyW5K8vWze9_HwlsKApDas4ctE5_tXm3mHZ-UqglKcjdZ2udst263DtdoaipE1DKtJo1MsVoyMlHg.jpg"
+      },
+      "quando": "2026-12-22T03:20:21.402822+00:00"
+    },
+    {
+      "dados": {
         "nome": "Coffret Lâncome Idôle Cofrret Feminino Eau De Parfum 100 Ml",
         "preco_de": 1209.0,
         "preco_por": 588.0,
@@ -2230,49 +2276,6 @@
         "foto": "https://cdn1.telesco.pe/file/vJuDaEP4WDj3VdSnWfTRLOjb2z1j965BWbYzeYOmAOWxcCnk6OcOYg_i9g_adz0dxsQ7My3U422xaePYV0OZyI86keuDKYZyPfZTPs4u3k3_BCDgY883YVf-3nbLbK_JxjSo3B30kdJbKBnYw3bKFVftrFEmv36OSs3QnhRMhN_cl2eRNsVnkJX0uMsroFRWdK0KALImOgwIA_D-2PbkDK9PIwrNN2MmccR6UX3XK5-qiId92tGnHqx4fSqdRTlpck4hEf06pa4n-vou76mH1_5BIzXzVoAVep43wRs1r-zDJGcpbvFUxp1XAJpGT31QrpxGnskg83DpRht2AE152g.jpg"
       },
       "quando": "2026-12-22T02:30:26.454843+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Samsung 32\" HD - Oferta Imperdível na Amazon",
-        "preco_de": null,
-        "preco_por": 909.8,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FF6FZF9Y",
-      "loja": "amazon",
-      "dado": "B0FF6FZF9Y",
-      "msg": {
-        "id": 16043,
-        "canal": "achadosdotb",
-        "texto": "💻\nSmart TV Samsung 32\" HD - Oferta Imperdível na Amazon\n📉\n28% OFF\nR$ 909,80\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/uac\n✨\nPlataforma Tizen intuitiva\n✨\nTecnologia HDR e PurColor para imagem aprimorada\n✨\nDesign Art Deco elegante\n✖️\nResolução HD (não Full HD ou 4K)\n✖️\nNão possui Bluetooth",
-        "foto": "https://cdn1.telesco.pe/file/rROMLm68QFzPprqW8UwbxwHj9HM2sbHBYsk08Ou8tEFqnqzVF_qprsXTo4bO2SsDKqxzipwcBsUXJXAKa9xwY07W0RgwTNe_rOS2nseQG_V1iYdkuW1SEAsc9jWXxHMuyKs_boiGVGEIYqmH1I9NOKb_60s6QQ5lU6qm6y8TOEJhx5W3weWCra-ptvL2w4IvtxgdWebYe6WD46QQLX9Aub-_993bgIxRUp0bb0R2fXv1173CsUjj3KarZVrp524-ELlzuA6CsTdnef55J-MNHAD2bmOfi_8yneQnQu2aS2rBWKA6AqN6uG3LQrwwHVYcPz6iLfdeOfQrPA-D-KpHng.jpg"
-      },
-      "quando": "2026-12-22T00:50:25.514812+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-        "preco_de": 99.0,
-        "preco_por": 58.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4689433023",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra",
-        "MLB-4689433023"
-      ],
-      "msg": {
-        "id": 231064,
-        "canal": "lobaopromo",
-        "texto": "METADE DO PREÇO QUE O LOBO GOSTA\n🩲\nKit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra\n💵\nDe R$ 99 por R$ 58 (-41%)\n👉\nhttps://meli.la/1HUdwK5",
-        "foto": "https://cdn1.telesco.pe/file/Zln5TPbyYwMK5p4ArzUZmRNLnCrD8oOKaBm711Oi29iRk1mFMVmQm6seeCZRl7paGPqHLEcN_CNT9b4dSszPfTttTO8T8hXwhaSUETpv6rPdk-H_fJLnxQmPuRoGpsXP_8b_0il_BIkjiwtPqV4cD7v9YXuPh3GUMNTMa0vprvUCbr3fDnhtuHheKvRw_2DU0_JysjxAalemBh45C9xXL9Sz0IRoBj1AOsnMX9QCeWhl9K9g_HTnWz5CsdyUIOZJQFdUF9vWUdNgBuXn6F2KjJneQPi7nGcNTkfaJ5jEej6FSG2sXZ_jCSbIKj_o_stNr_Zp2Jv15HwIr9Obq-lL0w.jpg"
-      },
-      "quando": "2026-12-22T03:00:27.094606+00:00"
     }
   ],
   "fila_postados": [
@@ -2355,7 +2358,6 @@
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
-    "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
@@ -2679,7 +2681,8 @@
     "ml:MLB25943491": "2026-12-22T01:40:23.251065+00:00",
     "ml:MLBU4368350823": "2026-12-22T02:00:23.213808+00:00",
     "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
-    "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00"
+    "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
+    "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00"
   },
   "threads_postadas": [
     "t01",
