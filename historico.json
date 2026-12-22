@@ -12,10 +12,10 @@
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74426,
+    "promodeal": 74427,
     "grupotempromo": 240848,
-    "grupodepromocoes1": 205100,
-    "lobaopromo": 231113
+    "grupodepromocoes1": 205103,
+    "lobaopromo": 231118
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -64,7 +64,6 @@
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
-    "ml:MLB56961557": "2026-12-15T10:20:18.270984+00:00",
     "ml:MLB39321766": "2026-12-15T10:40:32.586846+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
     "ml:MLB59251129": "2026-12-15T12:30:22.699201+00:00",
@@ -404,7 +403,8 @@
     "ml:MLB19147871": "2026-12-22T09:00:26.743151+00:00",
     "ml:MLBU4024666277": "2026-12-22T09:20:24.284421+00:00",
     "amazon:B0GP8M96YY": "2026-12-22T09:40:37.104306+00:00",
-    "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00"
+    "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
+    "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -464,7 +464,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4690,
+      "lidas": 4691,
       "aprovadas": 2758,
       "postadas": 35
     },
@@ -476,23 +476,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4980,
-      "aprovadas": 2640,
+      "lidas": 4983,
+      "aprovadas": 2642,
       "postadas": 112
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7489,
-      "aprovadas": 3715,
-      "postadas": 277
+      "lidas": 7494,
+      "aprovadas": 3716,
+      "postadas": 278
     }
   },
-  "ultimo_post": "2026-12-22T10:00:24.263812+00:00",
+  "ultimo_post": "2026-12-22T10:20:22.505437+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "gamer"
@@ -500,9 +496,36 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Kit 2 Body Splash Zahad + Nuit Absolue",
+        "preco_de": 79.0,
+        "preco_por": 37.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB79786562",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-body-splash-masculino-zahad-nuit-absolue-citrico-amadeirado-especiado",
+        "MLB79786562"
+      ],
+      "msg": {
+        "id": 205102,
+        "canal": "grupodepromocoes1",
+        "texto": "18 CONTO CADA BODY SPLASH\nKit 2 Body Splash Zahad + Nuit Absolue\nDe: R$ 79 Por: R$ 37 no pix\n💥\nLoja oficial Primacial no ML:\nhttps://meli.la/1WZ4JEZ\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/uKR246drIUvylvygZDk60kEqEeDIMEPNBvrqijYKs_nyLlGw0GrSPTJ32-Qb5IK7z5rMd7VOGeef8UrSfkCc7FeEqpctJ-NztFPH18BB99G9gNZ0SDA3cLfRPcqu66pyE6yEnL3GRQHXY3u5VTz7RcbTAQY9dbzn3MziVRX6pVdYQHZs0Iy0pDtk5qyGdMBPn8HJRS-VArveb5NgevkaqPx4p2JiEKrQLResmOJZeNEiwDWsOXVOW_MUpaIuQYmxKT003PO4fsrQz1e8jsbvtcKOmEicU4nHLc0VNtGk940fzze9HFjaIykZyhyDtTGEsvEnYKPd7KI66Lp9434TaQ.jpg"
+      },
+      "quando": "2026-12-22T10:20:22.505437+00:00"
+    },
     {
       "dados": {
         "nome": "Gabinete Armário Banheiro 50cm Branco Cuba Redonda",
@@ -545,49 +568,6 @@
         "foto": "https://cdn4.telesco.pe/file/MFdne8awBgONsAh11xVLI4muWHDczHM5mCol7tyJ7l4rtFhxVlUt6XRFaB-5ZkfGfe2yyDYio2sJSnhu28jJ-k67LM4hDQPB-nhnF8gapiAu_IZA2WXDqNkWYLdR6ujMP5gyBMpbJxVJIuALnbtUTCSOeA6miHKKYffkdGLZSrsRnOtEQEQqnG5e8jNdRLctMnHk2pVChF_Y6GAXTJWAocxs5o0apjmGm171Ex8yBgFOPRBkUMkzrc4Tin6LJfGbmEb9_zTSrVkWSHMCdqxrWB9wBApNxqAdPcN2sdmNkXqfayzQaCqCorg2PCWZ8wB0IotAnZH5a-93_Jf3QD9CHw.jpg"
       },
       "quando": "2026-12-22T04:50:23.763830+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Amendoim Santa Helena Descascado Sem Sal 500g (kit 24 unidades)",
-        "preco_de": 29.8,
-        "preco_por": 21.59,
-        "desconto": 28,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07YYQCVDT",
-      "loja": "amazon",
-      "dado": "B07YYQCVDT",
-      "msg": {
-        "id": 231113,
-        "canal": "lobaopromo",
-        "texto": "24 PACOTES E NENHUM PRA VISITA FALTAR\n🥜\nAmendoim Santa Helena Descascado Sem Sal 500g (kit 24 unidades)\n💵\nDe R$ 29,80 por R$ 21,59 (-28%)\n👉\nhttps://amzlink.to/az0shYfY9rV7j",
-        "foto": "https://cdn1.telesco.pe/file/A-lCCDOQMEJkdkzmN0Pw5CINnCtPiJUQQqzi9q-YyQX_HEGpZ740oJkjAdjpHXQu_E5uzMI-z-Vi2_j1T017kPRIBRvY_VCQYN0CPHsumEre9j2VPz-SPoeB6uIKjLy8iLHCFwrVYjHv2uU_Xdo5VUT_yCjE11KCFfTFxfeTxBpmSjSZX7ud28XcDS62WRWf5YjQvzR0T0Kojwfec-g_4kCgpCe0cdwsyFtbtFAr3_fAXYjOv3EU99x8gndW_r-HsC6138oyn_nXSBa4CUz4aBQq_TBbEf8mst69nKwTf8Q6QIoIMEZ9Vqwdj7Bj_dFNdBs09j56Rm1XLylBsyCGsg.jpg"
-      },
-      "quando": "2026-12-22T04:20:22.444296+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional",
-        "preco_de": 78.0,
-        "preco_por": 51.0,
-        "desconto": 35,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3668109961",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-5-camisetas-basicas-masculina-dry-fit-lisa-tradicional",
-        "MLBU3668109961"
-      ],
-      "msg": {
-        "id": 231112,
-        "canal": "lobaopromo",
-        "texto": "BASICAS QUE TEM QUE TER\n👕\nKit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional\n💵\nDe R$ 78 por R$ 51 (-35%)\n👉\nhttps://meli.la/1TLdtGm",
-        "foto": "https://cdn1.telesco.pe/file/psUm12EbHEfwMJCCfep0CJiecYCcY05oRQ4TC_uZP2OWN3KPnlhYcDwFE_UGPghhsc1vW2kHNm855WUk_oAhD-5QN5Z32Np329Aqf6rsuNxUnqRMrfoN6VeTmtTiMUzx4SrAwjeywB4yRwgQ4bMcA2CPl__Px_0ZJ9__q92E9pNGXYQIPkj2dK4tywk37yf6wPjZ5VAA13ZOCWpjjNfqjpJBUC2Tt_GkY7TUqPtdqY1p0Vyq71EM8O8XOid7JTbr5qR04ZVjywUcNd_MPdM99RDmI0eHtDNcD4UWyBNE7Fk6RNybeWvgleD6lsIkrtRznItkQsSyj1v6W2kuYPYOgw.jpg"
-      },
-      "quando": "2026-12-22T04:10:25.238171+00:00"
     },
     {
       "dados": {
@@ -761,7 +741,6 @@
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
-    "ml:MLB56961557": "2026-12-15T10:20:18.270984+00:00",
     "ml:MLB39321766": "2026-12-15T10:40:32.586846+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
     "ml:MLB59251129": "2026-12-15T12:30:22.699201+00:00",
@@ -1086,7 +1065,8 @@
     "ml:MLB19147871": "2026-12-22T09:00:26.743151+00:00",
     "ml:MLBU4024666277": "2026-12-22T09:20:24.284421+00:00",
     "amazon:B0GP8M96YY": "2026-12-22T09:40:37.104306+00:00",
-    "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00"
+    "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
+    "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00"
   },
   "threads_postadas": [
     "t01",
