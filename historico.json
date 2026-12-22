@@ -12,10 +12,10 @@
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74406,
+    "promodeal": 74407,
     "grupotempromo": 240848,
-    "grupodepromocoes1": 205097,
-    "lobaopromo": 231061
+    "grupodepromocoes1": 205098,
+    "lobaopromo": 231067
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -62,7 +62,6 @@
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
-    "ml:MLB-7898237028": "2026-12-15T03:00:19.739638+00:00",
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
@@ -283,7 +282,7 @@
     "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00",
     "ml:MLBU1431955641": "2026-12-19T16:00:25.370345+00:00",
     "ml:MLBU4159649746": "2026-12-19T17:00:23.926155+00:00",
-    "ml:MLB5360656": "2026-12-19T17:20:24.663481+00:00",
+    "ml:MLB5360656": "2026-12-22T03:00:27.094606+00:00",
     "ml:MLBU3152806871": "2026-12-19T18:00:22.243111+00:00",
     "ml:MLBU2902279023": "2026-12-19T18:20:26.880869+00:00",
     "ml:MLB46056259": "2026-12-19T18:40:23.633525+00:00",
@@ -462,8 +461,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4670,
-      "aprovadas": 2745,
+      "lidas": 4671,
+      "aprovadas": 2746,
       "postadas": 32
     },
     "grupotempromo": {
@@ -474,23 +473,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 4977,
+      "lidas": 4978,
       "aprovadas": 2638,
       "postadas": 111
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7437,
-      "aprovadas": 3682,
-      "postadas": 273
+      "lidas": 7443,
+      "aprovadas": 3686,
+      "postadas": 274
     }
   },
-  "ultimo_post": "2026-12-22T02:40:27.133129+00:00",
+  "ultimo_post": "2026-12-22T03:00:27.094606+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": null
@@ -498,32 +493,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Perfume Feminino Eau de Parfum",
-        "preco_de": 599.0,
-        "preco_por": 286.0,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB5360656",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml",
-        "MLB5360656"
-      ],
-      "msg": {
-        "id": 231061,
-        "canal": "lobaopromo",
-        "texto": "É PERFUME DE MULHER CHIQUE\n🧴\nPerfume Feminino Eau de Parfum\n💵\nDe R$ 599 por R$ 286 (-52%)\n👉\nhttps://meli.la/1DDiGZK",
-        "foto": "https://cdn1.telesco.pe/file/ueOYO2WaQQ1-yQUObJGbiRw5SIj28W5Sst_DGaLlhrb4NlcAz_XuF7GoMgH2V1uYXE_4rSvkeLiv3U6lR5QuPLF_npU8DlXG7BEsH7yx22tB6MjQwNFnSIUwlL8c53xqtng1W26WCP7fCxmXsL0AozbL3jS1P6si-YpQ1a-9lANafbaT_tmYMgrD7er-6AVGcwAo7hMjbTjKz_2JDw8fEHGDyGBIxRk0f3tIKEO5-8LNchTuwCdRZF-QOAAz22SpFCBYWp9LX-fD7f6vlFZjJqnMwF1cMhJNYeyaMsbbnQTFAo9d_YX7WfBFORAAWoe_iTYXnL7u97zjHmGxzWvRhA.jpg"
-      },
-      "quando": "2026-12-22T02:50:27.533457+00:00"
-    },
     {
       "dados": {
         "nome": "Perfume Vibes Energy Drive Adidas 30ml",
@@ -1648,29 +1624,6 @@
     },
     {
       "dados": {
-        "nome": "Lixeira Inteligente Automática 18L Sensor de Movimento Tampa Sem Toque USB Recarregável Anti Cheiro Cor Preta",
-        "preco_de": 199.98,
-        "preco_por": 69.99,
-        "desconto": 65,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB86256565",
-      "loja": "mercadolivre",
-      "dado": [
-        "lixeira-inteligente-automatica-18l-sensor-de-movimento-tampa-sem-toque-usb-recarregavel-anti-cheiro-cor-preta",
-        "MLB86256565"
-      ],
-      "msg": {
-        "id": 506613,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLixeira Inteligente Automática 18L Sensor de Movimento Tampa Sem Toque USB Recarregável Anti Cheiro Cor Preta\n❌\nDe: R$199,98\n✅\nPor: R$69,99\n🔻\n65% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2eMrF8o\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ZcS5ma-F01JGeAh7oasKD838Ct0Q496ebOpyN-ayZ0J-Yf5RPuOyFj-HIE1A3hOiMUcnbIuZtTAA2FTl6Uxmrb14yrWiI_Pidfl-QPfUekaHwqauKETpCjrM5B1WhlIDFr0exCDvauycDkRU_hHVztJajwFvpT82yPJn2D0Y58WZGwYcHGyTtf-De_4iqDEuhpSHYC1tS6VHSHrR0I66Irg2CWhS85Y-c2ZhHycNV77_SrFSzxOJOreFVlTfRbMQDWCBnSoaiwpCRTDoIwZLeKvfiPb32ayQSUiFGbvsU_NSYgmfdwzpCNEgKXXFyxgFuscKHB1nTkeSk3X-Ld3jDw.jpg"
-      },
-      "quando": "2026-12-21T23:10:39.980499+00:00"
-    },
-    {
-      "dados": {
         "nome": "Jogo de Panela Antiaderente Cerâmica 8 Peças para Todos os Fogões",
         "preco_de": 994.59,
         "preco_por": 368.0,
@@ -1691,6 +1644,29 @@
         "foto": "https://cdn1.telesco.pe/file/V610b3W1TGWM5y8sUbeFPAFOVgyNF-WeJr3js43Gxfb3ghbyowt_VNXaMqdio5hmYvHJNMGHVI8Hk4lhJIQDZ2LwSj1re6LWs4lwldKytkeYGNckFpSk4-cFRwKpFJEtKc28zC_HcXsBLrHnkXhe6Bt6nG9aHumArSJKxa5BlBYEOULPBaaUsLPat2fuKkl3tjdVTbA765n_97lLJ2h9q508aCJrJ34Zw-Gn698LoPhQWyemH4YhIfr3QPR1_hqolvY9aZOxAj0MU0ZoZPv1cU6P7KRV6h4HSOmBjsjIE6bAGDxM7hluraYwYRX8uoE2SBdyMBwNqcStndKtzMhBiw.jpg"
       },
       "quando": "2026-12-21T22:00:21.187823+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lixeira Inteligente Automática 18L Sensor de Movimento Tampa Sem Toque USB Recarregável Anti Cheiro Cor Preta",
+        "preco_de": 199.98,
+        "preco_por": 69.99,
+        "desconto": 65,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB86256565",
+      "loja": "mercadolivre",
+      "dado": [
+        "lixeira-inteligente-automatica-18l-sensor-de-movimento-tampa-sem-toque-usb-recarregavel-anti-cheiro-cor-preta",
+        "MLB86256565"
+      ],
+      "msg": {
+        "id": 506613,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLixeira Inteligente Automática 18L Sensor de Movimento Tampa Sem Toque USB Recarregável Anti Cheiro Cor Preta\n❌\nDe: R$199,98\n✅\nPor: R$69,99\n🔻\n65% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2eMrF8o\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ZcS5ma-F01JGeAh7oasKD838Ct0Q496ebOpyN-ayZ0J-Yf5RPuOyFj-HIE1A3hOiMUcnbIuZtTAA2FTl6Uxmrb14yrWiI_Pidfl-QPfUekaHwqauKETpCjrM5B1WhlIDFr0exCDvauycDkRU_hHVztJajwFvpT82yPJn2D0Y58WZGwYcHGyTtf-De_4iqDEuhpSHYC1tS6VHSHrR0I66Irg2CWhS85Y-c2ZhHycNV77_SrFSzxOJOreFVlTfRbMQDWCBnSoaiwpCRTDoIwZLeKvfiPb32ayQSUiFGbvsU_NSYgmfdwzpCNEgKXXFyxgFuscKHB1nTkeSk3X-Ld3jDw.jpg"
+      },
+      "quando": "2026-12-21T23:10:39.980499+00:00"
     },
     {
       "dados": {
@@ -1918,6 +1894,29 @@
         "foto": "https://cdn1.telesco.pe/file/ncjsyO9KTYe1SsXVdm6WWfdoL2KN8RM1804VlVlAIH8nPiJjncI-ZMxgltA_jAhyAJkpZne3GnNDXQNqEGE9MDSKtjWV0KLuYyh9LclYTHoLRb2CobJXuFWu8oACi__6HLdae5yt0tgsPK2LWScMCX6nxNcZTX_UtPttEl0tMJmEgV10LZkWfQ1C6-BMHdu48OypKy6uRDCRhhChBOk5WbLt57O5bwj_oKqZFfFktxTuRYfoiUGaItg6xrQxsvNhWNMNXDD5TO_4c1-i66sb_wtzQHndjYmOArVlntQ35z9FpJ_mU9PJRUKjaW-auPOTnvnYmE3RBOKFJiF242jsJQ.jpg"
       },
       "quando": "2026-12-21T22:10:28.053833+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 21 Potes Plásticos Com Tampa Tamanhos Variados Livre BPA",
+        "preco_de": 65.0,
+        "preco_por": 34.29,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-6259133924",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-21-potes-plasticos-com-tampa-tamanhos-variados-livre-bpa",
+        "MLB-6259133924"
+      ],
+      "msg": {
+        "id": 231063,
+        "canal": "lobaopromo",
+        "texto": "CONFERE SE A MARMITA VAI FECHAR DIREITO\n🍲\nKit 21 Potes Plásticos Com Tampa Tamanhos Variados Livre BPA\n💵\nDe R$ 65 por R$ 34,29 (-47%)\n👉\nhttps://meli.la/2sBS1Xy",
+        "foto": "https://cdn1.telesco.pe/file/mPOsxNtUsAy49idQH57vtyO8ZyqDM0ewic66Zcqx41M5zwhnHDxgLL659OW-o1uvMr4EriQckYXGJ13vNpScB62g1fxWuDsz-FST9G7KIKZkMmsc3ir3oeGduqvjjeHxxjxErrfru68FBA_9rToDQ-yWr61IbI23o8_nlFyefEE-xSaR3qww5HIZu12mcCwROrE5LS63lxXFsd3XNDfKl-cWJvllTxn0YcEB9yCVmDR97PN89TUMWI9vrHzs8TU1EE-89VIuK4DD4Pm3U-EgIHfSF9Xf_tPKRXrIIrlmiVgSi1LcSiCBr45wH9pmcHtjDUGE6eIreAqvOW_YxmFb4Q.jpg"
+      },
+      "quando": "2026-12-22T03:00:27.094606+00:00"
     },
     {
       "dados": {
@@ -2162,6 +2161,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+        "preco_de": 99.0,
+        "preco_por": 58.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4689433023",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra",
+        "MLB-4689433023"
+      ],
+      "msg": {
+        "id": 231064,
+        "canal": "lobaopromo",
+        "texto": "METADE DO PREÇO QUE O LOBO GOSTA\n🩲\nKit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra\n💵\nDe R$ 99 por R$ 58 (-41%)\n👉\nhttps://meli.la/1HUdwK5",
+        "foto": "https://cdn1.telesco.pe/file/Zln5TPbyYwMK5p4ArzUZmRNLnCrD8oOKaBm711Oi29iRk1mFMVmQm6seeCZRl7paGPqHLEcN_CNT9b4dSszPfTttTO8T8hXwhaSUETpv6rPdk-H_fJLnxQmPuRoGpsXP_8b_0il_BIkjiwtPqV4cD7v9YXuPh3GUMNTMa0vprvUCbr3fDnhtuHheKvRw_2DU0_JysjxAalemBh45C9xXL9Sz0IRoBj1AOsnMX9QCeWhl9K9g_HTnWz5CsdyUIOZJQFdUF9vWUdNgBuXn6F2KjJneQPi7nGcNTkfaJ5jEej6FSG2sXZ_jCSbIKj_o_stNr_Zp2Jv15HwIr9Obq-lL0w.jpg"
+      },
+      "quando": "2026-12-22T03:00:27.094606+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ventilador Mallory Coluna Éolo 40cm Cor Da Estrutura Preto Cor Das Pás",
         "preco_de": 311.0,
         "preco_por": 184.0,
@@ -2182,6 +2204,29 @@
         "foto": "https://cdn1.telesco.pe/file/ZhjdAaawAtCYq1pwcBHQHh1dBvur67EvQlyTvrpBOg2qxQX1emCNY2QNYZXeaZ-mqH5qq2PoWdpIoZtZipILKYrkRgp2r6Rh39tS2vLYF9V-ZUg8a__7VGL8j2tk3bwHMQ9fXCuWOtVo_DGrfydBtceWo6IzgIW7JosFobR7Ibxo4ggx0CKXSnlyCPQAjdC0txBzDBmeTJRdcf_DUOr9t0GR0dA5LyjIHV0hVFFftN0ElAp_E8W5gaDQPxa_QCo9uhiWtpS3hYEkB_PjZbG924BkrQnt4R7M2Yxx_Gb8CKLTpkWTM3IGeRMT_us8UDtUTSZj86HOPtGHouqix7WSfw.jpg"
       },
       "quando": "2026-12-22T02:50:27.533457+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Gin Tanqueray London Dry 750ml",
+        "preco_de": 131.0,
+        "preco_por": 80.0,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB16133534",
+      "loja": "mercadolivre",
+      "dado": [
+        "gin-tanqueray-london-dry-750ml",
+        "MLB16133534"
+      ],
+      "msg": {
+        "id": 231062,
+        "canal": "lobaopromo",
+        "texto": "JÁ COMPRA PRO CARNAVAL\n🍸\nGin Tanqueray London Dry 750ml\n💵\nDe R$ 131 por R$ 80 (-39%)\n👉\nhttps://meli.la/2UoetFn",
+        "foto": "https://cdn1.telesco.pe/file/HgGUzgWs0qkk3QTx6eGayxPQpr9ijhOUORcidWbB9anFnfUL1A3o-28uW6ClqamNo0pA7fOIOWC-zcTIT_FhiZgftQS16yZ-YsZf53JFj4mFPZ5g0EVRVXAJR3EJEoYhBqqfrbfPb-zLNBPL2qXItbCBQlNC6sZhHsu1ttmEEHegXaQYfimuoRZA46RAqyazvYUqjYNfAo7oS6IiUZcDWTpqRrNpp9Z-0JQTbV370w1Xo_ug-2_yvZKpwDOJL0-MiWwbt7JR508MkfKsRN5_2odw6kiZHuMuLJyyLWN2S73ZdYjI4hpUv8Ifx9Xo5kd0VwgCrzoaM5Py9tBAYH4k2Q.jpg"
+      },
+      "quando": "2026-12-22T03:00:27.094606+00:00"
     },
     {
       "dados": {
@@ -2228,52 +2273,6 @@
         "foto": "https://cdn1.telesco.pe/file/u3cLeXg5qAblriXZGGauUdyv7jU0Tt2rv1iMmJ_0YyaxJW-D-rfzJ7dWqP489H8hsT3BxKER-KWS7p8PZnK3Pi8W0MKC_xxhHcV3b4AboEvJIK6m6_ATskRagW2zJWNh1RDtKg7S1WCU7KG-5DZfCq0QjJ7O2rXHDv38O3vKCTty1cMtBE-Rez3OnaPcZEm-vuhm5JWyttYYtfJBLESX9r4uHJtj_Rm3AmdRr5Fds9v_Dqj8AXftaYqkLINKu7lx8xIHyMNGE1lt21gYX2insyy51fxQfovzwJjQ-JZOV4Rwvwj7qhN2Ru92fsm87Jcqthd-sZ0RlMuVJB57q0_2wg.jpg"
       },
       "quando": "2026-12-22T01:50:19.426037+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartphone Realme Note 80s 128GB 4GB Dual Sim 6000mAh",
-        "preco_de": null,
-        "preco_por": 901.55,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB67629858",
-      "loja": "mercadolivre",
-      "dado": [
-        "celular-smartphone-realme-note-80s-128gb-4gb-ram-dual-sim-bateria-6000mah-ultrafino-794-mm-resistencia-poeira-e-agua-ip54",
-        "MLB67629858"
-      ],
-      "msg": {
-        "id": 74402,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmartphone Realme Note 80s 128GB 4GB Dual Sim 6000mAh\nR$ 901,55\nhttps://meli.la/1oCrz4E\nSMARTPHONE PARA O DIA INTEIRO COM BATERIA DE SOBRA\nReta final do Natal! Aproveite cupom e ofertas na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/s_Z4FJuvQhrt-BNAdX3YN90J2wcmUNK-LrzbCYPj8G5ZcZcj1DzGUAbmHhjRjNAiBFU061_q_wZF_Ezbup9_hfPBz2HbfmBfvhiIE2KWsBOhqr8wLijwcmBfukv5bqr_J43a_XDLCA6st00xfo_AkSohjQnoopBTSEUBYQTruiFil0LhWkKeR6C_zNgo19vSbFiYzNZQR1S7i-m3GJJzGijXzmoDLXRZsj5ftOO3pVhnFscDYKV5nkaUnYESnch4pvoqmQbbsm1lDKG2VuG00BKsFpsXGEdHKT2jUAjyhPL_V90pooxTgO-sa6AaMwKOo-sp8ArnOIaaoUTDlD1wFg.jpg"
-      },
-      "quando": "2026-12-22T02:00:23.213808+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Liquidificador Industrial 4 Litros Baixa Rotação Inox",
-        "preco_de": null,
-        "preco_por": 454.49,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3261787542",
-      "loja": "mercadolivre",
-      "dado": [
-        "liquidificador-industrial-4-litros-baixa-rotacao-inox",
-        "MLBU3261787542"
-      ],
-      "msg": {
-        "id": 74406,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nLiquidificador Industrial 4 Litros Baixa Rotação Inox\nR$ 454,49\nhttps://meli.la/33dPxig\nBATEDOR GRANDE PARA PREPARAR LOTES NA COZINHA\nReta final do Natal! Aproveite cupom e ofertas na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Rh7LbbzWkgJgsT-BnjmbeSFujnRSDzoprUN7tWErP7146uuFK_wV_v9avL2c98lkmefnvg51eL17qISFq2g2FW9kyMZVnHN2vw4at1KRfUmzPFcLziqVpbASLYf8e9T9-TNmSQVu4-KOPUJWMbrACpnFHeOgPQ711mQzZIn6IjSKKd0tfzrONHwHainq99fy153435vrfdTfAWzA_q4J4MJEn52WUN63rakKQmIMqW6nS4pCURlUNIYJj5K9ZWkLiDnqydavJH4DYA3L5VhzQgLYLVIq_Ew5ECGRbI1bXZpR_S-hfPXn7eLSQXeBUqURL8ttWikKmxHwyFdjldX0fg.jpg"
-      },
-      "quando": "2026-12-22T02:50:27.533457+00:00"
     }
   ],
   "fila_postados": [
@@ -2356,7 +2355,6 @@
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
-    "ml:MLB-7898237028": "2026-12-15T03:00:19.739638+00:00",
     "ml:MLBU3385964437": "2026-12-15T03:20:26.303383+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
@@ -2562,7 +2560,7 @@
     "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00",
     "ml:MLBU1431955641": "2026-12-19T16:00:25.370345+00:00",
     "ml:MLBU4159649746": "2026-12-19T17:00:23.926155+00:00",
-    "ml:MLB5360656": "2026-12-19T17:20:24.663481+00:00",
+    "ml:MLB5360656": "2026-12-22T03:00:27.094606+00:00",
     "ml:MLBU3152806871": "2026-12-19T18:00:22.243111+00:00",
     "ml:MLBU2902279023": "2026-12-19T18:20:26.880869+00:00",
     "ml:MLB46056259": "2026-12-19T18:40:23.633525+00:00",
