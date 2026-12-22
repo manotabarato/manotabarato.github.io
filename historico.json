@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46867,
     "ofertasrelampago": 62020,
-    "ofertasdodia": 506960,
+    "ofertasdodia": 506967,
     "cupomorg": 612,
-    "tudonapromo": 116070,
-    "promodeal": 74611,
-    "grupotempromo": 240950,
-    "grupodepromocoes1": 205385,
-    "lobaopromo": 231358
+    "tudonapromo": 116071,
+    "promodeal": 74614,
+    "grupotempromo": 240953,
+    "grupodepromocoes1": 205387,
+    "lobaopromo": 231366
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -66,7 +66,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "ml:MLBU3806803633": "2026-12-15T17:40:29.455040+00:00",
     "shopee:23693392051": "2026-12-15T18:00:23.138708+00:00",
     "ml:MLBU3933342996": "2026-12-15T18:20:16.574727+00:00",
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
@@ -402,7 +401,8 @@
     "ml:MLB-3963270299": "2026-12-22T16:20:21.574619+00:00",
     "amazon:B0BH53Z32X": "2026-12-22T16:40:40.388820+00:00",
     "ml:MLB19792491": "2026-12-22T17:00:48.699460+00:00",
-    "ml:MLB42316962": "2026-12-22T17:20:23.501257+00:00"
+    "ml:MLB42316962": "2026-12-22T17:20:23.501257+00:00",
+    "ml:MLB-4153231781": "2026-12-22T17:40:23.571143+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -450,47 +450,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4412,
-      "aprovadas": 2544,
-      "postadas": 165
+      "lidas": 4415,
+      "aprovadas": 2545,
+      "postadas": 166
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2280,
-      "aprovadas": 556,
+      "lidas": 2281,
+      "aprovadas": 557,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4875,
-      "aprovadas": 2848,
+      "lidas": 4878,
+      "aprovadas": 2849,
       "postadas": 35
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2095,
-      "aprovadas": 1010,
+      "lidas": 2098,
+      "aprovadas": 1011,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5265,
-      "aprovadas": 2792,
+      "lidas": 5267,
+      "aprovadas": 2794,
       "postadas": 121
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7734,
-      "aprovadas": 3835,
+      "lidas": 7742,
+      "aprovadas": 3840,
       "postadas": 282
     }
   },
-  "ultimo_post": "2026-12-22T17:20:23.501257+00:00",
+  "ultimo_post": "2026-12-22T17:40:23.571143+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -498,9 +494,36 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Tênis Reserva Logan Masculino Básico Lançamento Macio",
+        "preco_de": 429.0,
+        "preco_por": 164.0,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5300413598",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-reserva-logan-masculino-basico-lancamento-macio",
+        "MLB-5300413598"
+      ],
+      "msg": {
+        "id": 205387,
+        "canal": "grupodepromocoes1",
+        "texto": "Tênis Reserva Logan Masculino Básico Lançamento Macio\n❌\nDe R$ 429\n🔥\nPor R$ 164\nLoja Oficial no ML:\nhttps://meli.la/2JzUMs8\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/tODMRH0VNkmsJsN5lYNRDVmx4bsroZ45BMJpWluOrogs8_xf-Bh6WRAckx10TOEKr4u8Mr7tmcF4PFUwGtRi6JU1eGijEc5E2LPwIOlbl6rM10mWBx1YSJ-gE-K0vXcfUY-zKTdSj7LCUYJRzkH3EGTXJw6FLDVnfHcxDLeG3XbBTxt9DjY2krNgGDqx4o7NCpTV-VXDOQO4F0DvNZPd7QMERyijo6Lccx-0grJ_nokyV2qraJOyWghWWdoCaDvnhyJMJVgYvJNua6x5udz4EN7XCDEQkQzSn51Fbmc3sCCUHTkqx98DYbFvhq9_FWhoJN_2Aot4yqYBNONrQzONlQ.jpg"
+      },
+      "quando": "2026-12-22T17:40:23.571143+00:00"
+    },
     {
       "dados": {
         "nome": "Óculos Esportivo Corrida Baixa Pace Pedal Futevolei Ciclismo",
@@ -523,6 +546,29 @@
         "foto": "https://cdn1.telesco.pe/file/MqT1BlIad6x2AcGdE8YAIMLNe1Hlh9NFfpOrwVcKvQE1EVnp7fzi8W52owdWAU__sl7XHm7YqDKTrCgVpKXKP_msisxbzWJ8tg6ELa6vCc0XUDWbRUXI3XTg8kYavR-IKbdzDoJZhJcZsg700-lqyFNkN9v2qtSnYTyKVsG1-ywyjkgb_Fu3ZHqeU1qnYvjYduFYmG15vfkrhIaI2I10Yd6FsWFPj2Z3wcY3-H2S_Dr3w_LXBvCEZ-xwUVppFJ6yBqFdG8h5KUpz7jxikXReWm1878LAHFAMPV_iC5vuMWZ9RgXafFblbGRI11nfTB7fkcD1q5mw7leRuY0TrGYY8Q.jpg"
       },
       "quando": "2026-12-22T16:50:25.092705+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Ferramenta Jogo Soquete 57 Peças Para Oficinas",
+        "preco_de": 433.17,
+        "preco_por": 189.99,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB35057789",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-ferramenta-jogo-soquete-57-pecas-para-oficinas",
+        "MLB35057789"
+      ],
+      "msg": {
+        "id": 231359,
+        "canal": "lobaopromo",
+        "texto": "KIT QUE TODO HOMEM TEM QUE TER\nKit Ferramenta Jogo Soquete 57 Peças Para Oficinas\n💵\nDe R$ 433,17 por R$ 189,99 (-56%)\n👉\nhttps://meli.la/2SSe2PH",
+        "foto": "https://cdn1.telesco.pe/file/jEsQr7itjgl4InDweM5S4LMhoM3jXIFYochNvGca4DXqz1GUqZiphPy_5iBh-iozOAFlEJz8Uk3naF5CMSCSVwEnRDftq3Yj4XP6uICChSDhXRqNoqFJ9vZzl4zp6Xh3nE1nTTtLL67Nkqpp6i-618uDSOID5NJ7TdATAsy_9MkamG5xt8HR2CHuJtTpP0929RKlMnxHtYy4c9Mc1CZF5Pi8cazc43HoVVP9KyiNKY1Hb8SJHIAoKKqixxuFhvpjsvTMKKLtPXVpnERxzmCPwalNlTG08ohkVV7nsNMiN6tNYjc2ZGOLg_LfTHzoo9ByFWiOcFB1Yz1RivgSQscudA.jpg"
+      },
+      "quando": "2026-12-22T17:40:23.571143+00:00"
     },
     {
       "dados": {
@@ -1853,6 +1899,29 @@
     },
     {
       "dados": {
+        "nome": "Varal de Chão Grande 3 Andares",
+        "preco_de": 219.0,
+        "preco_por": 74.0,
+        "desconto": 66,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB32387147",
+      "loja": "mercadolivre",
+      "dado": [
+        "varal-de-chao-dobravel-kontuz-3-andares-e-rodinhas",
+        "MLB32387147"
+      ],
+      "msg": {
+        "id": 231362,
+        "canal": "lobaopromo",
+        "texto": "PRA APARTAMENTO É SHOW DEMAIS\n🧺\nVaral de Chão Grande 3 Andares\n💵\nDe R$ 219 por R$ 74 (-66%)\n👉\nhttps://meli.la/2EHHJiA",
+        "foto": "https://cdn1.telesco.pe/file/HbfS8DbqEtSB0_CGpSQmgJEA9qXXui-3bKAVXFt-LniKBMKIyck3SLsn_-FjILIHfxycwIq-haNVbNnu4egaN0iMEiNYo7wg1qKrmWLjMmh9kgr7n3itqb4KcgDcTgWXlEx7HjbdsazRLEIOnj6JaAc5UjkZPOyX7tvlFf47acKsn00XNsLb7RT0hoYKlYdmeOd44mIeUqAyeT4IhMwiTwmarhH8NnASLLbHA8_N_2HHIEcH-CdE5vW_lT36JZfw7lxg1OpkH7szHy4EeNjpyfCmPeHv3QDtxjKgF8MjQAtF-lYBICduKYMXj_HaZwcm_-DVNZ0etn5__fBdAAv11w.jpg"
+      },
+      "quando": "2026-12-22T17:40:23.571143+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo de Toalhas Banhão Gigante 2 Peças Fios Penteados Lumina Karsten - Emcompre",
         "preco_de": 274.76,
         "preco_por": 130.0,
@@ -1910,12 +1979,12 @@
         "MLB-5455230008"
       ],
       "msg": {
-        "id": 506960,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 6 Pares Meias Zhamaro Sapatilha\n❌\nDe: R$129,00\n✅\nPor: R$39,00\n🔻\n70% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/23hGsVa\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/JSymOyRQomuOiNoDgjIb-66nRJPupCt4mXyAtebCjtdA_7sYGBF6r_bvq6LbAFd6EkP0mUYUkDXiOSSYUiQSbJoBaWkncNJ1faL85-czUc2wl_eV2pH1EAny6UtoTpOWYMS7kbLNYvrwtRqiPIjWNqDdzO5RrMlJGW2qcqWShK-E86ySv8Sa0Ch3ls_T0sbdg-2gCjsbORuNtPdvpmxp9Av7SlJVNq4GdBVoNR5CWaEbCGE58r6EgrStxsRg_PNdPxOawmNA5VlLuFg3lOZROOixpZ2pcmH1sLoyevFmsmE79Lvx-uvF3W18RUfzc3mYv5-RTeoppoPowmzBtnMBwQ.jpg"
+        "id": 116071,
+        "canal": "tudonapromo",
+        "texto": "PRA QUEM TAVA PEDINDO MEINHA\nKit com 6 Pares Meias Zhamaro Sapatilha\n💵\nDe R$129 por R$39\n🛒\nhttps://meli.la/1n1wAvx",
+        "foto": "https://cdn1.telesco.pe/file/ECsP0y-IRqGQko21X9BHpGkbd5O5cpoJcfS3ZrOl1Kuc8ow356tIMBfl8HQjtwTfeiKQV-Kr-cZN8nPgWnWMj45r13EZmQL9DHQ_b8dVKNsR85WFERVPUOqIYQHljKP21yu7MutKuokBDN9WostA5OLDTRlHVFy7z9NQu5bLhQ1w7Vt_EdfCGfGT96sR3xVoUTFbR0c3FR2aIjwVDWbmSJl1QQT3cjV4Lv51g63Zf6ZvkO68rrlerKT6nt3bPujLgLEbg8TRbgLgvr4I-IK1gjjBqVZdvjKvVeAc2gCnpjP-_HZElZiruQFt2smElHjeWF-lZtyZQjT_1SfOPbJbuw.jpg"
       },
-      "quando": "2026-12-22T17:30:24.516187+00:00"
+      "quando": "2026-12-22T17:40:23.571143+00:00"
     },
     {
       "dados": {
@@ -2226,75 +2295,6 @@
         "foto": "https://cdn1.telesco.pe/file/VlVY5WWTo9_loQWyAbeCKOBBdHeSw3bz0g1Va3e3Ak3mDRJ_cyM6TzbtIeJpnezSW-csA2ZDL_q2cA9a1lO6ZV_BmvvxWUe6kfI3ddmwMe_-1yf_DjQzDN3S6ZKHUBcDSDw2d0Kg06cNBXc0jBQaHmVXVseeFAkoQnaLSaJSwLvTPyShm35Fz6AHAjtUqoA-gqQ4QSimbgvLt5d5t2yLxDcDPAAIFKew9Ga32yGtynmn-YN2EbhdMnZ9UZflSVWzMzVnTN1XOt8fYasuAlQC5CYdgIEG5RHzGAbJIHX1Bx3fQRCzRRgkeftFSh4s2lGiLndd0y3FufFcE4zs0siOHQ.jpg"
       },
       "quando": "2026-12-22T13:30:22.941059+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Torneira de cozinha monocomando Double Wise Torneira Flex 2 Saídas extensível",
-        "preco_de": 199.0,
-        "preco_por": 74.0,
-        "desconto": 63,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5727440133",
-      "loja": "mercadolivre",
-      "dado": [
-        "torneira-de-cozinha-monocomando-double-wise-torneira-flex-2-saidas-extensivel",
-        "MLBU5727440133"
-      ],
-      "msg": {
-        "id": 506911,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTorneira de cozinha monocomando Double Wise Torneira Flex 2 Saídas extensível\n❌\nDe: R$199,00\n✅\nPor: R$74,00\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1acazKy\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ox3DK9z0khP_2LDaSXxXOcmawZYb8UyJ3ZXz1IK6o9-ifBqk_z3_5hwDseRuKVk-ZT2xSgxanPoAlerpPbaexPlGMi19WWbJlpu4eqkIIgyg7yj_wuJ9Ui18ceeAzRaf8HBD3wo_kq37f_mUcTXLtmrzaoGJ5l5vPDb8j6nMHunktBm8FPs-mYG4n7QlnIlmW_dgjZfNEWNRX1PgPjK4p1TAJ9S5MV-Qh9v5l_WStsZWmskP-N3FaedWDdkjML60A9AjxYL245xBc6DM73bxVC3hXWtoUTnIMEFN2SOK2etKC_kUgtTBGRIm80SPb62v5DYcbf6sGcv4bueToesBkg.jpg"
-      },
-      "quando": "2026-12-22T16:00:26.357661+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Quebra Sol Para Brisa Carro  Protetor  Solar Guarda Chuva",
-        "preco_de": 39.85,
-        "preco_por": 28.69,
-        "desconto": 28,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4147535233",
-      "loja": "mercadolivre",
-      "dado": [
-        "quebra-sol-para-brisa-carro-protetor-solar-guarda-chuva",
-        "MLBU4147535233"
-      ],
-      "msg": {
-        "id": 205231,
-        "canal": "grupodepromocoes1",
-        "texto": "Quebra Sol Para Brisa Carro  Protetor  Solar Guarda Chuva\n💵\nDE:\nDe R$ 39,85\n🔥\nPor:\nR$ 28,69\nhttps://meli.la/1vFQCQQ\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/XdTzxGApGloFf10lhf8BrRqhR_wD1xwZo5gMXKSk0PDyzwDkBS1tqxcq-mKGdISaaL5EafwW88F_uOgY1Her-_BZOtM4QTdNpSrW0FrPtLnp4aSphbWxAITqYV8FNnRm_CDJxvr10fseFas4ftGH0_WXyevjNNEkzo1-78yD1XuhGAEkLO88OBTCxwRtwxPnCbOMvqBGXTCy8nmC1xJBmhsIgyYdAggUlpkfiMi3LCDudLppr1YdUf2hUVVrHDnQ5DUP4Xn0ixZUbW6A_bfRvzFKk-DZLKZ8TjKIOc3RRGzRhcSK_vtNsCbsWprnS7Lozxw5yItort5kaxS3XWKa7A.jpg"
-      },
-      "quando": "2026-12-22T13:40:42.775631+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 9 Pares Meias Puma Algodão Sapatilha Invisível, Vendido por Loja Oficial no ML",
-        "preco_de": 199.0,
-        "preco_por": 60.0,
-        "desconto": 70,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3240424598",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original",
-        "MLB-3240424598"
-      ],
-      "msg": {
-        "id": 506907,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 9 Pares Meias Puma Algodão Sapatilha Invisível, Vendido por Loja Oficial no ML\n❌\nDe: R$199,00\n🔴\nAcima do preço comum (R$60,00): se puder, espere\n✅\nPor: R$69,00\n🔻\n65% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1fyfL5e\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/iqB_F_DPOLBWoUhoQ0K0r7IJ0cS4o0AbaKonmzSdwl9xFwAx_zL-h0FFQglK08h00ovk3JXCycietFZhHrXdpdPRyvCVQQeJAxt1yoTaA8cAiram3nO1hEB_AvJZfALSOGBdQDlKHCOArNBQXm9U4vIXYjd2kp0ZHV-tTtAVL-LTzux9hMdnXMUSKCQeIOyzh9x29VSj9598L5ZP5B_-Q3dzxSP-XQ4ndfJeOJJTjV8W6vPZC4g1qjR4xRGuTSeblYDseU8NdyRnvA95ODricspKakktxHsgTRbWRwtDbZvP_w33-1SPEK3ju_8B9RcA7J14kUVJJbS9xXXdpCTN2Q.jpg"
-      },
-      "quando": "2026-12-22T15:50:25.857431+00:00"
     }
   ],
   "fila_postados": [
@@ -2380,7 +2380,6 @@
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
-    "ml:MLBU3806803633": "2026-12-15T17:40:29.455040+00:00",
     "shopee:23693392051": "2026-12-15T18:00:23.138708+00:00",
     "ml:MLBU3933342996": "2026-12-15T18:20:16.574727+00:00",
     "ml:MLB81746603": "2026-12-15T19:00:28.261632+00:00",
@@ -2705,7 +2704,8 @@
     "ml:MLB-3963270299": "2026-12-22T16:20:21.574619+00:00",
     "amazon:B0BH53Z32X": "2026-12-22T16:40:40.388820+00:00",
     "ml:MLB19792491": "2026-12-22T17:00:48.699460+00:00",
-    "ml:MLB42316962": "2026-12-22T17:20:23.501257+00:00"
+    "ml:MLB42316962": "2026-12-22T17:20:23.501257+00:00",
+    "ml:MLB-4153231781": "2026-12-22T17:40:23.571143+00:00"
   },
   "threads_postadas": [
     "t01",
