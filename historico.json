@@ -12,10 +12,10 @@
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74412,
+    "promodeal": 74413,
     "grupotempromo": 240848,
     "grupodepromocoes1": 205098,
-    "lobaopromo": 231105
+    "lobaopromo": 231110
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -63,7 +63,6 @@
     "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
-    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
@@ -402,7 +401,8 @@
     "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
     "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
     "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
-    "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00"
+    "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00",
+    "shopee:23395023935": "2026-12-22T04:00:25.818223+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -462,8 +462,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4676,
-      "aprovadas": 2748,
+      "lidas": 4677,
+      "aprovadas": 2749,
       "postadas": 32
     },
     "grupotempromo": {
@@ -476,21 +476,17 @@
       "desde": "2026-12-10",
       "lidas": 4978,
       "aprovadas": 2638,
-      "postadas": 111
+      "postadas": 112
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7481,
-      "aprovadas": 3708,
+      "lidas": 7486,
+      "aprovadas": 3712,
       "postadas": 275
     }
   },
-  "ultimo_post": "2026-12-22T03:40:23.136766+00:00",
+  "ultimo_post": "2026-12-22T04:00:25.818223+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "eletronicos"
@@ -498,32 +494,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Colmeia Organizadora Gavetas Divisórias Organizador de Guarda Roupas Peças Intimas Meias Gaveta",
-        "preco_de": 40.37,
-        "preco_por": 10.9,
-        "desconto": 73,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23395023935",
-      "loja": "shopee",
-      "dado": [
-        "379684671",
-        "23395023935"
-      ],
-      "msg": {
-        "id": 205074,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nColmeia Organizadora Gavetas Divisórias Organizador de Guarda Roupas Peças Intimas Meias Gaveta\n💵\nde:\nDe R$ 40,37\n🔥\nPor:\nR$ 10,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/30qWKlZGVk?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/OdUIwSpBBgM-loTsTcZrPREQwZbNL5YDnRaOzRVeFB5_bX9KHRwZYQavWBA551Z8dG_P5fgvo4Z_ojCTQxMOpJxQxCrQyzE0LxVMfiknRoUrssa7OIHnfAAh_YSotzTimPvPvbZf1_wT2TRqtGyJufmzKujk7qqz46epck7GwblY5Qt1CLMm1pc2gp4bRmI1V18yiMF2ZGkfjMclKF-9SmzhX75W70_zDdzE02zcj-4qCj-kSnLARlB_xbUcWZ0LcCxw3JhVEq5qokRsagl41I8pQqynoGJJLUs6wAoZSxOQ6keb4kA17S_6V8axqAvRYAstq204qzjoYzlGiwkVWg.jpg"
-      },
-      "quando": "2026-12-22T01:30:38.757405+00:00"
-    },
     {
       "dados": {
         "nome": "Perfume Vibes Energy Drive Adidas 30ml",
@@ -1100,29 +1077,6 @@
     },
     {
       "dados": {
-        "nome": "Torneira para Cozinha Inox Cromada Água Fria",
-        "preco_de": 179.0,
-        "preco_por": 70.0,
-        "desconto": 61,
-        "cupom": "SUPERPROMO35",
-        "descricao": null
-      },
-      "chave": "ml:MLB69328052",
-      "loja": "mercadolivre",
-      "dado": [
-        "torneira-para-cozinha-inox-cromada-agua-fria-com-arejador-bica-alta-movel-corpo-giratorio",
-        "MLB69328052"
-      ],
-      "msg": {
-        "id": 230951,
-        "canal": "lobaopromo",
-        "texto": "TORNEIRA DE CASA CHIQUE\n🚰\nTorneira para Cozinha Inox Cromada Água Fria\n💵\nDe R$ 179 por R$ 70 (-61%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/1bMLvS1",
-        "foto": "https://cdn1.telesco.pe/file/kri8qAYkjOu0xcGQVx4_mh6QklV0bJnUv-IAzEttYDQef7WSrJBsKHlOtkhPGyjaSf1wniRZkQ5x15AyhhSaMohH33jcDOJiURx2YAKYsuOL_Lpy-7aph68fpTFiHEBrGWf_gozUcDtk7XCBjl6Ek1Kpjbf1kHlO3FeO9TIarpqsB8Mo93KO1groPUZiCSDFIv104gBwANW9ewqgETeqD4YuzGSbr4ls0t2KlplY6CUxtFGLnMbhkNfOaXAhf53r_L2HmFXitxvIJoANSjn37-ImoDnFBbfLzwo8gzu4B8Rxvxh0Az5-d1cZlsD8Eqa9HLA_--XsQdkZgbcnGC2gdg.jpg"
-      },
-      "quando": "2026-12-21T21:50:22.645923+00:00"
-    },
-    {
-      "dados": {
         "nome": "Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina",
         "preco_de": 139.98,
         "preco_por": 58.79,
@@ -1183,46 +1137,6 @@
         "foto": null
       },
       "quando": "2026-12-21T23:00:29.525439+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gráficos impressionantes e imersão no PS5",
-        "preco_de": null,
-        "preco_por": 118.3,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09FTL6HQW",
-      "loja": "amazon",
-      "dado": "B09FTL6HQW",
-      "msg": {
-        "id": 16005,
-        "canal": "achadosdotb",
-        "texto": "🎮\nHorizon Forbidden West PS5 em Oferta!\n📉\n51% OFF\nR$ 118,30\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/c4n\n✨\nGráficos impressionantes e imersão no PS5\n✨\nMundo aberto vasto com diversidade de biomas\n✨\nCombate e jogabilidade refinados\n✖️\nMissões secundárias podem ser repetitivas\n✖️\nPode ser necessário jogar o anterior para entender a história",
-        "foto": "https://cdn1.telesco.pe/file/M7foN4VkRUf0mcIkraotS5aYdZmy9RMCW6c0WtQPWsy0CzfP7DKM_Tznb0Yc-ttOTY0adi-8Qz48zpbwXmzqogojuRCH4gFoQQWFlsEUNEFt1Ug3WLF1hsBsvd0sBGV0O5DaA3fRlqCNhHOrsBfLK6GHImYGq9x4bk8eHI6SRZaAnHEWzD3CdE8OJ494EtVesIU4A5V0DhYM6qu_BiIfa5Wcs49DgzAzmsTpck_ZTlaOCWZHsP4M_UdkdutR1cQe69RLtEUXh7LRUDXUQ0rPHjZBbYAm80lcPdKZqbYVQw2OABoTdPOryqh53OeXKR7vu5YP4rRnLql6aNnzB5ab0w.jpg"
-      },
-      "quando": "2026-12-21T22:00:21.187823+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Pad Gamer Dragão Japonês 90x40 Extra Grande Vermelho",
-        "preco_de": null,
-        "preco_por": 42.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CTTXDVKW",
-      "loja": "amazon",
-      "dado": "B0CTTXDVKW",
-      "msg": {
-        "id": 74345,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMouse Pad Gamer Dragão Japonês 90x40 Extra Grande Vermelho\nR$ 42,00\nhttps://www.amazon.com.br/dp/B0CTTXDVKW?tag=bsc034-20\nSUA MESA DE JOGO EM CHAMAS\nReta final do Natal! Aproveite cupom e ofertas na Amazon, Mercado Livre e Shopee!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/thm8efYGkIA0uTjpFE16FTvN51wr4g8TVTPjSn7uMkAvAgxoPK5R1YKaAOkaakmXY-I0JX5Pj4gJKD2dyZGXvV-yX4rLUHCiKkMsmJJGPQWA7T0J0x27hWGbsVpYlhohdA9tQH74EYBalGGVCKJHsfsfU0bBuan1JrITTh0LzP-CNWFYWzzHyC3sdI2AwD8-UnN67iSnq_zsRd0-UnawA5ke4Hgrw0QWioL2e6zbcs9_ryChOzP1pwEWYOFhyZSM3sAv-CG5ULwuww9SbVFo1NUDV095K4HgyUcVb23rDHpTW2yKT96FyZPb1H6wijQI9SPc0_dU1JM4dLrScgZk6g.jpg"
-      },
-      "quando": "2026-12-21T22:00:21.187823+00:00"
     },
     {
       "dados": {
@@ -1292,6 +1206,26 @@
     },
     {
       "dados": {
+        "nome": "Controle DualSense Edição Adamantium Wolverine",
+        "preco_de": null,
+        "preco_por": 489.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HF1XHJ4X",
+      "loja": "amazon",
+      "dado": "B0HF1XHJ4X",
+      "msg": {
+        "id": 16038,
+        "canal": "achadosdotb",
+        "texto": "🎮\nControle DualSense Edição Adamantium Wolverine\n📉\n18% OFF\nR$ 489,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t70\n✨\nResposta tátil imersiva\n✨\nGatilhos adaptáveis para sensação de força\n✨\nMicrofone integrado para chat online\n✖️\nPreço elevado (R$ 489,99)\n✖️\nDisponibilidade limitada por ser edição especial",
+        "foto": "https://cdn1.telesco.pe/file/eMIJwrWOEB5cUxm26vwHehcRUzo_7lmevqf7iZsTyh07TkTLB5eNTBdM8dRwXlQ1dME7mjJaVrKlgd7GRS2SF3LmnD8uY9ajeJy7k5jZyrONRfTzdRN9BIP2-ncuit-1KVmsqzBB6lT86atwmbGa7TP-GiAGyCAbDHGxDk9iuMGN5CZkMmvTdsNkSwVOMpimZoSxukJaZUPuDoZ8Fda8cucrrYBtoNSwQUogz7FeJkV50iRKQarhfMvun_bCparZfosWw2AWY7BkGVav5ElV62ukVRWp2tfUeBTeiBrL_auayf3IPVUvzTft9pwlPyLGcWBFUmZnAv3DleL06E_jZA.jpg"
+      },
+      "quando": "2026-12-22T00:30:24.680603+00:00"
+    },
+    {
+      "dados": {
         "nome": "Processador de Áudio Digital Automotivo Stetsom STX2448",
         "preco_de": null,
         "preco_por": 273.06,
@@ -1312,26 +1246,6 @@
         "foto": "https://cdn4.telesco.pe/file/ISAZOXycW5tDVHpWMHK-sRHxRq1ikLTWmnY8VQhh1OIbT5oi7xd4M8issr9Ce8yGmLZk-m8xaQVS2Bk0UM4fTuY27i7JOuffnOjzrxxvfN_269ZIQBmxHdDs26OiUnn5ZMLHd2pJiBgplLFXeJ36ejecgVvboRINmEh53abIsYrRJaJw6if7H37LgEVPbTr1lwOQKHKH7L6pYluN7iRSJIOP5fnjCLBGltqzUpeJBPAaW2se7tRkx-Ho34c8BLo1q3osJ1AQgnHqHRpNhSPpfHgHTua15jcBwk8OB50J6mpA583AfxGZxHR7CTzZwgH3R5G2YK7QXnigEW5Mlpx1Wg.jpg"
       },
       "quando": "2026-12-22T01:40:23.251065+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle DualSense Edição Adamantium Wolverine",
-        "preco_de": null,
-        "preco_por": 489.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HF1XHJ4X",
-      "loja": "amazon",
-      "dado": "B0HF1XHJ4X",
-      "msg": {
-        "id": 16038,
-        "canal": "achadosdotb",
-        "texto": "🎮\nControle DualSense Edição Adamantium Wolverine\n📉\n18% OFF\nR$ 489,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/t70\n✨\nResposta tátil imersiva\n✨\nGatilhos adaptáveis para sensação de força\n✨\nMicrofone integrado para chat online\n✖️\nPreço elevado (R$ 489,99)\n✖️\nDisponibilidade limitada por ser edição especial",
-        "foto": "https://cdn1.telesco.pe/file/eMIJwrWOEB5cUxm26vwHehcRUzo_7lmevqf7iZsTyh07TkTLB5eNTBdM8dRwXlQ1dME7mjJaVrKlgd7GRS2SF3LmnD8uY9ajeJy7k5jZyrONRfTzdRN9BIP2-ncuit-1KVmsqzBB6lT86atwmbGa7TP-GiAGyCAbDHGxDk9iuMGN5CZkMmvTdsNkSwVOMpimZoSxukJaZUPuDoZ8Fda8cucrrYBtoNSwQUogz7FeJkV50iRKQarhfMvun_bCparZfosWw2AWY7BkGVav5ElV62ukVRWp2tfUeBTeiBrL_auayf3IPVUvzTft9pwlPyLGcWBFUmZnAv3DleL06E_jZA.jpg"
-      },
-      "quando": "2026-12-22T00:30:24.680603+00:00"
     },
     {
       "dados": {
@@ -1579,29 +1493,6 @@
     },
     {
       "dados": {
-        "nome": "Jogo de Panela Antiaderente Cerâmica 8 Peças para Todos os Fogões",
-        "preco_de": 994.59,
-        "preco_por": 368.0,
-        "desconto": 63,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23795174957",
-      "loja": "shopee",
-      "dado": [
-        "1842491633",
-        "23795174957"
-      ],
-      "msg": {
-        "id": 205002,
-        "canal": "grupodepromocoes1",
-        "texto": "🔥\nJogo de Panela Antiaderente Cerâmica 8 Peças para Todos os Fogões\n💵\nde:\nDe R$ 994,59\n🔥\nPor:\nR$ 368,00\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/50baUJY4LA?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/V610b3W1TGWM5y8sUbeFPAFOVgyNF-WeJr3js43Gxfb3ghbyowt_VNXaMqdio5hmYvHJNMGHVI8Hk4lhJIQDZ2LwSj1re6LWs4lwldKytkeYGNckFpSk4-cFRwKpFJEtKc28zC_HcXsBLrHnkXhe6Bt6nG9aHumArSJKxa5BlBYEOULPBaaUsLPat2fuKkl3tjdVTbA765n_97lLJ2h9q508aCJrJ34Zw-Gn698LoPhQWyemH4YhIfr3QPR1_hqolvY9aZOxAj0MU0ZoZPv1cU6P7KRV6h4HSOmBjsjIE6bAGDxM7hluraYwYRX8uoE2SBdyMBwNqcStndKtzMhBiw.jpg"
-      },
-      "quando": "2026-12-21T22:00:21.187823+00:00"
-    },
-    {
-      "dados": {
         "nome": "Lixeira Inteligente Automática 18L Sensor de Movimento Tampa Sem Toque USB Recarregável Anti Cheiro Cor Preta",
         "preco_de": 199.98,
         "preco_por": 69.99,
@@ -1806,7 +1697,7 @@
     },
     {
       "dados": {
-        "nome": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Cor Preto",
+        "nome": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia",
         "preco_de": 829.0,
         "preco_por": 359.0,
         "desconto": 57,
@@ -1820,12 +1711,12 @@
         "MLB21394493"
       ],
       "msg": {
-        "id": 231049,
+        "id": 231107,
         "canal": "lobaopromo",
-        "texto": "ESSA AIR FRYER É SONHO DE CONSUMO\n💨\nFritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Cor Preto\n💵\nDe R$ 829 por R$ 359 (-57%)\n👉\nhttps://meli.la/1ot1M9U",
-        "foto": "https://cdn1.telesco.pe/file/CbTw0X6x82dAofyPsRu2m7lNf8aU5vlDW-UR7Qijmm4X9GLY4yTMo6CWeeM3I7pSkmTCpMHb6UZFsrpUmbgV6zyBFtcmKuy6WHsrTsdwclTj8oH28bgWody8sxWFvtk5DSrpn6EWJJATHV19ubpwbd9olAgdHR_xaCIvCBtAUXrh1aQPq4yinWYmEXdcEIllLOBl_xpJdG086zgXzmGduHc9Zb0V9Nw7JbsEJrm0WBGl_6ZwZs7zWgg36n3hT2534U9jcsYly1xIAM0ef4EdOIR-uY99Y1Rl34G1wBmCyn-4TJkJso1AZYLS-f4k2J3NtDu7GEdtwpp5bfNmL8Z-Zw.jpg"
+        "texto": "MUITO MAIS SAUDÁVEL\n🍳\nFritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia\n💵\nDe R$ 829 por R$ 359 (-57%)\n👉\nhttps://meli.la/1QQkggx",
+        "foto": "https://cdn1.telesco.pe/file/DD2ebpTvPq8CQRqpoBappbmEVO7NAAveYxheFMufrYTESjeyd8M66pZRYps5Fq8U1HfsarN8j_Ki3qxlkna7IkaReqRYjtu6OfztLwt55uhc7pP77e4NSU2eIGeZrSZiMqAKME4QRQlGATnnRlhFR0Vlsxw6Ijxs0AIeIa8-UuB_fMXLjhguqaPXyIqhsFHUlXAO_OGwHGM3i49ImBj5iJCfXAZtKiIhlq0XJN3ygze7w-1bE1RHFPWGVlSs-XwZIf8e1bWRhn-tT0-S-hbvTWxtvK6Ecvedf2LVwHOoOu8b5fYWCbeatSny0kbNbRItZQO9S6iY_lb-2E4UQQpAfw.jpg"
       },
-      "quando": "2026-12-22T02:20:22.824911+00:00"
+      "quando": "2026-12-22T04:00:25.818223+00:00"
     },
     {
       "dados": {
@@ -1987,6 +1878,26 @@
     },
     {
       "dados": {
+        "nome": "Kit 4 Cafés Especiais em Grãos Coffee+ 250g cada",
+        "preco_de": 119.0,
+        "preco_por": 80.73,
+        "desconto": 32,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CJT5FJ97",
+      "loja": "amazon",
+      "dado": "B0CJT5FJ97",
+      "msg": {
+        "id": 231108,
+        "canal": "lobaopromo",
+        "texto": "4 CAFÉS PRA NINGUÉM ACORDAR DE MAU HUMOR\n☕\nKit 4 Cafés Especiais em Grãos Coffee+ 250g cada\n💵\nDe R$ 119 por R$ 80,73 (-32%) no Pix ou 84,98 até 2x\n👉\nhttps://amzlink.to/az0rINRwp20c4",
+        "foto": "https://cdn1.telesco.pe/file/hG-F9q-ECDPnmupIO4bez8Rs6tm9dVjkekLPqWHhpZxYvt_TxS9CIyyZPvgCrFB5nVNEbqyYBg5j30iiIkRCqdC4M3vJeMTFHNKWl2JC9RQXiNMu8pqbkMwuUEZ6tQBzI9vbWVH8IR5rUajy5FWOfdB2JuRoJLSFmGfs9fmn2LNx2pQ4ZXhQknx73eKe3pm4dluVG-OyLCv2BlwPtUOIzXWenm0wjpWUGV1gGIZXU0Lk2BIrEW2DI6KtpPRQj8gLDkRgJAy7p8lElKZGkd3eqrQjinitYjdayP09xtFBAD-B-pzqb6Gh0-ahoUFjffb49p4fbZFIZFbkwv5GWfAWag.jpg"
+      },
+      "quando": "2026-12-22T04:00:25.818223+00:00"
+    },
+    {
+      "dados": {
         "nome": "Bettdow SmartWatch 1.91\" - modelo FB033",
         "preco_de": null,
         "preco_por": 129.2,
@@ -2067,6 +1978,26 @@
         "foto": "https://cdn1.telesco.pe/file/mEVxChHJfbXW6X6yql6fmDT_ScIi21sZbELPfO_wqw93qOQoL73TC1gNFelA-4f1pNzbdtIs4-YZ-tSIGZkJ5YyUg0kM_rczZe3-f8RiMJFzPAKJMDPiLH8bmNygQI9iK6lkftWCPdCygsxTFvocXhU9u0MER1FIMPFZs8nVrqjkOwrycZ-e1F_GxWNkDoN-E9FwRD36GOZhhkuL6BGVtyuMvAsiVtRPerEZmTzVcJyT2MdDM5oCTS_u1XAWMxtKycM3QCylZn6qgl0KK0VFGQi_h93p2xboYBoMY5RaiO19UxjedR_t3iOehC9tcBYZ8G36R2dsNbzddNRU6dtiiw.jpg"
       },
       "quando": "2026-12-21T23:10:39.980499+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 5 Potes de Vidro Herméticos 375ml",
+        "preco_de": 54.99,
+        "preco_por": 38.19,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H7L5H8LT",
+      "loja": "amazon",
+      "dado": "B0H7L5H8LT",
+      "msg": {
+        "id": 231106,
+        "canal": "lobaopromo",
+        "texto": "MARMITA DA SEMANA TODA TÁ RESOLVIDA\n🍲\nKit 5 Potes de Vidro Herméticos 375ml\n💵\nDe R$ 54,99 por R$ 38,19 (-31%) no Pix\n🎟️\nAplique o cupom de 8% OFF no anúncio\n👉\nhttps://amzlink.to/az0spTciXVk0l",
+        "foto": "https://cdn1.telesco.pe/file/KeM10Kh0xj46wKGoQKaNcFFS0NssxxYXEYA3FGg5SmxU6mNHSh6fukdAsRFFxHuEO1NRuWueVOUcongSW1LOPSdxRE64YTr_5qtGaJWUDtrQeDLft8_lrUgoRQ93W7ATr4XgXf27kbzTwJ-me7BVkWDyq5u0oKQ0RvJ-y_bn3mbgKqAa7XLBzwQYZuAjK2dqjNA2wqMZEEis7W24ReM-YHMANCrHh2FoCnVa9T_EvJag9xzVbfld-ZEZVoNhk-IbVkviU4PCKyKQMMc3vmDH8BEYzkRxWt1jQGEgU6CfK0-rmO02YMNxhb-LY7crNttrnerYbvJE9ECp0VJ3889O-g.jpg"
+      },
+      "quando": "2026-12-22T04:00:25.818223+00:00"
     },
     {
       "dados": {
@@ -2254,6 +2185,52 @@
     },
     {
       "dados": {
+        "nome": "Jogo Lençol 2 Peças Solteiro 400 Fios (7 Cores)",
+        "preco_de": 39.99,
+        "preco_por": 27.48,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-1940556736",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-lencol-solteiro-2-pecas-400-fios-ponto-palito",
+        "MLB-1940556736"
+      ],
+      "msg": {
+        "id": 231109,
+        "canal": "lobaopromo",
+        "texto": "SUA CAMA TÁ PEDINDO LENÇOL NOVO\n🛏️\nJogo Lençol 2 Peças Solteiro 400 Fios (7 Cores)\n💵\nDe R$ 39,99 por R$ 27,48 (-31%)\n👉\nhttps://meli.la/1VK2tLf",
+        "foto": "https://cdn1.telesco.pe/file/cRvkOBbiqWNkGZkcblbpzbItgh3VqNz5LpvhmfnmGLR6SMwSe6vFFJjUtNrFWrkoIuErZP3wP8Gy2Ym5kiShne5l7_X1KVCPr3WZJ7RxzCIt4RjymI8BP7q4YrAIYH9d605yCR04LUUxH3WvRmbdUGQGdZ4nS3Ip2td_JixEycDacvqNNN--kTBKakVsGU7euxsAPXrg-ehy3VV55eVU_Qb-3c7kDtuk_paJ9UqX45ABVZRxRtPV9AKum91juTqTzXiodAi5EYe-6W9KXb0vBEyE-8PDdFzrjYjCtRO2PMzadO0ArWChJRYqKkAE-oK0vpQTPmzdZUOb9_S9GVJrKA.jpg"
+      },
+      "quando": "2026-12-22T04:00:25.818223+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de Som Portátil JBL PartyBox Encore 2 100W RMS Preta",
+        "preco_de": null,
+        "preco_por": 2014.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB51195231",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-portatil-jbl-partybox-encore-2-jbl-pro-sound-ate-15h-de-bateria-100w-rms-show-de-luzes-ai-sound-boost-auracast-ipx4-e-entrada-para-microfone-preta",
+        "MLB51195231"
+      ],
+      "msg": {
+        "id": 74413,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaixa de Som Portátil JBL PartyBox Encore 2 100W RMS Preta\nR$ 2.014,00\nhttps://meli.la/2xc3j36\nCAIXA DE SOM PARA ANIMAR O ROLÊ NA PRAIA\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/klvRbMheR_lMYFkxU_vKtguSgGbjGjIM6PHc5wogBNsu7xUbu6PBDB7YDNq0_Sqmsx4Q0iNj6CJeWWvPfiFh2tu_kPauKVUBm-fpty0es_9j28U1kZPkCB8riJClx6jO19H9NOHsgsylJWnDhm6v3MWgGtMEjXb9CPVqhW_bIg4tstMw_SY2tGsm7ux416uGOtpRuzvt4UP9h1j157mZC-TR4lx7e1VmjdN5-wmh_Hb8AknOFPwTy5DEFdl3TOWLgPIxT6rwY0PSSsXBIz6CsecXsywTRN0FKDSlBh6oRfe_ZxnQIPWBrVSN3ImNhohp0B3VfROj1iWtCtXPaA3ujQ.jpg"
+      },
+      "quando": "2026-12-22T04:00:25.818223+00:00"
+    },
+    {
+      "dados": {
         "nome": "Sunga Boxer Masculina Poliamida",
         "preco_de": 78.0,
         "preco_por": 59.0,
@@ -2357,7 +2334,6 @@
     "ml:MLBU3864288994": "2026-12-17T04:40:31.951804+00:00",
     "ml:MLB79105879": "2026-12-21T14:20:29.126765+00:00",
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
-    "ml:MLB46235017": "2026-12-15T04:00:22.015393+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB32569916": "2026-12-15T04:40:15.906371+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
@@ -2681,7 +2657,8 @@
     "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
     "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
     "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
-    "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00"
+    "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00",
+    "shopee:23395023935": "2026-12-22T04:00:25.818223+00:00"
   },
   "threads_postadas": [
     "t01",
