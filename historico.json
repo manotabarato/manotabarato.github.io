@@ -12,7 +12,7 @@
     "ofertasdodia": 506722,
     "cupomorg": 612,
     "tudonapromo": 115956,
-    "promodeal": 74420,
+    "promodeal": 74421,
     "grupotempromo": 240848,
     "grupodepromocoes1": 205099,
     "lobaopromo": 231113
@@ -65,7 +65,6 @@
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
-    "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
     "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00",
     "ml:MLB56961557": "2026-12-15T10:20:18.270984+00:00",
     "ml:MLB39321766": "2026-12-15T10:40:32.586846+00:00",
@@ -404,7 +403,8 @@
     "shopee:23395023935": "2026-12-22T04:00:25.818223+00:00",
     "amazon:B0GTRNTYDH": "2026-12-22T04:20:22.444296+00:00",
     "shopee:23998942849": "2026-12-22T04:40:19.928873+00:00",
-    "ml:MLB19147871": "2026-12-22T09:00:26.743151+00:00"
+    "ml:MLB19147871": "2026-12-22T09:00:26.743151+00:00",
+    "ml:MLBU4024666277": "2026-12-22T09:20:24.284421+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -464,9 +464,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 4684,
-      "aprovadas": 2755,
-      "postadas": 32
+      "lidas": 4685,
+      "aprovadas": 2756,
+      "postadas": 33
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -487,15 +487,15 @@
       "postadas": 277
     }
   },
-  "ultimo_post": "2026-12-22T09:00:26.743151+00:00",
+  "ultimo_post": "2026-12-22T09:20:24.284421+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "academia"
-    },
     {
       "loja": "shopee",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
@@ -545,29 +545,6 @@
     },
     {
       "dados": {
-        "nome": "Kit V8 Intense + V10 Intense - Perfume Automotivo Estilo Mo",
-        "preco_de": null,
-        "preco_por": 112.0,
-        "desconto": null,
-        "cupom": "MELHORESPROMOS25",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4024666277",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-v8-intense-v10-intense-perfume-automotivo-estilo-mo",
-        "MLBU4024666277"
-      ],
-      "msg": {
-        "id": 74420,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit V8 Intense + V10 Intense - Perfume Automotivo Estilo Mo\nR$ 112,00\nhttps://meli.la/2e9keLM\nUse o código: MELHORESPROMOS25\nAROMA DE CARRO NOVO PARA O INTERIOR DO SEU VEÍCULO\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/S8VFK7MlVPudkwGGbUiCJGt0hc7dJ5VkjAyPuozkP6boatHQ8Uyqhxj45cvsN5lpP9t0iQ8DRe6H20g0cNRbmyq9Jlns8Il1Wf3fRxRebqDI55XAb1MDcJx2CEFKIMPl-j6--2kiQsP62_okZ5l4DnyTe8s6mojAgviOkHWOGwPzTgkJ5VsNCGDrlXg1vcmXAmBXm29t1474vqOF_gkwy0CmOop8Qey7CxaKOpL3X1ikCGPx7kzvSdxRaRjATOIQScS0JiEIdA8x6PQLV9hjdAnzPssau_9Omh9z9c9RlucPxNA74VdAH4B8QVkMkCJ8P_Yf8_2yZc5KJSKyZrAUKw.jpg"
-      },
-      "quando": "2026-12-22T09:10:24.137391+00:00"
-    },
-    {
-      "dados": {
         "nome": "Cadeira Gamer TGT Heron TC3, Preto e Vermelho, TGT-HRTC3-BLRD",
         "preco_de": null,
         "preco_por": 399.0,
@@ -591,49 +568,26 @@
     },
     {
       "dados": {
-        "nome": "Monitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt",
+        "nome": "Perfume Joop! Le Bain Feminino 40 Ml - Selo Adipec",
         "preco_de": null,
-        "preco_por": 670.0,
+        "preco_por": 104.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:58222897608",
-      "loja": "shopee",
-      "dado": [
-        "1929663743",
-        "58222897608"
-      ],
-      "msg": {
-        "id": 231079,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE JOGA ATÉ DE MADRUGADA\n🖥️\nMonitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt\n💵\nR$ 670\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/907jazh6ds\nProduto\n👉\nhttps://s.shopee.com.br/8fUtCNiNJq",
-        "foto": "https://cdn1.telesco.pe/file/A-MwKbGDRBPT8othTyEuLaeQT0zKsd7oRgJb_wIgU3y2M_OEXhHvFMMRQfNDK8i-xqOC583et8zKrbcRZtl5nvPbypdN50-WOrVpjbqDzZPhKDq8Fw-l2tm8RY1JpROdx1IVTafvKPH3mKfMjH9T2Jh1gtxiaQ80uKZmXQARkOxrKJQklIanmiA8P7raAZ5EvCfIoKhNudL-aHtDgKuEm64gkFa5X3ZeE1wEivqPBazFFi0egz-N18X6WPtpc4qq3OlOW4GPVIJR1S-DDV0m1tFgnNpA5SJI7jijyto0qqShoU0zinqk8uNNEiPY58UuiXYQ5pG9kYt4Hfyy632qJQ.jpg"
-      },
-      "quando": "2026-12-22T03:10:42.490868+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jaqueta Feminina Corta Vento Leve Verão De Treino Fitness GG",
-        "preco_de": 98.55,
-        "preco_por": 43.9,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU792700845",
+      "chave": "ml:MLB23207728",
       "loja": "mercadolivre",
       "dado": [
-        "jaqueta-feminina-corta-vento-leve-verao-de-treino-fitness",
-        "MLBU792700845"
+        "perfume-joop-le-bain-feminino-40-ml-selo-adipec",
+        "MLB23207728"
       ],
       "msg": {
-        "id": 231071,
-        "canal": "lobaopromo",
-        "texto": "JAQUETA LEVINHA PRA NÃO TREINAR SUADA DEMAIS\n🧥\nJaqueta Feminina Corta Vento Leve Verão De Treino Fitness GG\n💵\nDe R$ 98,55 por R$ 43,90 (-55%)\n🎟️\nResgate o cupom de 5% OFF no anúncio\n👉\nhttps://meli.la/1w686sm",
-        "foto": "https://cdn1.telesco.pe/file/Qud9GrNJIDpsRRsd1bztw6uM_kpyzusJlpuzC-Nrv4rl3aJ-9zf1mIx0kjflAZHsNeIuKgfOWdb6E_mX6D0CwXRgzoDY8ApJi_uuEHBH6FnWtjfzhf7qy8mALoGskYnGblJbRJMJxYHo5jMWJcQGoERZCL1iEeqzQgXlxFRdASXqWWlN_ySHxvYwPHNan3opD62e5LCf2iTN1Ogv-dxt2t6zuA8GGtCYISm_Tc0ZZGOM_rfEvsC2bT5BCF_FcfM1TpuoW_1JYfk0PoUQu_4xp-gi37XSEegwXNX-hDSWBO5vxEt6gzvKv1fM6AVU0v1k0XfHGHIu4MA4SkjU7ZM3kA.jpg"
+        "id": 74421,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Joop! Le Bain Feminino 40 Ml - Selo Adipec\nR$ 104,00\nhttps://meli.la/2pDaj6A\nPERFUME FEMININO PARA LEVAR NA BOLSA\nTerçou com precinho camarada! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/uBTV38CXn6Z1IZk8GvQJtSJdG7-aAei1Pv5LQaORCbFMirREK1UnSn3re8oTtJjzwf9RF8Oo1ZafFijvY2rI7HDRksaUk-QeE2eV8-Fogle124Cd-FkBVp6mX_MSD20mYhiNO92IMlBD-4bNpkvtyChnpKX2qt6ZBptM8k-Xn9HCqrCrzfngjutb3oFC8KhCMWHuTfzonWRixcJkhdpLkvb9u1pUR8W25yMEy2Bvy6hq5SPxBfSPU7NPuEYoAxKELgbMRmqnhTnG0ORwgztCXCgpnxcJm-_xTraLhdSV_Txot47ZYeD4IoqTiOq6KWe-bNL9B5AwB1qa1Q9awopIQg.jpg"
       },
-      "quando": "2026-12-22T03:10:42.490868+00:00"
+      "quando": "2026-12-22T09:20:24.284421+00:00"
     },
     {
       "dados": {
@@ -657,29 +611,6 @@
         "foto": "https://cdn1.telesco.pe/file/DD2ebpTvPq8CQRqpoBappbmEVO7NAAveYxheFMufrYTESjeyd8M66pZRYps5Fq8U1HfsarN8j_Ki3qxlkna7IkaReqRYjtu6OfztLwt55uhc7pP77e4NSU2eIGeZrSZiMqAKME4QRQlGATnnRlhFR0Vlsxw6Ijxs0AIeIa8-UuB_fMXLjhguqaPXyIqhsFHUlXAO_OGwHGM3i49ImBj5iJCfXAZtKiIhlq0XJN3ygze7w-1bE1RHFPWGVlSs-XwZIf8e1bWRhn-tT0-S-hbvTWxtvK6Ecvedf2LVwHOoOu8b5fYWCbeatSny0kbNbRItZQO9S6iY_lb-2E4UQQpAfw.jpg"
       },
       "quando": "2026-12-22T04:00:25.818223+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer ASUS ROG Strix XG27ACS 27\" QHD 180Hz 1ms",
-        "preco_de": null,
-        "preco_por": 1143.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58269985912",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "58269985912"
-      ],
-      "msg": {
-        "id": 231075,
-        "canal": "lobaopromo",
-        "texto": "ATÉ O RANK VAI SUBIR COM ESSE DESCONTO\n🖥️\nMonitor Gamer ASUS ROG Strix XG27ACS 27\" QHD 180Hz 1ms\n💵\nR$ 1.143\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/LplGnuAFz\nProduto\n👉\nhttps://s.shopee.com.br/7VIvnyTE0V",
-        "foto": "https://cdn1.telesco.pe/file/lrc9bLmRU6vMOjmEA0RRa96UADjHhVeA3iJzKuGXIlOWjFSKTLyWi2rT5Vp_qSQEa0YbNRCc_5IN_sEV0GvTuas4_bO70PdyMP-qO3Yp1rT6dxhh0ShFiluk9w3L5WvbsCS2zKSneIpZR6U196bE47ysmhhMTyqTNagOpMVpCUuu_IgMh2UzEMN0DPoohsW0Lskk7T0XGso1YqInUMXbMaPoMuTmAXg-u7gjq0w8cq5JYGybwfyg1SsNQg955V652tjvDm1GH5ILekIPudxG0xQfQOspMgUvOkkRu83JLpCXvlufDzjUM_myV1xvGE0UJoUXS_GWGkyRMlYEmqliJw.jpg"
-      },
-      "quando": "2026-12-22T03:10:42.490868+00:00"
     },
     {
       "dados": {
@@ -743,75 +674,6 @@
         "foto": "https://cdn1.telesco.pe/file/KeM10Kh0xj46wKGoQKaNcFFS0NssxxYXEYA3FGg5SmxU6mNHSh6fukdAsRFFxHuEO1NRuWueVOUcongSW1LOPSdxRE64YTr_5qtGaJWUDtrQeDLft8_lrUgoRQ93W7ATr4XgXf27kbzTwJ-me7BVkWDyq5u0oKQ0RvJ-y_bn3mbgKqAa7XLBzwQYZuAjK2dqjNA2wqMZEEis7W24ReM-YHMANCrHh2FoCnVa9T_EvJag9xzVbfld-ZEZVoNhk-IbVkviU4PCKyKQMMc3vmDH8BEYzkRxWt1jQGEgU6CfK0-rmO02YMNxhb-LY7crNttrnerYbvJE9ECp0VJ3889O-g.jpg"
       },
       "quando": "2026-12-22T04:00:25.818223+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Penteadeira Camarim 6gavetas Espelho E Vidro Nanda Mobikasa Cor Branco",
-        "preco_de": 1803.0,
-        "preco_por": 889.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB61744318",
-      "loja": "mercadolivre",
-      "dado": [
-        "penteadeira-camarim-6gavetas-espelho-e-vidro-nanda-mobikasa-cor-branco",
-        "MLB61744318"
-      ],
-      "msg": {
-        "id": 231081,
-        "canal": "lobaopromo",
-        "texto": "O SONHO DA LOBA\n🪑\nPenteadeira Camarim 6gavetas Espelho E Vidro Nanda Mobikasa Cor Branco\n💵\nDe R$ 1.803 por R$ 889 (-51%)\n🎟️\nCupom: Resgate R$80 OFF\n👉\nhttps://meli.la/2j24AtQ",
-        "foto": "https://cdn1.telesco.pe/file/u-JD1IzvOVexfi8In1z6GIxiCYH9EPWlUly2MaK7PHzRz46r8dSf01Vn9TtikCOQDtNhoMS_hTf0bF6RdvaCV-Q5PDcfjsECQSiLmzJW4LLyH2HgEmjGUhVfxTUlWlrDoCzM-kkre26iGgl9TH2JJnqV0ifspMD3lTEBadBOS_UKKMYlevwk6qfaoVehlhgZJatMY1z8M4w9E9wIwSmJ6ccHhBpN3eAiOQ6yt00kxETuQ1e6b8G-5xf-OxSpmkkE7Tc4DuEmd965sBsd52oX1acAq091Bim7myPcOpCpSp5Qcu8zkNUNEusMsZR4EQSv0vQzIRBxhAo-8E6dweV0yQ.jpg"
-      },
-      "quando": "2026-12-22T03:10:42.490868+00:00"
-    },
-    {
-      "dados": {
-        "nome": "guarda roupa e tv no mesmo lugar",
-        "preco_de": 1133.0,
-        "preco_por": 849.0,
-        "desconto": 25,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB20564901",
-      "loja": "mercadolivre",
-      "dado": [
-        "guarda-roupa-casal-6-portas-2-gavetas-porto-branco-moveis-carraro",
-        "MLB20564901"
-      ],
-      "msg": {
-        "id": 231087,
-        "canal": "lobaopromo",
-        "texto": "PRA QUEM TEM POUCO ESPAÇO\n🪑\nguarda roupa e tv no mesmo lugar\n📺\nJANTAR EM FAMÍLIA TÁ GARANTIDO\nGuarda Roupa Casal 6 Portas 2 Gavetas Porto Branco Móveis Carraro\n💵\nDe R$ 1.133 por R$ 849 (-25%)\n🎟️\nCupom: Resgate R$80 OFF e cupom por seguir a loja.\n👉\nhttps://meli.la/2m9WsYB",
-        "foto": "https://cdn1.telesco.pe/file/HZgIjLcPmHYoROQc5oaC3EegqS207lgYCJZK7wtjfbjqQvNlSHXZwy3DZstrnmx5n07LO343CCybl42SkMJwYWSawmglcuSxXSCZsQNkqTGDXeg_rhyJtSEe7Zmc4vOC32QsUq4thkaC6M7MCk9ZhkpJ1j6hpaiTLh7qT59wWOG8QxEkw1QsBpaTlH6jIjem8GSJT7x_ecBT5HwBvObxeibPqVEbyucKZz1PRUuSVYa60ZhNt5-kU53DYIGqIC1ZL4msrufl1i_VQwBr1DmUbN6bp4vlcaG_PQ1rruTPWR6l1vNf2O-7hragaFcwefQWIQEEjFju6EfftLaILTrJUg.jpg"
-      },
-      "quando": "2026-12-22T03:20:21.402822+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Conjunto Sala De Jantar 4 Cadeiras Madu Carraro Nogal Rosê Rose",
-        "preco_de": 1759.0,
-        "preco_por": 899.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB74903592",
-      "loja": "mercadolivre",
-      "dado": [
-        "conjunto-sala-de-jantar-4-cadeiras-madu-carraro-nogal-rose-rose",
-        "MLB74903592"
-      ],
-      "msg": {
-        "id": 231085,
-        "canal": "lobaopromo",
-        "texto": "JANTAR EM FAMÍLIA TÁ GARANTIDO\n🪑\nConjunto Sala De Jantar 4 Cadeiras Madu Carraro Nogal Rosê Rose\n💵\nDe R$ 1.759 por R$ 899 (-49%)\n🎟️\nCupom: Resgate R$80 OFF e cupom por seguir a loja.\n👉\nhttps://meli.la/2FiChwV",
-        "foto": "https://cdn1.telesco.pe/file/DCbzRLzvux2B64_mWo1CbRpqRvTszfJgNwm1D494GrVGhrG57z3QKwVeVWhvUQcrv6JU9DNPJ4a4522QrcfOAK1xRxmQBafdyTF2ZUMSMz1dsH4kWwKssq8y2LbP7RTwI44_jWtYpIT0ySbn-vSu1NOYyJWOxzXEoELvw-qGpn7hosE3S-Je6CC1XBfxt9hLNXal4jmhlkI4pQKomN_QUuaYVuiRrWnG6JUrZgKDwTaTcQakgDYPyy0IYxQOsqC07IKyteyYsyyW5K8vWze9_HwlsKApDas4ctE5_tXm3mHZ-UqglKcjdZ2udst263DtdoaipE1DKtJo1MsVoyMlHg.jpg"
-      },
-      "quando": "2026-12-22T03:20:21.402822+00:00"
     },
     {
       "dados": {
@@ -1075,7 +937,6 @@
     "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-19T17:40:17.675548+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
-    "ml:MLB24117280": "2026-12-15T09:20:20.060618+00:00",
     "amazon:B0CHZCWLV6": "2026-12-15T10:00:33.602620+00:00",
     "ml:MLB56961557": "2026-12-15T10:20:18.270984+00:00",
     "ml:MLB39321766": "2026-12-15T10:40:32.586846+00:00",
@@ -1399,7 +1260,8 @@
     "shopee:23395023935": "2026-12-22T04:00:25.818223+00:00",
     "amazon:B0GTRNTYDH": "2026-12-22T04:20:22.444296+00:00",
     "shopee:23998942849": "2026-12-22T04:40:19.928873+00:00",
-    "ml:MLB19147871": "2026-12-22T09:00:26.743151+00:00"
+    "ml:MLB19147871": "2026-12-22T09:00:26.743151+00:00",
+    "ml:MLBU4024666277": "2026-12-22T09:20:24.284421+00:00"
   },
   "threads_postadas": [
     "t01",
