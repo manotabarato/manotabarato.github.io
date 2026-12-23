@@ -12,10 +12,10 @@
     "ofertasdodia": 507289,
     "cupomorg": 612,
     "tudonapromo": 116125,
-    "promodeal": 74772,
+    "promodeal": 74773,
     "grupotempromo": 241037,
     "grupodepromocoes1": 205610,
-    "lobaopromo": 231621
+    "lobaopromo": 231625
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -65,7 +65,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-18T20:50:29.420896+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
@@ -398,7 +397,8 @@
     "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
     "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
     "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
-    "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00"
+    "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00",
+    "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -458,7 +458,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5036,
+      "lidas": 5037,
       "aprovadas": 2952,
       "postadas": 36
     },
@@ -472,21 +472,17 @@
       "desde": "2026-12-10",
       "lidas": 5490,
       "aprovadas": 2910,
-      "postadas": 126
+      "postadas": 127
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7996,
-      "aprovadas": 3991,
+      "lidas": 8000,
+      "aprovadas": 3994,
       "postadas": 291
     }
   },
-  "ultimo_post": "2026-12-23T02:20:23.238338+00:00",
+  "ultimo_post": "2026-12-23T02:40:24.910245+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "churrasco"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -494,6 +490,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "shopee",
+      "categoria": null
     }
   ],
   "reserva": [
@@ -536,29 +536,6 @@
         "foto": "https://cdn1.telesco.pe/file/bdBddM7s8vtc_pz3t7Un3oMg5h8tbucsUb7FomqSH_OYasPNU7C4D9xyDzWcHWw4MLgV05j83QAVscI0EDWJKTeCWDf5F8hKaae4R3f-SQrOuU0epOQSDIQ1UBFYwt0CktV78mPZQmAZv4Kt6dl7VRn_B3IAfIoE9DQckefNGH1PVSnIS2pz7PCOfEqYDFcjnFokzax-zbDYDQnynsZ56GWo9ylVyFoZdAtFkkWrj4bC8py_SATeK0X0rGF7-bm2TUTTnXpKz8IDiEUqIoLw1cMNSguKHKwIe5kI5QL9rlDA7OtLpGMXd9eYHBcPz0gFX3-XN4vcqCn5mrtGXu2oEw.jpg"
       },
       "quando": "2026-12-22T23:40:30.622980+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Papete feminina Pérolas de strass de luxo sandália diferente feminina com fivela",
-        "preco_de": 198.98,
-        "preco_por": 79.59,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23494198405",
-      "loja": "shopee",
-      "dado": [
-        "563080140",
-        "23494198405"
-      ],
-      "msg": {
-        "id": 205599,
-        "canal": "grupodepromocoes1",
-        "texto": "ACHADO DO DIA!\n🔥\nPapete feminina Pérolas de strass de luxo sandália diferente feminina com fivela\n💥\nde:\nDe R$ 198,98\n💰\nPor:\nR$ 79,59\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/BWMYbBipG?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/fPWdO9LtnrX_KUW9rKy5bzdxmD79YtcbH7YQQghnPMkHiIG9S15hUJn7mzw3TpW2WvkXG3gJrvutj4xvfALlOuYx1yCpe7ulA8gPZH0hqVChjARN05cGbQw0bEqe2kwMfu9_HAfmf9qhckNLM7aS16jrwbwg3judULxqJCfYuwwgFjpWKrTpeN9IsA2yTFkOrJXthxbTjc6AMPB9eP-0leTsUpsilLiv7LkmlqMy60pfkbMtRF3K-2YkSdgfcPGuZZvazRHMTpw7xIMg_lWysl4nscwpeI9G0sob-msRBddBSLxc98_j_uVF3-azySnTVPgKKIJgfhqjYEW5I2RtCA.jpg"
-      },
-      "quando": "2026-12-23T01:30:21.900906+00:00"
     },
     {
       "dados": {
@@ -1029,6 +1006,29 @@
         "foto": "https://cdn1.telesco.pe/file/rAirfB6F7PKHm5k_ZR49vWrCbr2bbY5k0lgzY9iWHiKu377ixbUdzgDA6UN9N9cvaIf75avXPmvrqcL_m3b_NXUxWimsKrkupliLMTEiQg6CNPXeWFI7C6uLslNdGqomUviCdEi2eBypZkNk9dQLlk9SmkGaOaSUIO-NgxtpFTwOr7zT2XaZKg300rMCxyNHHXOvcIE5dICVYHIM9qol26BQWs-2WCC0hg6eTlWJfpVFtJybHGTncALccREuwRWB1tIiSltxR1AyXxjFA2_1RkkLJgSA411IUvyx1mHp_FistSE_cMqvQwhJI5u4mo5DBlMOeHWraydyiB-smn6Kfw.jpg"
       },
       "quando": "2026-12-22T22:30:26.308903+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cama Pet Ortobom Grande",
+        "preco_de": 199.99,
+        "preco_por": 59.99,
+        "desconto": 70,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5674012930",
+      "loja": "mercadolivre",
+      "dado": [
+        "cama-pet-ortobom-grande-bege",
+        "MLBU5674012930"
+      ],
+      "msg": {
+        "id": 231625,
+        "canal": "lobaopromo",
+        "texto": "DEIXA A SUA CAMA EM PAZ E COMPRA A DELE\n🐶\nCama Pet Ortobom Grande\n💵\nDe R$ 199,99 por R$ 59,99 (-70%) em 2x\n👉\nhttps://meli.la/1PLBDx1",
+        "foto": "https://cdn1.telesco.pe/file/eKt3Xh7z_1ksQ-0R3-yBDz1LxaO0YmrtVfQD1FSq1egZsEFHvmenZa3riessXxkwQ6lUwWd-_uZEe_PhCJtDH9F9_sMtKTRUIhTkqXwm3qzu7-EI08wCTlDCSniWul0SIhiP3OXP-KHkLTYQ65uSTk2pNMAgQfizhU5TM45hHDM039rvkt2kyVSl3Bved3tg8uUR3Uh1bLjx5E1oyNNJM3C9EBZREo9NTYO_kYg7n3ttvHpv6D4YxnRHRlW24IjDN05kpkLoQBc24TNpihjPeiG9_RZ3aiB9kmVA1MI9WWtHZneWZnf5nTykL_c7UAPwkn1PUTBC2zawxNo6yoYdIA.jpg"
+      },
+      "quando": "2026-12-23T02:40:24.910245+00:00"
     },
     {
       "dados": {
@@ -1816,29 +1816,6 @@
     },
     {
       "dados": {
-        "nome": "Conjunto Bermuda Feminino Academia Blackout Zero Transparencia",
-        "preco_de": 97.0,
-        "preco_por": 64.0,
-        "desconto": 34,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3836604070",
-      "loja": "mercadolivre",
-      "dado": [
-        "conjunto-bermuda-feminino-academia-blackout-zero-transparenc",
-        "MLB-3836604070"
-      ],
-      "msg": {
-        "id": 231545,
-        "canal": "lobaopromo",
-        "texto": "CONJUNTINHO NOVO PRA VOCÊ\n👕\nConjunto Bermuda Feminino Academia Blackout Zero Transparencia\n💵\nDe R$ 97 por R$ 64 (-34%)\n👉\nhttps://meli.la/1BRidS7",
-        "foto": "https://cdn1.telesco.pe/file/QKvBJB_Z3lznliAHKQleSYlqgpIPacachblzn7qR51hxCtNXI4zrhvFHeUvJQRV9x5jnRE802THAyDsq-OzK9RuPS5k1NEmsXFOlYP9QtGoXXeJ0iCvvzCOpC0FILYgrXXB6I6NHyg_tzyZoWXhPSyTHSpID3KRaeznBdug18ONBmZzbwBMYeMcmLd0rZkIBdyJjQUHE6CCS6oYsMHPMBlzlnwPkQE11-XFRxyHLuDAn6ANKwU7MRnf3j2AF-_vJ_W91YIxnRTEdO8qI4vtxE6qrYJbvzZf23WFE_q_rQqkvR02JylbFNZXgdohuBcAbww3CB3Qer3ZQA_d1BCb2WQ.jpg"
-      },
-      "quando": "2026-12-22T23:20:21.555329+00:00"
-    },
-    {
-      "dados": {
         "nome": "Refil Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica 300g",
         "preco_de": 71.99,
         "preco_por": 39.49,
@@ -1859,6 +1836,29 @@
         "foto": "https://cdn1.telesco.pe/file/OaJ4LtBfce8ZelLNeItSiyP2_bNd-xsDwpOoo2rxPiAdW0he_rkEoixMo4AwqoyY7VQf3BPD2plwOHuRUMx-WKj0Ht95608x-e0AF0c1Z9-ftiPLa9-q4Qxzue9v7SmU7IP44KkJ5i_Mo5KTSCMNnnhy3rcuWCcggnjdigQQA_GI0lgLUSFW8hjdCGBwtSDKv52DV1ZSUJv7wdkk36e_8gP9ExGnrCip7qcZw2zDeelyax7lYumTcnWfmvDUylScjaec5fbYrWzxFiz3PInKPaGkLrERiGt64tFwRHKomsDIAe7f2tkRh3I60_RhjuaG6pBrKFHq9AEl1RHxyGhOSA.jpg"
       },
       "quando": "2026-12-23T02:10:18.188585+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Conjunto Bermuda Feminino Academia Blackout Zero Transparencia",
+        "preco_de": 97.0,
+        "preco_por": 64.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3836604070",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-bermuda-feminino-academia-blackout-zero-transparenc",
+        "MLB-3836604070"
+      ],
+      "msg": {
+        "id": 231545,
+        "canal": "lobaopromo",
+        "texto": "CONJUNTINHO NOVO PRA VOCÊ\n👕\nConjunto Bermuda Feminino Academia Blackout Zero Transparencia\n💵\nDe R$ 97 por R$ 64 (-34%)\n👉\nhttps://meli.la/1BRidS7",
+        "foto": "https://cdn1.telesco.pe/file/QKvBJB_Z3lznliAHKQleSYlqgpIPacachblzn7qR51hxCtNXI4zrhvFHeUvJQRV9x5jnRE802THAyDsq-OzK9RuPS5k1NEmsXFOlYP9QtGoXXeJ0iCvvzCOpC0FILYgrXXB6I6NHyg_tzyZoWXhPSyTHSpID3KRaeznBdug18ONBmZzbwBMYeMcmLd0rZkIBdyJjQUHE6CCS6oYsMHPMBlzlnwPkQE11-XFRxyHLuDAn6ANKwU7MRnf3j2AF-_vJ_W91YIxnRTEdO8qI4vtxE6qrYJbvzZf23WFE_q_rQqkvR02JylbFNZXgdohuBcAbww3CB3Qer3ZQA_d1BCb2WQ.jpg"
+      },
+      "quando": "2026-12-22T23:20:21.555329+00:00"
     },
     {
       "dados": {
@@ -2354,7 +2354,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-18T20:50:29.420896+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
@@ -2679,7 +2678,8 @@
     "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
     "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
     "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
-    "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00"
+    "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00",
+    "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00"
   },
   "threads_postadas": [
     "t01",
