@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46869,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507270,
+    "ofertasdodia": 507276,
     "cupomorg": 612,
     "tudonapromo": 116125,
-    "promodeal": 74766,
+    "promodeal": 74767,
     "grupotempromo": 241037,
-    "grupodepromocoes1": 205600,
-    "lobaopromo": 231596
+    "grupodepromocoes1": 205605,
+    "lobaopromo": 231597
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -65,7 +65,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
@@ -398,7 +397,8 @@
     "amazon:B0DLBPQ3B4": "2026-12-23T00:20:21.736542+00:00",
     "shopee:22092998564": "2026-12-23T00:40:22.306600+00:00",
     "ml:MLB25469678": "2026-12-23T01:00:24.243117+00:00",
-    "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00"
+    "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
+    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -446,20 +446,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4625,
-      "aprovadas": 2667,
+      "lidas": 4630,
+      "aprovadas": 2669,
       "postadas": 173
     },
     "tudonapromo": {
       "desde": "2026-12-10",
       "lidas": 2335,
       "aprovadas": 585,
-      "postadas": 19
+      "postadas": 20
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5030,
-      "aprovadas": 2949,
+      "lidas": 5031,
+      "aprovadas": 2950,
       "postadas": 36
     },
     "grupotempromo": {
@@ -470,23 +470,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5480,
-      "aprovadas": 2901,
+      "lidas": 5485,
+      "aprovadas": 2906,
       "postadas": 126
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7971,
+      "lidas": 7972,
       "aprovadas": 3973,
       "postadas": 291
     }
   },
-  "ultimo_post": "2026-12-23T01:20:18.027198+00:00",
+  "ultimo_post": "2026-12-23T01:40:20.825723+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -494,52 +490,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "churrasco"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Relógio Mormaii Casual 10 Atm",
-        "preco_de": 389.0,
-        "preco_por": 130.0,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3076732276",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-casual-masculino-mo2035lg8r-10-atm-cinza-mormaii",
-        "MLBU3076732276"
-      ],
-      "msg": {
-        "id": 507270,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRelógio Mormaii Casual 10 Atm\n❌\nDe: R$389,00\n✅\nPor: R$130,00\n[no pix]\n🔻\n67% de desconto\n🎟\nAplique o Cupom de 25% OFF no Anúncio (logo abaixo do preço)\n🎟️\n+ Selecione Pix:\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1yvyvtg\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/A-AW80MmYUT0O4Z7o7_JkLMsLK-mjEB7Iq7WH60O890U4IGuOIQz2A63essHsOI7oBVZlZwhsKorTqJj3I1tUAgZ2AuUsT2zGh6NPVpW_0gqWj2JkNE6LDTAblxYamGiG-G9oB1O3LfDF_CqkRlZO8CrxzFRhEskfMrHUhHDWJQFpvuA6vho3g8AoHZmG3BJPOOsWYeGyXRblVwRze_jzjxMW5x3XlyfjR5r_o6gUVO__QgcMT4gYms-MVDpDH1yKeylKz4zk4AckjEpgyYfb7BmZ62EK40hAdzSM-FN1xjkwJvQaZuaJVcOaktrR-qkuH60KYPybFO7-Fll_LelKg.jpg"
-      },
-      "quando": "2026-12-23T01:30:21.900906+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whisky Ballantine's Sunshine Abacaxi - 700 ml",
-        "preco_de": 84.0,
-        "preco_por": 54.0,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DRPMCBTD",
-      "loja": "amazon",
-      "dado": "B0DRPMCBTD",
-      "msg": {
-        "id": 116118,
-        "canal": "tudonapromo",
-        "texto": "WHISKY PRA FAZER AQUELE DRINK REFRESCANTE\nWhisky Ballantine's Sunshine Abacaxi - 700 ml\n💵\nDe R$84 por R$54\n🛒\nhttps://link.tudonapromo.com/CJokBga5",
-        "foto": "https://cdn1.telesco.pe/file/l6Vby9qqNNSgr1P-khYHvIfac4RmXzvcRMHFmOXu-OxihiJmZn0b5nIys-vkOtVLMxUY0ugCU_Sbsj5ozAdEY7dS70aq-323bzTHVOjJAym49BXrE-RKBXLUv0Kt6qAncSv0J1jAldGDQEGjwtx4zsUwbVrdZx38I_2cgvQQEWvg5_b_JgxY6jSo2o9ERnm1OET7c6saRvnM0EGTjmNdSdOpl5hh_idPKlkc2iDQbFcY_t3WLAPDFPzQcHloO4wdqeA89FnkY3jOd2mFj92N2E7WhB2_mQdiCxiPlIj8R0_RLUHYIOhQYAjOT6Y2zwlgZQaVKnYetQgQkzRkIHyeUg.jpg"
-      },
-      "quando": "2026-12-22T23:20:21.555329+00:00"
-    },
     {
       "dados": {
         "nome": "Soldiers Nutrition Creatina Monohidratada 500g",
@@ -691,6 +648,26 @@
         "foto": "https://cdn1.telesco.pe/file/JpOdJcvzQ33-EsxvjqdYLJyaw1YKSd3OWuh9cHeX_TCiOppYwRnjouCHeu5KQcrO8ZizktncCFPamD0b0y-xJzXD-lQGS5B1QoVoZMgtQekTgdrT3IzoNEg4EMx-bfbp0xz7OYAr4HDXmhfb7wh5KugMfkjNcCDAUUOjaprzGDvPXQ6_h8dn8tDQlf4FpC0x-U8tHTDb5AI6i91aCTaYfNfzN6DMwBTXUrLND3MnYjMwrP1grQ0rqFd_AwZ3RReogHTKCheKtQu5NvDYjWDYAYhsOwBTKORhZxfLXjSgT28ge060LZnowaHbEOpI9AU5UCXXzCyQO7kLnKbk-2xvdw.jpg"
       },
       "quando": "2026-12-23T01:30:21.900906+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carregador Sem Fio 3 em 1 15W Dobrável Magnético Rápido",
+        "preco_de": null,
+        "preco_por": 94.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HJZGDTKM",
+      "loja": "amazon",
+      "dado": "B0HJZGDTKM",
+      "msg": {
+        "id": 205601,
+        "canal": "grupodepromocoes1",
+        "texto": "🔌\nCarregador Sem Fio 3 em 1 15W Dobrável Magnético Rápido\n💰\nR$ 94 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔌\nCompre aqui:\nhttps://cacadordelinks.com.br/p/of1i1gz8\n⏰\nConferimos às 22:26. O preço pode variar de uma conta ou região para outra\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/hcfGBFsiEOAxtZSFo6fgyasbNyJMNwtyeKFPT9bLxuyMuX2zU4molaA0nIppAvKbQRaELB00UMEnu3a6DR1A--wjHb7Fi0dChMpmzKm_VgwpVmDA-7SNNnrStBg5GbzI_E6AJ8Va5mDeRQDshw4TekKbYShVAw2knmrBo4rcmb3p71IIF4xv_3KcTzRFrC6EdJIwas6nlTnpbeYsiNc9zswjdt1VwOTO7fogehwAAZYVRRCwDxKHvSMHmBEBdTjnZCsqb41owvEO4Wp4Q90m-dWp0vWz9hR982UNYqKvLb-U72bKEJhtzWVJkV3T9RL2TKzTNHwEV4EVrysnmCLmGg.jpg"
+      },
+      "quando": "2026-12-23T01:40:20.825723+00:00"
     },
     {
       "dados": {
@@ -1417,6 +1394,29 @@
     },
     {
       "dados": {
+        "nome": "Conjunto 2 Peças Banheiro Clover Cerâmica Preto Wolff para Sabonete Organização Decoração Banheiro Lavabo Elegante Atual",
+        "preco_de": 53.65,
+        "preco_por": 27.9,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:19399213996",
+      "loja": "shopee",
+      "dado": [
+        "869809385",
+        "19399213996"
+      ],
+      "msg": {
+        "id": 205602,
+        "canal": "grupodepromocoes1",
+        "texto": "APROVEITA ESSE PREÇO!\n🔥\nConjunto 2 Peças Banheiro Clover Cerâmica Preto Wolff para Sabonete Organização Decoração Banheiro Lavabo Elegante Atual\n💥\nde:\nDe R$ 53,65\n💰\nPor:\nR$ 27,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/7pvnhANcLD?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/WiiKEQuVeN0Oxi6kuPiv9b_7y185ExPV6RlbEFd3Vt7DKtcFBNj-3WyInoDtXIAD0AF8ykcC6-4D5_WJZ74Qm6cjrONJ-DNb8KuVnjt9Ejpo7CQ8Su5Lamdh_KHOj5WmxcTCgE99DA8ZR4-vKl6y42ebHoDbiz5r7jhIGXZCDUrho65vHEQpcwH_1LUlWU2I6uK7o6uY2kQO4-S2Fwr3-NnCPkjQY5DYMMFOQzCnXhIaH2XaM-XuelDrGIhgfJktvb4IoPRfmAEhPxISlCzJj362DSfIqrrgbKRrOYj53pTgCKhpySVlaXRlewB0QLUmcl0uuoqn2ayEwFHIW-HGeQ.jpg"
+      },
+      "quando": "2026-12-23T01:40:20.825723+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fruteira Organizador Aço  Resistente Cozinha Cesto 3/4/5 Andares Com Rodinhas Giratória",
         "preco_de": 450.0,
         "preco_por": 175.5,
@@ -1549,6 +1549,29 @@
         "foto": "https://cdn1.telesco.pe/file/lY3w6ajxMaRv-V5ScgbZI04fPot5buffniy8TS-j21P8N2_RWwxSrMpraeN9CcE1z-LcEFUUq9MHheUUR3vO68JKBrOXr5Ycujk1HdEO_kkazLLJiXRu9SJ1_MbfhHngIJUcYgeMdxCJGwHb9OOkM2QT4_Y9Sn8t3MMDLQfkKROtDsCet2oE22H9s3rkKg_7u2clWcDcmoQbduwCLvNdoZEErWYnE2ywez-7F21E1pKsDJNc06-AhAfsqWZTLLR_YVspaDHt_7c63w4QfLIqGrZPUmUDqWFzyttqtU1gGHsvFWFlgWw214PfHoEX_Wg5008Eo-MCFZajdYSXtqVBlw.jpg"
       },
       "quando": "2026-12-22T20:20:24.055613+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Adidas Supernova Glide",
+        "preco_de": 899.0,
+        "preco_por": 549.0,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5587253922",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-adidas-supernova-glide-corrida-confortavel",
+        "MLBU5587253922"
+      ],
+      "msg": {
+        "id": 507273,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Adidas Supernova Glide\n❌\nDe: R$899,00\n✅\nPor: R$549,00\n🔻\n39% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1euH3BT\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/KPu_vMxa2O689dmkrwf2AJDJE7x-ofzElC9iy7rdSLmdsjzZkctU1kRxlhO85nUUbmTtPYt8KuZfa8062g97XsPqcR3xjThwqiDQzV4LNBDRzGmhNwEbHUOYTICIYcn2-YQB7wW5l2FtBVhf5kel-qoKAnPvNzitEwwCDGFKys0TguCf9_oR5UFQDNr8Fo2KLH8Ar8TfOWxtVLy8khAPgWXRRwjgEO0vVPVuIsGwDk1JTq3yk9S19lEyhKgAzNtN-vKiUdSiN3drdyLr8-5571ItsWV-WGZtlEBFWq7Er5mMiKGzPTYCcXiYRNwICW33lI8CyOPbHXLl6SGt9-7m7Q.jpg"
+      },
+      "quando": "2026-12-23T01:40:20.825723+00:00"
     },
     {
       "dados": {
@@ -1983,29 +2006,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 2 Calça Tactel Jogger Com Elastano Active Verão Dry Fit",
-        "preco_de": 127.97,
-        "preco_por": 46.25,
-        "desconto": 64,
-        "cupom": "PRECOSPECIALML",
-        "descricao": null
-      },
-      "chave": "ml:MLBU5289368416",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-calca-tactel-jogger-com-elastano-active-verao-dry-fit",
-        "MLBU5289368416"
-      ],
-      "msg": {
-        "id": 231428,
-        "canal": "lobaopromo",
-        "texto": "2 CALÇAS NO PREÇO DE 1\n👖\nKit 2 Calça Tactel Jogger Com Elastano Active Verão Dry Fit\n💵\nDe R$ 127,97 por R$ 46,25 (-64%) no pix ou R$56,25 em outros meios\n🎟️\nCupom:\nPRECOSPECIALML\n👉\nhttps://meli.la/1kCg86x",
-        "foto": "https://cdn1.telesco.pe/file/W2R1g-5IndZvvB2EsS1MRLYqIV7M4LkSA5EwTHy8GcN8zrl1YGbTxT21QfL0-YHrYjyaIqpbnNjmkmV37gDv49vmsGWTi70IvR8wZFqm45xs-8dytqxTG0LB5VkYNdHGQTFUTQuP8O1WD4ktgCX8JyiFPTRuEvEG-kjSN3pC0NYBTcv_AixD30D9zMSpYp6i1iL5hpiVR73zS9jP4V3PYnCWPIhR-1xv3kRCc3Rz9kDGrr1r8Imfc0baf2aC072Hu-cexdm_J7jJVhy3Od0_HL6WRZoz9056BwyWHLL3-hqxz9wYXiTbiJb7T84_7ANgbLOi9ZL812IJXvgjT7J40w.jpg"
-      },
-      "quando": "2026-12-22T19:30:27.042613+00:00"
-    },
-    {
-      "dados": {
         "nome": "Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica Refil 300g",
         "preco_de": 71.0,
         "preco_por": 39.0,
@@ -2363,7 +2363,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
@@ -2688,7 +2687,8 @@
     "amazon:B0DLBPQ3B4": "2026-12-23T00:20:21.736542+00:00",
     "shopee:22092998564": "2026-12-23T00:40:22.306600+00:00",
     "ml:MLB25469678": "2026-12-23T01:00:24.243117+00:00",
-    "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00"
+    "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
+    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00"
   },
   "threads_postadas": [
     "t01",
