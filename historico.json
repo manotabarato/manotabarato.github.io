@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46887,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507363,
+    "ofertasdodia": 507369,
     "cupomorg": 612,
     "tudonapromo": 116129,
     "promodeal": 74797,
-    "grupotempromo": 241039,
-    "grupodepromocoes1": 205619,
-    "lobaopromo": 231770
+    "grupotempromo": 241048,
+    "grupodepromocoes1": 205626,
+    "lobaopromo": 231778
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -34,7 +34,6 @@
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
     "amazon:B07LFFGZ93": "2026-12-17T16:40:31.228676+00:00",
-    "ml:MLB27290865": "2026-12-16T10:40:19.012969+00:00",
     "ml:MLB-4182420507": "2026-12-22T19:20:27.851310+00:00",
     "ml:MLB67146264": "2026-12-22T10:40:21.314913+00:00",
     "ml:MLB-3806655487": "2026-12-20T23:30:23.749854+00:00",
@@ -397,7 +396,8 @@
     "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
     "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00",
     "ml:MLB42138534": "2026-12-23T10:00:25.470395+00:00",
-    "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00"
+    "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00",
+    "ml:MLB72199856": "2026-12-23T10:40:21.356418+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -445,8 +445,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4695,
-      "aprovadas": 2715,
+      "lidas": 4701,
+      "aprovadas": 2718,
       "postadas": 178
     },
     "tudonapromo": {
@@ -463,29 +463,25 @@
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2182,
-      "aprovadas": 1060,
+      "lidas": 2191,
+      "aprovadas": 1064,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5499,
-      "aprovadas": 2916,
+      "lidas": 5506,
+      "aprovadas": 2920,
       "postadas": 128
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8128,
-      "aprovadas": 4073,
-      "postadas": 297
+      "lidas": 8136,
+      "aprovadas": 4077,
+      "postadas": 298
     }
   },
-  "ultimo_post": "2026-12-23T10:20:22.374292+00:00",
+  "ultimo_post": "2026-12-23T10:40:21.356418+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": null
@@ -493,31 +489,58 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Lixeira Automática Inteligente 14L",
-        "preco_de": 257.0,
-        "preco_por": 59.99,
-        "desconto": 77,
+        "nome": "Body Splash Linha Árabe 100ml By Primacial",
+        "preco_de": 160.0,
+        "preco_por": 73.0,
+        "desconto": 54,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB72199856",
+      "chave": "ml:MLB53244953",
       "loja": "mercadolivre",
       "dado": [
-        "lixeira-automatica-inteligente-14l-com-sensor-infravermelho-tampa-automatica-sem-toque-usb-recarregavel-anti-odor",
-        "MLB72199856"
+        "perfumes-body-splash-linha-arabe-100ml-by-primacial",
+        "MLB53244953"
       ],
       "msg": {
-        "id": 231767,
-        "canal": "lobaopromo",
-        "texto": "NÃO PRECISA MAIS PEGAR NA TAMPA SUJA\n🗑️\nLixeira Automática Inteligente 14L\n💵\nDe R$ 257 por R$ 59,99 (-77%)\n👉\nhttps://meli.la/2W1nEye",
-        "foto": "https://cdn1.telesco.pe/file/pcs9a1OKa4sq17JVEcFXVevzYuI3iSXTxku8b_uEIj-EGwVUsBCc-9LUeFDc0j1g6H1cW_EbOug5SHxtyJA1ts7cLK2seU5UppvvnId5Kl2CYM3QC9JbnhAGJt58o5i61uFvZQhZ9ulIC-j1X81TJtfw-D2sySwV9BvboX90uYlvLumyhV1I65Hgm61l8SH7bHB_0md-SKLzN-GsDs0sbhZ9LB0ZQwv0U3jDDLdOOWd1hFaVF59Vc6kKanrOZYRg6KKmX-EsnpmP_TPx0KXlQc2s9tDc49dCaQOqZm0lEIEdlM7dNWb3UdJzvffBliU1g3sw96TAEWf0qUaXb8PvBA.jpg"
+        "id": 205623,
+        "canal": "grupodepromocoes1",
+        "texto": "KIT PRA AGRADAR AS MENINAS CHEIROSAS DO GRUPO\n🥰\nBody Splash Linha Árabe 100ml By Primacial\nDe: R$ 160 Por: R$ 73 no pix\n💥\nLoja Oficial no ML:\nhttps://meli.la/1b3V2o4\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/MM28a2AuyQO72yUxHATao0wV5HGjUhqK_mY_CNEct6jPrU1tj3oZD-aBqCatz4Eld-5pWAV0ky0YywEqqXZpEm63qcls-qWxx1ORaQ4pf5BKcu9EUSmmDX6Tlsmkvhl5lYfcI893kvOdAUMHD_tHaLjqygNtOuB5jjbV-R8RElGCpK--2U2YNxSZcT3rosMDKqzvbiWYvBgJxw6YfMoTXJH1MH5Q0lygGcXdYFmC0T04bCOMBemqp1DmBZgdY07H0vQPfH8Jj4BjBELWkWL_zi28KcIs2_aeTl01rtq6C32GZP-dHgWSpKKxbdmrYmpLXUob6WNqllgw0VS4HMECyg.jpg"
       },
-      "quando": "2026-12-23T10:30:24.904417+00:00"
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 3 Ralo Inteligente Click Inox 10x10 Anti Odor Oculto",
+        "preco_de": 99.99,
+        "preco_por": 48.48,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5827571522",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-ralo-inteligente-click-inox-10x10-anti-odor-oculto",
+        "MLBU5827571522"
+      ],
+      "msg": {
+        "id": 231772,
+        "canal": "lobaopromo",
+        "texto": "CHEIRO DE ESGOTO NÃO COMBINA COM SUA CASA\n🧹\nKit 3 Ralo Inteligente Click Inox 10x10 Anti Odor Oculto\n💵\nDe R$ 99,99 por R$ 48,48 (-52%) à vista\n👉\nhttps://meli.la/12RcBmb",
+        "foto": "https://cdn1.telesco.pe/file/uCzYMh_Juhe26VJjJJQIU0iYhEV8BwBuU1HeuqEIsWuMU5FVesyVxEoK181wxebGIZxfKOvyY5rjEWWqczhufG1zYQTfwNSTZOiWS7vEcFfrC052E7hx3l-pip7t17JDY7Cxk3nmDF5chx2luWkIJ1FMHsj5TU1XTRyoUENpaay5qiaEFQlnfmbIAotNAdFgFjLKw5MdxR-9exSl62SRS3EOVwybi5vGdxdB80e400MstekcTAEfBX_4euEvYBT6ceVpCOdcjCbbjko6yP7hKYhk5i_RNUNjrE-jYb8En1a8Jfs8A59Vo2CfmBIIHsDGPa8o05DuLkHMK6JtyE_QpA.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
     },
     {
       "dados": {
@@ -544,6 +567,29 @@
     },
     {
       "dados": {
+        "nome": "Deo Parfum Una Nude Feminino 75 Ml",
+        "preco_de": 329.0,
+        "preco_por": 94.45,
+        "desconto": 71,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB69624409",
+      "loja": "mercadolivre",
+      "dado": [
+        "deo-parfum-una-nude-feminino-75-ml",
+        "MLB69624409"
+      ],
+      "msg": {
+        "id": 507365,
+        "canal": "ofertasdodia",
+        "texto": "💥\nDeo Parfum Una Nude Feminino 75 Ml\n❌\nDe: R$329,00\n🟡\nPreço comum. Já esteve R$94,45 em dez\n✅\nPor: R$164,00\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2G6Qv5o\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/qenojWxttueCOgUeafRRvdmtE4qsE_XunYMGkyf3OMSxji9DGIzblkkBvxZS-mL-hZvldUPiccVEtUbn1AjoaFl16DRRh95-3TGQhAGFTEWFxLkAkCEuT3dAGY4Wbl4E8kbnhNIyjsA2Ka0rta-n04RYwyZbvTVJhMPsYjB2v-y5mKt9n8NQYBL83VcwKaN6yjYl8QbwK7h8MkHV6Puy3nIOZ3g1juslw_f04751zXl5zHFY_2xcwV1tziskmk9Uamv7HWHjGBAmhtwEONq7NF1wfnujDmG7i82zFiTQ0nIxEem2V7n7tO_G17NIUOzc9MxTaghPTA00LVhnimWEKQ.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer Curvo Samsung Odyssey 34'' Ultra WQHD 165Hz 1ms",
         "preco_de": null,
         "preco_por": 1607.97,
@@ -561,6 +607,26 @@
         "foto": "https://cdn4.telesco.pe/file/ALkJbpLdmROSp0Minosqkpi889rAlMpjroQXB5K5c9BFtlm_E3JPkylWuYRbYRTo21cWOjDsDO-yzU7QSmSYusu56CbQylAcbwhTsEDD7t91ByV4hpB87lPaTbYxl5u0qKlazaHWdhtKwfsVKoSUpg5YIeOdG-qosv6f3TjYzNMQSMdVEWgx0ps35ab1P4Mo0OI_JIS227Ec1RmlGiBAEMHzTK2MrS2b7IhFYGFdFYbP3Wie1sWS3OGNBKDSCU1GMP9TaAOELcLp7vd7puTcxlFF3lkJILVNjczZyE9zI6fGn-ctyJVTA9JyQfVwpv2msPcQWXkSA1-rB_we3-RJqQ.jpg"
       },
       "quando": "2026-12-23T10:00:25.470395+00:00"
+    },
+    {
+      "dados": {
+        "nome": "e você fingindo que não ouve",
+        "preco_de": 104.0,
+        "preco_por": 67.04,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B079VXJK79",
+      "loja": "amazon",
+      "dado": "B079VXJK79",
+      "msg": {
+        "id": 231778,
+        "canal": "lobaopromo",
+        "texto": "SUA PELE TÁ PEDINDO SOCORRO\n🧴\ne você fingindo que não ouve\nCetaphil Creme Hidratante 453g\n💵\nDe R$ 104 por R$ 67,04 (-36%)\n↪️\nSelecione \"programe e poupe\". Cancele quando quiser.\nLoja Amazon\n👉\nhttps://amzlink.to/az0o2VxpeNU0D",
+        "foto": "https://cdn1.telesco.pe/file/QTworT4IFNMQX6-aPvUrDsJdH0aB0wTup89OWm7832Ns1PaejIYukRHv2cDPaNcIjhGmxUHyY46zL7sBkpKypsvieMfv9MyacoCaQ0XBk5OuPZ0GZY0tcKBz24YPtDPJzSoWNhZUAFCdEVHhKlldVs9WyI_zi7V5bDggSWFcYbAfz75VAQbCg5qh_uSxTesRNDt7dH2IsO7ntql9oRfGhW-2CtU6opOj0iIBVzhxbDSzC5lKgcwwnVUCZzd0QxHs4v3izcMcBOR1b73VfylAJofPxit71rs-9DjIRsA2_oGL4Gi-xmYzohBc7TgduMQKwZq29nqsDDyssUN3Ey0Dbw.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
     },
     {
       "dados": {
@@ -610,6 +676,69 @@
     },
     {
       "dados": {
+        "nome": "Fogão 4 Bocas Atlas Mônaco Plus Preto Com Mesa Inox Bivolt",
+        "preco_de": 1289.0,
+        "preco_por": 664.0,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB18125285",
+      "loja": "mercadolivre",
+      "dado": [
+        "fogao-4-bocas-atlas-monaco-plus-preto-com-mesa-inox-e-acendimento-automatico",
+        "MLB18125285"
+      ],
+      "msg": {
+        "id": 205626,
+        "canal": "grupodepromocoes1",
+        "texto": "FOGÃO 4 BOCAS COM MESA INOX DA ATLAS\nFogão 4 Bocas Atlas Mônaco Plus Preto Com Mesa Inox Bivolt\nDe: R$ 1.289 Por: R$ 664 no pix\n💥\nLoja Oficial Mega Mamute no ML:\nhttps://meli.la/1EWmtPM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/BCR9VIxa4NFU1n-dj0ZNRaZdDk9J9jsPhnXPsRCOcp4VpibJnHsMn74OnLWT0PmzUlmCFpgr3Eh0Atoah98Fc6RUEngxdfQ0L8ZjEXHzM_GaodiVAaWl4MbIXzWpEVkTXtXmRYRTQgXJeLKEmwVOEGsS1Gu6WDR6WXo70S__7X1G7CnbFzVrgASOoXjJUHR5893hRlRN6-XWjtIDJyGjYVVlb_OEKgf82T2_Al5fC2D4lFOZq98OfF6c_QOIMht9HDLzuXwK5YvK1vJ7ODpnP7stKoOKXypreW524TwlMGjskqEHryZC2rWtAaWbKd08INYFIQ2j9hCkSiZ-9sNPhQ.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Os melhores potes",
+        "preco_de": null,
+        "preco_por": 106.57,
+        "desconto": null,
+        "cupom": "LIMPEZA20",
+        "descricao": null
+      },
+      "chave": "amazon:B0FVJWQ3PX",
+      "loja": "amazon",
+      "dado": "B0FVJWQ3PX",
+      "msg": {
+        "id": 241043,
+        "canal": "grupotempromo",
+        "texto": "Os melhores potes\n🤌🏻\nesse vem 16 unidades\nElectrolux Kit 16 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos\n🔥\nR$ 106,57\n🎯\nUse o cupom: LIMPEZA20 (só no APP)\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/hUi3j60WjT",
+        "foto": "https://cdn1.telesco.pe/file/mk9diD2FIRdaV0G8DxsniP_vsgYsx0hLpHIecX4Ahe1zEBm6P5p99Hz3FrukLodSXS0CdWJ2I1ojlxWlhrGkc1g0ASjDmPrMTgUlJr1bzvPs2LKQlYqBrYOutbOzYtfE9twUoGqkC86wBAFjX1D-LNM2GeRd9wFejYcL5tlCrQ5asP8ZS9VSwyOEc2xYNTs0kCKCoKgNuq_tlLXVdtqN-LhY0nmDyvvydl_1zjUjJ6UcP874zu_ioHqeu_I95RSURPwhWCFM011rrt8xm_LylqAfc2hTuKgjIK_Iasu0jpYFs8oNU0KOYwGdAmktEZcKOoDQ2JMWAzMmaBLHYvvC6g.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pack Monster Ultra Zero 473ml — 6 unidades",
+        "preco_de": 62.94,
+        "preco_por": 49.49,
+        "desconto": 21,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CQD3CQHY",
+      "loja": "amazon",
+      "dado": "B0CQD3CQHY",
+      "msg": {
+        "id": 231774,
+        "canal": "lobaopromo",
+        "texto": "TEM DIA QUE SÓ UM DESSE SALVA\n💪\nPack Monster Ultra Zero 473ml — 6 unidades\n💵\nDe R$ 62,94 por R$ 49,49 (-21%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0D8wnhd8TlM",
+        "foto": "https://cdn1.telesco.pe/file/cCxOvCqN7J3JAUZppuTVgfXG1MFZq6Ju2lLyW1KNqY3yMosvtFGVIBaXbDNqqa5je3Ej1wPxTe0qu2Ua4eRGytqZ8s-vgo4iKwdreD3BwHtdCAqzjPjV_gWV1gA2LQdo0ZkugYENAmzOobM3yeZ6DbWGvFhnHJsdWjxCrB21NTyu4i9xzxnn_zBgNtGxr6hzeh63462Tz2ZkY0cG_NBCgnnMGIJCaJLIxABvQ6FYQP5KuZl6Y017x-EkBUJORrfD4Yr0rbWDmpGUpv6JRKClM_FYkq9uojOtkjlgVR9eMBia24zKBOgjA-46dkc-JntWnb9VTOLzCmVRBh8wOZ5P5g.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
         "nome": "Chinelo Adidas Lightshift (2 cores)",
         "preco_de": 249.0,
         "preco_por": 166.0,
@@ -630,6 +759,66 @@
         "foto": "https://cdn1.telesco.pe/file/uIPVn6o1GVKRNPTNTfkS5fDR7qg4jpEPkYounsmK4vSDVzCJibJ36-agY0ltOFcmnp2Nou2VUv2MLk2-ETI7m9pwbV9q7EiITVIIfmLZVnC2UXhTkOF56XWzNARoEt0cwxYoWPdYxiGkW5aUAsPX6Kd9p1s-dCsE_CzXoY1I4npVq8WibOPUkUjAgcNkUGs9Uwk86TWB8aGDeZzDXUPEDxOsWaBIsBGNnxj72DF8FC8wKrw06RdOWu6TvzQxqsj0WOTYtZue4euneJWY_cFx5PcHGQ_8bbwisWhpDVf0MsUuX8cSW3fUxO2pnxmlSA6JLY0ySwGrV86zOHkX1lWD7g.jpg"
       },
       "quando": "2026-12-23T10:00:25.470395+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mor - Bolsa Térmica 10 Litros (18 latas)",
+        "preco_de": null,
+        "preco_por": 43.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07C44S9R1",
+      "loja": "amazon",
+      "dado": "B07C44S9R1",
+      "msg": {
+        "id": 507366,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMor - Bolsa Térmica 10 Litros (18 latas)\n✅\nPor: R$43,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iJ0jTnT\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/tPr8EPOGGUekDjIfin4elxwAn3eTIC4Ns9czP9SrpjbUoEh92n0rjCvMRAOC0hRMWXlGys4Ao-YNP5v9LYkanyc4BazsWs-9aQK_7C5ixLzo7zIeJ0sj4H2xHkaUPG3kxMY_00E2HV6wyy2bXXYcxyG3-iJhG_QllZ34AqhTI8l_zZW9KbokvrmFZqMu4HuD9rMwvQVzm0N19umav9PhvmROhvto9hDqw9hNpiWz6DmmXXegaAxKo075cnHgtaRAWEdzv0pLU_XUzTKhggPQpPSMDdkcgo6I3rCqAXRIHQaVHxiTHWx_4WZp2cI84pKeQozwE5AVMDVikBFLlpyqkQ.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Refil pra Dolce Gusto! De Cappuccino",
+        "preco_de": null,
+        "preco_por": 17.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08KSW92KS",
+      "loja": "amazon",
+      "dado": "B08KSW92KS",
+      "msg": {
+        "id": 241045,
+        "canal": "grupotempromo",
+        "texto": "Refil pra Dolce Gusto! De Cappuccino\n😋\nNESCAFÉ DOLCE GUSTO Café em Cápsula Cappuccino 10 Cápsulas\n🔥\nR$ 17,90\n🔥\nR$ 17,00\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/CfTFbszmTZ",
+        "foto": "https://cdn1.telesco.pe/file/MmnSkul4AYIgWRSh2D-Vz2LDJIB_TWwkgkhnIhdb9SYWkK2up-pV1wgEbMO54qXE8Hi_PupnvxKk9FxiY5wn1SLZW2mDLHzg2p4e7jNgjTSL9--Yak0u99kBtAX4YyMhEaeKqWCQIcIt8uNkauK8B4bvnGsHUImxajmR5ryIfbnZLAOwztVPYWF9XBtYRZHppNATdNMkGWWKzqbnJ3FghLod6hrS4WzNaAW-g2oxyGflG5m42RbRMGWvMAxPHsPeQs4OI602JbT-ImFpIFab13z7T-P_8Y3c6rJgYYzp_94PXpXYmTdrlGDzUUzURnbx72V0BJ549ocptebFOWIqEA.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Protetor Solar Corporal em Loção Neutrogena Sun Fresh, FPS 70, 200ml | Embalagem família",
+        "preco_de": null,
+        "preco_por": 51.44,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B079VVY5FG",
+      "loja": "amazon",
+      "dado": "B079VVY5FG",
+      "msg": {
+        "id": 241046,
+        "canal": "grupotempromo",
+        "texto": "FPS70!\nProtetor Solar Corporal em Loção Neutrogena Sun Fresh, FPS 70, 200ml | Embalagem família\n🔥\nR$ 51,44\n🔥\nR$ 48,22\ncomprando com recorrência\n🎯\nUse o cupom: abaixo do preço\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/zTx6KcG4Uf",
+        "foto": "https://cdn1.telesco.pe/file/ZykPkNNVQLW7yWCVxZohltpDwiVCQsLbj1AgyNYObFKp6kIJZAn6QEZn_So_yHgSseSYJOtyAabTSc4Xf2Nocsq9M0jSJvljTSE37iEfc_TrIrSwyy83IDtWBglPmUlkRtZ-6yXNsAGiby4GZOzhOqy-AqNfZJNPkF5unpwppHL0KNWHLO6UxxzarF9yu95LPDIYHAhfPKX8soUopuD572_Js5zw7p3PIOGUoH5lbmqLMY8d-FRdvTqleZzh7gwTZKJ0hMflySXWG80GQPnCdXGlFajJq44aFzWwFneCIP-TJnCPxgx-mKDggQvXETXCFc8X2jdxbHfHKiwuwXet7A.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
     },
     {
       "dados": {
@@ -696,6 +885,29 @@
     },
     {
       "dados": {
+        "nome": "Copo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine",
+        "preco_de": null,
+        "preco_por": 96.89,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB66722525",
+      "loja": "mercadolivre",
+      "dado": [
+        "copo-termico-stanley-everyday-tumbler-473-ml-na-cor-dried-pine",
+        "MLB66722525"
+      ],
+      "msg": {
+        "id": 241042,
+        "canal": "grupotempromo",
+        "texto": "Stanley texturizado e com tampa!\nCopo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine\n🔥\nR$ 96,89\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/OWJ2XXYYDA?r=1",
+        "foto": "https://cdn1.telesco.pe/file/Cwc6IAwtJdr0wyGWx7bcvEafYK5gzJFY6cOfnWc1sxOAwCTe1OBPa0F52X6NOo2YjDU_gANHaDJgYidI0EbJVUD98TYCGlLjJeRGd24WUJvRaoXpYyg7dRdPG2DV3L5FT4B_xo5zLNYifBV5Ii7wVHSzrTBwRNPKnoL3oQ5n2XDQ64g1zf5uyQejBQowO71PswWriV0JiLNyYfjk_a-QJ1k1xKqgoMrQu5JF2m-7WbovL3Myor3RGl8nSy4qJfiZPg4FTFaRxfbljj2mgtCs6rgzV35c2DDSBSP50ovrnet--bJeh0Fkq2U6Q4POiQFOxBK3XmnbTAC6vf6PbgWr2w.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Pijama Americano 3 Peças: Camisa Botões Calça Short",
         "preco_de": null,
         "preco_por": 71.0,
@@ -719,10 +931,10 @@
     },
     {
       "dados": {
-        "nome": "Ar Condicionado Janela Eletrônico Hisense com Wi-Fi 10.000 BTUs Frio R-32 (AW-10CWBRVGU02) 110V",
-        "preco_de": null,
-        "preco_por": 1489.0,
-        "desconto": null,
+        "nome": "Ar-Condicionado Janela Eletrônico Wi-Fi 10.000 btus Frio 127V AW-10CWBRVGU02 Hisense",
+        "preco_de": 2414.0,
+        "preco_por": 1484.0,
+        "desconto": 39,
         "cupom": null,
         "descricao": null
       },
@@ -730,12 +942,35 @@
       "loja": "amazon",
       "dado": "B0F19CK9PK",
       "msg": {
-        "id": 507361,
-        "canal": "ofertasdodia",
-        "texto": "💥\nAr Condicionado Janela Eletrônico Hisense com Wi-Fi 10.000 BTUs Frio R-32 (AW-10CWBRVGU02) 110V\n✅\nPor: R$1.489,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02eejI5N\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/eQbUs_YL6ol7xB8gw1-C6V37SkqlG_y29Bvwn8_oEWc1c-xA0_l_3mdAYcEe2HJSKNups2I_RIrGZX0lPzmfaG3Cy2p8Ql855PniArpku2a4Rylp_TtVn4Owo9eF4Zs600J5vSSCP-DnpD2CKB5S-mhx5_s_RxqxL6M_SQ_dIDFybV-Rpx53vxkuXoNywiyVwxUPMMCGvh4VE_nfZNZbnuVZ7EKaGhgi-zNBdWM1aCw6uOBScdcv525XRobU6XSlQD4EeeC3bmp0Rgr42rNtkrc_NpmxiWWBhqGmGWmIaLhWMEBTKOtcxEnesRRprUJn8QJD2F3JPVfrYJTr6Y2s5w.jpg"
+        "id": 205621,
+        "canal": "grupodepromocoes1",
+        "texto": "NESTE VERÃO, MEU QUARTO VAI TER CLIMA DE INVERNO\nAr-Condicionado Janela Eletrônico Wi-Fi 10.000 btus Frio 127V AW-10CWBRVGU02 Hisense\nDe: R$ 2.414 Por: R$ 1.484 no pix\n💥\nLoja Engage Eletro na Amazon:\nhttps://cacadordelinks.com.br/p/9lle7jkf\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/AubGmtdu-LvbAdZQ80rir_EA9Cj-GZQfKA4eKhPF1H1py4DXPgnxcUg1C6XHsqKH-n0ZC0p3Xv0CP_Vdotf9BDSFR6yjsVvoexW3JSKBzS1Kv669HmohqhVln4pVukYyUMpu61BmFEPSKP6j-tEVPEBXUH80Ny_mLIKwgM8uWECIHu8on2qMuYpPMVH-4aTbBsgGTts_5swP7iWh1z_T_txc6CzSnnzxiGQ8vOQwNWc5Lc-RZUYPHZmKYLx0z3jqIB7NT9z0HZ0wC4XkQFfSMo4o4CRvaVEjIzuD-6gU6CKLdV_5RcCtJytOHiIXzIzYZzNg6fACfp_KHrwtYwOiZQ.jpg"
       },
-      "quando": "2026-12-23T10:30:24.904417+00:00"
+      "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit com 2 Poltronas Decorativas Opala Arapongas",
+        "preco_de": 499.0,
+        "preco_por": 399.0,
+        "desconto": 20,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB43995592",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-poltronas-decorativa-opala-arapongas-decor-para-quarto-sala-de-estar-cor-marrom",
+        "MLB43995592"
+      ],
+      "msg": {
+        "id": 507368,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 2 Poltronas Decorativas Opala Arapongas\n❌\nDe: R$499,00\n✅\nPor: R$399,00\n🔻\n20% de desconto\n🎟\nAplique o cupom abaixo do produto:\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1sAR6wR\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/QEhv9dtIAn695neahPfaL-ln6OBtoicPfqcO1X9I8LMES2FEKbAFdrcFR13VnEX2ivTWCCAusnUIvOat79RMnabINBtyxFykkvcDslDGc5XNZ7C42NWM2kuht2J_NKJdnGWJIM--pRVeIQdbk4YFX1v0-YvuFcxpXe5_AfquACMQfrTiSMBe_dUn_7r-3-TI4MIqIgvqrL4Aq9IQqL7LEpDF_Y-UkZH4AJr7HqPOpmMXJA8b1Jk76gfzGFXiCPeVziB_Ab5EpGSXA1SL8PL8HUFtcFZuOP1u2aVfhao2J_pcRyoWG_RENxjmaePDv6612-9T87Ev4U0UxiZ-hy1HZw.jpg"
+      },
+      "quando": "2026-12-23T10:40:21.356418+00:00"
     },
     {
       "dados": {
@@ -880,7 +1115,6 @@
     "ml:MLB64322156": "2026-12-16T20:20:25.363037+00:00",
     "ml:MLB-4826297130": "2026-12-17T10:00:22.231005+00:00",
     "amazon:B07LFFGZ93": "2026-12-17T16:40:31.228676+00:00",
-    "ml:MLB27290865": "2026-12-16T10:40:19.012969+00:00",
     "ml:MLB-4182420507": "2026-12-22T19:20:27.851310+00:00",
     "ml:MLB67146264": "2026-12-22T10:40:21.314913+00:00",
     "ml:MLB-3806655487": "2026-12-20T23:30:23.749854+00:00",
@@ -1233,7 +1467,8 @@
     "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
     "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00",
     "ml:MLB42138534": "2026-12-23T10:00:25.470395+00:00",
-    "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00"
+    "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00",
+    "ml:MLB72199856": "2026-12-23T10:40:21.356418+00:00"
   },
   "threads_postadas": [
     "t01",
