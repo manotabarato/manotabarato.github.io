@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16183,
+    "achadosdotb": 16186,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46869,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507283,
+    "ofertasdodia": 507289,
     "cupomorg": 612,
     "tudonapromo": 116125,
-    "promodeal": 74768,
+    "promodeal": 74769,
     "grupotempromo": 241037,
-    "grupodepromocoes1": 205606,
-    "lobaopromo": 231599
+    "grupodepromocoes1": 205607,
+    "lobaopromo": 231601
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -65,7 +65,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
@@ -398,7 +397,8 @@
     "shopee:22092998564": "2026-12-23T00:40:22.306600+00:00",
     "ml:MLB25469678": "2026-12-23T01:00:24.243117+00:00",
     "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
-    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00"
+    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
+    "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -416,7 +416,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1761,
+      "lidas": 1764,
       "aprovadas": 546,
       "postadas": 9
     },
@@ -446,9 +446,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4635,
-      "aprovadas": 2673,
-      "postadas": 173
+      "lidas": 4640,
+      "aprovadas": 2678,
+      "postadas": 174
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -458,7 +458,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5032,
+      "lidas": 5033,
       "aprovadas": 2951,
       "postadas": 36
     },
@@ -470,23 +470,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5486,
-      "aprovadas": 2906,
+      "lidas": 5487,
+      "aprovadas": 2907,
       "postadas": 126
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7974,
-      "aprovadas": 3975,
+      "lidas": 7976,
+      "aprovadas": 3976,
       "postadas": 291
     }
   },
-  "ultimo_post": "2026-12-23T01:40:20.825723+00:00",
+  "ultimo_post": "2026-12-23T02:00:23.293991+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -494,31 +490,35 @@
     {
       "loja": "amazon",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Tênis Asics Raiden 5",
-        "preco_de": 379.0,
-        "preco_por": 221.0,
-        "desconto": 42,
+        "nome": "Coqueteleira Shaker Dark Lab 600ml",
+        "preco_de": 39.0,
+        "preco_por": 19.0,
+        "desconto": 51,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-4732377691",
+      "chave": "ml:MLB37809946",
       "loja": "mercadolivre",
       "dado": [
-        "tnis-masculino-asics-raiden-5",
-        "MLB-4732377691"
+        "coqueteleira-shaker-academia-bpa-free-600ml",
+        "MLB37809946"
       ],
       "msg": {
-        "id": 507279,
+        "id": 507284,
         "canal": "ofertasdodia",
-        "texto": "💥\nTênis Asics Raiden 5\n❌\nDe: R$379,00\n✅\nPor: R$221,00\n🔻\n42% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1fGoQhy\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/T6yQW2FMLED9BRznl7CVAaDn-zfzyRMuZr8nQ6sy46sb4C2W78PeYXRiw_S4W86eIwZ1iqUq17I_lIjzNeLGK_9jOyCMz0Ep00lnOnle_HAUqbXIyaine2WH6qzMAttyJWTG1eqRqhsyRQLSUW4R9z6n-dECrnZQ-GtTp6nLluz0fqcqfHQvRF2yKmq56jt5ETUmzecHLrvWvC7unQMJe7zyY9tspdbYHLxi_nn-eA0TFT4X14d_r9LZo-Ep0JaD3H7njUc5h8ZUmwLQpqkUOZWFkulwGA3Zs9T4tBtk2_r5PzoXYzudwMJZsFlA1GrB1NDRvB999_PiOYLAdLFotw.jpg"
+        "texto": "💥\nCoqueteleira Shaker Dark Lab 600ml\n❌\nDe: R$39,00\n🟢\nMenor preço dos últimos 22 dias\n✅\nPor: R$19,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1yzSRoP\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/r9OYQD5C1xy7_LDg2TxUQbYop5AsOdozw9EPwgenbJuzM8eoenkpv52AVcEFFVNZvz9xcsg6oAbkisZmrVXkEeW9HA4cEipNgCF3ZoC2w6vOGzDvpSfB8KfRcclE9L9GPgJc6SkFBA0Yn5aVoINYGOLBix0KJ8j-HAtbWkU0WQxmKclIlnWROLAyG8r9SyE-TkBCjrQ5nI37BCRtq5EDF47I74Rz3YfM4dfrD47Vv5-Avgz8-GdmUwTBRH23SPUftd-60PT0WH5KHeAXVcSM5a9NGfCov8VMihbdaFD7DyndkuZHJESqg_eis4f4aIf1WYU2t64L-zc636inAGcVKQ.jpg"
       },
-      "quando": "2026-12-23T01:50:21.773130+00:00"
+      "quando": "2026-12-23T02:00:23.293991+00:00"
     },
     {
       "dados": {
@@ -729,29 +729,6 @@
     },
     {
       "dados": {
-        "nome": "Carregador Portátil 20000mAh Bahrein Power Bank Universal",
-        "preco_de": 108.9,
-        "preco_por": 66.9,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB24099360",
-      "loja": "mercadolivre",
-      "dado": [
-        "carregador-portatil-20000mah-bahrein-power-bank-universal-power-bank-carga-rapida-com-display-bahrein-compativel-com-todos-celulares-iphone-android-ios-apple-xiaomi-samsung-motorola",
-        "MLB24099360"
-      ],
-      "msg": {
-        "id": 231445,
-        "canal": "lobaopromo",
-        "texto": "CORRE QUE TÁ VALENDO A PENA ESSE POWER BANK\n🔋\nCarregador Portátil 20000mAh Bahrein Power Bank Universal\n💵\nDe R$ 108,90 por R$ 66,90 (-39%)3 no pix ou R$76,90 em outros meios\n👉\nhttps://meli.la/1fTsZqQ",
-        "foto": "https://cdn1.telesco.pe/file/P14bV-1UdLpCbEbA5FDNJ4VPxCcjDUjTHAJUdZBs6gj8rX5Jt4rAJGPOzUntOvT20z6QQLopK1U_urdmLyhgzcn6XcNVkRN_K9ms90gWqfSCt6Z7K0D3RLhbvVPuPWYoKBnEf0cxVzi-a6Red35SJ1fivOZ2DYpk1lt0r3HnmQHC2utWtgbSCAmyW5Rd-IvDdMhUbNwxTqmRJCmcnyatStI_OsZ4VGUmwfg8Dj3DjAwUthsHGNxj7o6wbpvVnc8VE132fJ6pHf-oT-V2ATD_X7xFqOAvkkRnW7DOfzOXnPlqPwYmpdYWO7n1AO38SuJw4GzZzEA2jAGNi8qIGP6oLA.jpg"
-      },
-      "quando": "2026-12-22T19:50:24.342786+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 3 Quadros Gratidão Amor Fé + Frases Variadas De Parede",
         "preco_de": 49.0,
         "preco_por": 15.0,
@@ -818,29 +795,6 @@
         "foto": "https://cdn1.telesco.pe/file/qyl2qtcUq_cE_DdA6Vldn5yU7xn-Day5iXjMyvUDqHlVRGLyQcaOgcHbcUQIzZq58JngCE6LpsmVEAat9_jNymI-mMEHAuuBpNd5Lb6CmfruSIj-VZwYtp_CrOBV4YX3ED-eR2D7wRUZMFJEem16IUaGHP2tVo2xbPItOUNzWOILm-Srf9RFw3s6mKod7JHb0Ou-mqgQNW66Rf5M9TTU8YK2la_SWHm5vHrjQJQl6FY-tb9w-hIqLYZuiZ4S_DL6nBsZmZNTRPMfXDXAa_cK7d9_o98LGhh1UY2LrPnCApi3foDs7oo27in-UWu6yKC_WgG_J1lCZF361KQM9xzpsg.jpg"
       },
       "quando": "2026-12-22T22:40:46.407589+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Barra Fixa de Parede Pull-up",
-        "preco_de": 235.9,
-        "preco_por": 119.9,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU1417690491",
-      "loja": "mercadolivre",
-      "dado": [
-        "barra-fixa-de-parede-pull-up-modelo-externo-interno-completa",
-        "MLBU1417690491"
-      ],
-      "msg": {
-        "id": 231441,
-        "canal": "lobaopromo",
-        "texto": "AGORA VOCÊ FICA LARGO SEM PAGAR MENSALIDADE\n💪\nBarra Fixa de Parede Pull-up\n💵\nDe R$ 235,90 por R$ 119,90 (-49%) à vista\nLoja Oficial BARRAFIXA no ML\n👉\nhttps://meli.la/2MZs2sH",
-        "foto": "https://cdn1.telesco.pe/file/enGtkSl3T69CbpGpIogwYSoa_hv4YJj2dJpFn2W3imYXvT4jTKT-gMhY97CU4Ds15pIxmmKYES_sIQukSnNO4qpQDH2dzKzLl9SPi0aG33KNCYqgCZhTRDsthUwGZSY2zOIEjk-aqw7TQsvf3Ox7BFhpEJTuaek9yIyt3Z-0sd1-SUjmeZ8prF6wUvyU02xtWBEdZT202snOIwfZCosz1WIYUWJG5ugy0tZz5tuYKduTWDlxC38K1D19QKdhNhtJoZSn1XBeRlaJEtzyShJHZld_NwZKboAd_OfnHUCODBnXV4qyN9w618Hj2DOOwR0mL7ut6WAKzWqojL4_aUTa6g.jpg"
-      },
-      "quando": "2026-12-22T19:50:24.342786+00:00"
     },
     {
       "dados": {
@@ -1462,29 +1416,6 @@
     },
     {
       "dados": {
-        "nome": "Kit Teclado e Mouse AOC KM460 USB 1200DPI",
-        "preco_de": null,
-        "preco_por": 89.41,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58221938119",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "58221938119"
-      ],
-      "msg": {
-        "id": 507195,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit Teclado e Mouse AOC KM460 USB 1200DPI\n✅\nPor: R$89,41\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2LapUyMpwD?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/lk83pTxWgxOnOKwnGXsV0JUAKxWg4Z1obubqlbriqFx7uDLt_-c0k-h30Qmofy1wIJn9DLSuGyvlvPVCxpWQnimgb8_heH2S3tlT-2ktyAmXmxa81J8UZ4KsBk-nJR1RG3_c2YdRIOcsh0gmU2h-oaakMsgMQE6NNBNjswVZ1I6lTbcNnY5tqYuhJLttPgrsFnj1fMn-Hqh2E09gpbz-TFj0eqZ8EwBu1qsC0IP0jXtMZQ7zjzCDR4a_Iq9VBDTALEWJPAMhyQ_uozQZikBIf-HBcDf4Jtf6YckrqGCLaYEuEfMzGFMt6idW2nWFSGQYhN_PoOzfBR0Lds7_-MqLlg.jpg"
-      },
-      "quando": "2026-12-22T23:40:30.622980+00:00"
-    },
-    {
-      "dados": {
         "nome": "Smart TV Samsung 50\" Crystal UHD 4K",
         "preco_de": 3499.0,
         "preco_por": 2429.99,
@@ -1505,6 +1436,29 @@
         "foto": "https://cdn1.telesco.pe/file/Ai-7u1wx4fzEtuF3wUdlEgfcN5PYpfxu-1zRZgN8ZVqu4yITAZGD2mpU_BEuDVudACq-6C4tngpn44Qs5i5OVFou5Ynhww0O1gvNWzB28LLDjQs7raPRwc5wH9kU5Gqq1uGFaexgJ1gWGGmtupxbAiMMbDgVHPpC8omDwNO5FyG2lKQ-NpWd2WricixUoQw8H4yCfASmj6-QdCNC8thVrVPk2FmlTB1GVxToDiR9lUw6QnaRCnxokxWgCmKRxIOBlIzZAzOs79PRY1j267imkdtGMEpN3RwfmA3gcMrdzMvlzDE0TvrmImYz7PtKzKP40ADOdNGX8cvZLMdPJE9OPA.jpg"
       },
       "quando": "2026-12-23T00:30:23.485024+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Teclado e Mouse AOC KM460 USB 1200DPI",
+        "preco_de": null,
+        "preco_por": 89.41,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58221938119",
+      "loja": "shopee",
+      "dado": [
+        "1930141978",
+        "58221938119"
+      ],
+      "msg": {
+        "id": 507195,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Teclado e Mouse AOC KM460 USB 1200DPI\n✅\nPor: R$89,41\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2LapUyMpwD?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/lk83pTxWgxOnOKwnGXsV0JUAKxWg4Z1obubqlbriqFx7uDLt_-c0k-h30Qmofy1wIJn9DLSuGyvlvPVCxpWQnimgb8_heH2S3tlT-2ktyAmXmxa81J8UZ4KsBk-nJR1RG3_c2YdRIOcsh0gmU2h-oaakMsgMQE6NNBNjswVZ1I6lTbcNnY5tqYuhJLttPgrsFnj1fMn-Hqh2E09gpbz-TFj0eqZ8EwBu1qsC0IP0jXtMZQ7zjzCDR4a_Iq9VBDTALEWJPAMhyQ_uozQZikBIf-HBcDf4Jtf6YckrqGCLaYEuEfMzGFMt6idW2nWFSGQYhN_PoOzfBR0Lds7_-MqLlg.jpg"
+      },
+      "quando": "2026-12-22T23:40:30.622980+00:00"
     },
     {
       "dados": {
@@ -1893,6 +1847,26 @@
     },
     {
       "dados": {
+        "nome": "Relógio Redmi Watch 5 Active",
+        "preco_de": null,
+        "preco_por": 284.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DFZPR9Z4",
+      "loja": "amazon",
+      "dado": "B0DFZPR9Z4",
+      "msg": {
+        "id": 205607,
+        "canal": "grupodepromocoes1",
+        "texto": "⌚️\nRelógio Redmi Watch 5 Active\n💰\nR$ 284 à vista\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n⌚️\nCompre aqui:\nhttps://cacadordelinks.com.br/p/c8bmgp30\n⏰\nÀs 22:48 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/pTZrtVcluPT2_DmMvmEePwQ0FGIlEloIl_alBXitu0wGhOrH3dtAvl2JplSUb4sH5obj2tOajsKyMZAkxp7YxU1i0UAwz5hO9fNWjZWc674b59rn0Zv6TfNJ3DXupOeCuc1uTp6OmtTntdx6fAZm42dJbxXBm9AQy2lnnXfk0rp7cDqIvtQfPy6ik0uQJAWNY28wYcG6OOHMG1_8AycTCTaMyvNUjQtFghGIxOSTeyAPTgd-XgK3OgJq8eek6JYfGSC1cYr5dEvUNukNK0I3xmh3YuseCRVMsQaSfC-Z9gyeo91rfQT_2CyvhgoeqErE6UOtpbWyW1gJ5VdaWMACLA.jpg"
+      },
+      "quando": "2026-12-23T02:00:23.293991+00:00"
+    },
+    {
+      "dados": {
         "nome": "3L Picador  De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
         "preco_de": 160.47,
         "preco_por": 69.0,
@@ -2142,6 +2116,26 @@
     },
     {
       "dados": {
+        "nome": "Mouse Gamer Redragon K1ng 1K Preto PAW3327 Cabo USB Tipo-C Removível 12400 DPI M724",
+        "preco_de": null,
+        "preco_por": 88.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D41SDLTB",
+      "loja": "amazon",
+      "dado": "B0D41SDLTB",
+      "msg": {
+        "id": 507285,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMouse Gamer Redragon K1ng 1K Preto PAW3327 Cabo USB Tipo-C Removível 12400 DPI M724\n✅\nPor: R$88,00\n🟡\nPreço comum. Já esteve R$56,00 em nov\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0amJc8Ny\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-23T02:00:23.293991+00:00"
+    },
+    {
+      "dados": {
         "nome": "Switch mecânico marrom com feedback tátil e silencioso",
         "preco_de": null,
         "preco_por": 125.04,
@@ -2177,26 +2171,6 @@
         "canal": "achadosdotb",
         "texto": "🎮\nMortal Kombat 11 Ultimate PS5 Mídia Física\n📉\n47% OFF\nR$ 109,90\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/xhz\n✨\n37 personagens no elenco completo\n✨\nInclui duas campanhas de história\n✨\nAltíssima personalização de lutadores\n✖️\nPreço pode ser alto para jogo lançado há mais tempo\n✖️\nConteúdo violento pode não agradar todos os públicos",
         "foto": "https://cdn1.telesco.pe/file/nemawvh-iM6FFx8zkx00cASVVvoqKNnelE2jxUomxTcrBIVjeX_YQYjTxwNV4JVyCwEiT7RoNcxmwBaEQSNytEAblB3XSpxJ94AVdtCxLju2iXHbY99ulBtVvuM4LxMffqzrlVDwVBgcFtgRZ63h4NRK3jPgmk0UVpCwZLq2ohijkgcBYg2n_TgFEd9bVvoJjBfRNfYDLKdvMnOrPKxYdFYHS5tUuI58G9yEB_0nOal18AYCaO3s41Lbxdhxr7V1lc7H-1kg_orEah_y_3j6AfcRUAtwRPrmA0zyNeaMtmlu670JSEPQ-iZj_kbuyzDfFBYe1nLE-lRKqbaW2ItO2A.jpg"
-      },
-      "quando": "2026-12-22T23:30:46.915521+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Gamer Redragon K1ng 1K Preto PAW3327",
-        "preco_de": null,
-        "preco_por": 88.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0D41SDLTB",
-      "loja": "amazon",
-      "dado": "B0D41SDLTB",
-      "msg": {
-        "id": 74748,
-        "canal": "promodeal",
-        "texto": "🎮\nMouse Gamer Redragon K1ng 1K Preto PAW3327\nCabo USB Tipo-C removível e 12400 DPI no modelo M724\n🖱️\n💰\nPor R$ 88,90\nCompre aqui\n👉\nhttps://www.amazon.com.br/dp/B0D41SDLTB?tag=bsc034-20\n🏆\nAmazon Prime com 30 dias grátis:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/DYF81umadl18YZ7WyUr_gz3U5Kw7DC4SKhylegngs7-xY50_aDjgVkEA8G0Mz2sofc9P2j9h8GaSMnJZka5ai8djc7j8wYsP_V5lf1XN0VArM4emlO6Jpx9LlqQgcDZ3-2w9YN383tMvAYyT0pY5Qg44UGSpMMQ6Mky-C8wXbi1Y3yfsXxKhD5BAI1CHZCqsYwH0DFUZ0iPHPdypW5CpdwSxYjTDhGtVXaNMgLtc5rQcSHbQMrVTqKZPUR6R6n3TG8VPIbXAfnA6pd1YKapl9Xvgd8pm1oJUyWhrD_vl2aX2yxNSvim8ekL4vthFs7NlyC1hEDOLb-iLx-iRIeNzwA.jpg"
       },
       "quando": "2026-12-22T23:30:46.915521+00:00"
     },
@@ -2245,6 +2219,26 @@
     },
     {
       "dados": {
+        "nome": "Controle DualSense sem fio para PS5 e PC, Sony",
+        "preco_de": null,
+        "preco_por": 372.89,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FY6X2XXY",
+      "loja": "amazon",
+      "dado": "B0FY6X2XXY",
+      "msg": {
+        "id": 507286,
+        "canal": "ofertasdodia",
+        "texto": "💥\nControle DualSense sem fio para PS5 e PC, Sony\n✅\nPor: R$372,89\n🟡\nPreço comum. Já esteve R$295,88 em dez\n🤏🏽\n[em até 7x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0cqzHTjB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nFQ-s9DQAiec9AgCGrv5IOmFLRoqRkkFcsfTKhnDidcFXobTqtFJtqg5-mUWclmNElTBSmxfjF8WGSU53_fnLfdh2PR9JUEtQ6hdT9X-evK6BQtlR-bGA5p0_q9G29F1kWJ791xT6j4c65lmhlLjcq3sGrlz0c4WcASdGC_X0nyhryPc5Tvgm_pUNKw2v9EJXD3VaM0xg-xCSZNFwX-a1fCQxAFdGaY7-O2EfMIp7K4uGYSTprkqyzMPv1mNiwDyPke1jjSsy9yh5zZdPpVItAud9GEjQhGMQBB8Hu32k6WpCybmiadImQolUSAlv9xByyaRcb4gmDwR7o8UZMCgFQ.jpg"
+      },
+      "quando": "2026-12-23T02:00:23.293991+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 10 Cuecas Boxer Sem Costura Polo Wear Sortido",
         "preco_de": 149.0,
         "preco_por": 95.0,
@@ -2268,10 +2262,10 @@
     },
     {
       "dados": {
-        "nome": "Protetor Solar Corporal Neutrogena Sun Fresh FPS 70 200ml",
-        "preco_de": 113.0,
-        "preco_por": 48.0,
-        "desconto": 58,
+        "nome": "e depois reclama",
+        "preco_de": 91.55,
+        "preco_por": 48.22,
+        "desconto": 47,
         "cupom": null,
         "descricao": null
       },
@@ -2279,12 +2273,12 @@
       "loja": "amazon",
       "dado": "B079VVY5FG",
       "msg": {
-        "id": 116100,
-        "canal": "tudonapromo",
-        "texto": "POTÃO DE PROTETOR PRO CORPINHO\nProtetor Solar Corporal Neutrogena Sun Fresh FPS 70 200ml\n💵\nDe R$113 por R$48\n🛒\nhttps://link.tudonapromo.com/qfZkSDyq\n🏷️\nSelecione \"programe e poupe\" +\nAplique o cupom de R$12,86 do anúncio",
-        "foto": "https://cdn1.telesco.pe/file/qf09YYi4ZmR-IYrOv5jCSGUnHftPjZ7NZxootaGANSf2ETC4QmQITMetrEtUZTnx3XKam3YXZXLwpncnzobIwnv7n7Qhiwx6K3QMR_wPLk3-qNfgAMSUxzUXgu3uPu8VzxYyEPP-JmF-yIyRpBmRkY9W4aROUdLsEdipfRZNzN1RHE4nqyjs8NX5xSNsRYBC8gL7vqmuQhUkPAJtAxnGTdYzKL2lO1fqTNtrTavSfxQKgi23nQ5zsx0acLadHe1jZlWo1reaDuP_Ttj0yQRMHNoEQXQL2l_zuFC7WzudtcIREzlTzQLJKMjYdP_oy1aBLi7kjcv_YmCPnwF7HentvA.jpg"
+        "id": 231601,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE ESQUECE DE PASSAR PROTETOR NAS COSTAS\n🧴\ne depois reclama\nProtetor Solar Corporal em Loção Neutrogena Sun Fresh FPS 70 200ml\n💵\nDe R$ 91,55 por R$ 48,22 (-47%)\n🎟️\nResgate o cupom de R$ 12,86 OFF no anúncio\n↪️\nSelecione \"Programe e poupe\" (cancele quando quiser)\n👉\nhttps://amzlink.to/az0MWV5Wq93ny",
+        "foto": "https://cdn1.telesco.pe/file/VJ7BQiKcV3nS6ZdAM6rO1fqsO0nH2eFBNPqgM5nSMhZPgZtacaA8aRx9t0D86wzPO2-O0Hw2sn0UwAt3itWrcfHUuBKmmvIrBeBzva3V3mZ_23Cqr0lwyhB6PsQUx7li_Ei2ePicvuhafDpjzq1AyGx9wH7Qyqv5lQbFZdxiKUNnpvKrWPXklHqnf6asp_X_iBGyHbnjNEOvHa_TKSfELX4-0-eo_FWPfIuZSs294qAhonK1PB_ZJ7mgPwmDg8jDlRKH0lGbwu1CGg5jIboV32pxhLKPrl2ncLsDYTEnJmiIYnS_FwvN82cGjGc-4p3a8majhnTKRsl1EN6Our80Ng.jpg"
       },
-      "quando": "2026-12-22T21:10:20.569285+00:00"
+      "quando": "2026-12-23T02:00:23.293991+00:00"
     }
   ],
   "fila_postados": [
@@ -2369,7 +2363,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
     "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
@@ -2694,7 +2687,8 @@
     "shopee:22092998564": "2026-12-23T00:40:22.306600+00:00",
     "ml:MLB25469678": "2026-12-23T01:00:24.243117+00:00",
     "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
-    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00"
+    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
+    "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00"
   },
   "threads_postadas": [
     "t01",
