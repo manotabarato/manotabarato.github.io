@@ -8,14 +8,14 @@
     "nerdofertas": 160726,
     "achadinhos": 58483,
     "ninjaofertas": 46869,
-    "ofertasrelampago": 62024,
-    "ofertasdodia": 507232,
+    "ofertasrelampago": 62025,
+    "ofertasdodia": 507240,
     "cupomorg": 612,
-    "tudonapromo": 116123,
-    "promodeal": 74760,
+    "tudonapromo": 116124,
+    "promodeal": 74761,
     "grupotempromo": 241037,
-    "grupodepromocoes1": 205574,
-    "lobaopromo": 231578
+    "grupodepromocoes1": 205578,
+    "lobaopromo": 231581
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -66,7 +66,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB80498647": "2026-12-16T00:40:18.931708+00:00",
     "ml:MLB18628781": "2026-12-16T01:20:19.714902+00:00",
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
@@ -398,7 +397,8 @@
     "ml:MLB11259956": "2026-12-22T23:00:24.996631+00:00",
     "amazon:B0CXVBVT83": "2026-12-22T23:20:21.555329+00:00",
     "ml:MLB36197827": "2026-12-23T00:00:24.684325+00:00",
-    "amazon:B0DLBPQ3B4": "2026-12-23T00:20:21.736542+00:00"
+    "amazon:B0DLBPQ3B4": "2026-12-23T00:20:21.736542+00:00",
+    "shopee:22092998564": "2026-12-23T00:40:22.306600+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -440,26 +440,26 @@
     },
     "ofertasrelampago": {
       "desde": "2026-12-10",
-      "lidas": 129,
-      "aprovadas": 60,
+      "lidas": 130,
+      "aprovadas": 61,
       "postadas": 2
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4596,
-      "aprovadas": 2655,
-      "postadas": 172
+      "lidas": 4600,
+      "aprovadas": 2657,
+      "postadas": 173
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2333,
+      "lidas": 2334,
       "aprovadas": 584,
       "postadas": 19
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5024,
-      "aprovadas": 2946,
+      "lidas": 5025,
+      "aprovadas": 2947,
       "postadas": 36
     },
     "grupotempromo": {
@@ -470,23 +470,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5454,
-      "aprovadas": 2889,
+      "lidas": 5458,
+      "aprovadas": 2890,
       "postadas": 126
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7953,
-      "aprovadas": 3963,
+      "lidas": 7956,
+      "aprovadas": 3966,
       "postadas": 289
     }
   },
-  "ultimo_post": "2026-12-23T00:20:21.736542+00:00",
+  "ultimo_post": "2026-12-23T00:40:22.306600+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -494,9 +490,36 @@
     {
       "loja": "amazon",
       "categoria": "carro_moto"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "academia"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Creatina 300g + Evolution 300g - Soldiers Nutrition",
+        "preco_de": 172.0,
+        "preco_por": 78.9,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4819805316",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-creatina-300g-pre-treino-evolution-300g-soldiers-nutr",
+        "MLB-4819805316"
+      ],
+      "msg": {
+        "id": 231580,
+        "canal": "lobaopromo",
+        "texto": "TREINO SEM PRÉ É SÓ AQUECIMENTO\n💪\nCreatina 300g + Evolution 300g - Soldiers Nutrition\n💵\nDe R$ 172 por R$ 78,90 (-54%)\n👉\nhttps://meli.la/28EJVES",
+        "foto": "https://cdn1.telesco.pe/file/Fbk2Xpn3ZMyis7wzE1NpUHjx_BX4EkSbzyE4K5cmopExDbp66qQljjlRcenL69t016SKL_ilIOR0uWU7gkWII7nDN0GH4sZlHYkMoHbpVLnpme4Ji0nQW96GatXlsCfJgd0dytnoevwACbSu4EXMIX6nWSaoS9zjqlRKO4jY3PrA26IOCMjQLbI_713lBqMQ_x-MQx7VhQc2IWR9qh3YvvZLHkkiFY2s_4Rc1BVyaLi2TCbHdrrFx9wpohxeIlbNpYSQd0rZftpjY0t3lNQBYQC7fPHN-WK-zYs6jqAfcRa5SqGm0tmq1BDa3CX5Jr3VwfXBe0WoO3zQA9oJmZDU1A.jpg"
+      },
+      "quando": "2026-12-23T00:40:22.306600+00:00"
+    },
     {
       "dados": {
         "nome": "Relógio Masculino Champion CN27670T Cor da Correia Prateado",
@@ -953,6 +976,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
+        "preco_de": 179.22,
+        "preco_por": 76.62,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-1230533155",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo",
+        "MLB-1230533155"
+      ],
+      "msg": {
+        "id": 231579,
+        "canal": "lobaopromo",
+        "texto": "AS SUAS FURADAS JÁ NÃO DÁ MAIS\nKit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão\n💵\nDe R$ 179,22 por R$ 76,62 (-57%)\n👉\nhttps://meli.la/12JDcS5",
+        "foto": "https://cdn1.telesco.pe/file/o19zjBJ63UkMbR2SS6u_vPghJ_nDDkR5C_vLnDv7QBSToRPq4X9V5u9aO57BNfMNVu3w3_TpIy_jl0V9ss6FRuPYwowYR2SH30NTBnKPXqV1ft1uqsfL-8wbe5q7euZyuy4vPig-cT3QVshKU25iGeobIPu51S7F_pkR09Bu8Nh43fYhkN03x58ypk0_12ln_XBimc_Cb-Sppl9hT3_3bnElSKpA4-BKc54igFBQoBqKTiygEzuPl3psVMJMTQrHbc9pyFs-WDfqrqZVgb7jv3UnesgLzwojvQtYZ4QHj8XBW1PocCXDoa2h9g2npIX_Wv8RaNx9Zf9OT0DYGCRuYg.jpg"
+      },
+      "quando": "2026-12-23T00:40:22.306600+00:00"
+    },
+    {
+      "dados": {
         "nome": "Assadeiras Marinex Opaline 2 Peças  Vidro Branco 1,2L  600ml",
         "preco_de": 99.76,
         "preco_por": 41.9,
@@ -1019,6 +1065,29 @@
         "foto": "https://cdn1.telesco.pe/file/TCXx_dmW007bBwIQOVmGuPAitxKC4toaS64x8UN8mUMhXqgjzrq4YPJSP92G2mzsY0qNWLtCd5k2veOLxGSDcmd3Po3JM-iuFMXA4UbkOArdkC3QKD4LAjT3gIYmAhspNK_wRiKW7I21K0NYK5PjP3fxrk47vErfd-4KJsptLfD7s__kjUVrx4Jgmx_HUSCnhVAujsRy_Rmxb0y9Sb0XrMwCXLeV9UZoqfguNPrvFAwd_uOI4mB75i85A2exyvnaTLW8dIOp4GqjItLoZj6ZWNHTVL0Sx9NGElIBvCpqM1bWwPPCMDmI9UUA_myrt6CvD8CUBs8E4jPfadZShzPgIA.jpg"
       },
       "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ferramenta Para Desmontar A Válvula Mprop",
+        "preco_de": null,
+        "preco_por": 267.23,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU1441485382",
+      "loja": "mercadolivre",
+      "dado": [
+        "ferramenta-para-desmontar-a-valvula-mprop",
+        "MLBU1441485382"
+      ],
+      "msg": {
+        "id": 74761,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFerramenta Para Desmontar A Válvula Mprop\nR$ 267,23\nhttps://meli.la/25Wr5zy\nFERRAMENTA PARA DESMONTAR VÁLVULA EM PROMOÇÃO\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/pVjnFnhIwp9Cg2AvOcIfAquDja2GnWYkia6yovK8yOrDsfPMg9roKZFm2BHpU7pPU8-KGi8KQsgunsBVbEx5D2Yx1VNn3KpA4SaDUaVTPKSlgNCviRipsC1jg1eKOfmv4eI7GaDTeiw86LjTzSKfBNDKx7Z227wbVu1CRcP_GynlARxFIXzSSZ9A9zi-aWeQ_aZhy9ic5q5bhW0MTrfFXdim4G0Ro9KD-4t3ikqwkUJ5N35FB0Wiq_tRGBGRxdt_e-mXnIMi8epqb5-vek_0h-7uwzvpEgvF3isgjTsKWCpvv1PErn2lblwLXBCybEx7kAn5SIUZrdk6shO1pHGbjg.jpg"
+      },
+      "quando": "2026-12-23T00:40:22.306600+00:00"
     },
     {
       "dados": {
@@ -1867,6 +1936,26 @@
     },
     {
       "dados": {
+        "nome": "Geonav Power Bank, Carregador Portátil Universal por Indução 10.000mAh, Carregamento rápido",
+        "preco_de": null,
+        "preco_por": 166.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D3NDBHQ7",
+      "loja": "amazon",
+      "dado": "B0D3NDBHQ7",
+      "msg": {
+        "id": 205576,
+        "canal": "grupodepromocoes1",
+        "texto": "🔌\nGeonav Power Bank, Carregador Portátil Universal por Indução 10.000mAh, Carregamento rápido\n💰\nR$ 166,00 à vista\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔌\nCompre aqui:\nhttps://cacadordelinks.com.br/p/xfbl0i07\n⏰\nÀs 21:32 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/SzJeVa8FYz5yjRD23twRZmrZma6EmagK-H6Yu7SII6nEKWqzXGVEKLYbopOtgM2CZc2V5WjLVSePbQocnE4fiDT3H5rFWPUl94GRUF1RBn9YKsn0_WXPcPB7ApWctLyCidzpz-4mnwN9m248p5gM4c20wW0qROXFt-tLEA3d8C4yXQiH3ZTjfm6-oDTLKLCpLrn_eYNa7ekQ28ephAddBUnnMKmCsXNGqTVQrkoEbeeeQoHsv5Dne5WVZJKFMIxGawSYAdMi_3ar-j_qsD0P39AmU4dfOyP0cSeRCjM2stq9uZ7DyE1Ik5Sn78bElK20uJY_BXug5v868uTX85-H4g.jpg"
+      },
+      "quando": "2026-12-23T00:40:22.306600+00:00"
+    },
+    {
+      "dados": {
         "nome": "Protetor Solar Facial Nivea Sun Antissinais FPS 70 40ml",
         "preco_de": 50.0,
         "preco_por": 20.54,
@@ -2202,89 +2291,6 @@
         "foto": "https://cdn4.telesco.pe/file/g9z-yt8xiK8_ZDtDNR_6giYk-G05draKl1wFZATGg2Y-bwucoNtk4iDseGuK62e25fwEOzjhRPtOEKYYGRVWRn7AknBB_VycL18IgAAVVlgAcOoQlEYkE8sSDpKaYZ-b9dxEIwYYPHpDhT_TL9KL9Gm7eDqoGRA9yx8crgLy62gXIVcWOHBIFfJenAtQFxMY6FbfelhPLNE0xvxxlEl6fnJLTaRHfyYoxW9PtXfurBTVxgRjTlzUwAqW1s5MWiAdJmWwjaGjolhG9sDNvIbcs-V0saquOAD7msA-kI2lX8XqQwywivY_M6OFZ0kR-AyVws8ChzfosuoFxjaQ1tQ0UQ.jpg"
       },
       "quando": "2026-12-22T21:30:26.176111+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chaleira Elétrica Inox Midea 1,7 Litros, Potência: 1.850W com desligamento automático",
-        "preco_de": 139.0,
-        "preco_por": 71.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08SY4SX66",
-      "loja": "amazon",
-      "dado": "B08SY4SX66",
-      "msg": {
-        "id": 507208,
-        "canal": "ofertasdodia",
-        "texto": "💥\nChaleira Elétrica Inox Midea 1,7 Litros, Potência: 1.850W com desligamento automático\n❌\nDe: R$139,00\n✅\nPor: R$71,00\n[no pix]\n🔻\n49% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02Kozhel\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/KE2YnpGsRvpdmSSL3Ps96c9uvUsLk14eJsjd9BuTkIdpDIAOis_Cg4CNoM0Tw490RZe9aFAMaoVoZ8qCOGsWlBDjSTPMzwTtKIvyxAd0OmpFcjLVB6cMStnXlSoz-qq6C1WWWS9JnLANk3Rn3wvKSWvZxeFvGWlQEiIEv6R0USFxF2td_sC_V9m7UJ-iO6UUTjHhmP_QukgsBA9FnVlclafLrNBGmY9pt1tBWBpcihK6-CZUGSTm8tSSRPTJ6yCmJ-EODRT0eZ4c9EXpFln54gXhKpZ-BU245lOZYS2LJeiY3dXprNvCNASVpVsFpaB-q5aqqAHxb0zQfJYkRA59SQ.jpg"
-      },
-      "quando": "2026-12-23T00:00:24.684325+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Açucareiro De Cerâmica Le Chef Com Colher 300ml  Hauskraft Premium",
-        "preco_de": 70.88,
-        "preco_por": 47.49,
-        "desconto": 33,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:41433873438",
-      "loja": "shopee",
-      "dado": [
-        "1788001787",
-        "41433873438"
-      ],
-      "msg": {
-        "id": 205574,
-        "canal": "grupodepromocoes1",
-        "texto": "APERTA E APROVEITA!\n🔥\nAçucareiro De Cerâmica Le Chef Com Colher 300ml  Hauskraft Premium\n💥\nde:\nDe R$ 70,88\n💰\nPor:\nR$ 47,49\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6AnZdnIxHt?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/tJMBB6Q4ix10mMhqtHEIcynHEEfocSsPoRCdSFHrajWqfA93mJyY9H2_ya3g89RYCqcRIBYKqJtnu0I5zOfPTr896a-ZRG-Q9Gr_NXs7u-g8DOyGSdLq_-0quVeYDikpYziSQ7xs4bGbZzH48aGhydK-4CjnBw67Db8rKo0aNxUxuzoGrHI4NyLkhPgiaB0z-r0sfRu8mU_x9v3x-WQO9j0dJ67MzKrjT1iMDKU_HOIy3fONmt0ZrdLFMJVUGaB2lNG3N7ZTXBhnhWHyEZubfD20egaVz3C9BWtT9vG25nNC7TxTtLnKR4p87vOQ_l4cGeC6w6S5QvyvuG08lRLlFA.jpg"
-      },
-      "quando": "2026-12-23T00:30:23.485024+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cafeteira Mallory Aroma Plus 18X – 127 V",
-        "preco_de": 129.0,
-        "preco_por": 73.0,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DPL7Z6Z9",
-      "loja": "amazon",
-      "dado": "B0DPL7Z6Z9",
-      "msg": {
-        "id": 507211,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCafeteira Mallory Aroma Plus 18X – 127 V\n❌\nDe: R$129,00\n✅\nPor: R$73,00\n🔻\n43% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B075nfaQW\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/HsiZSqA_hjRnm5OZAUB4N2GBBbPIWc_I18ZVtcVoMRSvza30aByKOz2Aa0L8NpMJCTOH11AKU1D3TTyP3-9nNwiudXMdqhmVmIfiQ52GE227fv2JPJ2CSk4A4BKrO3ytD1bxe68R0QCR_jzfSoKeE07UjDh6YwoPGHVPXQI16IAdL7Vm1XV_h_THXFBNuKxX3pAcvb0rxEUrYmTHSUcyGFxbuX3G0k4TC5vBz-4lMEgDWKA6GfUBTvNWn-SvMScaqXk5lNibsmUVGfDIdJHPGvqL1mv8atTTnfBQ2wfX7t2LuSs6XNxp1e_bFL-d4NRWpBlSTew7_baLPvMXJqn0pg.jpg"
-      },
-      "quando": "2026-12-23T00:00:24.684325+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whisky Jack Daniel's Honey Tennessee Whiskey 700ml",
-        "preco_de": null,
-        "preco_por": 88.65,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0089E2OJE",
-      "loja": "amazon",
-      "dado": "B0089E2OJE",
-      "msg": {
-        "id": 507018,
-        "canal": "ofertasdodia",
-        "texto": "💥\nWhisky Jack Daniel's Honey Tennessee Whiskey 700ml\n✅\nPor: R$88,65\n🟡\nPreço comum. Já esteve R$1,00 em dez\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00ylaIm8\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\n⚡️\nProdutos em ALTA\n👇🏼\nhttps://cupom.cc/Ijoj1SbP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/HW_tb5SRK99STYV1t0b4hjnCnE4y1dmBm5Wng47c2qCSLJEV4Ildpj6ZO8jIv_FWZnKf3iN0xyHB6GmmeD7pbxpyC7LcNoYkvgmXfTNwI--N-1ISflGFkGoku7xvCfyIdvZtvD1vhWj9DyO6sDKW3IKZEdgfqX9BqNM5njh6e4tCx36DTFKmxtoTysW3TSoGq4XAuDLC62xwdtamVmSH8ulxBzOkYMaEG7wuOzk34x2Stp8oPDSaXSfuwCj_kIG0SWHRBtmayvW2lWGgfh6eHxxWlQtb7Wlm0wJ4eD-HJRzWL1ne_b6NNddBU29_-WMzYODKyxkPM3daVTk9F907XA.jpg"
-      },
-      "quando": "2026-12-22T19:00:44.638523+00:00"
     }
   ],
   "fila_postados": [
@@ -2370,7 +2376,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB80498647": "2026-12-16T00:40:18.931708+00:00",
     "ml:MLB18628781": "2026-12-16T01:20:19.714902+00:00",
     "ml:MLB55762063": "2026-12-16T01:40:22.165142+00:00",
     "ml:MLB-4281199003": "2026-12-16T02:00:20.233840+00:00",
@@ -2694,7 +2699,8 @@
     "ml:MLB11259956": "2026-12-22T23:00:24.996631+00:00",
     "amazon:B0CXVBVT83": "2026-12-22T23:20:21.555329+00:00",
     "ml:MLB36197827": "2026-12-23T00:00:24.684325+00:00",
-    "amazon:B0DLBPQ3B4": "2026-12-23T00:20:21.736542+00:00"
+    "amazon:B0DLBPQ3B4": "2026-12-23T00:20:21.736542+00:00",
+    "shopee:22092998564": "2026-12-23T00:40:22.306600+00:00"
   },
   "threads_postadas": [
     "t01",
