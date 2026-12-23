@@ -9,10 +9,10 @@
     "achadinhos": 58483,
     "ninjaofertas": 46887,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507353,
+    "ofertasdodia": 507354,
     "cupomorg": 612,
     "tudonapromo": 116129,
-    "promodeal": 74793,
+    "promodeal": 74794,
     "grupotempromo": 241037,
     "grupodepromocoes1": 205614,
     "lobaopromo": 231761
@@ -67,7 +67,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
     "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
     "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00",
@@ -397,7 +396,8 @@
     "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
     "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00",
     "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
-    "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00"
+    "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00",
+    "ml:MLB42138534": "2026-12-23T10:00:25.470395+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -423,7 +423,7 @@
       "desde": "2026-12-10",
       "lidas": 1438,
       "aprovadas": 723,
-      "postadas": 4
+      "postadas": 5
     },
     "achadinhos": {
       "desde": "2026-12-10",
@@ -445,8 +445,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4685,
-      "aprovadas": 2710,
+      "lidas": 4686,
+      "aprovadas": 2711,
       "postadas": 178
     },
     "tudonapromo": {
@@ -457,8 +457,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5057,
-      "aprovadas": 2957,
+      "lidas": 5058,
+      "aprovadas": 2958,
       "postadas": 36
     },
     "grupotempromo": {
@@ -480,12 +480,8 @@
       "postadas": 297
     }
   },
-  "ultimo_post": "2026-12-23T09:40:25.921466+00:00",
+  "ultimo_post": "2026-12-23T10:00:25.470395+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -493,32 +489,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Thrustmaster Simtask Kit De Direção Preto",
-        "preco_de": 950.0,
-        "preco_por": 244.0,
-        "desconto": 74,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB42138534",
-      "loja": "mercadolivre",
-      "dado": [
-        "thrustmaster-simtask-kit-de-direcao-preto",
-        "MLB42138534"
-      ],
-      "msg": {
-        "id": 160786,
-        "canal": "nerdofertas",
-        "texto": "PREÇÃO\n➡️\nThrustmaster Simtask Kit De Direção Preto\n✅\nDe\nDe R$ 950\npor\nR$ 244\n😱\n😱\n🛒\nhttps://meli.la/1wdxr1Z\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/U559NFVfgca5tgH3kdYSUBM-6YT0CFgn8tmqyNU2Clj5eUiH3Rak7tNxIw1cyt64bJhOqBhAEF-H9i-Xav29q3PhI-G5MKRkbVys1w7EOZcTQmCc_i9zv_YLLJyIoNAf4GoYwJNjRTcOi5j52uOOjCK3Eh1SZKo8jr_BVJJrsywSuzvmz8-JoOkPFcALsA1iReiPiHI8WfoxKQ1uhbP7-M7OMa7ocPwY24q_EzBVpFN3q8NHpdz3F7KfCRGivsvrXex1e0D10hzOwQEYhEJe6-5tJ8Ig20OMGQFSrb2BDXSZ7K6F3N-Vaxv2SMgyyaaDqpc5ykZu_itLJ5mra-1y1Q.jpg"
-      },
-      "quando": "2026-12-23T04:00:25.393862+00:00"
-    },
     {
       "dados": {
         "nome": "Furadeira Parafusadeira De Impacto Bivolt 2 Bateria 134 Pçs",
@@ -544,26 +521,26 @@
     },
     {
       "dados": {
-        "nome": "Chave De Impacto Elétrico Parafusadeira Brushless Sem Fio",
-        "preco_de": null,
-        "preco_por": 229.0,
-        "desconto": null,
+        "nome": "Chinelo Adidas Lightshift (2 cores)",
+        "preco_de": 249.0,
+        "preco_por": 166.0,
+        "desconto": 33,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU3426811680",
+      "chave": "ml:MLBU5240481003",
       "loja": "mercadolivre",
       "dado": [
-        "chave-de-impacto-eletrico-parafusadeira-brushless-sem-fio",
-        "MLBU3426811680"
+        "chinelo-slide-feminino-lightshift-adidas",
+        "MLBU5240481003"
       ],
       "msg": {
-        "id": 74781,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nChave De Impacto Elétrico Parafusadeira Brushless Sem Fio\nR$ 229,00\nhttps://meli.la/1dfUCzB\nAPERTO DE RODA SEM FAZER FORÇA NA OFICINA\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/H2RuQDaNjJTB9TWaxoMX7Y0ksWclza7KS0P02ElhB1Ym6lpj8bZOzp2VgQXn_L-8NlGSEqvn_f1QgTimlwWeQg2PyzcUicTefC2hAzElSHb5P85eH4zXpu16CV-d4UzsyCQqu49W7qgt7J2piLFKSLNWJ0sApiM_ufXFC62k5aPljO6oMYjk1HkNbVypsVSLdiSiykYeEzjXHMewJdydE0fqHl2TgdnRPMR0flf6jyev7R-m6pMMgRJuqaPmKk1PVEuuy64puI-TDaIqJ-9uu6ePx6fwS8wnviRfvthtHudsilFW3kdFVEvTeR0zFtniZPoyiL8eXQdH1OqqRdb12Q.jpg"
+        "id": 507354,
+        "canal": "ofertasdodia",
+        "texto": "💥\nChinelo Adidas Lightshift (2 cores)\n❗\n❌\nDe: R$249,00\n✅\nPor: R$166,00\n[no pix]\n🔻\n33% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2HYaXYi\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/uIPVn6o1GVKRNPTNTfkS5fDR7qg4jpEPkYounsmK4vSDVzCJibJ36-agY0ltOFcmnp2Nou2VUv2MLk2-ETI7m9pwbV9q7EiITVIIfmLZVnC2UXhTkOF56XWzNARoEt0cwxYoWPdYxiGkW5aUAsPX6Kd9p1s-dCsE_CzXoY1I4npVq8WibOPUkUjAgcNkUGs9Uwk86TWB8aGDeZzDXUPEDxOsWaBIsBGNnxj72DF8FC8wKrw06RdOWu6TvzQxqsj0WOTYtZue4euneJWY_cFx5PcHGQ_8bbwisWhpDVf0MsUuX8cSW3fUxO2pnxmlSA6JLY0ySwGrV86zOHkX1lWD7g.jpg"
       },
-      "quando": "2026-12-23T04:00:25.393862+00:00"
+      "quando": "2026-12-23T10:00:25.470395+00:00"
     },
     {
       "dados": {
@@ -613,46 +590,23 @@
     },
     {
       "dados": {
-        "nome": "Astgn X Basike Fone de Ouvido Sem FioTWS IPX6 Cancelamento de Ruído|8h Bateria|ToqueDisplay Digital",
+        "nome": "Monitor Gamer Curvo Samsung Odyssey 34'' Ultra WQHD 165Hz 1ms",
         "preco_de": null,
-        "preco_por": 119.0,
+        "preco_por": 1607.97,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:57452009724",
-      "loja": "shopee",
-      "dado": [
-        "992612253",
-        "57452009724"
-      ],
-      "msg": {
-        "id": 507334,
-        "canal": "ofertasdodia",
-        "texto": "💥\nAstgn X Basike Fone de Ouvido Sem FioTWS IPX6 Cancelamento de Ruído|8h Bateria|ToqueDisplay Digital\n✅\nPor: R$119,00\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/80FE2nMgcx?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/J2bJgTf1cnmxBuK9F70pQWzMecnx2jvj5ruNvM7Q7M6a-f_W9dmOlRhmgPvoL-Hn-Xitr4UARWUCY0ThJ-OqVlj6zLpCBer2npFrb_3KneN6ODkaUNsaBVC-h_y-vVRdhaWxBW6d_dHcZAxsfB6Yeds8lFVJnfb9zTm3YJ1aKeFZ3auH8r_IdvjLMPGTLk3twJnR_ewvVRm9yLMHa8nCxi---Q38a4GkBWR9SdrOqobF0MIKofBn0uQkclJlUmR29ANQRTvOTaGXHOXPo_tm5qbewv65X5utA8ZCya5NFGBYF2SxbAi2dY3gXBVCJuM1bG7K9xQq71Lruj6g7i8YhA.jpg"
-      },
-      "quando": "2026-12-23T04:00:25.393862+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Sallve Hidratante Facial 40g Beta-Glucan Phytoesqualano",
-        "preco_de": 60.0,
-        "preco_por": 35.0,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BLSTVJVD",
+      "chave": "amazon:B0D3J76C63",
       "loja": "amazon",
-      "dado": "B0BLSTVJVD",
+      "dado": "B0D3J76C63",
       "msg": {
-        "id": 231743,
-        "canal": "lobaopromo",
-        "texto": "PELE SECA NÃO COMBINA COM VOCÊ\n🧴\nSallve Hidratante Facial 40g Beta-Glucan Phytoesqualano\n💵\nDe R$ 60 por R$ 35 (-42%)\n↩️\nSelecione \"Programe e poupe\" (cancele quando quiser)\n👉\nhttps://amzlink.to/az0A9z4mQ7Cjx",
-        "foto": "https://cdn1.telesco.pe/file/Ph90qVwws_Bua5ymmopwZDZTHwI29DNIaPFVFHQDF0mA8PMIZVuoGoOxKp-AXZZPBi-g-HsmhtdQBT7jrr4Vr66JbF15Y24Uz-a5LFw0JWooW_6v6VeMtX7DswFFK13IQVk2JGvJ2AhPY0F22kFrI7zAwiaiR-cH_gYHbAVVEX9bXsahsCAcDh5CouV1Ud9TDQWd9fb8Pjz0qVO7ExilLERuIygseRBQ7t4pIirsfU-fYpN7b8nYfHZG5SFdfYKpqvvXclHlH2IlJkcmAwaMqrcSWSPgLnhyCRTDj_XOeP23V7Lgj5H5TPXBBIjeN3QvsyhUCr0qWasfoB0fiUdHpw.jpg"
+        "id": 74794,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMonitor Gamer Curvo Samsung Odyssey 34'' Ultra WQHD 165Hz 1ms\nR$ 1.607,97\nhttps://link.amazon/B0gdjHS5I\nMONITOR ULTRAWIDE PARA VER O JOGO INTEIRO DE UMA VEZ\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ALkJbpLdmROSp0Minosqkpi889rAlMpjroQXB5K5c9BFtlm_E3JPkylWuYRbYRTo21cWOjDsDO-yzU7QSmSYusu56CbQylAcbwhTsEDD7t91ByV4hpB87lPaTbYxl5u0qKlazaHWdhtKwfsVKoSUpg5YIeOdG-qosv6f3TjYzNMQSMdVEWgx0ps35ab1P4Mo0OI_JIS227Ec1RmlGiBAEMHzTK2MrS2b7IhFYGFdFYbP3Wie1sWS3OGNBKDSCU1GMP9TaAOELcLp7vd7puTcxlFF3lkJILVNjczZyE9zI6fGn-ctyJVTA9JyQfVwpv2msPcQWXkSA1-rB_we3-RJqQ.jpg"
       },
-      "quando": "2026-12-23T04:00:25.393862+00:00"
+      "quando": "2026-12-23T10:00:25.470395+00:00"
     },
     {
       "dados": {
@@ -676,29 +630,6 @@
         "foto": "https://cdn1.telesco.pe/file/Vql_w57LDosL9geWyjEDuz7yCn6MlgNLe8qLA6szdttV57TzScfiMWQf-gnD20nYvbomAO4uLrGwm9vl9HqpeB4tjMY_5p467JFz-oPuTDC-fjMLhcySrM57vv3a-5nSYRIZXBmDckUnrO3I7k0IblnGiqKO79bCJWNuXL2BtFmBsnGqBGvTlZh-HI3U3fGbMoVLUG0qQ2455qMdr0aQKV9Gic0uNS2r7XQ7jewAplryFPJ1NXDHftMZTxLHNGbP8pNFtxIr4haHEuzUq_rkgWSNay0hTY80u9WwlMbeF6Ey1P5g0BdYURXld4_vTwTBauZrpVGp3vmSg_Dc5bCtQA.jpg"
       },
       "quando": "2026-12-23T04:30:23.168854+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartphone A08 4G 6,7 Octa-core 128GB 4GB Câmera Dupla Quadriband Samsung",
-        "preco_de": null,
-        "preco_por": 805.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58271774797",
-      "loja": "shopee",
-      "dado": [
-        "1082747237",
-        "58271774797"
-      ],
-      "msg": {
-        "id": 160787,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmartphone A08 4G 6,7 Octa-core 128GB 4GB Câmera Dupla Quadriband Samsung\n✅\nR$ 805\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/1BOZhSA3XN\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/k5BwIx8lHdKUgeBSe8gtME3iRJ0yLl8ODBmkUXBV-TUGgZ4Z32Z9rDGZxg72bsBK8HZMxY3-Zinzw9o70OyZvK8RdLbt43EFbuptDHbRXUspi6uvpNGSHJ7P7IABzYgIiyYqWpv_YisuXAXUEAX1ThB11KRcMRCm8sviX0lE38p5x8quUKwNPwdR_Aq8taXRNQgN1iZ_tWuRQfzueoCtsGiDYkBYC95dlIqmpj53hBTLRx718GzKj3Tf1kYYcQDFquwHy191anqaUQ9Pj7NkShxhHBcPFUl5LyEVeBuT3VxNuq3ju0iFgf57I4twb21haHRlzJzRqd0J6ndL2PoO3A.jpg"
-      },
-      "quando": "2026-12-23T04:00:25.393862+00:00"
     },
     {
       "dados": {
@@ -923,7 +854,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
     "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
     "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00",
@@ -1245,7 +1175,8 @@
     "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
     "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00",
     "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
-    "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00"
+    "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00",
+    "ml:MLB42138534": "2026-12-23T10:00:25.470395+00:00"
   },
   "threads_postadas": [
     "t01",
