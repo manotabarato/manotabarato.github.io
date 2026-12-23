@@ -12,7 +12,7 @@
     "ofertasdodia": 507353,
     "cupomorg": 612,
     "tudonapromo": 116129,
-    "promodeal": 74789,
+    "promodeal": 74790,
     "grupotempromo": 241037,
     "grupodepromocoes1": 205614,
     "lobaopromo": 231761
@@ -67,7 +67,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
     "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
@@ -220,7 +219,7 @@
     "ml:MLB-5325422870": "2026-12-19T13:00:25.186428+00:00",
     "shopee:58251235969": "2026-12-19T13:20:21.606032+00:00",
     "ml:MLB-5298350806": "2026-12-19T13:40:20.058221+00:00",
-    "ml:MLB-4163067051": "2026-12-19T14:00:24.114088+00:00",
+    "ml:MLB-4163067051": "2026-12-23T09:20:33.202890+00:00",
     "ml:MLB36211243": "2026-12-19T14:20:21.937590+00:00",
     "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00",
     "ml:MLBU1431955641": "2026-12-19T16:00:25.370345+00:00",
@@ -458,7 +457,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5053,
+      "lidas": 5054,
       "aprovadas": 2957,
       "postadas": 36
     },
@@ -478,15 +477,11 @@
       "desde": "2026-12-10",
       "lidas": 8119,
       "aprovadas": 4071,
-      "postadas": 296
+      "postadas": 297
     }
   },
-  "ultimo_post": "2026-12-23T09:00:28.343204+00:00",
+  "ultimo_post": "2026-12-23T09:20:33.202890+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "barbearia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -494,32 +489,13 @@
     {
       "loja": "shopee",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Kit 3 Bermuda Masculina Esportiva Secagem Rápida Ziper Bolso",
-        "preco_de": 180.0,
-        "preco_por": 87.0,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4163067051",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-bermuda-masculina-esportiva-secagem-rapida-ziper-bolso",
-        "MLB-4163067051"
-      ],
-      "msg": {
-        "id": 231730,
-        "canal": "lobaopromo",
-        "texto": "TEM QUE TER UM KIT DESSE\n🩳\nKit 3 Bermuda Masculina Esportiva Secagem Rápida Ziper Bolso\n💵\nDe R$ 180 por R$ 87 (-52%)\n👉\nhttps://meli.la/1tTZ2jA",
-        "foto": "https://cdn1.telesco.pe/file/gusao75qwB21JIXQFCwz0inNjGrr4YUmirzHiH5drggH7-4rAYe2PRHbvs6LKqMfRxT4jSTMlOq9Og8hdv9fxRuK3CJ2-afxsndy-gsWr79dOncaJ-u8wp_SJYunc4HZ1TAexYx5shyVlhWe1eBtkOxMbT6X-icuPwhP6EZbpY1EBRbHi2Xq7BdL08cOpigO5fu86t4nIUzNMFWcqWB7mpxhpreBosv35y5n4q3L2QpXhn030le6KAC8LGQ8gKDgOX4an3t13yoHqplpqBrrt9y7WLfYvmAa-xD-1TPUbX2I1Fkx0btiifLwVKfYM6Oe4i7Wt-QeuVVz2rsMRmEz3g.jpg"
-      },
-      "quando": "2026-12-23T03:50:22.778237+00:00"
-    },
     {
       "dados": {
         "nome": "Thrustmaster Simtask Kit De Direção Preto",
@@ -588,26 +564,6 @@
         "foto": "https://cdn1.telesco.pe/file/ggEZTnfct_p8ZXiqEzaP8dDWmcn9gc7xlAKR9BZCPvCMh-2TKR-xJOnLRQ-6NhMZRJJsbu6HyRLesZ2MEwHaRCRph5DgcSqj6PgFw-d2qUKhwEhnQSMzBwTV815AMe8VPuvHAFaKT5GlFRFDYqcnTxXhBPc95QCKkgB3G25MCejSJrcLcEl-MB9XYQLy9wlGVv3hYYnquYbZhFOdqbDFoymr3eaGwxeqVG9PPh8S0MNJNr9_YILihohMjhxmPrRMkU-wYSqluOVbhx9taYbXpFBm5Rn-KNeo0ElrmMHB8qDUgFoQYv_EmLUaN5Pp9pISP2BAnavCLkf1j7lM1T6HLA.jpg"
       },
       "quando": "2026-12-23T03:50:22.778237+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gloss Fran By Franciny Ehlke Lip Honey",
-        "preco_de": 39.0,
-        "preco_por": 9.99,
-        "desconto": 74,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DS692QJR",
-      "loja": "amazon",
-      "dado": "B0DS692QJR",
-      "msg": {
-        "id": 231649,
-        "canal": "lobaopromo",
-        "texto": "BEIJO BONITO NÃO PRECISA SAIR CARO\n💄\nGloss Fran By Franciny Ehlke Lip Honey\n💵\nDe R$ 39 por R$ 9,99 (-74%)\n👉\nhttps://amzlink.to/az0dfFGs9bX0w",
-        "foto": "https://cdn1.telesco.pe/file/szK851o0vUN05844mlfIKkX0QMHSwgDJj7GM4Z6hbtPap8ncY4Q3dC_qY_H8IYIb6tQmR00gH17EorlqIfFzTeVHG8FPEo48VppMLwxG9Q_b-u4uyJGrQ0Rme1PE2nHg0onMJLVorEThrruZlQfgLZBYY7lK8jpKdCpZAV9K-hmMIzbpyKyv5TTVgdfFUbIHPzq2phJIqI7eE-_sp7_e6CoYtPguyXEzRQzFjXOpgSc9se8HmNL8IWnB2j5-00xAFWd5DJmRIfHt4lC377Gupxm7NPjI8XtfP5Eoq7M0Rjos0wzgHgbRc1gkEgjavASPVbYkoFjyBbPNCTP7jmWoMA.jpg"
-      },
-      "quando": "2026-12-23T03:10:31.424881+00:00"
     },
     {
       "dados": {
@@ -723,29 +679,6 @@
         "foto": "https://cdn1.telesco.pe/file/vFgIudOPMplJTZsuxNinoEIJ_I4weUPSABihexU0j8yiTWnM6IN0MXSpFQvtHV0XoWe-PVKm8Tx2AeVgLC_iXOAiPD5zsbU3kFE1TafJaSd4SePw-gFLcXEpiSt32n2pF_WIUo6z0asWxYFME-uCb8kux-TV0c8hayk0PLmqRE5E6OwDiSFRc1YAOTaB4fO83Oidf2ruhi6SLcJy2FzKFsL-MIAco0Xi6sZ4sRunvrc2l1Lcu86f1Lg_9aXmYjAzKfgWhWV-YU01gTMldSP05Dm4DqQEnhxkD8c2vbpYfnTuPuqbqiHjv4dpylnYZWCzciWqk0JtbLhFb2tov9gY7Q.jpg"
       },
       "quando": "2026-12-23T03:20:47.962938+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Water Cooler Gigabyte Eagle 360 Ice ARGB 360MM Branco",
-        "preco_de": null,
-        "preco_por": 275.0,
-        "desconto": null,
-        "cupom": "F1N4LD04N0SH0",
-        "descricao": null
-      },
-      "chave": "shopee:58220526236",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "58220526236"
-      ],
-      "msg": {
-        "id": 160751,
-        "canal": "nerdofertas",
-        "texto": "➡️\nWater Cooler Gigabyte Eagle 360 Ice ARGB 360MM Branco\n✅\nR$ 275\n😱\n😱\n🏷\nCupom:\nF1N4LD04N0SH0\n🛒\nhttps://s.shopee.com.br/5fprv4SOJM\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/an-sgV_4M5TjmBN0PUusm9YHPf98YAv9AacuCNa9MROEB3Xfo8Sd5pjQPF9KcjsswVl1Od4urAw_voB7VJas00JNquAWsFRxHRVGSRisU57fxY9mOXYaTHeT41JKGtOPk_vDifB2e0DcjXqR2oehvNG9xKDmwh65fSLKlyaE47YqTso2fcRpwC9XYmgkqoE5WoVamXDEaLH54Rb8uTc2midUV2L5ou4_xmiwKIaOVRtFMMfwyQQdiSIo9_dnfuhhbP5fneQ7YQHd5aA5vdhzJ5fY6-jh2B6DzG6Yn9DpO5vO6Tz4BaruaRyw_3Og9Lob7m950t4---swR2vIZsuj9Q.jpg"
-      },
-      "quando": "2026-12-23T03:10:31.424881+00:00"
     },
     {
       "dados": {
@@ -887,75 +820,6 @@
     },
     {
       "dados": {
-        "nome": "Pasta de Amendoim com Whey Protein 600g Dr Peanut",
-        "preco_de": null,
-        "preco_por": 33.75,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:52352168399",
-      "loja": "shopee",
-      "dado": [
-        "338537405",
-        "52352168399"
-      ],
-      "msg": {
-        "id": 160739,
-        "canal": "nerdofertas",
-        "texto": "➡️\nPasta de Amendoim com Whey Protein 600g Dr Peanut\n✅\nR$ 33,75\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8AXwFhsLYn\n🛒\nhttps://s.shopee.com.br/5q9IByDkxE\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/NpVaxuA5cxQlYONHJpK4HVfjhHixQpTfLHLybydMu3O0d2KUrtaAbSK6DeCke2peirSHo3PkWJgW4ubjn5NaK4Mmxbdwsom-byIzZQRXIHhOPTV9YtgDqBrD03C3unY948dRUU7BhvrdA_M2C7MJUlfdzY_aJaF7hXkyD8SRNRwwX0MrIdSMLI9-8JohAaNGag9bkhhN4vXSQ9CN97YyrQGYW9i2CLPchw-D1qOyzkP86DZvbvrm8opzAVxUyaSznt_yLSP4mEfU7zOyP6_KhTx6V7pQmu_jf74aGyLOJTFdgepl1iSN_6183BTOxVdYKca5k1AqMMiOSZin8tMFEw.jpg"
-      },
-      "quando": "2026-12-23T03:10:31.424881+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle PS5 Sony Dualsense sem fio JoyStick Midnight Black",
-        "preco_de": null,
-        "preco_por": 313.0,
-        "desconto": null,
-        "cupom": "F1N4LD04N0SH0",
-        "descricao": null
-      },
-      "chave": "shopee:47060418366",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "47060418366"
-      ],
-      "msg": {
-        "id": 160740,
-        "canal": "nerdofertas",
-        "texto": "➡️\nControle PS5 Sony Dualsense sem fio JoyStick Midnight Black\n✅\nR$ 313\n😱\n😱\n🏷\nCupom:\nF1N4LD04N0SH0\n🛒\nhttps://s.shopee.com.br/30p91LErj1\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/eIdEFy2RkdACO56kHLR8V1nT4GFAB4SFcLZFPA6jKeSS6wSsfDkUWhhyCvSqp8CQwPDAJXZhpvS3RCrTpjrOHuonH5GCEwsdiSGdl5gAvW3KCmOQ_2L05UpQoU8AeOKyDxPiiwjFPvzRdH7xm4vfw4mrHwTxl9EZ6oG6TP4fo-Oax6gD0QLL_zdCEmGyTsPQTpfbDs1iR5z1J1aRf5ip7sfbDA-jzTGPTUTaXOYOZ9rlgyPvnQ3x-ib2pKY5CxZLz83neB4Ub9TrCID3ty7jTk4fGYpabKgwq2o4aShT409xILBaqTQIiWK-0eiVUbVcuHBgrXkyWANfPOk2uJsNOw.jpg"
-      },
-      "quando": "2026-12-23T03:10:31.424881+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer ASUS ROG Strix Xg27acs 27 QHD 180Hz 1ms Fast IPS",
-        "preco_de": null,
-        "preco_por": 102.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58269985912",
-      "loja": "shopee",
-      "dado": [
-        "1930141978",
-        "58269985912"
-      ],
-      "msg": {
-        "id": 46871,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor Gamer ASUS ROG Strix Xg27acs 27 QHD 180Hz 1ms Fast IPS\n✅\nR$ 1026\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/qm3SLHe9k\nhttps://s.shopee.com.br/9KkYQLeCGj\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/udRCn-V_Hxahv3tfmCUXnXgLK0LzPyovm4wQygERF4dhcHlO77Eq4e6wqvzGe2IXm_eMv36ExaobY3F5Xtgy4w-VxhoN66YcYNAGzqZMJwnDNJYowZt6IOELpxczFJsU_TPrGRf8r8xo-zXMkYOnGgBvsvNTtXAmFVGYBp2_RnWTg_zrFzAqyRPNhKB9-6FvR5NQUfw6T6VJ-JFgGQF8ZVIVCMCDi5PqAnibdJOpIhs0bjg4BtntAgmhFMuUrKbCtE9Dfe4XErzBNVaxsoa2ndkPoiGw5novmERRcAU7QF4b2I8j8flojsa6TP-_szOzvlADFCdNxpdXZlpdaA8E4g.jpg"
-      },
-      "quando": "2026-12-23T03:10:31.424881+00:00"
-    },
-    {
-      "dados": {
         "nome": "Sallve Hidratante Facial 40g Beta-Glucan Phytoesqualano",
         "preco_de": 60.0,
         "preco_por": 35.0,
@@ -1042,29 +906,6 @@
         "foto": "https://cdn1.telesco.pe/file/Cx1lbIDrK0_9LzCPWAtFhpCCro_XVoXJz-RGVzj05HvZE3il_NIcD4_i-fdIiYJ7PqtCL_JtV3fFeIfo6RhnlUnh0KSbLfmofUEVjhQqLD3frfM2KcS3uQDbid3pgZyyDE5FdOCd7buOaa254bScwKRS3jk1w5kEQ82Oowbf_hSO67NEGmq7_1V7EdH7WMCaZad0gaCzM9hZAgu-VVg-FP9dwo_W4Nv3bNpyQONB053MZitnPUbVrkJK0E0ky4WdwJ6dvHwo8j77rgcAMI9tCxY9lLAWl2gSb6q9XytLxj18lPTYEDklnbUbGRitFgcr0AH7Vl9R0cackfLamLATYw.jpg"
       },
       "quando": "2026-12-23T04:10:19.300192+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Reúne o jogo base e todas as expansões de história (The Foundation e AWE)",
-        "preco_de": 299.0,
-        "preco_por": 151.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:51913922653",
-      "loja": "shopee",
-      "dado": [
-        "594422693",
-        "51913922653"
-      ],
-      "msg": {
-        "id": 507293,
-        "canal": "ofertasdodia",
-        "texto": "💥\nReúne o jogo base e todas as expansões de história (The Foundation e AWE)\n❌\nDe: R$299,00\n✅\nPor: R$151,00\n[no pix]\n🔻\n49% de desconto\n🤏🏽\n[em até 2x sem juros]\n🎟\n1. Abra  e pegue cupom de R$20\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9V41mSxKwj?lp=aff\n🇧🇷\n[Mídia Física] Control Ultimate Edition via Shopee\n🇧🇷\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-23T03:10:31.424881+00:00"
     },
     {
       "dados": {
@@ -1203,29 +1044,6 @@
         "foto": "https://cdn1.telesco.pe/file/k5BwIx8lHdKUgeBSe8gtME3iRJ0yLl8ODBmkUXBV-TUGgZ4Z32Z9rDGZxg72bsBK8HZMxY3-Zinzw9o70OyZvK8RdLbt43EFbuptDHbRXUspi6uvpNGSHJ7P7IABzYgIiyYqWpv_YisuXAXUEAX1ThB11KRcMRCm8sviX0lE38p5x8quUKwNPwdR_Aq8taXRNQgN1iZ_tWuRQfzueoCtsGiDYkBYC95dlIqmpj53hBTLRx718GzKj3Tf1kYYcQDFquwHy191anqaUQ9Pj7NkShxhHBcPFUl5LyEVeBuT3VxNuq3ju0iFgf57I4twb21haHRlzJzRqd0J6ndL2PoO3A.jpg"
       },
       "quando": "2026-12-23T04:00:25.393862+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de Som Boombox Philco Extreme 300W PBX01",
-        "preco_de": null,
-        "preco_por": 763.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23899168979",
-      "loja": "shopee",
-      "dado": [
-        "811034337",
-        "23899168979"
-      ],
-      "msg": {
-        "id": 160735,
-        "canal": "nerdofertas",
-        "texto": "➡️\nCaixa de Som Boombox Philco Extreme 300W PBX01\n✅\nR$ 763\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/3qPbqOF8NH\n🛒\nhttps://s.shopee.com.br/1LiCipAUjd\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/jsqh9aB0y9Ndq7q95_dmpTt6Ht5Zd3EdcGCWWFhU0zyemYC5ffk4JLIhg8DLM630Eo3MEfTaqLjKOalL1qXfjnVAN7S6CI0AxcPkpeTKbZ_6vm4iXeyPbb5-Ls5PPzJRn9LCyKxGQVTsqvVdw59kg0zh2hjSEv-a-XwfbktCH6HQTe6EzLcEM7SN6a-mAKTmVMcsURWic9r4Vg2L_c9nzpO0bQG7wEp4W2M4k3gLGZkOOqNcKR_k8YZj5sHqDwOUrQohqJxCDeOHy7Y4avRiDfe6GaAZe6FW5hlkK9KkvOSWr90mfixf7Dj7z1KoACoHj1PllQd7oOZkz9rKiFazHQ.jpg"
-      },
-      "quando": "2026-12-23T03:10:31.424881+00:00"
     },
     {
       "dados": {
@@ -1381,7 +1199,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
     "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
@@ -1526,7 +1343,7 @@
     "ml:MLB-5325422870": "2026-12-19T13:00:25.186428+00:00",
     "shopee:58251235969": "2026-12-19T13:20:21.606032+00:00",
     "ml:MLB-5298350806": "2026-12-19T13:40:20.058221+00:00",
-    "ml:MLB-4163067051": "2026-12-19T14:00:24.114088+00:00",
+    "ml:MLB-4163067051": "2026-12-23T09:20:33.202890+00:00",
     "ml:MLB36211243": "2026-12-19T14:20:21.937590+00:00",
     "shopee:23497914671": "2026-12-19T15:40:38.488452+00:00",
     "ml:MLBU1431955641": "2026-12-19T16:00:25.370345+00:00",
