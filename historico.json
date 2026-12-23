@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46887,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507392,
+    "ofertasdodia": 507401,
     "cupomorg": 612,
     "tudonapromo": 116129,
-    "promodeal": 74802,
+    "promodeal": 74807,
     "grupotempromo": 241079,
-    "grupodepromocoes1": 205635,
-    "lobaopromo": 231793
+    "grupodepromocoes1": 205639,
+    "lobaopromo": 231803
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -66,7 +66,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
     "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00",
     "ml:MLB22640554": "2026-12-16T12:20:20.174710+00:00",
     "ml:MLB75638608": "2026-12-19T15:20:27.483944+00:00",
@@ -398,7 +397,8 @@
     "ml:MLB42138534": "2026-12-23T10:00:25.470395+00:00",
     "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00",
     "ml:MLB72199856": "2026-12-23T10:40:21.356418+00:00",
-    "amazon:B00C80O8AS": "2026-12-23T11:00:27.946835+00:00"
+    "amazon:B00C80O8AS": "2026-12-23T11:00:27.946835+00:00",
+    "ml:MLBU3789770770": "2026-12-23T11:20:46.672911+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -446,9 +446,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4722,
-      "aprovadas": 2731,
-      "postadas": 178
+      "lidas": 4731,
+      "aprovadas": 2737,
+      "postadas": 179
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -458,8 +458,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5066,
-      "aprovadas": 2963,
+      "lidas": 5071,
+      "aprovadas": 2967,
       "postadas": 36
     },
     "grupotempromo": {
@@ -470,23 +470,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5515,
-      "aprovadas": 2926,
+      "lidas": 5519,
+      "aprovadas": 2927,
       "postadas": 128
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8151,
-      "aprovadas": 4085,
+      "lidas": 8161,
+      "aprovadas": 4088,
       "postadas": 298
     }
   },
-  "ultimo_post": "2026-12-23T11:00:27.946835+00:00",
+  "ultimo_post": "2026-12-23T11:20:46.672911+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": null
@@ -494,32 +490,13 @@
     {
       "loja": "amazon",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Perfume Masculino Premium Midnight Blue 100ml Original Árabe",
-        "preco_de": 249.99,
-        "preco_por": 74.9,
-        "desconto": 70,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3789770770",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-masculino-premium-midnight-blue-100ml-original-arabe",
-        "MLBU3789770770"
-      ],
-      "msg": {
-        "id": 507390,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Masculino Premium Midnight Blue 100ml Original Árabe\n❌\nDe: R$249,99\n✅\nPor: R$74,90\n🔻\n70% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1qyxMpo\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ieZmB4mdexwlLGhcZiXWoqIw-NwOFLkUcQ7jDSKC3Q9ZM9UMFFJnYMVszStsrnaearJlQjBWhy4A5yZ4gTYwp07jMRAM6pG0uxHxbLdjSMwbk3gcgLbQ1w-i5eXp-yK3lkZD9cSebMi30W5qBMNZmTjtKncBd288ThXljTqtVzLS94XVDBwgl8XMgRbcWMklBdqh0bF-9WR6GY63NlZ4SnEeHEivQEilr4FFIkHIjq8T4LgIAP0IOTwLGEBWLAt3rlJJwe3pTRjxq0mJmUEv2EssyAQZLSnjfreJkYi4QujN8noVFcnKgxW9abCzvEyeMqzd4Fa_g1KPhU_7h9IGYQ.jpg"
-      },
-      "quando": "2026-12-23T11:10:19.840114+00:00"
-    },
     {
       "dados": {
         "nome": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB",
@@ -542,29 +519,6 @@
         "foto": "https://cdn1.telesco.pe/file/YH3mwM60ISPsnPSwxR-50WgrSboAWhmjbaVea6W-wOh1hwD98n6BZRsMMpIU2xDCV4au0AbDlXCYBJCVUdQY3j4ihlfqiIHohi1NiW5Mv5B5XgATuvbr4GM5_pm_uhXK9yREZim3vXwp9O67DUo_yWU-NU0hV5teapdZgfOyf3MfvSjfns0c0Ecqjmut_uliWd2NQdba6tftQha9j1G81aI44tA1jE2BqiHewwgnmTrZynnZzJXA9LZwDSTLDHvZk-5sAA81CVRGB6-ngqTYBFRHHMKf-poLvHY6qBJk7L0xUZQQW_VQMG_rC3K838422jpgc_lc80xZud2imkEEnA.jpg"
       },
       "quando": "2026-12-23T11:00:27.946835+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2 Camisetas Femininas Cropped Hering Multicolorido G",
-        "preco_de": null,
-        "preco_por": 54.79,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5897432764",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-camisetas-femininas-cropped-hering",
-        "MLBU5897432764"
-      ],
-      "msg": {
-        "id": 74801,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit 2 Camisetas Femininas Cropped Hering Multicolorido G\nR$ 54,79\nhttps://meli.la/2Ys1avh\nDOIS LOOKS PRONTOS PARA O DIA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/iP-bQKScMANRNIZRk_zz5bROYbuU_kfm259SnJVH67VmOR11ZuXVkuC01PH4xcbvU-JldKKO9AY5Tv0N1dE_4R_5FgQdulnSYzBufM_CY3RdySDhJNu8ZGn-eN6_Fdatqbjycp4KkXEUJo02bMPxh5YvoDJwivduWV37F_CHJr-73B7HF7fJxlljm8SBzjPFfwUkBaCCmo6QzgK93eT9B9m-4fg1q9asJTlTk_wt0sqJwcmfnwJadRE8vMUskffcTYZio5-Zrn4UvFAlTiWf1oPHSwj5YdOSzfEFb8fgg9ahwNX6SKz8f6YvTPDdKZf1xaCuA9xEHQuuckLD1EsRPw.jpg"
-      },
-      "quando": "2026-12-23T11:10:19.840114+00:00"
     },
     {
       "dados": {
@@ -611,6 +565,29 @@
         "foto": "https://cdn1.telesco.pe/file/qenojWxttueCOgUeafRRvdmtE4qsE_XunYMGkyf3OMSxji9DGIzblkkBvxZS-mL-hZvldUPiccVEtUbn1AjoaFl16DRRh95-3TGQhAGFTEWFxLkAkCEuT3dAGY4Wbl4E8kbnhNIyjsA2Ka0rta-n04RYwyZbvTVJhMPsYjB2v-y5mKt9n8NQYBL83VcwKaN6yjYl8QbwK7h8MkHV6Puy3nIOZ3g1juslw_f04751zXl5zHFY_2xcwV1tziskmk9Uamv7HWHjGBAmhtwEONq7NF1wfnujDmG7i82zFiTQ0nIxEem2V7n7tO_G17NIUOzc9MxTaghPTA00LVhnimWEKQ.jpg"
       },
       "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Amplificador De Fone De Ouvido 8 Canais Stereo Podcast Banda",
+        "preco_de": null,
+        "preco_por": 116.33,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4228418305",
+      "loja": "mercadolivre",
+      "dado": [
+        "amplificador-de-fone-de-ouvido-8-canais-stereo-podcast-banda",
+        "MLBU4228418305"
+      ],
+      "msg": {
+        "id": 74806,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nAmplificador De Fone De Ouvido 8 Canais Stereo Podcast Banda\nR$ 116,33\nhttps://meli.la/1YszWxS\nMESA DE SOM PARA OUVIR TODOS OS CANAIS NO FONE\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Q5P6LFRLKVCFd0_yJvn0Lu_akRUoGtzCJz-ar38-ew2Xo4NtWj_qvdk9LExuCPVUUH844Di31v_4YAksFAIvoBKhOBPkh8OxNuetcEMDRBoEJREG3kc8kbn_ow_Ezm8bO0Q-IxqQtCUbSNsxwr4Ebz1TiP2mptAokKMsTSDWxuJNWYYIdKNiO-yQwPiCYm7jqUyISBRUFW3kEH1A5R-JWI-KraBdx6C0KbBSeBXx2yuzWhyduDE92L1PZZ7GBWo5ziVDdjZxLgovwjsLrPNA8tnjdv-SmQ_jmtPbIC5Wk5TgIHvBf2l3CDCptPcvrahxK_Xz2VfWhwCT41wIOCx0Sw.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
     },
     {
       "dados": {
@@ -703,6 +680,29 @@
         "foto": "https://cdn1.telesco.pe/file/MM28a2AuyQO72yUxHATao0wV5HGjUhqK_mY_CNEct6jPrU1tj3oZD-aBqCatz4Eld-5pWAV0ky0YywEqqXZpEm63qcls-qWxx1ORaQ4pf5BKcu9EUSmmDX6Tlsmkvhl5lYfcI893kvOdAUMHD_tHaLjqygNtOuB5jjbV-R8RElGCpK--2U2YNxSZcT3rosMDKqzvbiWYvBgJxw6YfMoTXJH1MH5Q0lygGcXdYFmC0T04bCOMBemqp1DmBZgdY07H0vQPfH8Jj4BjBELWkWL_zi28KcIs2_aeTl01rtq6C32GZP-dHgWSpKKxbdmrYmpLXUob6WNqllgw0VS4HMECyg.jpg"
       },
       "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit De 6 Pares De Meias Masculino E Feminino Sapatilha Lupo",
+        "preco_de": 79.0,
+        "preco_por": 38.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3968793792",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-6-pares-meias-lupo-sapatilha-invisivel-3170-original",
+        "MLBU3968793792"
+      ],
+      "msg": {
+        "id": 205639,
+        "canal": "grupodepromocoes1",
+        "texto": "KIT COM 6 UNIDADES, LUPO É UMA DAS MELHORES\nKit De 6 Pares De Meias Masculino E Feminino Sapatilha Lupo\nDe R$79 Por R$38 à vista\n💥\nLoja Verificada do ML:\nhttps://meli.la/2zmHNC2\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Af3-76sGWt1EEIpVLcZm2Vux8VyrrYVJ4hn8IEPifY9Ul1LtVj7z8YcucwMPWHQedVMXQFenbTDUcYmMQqMHWxopleuRVdIrzixUnCQIU0ms3PkW0x0iK9P5yZpw5Qy8ajVwpxRU70IHtEDmi9jiWNBkHZZiWzG2uIZLu6gshMA9NqrrApm1iddVAWWPnqsqFyVJoTyELrfaGer6dvHIV8clFZENayCWPPud_OF6SwLhBw_OqokLgcijvCvurx6JMXDKUNR_si96i1ZM_CAjeyzOC8TQw1BtioAZaEoFE_uA1PuNxSQ2bxi2sqtETudU8NnJ5yVn9eDowInCAX_24g.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
     },
     {
       "dados": {
@@ -861,6 +861,26 @@
         "foto": "https://cdn1.telesco.pe/file/q6xC0IJr6iASmfUb44_YwOxOyIeS1lkuRJpF-cDKQa-tb4UTV-_yr2e1OdUOwdPWVgEfP2jI9j2UU1FR811BegS8ankQky_bLeKALC-lAEInDjk3pAo0u4-xEvVEqKWfNug7iHkhwHHcODlxqqaaM6x1c5x2LRSz033OJgS8VY3PnjFjAUkgW7GEXVijbp2bKrbEBYLnRfppgEgnJsfqEQOeob4ZwTQMErz4QommfyOWEBAWCoUMiTsQZKuLulhG_TwqAuvjlcOl77bVgMwz3RKgBIkkwaBQwTi1hiaIAkuxS-ueNV7sicY503RxysiyufiVJM940-x6GAyIcjxJGQ.jpg"
       },
       "quando": "2026-12-23T10:50:41.121852+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Hada Labo Tokyo Gokujyun Oil Cleasing 200ml",
+        "preco_de": 94.0,
+        "preco_por": 52.65,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07ZD6R4QK",
+      "loja": "amazon",
+      "dado": "B07ZD6R4QK",
+      "msg": {
+        "id": 507396,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHada Labo Tokyo Gokujyun Oil Cleasing 200ml\n❌\nDe: R$94,00\n🟡\nPreço comum. Já esteve R$52,65 em dez\n✅\nPor: R$56,00\n🔻\n40% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dIp0mTP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/kwNB2eDz5IOgqE9Rg_GQ9YZpHI8dfV6N4aYD6yuIYx6Ldszlri9XSgtxtQ0-WGbAw9DcNbpGD80OhnAcwkFl1Nm__lokDJHG1WiDtjCuGgCqyV91jpb5uDT_pxhTZus1m3Q7o36HQ050TuQ5oXsQboHiXfmKQ3-MiNFZ-SRrmHW72Rf1RZCwLmtt8vnJs5LO54usWF9BmF_ofX_M7TasIeQk5bCGLLzhb3WExW5qM8-km2grFiSIcFY3QvL7lDkctKqNQtL93KYl_7t9s7ZOqH55YsWFzMslsnpbH5HzszuJromCKk0zN6j7WCuj-NrFeTMXUGH4eckT7yPkC-QoSQ.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
     },
     {
       "dados": {
@@ -1053,6 +1073,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 2 Camisetas Femininas Cropped Hering Multicolorido G",
+        "preco_de": null,
+        "preco_por": 54.79,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5897432764",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-camisetas-femininas-cropped-hering",
+        "MLBU5897432764"
+      ],
+      "msg": {
+        "id": 74801,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nKit 2 Camisetas Femininas Cropped Hering Multicolorido G\nR$ 54,79\nhttps://meli.la/2Ys1avh\nDOIS LOOKS PRONTOS PARA O DIA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/iP-bQKScMANRNIZRk_zz5bROYbuU_kfm259SnJVH67VmOR11ZuXVkuC01PH4xcbvU-JldKKO9AY5Tv0N1dE_4R_5FgQdulnSYzBufM_CY3RdySDhJNu8ZGn-eN6_Fdatqbjycp4KkXEUJo02bMPxh5YvoDJwivduWV37F_CHJr-73B7HF7fJxlljm8SBzjPFfwUkBaCCmo6QzgK93eT9B9m-4fg1q9asJTlTk_wt0sqJwcmfnwJadRE8vMUskffcTYZio5-Zrn4UvFAlTiWf1oPHSwj5YdOSzfEFb8fgg9ahwNX6SKz8f6YvTPDdKZf1xaCuA9xEHQuuckLD1EsRPw.jpg"
+      },
+      "quando": "2026-12-23T11:10:19.840114+00:00"
+    },
+    {
+      "dados": {
         "nome": "Panela de Arroz Elétrica Mondial Fast Rice 5",
         "preco_de": null,
         "preco_por": 134.48,
@@ -1165,6 +1208,26 @@
     },
     {
       "dados": {
+        "nome": "Ventilador de Parede Ventisol New 3 Velocidades 220V",
+        "preco_de": null,
+        "preco_por": 148.19,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GPF341XM",
+      "loja": "amazon",
+      "dado": "B0GPF341XM",
+      "msg": {
+        "id": 74805,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nVentilador de Parede Ventisol New 3 Velocidades 220V\nR$ 148,19\nhttps://www.amazon.com.br/dp/B0GPF341XM?tag=bsc034-20\nVENTILADOR DE PAREDE PARA O CALOR DE VERDADE\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/VsB9unK7ADKbraB_boQxbeB9K4fsEn4KnU2b9V37VxLP2ryogYfrApYDHG0qV12-xAwM-1gFjYMx3IwAPNAcjuDYX5_Vy6WE0QF-eF6ngfEHy365BJr06zcMsgWU7NASeHxsjxY6BAwfPbJ-AIv663zxNMVxR2XFK7p9mNV2tsRX2RHY47dGzKeYpHFEQ-m-PH0fbsniw2-SATpyWOB9vC0qYe9rzFfLa6GejwgQpQ-sbNPePJeZ2IJPFyyVhua1Qc5ryxrMfJ18Elq8U0gLooKfmhuvdrUy9UcfwzsKKZDmq43f3N70Sw-6Rxz4vdowbK-suYFmCatrn9WE65Of4A.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
+    },
+    {
+      "dados": {
         "nome": "DuoPack Pringles Nacho 200g",
         "preco_de": 23.0,
         "preco_por": 16.91,
@@ -1182,6 +1245,26 @@
         "foto": "https://cdn1.telesco.pe/file/nCW-wDs4GzH-iD4LVrRMEnsbgmU5v6cpWE7qKKBA2tMPUPLDqhTyFjhyj3yw2ke5mlfvFc-IDJyHq7z1PioOYSbxVOe8QCTIboR987eIzTo9M7ghIw9rnxwHCQCfHKlx-s1y7XgGujNBDvy2iuItg9xhqQEzhhe56IY49lOiagdm7Ne_ghVCD2H26QWL3I1fX_CRnKJMhoNjL2_OAfXQ9eVwbrqrTs94I3QF7sV4R7gtfkY1Ze1UZQVTmFyj7-H28q3fZBof6sJO58N5tjxKYfahXDzhfuvry-_bH9AxbDGhnh5xUMRrWRQnza4bRf-H6ENXxgxjFSQ8iAHUYq9lGw.jpg"
       },
       "quando": "2026-12-23T11:00:27.946835+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pack 24 Pilhas Alcalinas Duracell",
+        "preco_de": 124.9,
+        "preco_por": 93.41,
+        "desconto": 25,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0C9RVFRZD",
+      "loja": "amazon",
+      "dado": "B0C9RVFRZD",
+      "msg": {
+        "id": 231794,
+        "canal": "lobaopromo",
+        "texto": "NUNCA MAIS FICA SEM PILHA NO MEIO DO JOGO\n🔋\nPack 24 Pilhas Alcalinas Duracell\n💵\nDe R$ 124,90 por R$ 93,41 à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n- Selecione Programe e Poupe\nAA Pequena:\nhttps://amzlink.to/az0hJC8rEwMB3\nAAA Palito:\nhttps://amzlink.to/az0JRbASnP9IF",
+        "foto": "https://cdn1.telesco.pe/file/JgEb0F2ieebPQjxBLUL6VHlBjIyOA7Or9a8o1-IN-c5AOnlMCNTOkSbx_GQNmqwaUS-mWjPrEstBCcqKi8yDY4EovFjjsqp8bKj1HLa5XYIx7fx47dxDyx2D7jBARSfVqqD2gjatIBKiBT-4Lr42YrSbhG1N-Xb1oFzg6-81Vfh9sQMi7ykyuJDg_XuxC9v8wNPRIce0danUMz4s7C2Qr2rnvkeC_yXHg30ZTI1g793edOoltgIvQmHr1-UkIO5yfhBbRygJoxx5MFsH0Lo5ppbua2BPBooQvvoEJfj6mzzBJD4BDtz0mZHsoo973duTaLpuAGNc9spMX8oHpqb0-Q.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
     },
     {
       "dados": {
@@ -1360,6 +1443,66 @@
     },
     {
       "dados": {
+        "nome": "Alicate Cutícula Pro-Inox Mundial S/A Prateado",
+        "preco_de": null,
+        "preco_por": 24.5,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B006JEHTQY",
+      "loja": "amazon",
+      "dado": "B006JEHTQY",
+      "msg": {
+        "id": 507393,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAlicate Cutícula Pro-Inox Mundial S/A Prateado\n✅\nPor: R$24,50\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dBZBNAJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
+    },
+    {
+      "dados": {
+        "nome": "MONDIAL Climatizador Flash Air 80W (CL-03) 220V",
+        "preco_de": null,
+        "preco_por": 279.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07XQR5LR6",
+      "loja": "amazon",
+      "dado": "B07XQR5LR6",
+      "msg": {
+        "id": 507399,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMONDIAL Climatizador Flash Air 80W (CL-03) 220V\n✅\nPor: R$279,00\n🟡\nPreço comum. Já esteve R$259,00 em dez\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02dtn7Cp\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/norTrrVHLjezi8jzpUCYaslCpBT83RorZj3mQaHlkuaLyKOWl_Jw3X0h_0qpUz28KqoUNFaWggk2sIrctTVYIqyRmwiawdyEqycsyh7cgsq5PFSq3eLeVQ55gpeaee4Qe4BDrPv5DG69uK1bnzITYnindIorwTyDRX-J5NBOq1IFJQxArGFqnKQ36xLcz5AKyiWKh0XIn6RuRxR4Gu8awSAemTUmDL0m0-_96FID-RmEUWOtFSDQGSRaNGqHxQkkwTPTyvEclXTcWzKecboH8zvpvQF316SAT4Fc2KF4I8uoZ432iwHydx-xjkGsL4nYxMU9DK8LhbZZRhHbASha7A.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Salgadinho Batata Frita Pringles Tripack",
+        "preco_de": null,
+        "preco_por": 23.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GTRLTK16",
+      "loja": "amazon",
+      "dado": "B0GTRLTK16",
+      "msg": {
+        "id": 74803,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSalgadinho Batata Frita Pringles Tripack\nR$ 23,99\nhttps://www.amazon.com.br/dp/B0GTRLTK16?tag=bsc034-20\nPARA DIVIDIR COM QUEM AMA UM LANCHE\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/So1ssHRwLKJViY2XHtrhloR4NzEtBvh_-QcGZnuNMtYBwqqFGowNM8zbQvaSoEp6cxFxk_8aokm6ohcQNJ4O3hza8T0PytJMms8BEBy9HSHSEQ-PQq7vIreBBMUxKQzGsMmLNX3aAMVCLXijB-0SX-uQjfqpN53ZszpKAPG1BeiATFLGym6wV0iW7iEfz4Gzv-80xRfEA1Ykcss_Zw8ghHAdE8YtloUaw_Pw6upyNyeF5ua5Tmg3nsaYxt9CwMgapiTYCRZ5muVdu_bTUL7X6UKaX-hRSOhvCrB1UZPNL6VIpjZMhLKxLRwCykK4axevlFx_JLIgYJplScIkmOCeKA.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ventilador de Mesa Oscilante Ventisol Turbo, 10 Pás, 40cm, 220V",
         "preco_de": null,
         "preco_por": 133.0,
@@ -1520,7 +1663,7 @@
     },
     {
       "dados": {
-        "nome": "Lava Roupas em Pó Tixan Maciez Ypê 1,6kg",
+        "nome": "Ypê Lava Roupas em Pó Tixan Maciez 1,6kg",
         "preco_de": null,
         "preco_por": 16.14,
         "desconto": null,
@@ -1531,12 +1674,12 @@
       "loja": "amazon",
       "dado": "B09SNHDHG4",
       "msg": {
-        "id": 507373,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLava Roupas em Pó Tixan Maciez Ypê 1,6kg\n✅\nPor: R$16,14\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08kzAqoW\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/hPvC7ajCtwliSFpAGGujgXBL6lVGU84Hzj7Qrv1NKOZH5sLP8GG659Dj5TGfXUkd1SV-VwlEBEvRszk34tRSUen20UjI8pP3hcAP36jdA1rOR0EZ2WE9UBJva-l_ZoDk-iK3chboxvUlKoVvCaBGE_KXPj-0cEByz0SgHwLvWUjVvvsZhKnCj3y-NxTlVVLkO7rm04jRLW3qXC3cjSbmpA-FSnQ6bbfQXc0mIhmC5eqYGq-A9TfQ7Wjg1aMAfqyqvJdc8qf0_cQbWZEKLIB23yYet8oSAjK_qyc2Lk2_pY8loA7tgt_qHZPz2x-xcDsIPkRTtvEALNOWj9wlb8SvmA.jpg"
+        "id": 74807,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nYpê Lava Roupas em Pó Tixan Maciez 1,6kg\nR$ 16,14\nhttps://www.amazon.com.br/dp/B09SNHDHG4?tag=bsc034-20\nROUPA COM CHEIRO DE CASA NOVA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/DQM5M2AgyIHCk-HqcV0PbvgH-z-j_mWOeHIY30Hw4I4YchD1x7EWKZE4wDpaT7JmLqeZPBhsgM8VWskbEMAROWeUz2X2ekOgS1xSQfFmRXk6O1rgl9m_tOrkM8EKM-74DP2a0Vxal3bHRoY9acIZIutdRNJF40bMYqmPEWcjvVHz1gfRMQVyWsn0R9gdo7dvxdhH36y79PeUS1Z1khJkdpwm0xL-CdgDYx67Xu-NQRfsrggmlvJjRZ10vPBZ596z4jw9uHQcSOBMw6DvFUqK5oRfJPPBUmy8T8p_Lkj5u3oW84fPk4h1S5-qF_BOkcunBQHhHgxZ0NA_o66wNc7KnQ.jpg"
       },
-      "quando": "2026-12-23T10:50:41.121852+00:00"
+      "quando": "2026-12-23T11:20:46.672911+00:00"
     },
     {
       "dados": {
@@ -1720,6 +1863,49 @@
     },
     {
       "dados": {
+        "nome": "Ar Condicionado Split HQ Inverter 18.000 BTU/h Frio",
+        "preco_de": null,
+        "preco_por": 2262.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23893631881",
+      "loja": "shopee",
+      "dado": [
+        "1388709282",
+        "23893631881"
+      ],
+      "msg": {
+        "id": 507395,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAr Condicionado Split HQ Inverter 18.000 BTU/h Frio\n✅\nPor: R$2.262,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2BHR4Ums1U?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/80FEXJ6Imx?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/MsPzU9Lky3bP2UWjfgecDU0Po4X6pSDHa1UudGwpHE6djd04NI55StdDwaOl6Zcjm2AZ2AAlgbLSHS0DvqBxh6SYxu1zj8d6URdV1ckkl101H03m0jJE_-1xeA3lK9Ib1QQuY78H_9nEhLoiC3HkM9xGW2Mo_3WGp9YEAawQKSTxq7dKDXbXuoN7q5m2INXDwfuC5xxEkVfCqvpFgvF-EFwkLvQkKEq5UgJp-DEk1lKM6NOqjnmIDUEKUIAlUA-jomR6N_LpOlRmzbWmm43oPft5MPkJV3NQgeGwGzPw8S3V18aTXQJWYcdQK_N_VsORlrIs0PnNqvYNxic0R7I9bg.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lava e Seca Hisense 3S 12/8kg Inverter Wi-Fi e Função Steam 127V",
+        "preco_de": 3499.9,
+        "preco_por": 2507.79,
+        "desconto": 28,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08DMTXH29",
+      "loja": "amazon",
+      "dado": "B08DMTXH29",
+      "msg": {
+        "id": 231802,
+        "canal": "lobaopromo",
+        "texto": "VARAL CHEIO NÃO COMBINA COM A SUA VIDA\n🧺\nLava e Seca Hisense 3S 12/8kg Inverter Wi-Fi e Função Steam 127V\n💵\nDe R$ 3.499,90 por R$ 2.507,79 (-28%) no Pix ou 2.639,78 em 12x\n👉\nhttps://amzlink.to/az0tphJ6xeQlZ",
+        "foto": "https://cdn1.telesco.pe/file/YHOcQ8VbHbsJ4e0BT1y_h1GAyDFNoF0VjfdCs1t8UDPVOKyH9F7sTz9bPQAndDyRO9kYymk1IexGqwdoyYX4clINfmjHw7M4thGPDjDxrpvI7TyxKhqxFrX37UmepmyXVAeM4LeYG0dIRFVGj1MRNTBPeohZMKzg-xtnvyLOEo-AhKffE0DACOOXrfU0uXeGcj2x1HWwxoV1UDfUK4s_ya3fgFAl0zeIaQ3lqBfniDn6sm_-J_jrWJg7buUYW1pWtOW22ESejmmktnJEx9pMXo5QFl5JrEkM0EOP9hH-ZMdaTrl2bA7kZ8ByYdmRjPfdB92PbWpTS9-VDLmhGNqm3Q.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
+    },
+    {
+      "dados": {
         "nome": "Geladeira Electrolux Frost Free 380L AutoSense Inverter Duplex Branca (IF41)",
         "preco_de": null,
         "preco_por": 2253.73,
@@ -1740,6 +1926,26 @@
         "foto": "https://cdn1.telesco.pe/file/p07_THNDb_apg3cmgOCBKvjwOI7eczhNncW8lTem_dyOg5_rjbAsjCr_a_8AF7y4AmJoHvqwk5Fbjr7hxBbbIyirGtvL9VA7cLyUukg0CuQlZOb0YA1C8_WdFkSaFJxoW5r_5z62RUN_rHXJ-KK5mZvGoJe6xTeSCHsRvDCAa1MaJC2dFg7J0i5Iq_bmfrEDJ2rr2WSl-QFLfqwmJTctxkn8_lXRUqJrhXbyUx_tRzchWmEzBZmrgBDhZASvNtIoiaP_bo1kniwx54jhtg7g1GAzYjfWANTvxuiKbArxQE4WX_E6rZSfVyXXsD4xub7EPn1e66l32jDgayCsucvo5g.jpg"
       },
       "quando": "2026-12-23T10:30:24.904417+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Aperitivo Aperol - Garrafa Magnum 3L",
+        "preco_de": null,
+        "preco_por": 611.88,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B00XUG8TOU",
+      "loja": "amazon",
+      "dado": "B00XUG8TOU",
+      "msg": {
+        "id": 507397,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAperitivo Aperol - Garrafa Magnum 3L\n✅\nPor: R$611,88\n🤏🏽\n[em até 10x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0fXfdeLh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/S5Kiqofwj9d-W37pBgbrf7Ye1hpWFWnnmH84VRXABHXlPPKwRuOH-pL3Jgo7Lg6GoSHEbHpNwt-szFwoQaTQ36pBdb01sjrlYeFGtRljTKGZSUfJdB9xQjMqhU3WdTV4z6_9cTzPwcRogZ56L0f1JmS402xa0ueVWhqFYTFEWR1UQQBZv3HgbPGroKrvD1fs56cPGOmUHlCz1dIeXmqFX8fppntTBxW_r0PLUEun2LExlnf8nXno8ZWQkLf4Okg5Qz6EV48wjABLHFWAIpl2gSukt1bP_jbckwNoaD2qQPIO1OuSQI2d6TKliUaCYEaOJWZBO_Axz9-ruQfkjVrlIA.jpg"
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
     },
     {
       "dados": {
@@ -1780,6 +1986,26 @@
         "foto": "https://cdn1.telesco.pe/file/cPk66AI3bivSz7r5VQ7pCVg-pPgoQJEyh6-yaW7U4WwAgc-Pul3p1E6y4hP1ny9XIFaiEMG8CnGc-05Z4aOnIfN0qrfGh_LK6Op7FOHOGEcxQfr3uXUlcVhmGuQB2Cayt4FRm8-EAAqpka88mZW9n2nqnJWJcI4ItV_IImTFGfepRZtChdS_Ov9QcYSbczWb8ol0_kEkHdC8eJlmVEFF5mrzumeMBUwlEPk7cHdmASk2v8lBOPv8Mlvn9tByz8yhBLNufTYPwhOnwaHm6FdOMsbRtEQ4kcQF476h88hnhFytQk81E-Q5VZhm07l7xk170OhemT5r6A0vpQOFx8NQpg.jpg"
       },
       "quando": "2026-12-23T10:50:41.121852+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ar-Condicionado Split HW Inverter Daikin Full 24.000 BTUs R-32 Só Frio 220v",
+        "preco_de": null,
+        "preco_por": 5837.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FD5DQVDC",
+      "loja": "amazon",
+      "dado": "B0FD5DQVDC",
+      "msg": {
+        "id": 507394,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAr-Condicionado Split HW Inverter Daikin Full 24.000 BTUs R-32 Só Frio 220v\n✅\nPor: R$5.837,00\n[no pix]\n🤏🏽\n[em até 12x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0gVCulBm\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-23T11:20:46.672911+00:00"
     },
     {
       "dados": {
@@ -1885,7 +2111,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
     "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00",
     "ml:MLB22640554": "2026-12-16T12:20:20.174710+00:00",
     "ml:MLB75638608": "2026-12-19T15:20:27.483944+00:00",
@@ -2209,7 +2434,8 @@
     "ml:MLB42138534": "2026-12-23T10:00:25.470395+00:00",
     "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00",
     "ml:MLB72199856": "2026-12-23T10:40:21.356418+00:00",
-    "amazon:B00C80O8AS": "2026-12-23T11:00:27.946835+00:00"
+    "amazon:B00C80O8AS": "2026-12-23T11:00:27.946835+00:00",
+    "ml:MLBU3789770770": "2026-12-23T11:20:46.672911+00:00"
   },
   "threads_postadas": [
     "t01",
