@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46887,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507358,
+    "ofertasdodia": 507363,
     "cupomorg": 612,
     "tudonapromo": 116129,
-    "promodeal": 74795,
-    "grupotempromo": 241037,
-    "grupodepromocoes1": 205618,
-    "lobaopromo": 231764
+    "promodeal": 74797,
+    "grupotempromo": 241039,
+    "grupodepromocoes1": 205619,
+    "lobaopromo": 231770
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -445,8 +445,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4690,
-      "aprovadas": 2712,
+      "lidas": 4695,
+      "aprovadas": 2715,
       "postadas": 178
     },
     "tudonapromo": {
@@ -457,26 +457,26 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5059,
-      "aprovadas": 2959,
+      "lidas": 5061,
+      "aprovadas": 2960,
       "postadas": 36
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2180,
-      "aprovadas": 1059,
+      "lidas": 2182,
+      "aprovadas": 1060,
       "postadas": 2
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5498,
-      "aprovadas": 2915,
+      "lidas": 5499,
+      "aprovadas": 2916,
       "postadas": 128
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8122,
-      "aprovadas": 4071,
+      "lidas": 8128,
+      "aprovadas": 4073,
       "postadas": 297
     }
   },
@@ -498,7 +498,30 @@
   "reserva": [
     {
       "dados": {
-        "nome": "Kit 15 Potes Herméticos Mantimentos com Tampa luvinco",
+        "nome": "Lixeira Automática Inteligente 14L",
+        "preco_de": 257.0,
+        "preco_por": 59.99,
+        "desconto": 77,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB72199856",
+      "loja": "mercadolivre",
+      "dado": [
+        "lixeira-automatica-inteligente-14l-com-sensor-infravermelho-tampa-automatica-sem-toque-usb-recarregavel-anti-odor",
+        "MLB72199856"
+      ],
+      "msg": {
+        "id": 231767,
+        "canal": "lobaopromo",
+        "texto": "NÃO PRECISA MAIS PEGAR NA TAMPA SUJA\n🗑️\nLixeira Automática Inteligente 14L\n💵\nDe R$ 257 por R$ 59,99 (-77%)\n👉\nhttps://meli.la/2W1nEye",
+        "foto": "https://cdn1.telesco.pe/file/pcs9a1OKa4sq17JVEcFXVevzYuI3iSXTxku8b_uEIj-EGwVUsBCc-9LUeFDc0j1g6H1cW_EbOug5SHxtyJA1ts7cLK2seU5UppvvnId5Kl2CYM3QC9JbnhAGJt58o5i61uFvZQhZ9ulIC-j1X81TJtfw-D2sySwV9BvboX90uYlvLumyhV1I65Hgm61l8SH7bHB_0md-SKLzN-GsDs0sbhZ9LB0ZQwv0U3jDDLdOOWd1hFaVF59Vc6kKanrOZYRg6KKmX-EsnpmP_TPx0KXlQc2s9tDc49dCaQOqZm0lEIEdlM7dNWb3UdJzvffBliU1g3sw96TAEWf0qUaXb8PvBA.jpg"
+      },
+      "quando": "2026-12-23T10:30:24.904417+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 15 Potes Herméticos Mantimentos  com Tampa luvinco - (Mercado Livre)",
         "preco_de": 218.0,
         "preco_por": 107.0,
         "desconto": 51,
@@ -512,35 +535,12 @@
         "MLB54481836"
       ],
       "msg": {
-        "id": 507358,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 15 Potes Herméticos Mantimentos com Tampa luvinco\n❌\nDe: R$218,00\n✅\nPor: R$107,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1vSjTYj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UBl3Kx03WWe_vZrRUleGi3tA-HfGtB7roU9SPZJcNVJvYNrOiCmLz_gy09b3qRnvqkxIH0EezyKnd_43_lxXONyuAchFv1QP3CB7LsdLT1qyjtCb177d9ot_7grgOORqnCGm6gXz7NMv0TS2R--qn6Bp_o6gz1QvDazBIbtCNGnu8SsqVwAptC75WgYCP89TuXWFL5-44Y90obGVBPA_XQQ2WZ-T1aCNrrUvHQ7kNlXt2oDpSCusukg1SBQD-xvIDBu6A1BFPywzw07zJXlrQj-OedP8YlrYOQS3vgz0P0uq4s-Rgu5BAxDoWEOszYOX41oreeoIoQmVZ8Sj-JXnWQ.jpg"
+        "id": 205619,
+        "canal": "grupodepromocoes1",
+        "texto": "Kit 15 Potes Herméticos Mantimentos  com Tampa luvinco - (Mercado Livre)\nDe: R$ 218,00\nPor R$ 107,00\n💳\nParcelado\n🔗\nhttps://meli.la/23SWzm4\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/dGKWtFRITX8Xwp6CvGf2T1T41IkK1UpbId4gCFaY4ApuSjLX9_HhsXByZvQHg9-H1b5JKU-Dy3BoU29kLjZShFMhmM2eMu5sY0YisgH1BIKjSW0tFCm0cF-yv0ZT_38WLY0KhtFMZbhX9teLKZ-krssajC1FNVoq0YKGphBEwQm1rXYlObn9VwfiBidrcJlSoDBilmnwRiaP-7tJkuqUNziS1jxZNNFilJMdZsvD8eaNafIWLnlz-ncVvA4jG-WePoy5is-BwUnbn5b_igxgstMyCHC8L29DnFPoopEEpR7pjC-AY7LxE5y88LADzRY87loEiD9NB31Pb0qYV5XX2A.jpg"
       },
-      "quando": "2026-12-23T10:20:22.374292+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Caixa de Som Speaker Philco PBS45BT Extreme Bluetooth V5.3 40W",
-        "preco_de": null,
-        "preco_por": 179.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:52367859874",
-      "loja": "shopee",
-      "dado": [
-        "564780452",
-        "52367859874"
-      ],
-      "msg": {
-        "id": 507347,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCaixa de Som Speaker Philco PBS45BT Extreme Bluetooth V5.3 40W\n✅\nPor: R$179,00\n🟡\nPreço comum. Já esteve R$158,00 em nov\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8Ks4PBophl?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/5qAjSO6AeP?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/My9GalFJ8mF1uHIyNs9lNHRCRnUBQYjL4mn0nhuW6nH5cMK0Jt0TAjI5r-BVCrXbH1qSehtzfgNgPT4ZRZJaPsHtwLCmRzLUTB7xoeR5MsowzM-8uaS3fvigmyMVBAhDuOrk-od-Ysd3oUSX8zha-WkEGaGZO2M9Adn1OHrlDzOp8v5M8oh5RJ32uIOar-ZPHKZOIF6S3dmBEECuIrnpmBl8ho9Rx42eFHTNHSt3J1ktV-ITqdATR0buSSPWTrKtIl42vu6BVx07qwITvqIPtMy1VmHaiUT4t52EhUWIpeB3OizTNQ86wJFtNTQF2n7Ve4Lfdp9BZQMuD4tb9veB9Q.jpg"
-      },
-      "quando": "2026-12-23T04:20:36.776480+00:00"
+      "quando": "2026-12-23T10:30:24.904417+00:00"
     },
     {
       "dados": {
@@ -564,49 +564,26 @@
     },
     {
       "dados": {
-        "nome": "Chinelo Adidas Lightshift (2 cores)",
-        "preco_de": 249.0,
-        "preco_por": 166.0,
-        "desconto": 33,
+        "nome": "Chinelo Havaianas Top (várias cores)",
+        "preco_de": 64.99,
+        "preco_por": 36.89,
+        "desconto": 43,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU5240481003",
+      "chave": "ml:MLB-1971552076",
       "loja": "mercadolivre",
       "dado": [
-        "chinelo-slide-feminino-lightshift-adidas",
-        "MLBU5240481003"
+        "havaianas-top-branca-original-em-promoco",
+        "MLB-1971552076"
       ],
       "msg": {
-        "id": 507354,
-        "canal": "ofertasdodia",
-        "texto": "💥\nChinelo Adidas Lightshift (2 cores)\n❗\n❌\nDe: R$249,00\n✅\nPor: R$166,00\n[no pix]\n🔻\n33% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2HYaXYi\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/uIPVn6o1GVKRNPTNTfkS5fDR7qg4jpEPkYounsmK4vSDVzCJibJ36-agY0ltOFcmnp2Nou2VUv2MLk2-ETI7m9pwbV9q7EiITVIIfmLZVnC2UXhTkOF56XWzNARoEt0cwxYoWPdYxiGkW5aUAsPX6Kd9p1s-dCsE_CzXoY1I4npVq8WibOPUkUjAgcNkUGs9Uwk86TWB8aGDeZzDXUPEDxOsWaBIsBGNnxj72DF8FC8wKrw06RdOWu6TvzQxqsj0WOTYtZue4euneJWY_cFx5PcHGQ_8bbwisWhpDVf0MsUuX8cSW3fUxO2pnxmlSA6JLY0ySwGrV86zOHkX1lWD7g.jpg"
+        "id": 231766,
+        "canal": "lobaopromo",
+        "texto": "O CHINELO QUE TODO MUNDO TEM EM CASA\n🩴\nChinelo Havaianas Top (várias cores)\n💵\nDe R$ 64,99 por R$ 36,89 (-43%)\n👉\nhttps://meli.la/2fZasp1",
+        "foto": "https://cdn1.telesco.pe/file/VOgEDHYOkWFlsDiXGQCGkJRSAzF4E5d0fjOxn4lzEQvezSJL8nCjbXKYw3A1V3HQEbe_2l7F4Q7RqmBVlI97WxtlNoqSeTIPv3M-xvKQen3TDDYnjTEc0BA5AIJ3SeHP1_xtbBRrrvNR0uUcOgMhNqcyVTa63WjKF-sjg2qb--1H4DvloSHxmE-GxA1AKQRnZ_SmycopTPoLonqMhx661aK08SI6DTEzZvYSRVxYXWeJ7vopYkYJflwZYdnPJdykOx9F-UOJX9FNte7l8DIP_ZEi-w6dyg-Um9pELscR1N9TCAvLCOfa3Mdcx9q3s4lDmElkrhRF2ik-JaR9aoNsnA.jpg"
       },
-      "quando": "2026-12-23T10:00:25.470395+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer LG 32G403B-B.AWZM 32” Full HD Preto UltraGear Bivolt",
-        "preco_de": null,
-        "preco_por": 868.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58222893338",
-      "loja": "shopee",
-      "dado": [
-        "1929663743",
-        "58222893338"
-      ],
-      "msg": {
-        "id": 507348,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMonitor Gamer LG 32G403B-B.AWZM 32” Full HD Preto UltraGear Bivolt\n✅\nPor: R$868,00\n🟡\nPreço comum. Já esteve R$827,00 em nov\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9KkZzihkkC?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/3LTOU9kXKw?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/eZOcwIbRdSKpG7E-rqskidhLtTJ8kI54AidxQ86nPjxgSNyMrGjSd9hhTFF9QDe1qPNMXiyHcwkyLClhRz-CnyySPYVtB7KZHopmfT2Qq_cHcXkrrUYtax1nPrhAEd0w7d4CunFOhcrY6f27N-o1ARknv_zlblH45z-pK03cITruNKXuf33Z1kzxvRgkQhHKEa6CZU3JrSA7yi5IaZpRFEHLLgIJQkI3J1CMGvUbl9QtcApqvD3Y2OV4Y7fpYJFA6gvuG4XAnR-GNrkprdN_H43IPIMBVeJd28CTnogZeHJ2L-mljK16xTZYCIQCuAmY44kXw-c4qFc7kJ-7dcT_3w.jpg"
-      },
-      "quando": "2026-12-23T04:20:36.776480+00:00"
+      "quando": "2026-12-23T10:30:24.904417+00:00"
     },
     {
       "dados": {
@@ -633,6 +610,29 @@
     },
     {
       "dados": {
+        "nome": "Chinelo Adidas Lightshift (2 cores)",
+        "preco_de": 249.0,
+        "preco_por": 166.0,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5240481003",
+      "loja": "mercadolivre",
+      "dado": [
+        "chinelo-slide-feminino-lightshift-adidas",
+        "MLBU5240481003"
+      ],
+      "msg": {
+        "id": 507354,
+        "canal": "ofertasdodia",
+        "texto": "💥\nChinelo Adidas Lightshift (2 cores)\n❗\n❌\nDe: R$249,00\n✅\nPor: R$166,00\n[no pix]\n🔻\n33% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2HYaXYi\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/uIPVn6o1GVKRNPTNTfkS5fDR7qg4jpEPkYounsmK4vSDVzCJibJ36-agY0ltOFcmnp2Nou2VUv2MLk2-ETI7m9pwbV9q7EiITVIIfmLZVnC2UXhTkOF56XWzNARoEt0cwxYoWPdYxiGkW5aUAsPX6Kd9p1s-dCsE_CzXoY1I4npVq8WibOPUkUjAgcNkUGs9Uwk86TWB8aGDeZzDXUPEDxOsWaBIsBGNnxj72DF8FC8wKrw06RdOWu6TvzQxqsj0WOTYtZue4euneJWY_cFx5PcHGQ_8bbwisWhpDVf0MsUuX8cSW3fUxO2pnxmlSA6JLY0ySwGrV86zOHkX1lWD7g.jpg"
+      },
+      "quando": "2026-12-23T10:00:25.470395+00:00"
+    },
+    {
+      "dados": {
         "nome": "Laruno Escorredor de Louça 2 Andares Preto em Aço Inox com Drenagem",
         "preco_de": null,
         "preco_por": 74.0,
@@ -644,12 +644,12 @@
       "loja": "amazon",
       "dado": "B0GYQB11VS",
       "msg": {
-        "id": 205617,
-        "canal": "grupodepromocoes1",
-        "texto": "CHEGA DE ÁGUA ACUMULADA NA PIA\nLaruno Escorredor de Louça 2 Andares Preto em Aço Inox com Drenagem\nPor: R$ 74 no pix\n💥\nLoja verificada na Amazon:\nhttps://cacadordelinks.com.br/p/mcvkvlhm\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/enMvwM5qkpgjM9BXC42uzDkuDLkwS4QPIWiL-YXTvsDLdNbP41Rx3OBvtYG96EqB8BmBMZUvDxFTFN09K3xbZ9fUzDJKwXX7FT5-zZePo5csckYMKkWRuHYSjUZ6aXrmU1Gb1oL8T3tvzrVxxxsrmWyK-y_xQVXjnnurUNtglLsrhEXWnSzTJLu6q7-viyl_L3Uz_hQDAsx1OqBRZBUclcihIJ6npWRnV_GqM3X2eX9So-sIPHfGTUzESt4Yii60b6ZP7D9BhOeyuENHXX3bFDgoWyGHtdols-aN9ss3-uNLKSeG_66mGIn46sIPzt4Gox6DOcGe9UfLXtJr7cDVLw.jpg"
+        "id": 507362,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLaruno Escorredor de Louça 2 Andares Preto em Aço Inox com Drenagem\n✅\nPor: R$74,00\n[no pix]\n🟢\nMenor preço dos últimos 18 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iZdLnCP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/oSlOjfW96sh6QgSN4JqH4455sLJXtUUf9idly1B0hrSy8LmQum-yVfmDmAtSlrEu25ZoQLoWs2XE2W6_R6Z9eCh2lBczoEf4QdJZwgc2GhvduZvz9dlQua4FipDrZ7Rveg4oqj6gRq4bLH9tYavSPR6M7Xt_CsjYDiY6KGAvwa3yhAA0QWfUFZfncYTag4NoHnWOj7PSEnlA-azJrHrMzxElI2ycIc-Bb3MW-CHhpYlFmq0epZKIqmGlMvNOzhodTdHPyFbXFT8KKoIV9QrCp5mwAu0Y3D4NFkPGOxSuTse4QuslUQIqDVJOMyF8GOyu7X9rAEKcTsouDRTlATiKhg.jpg"
       },
-      "quando": "2026-12-23T10:20:22.374292+00:00"
+      "quando": "2026-12-23T10:30:24.904417+00:00"
     },
     {
       "dados": {
@@ -673,26 +673,26 @@
     },
     {
       "dados": {
-        "nome": "Penteadeira Camarim 6gavetas Espelho E Vidro Nanda Mobikasa Cor Branco",
-        "preco_de": 1858.0,
-        "preco_por": 999.0,
-        "desconto": 46,
+        "nome": "Mesa Dynamica 180X60X75cm",
+        "preco_de": null,
+        "preco_por": 341.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB61744318",
-      "loja": "mercadolivre",
+      "chave": "shopee:23730339444",
+      "loja": "shopee",
       "dado": [
-        "penteadeira-camarim-6gavetas-espelho-e-vidro-nanda-mobikasa-cor-branco",
-        "MLB61744318"
+        "378940206",
+        "23730339444"
       ],
       "msg": {
-        "id": 231760,
-        "canal": "lobaopromo",
-        "texto": "É O SONHO DE CONSUMO DA LOBA\n🪑\nPenteadeira Camarim 6gavetas Espelho E Vidro Nanda Mobikasa Cor Branco\n💵\nDe R$ 1.858 por R$ 999 (-46%)\n🎟️\nCupom: Resgate R$80 OFF\n👉\nhttps://meli.la/2j24AtQ",
-        "foto": "https://cdn1.telesco.pe/file/Vql_w57LDosL9geWyjEDuz7yCn6MlgNLe8qLA6szdttV57TzScfiMWQf-gnD20nYvbomAO4uLrGwm9vl9HqpeB4tjMY_5p467JFz-oPuTDC-fjMLhcySrM57vv3a-5nSYRIZXBmDckUnrO3I7k0IblnGiqKO79bCJWNuXL2BtFmBsnGqBGvTlZh-HI3U3fGbMoVLUG0qQ2455qMdr0aQKV9Gic0uNS2r7XQ7jewAplryFPJ1NXDHftMZTxLHNGbP8pNFtxIr4haHEuzUq_rkgWSNay0hTY80u9WwlMbeF6Ey1P5g0BdYURXld4_vTwTBauZrpVGp3vmSg_Dc5bCtQA.jpg"
+        "id": 507359,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMesa Dynamica 180X60X75cm\n✅\nPor: R$341,00\n[no pix]\n🟡\nPreço comum. Já esteve R$312,00 em dez\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6q3H5OqTBG?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/2VuHvRBVGm?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Qdz8ZMeV3BNoIf6rfRaUcXHYJq277KnQO8k0kvsR36pU0XcLNVgk05DWEkZEPOKGr0gjJ_4EG5zSnzNTd_I8ZWpWPNs5ABEPPv1F5gocMuaYmQp7IXxFvZO-_9yTGFh2EQfn0JRgwuWCY9YRpEY5TBnRUhJwbW4MU0O6hIA71IkrMzyIobLLDTr0Kl49ESZoDrBReZ_Xl1WsOgZa_N30llZnI5amp4qzKzIdILnC4uF0tN_32cIh_9aKOh_5MSZLBEL9u8pV2mUeq8Ba47_Y-tFoV2FMrHqu29aCoWiiYIdquucH2l5w_N6B3ujj9cncMeY-NlSihgHnS4ayOUixVw.jpg"
       },
-      "quando": "2026-12-23T04:30:23.168854+00:00"
+      "quando": "2026-12-23T10:30:24.904417+00:00"
     },
     {
       "dados": {
@@ -719,6 +719,46 @@
     },
     {
       "dados": {
+        "nome": "Ar Condicionado Janela Eletrônico Hisense com Wi-Fi 10.000 BTUs Frio R-32 (AW-10CWBRVGU02) 110V",
+        "preco_de": null,
+        "preco_por": 1489.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0F19CK9PK",
+      "loja": "amazon",
+      "dado": "B0F19CK9PK",
+      "msg": {
+        "id": 507361,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAr Condicionado Janela Eletrônico Hisense com Wi-Fi 10.000 BTUs Frio R-32 (AW-10CWBRVGU02) 110V\n✅\nPor: R$1.489,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02eejI5N\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/eQbUs_YL6ol7xB8gw1-C6V37SkqlG_y29Bvwn8_oEWc1c-xA0_l_3mdAYcEe2HJSKNups2I_RIrGZX0lPzmfaG3Cy2p8Ql855PniArpku2a4Rylp_TtVn4Owo9eF4Zs600J5vSSCP-DnpD2CKB5S-mhx5_s_RxqxL6M_SQ_dIDFybV-Rpx53vxkuXoNywiyVwxUPMMCGvh4VE_nfZNZbnuVZ7EKaGhgi-zNBdWM1aCw6uOBScdcv525XRobU6XSlQD4EeeC3bmp0Rgr42rNtkrc_NpmxiWWBhqGmGWmIaLhWMEBTKOtcxEnesRRprUJn8QJD2F3JPVfrYJTr6Y2s5w.jpg"
+      },
+      "quando": "2026-12-23T10:30:24.904417+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Apple iPhone 17 de 512 GB — Lavanda",
+        "preco_de": null,
+        "preco_por": 6593.14,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GQW5WSNJ",
+      "loja": "amazon",
+      "dado": "B0GQW5WSNJ",
+      "msg": {
+        "id": 74797,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nApple iPhone 17 de 512 GB — Lavanda\nR$ 6.593,14\nhttps://link.amazon/B01HSQvqx\nSMARTPHONE COM ESPAÇO DE SOBRA PARA TUDO O QUE VOCÊ GUARDA\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/S6K6qebZjYw0ppF0Jp0Wi31q8MigH_pfQhBMuKoQVc4oyIB-mu6eJap4JDcvRw8rIkiVkW0Nu__DjSUsNnlooMvPMd4YnZDQMb7VzhUfcXt3g0cgI9So76Lzx4zeoE3ICHPTEqm0Kb1l-wCqjnjvyXOJbE7pO9GRnmF726U6jJBwsP3tgUbWYYASSkIUiRz0_NX4NuenZe8fu2zJ6f2em1EPKKP-fKB0qSdf0UwnrVBsMIF1cUQs6wZwAGq83voT33i-vgfq6nAtYjG6I9rOE2DU71re2iaaRYrzb_IQKPQ7eq_bFrpJ8tWRVQREP2FiHHRbkLZbGEMQmIMt8rDTJQ.jpg"
+      },
+      "quando": "2026-12-23T10:30:24.904417+00:00"
+    },
+    {
+      "dados": {
         "nome": "Câmera Digital Acrensly 4K 64MP com Zoom 16x 2 Baterias",
         "preco_de": null,
         "preco_por": 246.0,
@@ -739,6 +779,29 @@
         "foto": "https://cdn4.telesco.pe/file/Q0ajFwp-DyG_aXcAKNZtKzcZpZOaVYq0B5WI4zMSMJdiqlbsf1zFcVmA9Tck7nALxGGXIdGuIEv0xd4pJJucr6epeZYBzncnGNaIXoJjM9XPpMDEDrhKOlnSWTS82WOPP6yNKZ1p-Oe4JeOvCNXuvAqzLj1sB8opdAxYfTw3l9Ibg9pJmCuiAarWf4anGWjKxdpxBBj9inBQ8rxkNN-NLwuiYTmIFjzbesYTVpUm2bG1ld-Pm_nU1BZcb3m3y4fXcDX2mIqGdmWuKbZa6CD584zkUdGqVA1oKMprQl2oRfUBN52fZWgiGjf-B9gHpE7nJX51g3x-D1WZoKFX55JP9g.jpg"
       },
       "quando": "2026-12-23T04:50:23.486800+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Geladeira Electrolux Frost Free 380L AutoSense Inverter Duplex Branca (IF41)",
+        "preco_de": null,
+        "preco_por": 2253.73,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB66454860",
+      "loja": "mercadolivre",
+      "dado": [
+        "geladeira-electrolux-frost-free-380l-autosense-inverter-duplex-branca-if41",
+        "MLB66454860"
+      ],
+      "msg": {
+        "id": 241038,
+        "canal": "grupotempromo",
+        "texto": "380L de capacidade!\nGeladeira Electrolux Frost Free 380L AutoSense Inverter Duplex Branca (IF41)\n🔥\nR$ 2.253,73 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/g8nAsK0CJq?r=1",
+        "foto": "https://cdn1.telesco.pe/file/p07_THNDb_apg3cmgOCBKvjwOI7eczhNncW8lTem_dyOg5_rjbAsjCr_a_8AF7y4AmJoHvqwk5Fbjr7hxBbbIyirGtvL9VA7cLyUukg0CuQlZOb0YA1C8_WdFkSaFJxoW5r_5z62RUN_rHXJ-KK5mZvGoJe6xTeSCHsRvDCAa1MaJC2dFg7J0i5Iq_bmfrEDJ2rr2WSl-QFLfqwmJTctxkn8_lXRUqJrhXbyUx_tRzchWmEzBZmrgBDhZASvNtIoiaP_bo1kniwx54jhtg7g1GAzYjfWANTvxuiKbArxQE4WX_E6rZSfVyXXsD4xub7EPn1e66l32jDgayCsucvo5g.jpg"
+      },
+      "quando": "2026-12-23T10:30:24.904417+00:00"
     },
     {
       "dados": {
