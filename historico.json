@@ -5,17 +5,17 @@
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160730,
+    "nerdofertas": 160731,
     "achadinhos": 58483,
-    "ninjaofertas": 46869,
+    "ninjaofertas": 46870,
     "ofertasrelampago": 62028,
     "ofertasdodia": 507289,
     "cupomorg": 612,
-    "tudonapromo": 116127,
-    "promodeal": 74774,
+    "tudonapromo": 116128,
+    "promodeal": 74775,
     "grupotempromo": 241037,
-    "grupodepromocoes1": 205611,
-    "lobaopromo": 231629
+    "grupodepromocoes1": 205612,
+    "lobaopromo": 231636
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -65,7 +65,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-18T20:50:29.420896+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
     "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00",
@@ -398,7 +397,8 @@
     "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
     "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
     "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00",
-    "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00"
+    "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00",
+    "ml:MLB51189130": "2026-12-23T03:00:26.460803+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -422,7 +422,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1380,
+      "lidas": 1381,
       "aprovadas": 676,
       "postadas": 4
     },
@@ -434,7 +434,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 518,
+      "lidas": 519,
       "aprovadas": 157,
       "postadas": 2
     },
@@ -452,13 +452,13 @@
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2337,
-      "aprovadas": 586,
+      "lidas": 2338,
+      "aprovadas": 587,
       "postadas": 20
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5038,
+      "lidas": 5039,
       "aprovadas": 2952,
       "postadas": 36
     },
@@ -470,23 +470,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5491,
-      "aprovadas": 2911,
+      "lidas": 5492,
+      "aprovadas": 2912,
       "postadas": 127
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8004,
-      "aprovadas": 3996,
-      "postadas": 291
+      "lidas": 8011,
+      "aprovadas": 4003,
+      "postadas": 292
     }
   },
-  "ultimo_post": "2026-12-23T02:40:24.910245+00:00",
+  "ultimo_post": "2026-12-23T03:00:26.460803+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -494,31 +490,32 @@
     {
       "loja": "shopee",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
-        "preco_de": 238.0,
-        "preco_por": 138.0,
-        "desconto": 42,
-        "cupom": null,
+        "nome": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado",
+        "preco_de": 22.35,
+        "preco_por": 5.99,
+        "desconto": 73,
+        "cupom": "LIMPA15",
         "descricao": null
       },
-      "chave": "ml:MLB51189130",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-lattafa-asad-eau-de-parfum-100ml-masculino-versao-importada",
-        "MLB51189130"
-      ],
+      "chave": "amazon:B0FJSCVHSK",
+      "loja": "amazon",
+      "dado": "B0FJSCVHSK",
       "msg": {
-        "id": 231614,
+        "id": 231633,
         "canal": "lobaopromo",
-        "texto": "ESSE É O CHEIRO DO LOBÃO\nPerfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada\n💵\nDe R$ 238 por R$ 138 (-42%)\n👉\nhttps://meli.la/2JQ58u1",
-        "foto": "https://cdn1.telesco.pe/file/aNsxw1oZKcXIB7frM3FRalnjzw8QdVCSpKTyCzutnboagh-k-3LQADo8NToF628OnvMVb3oymS_liEwcz3pvWKUipTZMynn-uYv60UUF5yK1CAXP9QG7GKKzIqhrMCmva-GTbPJpifaLJAJT5_DZ9-Yh8DtwDimakPV3_P5SAjvZwbyQN_dKFFKutIwUDlP_PYkf0Qu4pdXVGsVhBCpNNlKbtF47esYUzLs_78wp7-F3dFCPk0zdqAchyRGAzlgNjqEYHyLNc0mI3HAG_guLcflu16icJW7OQ1lAI7sz5iS8gedTEqZvUp2iUfbIa-L4CXpchPfo9-X9rU39BSDLOg.jpg"
+        "texto": "VISITA CHEGANDO E SUA CASA CHEIRANDO BEM DEMAIS\n🧹\nVeja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado\n💵\nDe R$ 22,35 por R$ 5,99 (-73%) (Mínimo: 3 un.)\n🎟️\nResgate o cupom:\nLIMPA15\n↪️\nSelecione \"Programe e Poupe\" e cancele quando quiser\n👉\nhttps://amzlink.to/az0K0gnVBnGcS",
+        "foto": "https://cdn1.telesco.pe/file/tdFMW5KVcxWqTSQIUCxQ-OSU51CUc-pkIKZrrhQGsfLbA058vQdyQx31Gq36mSoM02OjwzRq00CkPb6-wWEAThoY4Spw5I_eKbqo_BX2goF6MtThV0_KgyHbLRJyNJxCJCmT0FUO1HdZMWTDE7NpKOMKXbYxZ_TqzaAIoMR9H_Gkwmjbb5cvtHettXD_0cHOiwrHQEyhocWH1ts-B3wT-oOoliychxjclrLUmdFx1WX4k1f6amQqV7DMokwk9kadbRjOULwDZD6gzsZrd2HOoc1TKY5479xraibyrZdlga6zouGFb8Z-ywZkluAMrb6IpVNwh74PNZUnsFABLfnebg.jpg"
       },
-      "quando": "2026-12-23T02:20:23.238338+00:00"
+      "quando": "2026-12-23T03:00:26.460803+00:00"
     },
     {
       "dados": {
@@ -746,6 +743,29 @@
     },
     {
       "dados": {
+        "nome": "Gloss Labial Lip Bunny Triple Beicin de Chocolate",
+        "preco_de": 129.0,
+        "preco_por": 35.0,
+        "desconto": 73,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3878619788",
+      "loja": "mercadolivre",
+      "dado": [
+        "gloss-labial-lip-bunny-triple-fran-by-franciny-ehlke",
+        "MLBU3878619788"
+      ],
+      "msg": {
+        "id": 231634,
+        "canal": "lobaopromo",
+        "texto": "UM MIMO PRA ELA\n💄\nGloss Labial Lip Bunny Triple Beicin de Chocolate\n💵\nDe R$ 129 por R$ 35 (-73%)\n👉\nhttps://meli.la/2xXjiTU",
+        "foto": "https://cdn1.telesco.pe/file/dDn5dnPw278NpH5n06bCxrQjG-0-tTxsl84vl5TIXtL4r65PC-RT37PHeuKGwe_OZz9vAoo6i0Z5cc-aUyVtHWkm9RknqWZTHCwNK2gGH-JBSvfd44FAV94Vz9JQRaeFiZwbFIAHXGCnPh6q-kinVvtRfBr3RcWLgjAnhigE141Bzm4GxsHjDjvVoSsOGfkFHo8azl0Xv3j5aaKIGATCn-etPGuIfUtLiZB9iRY89yOsvzqc2RrmRsqU-QxUdBDspw5kSKeTJ7T8AZI_tqHe5H1GNSkBsluoJdwev0y1P54LzQcEb4Wh1O8Jyow1J3SugawIaE659Yq2oC0lxTbZFg.jpg"
+      },
+      "quando": "2026-12-23T03:00:26.460803+00:00"
+    },
+    {
+      "dados": {
         "nome": "Pilha Alcalina AA com 4 Unidades Elgin Alcalina 1.5V",
         "preco_de": 15.77,
         "preco_por": 5.47,
@@ -967,6 +987,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 12 Pçs Jogo Americano Redondo Sousplat - Lugar Americano",
+        "preco_de": 167.0,
+        "preco_por": 89.0,
+        "desconto": 47,
+        "cupom": "QUEROPROMO30",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4064114684",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-12-pcs-jogo-americano-redondo-sousplat-lugar-americano",
+        "MLB-4064114684"
+      ],
+      "msg": {
+        "id": 231636,
+        "canal": "lobaopromo",
+        "texto": "PRA FAZER UMA MESA POSTA DE RESPEITO\n🍽️\nKit 12 Pçs Jogo Americano Redondo Sousplat - Lugar Americano\n💵\nDe R$ 167 por R$ 89 (-47%)\n🎟️\nCupom:\nQUEROPROMO30\n👉\nhttps://meli.la/2hjTEtc",
+        "foto": "https://cdn1.telesco.pe/file/EcvWMG6RZ0zMEhVb1UXKDZ1JQrXRU0avkx8hg7aQyHF1MEEX6U1p2CCFByWnBcKQsZu27w_dam1VRJetArpBRPU1QgzZOf-UlB4ZVdik_Vse8tDPGbokbmWAMgx4oXsAhFyrp_ffIatl3FvN_6ab1_2R4wAsr7FooXcLGnpF8L0d-X7zgDwffD0aniudsYvRLHqsuOLMws-h5DKdxR1v4mSs0B38vNExbODU7RT5wYkRZjVPZmC-5Sf88ao0bvkaOh7Mkgi9GTf4kE4g_WVPTe7oPNfI9-d8bWVuenEK5SWKcpK_Cf3G6SHdRgW-IUVOfWZzszu440TRu0nCnA-7Iw.jpg"
+      },
+      "quando": "2026-12-23T03:00:26.460803+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Feminina Poliamida C/elastano Esportiva Slim Fit",
         "preco_de": 89.0,
         "preco_por": 30.0,
@@ -1070,6 +1113,29 @@
         "foto": "https://cdn1.telesco.pe/file/HwoKdGhPTOQSr0z8E67rD0fXMKnR8xHqPUqcw9ZwbMcQ7fwrtk9G5XAjfu7L2QSt0HPRnhBbdygfblpmo-Na47044TPteQV5i6XoMyDt1ayVVZJ53iEmvWYsvCinatmw7qtIX-9exOCXhafpyOXwSVayPxxALzf6Zw6vlMnJ1O-mkzoHc2jCH3RiiEIh1kh8Y6U3xa9BdvJ4UWOJSuWvWWtxLEZcfkttB5jj1i_8g1iOCDMbWcJK32C_XKktG0UUbe0G81KjWVwDD7zQq9pH43YwSWxeFYgk5dtt2tqzypHqsp5svnN1yd-dIBBWutRGxxu8yklpwti46zWVs69zBw.jpg"
       },
       "quando": "2026-12-22T22:10:19.708508+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Poltrona Decorativa Sala Quarto Salão Aconchegante Recepção",
+        "preco_de": 1300.0,
+        "preco_por": 614.0,
+        "desconto": 53,
+        "cupom": "MLCUPOM",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4219348201",
+      "loja": "mercadolivre",
+      "dado": [
+        "poltrona-decorativa-sala-quarto-salo-aconchegante-recepco",
+        "MLB-4219348201"
+      ],
+      "msg": {
+        "id": 231630,
+        "canal": "lobaopromo",
+        "texto": "VAI FICAR LINDO NA SUA SALA\nPoltrona Decorativa Sala Quarto Salão Aconchegante Recepção\n💵\nDe R$ 1.300 por R$ 614 (-53%)\n🎟️\nCupom MLCUPOM\n👉\nhttps://meli.la/2wyqvi2",
+        "foto": "https://cdn1.telesco.pe/file/t7FQwl2E7HvFgWdjBtMRaQlLlt6gcjn-fiqqqBqZtiHcGkFZJaAz3yAyBNu7fkQyoP1ykClzHDsfL18aty6DjuVN_olNvZUO30m0FUYQ8rOxSoNvpnDlkrvb44hvWV1CWCeviaD0n8zXziMLIaBlS7WJTLla_MLGJ8ojjRJPakpYULgbd53Qs4VXaE3HA9HDvE-AfuKZ7-M95uBn6d_4E6bXpVSk8EjW4pc60fCfPRpZX2_XT1yI4pfAeuFdl2cfX8Wgctr4lDrQEa7lL2lsaGW3Mr_QmOxMrYk4tb94ZdG68iTbp_cn6V9t_o75h6w5Ts3eemykgKGgKQjXJ88c-A.jpg"
+      },
+      "quando": "2026-12-23T03:00:26.460803+00:00"
     },
     {
       "dados": {
@@ -1291,26 +1357,6 @@
     },
     {
       "dados": {
-        "nome": "Livro: O Homem Mais Rico Da Babilônia",
-        "preco_de": 37.0,
-        "preco_por": 15.0,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:8595081530",
-      "loja": "amazon",
-      "dado": "8595081530",
-      "msg": {
-        "id": 507193,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLivro: O Homem Mais Rico Da Babilônia\n❌\nDe: R$37,00\n✅\nPor: R$15,00\n🔻\n59% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0hDspILO\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/sdLBn0XykAtlq1aNHAvwdc2OmXArD5F-ptfH8mgz8yfTC55GWLChHGxnpTtKEJAHAlmRBRF6W_jU0wMz0taGDu66rj3dlmnxTPTAuEQhv4TpvnCQCutlODuh6-VPb2V04DYXBW8LbdsLq7eKuIPuAmph9ZGv58HydYWzu8YPQFIehEYnQ_HRA0Il9T71sT8x6vzYxlRZAYHy8lWTFk4Co0k_5t2UnJbPdlOBVm8m3TGj6Ewg1EfF_x8YRGZ9KM8LioAF4jf_azz2oRWIE_1pyxBH34qNLel63hVyYVjp3N0e7S2aCmWP9YqVdWNU0f2BCKqzg-MejnafETHyCUg5Aw.jpg"
-      },
-      "quando": "2026-12-22T23:30:46.915521+00:00"
-    },
-    {
-      "dados": {
         "nome": "Conjunto Bermuda Feminino Academia Blackout Zero Transparencia",
         "preco_de": 97.0,
         "preco_por": 64.0,
@@ -1331,6 +1377,26 @@
         "foto": "https://cdn1.telesco.pe/file/QKvBJB_Z3lznliAHKQleSYlqgpIPacachblzn7qR51hxCtNXI4zrhvFHeUvJQRV9x5jnRE802THAyDsq-OzK9RuPS5k1NEmsXFOlYP9QtGoXXeJ0iCvvzCOpC0FILYgrXXB6I6NHyg_tzyZoWXhPSyTHSpID3KRaeznBdug18ONBmZzbwBMYeMcmLd0rZkIBdyJjQUHE6CCS6oYsMHPMBlzlnwPkQE11-XFRxyHLuDAn6ANKwU7MRnf3j2AF-_vJ_W91YIxnRTEdO8qI4vtxE6qrYJbvzZf23WFE_q_rQqkvR02JylbFNZXgdohuBcAbww3CB3Qer3ZQA_d1BCb2WQ.jpg"
       },
       "quando": "2026-12-22T23:20:21.555329+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Livro: O Homem Mais Rico Da Babilônia",
+        "preco_de": 37.0,
+        "preco_por": 15.0,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:8595081530",
+      "loja": "amazon",
+      "dado": "8595081530",
+      "msg": {
+        "id": 507193,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLivro: O Homem Mais Rico Da Babilônia\n❌\nDe: R$37,00\n✅\nPor: R$15,00\n🔻\n59% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0hDspILO\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/sdLBn0XykAtlq1aNHAvwdc2OmXArD5F-ptfH8mgz8yfTC55GWLChHGxnpTtKEJAHAlmRBRF6W_jU0wMz0taGDu66rj3dlmnxTPTAuEQhv4TpvnCQCutlODuh6-VPb2V04DYXBW8LbdsLq7eKuIPuAmph9ZGv58HydYWzu8YPQFIehEYnQ_HRA0Il9T71sT8x6vzYxlRZAYHy8lWTFk4Co0k_5t2UnJbPdlOBVm8m3TGj6Ewg1EfF_x8YRGZ9KM8LioAF4jf_azz2oRWIE_1pyxBH34qNLel63hVyYVjp3N0e7S2aCmWP9YqVdWNU0f2BCKqzg-MejnafETHyCUg5Aw.jpg"
+      },
+      "quando": "2026-12-22T23:30:46.915521+00:00"
     },
     {
       "dados": {
@@ -1529,26 +1595,6 @@
     },
     {
       "dados": {
-        "nome": "Mouse Pad Gamer Dragão Japonês 90x40 Extra Grande Vermelho",
-        "preco_de": null,
-        "preco_por": 42.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CTTXDVKW",
-      "loja": "amazon",
-      "dado": "B0CTTXDVKW",
-      "msg": {
-        "id": 74757,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMouse Pad Gamer Dragão Japonês 90x40 Extra Grande Vermelho\nR$ 42,00\nhttps://www.amazon.com.br/dp/B0CTTXDVKW?tag=bsc034-20\nSEU SETUP GANHA UM DRAGÃO\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/FE4SSjRMQe4SW7JebD4tNx9nTKdJ20dYFLFCOkW7dwwZG9s-F-N9tfQCGxoFks_YQ9hOHaFTLKWYOniMdGLzCHRl3XA7KNXgNp-B25a65mZcKlfJHWqL5xXyx7u2SLVAQBww8o2f7PaSz9zYEw312YEa5zTHSHenkHCiu-ODiz--jsBFfU-aHGMORbGtaTXKfbMaRo1JONJEN0wKHo7FPOr5MU1kfRnzdX1VAxpfjQzlq-1RlC3QL3k6RRvl3q17g03-c_G_qflf67PgLAMlhKH3hScN67KzLi6D0jRP0y8qjGaMndETg5ek6c3EepgwydVX2-Oxwcndpcy-tArmWg.jpg"
-      },
-      "quando": "2026-12-23T00:00:24.684325+00:00"
-    },
-    {
-      "dados": {
         "nome": "Termogênico Fire Black 60 Cáps Max Titanium",
         "preco_de": 77.0,
         "preco_por": 38.0,
@@ -1569,6 +1615,46 @@
         "foto": "https://cdn1.telesco.pe/file/jnAbXOO4lkUhdtTTc1u0aW-34i9Sn-Jl3IYT6ZmdEtznqwm3l5oLI_eI6V_nR4AdmtNH2aGif63F5nHnkrVtWBmm-4rHvTN6FskUn9P8DGFdnuw16qnvzU5l_dgy8pViCq3uI8-Py8gXMyR-7Gwml_6MfeeJP27t26yO3xTNW9NgKGMEPVf8GGJfItX3BgPEr69p1uJxKC0L2HsnTo3T9VaiJImC4guf_nEPvdeCSfn7r_cMt3wTnlh1MpfUQZoS3Tx0fSrD_k152y8KgrXYdgmKiNCnd16k0WIIX_C4u_EeRr7qxBlsfu7y59LBeVeGxPfSM7ZmiZTPG2fjsyhnmw.jpg"
       },
       "quando": "2026-12-23T01:50:21.773130+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Chiclete Trident Hortelã/Menta Sem Açúcar - Caixa c/ 21 unidades",
+        "preco_de": 64.0,
+        "preco_por": 33.29,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07XLB46NH",
+      "loja": "amazon",
+      "dado": "B07XLB46NH",
+      "msg": {
+        "id": 231631,
+        "canal": "lobaopromo",
+        "texto": "BAFO DE ONÇA NÃO COMBINA COM VOCÊ\n🧴\nChiclete Trident Hortelã/Menta Sem Açúcar - Caixa c/ 21 unidades\n💵\nDe R$ 64 por R$ 33,29 (-48%)\n↩️\nSelecione \"programe e poupe\" (cancele quando quiser)\n👉\nhttps://amzlink.to/az0nAtBJNkVB5",
+        "foto": "https://cdn1.telesco.pe/file/mtT3Ab1hu_JLaND8r-UTg0Dgv8wzAk2aBGJ7ISEmP1Wq0pGAU2dP7l7J29JUux0jHMwpOlqi-aaS3Lr2mzoywFd5KN0QoPZiGbUb7uCB4FrDoxnksIaM_oCRMHhesGLemvRdIUXMTy1ou6lEqZEAf4APaxpHyIVW7nkx_TOKr3InLtr2FF1IheFlpmsrKx5jf_LV0WpXbaKOwbiCYIKw0geT8KJcAxNH4cUmruEVUquLHparN_cpw3XF4ID4qiXcGHOKTR8f9VFusX2rII9WT3TgxCS7xXhbTqf6LC81o3Ktn5Llx9aEe9K8GPYXDwD7M1a16PeiMce5PkuQjl7nRw.jpg"
+      },
+      "quando": "2026-12-23T03:00:26.460803+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mouse Pad Gamer Dragão Japonês 90x40 Extra Grande Vermelho",
+        "preco_de": null,
+        "preco_por": 42.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CTTXDVKW",
+      "loja": "amazon",
+      "dado": "B0CTTXDVKW",
+      "msg": {
+        "id": 74757,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMouse Pad Gamer Dragão Japonês 90x40 Extra Grande Vermelho\nR$ 42,00\nhttps://www.amazon.com.br/dp/B0CTTXDVKW?tag=bsc034-20\nSEU SETUP GANHA UM DRAGÃO\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/FE4SSjRMQe4SW7JebD4tNx9nTKdJ20dYFLFCOkW7dwwZG9s-F-N9tfQCGxoFks_YQ9hOHaFTLKWYOniMdGLzCHRl3XA7KNXgNp-B25a65mZcKlfJHWqL5xXyx7u2SLVAQBww8o2f7PaSz9zYEw312YEa5zTHSHenkHCiu-ODiz--jsBFfU-aHGMORbGtaTXKfbMaRo1JONJEN0wKHo7FPOr5MU1kfRnzdX1VAxpfjQzlq-1RlC3QL3k6RRvl3q17g03-c_G_qflf67PgLAMlhKH3hScN67KzLi6D0jRP0y8qjGaMndETg5ek6c3EepgwydVX2-Oxwcndpcy-tArmWg.jpg"
+      },
+      "quando": "2026-12-23T00:00:24.684325+00:00"
     },
     {
       "dados": {
@@ -1856,6 +1942,29 @@
     },
     {
       "dados": {
+        "nome": "Mesa De Cozinha Jantar Industrial 120x78 Pe Metal Resistente",
+        "preco_de": 449.0,
+        "preco_por": 290.0,
+        "desconto": 35,
+        "cupom": "MLCUPOM",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3380431321",
+      "loja": "mercadolivre",
+      "dado": [
+        "mesa-de-cozinha-jantar-industrial-120x78-pe-metal-resistente",
+        "MLB-3380431321"
+      ],
+      "msg": {
+        "id": 231632,
+        "canal": "lobaopromo",
+        "texto": "MESONA PRA VOCÊ\n🗄️\nMesa De Cozinha Jantar Industrial 120x78 Pe Metal Resistente\n💵\nDe R$ 449 por R$ 290 (-35%)\n🎟️\nCupom:\nMLCUPOM\n+ cupom da loja no anúncio\n👉\nhttps://meli.la/2xiVwjE",
+        "foto": "https://cdn1.telesco.pe/file/Q5LPFwojXF5yRyoxWCJ9ky64pzWSDMVcgJa-sAmkZKUUji_ExdYxTtn6oMjthnpb16EwUfEp86wHckCkKAqSM-xUrQUWKoPGv0y4urE9CaON0bF_MNYIpbPsg6g4Tz6bPruEde7NmfaaHuSwLF2hSfwR5zQ4Cu_Pevis-vDLBxQG7Wt0zNBNNsE7ejUHm742GsfRoR1o-ZVzLg1hfCrP5rDwrvcuWAi-0Xk6hq4RF_MPC-H_5w7F-CmKMhGXLYlM-_W_eHHlbemWcKb4vHdz7FBs_o3m_MDbgVl-TR1CwwB0egeYSzek-0AUEbJxleWW574-bczLYPLnoSZCnBVwAw.jpg"
+      },
+      "quando": "2026-12-23T03:00:26.460803+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
         "preco_de": 249.75,
         "preco_por": 94.91,
@@ -1876,6 +1985,26 @@
         "foto": "https://cdn1.telesco.pe/file/U91QOnCAhkIt5_ewu5pneb8cEGjl-ORiyNxcHwpRnPuz_-i40SsW6P8XO5aTj7_13iTy8UdXxVyuPcFZZRYGlTrV_YATM3yB9J3osCa6Ao7cx3D9CH5nDV2iI9TcQUajrjHGx15LYvalYEA5Vp3yWsG4qQ7gwiAGihrXnd08Le9q0ryDDSQH1Lw_PnfY4Xuv6SxtSuzdWLaZejF801n8unkJEkpr4TGtu9MylaQzdShPExcOgQvKuTM-qATYCW-txbLeKqkDXgXBd7UbnipfBwKtTkd9lTKjGTw2qCTRiYcB4QEVtyy99X6ZvRMmd7Mr-xEmOdeiRy3M5_WaJtW77g.jpg"
       },
       "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de Som JBL PartyBox Club 130, Bluetooth, Preto, 160W RMS",
+        "preco_de": null,
+        "preco_por": 1752.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H8QHDDR7",
+      "loja": "amazon",
+      "dado": "B0H8QHDDR7",
+      "msg": {
+        "id": 205612,
+        "canal": "grupodepromocoes1",
+        "texto": "🔊\nCaixa de Som JBL PartyBox Club 130, Bluetooth, Preto, 160W RMS\n💰\nR$ 1.752 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔊\nCompre aqui:\nhttps://cacadordelinks.com.br/p/7v48vhws\n⏰\nÀs 23:49 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/up_bDYERkNRe9V4fwrYiPUJYJN9fmtDgw-HcUmsDebAw0lPA7uMPJyVRJyrarS92uchtBHsJcfG8rRszR7a2PMdJHUtvWJMWANcT-tY4Xj_HM6gAs9ExRg2xvF_Rp61DmAPo5HVQnv1P3l7uMV4PWl8KybAXTnl6CwGFczgwIaN06UNSFH3KsnhdYkaVXnH9OPhz7MSVHtirdpLqPVTj2IRCdmwBGIppFKCjp5tVV-ydDmHj1MQOooFuaa0ylnTqlg9xezqnsycAlTc-J5UStbox37MpKd4R3fPaElqPAAGNreWYW_67lMDG1-1616UOD1glv62-9K2-c-R3UP8gFA.jpg"
+      },
+      "quando": "2026-12-23T03:00:26.460803+00:00"
     },
     {
       "dados": {
@@ -2129,141 +2258,6 @@
         "foto": "https://cdn1.telesco.pe/file/Vqu8b3M1A5-BcmIYDgQUJBbwgJO3N5C3BQbAihxReifPc5RmWuveAPtpNwvcS5at7QVv3Y4fiKRmA05zegmM3C6Ddm6Gge-r9rPPIcojEmXs_7WUQ4HROceWWweY-ZaSrb5aSaZ4mmkd3jZHog0uOL_nUH_1veSVJ34yk_eWf8YPbb5BCEZRrqJ8P-RxNW6_Mo_JReQgx9aCdOBe6k4TOEdeWbartWk7AT05uei6f_vn4L1p8Y0RByapeuc8XmyouhBwZ6-oXwm8x7wxRtkXQs92LE3Nx7eVXtBH73PORoej7Ta4JW5ubUE05T3KEI3XFKpH-HwfjJ4wpip4JCIIyw.jpg"
       },
       "quando": "2026-12-23T00:50:23.364741+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Toalha de Banho Super  Macia 520g Grossa Alta  Absorção Toque de Hotel Luxo 1,45x72",
-        "preco_de": 99.98,
-        "preco_por": 41.99,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22494963134",
-      "loja": "shopee",
-      "dado": [
-        "1217097907",
-        "22494963134"
-      ],
-      "msg": {
-        "id": 205516,
-        "canal": "grupodepromocoes1",
-        "texto": "🏃\nCORRE QUE ACABA!\n🔥\nToalha de Banho Super  Macia 520g Grossa Alta  Absorção Toque de Hotel Luxo 1,45x72\n💥\nde:\nDe R$ 99,98\n💰\nPor:\nR$ 41,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6VQPt97hmv?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/N06DWrCeyWdRSvOrSrOtEwj7DLuo5XOM91-QxqjcCYKKjjcvF2Y5OfyRCvFVktZZ2G8JmN79-h7YJ6YXuGGWjuE-c63jmWI6D1tKeSelpgvwXDj9pGbgoHlmdQf0UMMOyGonnLAoYrPFBgPpZ4yVCckEm11JRnx35wbxwcAVeWYhwJneWg96WnG-iA4x36JSrz2cG-4S7JbRDjFu2opDjOf5uWuqLZ4-IWViOwPbv0yg6dQdYgQogoc9SuRz6uBRkrneogn_jealgLLIM_X7zEBDIahc9SIYMYBgo77DeMOnqtTEndDeXVh6LF8O_p5ZlbRaZ9Ctzvp0kpcIkJFH7w.jpg"
-      },
-      "quando": "2026-12-22T22:20:25.806344+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 8 Potes Herméticos Electrolux",
-        "preco_de": 90.0,
-        "preco_por": 56.9,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09XJK1XS1",
-      "loja": "amazon",
-      "dado": "B09XJK1XS1",
-      "msg": {
-        "id": 231618,
-        "canal": "lobaopromo",
-        "texto": "SUA MARMITA MERECE ALGO MELHOR QUE POTE DE MARGARINA\n🍲\nKit 8 Potes Herméticos Electrolux\n💵\nDe R$ 90 por R$ 56,90 (-37%) no Pix\n👉\nhttps://amzlink.to/az0NMPvlyCll0",
-        "foto": "https://cdn1.telesco.pe/file/cv-_okicz_xOHdI7KtTqB-MiWfcRl7o-cHr0TG4SkOE19Qtg74LB3gs-MwWR5rlbBPkuJPnYgT96G_wrvmD0iwELj329yiq0fZlVWrAeGKwSPBElTIen47CS00ygi1pHh_Jtg2hVfHxlj5o-amQmBRZaBANDyEahsMujexdWC4prLEWx0_bL9X4xIPufUzcduhfALWqKb1IuHbAZqhuGBykI64xL-HGZE7vSCX9Frq9NK5c-yooqdxkPrih6z462oWn_KKD5y_16FPI3KXjPoeDpF7mUIT6PCmgRMTxrbzzITHXjbd1xXnd1S8ngurJDQHFUYSouQEX6Vk8xiqll1A.jpg"
-      },
-      "quando": "2026-12-23T02:30:23.527920+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Conjunto Marinex Kit   Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno",
-        "preco_de": 199.7,
-        "preco_por": 79.88,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:21299238183",
-      "loja": "shopee",
-      "dado": [
-        "1138184210",
-        "21299238183"
-      ],
-      "msg": {
-        "id": 205496,
-        "canal": "grupodepromocoes1",
-        "texto": "TÁ TODO MUNDO APROVEITANDO, SÓ FALTA VOCÊ!\n👀\n🔥\nConjunto Marinex Kit   Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno\n💥\nde:\nDe R$ 199,70\n💰\nPor:\nR$ 79,88\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/7pvnPjftor?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Ze9uevUcXm49beHcd4moj6H1ZF1L3Ix_TulkWleu3JN2ydON0N1jJulRe7VK9v-7tQrROx_1JJ3IabD7KbBNumSwy3CBsqdtgbETPvpHTgen2ShC8Oo9vd3MPLJIAlCLub7zTwaysfCUxvBUfjBhJVifRO9M4Tbk1ClwBx2nQZ1K_hdqkTkGNbiC05dW1CEgyosA_FcobbVWoKPrsQi_a1iyuNs-Ju-8e5gvuvzXBUsjYH4NtWiV6GHEpbkhMtT_SWYRlKkzo5REbHUla9TA3y46FnLk8Z2ZzvaKMByzfE_7XAZD4Ni_FfEJuth0T7BXwX79r3dl5zFqL99LKgXrAQ.jpg"
-      },
-      "quando": "2026-12-22T21:20:23.802444+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Jogo 4 Xícaras Canecas 200ml Lyor Grande Café Chá Bee Cantinho do Café Requintada Luxo Alça Abelha Abelhinha Cristal",
-        "preco_de": 272.13,
-        "preco_por": 127.9,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22193702179",
-      "loja": "shopee",
-      "dado": [
-        "1232189651",
-        "22193702179"
-      ],
-      "msg": {
-        "id": 205555,
-        "canal": "grupodepromocoes1",
-        "texto": "CORRE PRO LINK!\n🔥\nKit Jogo 4 Xícaras Canecas 200ml Lyor Grande Café Chá Bee Cantinho do Café Requintada Luxo Alça Abelha Abelhinha Cristal\n💥\nde:\nDe R$ 272,13\n💰\nPor:\nR$ 127,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/qm3FN3A4b?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/kaZ2YhYhz4GMKp_T2RF5P9q5Wq_olgu7aTmj98l-b0SG8ABkbQuJ6vDih-liguqWChN-pVNnI8Aqd7oIUzeMhwBA7ypSjN_q_NmGMA8uJ6k6EKCVHA7cHmdXXjJGR626BVLYT7sJ_RBSj-xIEGryfwYGf22-kgMrM1BT1WcvYkFgaIZ7Z2-IRU4z-7_yzwDFpLVDD7EemXk_JP4K0s7al4OPkaLa-tsA8o4H2xYrt3NSx_0GVpsxXlHHnLvKOOLXk3uYQFTN4GL_h8PpasPaZ529z3glXFvlD-P55DpFbIzalMQnIrdffy2jzHgZkqweFOEAzJ6Y7nLmhPLSv-Wn1A.jpg"
-      },
-      "quando": "2026-12-23T00:00:24.684325+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Torneira De Cozinha Gourmet Alça Única Com Extensor De Spray Tubo De Água Flexível Superior Prateado Para Ajuste",
-        "preco_de": 191.15,
-        "preco_por": 64.99,
-        "desconto": 66,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:29028867072",
-      "loja": "shopee",
-      "dado": [
-        "1398191070",
-        "29028867072"
-      ],
-      "msg": {
-        "id": 205488,
-        "canal": "grupodepromocoes1",
-        "texto": "🏃\nPROMOÇÃO ASSIM SOME  RÁPIDO, CORRE!\n🔥\nTorneira De Cozinha Gourmet Alça Única Com Extensor De Spray Tubo De Água Flexível Superior Prateado Para Ajuste\n💥\nde:\nDe R$ 191,15\n💰\nPor:\nR$ 64,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/9pgrmRb0Mm?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/J6-joJFQGLt9qCaKcgWG8-KtmLdFQ1o-LwHxoETjB7IBHI1TjXhFez-oj6-ZBfSPIQcp4UStoMHlBLi3wLMQtKx_oMeflgKQI5xei7JmC4gIUDy0gAkaCVbmMgjwOsuGN0Qtnvm23SpX8qY8IYlINOy8jh16bno6KtNwLK6KWXd9EpXaSPKCbleDuzbAuZOZA0yyv9KHPNq4hZBRbgtygwzN9a4rBOhHROBq1PPIaXlOEi7XtoKwL6uCxulBnHo2UngQyIdHCVw-HiM6pQ12-mUM4vH6uRz2st6MFrSKSP5YMmbR9bZQP1SLkluWejLn-xItUNhxA1KLl4_78Gla3w.jpg"
-      },
-      "quando": "2026-12-22T21:10:20.569285+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Conjunto 2 Peças Banheiro Clover Cerâmica Preto Wolff para Sabonete Organização Decoração Banheiro Lavabo Elegante Atual",
-        "preco_de": 53.65,
-        "preco_por": 27.9,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:19399213996",
-      "loja": "shopee",
-      "dado": [
-        "869809385",
-        "19399213996"
-      ],
-      "msg": {
-        "id": 205602,
-        "canal": "grupodepromocoes1",
-        "texto": "APROVEITA ESSE PREÇO!\n🔥\nConjunto 2 Peças Banheiro Clover Cerâmica Preto Wolff para Sabonete Organização Decoração Banheiro Lavabo Elegante Atual\n💥\nde:\nDe R$ 53,65\n💰\nPor:\nR$ 27,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/7pvnhANcLD?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/WiiKEQuVeN0Oxi6kuPiv9b_7y185ExPV6RlbEFd3Vt7DKtcFBNj-3WyInoDtXIAD0AF8ykcC6-4D5_WJZ74Qm6cjrONJ-DNb8KuVnjt9Ejpo7CQ8Su5Lamdh_KHOj5WmxcTCgE99DA8ZR4-vKl6y42ebHoDbiz5r7jhIGXZCDUrho65vHEQpcwH_1LUlWU2I6uK7o6uY2kQO4-S2Fwr3-NnCPkjQY5DYMMFOQzCnXhIaH2XaM-XuelDrGIhgfJktvb4IoPRfmAEhPxISlCzJj362DSfIqrrgbKRrOYj53pTgCKhpySVlaXRlewB0QLUmcl0uuoqn2ayEwFHIW-HGeQ.jpg"
-      },
-      "quando": "2026-12-23T01:40:20.825723+00:00"
     }
   ],
   "fila_postados": [
@@ -2348,7 +2342,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-18T20:50:29.420896+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
     "ml:MLB60939484": "2026-12-16T04:00:34.074435+00:00",
@@ -2673,7 +2666,8 @@
     "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
     "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
     "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00",
-    "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00"
+    "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00",
+    "ml:MLB51189130": "2026-12-23T03:00:26.460803+00:00"
   },
   "threads_postadas": [
     "t01",
