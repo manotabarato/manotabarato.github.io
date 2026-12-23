@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46887,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507409,
+    "ofertasdodia": 507417,
     "cupomorg": 612,
-    "tudonapromo": 116132,
-    "promodeal": 74811,
-    "grupotempromo": 241080,
-    "grupodepromocoes1": 205640,
-    "lobaopromo": 231809
+    "tudonapromo": 116134,
+    "promodeal": 74815,
+    "grupotempromo": 241082,
+    "grupodepromocoes1": 205645,
+    "lobaopromo": 231813
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -66,7 +66,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00",
     "ml:MLB22640554": "2026-12-16T12:20:20.174710+00:00",
     "ml:MLB75638608": "2026-12-19T15:20:27.483944+00:00",
     "ml:MLB23896396": "2026-12-16T13:20:19.871154+00:00",
@@ -398,7 +397,8 @@
     "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00",
     "ml:MLB72199856": "2026-12-23T10:40:21.356418+00:00",
     "amazon:B00C80O8AS": "2026-12-23T11:00:27.946835+00:00",
-    "ml:MLBU3789770770": "2026-12-23T11:20:46.672911+00:00"
+    "ml:MLBU3789770770": "2026-12-23T11:20:46.672911+00:00",
+    "shopee:42363772189": "2026-12-23T11:40:21.294017+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -446,47 +446,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4738,
-      "aprovadas": 2742,
-      "postadas": 179
+      "lidas": 4743,
+      "aprovadas": 2746,
+      "postadas": 180
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2342,
+      "lidas": 2344,
       "aprovadas": 588,
       "postadas": 20
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5075,
-      "aprovadas": 2971,
+      "lidas": 5079,
+      "aprovadas": 2974,
       "postadas": 36
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2223,
+      "lidas": 2225,
       "aprovadas": 1082,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5520,
-      "aprovadas": 2928,
+      "lidas": 5525,
+      "aprovadas": 2929,
       "postadas": 128
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8167,
-      "aprovadas": 4089,
+      "lidas": 8171,
+      "aprovadas": 4092,
       "postadas": 298
     }
   },
-  "ultimo_post": "2026-12-23T11:20:46.672911+00:00",
+  "ultimo_post": "2026-12-23T11:40:21.294017+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": null
-    },
     {
       "loja": "amazon",
       "categoria": "churrasco"
@@ -494,32 +490,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Relógio OLEVS 3623 Preto Bicolor",
-        "preco_de": 240.0,
-        "preco_por": 85.0,
-        "desconto": 65,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3901980551",
-      "loja": "mercadolivre",
-      "dado": [
-        "olevs-relogio-masculino-original-preto-aco-quartzo-3623",
-        "MLBU3901980551"
-      ],
-      "msg": {
-        "id": 507409,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRelógio OLEVS 3623 Preto Bicolor\n❌\nDe: R$240,00\n✅\nPor: R$85,00\n🔻\n65% de desconto\n🎟\nAplique o cupom R$10 OFF abaixo do valor do produto\n⚠️\n:\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1FXdvPm\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/S_AtlJh-73TVNPXXfNGf0wYjJjpnaZR6i7USeL-d28gUgONCEQvY0EJmf1A8sJVU05_P1LFBM6DVbKIvQP8Oyyars03JqJoZG6NVfJrRUBhN6SLTI2c5zT9AH13KCF5goenCB4h-xK94rL1_cizPfmLAhEjG96x5vIfUXA2v2pOS_vCoSZ2G2Vr9wdVB1nxjkzuk8y6CgiuSiw0Xv0asDsewVd20VKJG6i_x5H3Ve91-DKPYyQ0gPUCSgQI_JED081bKQnfuXI5pISmk2wUU5sKX4Vk1yxZz_ObBH-e_vWNOqxvVWV98PKk9n-_lkL3vslHvEu77ui2-0Kpje3XoSQ.jpg"
-      },
-      "quando": "2026-12-23T11:30:25.806625+00:00"
-    },
     {
       "dados": {
         "nome": "I2GO, Carregador Portátil (Power Bank) 10000mAh, 2 Saídas USB + 1 Saída/Entrada USB-C, Preto, i2GO Plus",
@@ -537,26 +514,6 @@
         "canal": "grupodepromocoes1",
         "texto": "🔌\nI2GO, Carregador Portátil (Power Bank) 10000mAh, 2 Saídas USB + 1 Saída/Entrada USB-C, Preto, i2GO Plus\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n💰\nR$ 69\n🔌\nCompre aqui:\nhttps://cacadordelinks.com.br/p/32omhtzk\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
         "foto": "https://cdn1.telesco.pe/file/TmD6fzgQb4VKSsKi032m0hUUWoNaDQ04XTiTzlzJU9trHbsAYsPjlnFuAkV4AxCDtNmOqTIb6c3QhSBnEicHW5R7tstIIHELmXRCjFJYhEzvJLTsJ_S5J1jCjsBaM6iEDXDpQtLVM42_xC9QiL5-LVi3-xnu_qD-snCy0Ywj71ZvyMCqi3qKh8oXJ-CsQOuKj5beXuI97V-oCIZo1Z_wkrgIKvnogFATDcG3QDmEBmEzOIl-9hWc13LMVgZmhvv0MLK9b85H2uKTDxtw0vjMSzGJ9J-TrYQOXAd5eKrPPF2Br4KigCXBMHJIHMM6zpTO8z4BZNavD9rkvfbbWbVmNw.jpg"
-      },
-      "quando": "2026-12-23T11:30:25.806625+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses Nintendo Switch Online",
-        "preco_de": null,
-        "preco_por": 1599.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FR6N4WWH",
-      "loja": "amazon",
-      "dado": "B0FR6N4WWH",
-      "msg": {
-        "id": 74810,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nBundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses Nintendo Switch Online\nR$ 1.599,00\nhttps://www.amazon.com.br/dp/B0FR6N4WWH?tag=bsc034-20\nJOGOS EM FAMÍLIA NA SALA DE CASA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/WJzAoop2XeN21iBpPappy_j33U3nNpq0AXfRezL11Bcj3BzEcogUlEF7rcBala1Qk1iQHdpZ85Myv14s7LQIivgKwL6uwIHPSni7V_ev3uExgv142m1peeiu3_s8_y1R10yP6O2iNybyBk4_99j7djyqHDCOPeCe7q_a81hwKa15h1nveOu8rQIISE944wpB8Gs_4jCdAojec66MdN5G4gQeIeBhpTOB1VLlDFnx_0u3hu0DHX9n88XiIRRopMmo27LLSU-8Z6KgEYMauZHfFQAhFx2GfVpqMYuKyFWcdknUztKxSX0VoOxPzKH8dhadoDdL2aHfsaGNdlGDrRuxgw.jpg"
       },
       "quando": "2026-12-23T11:30:25.806625+00:00"
     },
@@ -582,6 +539,49 @@
         "foto": "https://cdn1.telesco.pe/file/YH3mwM60ISPsnPSwxR-50WgrSboAWhmjbaVea6W-wOh1hwD98n6BZRsMMpIU2xDCV4au0AbDlXCYBJCVUdQY3j4ihlfqiIHohi1NiW5Mv5B5XgATuvbr4GM5_pm_uhXK9yREZim3vXwp9O67DUo_yWU-NU0hV5teapdZgfOyf3MfvSjfns0c0Ecqjmut_uliWd2NQdba6tftQha9j1G81aI44tA1jE2BqiHewwgnmTrZynnZzJXA9LZwDSTLDHvZk-5sAA81CVRGB6-ngqTYBFRHHMKf-poLvHY6qBJk7L0xUZQQW_VQMG_rC3K838422jpgc_lc80xZud2imkEEnA.jpg"
       },
       "quando": "2026-12-23T11:00:27.946835+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Vanish White Tira Manchas Líquido 6L",
+        "preco_de": 122.05,
+        "preco_por": 61.52,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FCQ3754R",
+      "loja": "amazon",
+      "dado": "B0FCQ3754R",
+      "msg": {
+        "id": 231810,
+        "canal": "lobaopromo",
+        "texto": "AQUELA CAMISETA QUE VOCÊ JÁ DEU COMO PERDIDA\n🧺\nVanish White Tira Manchas Líquido 6L\n💵\nDe R$ 122,05 por R$ 61,52 (-50%) à vista\n↪️\nSelecione Programe e Poupe no pagamento\n👉\nhttps://amzlink.to/az0b5YQD0j9eS",
+        "foto": "https://cdn1.telesco.pe/file/HYkuAjgD9KYYxfUvBWeXtgVoI8DbBaYY_txbc6mcCsUEz0FMITJshXP-p7suU0mWJKWDBDQ8Jdrm9AVYvKjouGM_wteqm5vqvvZOeLZqaW1sUkLPF3sdUcAQtabZV-kM0593YCuc6NVL6s3slhMHN3ClUqV6qqPPiVclQvMuqMf4rJoRlkt2i9rbOZB_uCUMsrvRRNCTADAWXobchaLdeQJv4jLhDMj39QMh9366G_ns0sKmXwcWJj_2k0WdaMse7RtGWWO3yjiZPQqOCd46YzYvxRXAAf56t3cJhuTsiYeuJbP9YU6_GiqT5lEdMTsXVho82OPDBhZT43fG2U3g8w.jpg"
+      },
+      "quando": "2026-12-23T11:40:21.294017+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 2 Trena 10m Profissional Fita Metrica Fluorescente Trava Aço De Alto Carbono",
+        "preco_de": 148.0,
+        "preco_por": 40.0,
+        "desconto": 73,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2090887253",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-10m-trena-profissional-fita-metrica-fluorescente-trava-aco-de-alto-carbono",
+        "MLB2090887253"
+      ],
+      "msg": {
+        "id": 507415,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 2 Trena 10m Profissional Fita Metrica Fluorescente Trava Aço De Alto Carbono\n❌\nDe: R$148,00\n✅\nPor: R$40,00\n🔻\n73% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2cgCBhC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/TPxilXQ6kEl1wGOuUYr3__tJg_epMSPP770ZCKWtOXkknFaihagkMUbUDHSFl6rOwCktrPjmNQULJTXnzFFI0meF_cenio8D-dMTMBbPZpbcELeJk6V8Iv55a5lRmQA6Mc5gHQHbDS2BPOn2RUtyBil5_Y782vfBN6R_hm5PKNxmqnQbUW81aDg_9mEyO9NiStPKlUXkP-6r-Jr6nQIuCi0P9PF6KtNFlHwcURHc7u_aPDKUHkQfW9stAK8XG9s0TJFRStyi8OQ1l0fSR5Ox34XLUZYDRLP-MyAKlm1XTTrhQZs_N82CFR6XTGfEn9SYKZhdUPGpMqBckBPVJHK22g.jpg"
+      },
+      "quando": "2026-12-23T11:40:21.294017+00:00"
     },
     {
       "dados": {
@@ -628,6 +628,29 @@
         "foto": "https://cdn1.telesco.pe/file/qenojWxttueCOgUeafRRvdmtE4qsE_XunYMGkyf3OMSxji9DGIzblkkBvxZS-mL-hZvldUPiccVEtUbn1AjoaFl16DRRh95-3TGQhAGFTEWFxLkAkCEuT3dAGY4Wbl4E8kbnhNIyjsA2Ka0rta-n04RYwyZbvTVJhMPsYjB2v-y5mKt9n8NQYBL83VcwKaN6yjYl8QbwK7h8MkHV6Puy3nIOZ3g1juslw_f04751zXl5zHFY_2xcwV1tziskmk9Uamv7HWHjGBAmhtwEONq7NF1wfnujDmG7i82zFiTQ0nIxEem2V7n7tO_G17NIUOzc9MxTaghPTA00LVhnimWEKQ.jpg"
       },
       "quando": "2026-12-23T10:40:21.356418+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina Monohidratada Growth Supplements 500g Sem Sabor",
+        "preco_de": null,
+        "preco_por": 64.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5177324326",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-monohidratada-500g-pouch-growth-supplements",
+        "MLBU5177324326"
+      ],
+      "msg": {
+        "id": 74814,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCreatina Monohidratada Growth Supplements 500g Sem Sabor\nR$ 64,90\nhttps://meli.la/1pZNa3W\nFORÇA EXTRA NOS TREINOS PESADOS\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/M76SOM1CuJtWkhYLBIcfzE1oMK-_LglGcZSCsykJ66zaUeXpz4miBVcycods6YQgrfHey0tWOKUEuOFlsa9Ck2BTWQCtK-oAuofdT6OJ_kGk4U7mAaEEzOPQib-VExYMsI_Ptt35qzSx4Mf46gbdKx_6NqDYRuQbmFxO0JGPfXFSj4jw2dP4U0WASvHCegHMj5okjCK2NtEssQcbY4-2CO3ZvJJniwLAlXGQAC0zgDkoLBGiOk1nYULqq1SxPMvNQpgVlKRJZKXtCjqgIy8dIwgDSARGgW8N0ldhRW5X540PcUVK_Cng_I_qE47xI6QUNuQ-Ws5_Pxo8h63GE3wltA.jpg"
+      },
+      "quando": "2026-12-23T11:40:21.294017+00:00"
     },
     {
       "dados": {
@@ -806,6 +829,26 @@
         "foto": "https://cdn1.telesco.pe/file/Af3-76sGWt1EEIpVLcZm2Vux8VyrrYVJ4hn8IEPifY9Ul1LtVj7z8YcucwMPWHQedVMXQFenbTDUcYmMQqMHWxopleuRVdIrzixUnCQIU0ms3PkW0x0iK9P5yZpw5Qy8ajVwpxRU70IHtEDmi9jiWNBkHZZiWzG2uIZLu6gshMA9NqrrApm1iddVAWWPnqsqFyVJoTyELrfaGer6dvHIV8clFZENayCWPPud_OF6SwLhBw_OqokLgcijvCvurx6JMXDKUNR_si96i1ZM_CAjeyzOC8TQw1BtioAZaEoFE_uA1PuNxSQ2bxi2sqtETudU8NnJ5yVn9eDowInCAX_24g.jpg"
       },
       "quando": "2026-12-23T11:20:46.672911+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses Nintendo Switch Online",
+        "preco_de": null,
+        "preco_por": 1599.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FR6N4WWH",
+      "loja": "amazon",
+      "dado": "B0FR6N4WWH",
+      "msg": {
+        "id": 74810,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses Nintendo Switch Online\nR$ 1.599,00\nhttps://www.amazon.com.br/dp/B0FR6N4WWH?tag=bsc034-20\nJOGOS EM FAMÍLIA NA SALA DE CASA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/WJzAoop2XeN21iBpPappy_j33U3nNpq0AXfRezL11Bcj3BzEcogUlEF7rcBala1Qk1iQHdpZ85Myv14s7LQIivgKwL6uwIHPSni7V_ev3uExgv142m1peeiu3_s8_y1R10yP6O2iNybyBk4_99j7djyqHDCOPeCe7q_a81hwKa15h1nveOu8rQIISE944wpB8Gs_4jCdAojec66MdN5G4gQeIeBhpTOB1VLlDFnx_0u3hu0DHX9n88XiIRRopMmo27LLSU-8Z6KgEYMauZHfFQAhFx2GfVpqMYuKyFWcdknUztKxSX0VoOxPzKH8dhadoDdL2aHfsaGNdlGDrRuxgw.jpg"
+      },
+      "quando": "2026-12-23T11:30:25.806625+00:00"
     },
     {
       "dados": {
@@ -1064,6 +1107,26 @@
     },
     {
       "dados": {
+        "nome": "► Clique aqui para comprar",
+        "preco_de": null,
+        "preco_por": 3035.08,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DXR7GNWJ",
+      "loja": "amazon",
+      "dado": "B0DXR7GNWJ",
+      "msg": {
+        "id": 74813,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nVALEU NATALINA\nR$ 3.035,08\nhttps://www.amazon.com.br/dp/B0DXR7GNWJ?tag=bsc034-20\nCONFIRA ESTA OFERTA\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/K2oxgpw0AMXp2e7YX403G1BP8yuBiGlrD2xsVEEW96zDavrCUhLGMpLH2XZ9PtKpGnd8Q-0cEimsbKYC6GFygJ4imGhg2jm3DacMjz_4AGvSrJXjI0Ri6Zx4OkPoI49_UbX4oAwVwO44WYWa__iO-7TWZq5tAv7Suvp5J5MybgYZNwTLj3NN-8PeEvyAo3SoXn18LhyPlfM8CSYwSaU8Dv2bOQtzw-O2dWCOhz7lupvcRGiNyvj5J8mub-6KPyLFJfWzSmbOJ2itjHwT_YsC7n7PDom-m9NU3IBBbBYv-Ket-kfhqkOWPX62HjgUVOq0zb8tYw2IXTNfOSJ5r7xB4A.jpg"
+      },
+      "quando": "2026-12-23T11:40:21.294017+00:00"
+    },
+    {
+      "dados": {
         "nome": "Peneira Dupla Camada Inox Apicultura Filtro Remove Impurezas",
         "preco_de": 123.0,
         "preco_por": 77.0,
@@ -1233,6 +1296,26 @@
     },
     {
       "dados": {
+        "nome": "Travesseiro Nasa Cervical Anatômico Ortopédico",
+        "preco_de": null,
+        "preco_por": 91.86,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BDZWR7NP",
+      "loja": "amazon",
+      "dado": "B0BDZWR7NP",
+      "msg": {
+        "id": 74815,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTravesseiro Nasa Cervical Anatômico Ortopédico\nR$ 91,86\nhttps://www.amazon.com.br/dp/B0BDZWR7NP?tag=bsc034-20\nACORDE SEM DOR NO PESCOÇO\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/aoiA7pcRBU7YB8pr1AXoChHaxmLx6dr24cBbB1sSQMJE2yNLeOmDppTHyTAqhS3RRwyMe3FpetNbWaF9Y_daUk8d7Y1evZQxvwNfsE2padBPM7OqScpHZZZ3e8JvSTIlDLhfwJLtDR8lo04Q7u63i298KeCycVmR57WP6moKihUhbB_1RRqUoKr81kHG1xxsuPvg-FULwfAh3PmylF8P6xY9FVTioj-wFYawPTySxjLhNz7mbak1n9M8rOFVGqdV2I2JSuFK_u6RPBkPsQuTZhs5KE3rajpQ3d_m9Qv_hs_MkJj6Hjt9JrU-W6-jG4IeF4wgDaFOonLxTJ6DrZq_9w.jpg"
+      },
+      "quando": "2026-12-23T11:40:21.294017+00:00"
+    },
+    {
+      "dados": {
         "nome": "Chinelo Adidas Lightshift (2 cores)",
         "preco_de": 249.0,
         "preco_por": 166.0,
@@ -1253,6 +1336,46 @@
         "foto": "https://cdn1.telesco.pe/file/uIPVn6o1GVKRNPTNTfkS5fDR7qg4jpEPkYounsmK4vSDVzCJibJ36-agY0ltOFcmnp2Nou2VUv2MLk2-ETI7m9pwbV9q7EiITVIIfmLZVnC2UXhTkOF56XWzNARoEt0cwxYoWPdYxiGkW5aUAsPX6Kd9p1s-dCsE_CzXoY1I4npVq8WibOPUkUjAgcNkUGs9Uwk86TWB8aGDeZzDXUPEDxOsWaBIsBGNnxj72DF8FC8wKrw06RdOWu6TvzQxqsj0WOTYtZue4euneJWY_cFx5PcHGQ_8bbwisWhpDVf0MsUuX8cSW3fUxO2pnxmlSA6JLY0ySwGrV86zOHkX1lWD7g.jpg"
       },
       "quando": "2026-12-23T10:00:25.470395+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Potes Herméticos de Vidro House Organizer 640 ml",
+        "preco_de": null,
+        "preco_por": 75.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FKD58HH5",
+      "loja": "amazon",
+      "dado": "B0FKD58HH5",
+      "msg": {
+        "id": 507410,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 10 Potes Herméticos de Vidro House Organizer 640 ml\n✅\nPor: R$75,99\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dUtzMUJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/W2eDM__VP75KQHaQxNwCgfQLQu9IqTx02JyQY8cxnNmHAc4X0ytHO34lxMzJqtxR4B3Oyify_hiqH8jlJr1_liEiyyDS2TOBiwYtOHTZBM5_IRRi9TsQ0JCbpEB5b3WvbQY1JKEHAtcpuqZYDQcwgOcxkZdLxtahNkbAaY4KlVc6m8zbWXWApnBFqTzRiNQ5Q9LJ1Rndvj1h_2gTCpTfaCfRe2yV6mKJZDGnlLitjUT7zMQXDAh0i_qiXu-lWKUerf78z0dlPtxrno8kXCNm7RS6QoLHHBBjRyvB-M7fBIZh96j2CAHu72sNuSqB-eyrdKqJaIs42-xhO6PKnRJyAg.jpg"
+      },
+      "quando": "2026-12-23T11:40:21.294017+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Escova Secadora Cadence Uau 4 em 1 Bivolt (ESC800)",
+        "preco_de": null,
+        "preco_por": 86.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D1GJJRFW",
+      "loja": "amazon",
+      "dado": "B0D1GJJRFW",
+      "msg": {
+        "id": 507412,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEscova Secadora Cadence Uau 4 em 1 Bivolt (ESC800)\n✅\nPor: R$86,00\n[no pix]\n🤏🏽\n[em até 3x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03s8fubt\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/evpaGJ7uzQQlVFnq2fjf7p5YNt5qXzO4GWHIVPKm1EV6wLahVIbUjnhtZLvlu3OPMp4siqAyyoiUqEsVsR2Sq8SwSqLWqdC046qEr5pE1FDLt9N8pKCGg-NYudcuhdQlR0FXQnfdyJAscai3e74-XnIj_EOEcvGgGKTgd2KI1vVFA4TBkhKTRJ98-__HI832GrVCBz9VAVNEN6fLmf_NQbci1CHRhHEUMnWLY9uc9fmtYMSsuo77dV_262l01wDpIS1o84_AzWfPCj1a47oXviU9IH6v3-X7DcUGtXUptIIHJBIU2kbfAPoqP5SMelKnt5bnjPlaH2Im2lmKHIb13g.jpg"
+      },
+      "quando": "2026-12-23T11:40:21.294017+00:00"
     },
     {
       "dados": {
@@ -2063,138 +2186,6 @@
         "foto": "https://cdn1.telesco.pe/file/Cwc6IAwtJdr0wyGWx7bcvEafYK5gzJFY6cOfnWc1sxOAwCTe1OBPa0F52X6NOo2YjDU_gANHaDJgYidI0EbJVUD98TYCGlLjJeRGd24WUJvRaoXpYyg7dRdPG2DV3L5FT4B_xo5zLNYifBV5Ii7wVHSzrTBwRNPKnoL3oQ5n2XDQ64g1zf5uyQejBQowO71PswWriV0JiLNyYfjk_a-QJ1k1xKqgoMrQu5JF2m-7WbovL3Myor3RGl8nSy4qJfiZPg4FTFaRxfbljj2mgtCs6rgzV35c2DDSBSP50ovrnet--bJeh0Fkq2U6Q4POiQFOxBK3XmnbTAC6vf6PbgWr2w.jpg"
       },
       "quando": "2026-12-23T10:40:21.356418+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Ar Condicionado Split HQ Inverter 18.000 BTU/h Frio",
-        "preco_de": null,
-        "preco_por": 2262.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23893631881",
-      "loja": "shopee",
-      "dado": [
-        "1388709282",
-        "23893631881"
-      ],
-      "msg": {
-        "id": 507395,
-        "canal": "ofertasdodia",
-        "texto": "💥\nAr Condicionado Split HQ Inverter 18.000 BTU/h Frio\n✅\nPor: R$2.262,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2BHR4Ums1U?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/80FEXJ6Imx?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/MsPzU9Lky3bP2UWjfgecDU0Po4X6pSDHa1UudGwpHE6djd04NI55StdDwaOl6Zcjm2AZ2AAlgbLSHS0DvqBxh6SYxu1zj8d6URdV1ckkl101H03m0jJE_-1xeA3lK9Ib1QQuY78H_9nEhLoiC3HkM9xGW2Mo_3WGp9YEAawQKSTxq7dKDXbXuoN7q5m2INXDwfuC5xxEkVfCqvpFgvF-EFwkLvQkKEq5UgJp-DEk1lKM6NOqjnmIDUEKUIAlUA-jomR6N_LpOlRmzbWmm43oPft5MPkJV3NQgeGwGzPw8S3V18aTXQJWYcdQK_N_VsORlrIs0PnNqvYNxic0R7I9bg.jpg"
-      },
-      "quando": "2026-12-23T11:20:46.672911+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Máquina de Lavar Colormaq 13kg com Turbo Lavagem e 16 Programas Branca Lca13abranac 127v",
-        "preco_de": null,
-        "preco_por": 1250.65,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HJTHSTWH",
-      "loja": "amazon",
-      "dado": "B0HJTHSTWH",
-      "msg": {
-        "id": 241055,
-        "canal": "grupotempromo",
-        "texto": "13KG de capacidade!\nMáquina de Lavar Colormaq 13kg com Turbo Lavagem e 16 Programas Branca Lca13abranac 127v\n🔥\nR$ 1.250,65 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/zhqPS8S6nx",
-        "foto": "https://cdn1.telesco.pe/file/cPk66AI3bivSz7r5VQ7pCVg-pPgoQJEyh6-yaW7U4WwAgc-Pul3p1E6y4hP1ny9XIFaiEMG8CnGc-05Z4aOnIfN0qrfGh_LK6Op7FOHOGEcxQfr3uXUlcVhmGuQB2Cayt4FRm8-EAAqpka88mZW9n2nqnJWJcI4ItV_IImTFGfepRZtChdS_Ov9QcYSbczWb8ol0_kEkHdC8eJlmVEFF5mrzumeMBUwlEPk7cHdmASk2v8lBOPv8Mlvn9tByz8yhBLNufTYPwhOnwaHm6FdOMsbRtEQ4kcQF476h88hnhFytQk81E-Q5VZhm07l7xk170OhemT5r6A0vpQOFx8NQpg.jpg"
-      },
-      "quando": "2026-12-23T10:50:41.121852+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Pijama Americano 3 Peças: Camisa Botões Calça Short",
-        "preco_de": null,
-        "preco_por": 71.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5703663140",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-pijama-americano-3-pecas-camisa-botoes-calca-short",
-        "MLB-5703663140"
-      ],
-      "msg": {
-        "id": 507352,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit Pijama Americano 3 Peças: Camisa Botões Calça Short\n❗\n✅\nPor: R$71,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/14iJEU4\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/cIfAlvmyjyHViYrlRtB3d7WEWpHCkH3rI8UgdqpEqm4tDCAPd6AXN2r8QXIBaqOX9GwVJI5wTwCj3ImXBpIVbjhUK046IulF-K3aIovpl9OeUOhrQeAg0tfsf_DaLGsvtoP7QAFm9oPF0lyVZTGUGM2vg2LNlNnKp36HSgK2RFCea-X8dka_sjgl1fsJCq7wfn5N94JcNyrO8RJ1RIwHBb9efr8ShiYgdL6Zp9l6xIjBf1MQvFAP1Ig7CYOiJh8CHnEv-N9oC90ABVlvsvGc_hxWeiySjs84jidc5IjCZ1CC8z8U-50_dbBHLnzqh7OhnbtfE1r_stlEWCyx5Idqpg.jpg"
-      },
-      "quando": "2026-12-23T09:00:28.343204+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 2 Poltronas Decorativas Opala Arapongas",
-        "preco_de": 499.0,
-        "preco_por": 399.0,
-        "desconto": 20,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB43995592",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-poltronas-decorativa-opala-arapongas-decor-para-quarto-sala-de-estar-cor-marrom",
-        "MLB43995592"
-      ],
-      "msg": {
-        "id": 507368,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 2 Poltronas Decorativas Opala Arapongas\n❌\nDe: R$499,00\n✅\nPor: R$399,00\n🔻\n20% de desconto\n🎟\nAplique o cupom abaixo do produto:\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1sAR6wR\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/QEhv9dtIAn695neahPfaL-ln6OBtoicPfqcO1X9I8LMES2FEKbAFdrcFR13VnEX2ivTWCCAusnUIvOat79RMnabINBtyxFykkvcDslDGc5XNZ7C42NWM2kuht2J_NKJdnGWJIM--pRVeIQdbk4YFX1v0-YvuFcxpXe5_AfquACMQfrTiSMBe_dUn_7r-3-TI4MIqIgvqrL4Aq9IQqL7LEpDF_Y-UkZH4AJr7HqPOpmMXJA8b1Jk76gfzGFXiCPeVziB_Ab5EpGSXA1SL8PL8HUFtcFZuOP1u2aVfhao2J_pcRyoWG_RENxjmaePDv6612-9T87Ev4U0UxiZ-hy1HZw.jpg"
-      },
-      "quando": "2026-12-23T10:40:21.356418+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Microfone Sem Fio Dinâmico Le Son LS902 PRO UHF 660-690MHz",
-        "preco_de": null,
-        "preco_por": 356.15,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB15157108",
-      "loja": "mercadolivre",
-      "dado": [
-        "microfone-sem-fio-dinamico-le-son-ls902-pro-uhf-660-690mhz",
-        "MLB15157108"
-      ],
-      "msg": {
-        "id": 74800,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMicrofone Sem Fio Dinâmico Le Son LS902 PRO UHF 660-690MHz\nR$ 356,15\nhttps://meli.la/29xmPg6\nMICROFONE SEM FIO PRA CANTAR SEM FIO NO PÉ\nQuartou com economia! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/CDoUO_da4eNYU1OlMGDjWsBRKtmCnd74nILRjjwGUT9ceNNamM4bKDR6RMJV-8ooQVXJNFg_tTuLqeVW1fm-RE6EXSH34AEpPS9y02_k-99Fi-46IFcPqRxvM7gC6kl3kUebM5ls6w8rdU6YTyYQsQHllXux56pJ5HzEUFHaMfDdPxkycJCRjTzUJJ8pO5Mxkt4LSKejaF4_TTrpc1p0CtxCrrcq22KmCj_ZTmSzWDR138a1owjnmgaNcQdxHs-_14kPIfzWipecCxj5qzP7_L1gIwCVPW-WETAj8cahkd7-0zmItb9lB44_8-uC57X4Dfhogtmpin9cWohzx3GJTg.jpg"
-      },
-      "quando": "2026-12-23T11:10:19.840114+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Ar-Condicionado Split HW Inverter Daikin Full 24.000 BTUs R-32 Só Frio 220v",
-        "preco_de": null,
-        "preco_por": 5837.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FD5DQVDC",
-      "loja": "amazon",
-      "dado": "B0FD5DQVDC",
-      "msg": {
-        "id": 507394,
-        "canal": "ofertasdodia",
-        "texto": "💥\nAr-Condicionado Split HW Inverter Daikin Full 24.000 BTUs R-32 Só Frio 220v\n✅\nPor: R$5.837,00\n[no pix]\n🤏🏽\n[em até 12x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0gVCulBm\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-23T11:20:46.672911+00:00"
     }
   ],
   "fila_postados": [
@@ -2280,7 +2271,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "amazon:B0FP8KDP36": "2026-12-16T11:40:19.004674+00:00",
     "ml:MLB22640554": "2026-12-16T12:20:20.174710+00:00",
     "ml:MLB75638608": "2026-12-19T15:20:27.483944+00:00",
     "ml:MLBU3934465368": "2026-12-16T13:40:29.133844+00:00",
@@ -2604,7 +2594,8 @@
     "ml:MLBU5467617819": "2026-12-23T10:20:22.374292+00:00",
     "ml:MLB72199856": "2026-12-23T10:40:21.356418+00:00",
     "amazon:B00C80O8AS": "2026-12-23T11:00:27.946835+00:00",
-    "ml:MLBU3789770770": "2026-12-23T11:20:46.672911+00:00"
+    "ml:MLBU3789770770": "2026-12-23T11:20:46.672911+00:00",
+    "shopee:42363772189": "2026-12-23T11:40:21.294017+00:00"
   },
   "threads_postadas": [
     "t01",
