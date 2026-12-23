@@ -12,10 +12,10 @@
     "ofertasdodia": 507289,
     "cupomorg": 612,
     "tudonapromo": 116125,
-    "promodeal": 74770,
+    "promodeal": 74771,
     "grupotempromo": 241037,
-    "grupodepromocoes1": 205609,
-    "lobaopromo": 231610
+    "grupodepromocoes1": 205610,
+    "lobaopromo": 231617
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -65,7 +65,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-18T20:50:29.420896+00:00",
@@ -398,7 +397,8 @@
     "ml:MLB25469678": "2026-12-23T01:00:24.243117+00:00",
     "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
     "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
-    "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00"
+    "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
+    "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -448,7 +448,7 @@
       "desde": "2026-12-10",
       "lidas": 4640,
       "aprovadas": 2678,
-      "postadas": 174
+      "postadas": 175
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -458,8 +458,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5034,
-      "aprovadas": 2951,
+      "lidas": 5035,
+      "aprovadas": 2952,
       "postadas": 36
     },
     "grupotempromo": {
@@ -470,23 +470,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5489,
-      "aprovadas": 2909,
+      "lidas": 5490,
+      "aprovadas": 2910,
       "postadas": 126
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 7985,
-      "aprovadas": 3982,
+      "lidas": 7992,
+      "aprovadas": 3988,
       "postadas": 291
     }
   },
-  "ultimo_post": "2026-12-23T02:00:23.293991+00:00",
+  "ultimo_post": "2026-12-23T02:20:23.238338+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "amazon",
       "categoria": "churrasco"
@@ -494,32 +490,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Coqueteleira Shaker Dark Lab 600ml",
-        "preco_de": 39.0,
-        "preco_por": 19.0,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB37809946",
-      "loja": "mercadolivre",
-      "dado": [
-        "coqueteleira-shaker-academia-bpa-free-600ml",
-        "MLB37809946"
-      ],
-      "msg": {
-        "id": 507284,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCoqueteleira Shaker Dark Lab 600ml\n❌\nDe: R$39,00\n🟢\nMenor preço dos últimos 22 dias\n✅\nPor: R$19,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1yzSRoP\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/r9OYQD5C1xy7_LDg2TxUQbYop5AsOdozw9EPwgenbJuzM8eoenkpv52AVcEFFVNZvz9xcsg6oAbkisZmrVXkEeW9HA4cEipNgCF3ZoC2w6vOGzDvpSfB8KfRcclE9L9GPgJc6SkFBA0Yn5aVoINYGOLBix0KJ8j-HAtbWkU0WQxmKclIlnWROLAyG8r9SyE-TkBCjrQ5nI37BCRtq5EDF47I74Rz3YfM4dfrD47Vv5-Avgz8-GdmUwTBRH23SPUftd-60PT0WH5KHeAXVcSM5a9NGfCov8VMihbdaFD7DyndkuZHJESqg_eis4f4aIf1WYU2t64L-zc636inAGcVKQ.jpg"
-      },
-      "quando": "2026-12-23T02:00:23.293991+00:00"
-    },
     {
       "dados": {
         "nome": "Soldiers Nutrition Creatina Monohidratada 500g",
@@ -585,23 +562,46 @@
     },
     {
       "dados": {
-        "nome": "521 peças para recriar o exato tamanho de um Game Boy tijolão. Incluir telas simulando os jogos Zelda: Link's Awakening e Super Mario Land ou ainda a tela de abertura Nintendo",
-        "preco_de": 559.0,
-        "preco_por": 329.0,
-        "desconto": 41,
+        "nome": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
+        "preco_de": 238.0,
+        "preco_por": 138.0,
+        "desconto": 42,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0DX3J6MT7",
-      "loja": "amazon",
-      "dado": "B0DX3J6MT7",
+      "chave": "ml:MLB51189130",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-lattafa-asad-eau-de-parfum-100ml-masculino-versao-importada",
+        "MLB51189130"
+      ],
       "msg": {
-        "id": 507061,
-        "canal": "ofertasdodia",
-        "texto": "💥\n521 peças para recriar o exato tamanho de um Game Boy tijolão. Incluir telas simulando os jogos Zelda: Link's Awakening e Super Mario Land ou ainda a tela de abertura Nintendo\n❌\nDe: R$559,00\n🟢\nMenor preço dos últimos 18 dias\n✅\nPor: R$329,00\n🔻\n41% de desconto\n🤏🏽\n[em até 6x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B095fGK6X\n🇧🇷\nLEGO Game Boy via Amazon\n🇧🇷\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/gyPrrntarRlVlu2K_fiHHKWDy05j0Uh3zOE06ZCb2B6HX2A8kfIamibeyjupjznwRzGFsjGELjKJNvyTZCKu26BAbAlywI_Fj_ECaO4fkMUTmk8xu4ZZKzKJQzIrKsyx3Ba5y-oOk9ff2cIHy5Ylg9M7rSLnbPKrY4TdAYbLs_tDcajAzT1jHp3nDvkLleDeE9AdMWe-BNlmaR5lqU0cdVtjIn4c4eV44iX4NRQmYpCYbGGcRosVkulB6Zx4c9yGrkDToArYfXTQpG2r669YrLjQnNd-9Q9p_wzZOgmlfcai0-62tYlfSQc18ZMudEM5k9VvjpKG-KpoFnJ9a8v7WA.jpg"
+        "id": 231614,
+        "canal": "lobaopromo",
+        "texto": "ESSE É O CHEIRO DO LOBÃO\nPerfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada\n💵\nDe R$ 238 por R$ 138 (-42%)\n👉\nhttps://meli.la/2JQ58u1",
+        "foto": "https://cdn1.telesco.pe/file/aNsxw1oZKcXIB7frM3FRalnjzw8QdVCSpKTyCzutnboagh-k-3LQADo8NToF628OnvMVb3oymS_liEwcz3pvWKUipTZMynn-uYv60UUF5yK1CAXP9QG7GKKzIqhrMCmva-GTbPJpifaLJAJT5_DZ9-Yh8DtwDimakPV3_P5SAjvZwbyQN_dKFFKutIwUDlP_PYkf0Qu4pdXVGsVhBCpNNlKbtF47esYUzLs_78wp7-F3dFCPk0zdqAchyRGAzlgNjqEYHyLNc0mI3HAG_guLcflu16icJW7OQ1lAI7sz5iS8gedTEqZvUp2iUfbIa-L4CXpchPfo9-X9rU39BSDLOg.jpg"
       },
-      "quando": "2026-12-22T20:10:20.033480+00:00"
+      "quando": "2026-12-23T02:20:23.238338+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Teclado e Mouse Sem Fio, Bluetooth ABNT2, Recarregável USB-C",
+        "preco_de": null,
+        "preco_por": 85.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FBQ8KJ5M",
+      "loja": "amazon",
+      "dado": "B0FBQ8KJ5M",
+      "msg": {
+        "id": 205610,
+        "canal": "grupodepromocoes1",
+        "texto": "⌨️\nTeclado e Mouse Sem Fio, Bluetooth ABNT2, Recarregável USB-C\n💰\nR$ 85\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n⌨️\nCompre aqui:\nhttps://cacadordelinks.com.br/p/76tk6m75\n⏰\nNa nossa conferência às 23:07 estava esse preço. Pode variar por conta, região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/Ha0vyjo6PUbBBCCs5aJKJdHhYnEj4Z6OSrXy2-W0ScRK1cVyt5yzYYS98sVxRR4Xd-XWfnQKWBo0IkuZtEIOPAoTg4_z52VKapmjMhX9c8wFmhdmGt75un8PlwiLfrlquaqDx1kqJWne9OIdf2Adqrgt4Cp2EvKdKeNf0NoaNlv8Y6Eq-7Y4ZTH_bb2KnMxEYskLj_ch4pbyPSkxlwzuCZGbQfnKeqiS6gWDgONA9j6hIs0wYtn13NmIUZSswZiYM7nvvMgbpxhV_W1Jp8lr_q5e0KX1khHNSLLsyx6qoBIT47mM4ClIyex0PRgEbZjhsF6Ep2mj7ngYKWF6qU1tOA.jpg"
+      },
+      "quando": "2026-12-23T02:20:23.238338+00:00"
     },
     {
       "dados": {
@@ -622,6 +622,29 @@
         "foto": "https://cdn1.telesco.pe/file/kaDWMqHmMhcBcLFhPdUUmEr7xvhT0TRBcfvb6y87tDGgJqGgD7MMp4wNFO9l4uJtoPWZaWC8qOP7BT5PIh6UBOYb3Pd1WvreQC8NIiTi6K5CWWWgcNDNuZEl6S9qJ3ffp1-f1TP8U7BbNF7m_5FqKQdd-XMjJ3NThSsRVwlYEfRIsMYikLKQvf0d8dTm5YUv2IwExmrV--vKXPQhn5KNSeLjAzOJjuRGIIUc_0AsLbnTjb4Omz-ff9JAAEC_Z3wcKHIaaA9ZRU5PhVw2xAlOgVanwdagBQEm7GBP797CYiCIZ0mnHBjYaRzaBgNgaOFrmLjWGhnP-4KrXXpC7drBCw.jpg"
       },
       "quando": "2026-12-23T02:10:18.188585+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+        "preco_de": 99.98,
+        "preco_por": 39.99,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:46360468172",
+      "loja": "shopee",
+      "dado": [
+        "408653169",
+        "46360468172"
+      ],
+      "msg": {
+        "id": 205571,
+        "canal": "grupodepromocoes1",
+        "texto": "NÃO MARCA BOBEIRA!\n🔥\nKit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha\n💥\nde:\nDe R$ 99,98\n💰\nPor:\nR$ 39,99\n> COMPRE  AQUI ↓\nhttps://s.shopee.com.br/9fNRnWj3ky?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/JF38QuBj3Tkq9KbpT5cN130WSCaQI4xKbOGyJUB7-M0Rvhay32OtVd-aaSR8MMa5_GAPM4DULQ4mUV54_atPz-UJdtKUXX5dYiU1F1ElwjGwcEdm6mh3_HmjLn96yuEPg_fIEySPh0FPZQwmmBA8SJfj0mwOG8QVjkIbNszVPa7zyj931Ft--Uy7PegdEhKlfLBwUrxflxUXYIQaN-NK6A3sjqa9NJrQZxPNrynReB2_Q82LojZNfj_XdQVhmW4SkXj9Ur_YGOh5UfbZjkKpGJ2zBPOhZpXqw7WraOVTv-kIIljjG9OT9s9aR-yF_D13ff8Wsorl-cejEkNKevCHHw.jpg"
+      },
+      "quando": "2026-12-23T00:20:21.736542+00:00"
     },
     {
       "dados": {
@@ -668,29 +691,6 @@
         "foto": "https://cdn1.telesco.pe/file/JpOdJcvzQ33-EsxvjqdYLJyaw1YKSd3OWuh9cHeX_TCiOppYwRnjouCHeu5KQcrO8ZizktncCFPamD0b0y-xJzXD-lQGS5B1QoVoZMgtQekTgdrT3IzoNEg4EMx-bfbp0xz7OYAr4HDXmhfb7wh5KugMfkjNcCDAUUOjaprzGDvPXQ6_h8dn8tDQlf4FpC0x-U8tHTDb5AI6i91aCTaYfNfzN6DMwBTXUrLND3MnYjMwrP1grQ0rqFd_AwZ3RReogHTKCheKtQu5NvDYjWDYAYhsOwBTKORhZxfLXjSgT28ge060LZnowaHbEOpI9AU5UCXXzCyQO7kLnKbk-2xvdw.jpg"
       },
       "quando": "2026-12-23T01:30:21.900906+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
-        "preco_de": 99.98,
-        "preco_por": 39.99,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:46360468172",
-      "loja": "shopee",
-      "dado": [
-        "408653169",
-        "46360468172"
-      ],
-      "msg": {
-        "id": 205571,
-        "canal": "grupodepromocoes1",
-        "texto": "NÃO MARCA BOBEIRA!\n🔥\nKit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha\n💥\nde:\nDe R$ 99,98\n💰\nPor:\nR$ 39,99\n> COMPRE  AQUI ↓\nhttps://s.shopee.com.br/9fNRnWj3ky?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/JF38QuBj3Tkq9KbpT5cN130WSCaQI4xKbOGyJUB7-M0Rvhay32OtVd-aaSR8MMa5_GAPM4DULQ4mUV54_atPz-UJdtKUXX5dYiU1F1ElwjGwcEdm6mh3_HmjLn96yuEPg_fIEySPh0FPZQwmmBA8SJfj0mwOG8QVjkIbNszVPa7zyj931Ft--Uy7PegdEhKlfLBwUrxflxUXYIQaN-NK6A3sjqa9NJrQZxPNrynReB2_Q82LojZNfj_XdQVhmW4SkXj9Ur_YGOh5UfbZjkKpGJ2zBPOhZpXqw7WraOVTv-kIIljjG9OT9s9aR-yF_D13ff8Wsorl-cejEkNKevCHHw.jpg"
-      },
-      "quando": "2026-12-23T00:20:21.736542+00:00"
     },
     {
       "dados": {
@@ -906,6 +906,26 @@
     },
     {
       "dados": {
+        "nome": "Protetor Solar Facial Nivea Sun Antissinais FPS 70 40ml",
+        "preco_de": 50.0,
+        "preco_por": 20.54,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BD6755LC",
+      "loja": "amazon",
+      "dado": "B0BD6755LC",
+      "msg": {
+        "id": 231543,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE QUER ENVELHECER DEVAGAR\n🧴\nProtetor Solar Facial Nivea Sun Antissinais FPS 70 40ml\n💵\nDe R$ 50 por R$ 20,54 (-59%)\n↪️\nDesconto de 15% na finalização\n↪️\nSelecione \"Programe e Poupe\" no pagamento. Cancele quando quiser\n👉\nhttps://amzlink.to/az075WjfTVTWC",
+        "foto": "https://cdn1.telesco.pe/file/HtkYKCDay-4Aj6gHuCQUvQR-YHWJzA6IQiw-p8OPnA7sIWQ1F7reHEfrXttRcW4vKMAozhzUJxpnRmnQqz_6A4NY-qmmI8XtmiaphKLqphk6R9JIrHuDGV3GbhHRoCjfH-50TtmystUd7OqGCXnSE8DTODaCdp6P2Uupd0FPUiBQ4cD6YhEWMYgfSZ0kYhHtVQpo6uI__f7LCmcIHtAMd4N8Sk_dVSbpvmB4xOTVpbSfN9VfzYvK8FavAZfHbt2oCZ50HHKqJx-7JAL5FH1PCBdGdMOC5iCL7kST80oEvbmrhhpPDP1oV3j2J4HKgsoFzP3q8L980W1nsleUmJVQig.jpg"
+      },
+      "quando": "2026-12-22T23:10:23.232966+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jogo de 2/4/6/12 Taças de Vidro Diamond Transparente Ambar Furta Cor Verde Azul Borda Dourada 330ml",
         "preco_de": 72.8,
         "preco_por": 32.03,
@@ -926,26 +946,6 @@
         "foto": "https://cdn1.telesco.pe/file/Ea1W0SfbVQwqGBKjzPOWKu6A1SAr1l8zqa8dCOG85sP0M6Xr590CNqnVKYhnmIPTHSpIdTeYCauVmlszFkv5PACsVBEIz5XLSjjZMnEPreOUm3MQ_OQTSr-kBjEItm7GTA6D3s_rkpj4FqF_DNwqs5EEh5HLHUTZWNcxGdA3ZhbTH8ahaBhe3dXE-eb2sH2fKhhi22dvLhXoTifcgodS9TmaMivSUoQNYA8AH9QyKHJXUJ_vSNhmlhVVA58K_H75Id_4mEONhV7taMZ5vP0TcErks0EDVMedkRQQQ-dvMZUUX42dP2EqHiePPNv9ze4LnuzMmTY9wPCrK5lz3M7keA.jpg"
       },
       "quando": "2026-12-23T00:20:21.736542+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Protetor Solar Facial Nivea Sun Antissinais FPS 70 40ml",
-        "preco_de": 50.0,
-        "preco_por": 20.54,
-        "desconto": 59,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BD6755LC",
-      "loja": "amazon",
-      "dado": "B0BD6755LC",
-      "msg": {
-        "id": 231543,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE QUER ENVELHECER DEVAGAR\n🧴\nProtetor Solar Facial Nivea Sun Antissinais FPS 70 40ml\n💵\nDe R$ 50 por R$ 20,54 (-59%)\n↪️\nDesconto de 15% na finalização\n↪️\nSelecione \"Programe e Poupe\" no pagamento. Cancele quando quiser\n👉\nhttps://amzlink.to/az075WjfTVTWC",
-        "foto": "https://cdn1.telesco.pe/file/HtkYKCDay-4Aj6gHuCQUvQR-YHWJzA6IQiw-p8OPnA7sIWQ1F7reHEfrXttRcW4vKMAozhzUJxpnRmnQqz_6A4NY-qmmI8XtmiaphKLqphk6R9JIrHuDGV3GbhHRoCjfH-50TtmystUd7OqGCXnSE8DTODaCdp6P2Uupd0FPUiBQ4cD6YhEWMYgfSZ0kYhHtVQpo6uI__f7LCmcIHtAMd4N8Sk_dVSbpvmB4xOTVpbSfN9VfzYvK8FavAZfHbt2oCZ50HHKqJx-7JAL5FH1PCBdGdMOC5iCL7kST80oEvbmrhhpPDP1oV3j2J4HKgsoFzP3q8L980W1nsleUmJVQig.jpg"
-      },
-      "quando": "2026-12-22T23:10:23.232966+00:00"
     },
     {
       "dados": {
@@ -1078,29 +1078,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Converse Feminino Chuck Taylor Curto",
-        "preco_de": 239.0,
-        "preco_por": 144.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3885823857",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-converse-feminino-chuck-taylor-curto",
-        "MLBU3885823857"
-      ],
-      "msg": {
-        "id": 231555,
-        "canal": "lobaopromo",
-        "texto": "NO PRECINHO PRA ELAS\n👟\nTênis Converse Feminino Chuck Taylor Curto\n💵\nDe R$ 239 por R$ 144 (-40%)\n🎟️\nCupom: Resgate 20% OFF em Converse\n👉\nhttps://meli.la/1UZwVNs",
-        "foto": "https://cdn1.telesco.pe/file/kJEvQSgQbYdFfbDB2wsttVrMDwMe0yCx8yJ8B03mRlLEyEpFvGP5xmfj08VaOalInUW72Ncyr9GQxpPUjF7NtDXjZy78uBe1ofgJ-c7bqDJjIWNAtOjDkmtqMFZhqpfSByFBfD6Pc-KoGuv70084_T1sAfBgU3yegQUctR4AE4nMK05ZmItdwKD6xvCPwo-v_R-I_yPvqHdLYPA0n2E9yhI5PCTtvqKkD5dIO9kH5eZmbHZFA9jKCtNWg1yMwofNpnhTzyPWwGO3gDO7FrWwGUKKO8F3rh_xU8HVzoaybbIpn2T7yYiYI_vbn2M6O_2D4niP9qSYLAcjyMRd6R3iwA.jpg"
-      },
-      "quando": "2026-12-22T23:50:21.506138+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit Teclado e Mouse AOC KM460 USB 1200DPI",
         "preco_de": null,
         "preco_por": 89.41,
@@ -1121,6 +1098,29 @@
         "foto": "https://cdn1.telesco.pe/file/lk83pTxWgxOnOKwnGXsV0JUAKxWg4Z1obubqlbriqFx7uDLt_-c0k-h30Qmofy1wIJn9DLSuGyvlvPVCxpWQnimgb8_heH2S3tlT-2ktyAmXmxa81J8UZ4KsBk-nJR1RG3_c2YdRIOcsh0gmU2h-oaakMsgMQE6NNBNjswVZ1I6lTbcNnY5tqYuhJLttPgrsFnj1fMn-Hqh2E09gpbz-TFj0eqZ8EwBu1qsC0IP0jXtMZQ7zjzCDR4a_Iq9VBDTALEWJPAMhyQ_uozQZikBIf-HBcDf4Jtf6YckrqGCLaYEuEfMzGFMt6idW2nWFSGQYhN_PoOzfBR0Lds7_-MqLlg.jpg"
       },
       "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Converse Feminino Chuck Taylor Curto",
+        "preco_de": 239.0,
+        "preco_por": 144.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3885823857",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-converse-feminino-chuck-taylor-curto",
+        "MLBU3885823857"
+      ],
+      "msg": {
+        "id": 231555,
+        "canal": "lobaopromo",
+        "texto": "NO PRECINHO PRA ELAS\n👟\nTênis Converse Feminino Chuck Taylor Curto\n💵\nDe R$ 239 por R$ 144 (-40%)\n🎟️\nCupom: Resgate 20% OFF em Converse\n👉\nhttps://meli.la/1UZwVNs",
+        "foto": "https://cdn1.telesco.pe/file/kJEvQSgQbYdFfbDB2wsttVrMDwMe0yCx8yJ8B03mRlLEyEpFvGP5xmfj08VaOalInUW72Ncyr9GQxpPUjF7NtDXjZy78uBe1ofgJ-c7bqDJjIWNAtOjDkmtqMFZhqpfSByFBfD6Pc-KoGuv70084_T1sAfBgU3yegQUctR4AE4nMK05ZmItdwKD6xvCPwo-v_R-I_yPvqHdLYPA0n2E9yhI5PCTtvqKkD5dIO9kH5eZmbHZFA9jKCtNWg1yMwofNpnhTzyPWwGO3gDO7FrWwGUKKO8F3rh_xU8HVzoaybbIpn2T7yYiYI_vbn2M6O_2D4niP9qSYLAcjyMRd6R3iwA.jpg"
+      },
+      "quando": "2026-12-22T23:50:21.506138+00:00"
     },
     {
       "dados": {
@@ -1299,29 +1299,6 @@
     },
     {
       "dados": {
-        "nome": "Kit com 10 cuecas boxer de algodão, modelo masculino adulto, marca Mash (tamanhos do P ao GG)",
-        "preco_de": 330.0,
-        "preco_por": 125.0,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-1931982151",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-com-10-cuecas-boxer-algodo-cotton-masculina-adulto-mash",
-        "MLB-1931982151"
-      ],
-      "msg": {
-        "id": 507266,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 10 cuecas boxer de algodão, modelo masculino adulto, marca Mash (tamanhos do P ao GG)\n❌\nDe: R$330,00\n🟡\nPreço comum. Já esteve R$125,00 em dez\n✅\nPor: R$145,00\n🔻\n56% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1v2HWvu\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/LB921BoeO41amA3lKVnWtZgSI5-VSJfGEViMCA6jNsInAF7-IRn-7zHngyf8dGVnVimRk2ILlcX6auLhZr-bFT8zz1kOzkLXN7LWlYmFc3O_mceDAANbqJgrtKcm8RhmwzMIvUcmeUmx86Qu84Ni_8OeeLWmzui6U1xQyi4JDhckBk8y7pKMPk7lTbn9wf6Pgy_8tJDEarGexO-wV9Wl7mkIhdceg7oVCKSikA9u1tuTlh371aO7o1gqNC2DxoTve90EHvCH8Klc1520hZ4Vg_0y0lAjvQV-rMZG5g6PXH-RuN-VRMKAQXwhuxA6DIVhp2QCdfq9jwd2xt5mfjItTw.jpg"
-      },
-      "quando": "2026-12-23T01:30:21.900906+00:00"
-    },
-    {
-      "dados": {
         "nome": "Conjunto Marinex Kit   Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno",
         "preco_de": 199.7,
         "preco_por": 79.88,
@@ -1345,23 +1322,26 @@
     },
     {
       "dados": {
-        "nome": "DualSense Sony sem Fio - Resposta Tátil e Gatilhos Adaptáveis",
-        "preco_de": null,
-        "preco_por": 372.89,
-        "desconto": null,
+        "nome": "Kit com 10 cuecas boxer de algodão, modelo masculino adulto, marca Mash (tamanhos do P ao GG)",
+        "preco_de": 330.0,
+        "preco_por": 125.0,
+        "desconto": 62,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0FY6X2XXY",
-      "loja": "amazon",
-      "dado": "B0FY6X2XXY",
+      "chave": "ml:MLB-1931982151",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-com-10-cuecas-boxer-algodo-cotton-masculina-adulto-mash",
+        "MLB-1931982151"
+      ],
       "msg": {
-        "id": 16187,
-        "canal": "achadosdotb",
-        "texto": "🎮\nDualSense Sony sem Fio - Resposta Tátil e Gatilhos Adaptáveis\n📉\n25% OFF\nR$ 372,89\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/id5\n✨\nResposta tátil imersiva\n✨\nGatilhos adaptáveis para maior realismo\n✨\nMicrofone integrado para chat\n✖️\nBateria com duração limitada\n✖️\nPode ser caro comparado a outros controles",
-        "foto": "https://cdn1.telesco.pe/file/FtG_RRJo-vUXohAlTQr2X1DTzW89KLxS9v4iGc4yBlx-BDUCp1SPo9fh5LywW2_ar6SbOLLix2U79hGVK_eoSo_2YfAS8pe6f41PbBkfKip4VH_zmsfVHlM7jlxsHeETBnnXprPR163R4l2aQv_egYmc_wj60ZLSIF9XgXgXYi3YmljLPQlwiBg3D-4mk0QKbMBvLWWitHJPAzkj7glZoKWl819HG_-OvVtoXhG68cRjJdWQoBgLizUR0DDtOx-Of7GY_zfhlIxkX4vlUPLSAvkFRb1Iorklk-K1ZmsVmIwH8lGeh35vgpJFnq-3opYPYDH2McWf_JL3ehA9pCpHRQ.jpg"
+        "id": 507266,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 10 cuecas boxer de algodão, modelo masculino adulto, marca Mash (tamanhos do P ao GG)\n❌\nDe: R$330,00\n🟡\nPreço comum. Já esteve R$125,00 em dez\n✅\nPor: R$145,00\n🔻\n56% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1v2HWvu\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/LB921BoeO41amA3lKVnWtZgSI5-VSJfGEViMCA6jNsInAF7-IRn-7zHngyf8dGVnVimRk2ILlcX6auLhZr-bFT8zz1kOzkLXN7LWlYmFc3O_mceDAANbqJgrtKcm8RhmwzMIvUcmeUmx86Qu84Ni_8OeeLWmzui6U1xQyi4JDhckBk8y7pKMPk7lTbn9wf6Pgy_8tJDEarGexO-wV9Wl7mkIhdceg7oVCKSikA9u1tuTlh371aO7o1gqNC2DxoTve90EHvCH8Klc1520hZ4Vg_0y0lAjvQV-rMZG5g6PXH-RuN-VRMKAQXwhuxA6DIVhp2QCdfq9jwd2xt5mfjItTw.jpg"
       },
-      "quando": "2026-12-23T02:10:18.188585+00:00"
+      "quando": "2026-12-23T01:30:21.900906+00:00"
     },
     {
       "dados": {
@@ -1684,6 +1664,26 @@
     },
     {
       "dados": {
+        "nome": "NIVEA MEN Desodorante Antitranspirante Roll-on Deep MaxxTech Carvão",
+        "preco_de": null,
+        "preco_por": 7.57,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DDVVK9R9",
+      "loja": "amazon",
+      "dado": "B0DDVVK9R9",
+      "msg": {
+        "id": 231616,
+        "canal": "lobaopromo",
+        "texto": "ANDAR COM A CAMISA MOLHADA NÃO COMBINA COM VOCÊ\n🧴\nNIVEA MEN Desodorante Antitranspirante Roll-on Deep MaxxTech Carvão\n💵\nR$ 7,57 (Mínimo: 4 un.)\n🎟️\nResgate o cupom de 15% OFF no anúncio\n👉\nhttps://amzlink.to/az0EECfeMqhdn",
+        "foto": "https://cdn1.telesco.pe/file/jBJkkvV8t1cQzvb7hYc0oOgr_tbm1sYkef6HMPgAfMSdWgVSTTH0lIXET89B1Kp6lPWZRZaM52gaVLvOnsGDPslscKHp9peG8ioNdR05IctBRApqQA1L5FEOrSExMrAjyyE8Nw6_8Ma7_rng0cLMLf0HougHuXJThoUjrINF3zpFgwYrSnXN2a0okHys2xoznQEtyIpiV5XssY87W-YXd5Z2fbi-ZH_baKAeNDfK1X9UI4TyIQ-jHFtbV7xVZF3oMEuKmYBzEgeiU518xCtpg5fwcJ4EMJPf_XHvqllkvNn-T8D0mr9v3l3DLkcCKRE6kiNTbQPa1sBD42C5B-GgkQ.jpg"
+      },
+      "quando": "2026-12-23T02:20:23.238338+00:00"
+    },
+    {
+      "dados": {
         "nome": "Chaleira de Vidro que Vai ao Fogo 1L Infusor Aço Inox Tampa Bambu Bule Borossilicato Chá e Café Pratitudo Essencial",
         "preco_de": 49.81,
         "preco_por": 25.9,
@@ -1816,6 +1816,29 @@
         "foto": "https://cdn1.telesco.pe/file/TCXx_dmW007bBwIQOVmGuPAitxKC4toaS64x8UN8mUMhXqgjzrq4YPJSP92G2mzsY0qNWLtCd5k2veOLxGSDcmd3Po3JM-iuFMXA4UbkOArdkC3QKD4LAjT3gIYmAhspNK_wRiKW7I21K0NYK5PjP3fxrk47vErfd-4KJsptLfD7s__kjUVrx4Jgmx_HUSCnhVAujsRy_Rmxb0y9Sb0XrMwCXLeV9UZoqfguNPrvFAwd_uOI4mB75i85A2exyvnaTLW8dIOp4GqjItLoZj6ZWNHTVL0Sx9NGElIBvCpqM1bWwPPCMDmI9UUA_myrt6CvD8CUBs8E4jPfadZShzPgIA.jpg"
       },
       "quando": "2026-12-22T23:40:30.622980+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Refil Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica 300g",
+        "preco_de": 71.99,
+        "preco_por": 39.49,
+        "desconto": 45,
+        "cupom": "BEAUTY20",
+        "descricao": null
+      },
+      "chave": "ml:MLB21300441",
+      "loja": "mercadolivre",
+      "dado": [
+        "gel-de-limpeza-facial-darrow-actine-pele-oleosa-e-acneica-refil-300g",
+        "MLB21300441"
+      ],
+      "msg": {
+        "id": 231608,
+        "canal": "lobaopromo",
+        "texto": "PELE OLEOSA NÃO PRECISA SER SEU DESTINO\n🧴\nRefil Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica 300g\n💵\nDe R$ 71,99 por R$ 39,49 (-45%)\n🎟️\nResgate o cupom:\nBEAUTY20\n👉\nhttps://meli.la/2vCa51a",
+        "foto": "https://cdn1.telesco.pe/file/OaJ4LtBfce8ZelLNeItSiyP2_bNd-xsDwpOoo2rxPiAdW0he_rkEoixMo4AwqoyY7VQf3BPD2plwOHuRUMx-WKj0Ht95608x-e0AF0c1Z9-ftiPLa9-q4Qxzue9v7SmU7IP44KkJ5i_Mo5KTSCMNnnhy3rcuWCcggnjdigQQA_GI0lgLUSFW8hjdCGBwtSDKv52DV1ZSUJv7wdkk36e_8gP9ExGnrCip7qcZw2zDeelyax7lYumTcnWfmvDUylScjaec5fbYrWzxFiz3PInKPaGkLrERiGt64tFwRHKomsDIAe7f2tkRh3I60_RhjuaG6pBrKFHq9AEl1RHxyGhOSA.jpg"
+      },
+      "quando": "2026-12-23T02:10:18.188585+00:00"
     },
     {
       "dados": {
@@ -1980,29 +2003,6 @@
     },
     {
       "dados": {
-        "nome": "Refil Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica 300g",
-        "preco_de": 71.99,
-        "preco_por": 39.49,
-        "desconto": 45,
-        "cupom": "BEAUTY20",
-        "descricao": null
-      },
-      "chave": "ml:MLB21300441",
-      "loja": "mercadolivre",
-      "dado": [
-        "gel-de-limpeza-facial-darrow-actine-pele-oleosa-e-acneica-refil-300g",
-        "MLB21300441"
-      ],
-      "msg": {
-        "id": 231608,
-        "canal": "lobaopromo",
-        "texto": "PELE OLEOSA NÃO PRECISA SER SEU DESTINO\n🧴\nRefil Gel de Limpeza Facial Darrow Actine Pele Oleosa e Acneica 300g\n💵\nDe R$ 71,99 por R$ 39,49 (-45%)\n🎟️\nResgate o cupom:\nBEAUTY20\n👉\nhttps://meli.la/2vCa51a",
-        "foto": "https://cdn1.telesco.pe/file/OaJ4LtBfce8ZelLNeItSiyP2_bNd-xsDwpOoo2rxPiAdW0he_rkEoixMo4AwqoyY7VQf3BPD2plwOHuRUMx-WKj0Ht95608x-e0AF0c1Z9-ftiPLa9-q4Qxzue9v7SmU7IP44KkJ5i_Mo5KTSCMNnnhy3rcuWCcggnjdigQQA_GI0lgLUSFW8hjdCGBwtSDKv52DV1ZSUJv7wdkk36e_8gP9ExGnrCip7qcZw2zDeelyax7lYumTcnWfmvDUylScjaec5fbYrWzxFiz3PInKPaGkLrERiGt64tFwRHKomsDIAe7f2tkRh3I60_RhjuaG6pBrKFHq9AEl1RHxyGhOSA.jpg"
-      },
-      "quando": "2026-12-23T02:10:18.188585+00:00"
-    },
-    {
-      "dados": {
         "nome": "Termogênico Fire Black 60 Cáps Max Titanium",
         "preco_de": 77.0,
         "preco_por": 38.0,
@@ -2118,26 +2118,26 @@
     },
     {
       "dados": {
-        "nome": "Monitor AOC 24\" 100Hz 1ms Gaming HDMI",
-        "preco_de": 828.57,
-        "preco_por": 554.0,
-        "desconto": 33,
+        "nome": "Serra Circular Elétrica Bosch Professional Gks 150 184mm Azul 220v",
+        "preco_de": null,
+        "preco_por": 678.99,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB42420279",
+      "chave": "ml:MLB15021003",
       "loja": "mercadolivre",
       "dado": [
-        "monitor-aoc-24-100hz-1ms-gaming-hdmi-24b35hm2",
-        "MLB42420279"
+        "serra-circular-eletrica-bosch-professional-gks-150-184mm-azul-220v",
+        "MLB15021003"
       ],
       "msg": {
-        "id": 231456,
-        "canal": "lobaopromo",
-        "texto": "E TEM MAIS MONITOR COM DESCONTO\n🖥️\nMonitor AOC 24\" 100Hz 1ms Gaming HDMI\n💵\nDe R$ 828,57 por R$ 554 (-33%) em 10x\n👉\nhttps://meli.la/217gqLH",
-        "foto": "https://cdn1.telesco.pe/file/meVcqtLsZE7RHWltua2K7atgGg38IXBM6vOlBYzc3521pftuiurUukNe3wPGnyPFWkprysvInBUBYLFjl18dbOn89m0fbZ6aOslN-5jlNssJ0H5AUxS3ssqkFwmD9mNuVPZPAORH4aslgEO_I0PDb7H_gXU-L3DoP7EbEAGJNAheFvdRndAgTPGqtiD3_MW575iN4vtP539zT4A9UThfX0o-zYqeXvISWIJcBanDLERxQQ0c6PNprNw0S_IVLzsoVkEhgFY2ZXv_VSA8XcbcIusDGP9vgq_HUhGHc01fxgFLXuYJzZwt8X71GA7g2Ok7oE4v2IKkuHexNckFhxelww.jpg"
+        "id": 74771,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSerra Circular Elétrica Bosch Professional Gks 150 184mm Azul 220v\nR$ 678,99\nhttps://meli.la/2etpxpr\nCORTE RETO DE MADEIRA NA OFICINA DE CASA\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/rV0o4-g8hKskYtlJLfVnmq8HZ8D6o5jh1dGa2HRYgMqTduvdyU3W8gdhUO0DxsosOkSrXGLmuEC6UWdziVyRP2Gqj4z_vFMLmyJivZATT6JCLkelxPYpqa9LfLpzHSX1mKEVoo3_33oLDKATFNH2B_gTmYdx-UMwqSj9hlmU2FMqX1VcBeuAxZLp-qd5m-nYnh2IHbpHMyDHf3XCo3ODUEhtsWE_QVgwUS_VLLfULDjqvn_TpTITzWZlNfxbCPe5acrkKoNAqcBNem7o-4S3QHd1kJoJ9OGoz0sJXedQT2ZxmsQpEM0pfjN6mEl8gF2dIAxp59Rebb7fI6Ptw75mZg.jpg"
       },
-      "quando": "2026-12-22T20:10:20.033480+00:00"
+      "quando": "2026-12-23T02:20:23.238338+00:00"
     },
     {
       "dados": {
@@ -2360,7 +2360,6 @@
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
     "ml:MLB-4993070394": "2026-12-22T13:00:26.034060+00:00",
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
-    "ml:MLB61884199": "2026-12-16T02:20:16.766452+00:00",
     "amazon:B0GM19N68Z": "2026-12-16T02:40:17.798127+00:00",
     "ml:MLB-4020676149": "2026-12-16T03:00:17.109350+00:00",
     "ml:MLBU3950218996": "2026-12-18T20:50:29.420896+00:00",
@@ -2685,7 +2684,8 @@
     "ml:MLB25469678": "2026-12-23T01:00:24.243117+00:00",
     "ml:MLB-4819805316": "2026-12-23T01:20:18.027198+00:00",
     "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
-    "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00"
+    "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
+    "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00"
   },
   "threads_postadas": [
     "t01",
