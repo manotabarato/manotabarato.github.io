@@ -12,7 +12,7 @@
     "ofertasdodia": 507353,
     "cupomorg": 612,
     "tudonapromo": 116129,
-    "promodeal": 74791,
+    "promodeal": 74792,
     "grupotempromo": 241037,
     "grupodepromocoes1": 205614,
     "lobaopromo": 231761
@@ -67,7 +67,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
     "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
     "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
@@ -397,7 +396,8 @@
     "amazon:B0BL579H1Z": "2026-12-23T03:20:47.962938+00:00",
     "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
     "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00",
-    "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00"
+    "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
+    "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -447,7 +447,7 @@
       "desde": "2026-12-10",
       "lidas": 4685,
       "aprovadas": 2710,
-      "postadas": 177
+      "postadas": 178
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -457,7 +457,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5055,
+      "lidas": 5056,
       "aprovadas": 2957,
       "postadas": 36
     },
@@ -480,12 +480,8 @@
       "postadas": 297
     }
   },
-  "ultimo_post": "2026-12-23T09:20:33.202890+00:00",
+  "ultimo_post": "2026-12-23T09:40:25.921466+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "eletronicos"
@@ -493,32 +489,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Gabinete Gamer com Vidro Aquário Preto Pcyes Forcefield V2 Black Vulcan Gffv2bv",
-        "preco_de": null,
-        "preco_por": 246.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58210462086",
-      "loja": "shopee",
-      "dado": [
-        "801025901",
-        "58210462086"
-      ],
-      "msg": {
-        "id": 507339,
-        "canal": "ofertasdodia",
-        "texto": "💥\nGabinete Gamer com Vidro Aquário Preto Pcyes Forcefield V2 Black Vulcan Gffv2bv\n✅\nPor: R$246,00\n🟡\nPreço comum. Já esteve R$218,00 em dez\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2LarIrNGwq?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/A00IQwu5Qe?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Q7rVUgKrIr5mDzMtbNXNQvlQSC5OF4oOqQOFK_5f0zjCPjjrryuQgce0cq82m2Vu7780XEAeVNBeJ8057mmEsLjfM8jemV2faTJp1Qjh3ZWCKXGmjIS17S0bVmKRCwxjX1-HOEbVtZp44n4y2S5u-7oIfJ8AKhpKZJoIPGkQGOCZLxXb1GYv4YOAV055wNJvB6lAPLLwUpmVXscEDYf1Tf-Zl1JGen3WbGqHrBfmESAm_9ehyQafeMXqkWu59f1PecCBmUHsPAsg7arm_6GLL-h51CHywweYHAgON54gYiNqPA1raRO1CFKYo52yH3R1yw4JugssD4gEfMA32-i6nQ.jpg"
-      },
-      "quando": "2026-12-23T04:10:19.300192+00:00"
-    },
     {
       "dados": {
         "nome": "Gabinete Gamer Aigo Darkflash C218M, Mid-Tower, Lateral de Vidro, Preto, AIGOC218M-BLACK",
@@ -541,29 +518,6 @@
         "foto": "https://cdn1.telesco.pe/file/Q-jY3i09NOQiSMy2VRiThySHEfwuKoCobG8pHUuj12iXy-bDNtpI56AZO5EM7Sz45J4MNozY2kIR8N20NzLoEW_lhBR_29uMXij7yHSHLiQqFlDqGhLUkYTdEuCkgMrQcj2RcC03Wr1vaEzX5GYKWdEslyV7dee7MYpIyAgcF8OrP_k5C2u19eVMl-gZIj6zBm3T-JgeWa084gH2f5hqWLN5ZtVKTOm5JtuG9dw5Ev81GKfCDHgrJtIk8ApGNkZljIKgRBwX0JZW5CZexeVlI6JPU3Sbu27mCZrLllzgUcj7F52gi2G9DQTeRLbNycmCDg-vbBEKZV2OmBbgEJNudA.jpg"
       },
       "quando": "2026-12-23T04:10:19.300192+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor LG UltraGear OLED 27GX704A-B 27\" QuadHD",
-        "preco_de": 5645.0,
-        "preco_por": 3335.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:49856823630",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "49856823630"
-      ],
-      "msg": {
-        "id": 231717,
-        "canal": "lobaopromo",
-        "texto": "PRETO DE VERDADE SÓ NESSE PAINEL\n🖥️\nMonitor LG UltraGear OLED 27GX704A-B 27\" QuadHD\n💵\nDe R$ 5.645 por R$ 3.335 (-41%)\n🎟️\nResgate todos os cupons dessa página\nhttps://s.shopee.com.br/40j5GXyXFs\nProduto\n👉\nhttps://s.shopee.com.br/4B2VSqxtuv?lp=aff",
-        "foto": "https://cdn1.telesco.pe/file/LyaO1rok41eKSGWYLM8JBGyURy06LWtzZAm_P8QN4tDvRKMoPZYLg9Umid2AZ0LukUy-jcJ28cpzx_NHaRJYXtZeVLUw4L9n7D7hZGlx9XOoSIPDBNcdWe8kF4UdkTl_g9F9BAogqmt65fH83LT2zP4TaBmWIoX2ndBxMpQqXEvshNpOffwZOKCIAoEGSg0sNSMxd84mzXOFMm_vY5Y6r2Tv2XaPO-Ir0nqiNCguLU-nx8qFu0j3yQLP412F2BJTO0C3gD3bcxNU_YggPApKydQli1WNnfp8Z0mecsRjFnv-t1pyAkiYhiBWoctcyQ6C67VTHLv0TL6-QcZZwo8PYw.jpg"
-      },
-      "quando": "2026-12-23T03:40:20.527423+00:00"
     },
     {
       "dados": {
@@ -820,29 +774,6 @@
     },
     {
       "dados": {
-        "nome": "Máquina de Lavar Colormaq 13kg",
-        "preco_de": 2599.0,
-        "preco_por": 1098.0,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:43585008146",
-      "loja": "shopee",
-      "dado": [
-        "1009975506",
-        "43585008146"
-      ],
-      "msg": {
-        "id": 231716,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE JÁ CANSOU DE LAVAR NA MÃO\n🔌\nMáquina de Lavar Colormaq 13kg\n💵\nDe R$ 2.599 por R$ 1.098 (-58%) no Pix\n🎟️\nResgate o cupom de R$ 100 OFF no anúncio\nhttps://s.shopee.com.br/AAJibsb80r\nCompre aqui\n👉\nhttps://s.shopee.com.br/9pgsDGcOgl",
-        "foto": "https://cdn1.telesco.pe/file/WnxChwrWSWqkJ3Zrk9dwAMIYZFyo-Rv6th3Vmj74CQi6BNF9RP0lPU5INWlumwtMnvBqQONfmKDZP_tOMkrirSpLzvYA03tmpolbNSIbRLsvy3AN52xa48yfS89Oy31z3YWXPpI1JymZvV9VHyIiHgfzEIE0hU2unRYHd0PZSdahlkBzAQx2IAmnL61VJug95G3ds9fcCu3YaXm2vM_dvU4J1E8Tgm5BiKbmLjnizlvQA1ymB1ZZpmM27ur8GgUpX60--grZ0monCiyyvPk4KI8T7u62E5rsQa8ElKX-2F2j4tHw18nlVdCNPkG079vO8Bx7hmH8NQt4dzvDU7AYyw.jpg"
-      },
-      "quando": "2026-12-23T03:40:20.527423+00:00"
-    },
-    {
-      "dados": {
         "nome": "Sallve Hidratante Facial 40g Beta-Glucan Phytoesqualano",
         "preco_de": 60.0,
         "preco_por": 35.0,
@@ -860,29 +791,6 @@
         "foto": "https://cdn1.telesco.pe/file/Ph90qVwws_Bua5ymmopwZDZTHwI29DNIaPFVFHQDF0mA8PMIZVuoGoOxKp-AXZZPBi-g-HsmhtdQBT7jrr4Vr66JbF15Y24Uz-a5LFw0JWooW_6v6VeMtX7DswFFK13IQVk2JGvJ2AhPY0F22kFrI7zAwiaiR-cH_gYHbAVVEX9bXsahsCAcDh5CouV1Ud9TDQWd9fb8Pjz0qVO7ExilLERuIygseRBQ7t4pIirsfU-fYpN7b8nYfHZG5SFdfYKpqvvXclHlH2IlJkcmAwaMqrcSWSPgLnhyCRTDj_XOeP23V7Lgj5H5TPXBBIjeN3QvsyhUCr0qWasfoB0fiUdHpw.jpg"
       },
       "quando": "2026-12-23T04:00:25.393862+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cama Queen Colchao Inflavel Casal Confortavel",
-        "preco_de": 1199.0,
-        "preco_por": 321.0,
-        "desconto": 73,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB79069661",
-      "loja": "mercadolivre",
-      "dado": [
-        "cama-queen-colchao-inflavel-casal-confortavel-eps-5575-acampamento-dobravel-198x150x40cm-cor-bege",
-        "MLB79069661"
-      ],
-      "msg": {
-        "id": 231720,
-        "canal": "lobaopromo",
-        "texto": "PRO FINAL DE ANO NA CASA DA PRAIA\nCama Queen Colchao Inflavel Casal Confortavel\n💵\nDe R$ 1.199 por R$ 321 (-73%)\n👉\nhttps://meli.la/2xD6oxn",
-        "foto": "https://cdn1.telesco.pe/file/uoW5FHwb-eulWQykZLkML9RmYxh3uUT3zWZAk3rdcST46iDpbVpBT5hi0tObyk1V99aMRf5Ob8ykAIN3fEzdXXt-RhGFAbSN1hnUwAjNwrdFLNHBZV1ab1AUJpeq80gj3G0XimbIXtoAgTSyKsISDAbf6Ild5qePpe7GZFJ8uh_bjqF7g5PpW0pIIJgRSVyiLhQfxx_lN-QFnrBKDdWC2ETS7XrdSZihhrnynKjuNmNJuY1hhjrkHHCxfbBVcSg-EDYC0Rp67x1pRQnXJCz3oiBQBX0tVS7cFqIy1BItyu-gZ2dldfglD7IAxu--ATxPEqsGoOp3dzxQ8VKxtJwn6Q.jpg"
-      },
-      "quando": "2026-12-23T03:40:20.527423+00:00"
     },
     {
       "dados": {
@@ -1084,7 +992,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
     "ml:MLB58353028": "2026-12-16T10:00:23.120156+00:00",
     "amazon:B0FNQDRD7H": "2026-12-16T10:20:17.461595+00:00",
     "ml:MLBU4156246055": "2026-12-16T11:20:20.262703+00:00",
@@ -1406,7 +1313,8 @@
     "amazon:B0BL579H1Z": "2026-12-23T03:20:47.962938+00:00",
     "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
     "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00",
-    "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00"
+    "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
+    "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00"
   },
   "threads_postadas": [
     "t01",
