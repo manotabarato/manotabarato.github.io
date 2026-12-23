@@ -9,10 +9,10 @@
     "achadinhos": 58483,
     "ninjaofertas": 46887,
     "ofertasrelampago": 62028,
-    "ofertasdodia": 507349,
+    "ofertasdodia": 507350,
     "cupomorg": 612,
     "tudonapromo": 116129,
-    "promodeal": 74784,
+    "promodeal": 74785,
     "grupotempromo": 241037,
     "grupodepromocoes1": 205614,
     "lobaopromo": 231761
@@ -67,7 +67,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00",
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
     "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
@@ -398,7 +397,8 @@
     "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00",
     "ml:MLB51189130": "2026-12-23T03:00:26.460803+00:00",
     "amazon:B0BL579H1Z": "2026-12-23T03:20:47.962938+00:00",
-    "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00"
+    "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
+    "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -446,7 +446,7 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 4681,
+      "lidas": 4682,
       "aprovadas": 2708,
       "postadas": 177
     },
@@ -458,8 +458,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5048,
-      "aprovadas": 2955,
+      "lidas": 5049,
+      "aprovadas": 2956,
       "postadas": 36
     },
     "grupotempromo": {
@@ -478,15 +478,11 @@
       "desde": "2026-12-10",
       "lidas": 8119,
       "aprovadas": 4071,
-      "postadas": 294
+      "postadas": 295
     }
   },
-  "ultimo_post": "2026-12-23T04:20:36.776480+00:00",
+  "ultimo_post": "2026-12-23T04:40:32.667944+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -494,32 +490,13 @@
     {
       "loja": "amazon",
       "categoria": "barbearia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis De Corrida Questar 4 adidas",
-        "preco_de": 599.0,
-        "preco_por": 231.0,
-        "desconto": 61,
-        "cupom": "SNEAKERS",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3950165198",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-de-corrida-feminino-questar-4-adidas",
-        "MLBU3950165198"
-      ],
-      "msg": {
-        "id": 231746,
-        "canal": "lobaopromo",
-        "texto": "PISANDO FOFO NO TREINO\n👟\nTênis De Corrida Questar 4 adidas\n💵\nDe R$ 599 por R$ 231 (-61%)\n🎟️\nCupom SNEAKERS no anúncio\nLoja oficial Adidas no ML\n👉\nhttps://meli.la/2qgrAbj",
-        "foto": "https://cdn1.telesco.pe/file/AGkZEYCS9PbDY0s1101TEMha_4bFOpSWSuYVtgJklLOMuosFHfq-Pc3ozz2N9Z5V4jXy0izVaIRaBR-TGQ7YL2vJ5wOMB1LKMi-YBhXJhR0BqhHgkO32vOMnbrnxglbpBf-6-2Dw70vryq0NuUOP0B3OOPr53x1bGF_4xWR8zyv_n-ZgoYwRVs6jPQKT8tZudtKphDHJp-SVv-jPOJ8oCpn7A08Yt6dceqA8sgVus7zCRvpM1j8XqN_Eu4_0dVXybh53Yun_hg6mCCSlgPF9UQbobV6GAsHXp3OxFZGs_NI52INnHXY85JC2jBkk5-hXh4_yzICbxRCRE2Ec9xt9eg.jpg"
-      },
-      "quando": "2026-12-23T04:10:19.300192+00:00"
-    },
     {
       "dados": {
         "nome": "Kit 3 Bermuda Masculina Esportiva Secagem Rápida Ziper Bolso",
@@ -979,29 +956,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Converse Feminino Chuck Taylor Curto",
-        "preco_de": 239.0,
-        "preco_por": 144.0,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3885823857",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-converse-feminino-chuck-taylor-curto",
-        "MLBU3885823857"
-      ],
-      "msg": {
-        "id": 231555,
-        "canal": "lobaopromo",
-        "texto": "NO PRECINHO PRA ELAS\n👟\nTênis Converse Feminino Chuck Taylor Curto\n💵\nDe R$ 239 por R$ 144 (-40%)\n🎟️\nCupom: Resgate 20% OFF em Converse\n👉\nhttps://meli.la/1UZwVNs",
-        "foto": "https://cdn1.telesco.pe/file/kJEvQSgQbYdFfbDB2wsttVrMDwMe0yCx8yJ8B03mRlLEyEpFvGP5xmfj08VaOalInUW72Ncyr9GQxpPUjF7NtDXjZy78uBe1ofgJ-c7bqDJjIWNAtOjDkmtqMFZhqpfSByFBfD6Pc-KoGuv70084_T1sAfBgU3yegQUctR4AE4nMK05ZmItdwKD6xvCPwo-v_R-I_yPvqHdLYPA0n2E9yhI5PCTtvqKkD5dIO9kH5eZmbHZFA9jKCtNWg1yMwofNpnhTzyPWwGO3gDO7FrWwGUKKO8F3rh_xU8HVzoaybbIpn2T7yYiYI_vbn2M6O_2D4niP9qSYLAcjyMRd6R3iwA.jpg"
-      },
-      "quando": "2026-12-22T23:50:21.506138+00:00"
-    },
-    {
-      "dados": {
         "nome": "Monitor LG UltraGear OLED 27GX704A-B 27\" QuadHD",
         "preco_de": 5645.0,
         "preco_por": 3335.0,
@@ -1025,6 +979,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Converse Feminino Chuck Taylor Curto",
+        "preco_de": 239.0,
+        "preco_por": 144.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3885823857",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-converse-feminino-chuck-taylor-curto",
+        "MLBU3885823857"
+      ],
+      "msg": {
+        "id": 231555,
+        "canal": "lobaopromo",
+        "texto": "NO PRECINHO PRA ELAS\n👟\nTênis Converse Feminino Chuck Taylor Curto\n💵\nDe R$ 239 por R$ 144 (-40%)\n🎟️\nCupom: Resgate 20% OFF em Converse\n👉\nhttps://meli.la/1UZwVNs",
+        "foto": "https://cdn1.telesco.pe/file/kJEvQSgQbYdFfbDB2wsttVrMDwMe0yCx8yJ8B03mRlLEyEpFvGP5xmfj08VaOalInUW72Ncyr9GQxpPUjF7NtDXjZy78uBe1ofgJ-c7bqDJjIWNAtOjDkmtqMFZhqpfSByFBfD6Pc-KoGuv70084_T1sAfBgU3yegQUctR4AE4nMK05ZmItdwKD6xvCPwo-v_R-I_yPvqHdLYPA0n2E9yhI5PCTtvqKkD5dIO9kH5eZmbHZFA9jKCtNWg1yMwofNpnhTzyPWwGO3gDO7FrWwGUKKO8F3rh_xU8HVzoaybbIpn2T7yYiYI_vbn2M6O_2D4niP9qSYLAcjyMRd6R3iwA.jpg"
+      },
+      "quando": "2026-12-22T23:50:21.506138+00:00"
+    },
+    {
+      "dados": {
         "nome": "Gabinete Gamer Hayom GB1784, Aquario, Mini Tower, Vidro Temperado, m-ATX, Sem Fonte, Com 3 Fans, Preto",
         "preco_de": null,
         "preco_por": 161.0,
@@ -1045,6 +1022,29 @@
         "foto": "https://cdn1.telesco.pe/file/Oh1h-iOJ5HuGoqiW9bh_Y7Z_P-KJHJfzrxoZcG0rwCCQLy7xHuGAfEb6RKBwWdW-QUQ2P7dnR-TFzcfmkpC2QgwfD-LGTFuoHdltQ16sIJzGVDkYWLThaWiOaBl8GrCSQiSKiyNWkS-NSu_xnD2uhUidPqNJxt0D8n9U7chZw_a2KqDelu7S2hcmg6Dhu_YQ-cSbRqZCbS6rcfB7y_7AGvdhlu619Ki7L5Xc3rjGD5zjUc9vSjLimw-i9nsV21nJWOpyHepfRT9ZnPpJzQrih_oZaPxUYje6M0RN1lk0Ih1o2tlGRjhgOSMUtsK--LFzB-1rC5zhCTIpoEVY3jc5jQ.jpg"
       },
       "quando": "2026-12-23T03:50:22.778237+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor AOC 22\" 120Hz 1ms Gaming HDMI 22B35HM23",
+        "preco_de": null,
+        "preco_por": 379.0,
+        "desconto": null,
+        "cupom": "F1N4LD04N0SH0",
+        "descricao": null
+      },
+      "chave": "shopee:46400769221",
+      "loja": "shopee",
+      "dado": [
+        "564780452",
+        "46400769221"
+      ],
+      "msg": {
+        "id": 46881,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor AOC 22\" 120Hz 1ms Gaming HDMI 22B35HM23\n✅\nR$ 379\n🎟\nCupom:\nF1N4LD04N0SH0\nhttps://s.shopee.com.br/2LajJVQZV2\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/iEtFKE7lJopkwju6ju0M63s-XAKfWP_Hfd-RaXm4rjxh2w_E5OzNLBZy_tlFuvUc9MxRSzHZBtwAWhY2HBR0zHgOhp5AYQWp4O1IQWtyBIzBGBFJpvwX7chuZ4GfKZA3hvz2tE3PVBYFqgR-BvW79tuyNrpaw0kW-q-XGceSFzKvYsf_XgiQDfOTKgYSbfNNzGbG7ewoN9M5-jAeD3GWlnPztiXXKPqSOdR594DUhdz29oAJd06BmXTb3OSzvWbxuB2beq7FGhWTLITelOLORl-Y1TyTqdCNaS5FuMMC9A9zWsExMHQnNzXqSOVegd8kbf1-FP39r4TDI2LZu9c-1g.jpg"
+      },
+      "quando": "2026-12-23T03:30:22.436636+00:00"
     },
     {
       "dados": {
@@ -1091,29 +1091,6 @@
         "foto": "https://cdn1.telesco.pe/file/qyl2qtcUq_cE_DdA6Vldn5yU7xn-Day5iXjMyvUDqHlVRGLyQcaOgcHbcUQIzZq58JngCE6LpsmVEAat9_jNymI-mMEHAuuBpNd5Lb6CmfruSIj-VZwYtp_CrOBV4YX3ED-eR2D7wRUZMFJEem16IUaGHP2tVo2xbPItOUNzWOILm-Srf9RFw3s6mKod7JHb0Ou-mqgQNW66Rf5M9TTU8YK2la_SWHm5vHrjQJQl6FY-tb9w-hIqLYZuiZ4S_DL6nBsZmZNTRPMfXDXAa_cK7d9_o98LGhh1UY2LrPnCApi3foDs7oo27in-UWu6yKC_WgG_J1lCZF361KQM9xzpsg.jpg"
       },
       "quando": "2026-12-22T22:40:46.407589+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor AOC 22\" 120Hz 1ms Gaming HDMI 22B35HM23",
-        "preco_de": null,
-        "preco_por": 379.0,
-        "desconto": null,
-        "cupom": "F1N4LD04N0SH0",
-        "descricao": null
-      },
-      "chave": "shopee:46400769221",
-      "loja": "shopee",
-      "dado": [
-        "564780452",
-        "46400769221"
-      ],
-      "msg": {
-        "id": 46881,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nMonitor AOC 22\" 120Hz 1ms Gaming HDMI 22B35HM23\n✅\nR$ 379\n🎟\nCupom:\nF1N4LD04N0SH0\nhttps://s.shopee.com.br/2LajJVQZV2\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/iEtFKE7lJopkwju6ju0M63s-XAKfWP_Hfd-RaXm4rjxh2w_E5OzNLBZy_tlFuvUc9MxRSzHZBtwAWhY2HBR0zHgOhp5AYQWp4O1IQWtyBIzBGBFJpvwX7chuZ4GfKZA3hvz2tE3PVBYFqgR-BvW79tuyNrpaw0kW-q-XGceSFzKvYsf_XgiQDfOTKgYSbfNNzGbG7ewoN9M5-jAeD3GWlnPztiXXKPqSOdR594DUhdz29oAJd06BmXTb3OSzvWbxuB2beq7FGhWTLITelOLORl-Y1TyTqdCNaS5FuMMC9A9zWsExMHQnNzXqSOVegd8kbf1-FP39r4TDI2LZu9c-1g.jpg"
-      },
-      "quando": "2026-12-23T03:30:22.436636+00:00"
     },
     {
       "dados": {
@@ -1508,29 +1485,6 @@
     },
     {
       "dados": {
-        "nome": "Dora Aventureira - Pelúcia Interativa - Macaco Botas - 4798",
-        "preco_de": 492.0,
-        "preco_por": 99.0,
-        "desconto": 80,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB61091109",
-      "loja": "mercadolivre",
-      "dado": [
-        "dora-aventureira-pelucia-interativa-macaco-botas-4798",
-        "MLB61091109"
-      ],
-      "msg": {
-        "id": 507184,
-        "canal": "ofertasdodia",
-        "texto": "💥\nDora Aventureira - Pelúcia Interativa - Macaco Botas - 4798\n❌\nDe: R$492,00\n✅\nPor: R$99,00\n🔻\n80% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ZE5GBN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Np0PLc9UCbo9jVgyZeZquUdL86M1iH3SVncxid9aiprTWwf_RFpoN6lC6Pdyao11UNhaQwIhLvjXatpXSyRPEpVSG0mWuKRSB6aPbSTbAc1jOHPRE9b_yshmftYOv0zFgL7SaeYuj6GMybIuPlQ_XHxs3rW8694fj-iYt_G8gUoE1y9pA0otQjr-V7CPy4jLA2IttS2ac6CyZE8Bk4uVb4LzkhvKWxRke3p4eKU0lodOeHjASQdmmGVWNuMVH9w7ltKGbpUEeJUaEK-E67fVC885Dlo2WZk93CUSettoc59bNWRGUtYby6eH02FqpIGwZg6Keps3FGMcJsmSHWkZiA.jpg"
-      },
-      "quando": "2026-12-22T23:20:21.555329+00:00"
-    },
-    {
-      "dados": {
         "nome": "Monitor Gamer TCL MINILED 300HZ 25G64 25\" Full HD Preto",
         "preco_de": null,
         "preco_por": 999.0,
@@ -1551,6 +1505,29 @@
         "foto": "https://cdn1.telesco.pe/file/Cx1lbIDrK0_9LzCPWAtFhpCCro_XVoXJz-RGVzj05HvZE3il_NIcD4_i-fdIiYJ7PqtCL_JtV3fFeIfo6RhnlUnh0KSbLfmofUEVjhQqLD3frfM2KcS3uQDbid3pgZyyDE5FdOCd7buOaa254bScwKRS3jk1w5kEQ82Oowbf_hSO67NEGmq7_1V7EdH7WMCaZad0gaCzM9hZAgu-VVg-FP9dwo_W4Nv3bNpyQONB053MZitnPUbVrkJK0E0ky4WdwJ6dvHwo8j77rgcAMI9tCxY9lLAWl2gSb6q9XytLxj18lPTYEDklnbUbGRitFgcr0AH7Vl9R0cackfLamLATYw.jpg"
       },
       "quando": "2026-12-23T04:10:19.300192+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Dora Aventureira - Pelúcia Interativa - Macaco Botas - 4798",
+        "preco_de": 492.0,
+        "preco_por": 99.0,
+        "desconto": 80,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB61091109",
+      "loja": "mercadolivre",
+      "dado": [
+        "dora-aventureira-pelucia-interativa-macaco-botas-4798",
+        "MLB61091109"
+      ],
+      "msg": {
+        "id": 507184,
+        "canal": "ofertasdodia",
+        "texto": "💥\nDora Aventureira - Pelúcia Interativa - Macaco Botas - 4798\n❌\nDe: R$492,00\n✅\nPor: R$99,00\n🔻\n80% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ZE5GBN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Np0PLc9UCbo9jVgyZeZquUdL86M1iH3SVncxid9aiprTWwf_RFpoN6lC6Pdyao11UNhaQwIhLvjXatpXSyRPEpVSG0mWuKRSB6aPbSTbAc1jOHPRE9b_yshmftYOv0zFgL7SaeYuj6GMybIuPlQ_XHxs3rW8694fj-iYt_G8gUoE1y9pA0otQjr-V7CPy4jLA2IttS2ac6CyZE8Bk4uVb4LzkhvKWxRke3p4eKU0lodOeHjASQdmmGVWNuMVH9w7ltKGbpUEeJUaEK-E67fVC885Dlo2WZk93CUSettoc59bNWRGUtYby6eH02FqpIGwZg6Keps3FGMcJsmSHWkZiA.jpg"
+      },
+      "quando": "2026-12-22T23:20:21.555329+00:00"
     },
     {
       "dados": {
@@ -1821,29 +1798,6 @@
         "foto": "https://cdn1.telesco.pe/file/dZN-DxZvDh-U4wQvkTIY0xXREaKVmF1ExDdiEs5sOXhAcjLockYEcEJ3d8Pu4VmWu3glqg6szizDjtcm1ZrpD4P36UvCg5a9vLbwcNJFNlkTvWrKc6pySrPHgpfmd7xrW_0L1VfLTGVZNqEbfVEnnD84lPYshDlk2MzTRq_dL7v704ttcwsnigJdIlAyDDFRXNQ39t-XsudZgxL3a7d6OdCboq9tSl0LcxYjG7jToiD0tNgXOZVsZVy6OQG4cXod7XhJPYXWzgE6Vnqe18D0HPgkeu5HN1kQwVVbt3pHyjyP7BT1toCdJ8ys4kXnzKCUfioRqjPj71LP-ywE0MSSaA.jpg"
       },
       "quando": "2026-12-23T02:50:21.481360+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cuba para cozinha gourmet pia aço inox com acessórios 50 cm",
-        "preco_de": 397.19,
-        "preco_por": 142.99,
-        "desconto": 64,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:18197648383",
-      "loja": "shopee",
-      "dado": [
-        "480622455",
-        "18197648383"
-      ],
-      "msg": {
-        "id": 205518,
-        "canal": "grupodepromocoes1",
-        "texto": "PREÇO DESPENCOU!\n🔥\nCuba para cozinha gourmet pia aço inox com acessórios 50 cm\n💥\nde:\nDe R$ 397,19\n💰\nPor:\nR$ 142,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/30qXjE3DpU?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/rAirfB6F7PKHm5k_ZR49vWrCbr2bbY5k0lgzY9iWHiKu377ixbUdzgDA6UN9N9cvaIf75avXPmvrqcL_m3b_NXUxWimsKrkupliLMTEiQg6CNPXeWFI7C6uLslNdGqomUviCdEi2eBypZkNk9dQLlk9SmkGaOaSUIO-NgxtpFTwOr7zT2XaZKg300rMCxyNHHXOvcIE5dICVYHIM9qol26BQWs-2WCC0hg6eTlWJfpVFtJybHGTncALccREuwRWB1tIiSltxR1AyXxjFA2_1RkkLJgSA411IUvyx1mHp_FistSE_cMqvQwhJI5u4mo5DBlMOeHWraydyiB-smn6Kfw.jpg"
-      },
-      "quando": "2026-12-22T22:30:26.308903+00:00"
     },
     {
       "dados": {
@@ -2285,6 +2239,29 @@
         "foto": "https://cdn1.telesco.pe/file/Ph90qVwws_Bua5ymmopwZDZTHwI29DNIaPFVFHQDF0mA8PMIZVuoGoOxKp-AXZZPBi-g-HsmhtdQBT7jrr4Vr66JbF15Y24Uz-a5LFw0JWooW_6v6VeMtX7DswFFK13IQVk2JGvJ2AhPY0F22kFrI7zAwiaiR-cH_gYHbAVVEX9bXsahsCAcDh5CouV1Ud9TDQWd9fb8Pjz0qVO7ExilLERuIygseRBQ7t4pIirsfU-fYpN7b8nYfHZG5SFdfYKpqvvXclHlH2IlJkcmAwaMqrcSWSPgLnhyCRTDj_XOeP23V7Lgj5H5TPXBBIjeN3QvsyhUCr0qWasfoB0fiUdHpw.jpg"
       },
       "quando": "2026-12-23T04:00:25.393862+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ps4 Slim 1tb 2 Controles + 3 Jogos Envio Imediato",
+        "preco_de": null,
+        "preco_por": 1999.0,
+        "desconto": null,
+        "cupom": "MELIOFF22",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4357407098",
+      "loja": "mercadolivre",
+      "dado": [
+        "ps4-slim-1tb-2-controles-3-jogos-envio-imediato",
+        "MLBU4357407098"
+      ],
+      "msg": {
+        "id": 74785,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPs4 Slim 1tb 2 Controles + 3 Jogos Envio Imediato\nR$ 1.999,00\nhttps://meli.la/1XesXG9\nUse o código: MELIOFF22\nCONSOLE COM DOIS CONTROLES PARA JOGAR EM DUPLA NO SOFÁ\nPagar caro não tá nos planos! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/FmNSjA4md9tlyxCSOeR9iSlk85NiYQEx_D1grdDc36CVK-1zTOPRj47dMPWfhjiq5x7E-TjrmrxRkZPG9YiCkF_2q_8-uUYXcPPhVE8CQQ3JiPr-1IycHq4hK2Hl08Ufks7upkuAu6kc5mUD-ot1HsVHuFW3anitXqdC2Z-mJu6f9n9pdcnmyJcPkZ8lvwxlLYBHdscYi_ISGJTZSyd6_0JEtvOsb-MGefq1YWCj2-6TnjznZ6K8eoHOkZL59PivQSpT0Tw6DYpXoSeBVMc6Ub68JWeqVFaLA_Iem5mlDB8mlqO5m7N2h8EmyeLBs5VzUF10Qocbt2kU-MTsH10Ztw.jpg"
+      },
+      "quando": "2026-12-23T04:40:32.667944+00:00"
     }
   ],
   "fila_postados": [
@@ -2371,7 +2348,6 @@
     "ml:MLB-5421116792": "2026-12-20T10:40:21.612952+00:00",
     "ml:MLBU3950218996": "2026-12-23T04:00:25.393862+00:00",
     "shopee:18999661228": "2026-12-20T00:00:25.903118+00:00",
-    "ml:MLB52893896": "2026-12-16T04:40:20.882269+00:00",
     "ml:MLB82830389": "2026-12-16T09:00:22.601152+00:00",
     "amazon:B0H5F85BZC": "2026-12-16T09:20:21.160694+00:00",
     "ml:MLB75495153": "2026-12-16T09:40:18.049058+00:00",
@@ -2694,7 +2670,8 @@
     "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00",
     "ml:MLB51189130": "2026-12-23T03:00:26.460803+00:00",
     "amazon:B0BL579H1Z": "2026-12-23T03:20:47.962938+00:00",
-    "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00"
+    "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
+    "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00"
   },
   "threads_postadas": [
     "t01",
