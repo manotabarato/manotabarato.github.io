@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46919,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508185,
+    "ofertasdodia": 508194,
     "cupomorg": 612,
     "tudonapromo": 116275,
     "promodeal": 75204,
     "grupotempromo": 241241,
     "grupodepromocoes1": 205958,
-    "lobaopromo": 232392
+    "lobaopromo": 232393
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -400,7 +400,8 @@
     "amazon:B0G2H43MQF": "2026-12-24T09:40:37.022549+00:00",
     "shopee:58262777631": "2026-12-24T10:00:28.022549+00:00",
     "ml:MLB26020155": "2026-12-24T10:20:26.028669+00:00",
-    "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00"
+    "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00",
+    "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -448,9 +449,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5295,
-      "aprovadas": 3083,
-      "postadas": 209
+      "lidas": 5304,
+      "aprovadas": 3091,
+      "postadas": 210
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -478,17 +479,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8746,
+      "lidas": 8747,
       "aprovadas": 4415,
       "postadas": 311
     }
   },
-  "ultimo_post": "2026-12-24T10:40:31.517396+00:00",
+  "ultimo_post": "2026-12-24T11:00:28.214557+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": null
@@ -496,9 +493,33 @@
     {
       "loja": "mercadolivre",
       "categoria": "barbearia"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "barbearia"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Old Parr Whisky 12 Anos 1L",
+        "preco_de": 226.0,
+        "preco_por": 107.95,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B002BSJLE0",
+      "loja": "amazon",
+      "dado": "B002BSJLE0",
+      "msg": {
+        "id": 508187,
+        "canal": "ofertasdodia",
+        "texto": "💥\nOld Parr Whisky 12 Anos 1L\n❌\nDe: R$226,00\n🔴\nAcima do preço comum (R$107,95): se puder, espere\n✅\nPor: R$197,00\n🔻\n13% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0f1rVrCG\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/pmYl3_iQSY6agVpD4ocVw3MV6PbaUR2d7mC7KRUQm2c_WTKKcA-wbpOLtJpoqbEoHjSwAu1sZjfZ4A9zqbnwds2vUs3p_6HSXkbGW6OHcUSpNXFckCsB9GKi7mVkwZZatKpBeK54aV8SeiI8m2QfaAZJmT-CLainCs74Rslyc3-i8_LBwC38jZJikX4gxMm5349pqe_FWbWfJwmaNnKQfvjqVs_TxD7Q0JEWZ77w9WgF7CpRxKJDn-AMz4KyqzdAmIUlqoLBImCpEHwp3Lje6nn8_FZYmHtwacuRPvVa3gKa_RcATJ1kY-8vohbIrv0Y_Gnvx3vMgv2gLhu3Ycl0gg.jpg"
+      },
+      "quando": "2026-12-24T11:00:28.214557+00:00"
+    },
     {
       "dados": {
         "nome": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L",
@@ -521,26 +542,49 @@
     },
     {
       "dados": {
-        "nome": "Máquina Cortar Kemei Acabamento Profissional Sem Fio KM-032 220v",
-        "preco_de": 59.66,
-        "preco_por": 37.69,
-        "desconto": 37,
+        "nome": "Kit de Tratamento Novex Terapia Coreana 400g",
+        "preco_de": 75.17,
+        "preco_por": 39.09,
+        "desconto": 48,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:23397156123",
+      "chave": "shopee:46664016227",
       "loja": "shopee",
       "dado": [
-        "728534865",
-        "23397156123"
+        "719923009",
+        "46664016227"
       ],
       "msg": {
-        "id": 508185,
+        "id": 508186,
         "canal": "ofertasdodia",
-        "texto": "💥\nMáquina Cortar Kemei Acabamento Profissional Sem Fio KM-032 220v\n❌\nDe: R$59,66\n✅\nPor: R$37,69\n🔻\n37% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6L727XHwnl?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/paQRfQ8p1XMr304CCyWItZu7lsLdFSL0472KKdYMo2dbPxt-TxY4hmScq7xBgdFXM93My7TKX077mCb6YaymDW91jW4blD_RcIiL7etlc5OSbhQDhiuwWrrgSDz4xGKFGdXeeZqrrFmwbPVHl6XZoxkASpbYt19EJixpRHLNOuYsDZF5yM0TJXYHxeJT8vbQ5midIcL63sQD7uJBdC-WZIAo-UHPQL_I-yfJiNYbxAoh45FnH8kIxfo5bC1nzTWgGXHuchcKQYv1ySis7KGSL8N55Ds_nYfxMp5_qglLJJW-NdapZlt7dNcs17BpY8Z01Be-O1Yp_02sPZvhnEHPMg.jpg"
+        "texto": "💥\nKit de Tratamento Novex Terapia Coreana 400g\n❌\nDe: R$75,17\n✅\nPor: R$39,09\n🔻\n48% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/50beX6eDZE?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/API_-rlWKctCdbz-0m-2rX_0tO8t7JWUtiJB46makx99H77pJVJ_eTiPL7EHepbDIGOQx58w2eFuVRMjy_W_cTRW57Eb3PRSP99atyBg89m--5Yv94ICE7qWfJXRtsjus40sF7aEB4nVSDGYzUIf4uhVZj2KQrZyeNcOkgAht_9RRmnyYTNoyv9Ay11uOqGF_GteabjYFhHu-oNSqjJ2o2Iea_b4K57kZPkSvLFyttL7k2VzNIgCXl5bUu-fuJ-vJ8Jgv7nDRWq-YiqU8oRrH4H1-x_4mLydk8fmkyx_kcWViGDNFtp471pTsqqLj9q98LlhZIctSJonZ5pN2DwFmQ.jpg"
       },
-      "quando": "2026-12-24T10:50:22.697119+00:00"
+      "quando": "2026-12-24T11:00:28.214557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD",
+        "preco_de": null,
+        "preco_por": 549.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:46161884063",
+      "loja": "shopee",
+      "dado": [
+        "1343318906",
+        "46161884063"
+      ],
+      "msg": {
+        "id": 508193,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMonitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD\n✅\nPor: R$549,00\n🎟\nResgate o cupom aqui:\nhttps://s.shopee.com.br/7VIzWKjfx2?lp=aff\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8poN6mZrC6?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/DZkIlV050EjTI4kqZqKFRDXyb-s71UpX-F8bUeihBOZRuZHI0IVXyN2TYgylgA6nF-Ft6eWuS0FIiW4w_aSOcqGIpjGWwk3aiWLTjSfVeukHDIORfwHkGgGer9UHqS8mJeK7MFCT-HwnxKcbQ7VshAnh1RhZ4mP40SxZM69zADPy1UHt9ClcVAsrjZFhr2pRQil2uaj-N7oavPZDNPGjfu-9HXNPkPODFo4VSHfm8Mjd9q1g6BM0w3p2rRqtZw5Jcp1RozndvGP-vQdtG7pIt2ex84Y1ED0UMH1hmT82sTSsjR5fy9tUDn_DWmj73I9fxa4kTiAvtT6xNLU_EQ6Qtw.jpg"
+      },
+      "quando": "2026-12-24T11:00:28.214557+00:00"
     },
     {
       "dados": {
@@ -584,6 +628,26 @@
         "foto": "https://cdn1.telesco.pe/file/b-GCt3PBsAd1b_FLjQHrpV7anP_yU3Cco2aaFsF_ijGz5-_afqc-AgF3-WZrPy8pgTdm0xFbaFb4xXYFjUuzB9fomDMTIae1DUfP2up5o2fjGxZajGOtGaBpnUZbqtpap40C8Nz_QF6qjrev2Sa3U8yv2304rM5WFhoSPmwrr0kDi5JwWTsmyZLmruMqgwbre31o1BYQl84Amj1hdKEe_sgROS0_Zhlu0Yh62YjQW09-AZzCcFFutC4gipmYA4H1X3SjFiqZy5GT8Krv3Nme8WMCGCeiYyO4ZPO-CJR7vUOwVGxJZEZEUm3G82HnWpJxoG8vSmFrqAXuVrGaXeCE_Q.jpg"
       },
       "quando": "2026-12-24T10:50:22.697119+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone Motorola Edge 60 PRO 5G 256/24GB (12GB RAM+12GB Ram Boost) Azul",
+        "preco_de": null,
+        "preco_por": 2698.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0F7J35H7W",
+      "loja": "amazon",
+      "dado": "B0F7J35H7W",
+      "msg": {
+        "id": 508188,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSmartphone Motorola Edge 60 PRO 5G 256/24GB (12GB RAM+12GB Ram Boost) Azul\n✅\nPor: R$2.698,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00W3RvYz\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ozdVz1CFTqplaBgpM7t60DDIoxaMv72JYrLFYJu2PFgTbjgwOoX25kFNp454OImFC1nX_70-qo0FWOzGers1s79iCN69cCfljWHWwM1KwNZz-4suZehEK2JRyI-jX4Ij4a3PjhspEABT7f92Tg8m77RJVcBJNp56_4ohMIhs1CyWaPNUOg3CiV-t6THfsJox4nzEtG2_LQyI8d11sfKQkzW9jtbKaXlOHUXmRIWrnXygSz9Mh3IvcjTnJ-VDZVOHtf1o0MtfqjL1E-ShMB7pOxMMee_Z-c6F-HflcG80REVP_m56yFaPwdLAWb467S7GlGWu5npiVJeGnzUcjK9dxQ.jpg"
+      },
+      "quando": "2026-12-24T11:00:28.214557+00:00"
     },
     {
       "dados": {
@@ -670,6 +734,46 @@
     },
     {
       "dados": {
+        "nome": "Creme de Tratamento Elseve Liso dos Sonhos L'Oréal Paris 300g",
+        "preco_de": null,
+        "preco_por": 23.34,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DTLKJZ3F",
+      "loja": "amazon",
+      "dado": "B0DTLKJZ3F",
+      "msg": {
+        "id": 508190,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCreme de Tratamento Elseve Liso dos Sonhos L'Oréal Paris 300g\n✅\nPor: R$23,34\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03XMPDC7\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-24T11:00:28.214557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Sabonete Líquido Granado 500ml",
+        "preco_de": null,
+        "preco_por": 27.39,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09LRZZYQD",
+      "loja": "amazon",
+      "dado": "B09LRZZYQD",
+      "msg": {
+        "id": 508194,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSabonete Líquido Granado 500ml\n✅\nPor: R$27,39\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0hVIvTpj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/gCyA3Y9cYvUmUPaGLdEmSUEP32Ff_44SZAAO-E4mopjNRFOLTUGW8AWyMcSzBAPeDLB7XGgufhysNeyYnZpxMNHsnF5wVzUwmvILf0Co6ob3O8WDrhUaAJv6yV16q7tz7ekbTY3ZPWtgXHu_wZpPPbDSjThwEX1a9Njeoy7kNEKt8xH1BkWjqsAHeoyFC9ibfJv5dFlanbzo9EQPO_FHg_Q0SOKkp4gTOIiQCr5mxVDRl9Ay0FER8E9Y23XhKSK7cj_uG9tLGJR5QjPOr0wMCkVRB3zLOL5o3UBwGJoUHAy0CK_5MuyLGG8Mqxwd0x_50Ggsl5BiD--rplNg8dDgCg.jpg"
+      },
+      "quando": "2026-12-24T11:00:28.214557+00:00"
+    },
+    {
+      "dados": {
         "nome": "Necessaire Viagem Masculina Feminina com 2 Compartimentos",
         "preco_de": null,
         "preco_por": 19.0,
@@ -736,26 +840,23 @@
     },
     {
       "dados": {
-        "nome": "Notebook Positivo Vision C14 Celeron 8GB RAM 128GB eMMC Tela 14\" HD",
+        "nome": "Freezer Horizontal Electrolux 95L Inverter Bivolt Uma Porta Preto (HB10B)",
         "preco_de": null,
-        "preco_por": 1745.0,
+        "preco_por": 994.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB66447031",
-      "loja": "mercadolivre",
-      "dado": [
-        "notebook-positivo-vision-c14-lumina-bar-celeron-8gb-ram-128gb-emmc-linux-tela-14-hd-antirreflexo-tecla-link-cinza",
-        "MLB66447031"
-      ],
+      "chave": "amazon:B0HPM83KC6",
+      "loja": "amazon",
+      "dado": "B0HPM83KC6",
       "msg": {
-        "id": 75191,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNotebook Positivo Vision C14 Celeron 8GB RAM 128GB eMMC Tela 14\" HD\nR$ 1.745,00\nhttps://meli.la/1kSZ1wW\n🎟️\nCUPOM DE 15% OFF\nNa página do produto, toque em\nAplicar\nno cupom\nMulticategoria\n.\nNOTEBOOK LEVE PARA ESTUDAR E TRABALHAR NO SOFÁ\nO garimpo não para! Confira cupom e achadinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/gfs3Pg6Y-VcC_FZKv6k9JBv6HeC609csdvjH2ya5dpUKN31_92e8QNlDnNTL6sFcqBe-wnsru18tbSlEbyGTCcnUDMSKdkksTy2USnGvCFh5lbJcIX-ELvWWkaLYHBhKKIvb9tuuCzf4QTRmvuJk8be-9QCdYVwB-vNW0UeJGGxcgfTBg7PW9hs1K0DfXYmuC493LaV7uF5-lZhvRo4iY8mZPITEMBSjQx2ldQE96j5DOTB7NtnoGhJFDGB8TcaePVyd74S54dU1d45vdlf85iEh24L3s28fu0AarZnioMsF2jj9N64kR8PJIhR5nyH1qV1rrnxGTa0N6urpsxtDlQ.jpg"
+        "id": 508192,
+        "canal": "ofertasdodia",
+        "texto": "💥\nFreezer Horizontal Electrolux 95L Inverter Bivolt Uma Porta Preto (HB10B)\n✅\nPor: R$994,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0a1fuyFt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
       },
-      "quando": "2026-12-24T04:50:22.724527+00:00"
+      "quando": "2026-12-24T11:00:28.214557+00:00"
     },
     {
       "dados": {
@@ -836,12 +937,12 @@
         "MLBU759790106"
       ],
       "msg": {
-        "id": 205952,
-        "canal": "grupodepromocoes1",
-        "texto": "SEU BANHEIRO VAI FICAR ARRUMADINHO\nEspelho Para Banheiro Com Armário Preto Nice 40cm\nPor: R$ 78 À vista\n💥\nLoja verificada no ML:\nhttps://meli.la/1kuBqsy\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Q-lbocnChIicYzXhuQifFeKQRMtV9aIikkfumagOh6L8Ke-nawhYxTl8NYOhnSELW_TTWeCfzbxq71wR_RLWYU_btBMINSM0L7audsIQ8-xB9aGwLxLZjURnLRlcnSwUzk1dWjKYdCKDIZXx885KcbdPpdJd_fIpckMjmLsDZIfQITD72MR0ZP2SO-UxoQ3745K82FA3YGSLp_pf8hkHHJ4YwaFh53MhtbTHf39BemcO9OthRQCQZc2An5X8o0FPahTciEatsRKg8GpWiScncHaA0rBk-cC4UnLNz-gccDtygpeKT97057dt_7gxIrUgwBisHIpu0O_CE_l002p9SQ.jpg"
+        "id": 508189,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEspelho Para Banheiro Com Armário Preto Nice 40cm\n✅\nPor: R$78,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1bWr9dN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/i6AYesQ1fKvWnJ0T233KXNWeAzDU575t0AZBz6nR0XK-sTizy7VY1bxs4RyiWKcoqJ55KaAGf3riUeY985VYhNP8Q_FKRuM8_FYJxKDfTY0-0FbhiMHrdQejxL8FqWJGBOYj_x_kEPo3QYqNLqRJWKbMrFuDU1BUx283uFt_GXQM_g3p6WevQLqJYamtukGa2rKZrtCQlM-syGXbamPXMB5gVqSjCkGUzKgJXTAIWBOn0XfhGtNK_f6vlLZkEEDrsAiVLloRIFJBHGiHrcYVbXn-cMqnBFvOZgfNpHF9CdyjbB-srtsDbdeN2c4S7_0P39B-rVjP1nTQZEI41z7X9w.jpg"
       },
-      "quando": "2026-12-24T10:30:25.404981+00:00"
+      "quando": "2026-12-24T11:00:28.214557+00:00"
     },
     {
       "dados": {
@@ -1384,7 +1485,8 @@
     "amazon:B0G2H43MQF": "2026-12-24T09:40:37.022549+00:00",
     "shopee:58262777631": "2026-12-24T10:00:28.022549+00:00",
     "ml:MLB26020155": "2026-12-24T10:20:26.028669+00:00",
-    "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00"
+    "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00",
+    "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00"
   },
   "threads_postadas": [
     "t01",
