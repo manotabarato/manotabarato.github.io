@@ -5,17 +5,17 @@
     "cuponomia": 13069,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160890,
+    "nerdofertas": 160891,
     "achadinhos": 58483,
     "ninjaofertas": 46916,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508009,
+    "ofertasdodia": 508018,
     "cupomorg": 612,
     "tudonapromo": 116270,
-    "promodeal": 75165,
+    "promodeal": 75166,
     "grupotempromo": 241241,
-    "grupodepromocoes1": 205924,
-    "lobaopromo": 232299
+    "grupodepromocoes1": 205925,
+    "lobaopromo": 232302
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -66,7 +66,6 @@
     "shopee:48568273832": "2026-12-23T16:00:28.341426+00:00",
     "amazon:B0D6NLHV8N": "2026-12-23T23:00:22.469898+00:00",
     "amazon:B0DCK1M2G2": "2026-12-23T23:00:22.469898+00:00",
-    "ml:MLB50507430": "2026-12-17T00:40:23.956161+00:00",
     "ml:MLBU3974568588": "2026-12-17T01:00:21.076072+00:00",
     "ml:MLB54396974": "2026-12-17T01:40:17.639611+00:00",
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
@@ -397,7 +396,8 @@
     "ml:MLB23537280": "2026-12-23T23:00:22.469898+00:00",
     "ml:MLBU4191474946": "2026-12-23T23:40:21.401232+00:00",
     "ml:MLBU3683189163": "2026-12-24T00:00:28.203288+00:00",
-    "shopee:49711290393": "2026-12-24T00:20:17.934118+00:00"
+    "shopee:49711290393": "2026-12-24T00:20:17.934118+00:00",
+    "ml:MLB-4155152773": "2026-12-24T00:40:20.730862+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -421,8 +421,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1534,
-      "aprovadas": 774,
+      "lidas": 1535,
+      "aprovadas": 775,
       "postadas": 5
     },
     "achadinhos": {
@@ -445,9 +445,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5146,
-      "aprovadas": 2991,
-      "postadas": 201
+      "lidas": 5154,
+      "aprovadas": 2996,
+      "postadas": 202
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -457,7 +457,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5429,
+      "lidas": 5430,
       "aprovadas": 3148,
       "postadas": 37
     },
@@ -469,23 +469,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5803,
-      "aprovadas": 3072,
+      "lidas": 5804,
+      "aprovadas": 3073,
       "postadas": 135
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8653,
-      "aprovadas": 4361,
+      "lidas": 8656,
+      "aprovadas": 4364,
       "postadas": 304
     }
   },
-  "ultimo_post": "2026-12-24T00:20:17.934118+00:00",
+  "ultimo_post": "2026-12-24T00:40:20.730862+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "barbearia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "ferramentas"
@@ -493,32 +489,13 @@
     {
       "loja": "shopee",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Camiseta Calvin Klein Piquet",
-        "preco_de": 299.0,
-        "preco_por": 114.0,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4155152773",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-calvin-klein-masculina-piquet-orgnico-preta",
-        "MLB-4155152773"
-      ],
-      "msg": {
-        "id": 507937,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Calvin Klein Piquet\n❌\nDe: R$299,00\n✅\nPor: R$114,00\n🔻\n62% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1Lkm9em\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/h9qv4uRda4NZni898gDtRPm_D5BT6jvzh0ze-eUGACxZxn4-JXjoETXBZ83Eib3ZC9x3sdLb5WfrQDIbtmyBlooiPZvxcjMZxOw1ak14iT91U_g29bdobsIyDNsy4mERc6BngCIJkfsBdLZV66sRNkLeQuykh5SZu8LihaNqqwFM4SPcxqsjLq95tgITQBKJPUwT5Q25AM0Y7ZboNI46s_xQGWh2YahaOBi8zDYgxMyrV5AcmTbzIl9qHRkTFHBFV99amTnKN18ebnyj3MrYSIXmwJAzDDc9-G6MkDvH5AC5cWqNQ-_cCNmiZyBXl933Z5AHpDFvnkn1Fr1Dj6EuIg.jpg"
-      },
-      "quando": "2026-12-23T23:10:22.357888+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Chunky Feminino Casual Marrom Sola Tratorada Dia A Dia",
@@ -1113,6 +1090,29 @@
     },
     {
       "dados": {
+        "nome": "Jornal Pet 100 Folhas Grandes Papel Limpo Higienico Cachorro",
+        "preco_de": 47.0,
+        "preco_por": 21.0,
+        "desconto": 55,
+        "cupom": "OFERTAESPECIAL",
+        "descricao": null
+      },
+      "chave": "ml:MLBU1147738266",
+      "loja": "mercadolivre",
+      "dado": [
+        "jornal-pet-100-folhas-grandes-papel-limpo-higienico-cachorro",
+        "MLBU1147738266"
+      ],
+      "msg": {
+        "id": 232301,
+        "canal": "lobaopromo",
+        "texto": "SEU PET MERECE ESSE CUIDADO\n🐶\nJornal Pet 100 Folhas Grandes Papel Limpo Higienico Cachorro\n💵\nDe R$ 47 por R$ 21 (-55%)\n🎟️\nCupom:\nOFERTAESPECIAL\n👉\nhttps://meli.la/2R8LMrB",
+        "foto": "https://cdn1.telesco.pe/file/D-2h10OZ3IvqkqsDIsV_qySZ-oJlQnRmGhHmkqqllaCnOHeU5wN-8aeZZujk_xUTb3WM2Zf3fPC30lZ7zs6SkXuDqzrA7Z_y_oCGTZlA-CVdxxw5_wdXXQaYC4fo98snPpMVFlkQpzoThJD8fcobAg7oHZwFMYftAL2TmVGXpNSsNC36LzWS4VZtTWxySgriyNL_EuhpXLo_W5OWMou585fKf-ooG01sjWwqBCAqHiPN8MRhFgstDYJrXKfNLLC3eX3uZR80Nd_VeEv3OcEyVUowjR8LUS4Gq6SOznBcdiMOrPOrVvADDBlautDnfQBEfHMbwsr9h7HBlg92R2SOqQ.jpg"
+      },
+      "quando": "2026-12-24T00:40:20.730862+00:00"
+    },
+    {
+      "dados": {
         "nome": "Luminária Lustre Teto Moderno Para Cozinha Sala 8 Cabeças",
         "preco_de": 112.0,
         "preco_por": 42.0,
@@ -1403,6 +1403,29 @@
         "foto": "https://cdn1.telesco.pe/file/Dj14BIg42OiKDRvfqAweqSVStTz0A9EDf3h6y50Wh58DAY54Z_VBmhEaA4VK678qIjdJ7qjrq5XfSoKbG_C2wA4KxdUndcLQ2IGVhVcZrkbRDMfoS1U_JabcMbrVqXNPSSfWmGnLqsRTN2sT0svt5BIXcym4YNcCMQvdNowQbz099u0eUgYcp3VdDRkvFZiEBIQRzfIaxv-0spObuHGRG_f1vyJBYJNXGrI3gGAYjAfmHeTuUcA3NkDJPpSJUZlFiiMco7scJsIMdhg0QzKd6_LrYMnF-IWvotlxSEFlByutf5MqgmEcxHTA490Lrh64znvEu-hZ6-N9cahuA6uedg.jpg"
       },
       "quando": "2026-12-23T22:50:39.545636+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Aparelho De Jantar E Chá 20 Pçs Oxford Unni Lilac Cor Branco",
+        "preco_de": 599.9,
+        "preco_por": 271.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB32883484",
+      "loja": "mercadolivre",
+      "dado": [
+        "aparelho-de-jantar-e-cha-20-pcs-oxford-unni-lilac-cor-branco",
+        "MLB32883484"
+      ],
+      "msg": {
+        "id": 205925,
+        "canal": "grupodepromocoes1",
+        "texto": "GARANTA ANTES QUE SUBA!\n🛍\nAparelho De Jantar E Chá 20 Pçs Oxford Unni Lilac Cor Branco\n💥\nDE:\nDe R$ 599,90\n💰\nPor:\nR$ 271,00\n>\n🎟️\nUse cupom\n25% OFF\nabaixo do valor\nhttps://meli.la/2ANJ8MZ\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/KQUyq7YMwmS5ls8dCIU-cNKwZ6V2LKhpCN4QsycH8E515nUMCUEGRSZTSW6ibHu6C6FYdPgy-P1D2kxIkT3JbeBFCnXvd42pKC-HtmymVPJoFcsoR_Uy1sWK8bJ2fuj5Cel2lwvsgBdndz_U8LLcY8zG7wzakoznWmWBCjxU8yCp9403QjSdPTUTwBYul4ln2ZMr0IuLI9BTi78wK3Y8MiovEoTdTL5Dbi3-0WC3RJ4L-wIkUQVCwaQGScWPbmlfzSfUkgr3YEtCdV7y5DmuUbUYPdwvmguMak1bb1lLVEdFRuEJjvKReGzNyeVD-nddsBxQm5jKo2mZE8IRwLui6g.jpg"
+      },
+      "quando": "2026-12-24T00:40:20.730862+00:00"
     },
     {
       "dados": {
@@ -1799,6 +1822,29 @@
     },
     {
       "dados": {
+        "nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+        "preco_de": 90.88,
+        "preco_por": 30.9,
+        "desconto": 66,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58200253216",
+      "loja": "shopee",
+      "dado": [
+        "1662989296",
+        "58200253216"
+      ],
+      "msg": {
+        "id": 508014,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm\n❌\nDe: R$90,88\n✅\nPor: R$30,90\n🔻\n66% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/gSegyCdQK?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/dpP626zO5vQxhyPbYn6OJ45TDj3iZ6KECH5X6XQPsbru9jhxuJxVDlgHbEXBxC52d62Vp71MbHlKVUOWPDa0e8B6o1Fytjhz0p4jDFvffXu7PLHdYJSaPQjeEAI6hIBcHShlep40R0Av3jOn_YbQyUn85-hCMh9DlBPQQCTFKt4cg7D4fq6e6tGHwZ51ih_ajEeGABIAtF3F_s7ef8dVdDhFN5WAiz1-ul_8G8n2bpVoxiGMJjND-zG7hv_gxocr2jkSbslS6P7--_A3i-EmZ6eV_mXv4VlZz1SA70FxTXUWMBXCzk8RP0E8tybYtq2oMwEbUunU8w1KcjdpvY4t4w.jpg"
+      },
+      "quando": "2026-12-24T00:40:20.730862+00:00"
+    },
+    {
+      "dados": {
         "nome": "Conjunto De Tigelas Brinox Suprema 3 Peças Aço Inox",
         "preco_de": 120.78,
         "preco_por": 44.44,
@@ -1962,6 +2008,26 @@
     },
     {
       "dados": {
+        "nome": "Mouse Sem Fio Logitech M170 - Preto",
+        "preco_de": null,
+        "preco_por": 44.91,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B074L9L5KZ",
+      "loja": "amazon",
+      "dado": "B074L9L5KZ",
+      "msg": {
+        "id": 508013,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMouse Sem Fio Logitech M170 - Preto\n✅\nPor: R$44,91\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01dQ5cJt\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/D4BnwRybklEZ-9eoe81lzbLD0XgHaK01yhsAcDQiKmQs-z9grnEPq17cLacU_qSW0r5WHZKMmQUOKdymKriGk9DW5TbT-QndwZZW_1IwpxjOcfuHSKLgVpvM0Mv4n8exr45j2MPYymQuqMe8TKyIScYxQLmr4RnTn_C6fGj10NTwKSDuclsPbdZLxqJ5dbDin5rdUyXTer5uMg-TB0Gy3YAWIRm0LhAT0lS378LJ6g71d_va8Ee0xOuZveaqzyREIWCjTZbp98IN4IEZNJ79jLKwLRF_2LLFthWhvxxh4zybgDn0pUhOM5zcQylmjYVLkx94eBXQwMvIf8DC2W2xrg.jpg"
+      },
+      "quando": "2026-12-24T00:40:20.730862+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit  4 Super Panos De Chão Grandes Em Microfibra Panão  80x50",
         "preco_de": 70.16,
         "preco_por": 31.99,
@@ -1980,26 +2046,6 @@
         "canal": "grupodepromocoes1",
         "texto": "PREÇO PRA APROVEITAR!\n🔥\nKit  4 Super Panos De Chão Grandes Em Microfibra Panão  80x50\n💥\nde:\nDe R$ 70,16\n💰\nPor:\nR$ 31,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/5frKdO4KPa?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
         "foto": "https://cdn1.telesco.pe/file/vQkwGSj_NW-MAkVvG8swv7gGxCj4jh0YCx0w07D4OHgl-Xb3_ns_Rn58yflwKbPwruRQ080m-3FjBA_J_TiemauQrhT7_nn7Bir9cIqeIGhMxWFwrmwioDIXdyJvSSs5BcB2a-02gDj1GU43S5d9lafGzjyeJmjKxRuL-UFO8z08ZugwoD8tqD5k0qBhq7BnovS2i1raPlG6Du2SNgXbq2v4ALWrJIvVCgD3tgx_WdeLwx66KsWvs3dZXTyvlnn62xg2bK1J7Hk5P8tGT41JhgnUUxEUO08oUmTnxiqbJbED5-PRDepDuWp_LVBAvbEWViMbdekn4msEttLW41V80Q.jpg"
-      },
-      "quando": "2026-12-24T00:30:26.258007+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-        "preco_de": null,
-        "preco_por": 44.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B074L9L5KZ",
-      "loja": "amazon",
-      "dado": "B074L9L5KZ",
-      "msg": {
-        "id": 205924,
-        "canal": "grupodepromocoes1",
-        "texto": "🖱️\nMouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto\n💰\nR$ 44 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🖱️\nCompre aqui:\nhttps://cacadordelinks.com.br/p/670kyh0r\n⏰\nConferimos às 21:23. O preço pode variar de uma conta ou região para outra\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/iA1h8oTWrSqbFQtAxXsmz4IsOXH3W91MICavfkp6cR63UznAnBpa8vgoxqgg6aI7KUZlHUTx1SBGxbfS7tm0WgA9LQWtP7REm7eZMbdpW7k4NqesJj_q6ypaIlEAixEjXcAfnP0c3nic9WSkcxXEOplilcI_sC-4oSOdqvzQA9rwIyaj1WL5A1fMGDfWKIoewGsPX9TK6zx4ytCrfmpL1_HbO85JiHDvxbtLgK4IHVhKqJBNpqUceiRJvPN15ycCSIU-DVHJZm2mDBPZJCfvSmqEjuPopfcCdNGU1KXINIk1nTiH-cwTi8oNOSifq6QUJ5OQWdOzmUYLLWkpR2l6Kg.jpg"
       },
       "quando": "2026-12-24T00:30:26.258007+00:00"
     },
@@ -2114,6 +2160,29 @@
     },
     {
       "dados": {
+        "nome": "Smartphone OPPO A5 Pro 5G 256GB 8GB Física, 8GB RAM Virtual Bateria 5800 mAh Câmera AI 50MP NFC IP69",
+        "preco_de": null,
+        "preco_por": 1329.05,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB53177097",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartphone-oppo-a5-pro-5g-256gb-8gb-fisica-8gb-ram-virtual-bateria-5800-mah-camera-ai-50mp-nfc-ip69-marrom-chocolate",
+        "MLB53177097"
+      ],
+      "msg": {
+        "id": 508017,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSmartphone OPPO A5 Pro 5G 256GB 8GB Física, 8GB RAM Virtual Bateria 5800 mAh Câmera AI 50MP NFC IP69\n✅\nPor: R$1.329,05\n[no pix]\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1ZzBDqB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/vLPNU9TmFM7CmgWF6hhG4uh7ZBZeZtgcsnh39AScDKiv9_Wps1w0aBYnvqEI0X6DfkZARQHHMD8ih5u_TEGSDV7nW0BXoMAsjX3ooqyslAYoc3ZHV9vTlBCOqQXxg-M2J_MZ7KzovhiKBrO_w2pd6VML6xjjoxlC1fU5TTT12ikOMGfTgNncx_n2zYjEo2JcCI3OGoyNSI4QbM8II9DKvKfel6dfsDi42odFRsBAvPRyrDCObd0EzLCOzJXbalRrov83Xzi9tnpKDphP2Gh6DZXEKklqL9-ClQZff4yZZEH2c7lzgQsFbZYdaudNlpIje2aO6PT2y9TToJll3E1Mxw.jpg"
+      },
+      "quando": "2026-12-24T00:40:20.730862+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mouse Gamer Havit MS1001S RGB - Ótimo Custo-Benefício",
         "preco_de": null,
         "preco_por": 43.98,
@@ -2177,10 +2246,10 @@
     },
     {
       "dados": {
-        "nome": "3 Corações Cápsula de Cappuccino Napolitano 10 unidades",
-        "preco_de": 25.0,
+        "nome": "3 Corações Capsula de Cappuccino Napolitano TRES - 10 unid",
+        "preco_de": 24.0,
         "preco_por": 16.0,
-        "desconto": 36,
+        "desconto": 33,
         "cupom": null,
         "descricao": null
       },
@@ -2188,78 +2257,12 @@
       "loja": "amazon",
       "dado": "B0DDQNKR4C",
       "msg": {
-        "id": 232298,
-        "canal": "lobaopromo",
-        "texto": "O CAFÉ DA TARDE AGORA TEM ESPUMINHA\n☕\n3 Corações Cápsula de Cappuccino Napolitano 10 unidades\n💵\nDe R$ 25 por R$ 16 (-36%)\n↪️\nSelecione \"Programe e Poupe\" no pagamento\n↪️\nCancele quando quiser\n👉\nhttps://amzlink.to/az046qtPiX8ix",
-        "foto": "https://cdn1.telesco.pe/file/OcQLJ_z_b0Vdaq6bdGEAGYMyNGKHjCVvoxvM-Q0xuN0XMa1jA0iDXZ-QzKQtUDQUgzNTfGAT4lf9QB71-SUcTi06x_aDLTd__GeKOzj87zhoTebp-YbMZo6yxRdu5C9isNhWfE_pY0zi8qc17nGAYDyELFhPecWuSU13VrzPJ0lhdsgH_DAKZAcpqCBg1wns4iR58tXLPmpXp_Qhjg4nyXcPq9ZuiXAZ0ohz0Cq-mssZf0Pv0Co6eKx8to6Q4DnTNgOD8eNgoguUwtbfZrFp393dWJuZdkXD8y1vYhTFWDKeiX2bksX1CRUIbXPDzBE3lWELUq3AQW-hDpsRN5WwBA.jpg"
-      },
-      "quando": "2026-12-24T00:30:26.258007+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle GameSir Nova Lite Bluetooth 2.4G Sem Fio Branco",
-        "preco_de": null,
-        "preco_por": 146.18,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0D5BGVZHV",
-      "loja": "amazon",
-      "dado": "B0D5BGVZHV",
-      "msg": {
-        "id": 75111,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nControle GameSir Nova Lite Bluetooth 2.4G Sem Fio Branco\nR$ 146,18\nhttps://link.amazon/B09mq64Qp\nGAMEPAD SEM FIO PARA JOGAR NO PC E NO CELULAR\nO garimpo não para! Confira cupom e achadinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/gHUVY4AeVWyRW1Zd8ATrxx4ixvYDSscKmR4NfAxq1ZlAl1aO_vTxdGa9RPKdA-s0wgZCFi-pC71gElwaCSeW8gsNBozCvv3c4rO12mrgCMnsMXTrdmvNNKnjz2crWdZv60eyUetkpCcdbKyGYYAGu-UB8zKKNJRngG-KWcTrHRBZ8i0KuKNyPGu8LCuitSIRFHRwZRsXNoTD0nxxzkI9XhQF3_mR6VdjarVMsXEtzo67_LzFsbT-cSI71CSAEw-z-hcp3z2sPZMgAxpVbKGUl1HxpTlK0Bv8IWJzPVM_VqeCOF7i4w4CzqzgeTtbSzQ5oHNOhyHQfr4_ujYOAGwYhA.jpg"
-      },
-      "quando": "2026-12-23T21:30:43.649018+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Semp 32S42R 32” Full HD Roku TV",
-        "preco_de": null,
-        "preco_por": 724.96,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:51621118264",
-      "loja": "shopee",
-      "dado": [
-        "359168917",
-        "51621118264"
-      ],
-      "msg": {
-        "id": 507969,
+        "id": 508016,
         "canal": "ofertasdodia",
-        "texto": "💥\nSmart TV Semp 32S42R 32” Full HD Roku TV\n✅\nPor: R$724,96\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8VBVgddycH?lp=aff\n🏷\nResgate todos os cupons aqui:\nhttps://s.shopee.com.br/2qX9DJpope?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/iC2PFEvtaJrHklixtaCFOGedawJV9jETOmSiicQPldMRek8fuoJlwuocNh1wl96TPqvg8I2zNi9UcTMbGUJiQcGG9KWKUIldI1dkTR73LS5ymDmE3dInz7wSwr5SuFMQuo-op-nWOHhLbcRF9JUqJG0iCJ2u6gWRvX5gmLKx26EWhj2JI3nT2wZv8yvEzQ4hOClmLmmOzc265p0QWVcyVrVfebWaFmwgVYz1WhOIoxRFs7-7Dtou_Xuco6BGvwlm7h3yeN7FKjEwUvGVtqfnWHLgeRBZ8ojwl9Q77m133j-oLUM9oDVDbjgrFQ3f8nzcHsmewKt1S37q8oX6CVJA2g.jpg"
+        "texto": "💥\n3 Corações Capsula de Cappuccino Napolitano TRES - 10 unid\n❌\nDe: R$24,00\n✅\nPor: R$16,00\n🔻\n33% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0ecYvbNq\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/UbGsnQDA9s6JWhmipq3Zc_ZcOqwdXbrhwgO7gVhC_gN2g4l8OMe2ekR-buf3W4YtTtjXJizRxXKkRai7_43WMKbp5w3FeZovYLotnaaf9aBLxbI7oeYiy__OFSF3NdKhWe09rnmdUFAlP0NbQrZYzNUaB30IW6Qz0USC86c04VC4CHpskikmRAQNe8zmfp2MM5RCR3vVTeit4ezHzGiT6wm0URXJknz1PwFp38pJL8i-xuOqBYBY3OWIS_1R4rKi_qN1NZvHa3qe1KW3cH-NOO146XDm0_xOmBVxxnqTJr0EhxWM_2eXRh1by17Io_oRh1q0p453Ve7w5wwrh2Rw6w.jpg"
       },
-      "quando": "2026-12-23T23:50:20.942792+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Envios programados para 15/01 (via Gamer Hut)",
-        "preco_de": 349.0,
-        "preco_por": 275.0,
-        "desconto": 21,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58273222187",
-      "loja": "shopee",
-      "dado": [
-        "1609735381",
-        "58273222187"
-      ],
-      "msg": {
-        "id": 507975,
-        "canal": "ofertasdodia",
-        "texto": "💥\nEnvios programados para 15/01 (via Gamer Hut)\n❌\nDe: R$349,00\n🟢\nMenor preço dos últimos 21 dias\n✅\nPor: R$275,00\n[no pix]\n🔻\n21% de desconto\n🤏🏽\n[em até 4x sem juros]\n🎟\n1. Abra  e use cupom de R$30\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/70MiBaG4Mz?lp=aff\n🇧🇷\n[Mídia Física] Stranger than Heaven via Shopee\n🇧🇷\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-24T00:00:28.203288+00:00"
+      "quando": "2026-12-24T00:40:20.730862+00:00"
     }
   ],
   "fila_postados": [
@@ -2344,7 +2347,6 @@
     "ml:MLB75638608": "2026-12-19T15:20:27.483944+00:00",
     "ml:MLB-4430492525": "2026-12-21T11:40:24.239554+00:00",
     "shopee:48568273832": "2026-12-23T16:00:28.341426+00:00",
-    "ml:MLB50507430": "2026-12-17T00:40:23.956161+00:00",
     "ml:MLBU3974568588": "2026-12-17T01:00:21.076072+00:00",
     "ml:MLB54396974": "2026-12-17T01:40:17.639611+00:00",
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
@@ -2670,7 +2672,8 @@
     "amazon:B09ZLTRJWN": "2026-12-23T22:20:22.773595+00:00",
     "ml:MLBU4191474946": "2026-12-23T23:40:21.401232+00:00",
     "ml:MLBU3683189163": "2026-12-24T00:00:28.203288+00:00",
-    "shopee:49711290393": "2026-12-24T00:20:17.934118+00:00"
+    "shopee:49711290393": "2026-12-24T00:20:17.934118+00:00",
+    "ml:MLB-4155152773": "2026-12-24T00:40:20.730862+00:00"
   },
   "threads_postadas": [
     "t01",
