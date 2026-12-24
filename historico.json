@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16402,
+    "achadosdotb": 16404,
     "canaltechofertas": 14559,
     "cuponomia": 13069,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160936,
+    "nerdofertas": 160939,
     "achadinhos": 58483,
     "ninjaofertas": 46925,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508678,
+    "ofertasdodia": 508687,
     "cupomorg": 612,
     "tudonapromo": 116372,
-    "promodeal": 75379,
+    "promodeal": 75380,
     "grupotempromo": 241287,
-    "grupodepromocoes1": 206226,
-    "lobaopromo": 232604
+    "grupodepromocoes1": 206232,
+    "lobaopromo": 232605
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -62,7 +62,6 @@
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLB57490795": "2026-12-21T19:40:26.986397+00:00",
     "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
-    "ml:MLB61128014": "2026-12-17T22:00:19.588410+00:00",
     "ml:MLB25929487": "2026-12-17T22:20:15.392969+00:00",
     "shopee:23816714742": "2026-12-17T22:40:20.946053+00:00",
     "ml:MLBU3924222224": "2026-12-17T23:00:30.995592+00:00",
@@ -403,7 +402,8 @@
     "ml:MLB18617509": "2026-12-24T20:40:23.170359+00:00",
     "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
     "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00",
-    "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00"
+    "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00",
+    "amazon:B0FP4722YT": "2026-12-24T22:00:40.739338+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -421,14 +421,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1979,
+      "lidas": 1981,
       "aprovadas": 606,
       "postadas": 10
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1577,
-      "aprovadas": 801,
+      "lidas": 1579,
+      "aprovadas": 803,
       "postadas": 6
     },
     "achadinhos": {
@@ -451,20 +451,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5661,
-      "aprovadas": 3304,
+      "lidas": 5670,
+      "aprovadas": 3310,
       "postadas": 229
     },
     "tudonapromo": {
       "desde": "2026-12-10",
       "lidas": 2581,
       "aprovadas": 688,
-      "postadas": 26
+      "postadas": 27
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5643,
-      "aprovadas": 3248,
+      "lidas": 5644,
+      "aprovadas": 3249,
       "postadas": 40
     },
     "grupotempromo": {
@@ -475,52 +475,55 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6105,
-      "aprovadas": 3242,
+      "lidas": 6111,
+      "aprovadas": 3246,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8958,
+      "lidas": 8959,
       "aprovadas": 4526,
       "postadas": 312
     }
   },
-  "ultimo_post": "2026-12-24T21:40:24.927893+00:00",
+  "ultimo_post": "2026-12-24T22:00:40.739338+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
+      "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
       "categoria": "estilo"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Tênis Olympikus Rush (37 ao 43)",
-        "preco_de": 329.0,
-        "preco_por": 180.0,
-        "desconto": 45,
+        "nome": "Proteína +mu Chocowheyfer Em Barra De Proteína Sabor Chocolate Branco 12 Un",
+        "preco_de": 87.0,
+        "preco_por": 51.0,
+        "desconto": 41,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0FP4722YT",
-      "loja": "amazon",
-      "dado": "B0FP4722YT",
+      "chave": "ml:MLB19551189",
+      "loja": "mercadolivre",
+      "dado": [
+        "proteina-mu-chocowheyfer-em-barra-de-proteina-sabor-chocolate-branco-12-un",
+        "MLB19551189"
+      ],
       "msg": {
-        "id": 116368,
-        "canal": "tudonapromo",
-        "texto": "OLYMPIKUS É MUITO CONFORTÁVEL\nTênis Olympikus Rush (37 ao 43)\n💵\nDe R$329 por R$180 pix\n🛒\nhttps://link.tudonapromo.com/H7h8FHH6",
-        "foto": "https://cdn1.telesco.pe/file/LXARvTMRADdDh_PoNkcic9kh8JNMF0K1U28YF7KEQ220WkG8BkPtT1a4wk4Co86rZzfNT2CCMHsaObtXJT0kozErg3k6Rvpggrjvv_OetKrfcllEGuP_Ji3fV9x-GTgbaZ2Gai3p-JLi2_cbyNNAIXY9AKZFxb7VrTbI932XHzVs_ba6_DyFPoTxrHHoxCPP41Bgat0Z5vf-wK87lnsfzpRUdlFLzdwOxzLsO83iU8iR3zRLFvMLdDQQDmVR5nDpADplETGzqGZInaveimn67a8WEn54IZyM5EzcuHvcxtz_hI7EcuCWrVda9sYesw24iGRzoGw_UTbAsscYfWt6JA.jpg"
+        "id": 508679,
+        "canal": "ofertasdodia",
+        "texto": "💥\nProteína +mu Chocowheyfer Em Barra De Proteína Sabor Chocolate Branco 12 Un\n❌\nDe: R$87,00\n🟡\nPreço comum. Já esteve R$51,00 em dez\n✅\nPor: R$54,00\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1GJFmwv\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/FCmEQHspUzkpXrffARf2CKgycQ17nDUvtwwcR4722S3gjx-1pfVRps1ci67aF6CzTO4n4yzJtjdjJd4X5VMNxfYM_A-gO7XEJjD382OyDCaMZilhUbkP9bsFC0bbk73Xi28UHi0veqHM_r2DyxBVJYA-LvWa-zWU4PdIchQ-XWYv-OumlD4izdI_ZlKWJOyUaERk8SGMRHjkY3Hg0zSvfo-pItH9OVyyTqeMwrV0ZAYfkskXRx_YuR_86ABk1xmQgNUz9lBL6xCRO0lOMg3RDP8hOWhRe16tkxDFnVyZSCliQLdQZF6lGSjon146-aasYdWxMV1kkGeA0l8BScf4vw.jpg"
       },
-      "quando": "2026-12-24T20:50:43.810397+00:00"
+      "quando": "2026-12-24T22:00:40.739338+00:00"
     },
     {
       "dados": {
@@ -765,6 +768,26 @@
         "foto": "https://cdn1.telesco.pe/file/VA5QHo2T_KTnMgYQDYbn_0BHxX6mszjvPBdvpXiLAtU956nswPzgNaQr6EEVzWiNEl6ixD9bpjKRjSSwSisSNEw1koC-Q1g0DbyOBuHwifKTntFaykXjFzYR1t0foq9cOfTpLnOpsKvwL8toTpNczL6trBQW7m4nR7rPame-ptsrROJLNZrNPoQfm8oofWuYnBMSucHAQ_R4fOR3udOWwci9rj3LgJ8wNg-VM78g6j1u-f9_GEtZgIibDkM343a8oF-lbPDJjaMtDZ_UfGYLMygHdgsz2LHQpx9NXcNHmlbqLDLIZv34Rf52nypj37p3z7CyU2wOteUqpp9agQgD4Q.jpg"
       },
       "quando": "2026-12-24T20:20:25.929639+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cartão de Memória microSD SanDisk Made for Amazon de 256 GB para Tablets Fire e Fire TV",
+        "preco_de": null,
+        "preco_por": 299.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08JGHVW46",
+      "loja": "amazon",
+      "dado": "B08JGHVW46",
+      "msg": {
+        "id": 160939,
+        "canal": "nerdofertas",
+        "texto": "➡️\nCartão de Memória microSD SanDisk Made for Amazon de 256 GB para Tablets Fire e Fire TV\n✅\nR$ 299\n😱\n😱\n💳\n6x sem juros\n🛒\nhttps://link.amazon/B0anvnUmK\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/RpGejVyT83OM9X5pQr9To_icXRZ1NOTooboh4qN0Y98Jiyw6yQkcSuTrp47dBInS5DPl2K_XQaiz1akLDZeGgnaKXOm0aa6Tr5rNNeDKTEfYJTLiyjK6rnkiea0MGMynv8Wnm6FEutNgeBWnojBt7Q8I90X5YkuKbHFBu1WhefcDQ3m6Mt56a7rRDP0bHnnKyKjIcQ5ZwxJ3CIJEf0cqZj7l844jyHrQ9mYyipFo4Tuo0TSqxyzkkDADfCKoJX_nAqWTeSSLMDClUUVz7a7gj0HTV_WhqwlOeM-0_FPQVtPcOhgD73eidJ0GgELevn8bgZzDUFDgyVKUBCv7CR7Svg.jpg"
+      },
+      "quando": "2026-12-24T22:00:40.739338+00:00"
     },
     {
       "dados": {
@@ -1195,6 +1218,29 @@
     },
     {
       "dados": {
+        "nome": "Mala Expansivel EGRANDE 40kg de bordo de em promoção Mala de Viagem Feliz POLIPROPILENO",
+        "preco_de": 290.73,
+        "preco_por": 151.91,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:19897806782",
+      "loja": "shopee",
+      "dado": [
+        "783201766",
+        "19897806782"
+      ],
+      "msg": {
+        "id": 206228,
+        "canal": "grupodepromocoes1",
+        "texto": "MALA GRANDONA  PRA VIAJAR SEM APERTO!\n🔥\nMala Expansivel EGRANDE 40kg de bordo de em promoção Mala de Viagem Feliz POLIPROPILENO\n💥\nde:\nDe R$ 290,73\n💰\nPor:\nR$ 151,91!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/40j84m45Cy?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/LqAONJTNtK4y-vPTmH15BwSyrcH3sybje0YblmPg7zJBkVReqos6iD7uAM0Zv_knEvgpPi6WlDNCrLyOByJUDjgNyv6kuzF-0qRJcBCgga6Kt7JTmFwFYrmI4o2HDm_NsWyEXgiTKWzja8WUXRwYeB5nG24brqxlhBjihOetqAlWm6d1urkR1R38ShXgJo8dqMqrrnqdjAUJgBEhMYYjIK68kPNe7OvxtnjleNigxUJunqGTUOUNNi7p0z0hBBTNGitxTnu-mklju4JHLGTAS22TDpIeyfWFqsll0bGB9Vpb84zRwHSEBcytH-szaSQHxGkDEjSv0mrEkAPWiDnRFQ.jpg"
+      },
+      "quando": "2026-12-24T22:00:40.739338+00:00"
+    },
+    {
+      "dados": {
         "nome": "Chinelo Kappa Beach - (Mercado Livre)",
         "preco_de": 59.0,
         "preco_por": 28.0,
@@ -1330,6 +1376,26 @@
     },
     {
       "dados": {
+        "nome": "Smartphones Motorola Moto G47 5G - 128GB 4GB RAM Azul Nautico",
+        "preco_de": 1799.0,
+        "preco_por": 1115.45,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GYBF1NBC",
+      "loja": "amazon",
+      "dado": "B0GYBF1NBC",
+      "msg": {
+        "id": 508421,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSmartphones Motorola Moto G47 5G - 128GB 4GB RAM Azul Nautico\n❌\nDe: R$1.799,00\n✅\nPor: R$1.115,45\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0aFhYpac\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/OluzNpFJDuQnaQ64rfW1JmX-Y5y_kzUr8Hip5eowrEYU3nnIy1I_iICkx-R_XwS2U5emerDHqQ1tWprNrIxKyXOMdlCFebdYfMQY6OG1Zy5Ad1ypxR0FUkUuBH4VNGQ5580xcsrWa9S2Y9NT5nok3gb8mjgXeOx-91oRunOEHqTs5QfHNo9a4K091Z_yABGFN09qLqnlJqtQBu50ug09wz-VonfX42Q6dyBk-7ZTEzUEhIW0iDX8_WyTUtX-YqTDQUnTaIKvs412zve6fxlXPWvG5VvWt4U0g-7MhfapaGX9uPoAp6tE7IGEtYxUX8YiSpecaBPQMR9yZ176KGM4KA.jpg"
+      },
+      "quando": "2026-12-24T16:30:27.127598+00:00"
+    },
+    {
+      "dados": {
         "nome": "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur Lâmpada De Mesa Para Quarto Dormitório",
         "preco_de": 59.19,
         "preco_por": 21.9,
@@ -1373,26 +1439,6 @@
         "foto": "https://cdn1.telesco.pe/file/eJ6vkPbxLJx2DOspEqBHqOCwlS5HQRwPk4JNzfnxFUe0__KKzskggZMkpwZcTpUjAOeTvvSgfOieB8sHM0KgVknLAi-zHmoXbOe_vEqcYMhttwSXErUGHsalSSC4uGFFwTbvjisJaJTD-suUv2jqbsHmBq34KozwuDdn0YDecpJ0Sk3lAqLtf3hLpBr2SzRrn2ZqKOf4VFHJXJSEQRrVL98RR4NgVx_fl74lmlpyTpp-s6nifHWWuCAyUeTMRTTt19mAqB-cc1YW_Nuedr_lKapKaqNMIRaIfy7rb3bgbOg8614W3JShXEdzwJyHOzMFE0GExSKfc4QlOF6uAD9DBQ.jpg"
       },
       "quando": "2026-12-24T16:40:18.082613+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smartphones Motorola Moto G47 5G - 128GB 4GB RAM Azul Nautico",
-        "preco_de": 1799.0,
-        "preco_por": 1115.45,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GYBF1NBC",
-      "loja": "amazon",
-      "dado": "B0GYBF1NBC",
-      "msg": {
-        "id": 508421,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSmartphones Motorola Moto G47 5G - 128GB 4GB RAM Azul Nautico\n❌\nDe: R$1.799,00\n✅\nPor: R$1.115,45\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0aFhYpac\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/OluzNpFJDuQnaQ64rfW1JmX-Y5y_kzUr8Hip5eowrEYU3nnIy1I_iICkx-R_XwS2U5emerDHqQ1tWprNrIxKyXOMdlCFebdYfMQY6OG1Zy5Ad1ypxR0FUkUuBH4VNGQ5580xcsrWa9S2Y9NT5nok3gb8mjgXeOx-91oRunOEHqTs5QfHNo9a4K091Z_yABGFN09qLqnlJqtQBu50ug09wz-VonfX42Q6dyBk-7ZTEzUEhIW0iDX8_WyTUtX-YqTDQUnTaIKvs412zve6fxlXPWvG5VvWt4U0g-7MhfapaGX9uPoAp6tE7IGEtYxUX8YiSpecaBPQMR9yZ176KGM4KA.jpg"
-      },
-      "quando": "2026-12-24T16:30:27.127598+00:00"
     },
     {
       "dados": {
@@ -1844,29 +1890,6 @@
     },
     {
       "dados": {
-        "nome": "Kit Coala Mega Limpeza Perfumada The Queen - 8 itens + Brinde 2 Passa Fácil Zulu  Perfumes",
-        "preco_de": 211.35,
-        "preco_por": 109.9,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:44959983623",
-      "loja": "shopee",
-      "dado": [
-        "1177903362",
-        "44959983623"
-      ],
-      "msg": {
-        "id": 206170,
-        "canal": "grupodepromocoes1",
-        "texto": "APROVEITA AGORA!\n🔥\nKit Coala Mega Limpeza Perfumada The Queen - 8 itens + Brinde 2 Passa Fácil Zulu  Perfumes\n💥\nde:\nDe R$ 211,35\n💰\nPor:\nR$ 109,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/5VXvh4mros?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/foPFOEqEKrtiGFKPyGIM9CpF0anj8SC_Pqu4ZcQdP2DoyMLFMpRM1s4dODhuzT9p8qE3o2o0dwBwAbju2z8qhWETNvis6CPHAcgY_Ladaz0M5TWWYmrwE8sLRQsmEg8Ku0GhslFp3jZRVU3Bqg7oEHLJ-CcPv5xUHdssniF1M3ZvZdcEWXFWtspZ87fglK_B8z2pxQyIercOZF2osI4aVpFcmt58QwCSjIg6YwTCXEmnAMWnvD_srJqpQ5sdLc-c8hWXdyPzshMwGWsmFnUZUzBgG6j0xgnZrQ_XdFsG4NwaqKeOJbjXCDRv2W0Hg4IQ1OEwkPU7TApd5XbCHukn-Q.jpg"
-      },
-      "quando": "2026-12-24T19:20:23.653208+00:00"
-    },
-    {
-      "dados": {
         "nome": "Teclado Redragon Shiva 98: Compacto e RGB com Apoio de Pulso",
         "preco_de": null,
         "preco_por": 149.99,
@@ -1904,6 +1927,29 @@
         "foto": "https://cdn1.telesco.pe/file/Gz7dZ-zCObdWXFiXxj071SX33MqAopqzeyiOnNLKgBZxbp0g8r6zKJ1nSDRxA5dYoDGuCfvWrK4deYwDvIvNzpclWYb8C--Va2KWGvV5YWDiNUf-ino80XU800xPJLI0OjXo6liCwHHiLihhgoGmv38fTm7mqYWG4lUOQ5ZS99Q1jrDATLCnXa0qc3ECL4TvBVBOOHsA8g5PoUwqgjzSuljr2Igu5F7v6jTz8IxyL1RqBienqnT-FSYMORELgmGgurITR_I_a97QuF_alx6_L2shD-eyzTGHGRv7oRBazwGTHMvljwBeXHVWvSJPLqER5tQvFl1rUQE_q5h253K-Nw.jpg"
       },
       "quando": "2026-12-24T16:20:39.066443+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Coala Mega Limpeza Perfumada The Queen - 8 itens + Brinde 2 Passa Fácil Zulu  Perfumes",
+        "preco_de": 211.35,
+        "preco_por": 109.9,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:44959983623",
+      "loja": "shopee",
+      "dado": [
+        "1177903362",
+        "44959983623"
+      ],
+      "msg": {
+        "id": 206170,
+        "canal": "grupodepromocoes1",
+        "texto": "APROVEITA AGORA!\n🔥\nKit Coala Mega Limpeza Perfumada The Queen - 8 itens + Brinde 2 Passa Fácil Zulu  Perfumes\n💥\nde:\nDe R$ 211,35\n💰\nPor:\nR$ 109,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/5VXvh4mros?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/foPFOEqEKrtiGFKPyGIM9CpF0anj8SC_Pqu4ZcQdP2DoyMLFMpRM1s4dODhuzT9p8qE3o2o0dwBwAbju2z8qhWETNvis6CPHAcgY_Ladaz0M5TWWYmrwE8sLRQsmEg8Ku0GhslFp3jZRVU3Bqg7oEHLJ-CcPv5xUHdssniF1M3ZvZdcEWXFWtspZ87fglK_B8z2pxQyIercOZF2osI4aVpFcmt58QwCSjIg6YwTCXEmnAMWnvD_srJqpQ5sdLc-c8hWXdyPzshMwGWsmFnUZUzBgG6j0xgnZrQ_XdFsG4NwaqKeOJbjXCDRv2W0Hg4IQ1OEwkPU7TApd5XbCHukn-Q.jpg"
+      },
+      "quando": "2026-12-24T19:20:23.653208+00:00"
     },
     {
       "dados": {
@@ -2217,52 +2263,6 @@
         "foto": "https://cdn1.telesco.pe/file/rUngJSaWM2dkdt8AcNh5XJF1s5u7C40p-aDyrVpz2NqZMNDgjabLoxrmkSIp-bSQ_D1MPMNkEBTOPhh0YpONdZICpfF_nsGsE9f4PwpEB52yJi4V4MhfHYU2o8HsMIhIA1BVPpjv_Dw0jwFjQ-NrfHcfKSvCPPrAjhzYN7vyWUw7yWCV7X4ec-QJg6T2JvzyAe1bvTDIniHBfY7s3JgQXvIFYoNUxax3lqg5LEsxW-GrOxBvEW-PO-k4kSUi2Bcm4QjgA4zXuEjA3tTmUastoi6AFYtGkvqKLtaq14XZTJzSzB_A6yZOOSAbYo-GC8nC-aYy89sc5W3xU9xMZBRYJA.jpg"
       },
       "quando": "2026-12-24T17:10:24.137553+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Varal Dobrável De Chão Vertical 3 Andares c Rodinhas - (Mercado Livre)",
-        "preco_de": 139.0,
-        "preco_por": 65.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB79501652",
-      "loja": "mercadolivre",
-      "dado": [
-        "varal-dobravel-de-chao-vertical-3-andares-de-roupas-grande-com-rodinha-resistente-ate-40kg-duravel-starhouse",
-        "MLB79501652"
-      ],
-      "msg": {
-        "id": 206184,
-        "canal": "grupodepromocoes1",
-        "texto": "Varal Dobrável De Chão Vertical 3 Andares c Rodinhas - (Mercado Livre)\nDe: R$ 139,00\nPor R$ 65,00\n💳\nà vista\n🔗\nhttps://meli.la/1oizWgP\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/V8fFCU0OcSJYeDxbrU_l9KRAqD3Elb0160NpZHdKLc39QnfKeNu92DbdY24l3hJSnsNLhXH4hCaGClvu3KetECkCT1xja3-a6_S3elKfGdeB5zFwMnVUFWoXWk9aryztOg5pUGUivy-x6KW5Hm4dWvmJc6V2wos4ILbjCIXn8jdFBs9Zd57yLfM34dSxFFD_UYOAV1M6wGG0_3roDR1XvCT4bACgKTOG6y5hzExY4FU82BmkN-QM7_6oh463FxhtzoQ1d8WmqKc6CrZ73WdTrmp2rUsLrrzP296gnVkIv5CtwJnJL1uAUWFOlCkqZpN3YpxJtlDjtBTIcWYG67hSPw.jpg"
-      },
-      "quando": "2026-12-24T19:50:20.716216+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 6 Pares Meia Soquete Mash",
-        "preco_de": 72.13,
-        "preco_por": 32.0,
-        "desconto": 56,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5003197912",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo",
-        "MLB-5003197912"
-      ],
-      "msg": {
-        "id": 232529,
-        "canal": "lobaopromo",
-        "texto": "MEIA PRA SOBRAR\n🧦\nKit 6 Pares Meia Soquete Mash\n💵\nDe R$ 72,13 por R$ 32 (-56%)\n👉\nhttps://meli.la/1n7UYcw",
-        "foto": "https://cdn1.telesco.pe/file/LE5QDk28JSqmTQlamWj63mOuIxZ-ObKnKCPAsV__NCvdqJ7Cl6YnKwM5Ne7DLemtApbtAK4WIDZPYLRuyTewebKf0TLqQuqxjjIdyiFqZpCYL0KpVDdd3eN29o8cq4XncyHcMU7U5BdbW8ORntS_1MW97JdpNIfg_XzGvVa8R_FJQo7g8mRt80eQy3tYGbFTHnvaFNZ8ubO5oJZYGlcANZdsdDKq9mZc6m8g2ujKAw7IsLBCY3QqY3x6fZKIq2Rsq7zkV22JX4zDOXi12eRnw_bzq9ulJEpuCwYB_RzNw6hpY_4_deh2mkWlO4j-mAtJjeoThZS5OPugVZnjDZcXCw.jpg"
-      },
-      "quando": "2026-12-24T18:30:45.638682+00:00"
     }
   ],
   "fila_postados": [
@@ -2343,7 +2343,6 @@
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
-    "ml:MLB61128014": "2026-12-17T22:00:19.588410+00:00",
     "ml:MLB25929487": "2026-12-17T22:20:15.392969+00:00",
     "shopee:23816714742": "2026-12-17T22:40:20.946053+00:00",
     "ml:MLBU3924222224": "2026-12-17T23:00:30.995592+00:00",
@@ -2681,7 +2680,8 @@
     "ml:MLB18617509": "2026-12-24T20:40:23.170359+00:00",
     "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
     "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00",
-    "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00"
+    "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00",
+    "amazon:B0FP4722YT": "2026-12-24T22:00:40.739338+00:00"
   },
   "threads_postadas": [
     "t01",
