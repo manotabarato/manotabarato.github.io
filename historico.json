@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16379,
+    "achadosdotb": 16383,
     "canaltechofertas": 14559,
     "cuponomia": 13069,
     "promocoesamazon": 555,
@@ -9,12 +9,12 @@
     "achadinhos": 58483,
     "ninjaofertas": 46923,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508402,
+    "ofertasdodia": 508410,
     "cupomorg": 612,
     "tudonapromo": 116333,
-    "promodeal": 75281,
+    "promodeal": 75283,
     "grupotempromo": 241287,
-    "grupodepromocoes1": 206070,
+    "grupodepromocoes1": 206076,
     "lobaopromo": 232484
   },
   "postados": {
@@ -64,7 +64,6 @@
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLB57490795": "2026-12-21T19:40:26.986397+00:00",
-    "shopee:21698780136": "2026-12-17T16:01:16.045700+00:00",
     "ml:MLBU3780420675": "2026-12-17T16:20:34.171047+00:00",
     "ml:MLBU5594393586": "2026-12-17T17:00:24.407944+00:00",
     "ml:MLB-4113792113": "2026-12-17T17:40:16.417533+00:00",
@@ -400,7 +399,8 @@
     "shopee:23694530523": "2026-12-24T14:00:39.420652+00:00",
     "ml:MLBU3811507998": "2026-12-24T14:20:26.181221+00:00",
     "ml:MLB-4176446999": "2026-12-24T14:40:25.568752+00:00",
-    "shopee:58258871490": "2026-12-24T15:00:26.456751+00:00"
+    "shopee:58258871490": "2026-12-24T15:00:26.456751+00:00",
+    "ml:MLB79106111": "2026-12-24T16:00:27.266459+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -418,7 +418,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1956,
+      "lidas": 1960,
       "aprovadas": 600,
       "postadas": 10
     },
@@ -448,9 +448,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5447,
-      "aprovadas": 3182,
-      "postadas": 221
+      "lidas": 5451,
+      "aprovadas": 3184,
+      "postadas": 222
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -460,8 +460,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5545,
-      "aprovadas": 3199,
+      "lidas": 5547,
+      "aprovadas": 3200,
       "postadas": 38
     },
     "grupotempromo": {
@@ -472,8 +472,8 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5949,
-      "aprovadas": 3161,
+      "lidas": 5955,
+      "aprovadas": 3163,
       "postadas": 137
     },
     "lobaopromo": {
@@ -483,45 +483,22 @@
       "postadas": 312
     }
   },
-  "ultimo_post": "2026-12-24T15:40:22.131994+00:00",
+  "ultimo_post": "2026-12-24T16:00:27.266459+00:00",
   "recentes": [
     {
-      "loja": "shopee",
-      "categoria": "gamer"
-    },
-    {
       "loja": "mercadolivre",
       "categoria": "estilo"
     },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "ferramentas"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Parafusadeira Furadeira de Impacto 12V Epsilon com 2 Baterias",
-        "preco_de": 159.0,
-        "preco_por": 67.0,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB79106111",
-      "loja": "mercadolivre",
-      "dado": [
-        "parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8572-com-2-baterias",
-        "MLB79106111"
-      ],
-      "msg": {
-        "id": 508398,
-        "canal": "ofertasdodia",
-        "texto": "💥\nParafusadeira Furadeira de Impacto 12V Epsilon com 2 Baterias\n❌\nDe: R$159,00\n✅\nPor: R$67,00\n🔻\n58% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1Y7U36G\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/brgSbCgIIYkEmtF4ooDDxW73VHowCmlpYE3A2WaEOu-Wz8RNVRqFTS2tVFtPylc_xT3VPE5WqlnN8k-zY6q7ViNEHd2cKP9NPbc0VB_idldVHLYLASO2MbAcb9MLQkt0CrW3lkqCGy-cqkkmmIDxLEie1PmjcD9mX95V-c-2CJAcONjBPvG35TMNXvwVFSMvXVbM9kiXZfni4gS-j6uzbnLqXawl3mUhLIfBJ0bnBksdspUa-uDWbbK8pDVsWP5oiT7BvxLC_T62Q9DVt3ug44hLKKaIgqGaQXvV5uvht6y_aCTq9Wj1a3XXv3n1CBL5Wbb1B-_b-ke0uqAb3v_RvQ.jpg"
-      },
-      "quando": "2026-12-24T15:50:20.169510+00:00"
-    },
     {
       "dados": {
         "nome": "Robô Aspirador De Pó Asp 018 3 Em 1 C/ Controle Amvox Cor Preto",
@@ -1319,6 +1296,26 @@
         "foto": "https://cdn1.telesco.pe/file/H-C49WkwAQyNPeILwiwGXS-V3ws1K9IQh3kZVgdMkFr4WlFMvBYVO3Q2BDBFzZrINuj9mj4CAvANULkNTrGUpRgY-2qSsLMk7L9z3kzR0d0wlhRq_cCq5l_RYZu7MPLmBlou2ag9XWALYJVV9vckyihNep5j_SeVt_wiBa9Ka9tolQBl9PYiS2CwWRzXu6Dqq4t_t4L5PW2kNnys6ROtJ5pw1RZ4w4y5o8KLKVqbKaUXvg9-gr0I_1k525ILG6bAibKm-MBVugN7NOp6lxAV7hbsvB3N4-VvNPZEFt8cbiKnof1tFjVavEqB8wT_B973W9uk-eMaaU_6SyXjRNzpwg.jpg"
       },
       "quando": "2026-12-24T14:50:23.669152+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Controle sem fio PlayStation DualSense",
+        "preco_de": null,
+        "preco_por": 489.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G154TXGX",
+      "loja": "amazon",
+      "dado": "B0G154TXGX",
+      "msg": {
+        "id": 508409,
+        "canal": "ofertasdodia",
+        "texto": "💥\nControle sem fio PlayStation DualSense\n™\n– Edição Limitada Black: Ghost of Yōtei\n✅\nPor: R$489,90\n🟢\nMenor preço dos últimos 15 dias\n🤏🏽\n[em até 9x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0d91qbrB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/iF5mcFJaJCJmchSv1uLHFDDA6PN4I-3BC3D-V2TKJ0o7ZvaBuPEVtdRJ4AkmPsptH5pJc4Vm93hsSdYGCdR4E4cNgD8eT7pByN6u3kKh8IwqA3Ydbt6KfrlP8w6Ec7mu6lPIEJeLcCnUeIiKCl4kl2KMcx2mS0NES_kZtSD39awqCxDR_zkvK2dbD8wysGSS7WNk1dqKLNEb7-JldoDJDXJvDiYQeDRbhulQK_ofjDDBNuDUIrKzKXlkB3FeC27HVj3naCF_ugNzoaCuXSdKMeIvvw9i_Ea8dh8dz7OOjQV5TkU6CK5bD-fPpciMJFOw_GgGNksM3sjGtRCV127-zQ.jpg"
+      },
+      "quando": "2026-12-24T16:00:27.266459+00:00"
     },
     {
       "dados": {
@@ -2345,7 +2342,6 @@
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
-    "shopee:21698780136": "2026-12-17T16:01:16.045700+00:00",
     "ml:MLBU3780420675": "2026-12-17T16:20:34.171047+00:00",
     "ml:MLBU5594393586": "2026-12-17T17:00:24.407944+00:00",
     "ml:MLB-4113792113": "2026-12-17T17:40:16.417533+00:00",
@@ -2678,7 +2674,8 @@
     "shopee:23694530523": "2026-12-24T14:00:39.420652+00:00",
     "ml:MLBU3811507998": "2026-12-24T14:20:26.181221+00:00",
     "ml:MLB-4176446999": "2026-12-24T14:40:25.568752+00:00",
-    "shopee:58258871490": "2026-12-24T15:00:26.456751+00:00"
+    "shopee:58258871490": "2026-12-24T15:00:26.456751+00:00",
+    "ml:MLB79106111": "2026-12-24T16:00:27.266459+00:00"
   },
   "threads_postadas": [
     "t01",
