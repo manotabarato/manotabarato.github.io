@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16351,
+    "achadosdotb": 16352,
     "canaltechofertas": 14559,
     "cuponomia": 13069,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46919,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508214,
+    "ofertasdodia": 508220,
     "cupomorg": 612,
     "tudonapromo": 116275,
-    "promodeal": 75210,
+    "promodeal": 75213,
     "grupotempromo": 241241,
-    "grupodepromocoes1": 205968,
-    "lobaopromo": 232395
+    "grupodepromocoes1": 205969,
+    "lobaopromo": 232399
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -64,7 +64,6 @@
     "amazon:B0DCK1M2G2": "2026-12-23T23:00:22.469898+00:00",
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
-    "ml:MLB1019754627": "2026-12-17T11:40:20.332017+00:00",
     "ml:MLBU2896447536": "2026-12-17T12:20:24.822913+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLBU3726776306": "2026-12-17T13:20:22.183649+00:00",
@@ -401,7 +400,8 @@
     "ml:MLB26020155": "2026-12-24T10:20:26.028669+00:00",
     "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00",
     "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00",
-    "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00"
+    "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00",
+    "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -419,8 +419,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1928,
-      "aprovadas": 590,
+      "lidas": 1929,
+      "aprovadas": 591,
       "postadas": 10
     },
     "nerdofertas": {
@@ -449,9 +449,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5324,
-      "aprovadas": 3103,
-      "postadas": 211
+      "lidas": 5330,
+      "aprovadas": 3105,
+      "postadas": 212
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -461,8 +461,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5474,
-      "aprovadas": 3163,
+      "lidas": 5477,
+      "aprovadas": 3166,
       "postadas": 38
     },
     "grupotempromo": {
@@ -473,23 +473,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5847,
+      "lidas": 5848,
       "aprovadas": 3104,
       "postadas": 136
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8749,
-      "aprovadas": 4415,
+      "lidas": 8753,
+      "aprovadas": 4418,
       "postadas": 311
     }
   },
-  "ultimo_post": "2026-12-24T11:20:27.664298+00:00",
+  "ultimo_post": "2026-12-24T11:40:38.464104+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "barbearia"
-    },
     {
       "loja": "shopee",
       "categoria": "barbearia"
@@ -497,28 +493,32 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "churrasco"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Old Parr Whisky 12 Anos 1L",
-        "preco_de": 226.0,
-        "preco_por": 107.95,
-        "desconto": 52,
+        "nome": "Perfume Nautica Voyage Sport EDT Masculino 100ml",
+        "preco_de": null,
+        "preco_por": 86.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B002BSJLE0",
+      "chave": "amazon:B01HT60GU6",
       "loja": "amazon",
-      "dado": "B002BSJLE0",
+      "dado": "B01HT60GU6",
       "msg": {
-        "id": 508187,
-        "canal": "ofertasdodia",
-        "texto": "💥\nOld Parr Whisky 12 Anos 1L\n❌\nDe: R$226,00\n🔴\nAcima do preço comum (R$107,95): se puder, espere\n✅\nPor: R$197,00\n🔻\n13% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0f1rVrCG\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/pmYl3_iQSY6agVpD4ocVw3MV6PbaUR2d7mC7KRUQm2c_WTKKcA-wbpOLtJpoqbEoHjSwAu1sZjfZ4A9zqbnwds2vUs3p_6HSXkbGW6OHcUSpNXFckCsB9GKi7mVkwZZatKpBeK54aV8SeiI8m2QfaAZJmT-CLainCs74Rslyc3-i8_LBwC38jZJikX4gxMm5349pqe_FWbWfJwmaNnKQfvjqVs_TxD7Q0JEWZ77w9WgF7CpRxKJDn-AMz4KyqzdAmIUlqoLBImCpEHwp3Lje6nn8_FZYmHtwacuRPvVa3gKa_RcATJ1kY-8vohbIrv0Y_Gnvx3vMgv2gLhu3Ycl0gg.jpg"
+        "id": 75212,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPerfume Nautica Voyage Sport EDT Masculino 100ml\nR$ 86,00\nhttps://www.amazon.com.br/dp/B01HT60GU6?tag=bsc034-20\nFRESCOR MARINHO PARA O SEU DIA\nVéspera de Natal com economia! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ekYjkuJydaGCECVO7AHCufnPNUwpVswVXMy9jmItzWx5T1zVGFo8HjglQH2alnDH1RcWLjVyYNYOxaClHBoseDKUyZNTr_mv7OMhPRhtBNA7oC_2AiSjjz__7w1th90MI-894PHXNrB70RF4UBQejSYZGtcWURSpq_IJwSLwNtcFS5qzm4OIBKjafHIv0o5BokoBpUsISqh28mV5SOK73LAwFslvr5rIwhRdIgcy889TqI2aCPL6MT1KnTyTiJfDLXbdQziuOoYTKhX9vpQCc13sFPUDRHMn8MS0OPFt-gGD-0iS0meMWiAdAP_2zE0qYpMS_J9C0zk19ckjgmWdHQ.jpg"
       },
-      "quando": "2026-12-24T11:00:28.214557+00:00"
+      "quando": "2026-12-24T11:40:38.464104+00:00"
     },
     {
       "dados": {
@@ -539,26 +539,6 @@
         "foto": "https://cdn1.telesco.pe/file/NpljuYjWmwjsm45xIPqKzvztfr8kaKCphz2qrOogumwZEJ0apA8cK48A3cq2mWnqeFPoQo0hp3Uh3zbz0VCNgL1BF154hiF82aBC5Yt2wvdOIwsdza5xBHln5a34HlmuT9NufNkIcwe_gLS04i1X2opMUCEOZx23NHlsY8SGCnqcTyRGyyCMEypG3GL46CYv38y04DDm92tiSmfnypoL6eiAcdCG-FUgCg_zR9io2tDo9BqPUoaCpC5UXruCmf7viWPe5rnnJPCtRaSF6kGG4PI1wMLrnOOCzqDC2Ix7YJTA5Y9HYOk3amJpUnfivSdTiQqAPvV60JytDK8yZCaLhQ.jpg"
       },
       "quando": "2026-12-24T11:20:27.664298+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Brilhante Sabão Líquido Perfume e Cuidado 3L",
-        "preco_de": null,
-        "preco_por": 21.62,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FNQ2TPDZ",
-      "loja": "amazon",
-      "dado": "B0FNQ2TPDZ",
-      "msg": {
-        "id": 75210,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nBrilhante Sabão Líquido Perfume e Cuidado 3L\nR$ 21,62\nhttps://www.amazon.com.br/dp/B0FNQ2TPDZ?tag=bsc034-20\nROUPA LIMPA COM MENOS ESFORÇO\nVéspera de Natal com economia! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/r72p7S8YiIS9u1MYTkK-TLrWFoQMS1DkWTy5GjM1TShQ8ZtbCW9EPd6IIComDjInDznIgvYgXRFuCT2TZcXlbDcjkhVVF8c09mZju4q11PG3g1YOM01NirpcDGEOycvFs3Lg3yZWIgyEzwhO9H9ZPtyKGQmy23SQAbiPmsbfrBiyA6RP_A4szANAp6KhXc2mUIbVj-rtbPCoXsjtAYHCNXqlJgb7GAbdaanFkWAsHVZ8Bw0s73j6Zb5JEttOsjD9tJzn2eSvbCU4gLiKcC2H6jRJ3VJxilpnpsKZQM4lDnJExk7NPvUyiWZvytcxJ4A7uQZMOC91hMWnq84lAJSkPg.jpg"
-      },
-      "quando": "2026-12-24T11:30:48.767754+00:00"
     },
     {
       "dados": {
@@ -599,6 +579,26 @@
         "foto": "https://cdn1.telesco.pe/file/Bdi-C1VDa_kcvs8BxYK23hahty-NTAJ_ZrzUAmJE3G6Sr7Sz7VHMLsEAy7kzythC_djE-tBHtiOMg0nHH-JydCXmAf64ihk3w7GAfuz2jE1m8br3P8nC_8pEYakbQfpUy7M_Y94JUDbIaVxZVw6-gD582ywPo_8MbXGqv186Tp-GFJLK_KfBjiRnw1h6g6lllDfztogm7jdLKy0ZoFkt-ebYLDip9yF2OPLi1RZFt-u3qowNE3sszJyL_HXMveZpyZeCymnMP2mt34yZpLs59snsCcSo4hTGhZI6iakGlU4VUsViofsMwau28GqO0a0uOq354KpiTQdaVTE3-U1Tuw.jpg"
       },
       "quando": "2026-12-24T11:30:48.767754+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mixer de Mão Elgin 200W 220V",
+        "preco_de": null,
+        "preco_por": 53.1,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B091V73RF5",
+      "loja": "amazon",
+      "dado": "B091V73RF5",
+      "msg": {
+        "id": 75213,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMixer de Mão Elgin 200W 220V\nR$ 53,10\nhttps://www.amazon.com.br/dp/B091V73RF5?tag=bsc034-20\nBATE VITAMINAS E SOPAS EM SEGUNDOS\nVéspera de Natal com economia! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/q2DE9gEuuElYNsBenb96M1ZDAJwRMzUqyXfIn4_tPKp3-gg0vLC7SAOdn0A_lm6eJsj2r1FXUpsYnXgScliUoGZuEzGCnQVDvgCxugwOapuYRcTuMX1qY2djn9yDNoGgTMZduvw-EYi_Zr1890iefblz3-HNGzaxXzyDF6ScaYFri6tnLqaKkGnZ27x4dFfRrBEy0ZmZBFFU8pIALVjC-Gu35AW95Wp70oddlzkyERAIb2gBWJgJymx8zAfqvqauZ576IK4gBY3HY7DCmtSNFrj7_ZLjqwwbrn9MusB0EF-KNhRNLZvB_M4smWB1fBs-CTUoIlU0caH0gVZ7-TX8Gw.jpg"
+      },
+      "quando": "2026-12-24T11:40:38.464104+00:00"
     },
     {
       "dados": {
@@ -648,6 +648,29 @@
     },
     {
       "dados": {
+        "nome": "Parafusadeira Faster 21v Brushles Profissional Mandril Metal",
+        "preco_de": null,
+        "preco_por": 161.49,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB78294026",
+      "loja": "mercadolivre",
+      "dado": [
+        "parafusadeira-faster-21v-brushles-profissional-mandril-metal",
+        "MLB78294026"
+      ],
+      "msg": {
+        "id": 75211,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nParafusadeira Faster 21v Brushles Profissional Mandril Metal\nR$ 161,49\nhttps://meli.la/1VPgGi4\nPARAFUSO APERTADO NA MEDIDA CERTA NA SUA OFICINA\nVéspera de Natal com economia! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/CvO1DfdRM4MCHYw6BVu1oRl9fZRjpnxM_6hZpXvTMmgkDMNWrn2w-2nEMmZE1RKKeBLb3-gPr3xYl020wkAASJmm5JrZwVjyQJpWKi0A2zC3BmL7psi6WA5SnAi1dkX9oLh6zv8mqIPwLPIjj9tu2ID-SjCaY87WlPOcLAVL8iTtszAKd_DFmm4I5qmUbxAaU24tAa1tP4D0fTqvGzmLRcEp6BMC0fuf0UYKCkagKtRVQRaDFixTOnkJ1T6RS5YS8SH4KcZ8SG_WLL3B1ZbOKl1rhwywMo0pNPwREeXj1esnvl7ZoXzPUCg4ecPPM80A_ZIqXXWawr8UfBzCY6RKMw.jpg"
+      },
+      "quando": "2026-12-24T11:40:38.464104+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fone de Ouvido sem fio Bluetooth Monster W36 32 Horas",
         "preco_de": null,
         "preco_por": 99.99,
@@ -671,6 +694,26 @@
     },
     {
       "dados": {
+        "nome": "Brilhante Sabão Líquido Perfume e Cuidado 3L",
+        "preco_de": null,
+        "preco_por": 21.62,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FNQ2TPDZ",
+      "loja": "amazon",
+      "dado": "B0FNQ2TPDZ",
+      "msg": {
+        "id": 75210,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBrilhante Sabão Líquido Perfume e Cuidado 3L\nR$ 21,62\nhttps://www.amazon.com.br/dp/B0FNQ2TPDZ?tag=bsc034-20\nROUPA LIMPA COM MENOS ESFORÇO\nVéspera de Natal com economia! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/r72p7S8YiIS9u1MYTkK-TLrWFoQMS1DkWTy5GjM1TShQ8ZtbCW9EPd6IIComDjInDznIgvYgXRFuCT2TZcXlbDcjkhVVF8c09mZju4q11PG3g1YOM01NirpcDGEOycvFs3Lg3yZWIgyEzwhO9H9ZPtyKGQmy23SQAbiPmsbfrBiyA6RP_A4szANAp6KhXc2mUIbVj-rtbPCoXsjtAYHCNXqlJgb7GAbdaanFkWAsHVZ8Bw0s73j6Zb5JEttOsjD9tJzn2eSvbCU4gLiKcC2H6jRJ3VJxilpnpsKZQM4lDnJExk7NPvUyiWZvytcxJ4A7uQZMOC91hMWnq84lAJSkPg.jpg"
+      },
+      "quando": "2026-12-24T11:30:48.767754+00:00"
+    },
+    {
+      "dados": {
         "nome": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
         "preco_de": 32.49,
         "preco_por": 18.9,
@@ -688,6 +731,29 @@
         "foto": "https://cdn1.telesco.pe/file/Miz6PO_hjHuJ-Bsypw53rhGzu7Kr6OwQIHp2HCrtiveePkF7BAkxU0hdh6ASuv1MrVqTYUBHgcZdA7ljr4uY0tdq_hWgrtl4Elt5__njMIYzPLeTvIFqz7iaqToOd6rK4-JkuArcYoUsB881fbEFT_UCd8urXVzL_bRPSJ26-YN3uSGEjrLobqRL_PorRVzzIRbDFDmSIZ2fA95UYVU5WDS8o8SvchHrrl6Vdw-U37IEXAcV8E6sG_qZbTkccDTKmWvamK1H3B-tmWzCsQOMpWOSz8dwLhvosuNQHXWz4DJ2S4EeEINKckWApslPF3k6GlJ7U4m_CFrABo70qPRGSw.jpg"
       },
       "quando": "2026-12-24T11:30:48.767754+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camisa Manga Longa Feminina Social y Casual Listrada em crepinho blusinha soltinha larga Boho",
+        "preco_de": 85.0,
+        "preco_por": 50.15,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:20097973367",
+      "loja": "shopee",
+      "dado": [
+        "1269019626",
+        "20097973367"
+      ],
+      "msg": {
+        "id": 508219,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamisa Manga Longa Feminina Social y Casual Listrada em crepinho blusinha soltinha larga Boho\n❌\nDe: R$85,00\n✅\nPor: R$50,15\n🔻\n41% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2gDjnyHudc?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/FUPha2RXxwm0jeO8aG_2dx_BHBFJSTm08i4gcARHLRS12E0jURvYz12rS4kyu5QAIOxBmgC3dOqAUHUu5sLdQSqvgpkpVaHYCAbhfER4A2q27SYKYWdbM5xewn_Wb5zKHF-xLUVwrr7n7uKKu3ZiYSy3amYRPKvgmDpnUlR4akPQhunEtRjnjhWysby9vfzldwUkqLYgV9p1jPu7teEZFYlbEwys2O5WHizrPbzOdS8hJM2Iig316V7hW83FwYxuuCi2EMSb4cCGywH0Y9INjz8iezy1CQDBYOYp7NziGE8b7Rdy9Z7Eprc8L5oZmjRSdnG0Xv8Y7iSwRxmox2uEeQ.jpg"
+      },
+      "quando": "2026-12-24T11:40:38.464104+00:00"
     },
     {
       "dados": {
@@ -952,6 +1018,49 @@
     },
     {
       "dados": {
+        "nome": "Kit Novex Recarga de Queratina Absoluta",
+        "preco_de": 50.0,
+        "preco_por": 38.0,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:20171849854",
+      "loja": "shopee",
+      "dado": [
+        "719923009",
+        "20171849854"
+      ],
+      "msg": {
+        "id": 508217,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Novex Recarga de Queratina Absoluta\n❌\nDe: R$50,00\n✅\nPor: R$38,00\n🔻\n24% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9pguKzhTeM?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/prplM9gY9JkpwQKea2PK1Uve8FJWYIxyFmXp5FUqZOW-jFHoD_qRv9CrqNG25cojJe0u48jxYLwfRrrB0ZVYL2Fsb0MKmgsQ2fLLCK7sYUi2sCDzBdrozZXYQC5Zkuc1MVP7vOhlOuNqWLh7q6Z3uHuLUIzM6Kbq1FM6qdzcpmrvcloaUlqbTyrukG9fwWh332NlGCr9EpjfixUNJOf4Vdgrn6XWF_s5blmAjgyaVVrW_18o38MVIGCZULvv9psNt9E7QIyAF07Yx_5nMz4STVTvb7h8R9YsgbKvtixN_95IHuSRUIy_kxxkE77gWmccCSX51ohxP9g_CCs0i79sSg.jpg"
+      },
+      "quando": "2026-12-24T11:40:38.464104+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pack 300 Folhas Papel Sulfite A4",
+        "preco_de": 23.6,
+        "preco_por": 18.03,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08CZW8H1L",
+      "loja": "amazon",
+      "dado": "B08CZW8H1L",
+      "msg": {
+        "id": 232396,
+        "canal": "lobaopromo",
+        "texto": "O TRABALHO DA FACULDADE AGRADECE\n🧹\nPack 300 Folhas Papel Sulfite A4\n💵\nDe R$ 23,60 por R$ 18,03 (-24%) à vista\n👉\nhttps://amzlink.to/az0XLipEoJLSb",
+        "foto": "https://cdn1.telesco.pe/file/IrI4oVrdUgEy8Zk7B8oZWhf3E_COE8uSTB1g9XURGszfDUecQecMPoH98hPoxyzwHXIsNiNuahHMJHDvjLzwL5ehvJTSOLXweodE6PeSI9dIDHKrUF3VcmgzoJVMV3t3DtUdBRizlKOpA0XRByw6R5tZG004UtbGfBzxFuh27I2fvuxYfY4tr99aNMMRrAfVGq0I1-uhk3l53IwxlxQ4Og5zNIExOiBVB92OED7h_Wo3xfF8k_U9TZTIoPPW55mxcnGJe7z1GV4judsY9RtOTxyyU_3B7n0sBYRqLSbCuTFDgLQsL8gdrOfjPgjbPY4hDdRCTMHeOIKxgsHsdiJTow.jpg"
+      },
+      "quando": "2026-12-24T11:40:38.464104+00:00"
+    },
+    {
+      "dados": {
         "nome": "DualSense Edição Limitada Marathon",
         "preco_de": 599.9,
         "preco_por": 428.9,
@@ -1138,6 +1247,26 @@
         "foto": "https://cdn1.telesco.pe/file/RWv9V1waydjRoo0pTqAHb18vkGq1vEGOii2Uj5rhxo41ZOLt1JdiYsO9spdfVPWdYew_yFjAhJc24vEDowJgOaBNDtlT4WCtrCKtKq6xEizYFcSupb4i35nLgx9xfbmt1xgjPre6KqElyfD-I6-wwar51QdN2S0XG4HBvOQQvQBuwwar4GYNb2sEj3vtcps-bbPON9q15u3LKW4fM8sfKlTfIkLaFtcYCUykSpM4aoeMUqMJ_-a7-iCnpKWBue6tzASdwz-9rADQD-tGeWA6X98DVWE9Apb1-KAOnA_GQTIQ10YPsY4n5fQ5AT2h75GggvFMQ5tRYoqZUwSkjO9YpA.jpg"
       },
       "quando": "2026-12-24T10:20:26.028669+00:00"
+    },
+    {
+      "dados": {
+        "nome": "HP Smart Tank 583: Multifuncional Wi-Fi Tanque de Tinta",
+        "preco_de": 999.0,
+        "preco_por": 786.0,
+        "desconto": 21,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0050J4DOU",
+      "loja": "amazon",
+      "dado": "B0050J4DOU",
+      "msg": {
+        "id": 16352,
+        "canal": "achadosdotb",
+        "texto": "💻\nHP Smart Tank 583: Multifuncional Wi-Fi Tanque de Tinta\n📉\n21% OFF\nDe R$ 999,00\nR$ 786,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/5xu\n✨\nAlto rendimento: até 6.000 páginas em preto ou coloridas com as tintas inclusas\n✨\nImprime, copia e digitaliza com conectividade Wi-Fi autorreparável\n✨\nTanque de tinta recarregável e garrafas originais HP incluídas\n✖️\nNão acompanha cabo USB para conexão com PC\n✖️\nSem alimentador automático de documentos (ADF) e duplex automático",
+        "foto": "https://cdn1.telesco.pe/file/S6AYL_oaXKcPhrTQbrs4nInjeBpeCoa2y4WCu0eHtBY8cQcQPkOgkRHqgyzgv9i_3ouqrQcJBgr0j4JLMk7wiXgaKjZWge1x62ZMk3vzaHDkISjJN9Sw9hwqtrXF_AV3n7lLozGX3x6JmMZP_FF6StHTN8vA7J8GNaDG_lqkBbo1uewKwA232NTre0yJlpSv-HJJ2V33KP3XKNy6hlAUr5iX5o071ncIomUe_Ykci37f3cqer2ASlLTO8hB45VP3ga5txXDELOxQTpSu-5b-6Su6RE-k578--DXUVDsAIS4HdamX7b9we1w3mzwZVCMRBuPsNsV6ynJ-i0Tqyso3yg.jpg"
+      },
+      "quando": "2026-12-24T11:40:38.464104+00:00"
     },
     {
       "dados": {
@@ -1521,7 +1650,6 @@
     "shopee:48568273832": "2026-12-23T16:00:28.341426+00:00",
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
-    "ml:MLB1019754627": "2026-12-17T11:40:20.332017+00:00",
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
     "ml:MLBU2896447536": "2026-12-17T12:20:24.822913+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
@@ -1853,7 +1981,8 @@
     "ml:MLB26020155": "2026-12-24T10:20:26.028669+00:00",
     "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00",
     "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00",
-    "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00"
+    "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00",
+    "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00"
   },
   "threads_postadas": [
     "t01",
