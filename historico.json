@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16344,
+    "achadosdotb": 16345,
     "canaltechofertas": 14559,
     "cuponomia": 13069,
     "promocoesamazon": 555,
@@ -12,7 +12,7 @@
     "ofertasdodia": 508160,
     "cupomorg": 612,
     "tudonapromo": 116275,
-    "promodeal": 75194,
+    "promodeal": 75195,
     "grupotempromo": 241241,
     "grupodepromocoes1": 205945,
     "lobaopromo": 232389
@@ -66,7 +66,6 @@
     "amazon:B0DCK1M2G2": "2026-12-23T23:00:22.469898+00:00",
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
-    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00",
     "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00",
     "ml:MLB46419856": "2026-12-17T11:20:24.412492+00:00",
     "ml:MLB1019754627": "2026-12-17T11:40:20.332017+00:00",
@@ -399,7 +398,8 @@
     "ml:MLB69981110": "2026-12-24T03:40:22.539269+00:00",
     "amazon:B0B848NLKJ": "2026-12-24T04:00:24.314805+00:00",
     "ml:MLB-4276741825": "2026-12-24T04:50:22.724527+00:00",
-    "shopee:58200253216": "2026-12-24T09:00:31.290163+00:00"
+    "shopee:58200253216": "2026-12-24T09:00:31.290163+00:00",
+    "ml:MLB21425796": "2026-12-24T09:20:26.331163+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -417,7 +417,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 1921,
+      "lidas": 1922,
       "aprovadas": 588,
       "postadas": 10
     },
@@ -459,9 +459,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5458,
+      "lidas": 5459,
       "aprovadas": 3157,
-      "postadas": 37
+      "postadas": 38
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -482,12 +482,8 @@
       "postadas": 311
     }
   },
-  "ultimo_post": "2026-12-24T09:00:31.290163+00:00",
+  "ultimo_post": "2026-12-24T09:20:26.331163+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -495,32 +491,13 @@
     {
       "loja": "shopee",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "ferramentas"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Caixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS",
-        "preco_de": null,
-        "preco_por": 163.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB26826554",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-speaker-aiwa-sp-01-20w-bluetooth-15h-ip65-rgb-usb-tws",
-        "MLB26826554"
-      ],
-      "msg": {
-        "id": 508144,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCaixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS\n❗\n✅\nPor: R$163,00\n[no pix]\n🟡\nPreço comum. Já esteve R$146,00 em nov\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2LTzk7d\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ZIQ3Rayvbm7683_D87EQT5iCj_nKiYLyKB7tKG_Djjoy5cBB-K3pobCy0Kb8kL6-Rjey-PJPZFfSU5RW_7KEbUuA_znqaU-OBWiNsEAuhfhWc8AJWgFWWGjujWMVHrn9Lst1wz_gKLOUk_bSeOYVRijpPiuCv-cnSXL8L1RAr8k1LcIgcQUrEChtt06VI6nZ1M5zj9VcjI5uVbUfk9l-of6clQ0wLhtnUqs3sHwkD9Go8rcVjSs256O-aKdiqW-r3RsmSrFbJo-FJbxIy_IFgCWsvYvnmus-FdCYan3BtaWZFKK9NpkIlqlV_oy4zIJXM5CRy3YsYRBehMWoxM1FXQ.jpg"
-      },
-      "quando": "2026-12-24T04:00:24.314805+00:00"
-    },
     {
       "dados": {
         "nome": "Caixa de Som Bluetooth 5.4 com Reprodução de Música por 12 Horas por Dia",
@@ -540,49 +517,6 @@
         "foto": null
       },
       "quando": "2026-12-24T03:30:23.188818+00:00"
-    },
-    {
-      "dados": {
-        "nome": "TV Portátil LED 12V USB Tomate MTM-1410",
-        "preco_de": null,
-        "preco_por": 279.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07X4VR59M",
-      "loja": "amazon",
-      "dado": "B07X4VR59M",
-      "msg": {
-        "id": 508104,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTV Portátil LED 12V USB Tomate MTM-1410\n✅\nPor: R$279,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iNzNpZp\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": "https://cdn1.telesco.pe/file/YVKlKnZU4UW4EwnqOSpTyTqMqO1rAMl8Il0ow2vgmaz3u7IX95sqTMUd1eEGMIgPUPmWPsDO4vSSLHCaoZHGL-uI3XpJiHLBfg3e5GBD9VJe-feDgd0Vcsn0yK3OO8hYMfg2W4TDqFbB1f47JRAsjXsxmGn2hlZ97brGFIHSLW3WEtOpM-ywTxiOP54-N9CIGRtFo--qA3Olo8rwcvKK1U96pLC6VN3dys1bqqed2J6Psk25ZluCEA8Zu731u1bFDuG-FCkUzEk9tJQZ4EtfIdUKNNMZpqSjKyQCbWd9aOVi_SBgYt-qjv436YLz19DaYm4wpaUgOF6kD5OcHcj8eA.jpg"
-      },
-      "quando": "2026-12-24T03:10:25.134079+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Furadeira Parafusadeira + Maleta + Pontas 25 Peças Bosch",
-        "preco_de": null,
-        "preco_por": 888.24,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB21425796",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-furadeira-parafusadeira-maleta-pontas-25-pecas-bosch",
-        "MLB21425796"
-      ],
-      "msg": {
-        "id": 75185,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit Furadeira Parafusadeira + Maleta + Pontas 25 Peças Bosch\nR$ 888,24\nhttps://meli.la/2ty8ESJ\nFURO E APERTO DE PARAFUSO SEM SAIR DO LUGAR\nO garimpo não para! Confira cupom e achadinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/i3_GGvjNSCO_GAl1B80KCv6LzjqyQolh3cYQcglyJPPknyOY4zHeOLQpQwPCmIAKzUrffUH6l5aDFrGr0fpGbgHJ65enSm7jXxzCWDuHSeqorO0Bmr1sOZJAgZiS7WPZZQzHeFZjJc8L3SSKsqvTJwdOa0djwns1IVb6W6o2h3TqSbeA-eSWVZZ2dEZg7lE-r52phphS2hw2GPPrR6k195cRf1kjAA4kB1fGmWxj5C3Y0HEH5mgK28hGETAqHongVicCsUgSeLXKuosUzvbKFLL5vDFk8lB9Wsd-mprH2Dbr4Cs9yi-cUR3d-0vZw9m8xQX-hitYNyP3wkk5rsX4Ug.jpg"
-      },
-      "quando": "2026-12-24T03:50:22.698253+00:00"
     },
     {
       "dados": {
@@ -1014,7 +948,6 @@
     "shopee:48568273832": "2026-12-23T16:00:28.341426+00:00",
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
-    "ml:MLBU3927911443": "2026-12-17T09:20:14.795353+00:00",
     "amazon:B0CHJXCJTW": "2026-12-17T09:40:16.968282+00:00",
     "ml:MLB46419856": "2026-12-17T11:20:24.412492+00:00",
     "ml:MLB1019754627": "2026-12-17T11:40:20.332017+00:00",
@@ -1342,7 +1275,8 @@
     "ml:MLB69981110": "2026-12-24T03:40:22.539269+00:00",
     "amazon:B0B848NLKJ": "2026-12-24T04:00:24.314805+00:00",
     "ml:MLB-4276741825": "2026-12-24T04:50:22.724527+00:00",
-    "shopee:58200253216": "2026-12-24T09:00:31.290163+00:00"
+    "shopee:58200253216": "2026-12-24T09:00:31.290163+00:00",
+    "ml:MLB21425796": "2026-12-24T09:20:26.331163+00:00"
   },
   "threads_postadas": [
     "t01",
