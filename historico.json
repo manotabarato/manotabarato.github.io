@@ -9,12 +9,12 @@
     "achadinhos": 58483,
     "ninjaofertas": 46925,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508695,
+    "ofertasdodia": 508705,
     "cupomorg": 612,
     "tudonapromo": 116373,
-    "promodeal": 75382,
+    "promodeal": 75383,
     "grupotempromo": 241287,
-    "grupodepromocoes1": 206236,
+    "grupodepromocoes1": 206239,
     "lobaopromo": 232606
   },
   "postados": {
@@ -62,7 +62,6 @@
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLB57490795": "2026-12-21T19:40:26.986397+00:00",
     "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
-    "ml:MLB25929487": "2026-12-17T22:20:15.392969+00:00",
     "shopee:23816714742": "2026-12-17T22:40:20.946053+00:00",
     "ml:MLBU3924222224": "2026-12-17T23:00:30.995592+00:00",
     "shopee:22394435044": "2026-12-17T23:20:22.495635+00:00",
@@ -403,7 +402,8 @@
     "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
     "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00",
     "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00",
-    "amazon:B0FP4722YT": "2026-12-24T22:00:40.739338+00:00"
+    "amazon:B0FP4722YT": "2026-12-24T22:00:40.739338+00:00",
+    "ml:MLB-2944510209": "2026-12-24T22:20:22.350748+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -451,9 +451,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5678,
-      "aprovadas": 3314,
-      "postadas": 229
+      "lidas": 5687,
+      "aprovadas": 3318,
+      "postadas": 230
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -463,7 +463,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5646,
+      "lidas": 5647,
       "aprovadas": 3249,
       "postadas": 40
     },
@@ -475,8 +475,8 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6115,
-      "aprovadas": 3247,
+      "lidas": 6118,
+      "aprovadas": 3249,
       "postadas": 142
     },
     "lobaopromo": {
@@ -486,12 +486,8 @@
       "postadas": 312
     }
   },
-  "ultimo_post": "2026-12-24T22:00:40.739338+00:00",
+  "ultimo_post": "2026-12-24T22:20:22.350748+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -499,32 +495,13 @@
     {
       "loja": "amazon",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Masculino Academia Caminhada Vili Barato Leve Corrida",
-        "preco_de": 199.84,
-        "preco_por": 113.9,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2944510209",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-masculino-academia-caminhada-vili-barato-leve-corrida",
-        "MLB-2944510209"
-      ],
-      "msg": {
-        "id": 508692,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Masculino Academia Caminhada Vili Barato Leve Corrida\n❌\nDe: R$199,84\n✅\nPor: R$113,90\n🔻\n43% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/17Wy1TL\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ZVCxORv_CWLNivbn2LJc2Xkmi_UCNzv5Vyq3DEcZ1N2qhD029ZNVHwjDMJodpHt8VFv1g-Ka7_zLaqF3Y8tv51B19KlsOLV8Fzypfo2WOJy1xD5hC9mrpQvqE9A-kzefHxapkGlL_SknxvVnCMGgNwyCAI4_VuN58qN2V5EUQp5B1ZluJRjsO8526jmX_U1Du3i5KnN6MtxYpU58dm0y-ibGP13zrp520HmxW_TiKp_e1RWTQdTD8UPJkssDNNM2mwXSkxo7rYOSmz0TLEIOL4j_oEaN1LUxGta59Erd1bNbXG15H3YTrbox-LJ8q9QZpMD8Ot6xKDmG4HzqHGWCEQ.jpg"
-      },
-      "quando": "2026-12-24T22:10:42.502234+00:00"
-    },
     {
       "dados": {
         "nome": "Proteína +mu Chocowheyfer Em Barra De Proteína Sabor Chocolate Branco 12 Un",
@@ -1648,6 +1625,26 @@
     },
     {
       "dados": {
+        "nome": "I2GO, Carregador Portátil (Power Bank) 10000mAh, 2 Saídas USB + 1 Saída/Entrada USB-C, Preto, i2GO Plus",
+        "preco_de": null,
+        "preco_por": 69.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B094YS5TDH",
+      "loja": "amazon",
+      "dado": "B094YS5TDH",
+      "msg": {
+        "id": 206239,
+        "canal": "grupodepromocoes1",
+        "texto": "🔌\nI2GO, Carregador Portátil (Power Bank) 10000mAh, 2 Saídas USB + 1 Saída/Entrada USB-C, Preto, i2GO Plus\n💰\nR$ 69\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔌\nCompre aqui:\nhttps://cacadordelinks.com.br/p/sv5bq5mt\n⏰\nÀs 19:15 estava esse preço para nós. Na sua conta, pode variar com a região ou o estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/UC13eXDeUMi6SNNujSYIOQHxVRnus0Iqa5GSX39lJwDBatqVt5REWEF4psfQd2L00A67sLpV6LANloSndlhoDtAFJwdLid0jXtRj9PxWf9IMo9lxNKjsJeGp4Rawbw6JbIdX1GZVYAz4vM_IYjJI1yXY-ldADv9h92vgs5bGN7tGzHObg_5IFoj3B7IkPwlRz7yxJE4dSCXYk22ER9EVhxk37YSvA742VNlAx19zDtqi5GDsk0MX4-exEy8aCXlDntPOLJ6zzN7tOmUrUuhOli5mOwbzW4ode6iT2JgdFU4da5ZON3CRGSvfM9gN6JoP_4s-iKrhrdLGw7MUyDreSA.jpg"
+      },
+      "quando": "2026-12-24T22:20:22.350748+00:00"
+    },
+    {
+      "dados": {
         "nome": "Barbeador Elétrico Masculino 3 em 1 com 3 Lâminas Rotativas",
         "preco_de": 99.0,
         "preco_por": 67.0,
@@ -2026,6 +2023,26 @@
     },
     {
       "dados": {
+        "nome": "Nintendo, Jogo, Pokémon Legends: Arceus, Nintendo Switch, Multijogador Disponível",
+        "preco_de": null,
+        "preco_por": 314.74,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BKH8PHMY",
+      "loja": "amazon",
+      "dado": "B0BKH8PHMY",
+      "msg": {
+        "id": 508698,
+        "canal": "ofertasdodia",
+        "texto": "💥\nNintendo, Jogo, Pokémon Legends: Arceus, Nintendo Switch, Multijogador Disponível\n✅\nPor: R$314,74\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00r3JSat\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ddBucFYyOznffNtOQx5r6oL8V_pcZG7zEyWs6J_OvKaSko9dyrpBKzA_rg0UQ94RsVUqVMudzjg0FzWFSXawTxYGzs1ZdYeLRiEKkJZzVfvh7YBWiCHdnBqJQn554ypKxTjI-LVrhJH8gjPqky0k78XSbTaRhGVZns7BelY2PXOay4ssGq0trSJFx3lcjnlLkF8lQwencHSNIVNWhuwfVPJIEm7ZPwceWFLYuZTkCZjj4Cyt1onzu5C7EkezkzfS2Hrv9jjoRDHoDKe5Dn4KLveuJClzt-ToIfdclabvQ4pKPs6sIjzqNVO9vfqJNdOGjBmhVHQNxszYjbkuAB-AmQ.jpg"
+      },
+      "quando": "2026-12-24T22:20:22.350748+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mesa de Cabeceira Retrô",
         "preco_de": 49.9,
         "preco_por": 29.9,
@@ -2249,26 +2266,6 @@
         "foto": "https://cdn1.telesco.pe/file/Gz7dZ-zCObdWXFiXxj071SX33MqAopqzeyiOnNLKgBZxbp0g8r6zKJ1nSDRxA5dYoDGuCfvWrK4deYwDvIvNzpclWYb8C--Va2KWGvV5YWDiNUf-ino80XU800xPJLI0OjXo6liCwHHiLihhgoGmv38fTm7mqYWG4lUOQ5ZS99Q1jrDATLCnXa0qc3ECL4TvBVBOOHsA8g5PoUwqgjzSuljr2Igu5F7v6jTz8IxyL1RqBienqnT-FSYMORELgmGgurITR_I_a97QuF_alx6_L2shD-eyzTGHGRv7oRBazwGTHMvljwBeXHVWvSJPLqER5tQvFl1rUQE_q5h253K-Nw.jpg"
       },
       "quando": "2026-12-24T16:20:39.066443+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Projetor Epson EF-30 Full HD – Oferta Amazon",
-        "preco_de": 4499.0,
-        "preco_por": 1619.92,
-        "desconto": 64,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GPSBT2WW",
-      "loja": "amazon",
-      "dado": "B0GPSBT2WW",
-      "msg": {
-        "id": 16398,
-        "canal": "achadosdotb",
-        "texto": "🔊\nProjetor Epson EF-30 Full HD – Oferta Amazon\n📉\n64% OFF\nDe R$ 4.499,00\nR$ 1.619,92\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/f46\n✨\nQualidade de imagem Full HD com tecnologia Triple Core Engine\n✨\nÁudio Dolby integrado para experiência imersiva\n✨\nTela de até 150 polegadas para entretenimento em casa\n✖️\nPreço pode ser elevado para alguns orçamentos\n✖️\nRecursos de streaming dependem de aplicativos externos",
-        "foto": "https://cdn1.telesco.pe/file/JY0bl29dFbUteFmNRbLcF3R8h1IoIwA3msUqzfpRkXqhpelih7_GfdRHEQsRD_7wdUz58218BEk6F6iU1FB_r9kWC5MKG_XOGVJRmR11C144Ft9zTieRk18tiXmCO7AeClW_J6iM7vkUXk1-ARUGwisZ6keqhCV452HEGOKbO5kL6Qh2dE0Ss4Oh4cZXpTz3imGnAsg9icPP5Gs-RGztn-4-ZOOzs5cT0yIGQhMntmt2vFWKwcOfjylZq3AznE0Zs_PnXrcMZEnJp12ci4e0C8xGA3em7lPGHbaC-UQ6Jutf2wJllU83kyOLP6HoQoHer1NVfgi7otxBOBGvlCP2mw.jpg"
-      },
-      "quando": "2026-12-24T20:20:25.929639+00:00"
     }
   ],
   "fila_postados": [
@@ -2349,7 +2346,6 @@
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
-    "ml:MLB25929487": "2026-12-17T22:20:15.392969+00:00",
     "shopee:23816714742": "2026-12-17T22:40:20.946053+00:00",
     "ml:MLBU3924222224": "2026-12-17T23:00:30.995592+00:00",
     "shopee:22394435044": "2026-12-17T23:20:22.495635+00:00",
@@ -2687,7 +2683,8 @@
     "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
     "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00",
     "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00",
-    "amazon:B0FP4722YT": "2026-12-24T22:00:40.739338+00:00"
+    "amazon:B0FP4722YT": "2026-12-24T22:00:40.739338+00:00",
+    "ml:MLB-2944510209": "2026-12-24T22:20:22.350748+00:00"
   },
   "threads_postadas": [
     "t01",
