@@ -5,17 +5,17 @@
     "cuponomia": 13069,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160915,
+    "nerdofertas": 160917,
     "achadinhos": 58483,
-    "ninjaofertas": 46920,
+    "ninjaofertas": 46921,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508305,
+    "ofertasdodia": 508312,
     "cupomorg": 612,
-    "tudonapromo": 116306,
-    "promodeal": 75251,
-    "grupotempromo": 241249,
-    "grupodepromocoes1": 206029,
-    "lobaopromo": 232437
+    "tudonapromo": 116307,
+    "promodeal": 75254,
+    "grupotempromo": 241253,
+    "grupodepromocoes1": 206034,
+    "lobaopromo": 232444
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -64,7 +64,6 @@
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLB57490795": "2026-12-21T19:40:26.986397+00:00",
-    "ml:MLB1023553420": "2026-12-17T13:40:17.031634+00:00",
     "shopee:23797127405": "2026-12-17T14:00:22.662622+00:00",
     "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00",
     "ml:MLB36497174": "2026-12-17T14:40:19.921569+00:00",
@@ -401,7 +400,8 @@
     "shopee:51317158411": "2026-12-24T12:20:22.279545+00:00",
     "ml:MLBU3789799020": "2026-12-24T12:40:22.956796+00:00",
     "shopee:21763102817": "2026-12-24T13:00:24.928993+00:00",
-    "shopee:58250028129": "2026-12-24T13:20:23.744258+00:00"
+    "shopee:58250028129": "2026-12-24T13:20:23.744258+00:00",
+    "ml:MLBU3780219739": "2026-12-24T13:40:27.506002+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -425,7 +425,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1558,
+      "lidas": 1560,
       "aprovadas": 789,
       "postadas": 5
     },
@@ -437,7 +437,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 569,
+      "lidas": 570,
       "aprovadas": 174,
       "postadas": 2
     },
@@ -449,47 +449,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5387,
-      "aprovadas": 3145,
-      "postadas": 216
+      "lidas": 5392,
+      "aprovadas": 3149,
+      "postadas": 217
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2515,
+      "lidas": 2516,
       "aprovadas": 664,
       "postadas": 23
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5515,
-      "aprovadas": 3184,
+      "lidas": 5518,
+      "aprovadas": 3185,
       "postadas": 38
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2392,
-      "aprovadas": 1164,
+      "lidas": 2396,
+      "aprovadas": 1167,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5908,
-      "aprovadas": 3145,
+      "lidas": 5913,
+      "aprovadas": 3146,
       "postadas": 136
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8791,
-      "aprovadas": 4439,
+      "lidas": 8798,
+      "aprovadas": 4444,
       "postadas": 312
     }
   },
-  "ultimo_post": "2026-12-24T13:20:23.744258+00:00",
+  "ultimo_post": "2026-12-24T13:40:27.506002+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "gamer"
@@ -497,6 +493,10 @@
     {
       "loja": "shopee",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
@@ -795,6 +795,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Rainha Vl 2500 Confortável Capoeira Futsal Academia",
+        "preco_de": 117.52,
+        "preco_por": 78.0,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5468874200",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-rainha-vl-2500-confortavel-capoeira-futsal-academia",
+        "MLB-5468874200"
+      ],
+      "msg": {
+        "id": 232439,
+        "canal": "lobaopromo",
+        "texto": "ARRUMADINHO PRA VOCE\n👟\nTênis Rainha Vl 2500 Confortável Capoeira Futsal Academia\n💵\nDe R$ 117,52 por R$ 78 (-34%)\n👉\nhttps://meli.la/1FUN6TL",
+        "foto": "https://cdn1.telesco.pe/file/lPlsiXVebwvVcKQmqrokohta8WbsTlGP6yqE5PXh43fUuKLSLUXy0dbLK88v-iB2o-Cc6wHbepfOAzJ-i0dLBxBM-V5nAG7yYa-oPsXnCKuf7aHVRA_slCkmIOP8TPe19n9AaiCM0RTKmC_HmW3MLTCs8ADixsty3dIwhimuoTSMcTHlhrNPfTCWTCdwxmbRwQDDytIF1P6Fv7NqLNgXSGHdR7PqahdrvDgFj7ffuKR5DFTq019EWvK6e3TQRKCICqfU2PC85yKft8TXAXn74IVIoCKskpOdXqUkpsMFmFT_6B6377-9Md95-abPXc3doctfpgjtrfC4UzBJumgi8g.jpg"
+      },
+      "quando": "2026-12-24T13:40:27.506002+00:00"
+    },
+    {
+      "dados": {
         "nome": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
         "preco_de": 78.9,
         "preco_por": 25.0,
@@ -864,33 +887,10 @@
     },
     {
       "dados": {
-        "nome": "Conjunto Linho Feminino Camisa e Short",
+        "nome": "Camisa Térmica Masculina Segunda Pele Proteção Solar UV50 Preto G",
         "preco_de": null,
-        "preco_por": 62.53,
+        "preco_por": 22.9,
         "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5538382542",
-      "loja": "mercadolivre",
-      "dado": [
-        "conjunto-linho-feminino-camisa-e-short-linha-premium",
-        "MLB-5538382542"
-      ],
-      "msg": {
-        "id": 75250,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nConjunto Linho Feminino Camisa e Short\nR$ 62,53\nhttps://meli.la/27czRiB\nLEVEZA DE LINHO PARA SEU DIA\nVéspera de Natal com economia! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/tpNY_amUNzy0mpLqEB9W1epWDYqM57xpJSt6I1ggDLaePpWHdcI6zWIoQFMcpP0RWmIxNR2GH3JzHRA6YqB8GDR8VDq1QC2XITQEib9FRm3I9z6_x6zZ_LcqgTUPZ0znrO0EtOs8XZuUwNaWJMtCtxrKTJp0pKrBHszWvwA7jrUmSUK7kCp8bdzD-ibFUyKeo3_NpAWFpL-fBR1D1pk7u4p-HS4DwKuGKcG5CC9ZWnGJl9OlNwfDeqDw8-CggYjxJGesOJInx-Nkc5kGo6fFoeiBzqn5MPsP4WvlksGqts6RCvvnVnUAARTW7uFK7CDo83KH_0eOHPT4fpwW3Qir4Q.jpg"
-      },
-      "quando": "2026-12-24T13:30:39.065853+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camisa Térmica Seven Line Protecao Uv50",
-        "preco_de": 59.0,
-        "preco_por": 22.0,
-        "desconto": 63,
         "cupom": null,
         "descricao": null
       },
@@ -901,12 +901,12 @@
         "MLBU5630698250"
       ],
       "msg": {
-        "id": 508280,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamisa Térmica Seven Line Protecao Uv50\n❌\nDe: R$59,00\n✅\nPor: R$22,00\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1sD5EtJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GdRgrpzgWtyn5Hy_Pa27-pYayjzdnQNHnEFyjO5eNlYSl7frw0o18H-GLa8kXfo6fpR8C9tv_5avmBlez282R8Pip95DUf08yOxuaQQZUwfl6NPv3Fbs1p5LZyNY7RhbZILD4Kg7TDwQaE3dBS__ifdZ2CsOIZbmUFekUtGag-kBigsmFFkAKQjlA5Y8rRVXn9_1biqMqx8hnHdhzBxzYtyODY5U84xoxQVTYc4XagJUtOp9RpstbMOVCVMP-T-LnejSw3udfArazRiQ0H3wYShMKRMXxRQdoWf-W5srKMKYpjW3v_1NhTc0v7Qefo24S5IdzoQD23zFVREXB8IVfQ.jpg"
+        "id": 75252,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamisa Térmica Masculina Segunda Pele Proteção Solar UV50 Preto G\nR$ 22,90\nhttps://meli.la/2znxADY\nCONFIRA ESTA OFERTA\nVéspera de Natal com economia! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/fi1WKA4lDMIYq8N4YHOxX7sdynvsN4vtkaDpuT4L1epapFPhIkxb7HItHDATB4I8BnZpG-DrJwNpiuCgkYR5Ob5wjlsQxPTyjzgYNxBTeLpe69jAEA5WwA8PL_RN08LTxaari86n0YzQbAjiUtlE9lZeV5wfNsxnxISYCFxDgMBMG779nHKEuIW9MNQEvmg20B_ShlxB8NwJMMrpOHC7ku6knHKp-A9m_qouzIlU5UxY34AEYDOJaxN45g3W2wFw_U9KtLa0Q0W2drsehS8jUjxtGejQG964wvumRl3pNylIZv6I7WfRmqJjj0TRNsKdF-gpQdE8kF1ch4lv3XUBEg.jpg"
       },
-      "quando": "2026-12-24T13:00:24.928993+00:00"
+      "quando": "2026-12-24T13:40:27.506002+00:00"
     },
     {
       "dados": {
@@ -993,6 +993,52 @@
         "foto": "https://cdn1.telesco.pe/file/r0EHMZayWGzyLe9Qi3BFhayiWdHW79NLstIrDViDxDvIfYmdSsDKOBx1ZrAh_Kfuc4uq_ylfkl91spw8XFctsDEmcbklGCPFI3FKrPqtYpTA_WhmBNLzxNXUs22ihYcwEKxDKxL1JLPoTZVzQz9qFa9DeqVnw9NbjAxg2ZJg6zQGheZWcVzRxqJQETb0G2Gs0O4IzHIxRYqy0hU53EK-N8SHjOjXAZWZE9ay3BJF0ghKTnzDvrxMD0ERwdRnkr_1_SbMROlCCnjRqX9xK-QteSj1qhNRoH-oS61Z4taBxJWojj-gnH9RPH_K8TrgwZxa-r5igL35GawxY5VTsduMLA.jpg"
       },
       "quando": "2026-12-24T12:20:22.279545+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Ogochi Básica Slim Algodão",
+        "preco_de": 79.0,
+        "preco_por": 50.0,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4486290011",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-masculina-basica-slim-algodo-varias-cores-ogochi",
+        "MLB-4486290011"
+      ],
+      "msg": {
+        "id": 508306,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamiseta Ogochi Básica Slim Algodão\n❌\nDe: R$79,00\n🟡\nPreço comum. Já esteve R$50,00 em nov\n✅\nPor: R$53,00\n🔻\n33% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/16Fmf6Q\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/gB8dwA_Jfgzke6hsEOlwdNhmeTiCfsSssLtwCp8WozPtEOQD1nlvY2FGJHaVr6BLkD3q0jhr452NB2ugqfshJs2kmPSE3NHfFdDHILan6HFCeSufu_0PDPa7KzWFN9OzrFlFTjm1T2ZK3Utuj81BuyysPcRs7LXKDpfXrptmjkWKt60PCGX8jzR9Flp0UFy3iRv9T80RN1gwQ8WQoNXK2MnTj0esu-vmCineJ8hAT4pZ8DRracJsk8vj6LXVdRadefDwivfEChgKBn-D39ijStaCydMXRXN88uSSbRl_Hw8sHMr5DPZihWWSx80peEdH_5WcwMzpq0YXCJY3g3pCPw.jpg"
+      },
+      "quando": "2026-12-24T13:40:27.506002+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cadeira Secretária Office Base Giratória",
+        "preco_de": 274.0,
+        "preco_por": 124.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB64485947",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-secretaria-office-base-giratoria-cor-preta-magazine-decor",
+        "MLB64485947"
+      ],
+      "msg": {
+        "id": 232441,
+        "canal": "lobaopromo",
+        "texto": "CADEIRA NOVA PRA TRAMPAR NO CONFORTO\n🪑\nCadeira Secretária Office Base Giratória\n💵\nDe R$ 274 por R$ 124 (-55%)\n👉\nhttps://meli.la/2EUZFgV",
+        "foto": "https://cdn1.telesco.pe/file/EYOsxrVAlLvwjCy53g6bwB0vG6oqRoZ7IX5Jua8QbmQKfp2l_jBTInfAygBkB7dw0vCeVLt1nr24lSjyApoXOCn5qeI9wd1TPhVmHi8ZGY6D_nxPHt6nPQHrASFDiwcbhwjexKZQzyfg4r0pFtF21FlhA3XIHTYOeYoF3Ib3J3Y2MftGfYqMufYn_MCH7TrtZ1iugqcp4PbYu0Bkcju9AWRtdA88PUvXyq3f_yltdYXH1sV64_akZ-uoPxSqDtK7-_ZpBUh2ckVizcXyMNiBG-UF3S575ogcjnS9E3byp9r7RyvM9CfjDRF7nAIfM-68XnvVCDqpjmXTdaWbMhFG3A.jpg"
+      },
+      "quando": "2026-12-24T13:40:27.506002+00:00"
     },
     {
       "dados": {
@@ -1122,6 +1168,29 @@
         "foto": "https://cdn1.telesco.pe/file/QuxbdhQF6KvIIs05k5G2VggLLYNtW0IeFJnrU-6EzKJS7Ckpn_6f8iM9OIQFsgtCZYUarkEbmsiS10hEDzzf_TgT2EWLoIowtp2o4Rcteed8n0YJHVYP_E9zIxDOfzG1ewB2QVKunfbubjDKeMX4uyAEd-sgXKgLcre7uEPIQYm8qlQSXp9aLNQ1NtMb-lbav2IQ74AgVu-Ef6CFjrCnhf7g5qNwjoLXiPj64uKNk9UEe3lQuyDZhVk9o9oCijP5KFSWU3DORTN_AKy0-SKVReeBwSsFOqP4QhVy6qrRrHAkfI1NWb1qa6xo_deqV6T7RzqevF4UiWg-NybPYVko8g.jpg"
       },
       "quando": "2026-12-24T13:00:24.928993+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Ortopédico Feminino Academia Casual Running Corrida",
+        "preco_de": 99.9,
+        "preco_por": 72.0,
+        "desconto": 28,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5387505766",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-ortopedico-feminino-academia-casual-running-corrida",
+        "MLB-5387505766"
+      ],
+      "msg": {
+        "id": 232438,
+        "canal": "lobaopromo",
+        "texto": "PRA COMEÇAR A TREINAR DE UMA VEZ\n👟\nTênis Ortopédico Feminino Academia Casual Running Corrida\n💵\nDe R$ 99,90 por R$ 72 (-28%)\n👉\nhttps://meli.la/1BuSjjj",
+        "foto": "https://cdn1.telesco.pe/file/vTpNZc3P-f-i0aBlIGeo52KRPBhXZjYkhQ_yZDgM4yjx8VZ_Jka_tImjInLRzGV_RLAEBC6FKxVit1SjCSTynCApHZH6ywcqPcw4GxW1VSKgs-pCfYwxXHBO-Gjjaj95jdTpDfwqtr_bi6yO2HovjOmylNFX4MVJbhQUeglpAj7tfUWuqSM0c3hIGdhyVUMreYQucLcyaupmhttlV7IALwO_CUrNdQ5nzpIfCwrRgu7ceCeN0LjeBrBGDyqdQ0lORXoUcadTof90nAgJBisDI0RaJF0c9UnRbYMI4lRxQ4AzocT_xkQ2ggW6cxTkT953w9sNsMWW-luKwk6Iz67hfw.jpg"
+      },
+      "quando": "2026-12-24T13:40:27.506002+00:00"
     },
     {
       "dados": {
@@ -1481,6 +1550,29 @@
     },
     {
       "dados": {
+        "nome": "Antena Digital Interna Externa Hdtv 4k Uhf Cabo 3 Metros",
+        "preco_de": 37.0,
+        "preco_por": 20.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB73406826",
+      "loja": "mercadolivre",
+      "dado": [
+        "antena-digital-interna-externa-hdtv-4k-uhf-cabo-3-metros-para-smart-tv-led-lcd-tv-tubo-conversor-tv-aberta-sinal-360km-canais-abertos-sem-mensalidade-digital-terrestre-longo-alcance-brasiliana-tech",
+        "MLB73406826"
+      ],
+      "msg": {
+        "id": 206034,
+        "canal": "grupodepromocoes1",
+        "texto": "CHEGA DE MEXER NA ANTENA\nAntena Digital Interna Externa Hdtv 4k Uhf Cabo 3 Metros\nde R$ 37 por R$20 à vista\n💥\n*Aplique o cupom por seguir a loja abaixo do valor\n⚠️\nLoja oficial no ML:\nhttps://meli.la/1MWREGH\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/pBLlNEHBzS3dTEP9uxu1viTzojYny-Y9hZ2HWOu44EU_wbgC7VUOMs_EUHMhlD-x1T5FMHSgHdQuSlSqfk6iE8U0m75BkK0OWcvuLj9S0520bjcsJxeL8KWGtblFE3LOyK4Xbp-6jclvt6Wq9WbConWbrb5NsMWBJine2PLJzMARTUdriLN5YwOe1liigDZJj82enKDL8BCAqTYMy-b7Vse5LuQV3lKEQIMgNTENijRQuT6OFUvxk_R9CvZNzzhiEkU104gI7gzm3m6x04nkhdW4c471Cef1d-b2shHa504w6wUYx6JIxP2CQpF2uNrYKSjZdBWMQfu03QW8rSNddA.jpg"
+      },
+      "quando": "2026-12-24T13:40:27.506002+00:00"
+    },
+    {
+      "dados": {
         "nome": "Protein Crisp Bar Creme de Coco 12 und Integralmédica",
         "preco_de": 154.0,
         "preco_por": 79.0,
@@ -1574,9 +1666,9 @@
     {
       "dados": {
         "nome": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
-        "preco_de": 151.0,
-        "preco_por": 80.0,
-        "desconto": 47,
+        "preco_de": null,
+        "preco_por": 85.01,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1584,12 +1676,12 @@
       "loja": "amazon",
       "dado": "B08VCP7GMD",
       "msg": {
-        "id": 116287,
-        "canal": "tudonapromo",
-        "texto": "REFIL DA MACH3\nGillette Mach3 Carga para Aparelho de Barbear 16 Unidades\n💵\nDe R$151 por R$80\n🛒\nhttps://link.tudonapromo.com/ajSLBCv8\n🏷️\nSelecione \"programe e poupe\" +\nAplique o cupom de R$14,98 do anúncio\n(aparece abaixo do preço)",
-        "foto": "https://cdn1.telesco.pe/file/B4xt_ohQZoK-ARxpHxg-W2R6nY5L-ID_6r6bcC7ncDx351Rkrf4nR8VvgH-_qW1GAqqlrjq00R0LwAX0ffzUeUHcAJKxSKQNXGicfl4D73_vDABnaer2qlF31eHRCB2huiVeYKPgEs_VpsB_Z42l5OK6X1Z9bJj-myKmNB-97iGGfBnsvTGPRNfhPBJiEROZoINqrhsakt_7p2M8ZWcNNbnEeisCeNSlUXKR4ONO7rUyrr1mNymgc2bmq-dd4kcrIVqACYPFJNvdymo0Jaeq7bySzHND3aRmTMEpvnrXIbo3xQlDb8x-nmwKj4BcXoUFAFzvrJv4dMfrnxyzZcDY2w.jpg"
+        "id": 241253,
+        "canal": "grupotempromo",
+        "texto": "16 cargas, dura até 2 anos!\nGillette Mach3 Carga para Aparelho de Barbear 16 Unidades\n🔥\nR$ 85,01\n🔥\nR$ 80,01\ncomprando com recorrência\n🎯\nUse o cupom: abaixo do preço\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/oT4AIKsGiq",
+        "foto": "https://cdn1.telesco.pe/file/LpfZKW24yPKwobRbxaJzf2DyZT5aRpqBFh3WfcZLjbyNPET1YD16ZyvuInwZ65h4N7GhNyPQqWLngloaXTfn8IUChJ6C4vbTySZqEJfDLHjtNNUXT9GHOLAXhZQfRV0DSsMC9yWfsy-ufTuw16TpARFvRPEzjyuW-RuqOvyGgb5BdoiLg2dJQO6rzhH6vYwPVjfbuX2gQ4JWIqJKWzuYAjy_GqZS133HTHziZfuTUbthQXIFiEid8e2qMuNweX0eFG94yW3mqH2JKXSaV5zWhSntSZxpZB1n8HyGz_htbwkzDGCBT85mo0Jg0gxxrYyccAYBkMC9gmI4RHUlify76w.jpg"
       },
-      "quando": "2026-12-24T12:30:26.004273+00:00"
+      "quando": "2026-12-24T13:40:27.506002+00:00"
     },
     {
       "dados": {
@@ -2181,98 +2273,6 @@
         "foto": "https://cdn1.telesco.pe/file/oXE1Fpdqfd3wzSl86hvhlaYW0EDz4vvkBrdb9OSpwA73t0ubjEzjEioVWKJpd29kLTTy8Y9x79icJR46z5NDdeEu2j6E08I8D2tL0cxIU6WWYDtfrZOeL_MKzqEeA4s59R_Q-ZrZtIq7LPmsVxNg5Vy1FT-qh2GTws-Gn8ubC2pJZeDNiJNBWgstPJhJWSuM58RLG3-3xxhFllzWcX4j8fPBt3zR9hnGNgRxCloKTfe8P498KUlWkXnF9bCbA6yMXB1biyrUe_gWpXJDOhCsWmK9Eb2dFQIINk11cJf7JwZ2XOmN0r2_6Yk6gokcZ-X0jrCOQFaAHYBsG42JfiET9A.jpg"
       },
       "quando": "2026-12-24T12:20:22.279545+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Ogochi Básica Slim Algodão (várias cores)",
-        "preco_de": null,
-        "preco_por": 53.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4486290011",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-masculina-basica-slim-algodo-varias-cores-ogochi",
-        "MLB-4486290011"
-      ],
-      "msg": {
-        "id": 116304,
-        "canal": "tudonapromo",
-        "texto": "A BÁSICA DA OGOCHI\nCamiseta Ogochi Básica Slim Algodão (várias cores)\n💵\nR$53\n🛒\nhttps://meli.la/1zxK4aC",
-        "foto": "https://cdn1.telesco.pe/file/qUt86cGmhc2q3Yw4RNMqgW2vcoBljXGmRT_-MLf1sX0gNXIm2B38AzBCnls-1p5BWU6uO_AvxNBbUBWYxpPssUy7QeDXqAZhn1w16GpRZ9A2e1IqcAgRFJ7dIdCHzYi5qgycTYTkiNnkPTjMutehmUi13YjIpi1OcNEJfU4f8z8GAtHeiem2S0voIJxrpbpawI6SmZeMjczLNb81OvuH3m9YVQT5BHBuD4jyUYrzhKJqw0hRrECK5uoV-X3xrsmSKhRle7sdKoGrHik6vdouYh0qkajrf0GWXtLCSLE8mThSErYftE4a1F51Ts_BH-MwfDYB0kSBAIWXpJmsSfW_Kw.jpg"
-      },
-      "quando": "2026-12-24T13:30:39.065853+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer Samsung 27\" 165Hz QHD+ Preto",
-        "preco_de": null,
-        "preco_por": 921.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB46056259",
-      "loja": "mercadolivre",
-      "dado": [
-        "monitor-gamer-samsung-com-tela-de-27-165hz-e-resolucao-qhd-preto",
-        "MLB46056259"
-      ],
-      "msg": {
-        "id": 75226,
-        "canal": "promodeal",
-        "texto": "🖥️\nMonitor Gamer Samsung 27\" 165Hz QHD+ Preto\n💰\nPor apenas\nR$ 921 no PIX\n► Clique aqui para comprar\n🏆\nAmazon Prime com 30 dias grátis\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20",
-        "foto": "https://cdn4.telesco.pe/file/MTN3qXaTkGxDQ2ULQ96e-eqS_rHG-MIt30_x6r28OQG-E_zyMHRSZIU_7dkv7pWyG6OIfZMAYIjWbGCThr7ZbANb-4PeBbuTQNMDIVo1GfdYsBK9ieIIRwv9WygPwsNkOiwKj1jSNkrDqe6ZLp0N1j1Zt28TLu2gwT8ntcYpyZObYA1ldGEy9BccAhM7yyMAbljAnqSxeirlf_XYq81swjLR3257-xQULSVyPtGZ9TSJSHBz0Ect9dlIgs01H-AGet-hlRDfR3LszzzeHlSyFlik7d28_HOPJXUwFtiO0m6MH9Rf6N5O22MoJ5EGW_eRQCYzCU462UOZcuYwIhH2RA.jpg"
-      },
-      "quando": "2026-12-24T12:20:22.279545+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cesto De Roupa Suja Bambu 72L Redondo Dobrável Organizador Tampa Alça Forrado Lavanderia Banheiro",
-        "preco_de": 99.98,
-        "preco_por": 54.99,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58273218292",
-      "loja": "shopee",
-      "dado": [
-        "1275319664",
-        "58273218292"
-      ],
-      "msg": {
-        "id": 206002,
-        "canal": "grupodepromocoes1",
-        "texto": "ADEUS, ROUPA SUJA ESPALHADA: ORGANIZAÇÃO QUE DURA!\n🔥\nCesto De Roupa Suja Bambu 72L Redondo Dobrável Organizador Tampa Alça Forrado Lavanderia Banheiro\n💥\nde:\nDe R$ 99,98\n💰\nPor:\nR$ 54,99!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/7pvq0poc6g?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/pGT0oHwHmRbG-x7rdc3d78fHOAsWuZYyDDyGT86upkNdgdspMWJ3m4E2p-6XE_B_m8ghEtpv5AVWF4nd7hqM2DuxkB2rXWGMFvy4K6xohqr62L-L_E5CtZRrPLA2XXf2yThMr8YZBeB6itMmf678rSwKBVkdwcpTd9L4qPVUfRhd3nC-HvZpk9cSDmSgv9NCp5o-cwW33eLFqRAJHrTktTI1-oSZntMid1QB2XJ21mAem1-1jL_2rQpvOGuwd-CFHmnPS0lMMo_-al_Wd7-Cs9IR3Ncl0E5ADktgcgSADJYXjBZwidkwl0NKLZpUGsjQdu0Y1hj3wMTQsPzkUi4mag.jpg"
-      },
-      "quando": "2026-12-24T12:30:26.004273+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tapete Grande 2,00x2,40m para Sala e Quarto com Relevo  Geométrico Macio e Antiderrapante",
-        "preco_de": 350.7,
-        "preco_por": 189.91,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58264058548",
-      "loja": "shopee",
-      "dado": [
-        "241613663",
-        "58264058548"
-      ],
-      "msg": {
-        "id": 205979,
-        "canal": "grupodepromocoes1",
-        "texto": "O TAPETE QUE TRANSFORMA A SALA INTEIRA NUM CLIQUE!\n🔥\nTapete Grande 2,00x2,40m para Sala e Quarto com Relevo  Geométrico Macio e Antiderrapante\n💥\nde:\nDe R$ 350,70\n💰\nPor:\nR$ 189,91!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6q3In3AqIL?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/hiOU2bdmZhsPCaRNIvtraEf2Qo28q-9f3bBnOBQc7-OV5lfCBQjP6mg8DtE74Fa6wvGG2GAJdX43QTd3vDcYk9UxDMr0XDoyTChnA5KW6SUBNQ2DsyDPefL1mYMXxul8Ct7IMog0N6gnDj3E5f9ACbaM2mmELIIOmVRhRfTUd7kUvIjGKAvE17NvznICApGITbCIWriHGHOVOaA4BI9lSw9ptjBb2BVr8Uaq2KAO3UR0LKORhTVL15J3wQvKM97YaEM0OvRlKQeyjdfCoB00V15ahd6i2FJsYoLGITuD2XXHMply-G93DEl42gCg6FA7dGRzEU9LTwBTzY_Vsd3EaA.jpg"
-      },
-      "quando": "2026-12-24T12:00:24.681007+00:00"
     }
   ],
   "fila_postados": [
@@ -2355,7 +2355,6 @@
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
-    "ml:MLB1023553420": "2026-12-17T13:40:17.031634+00:00",
     "shopee:23797127405": "2026-12-17T14:00:22.662622+00:00",
     "amazon:B0B3241KVW": "2026-12-17T14:20:22.867401+00:00",
     "ml:MLB36497174": "2026-12-17T14:40:19.921569+00:00",
@@ -2689,7 +2688,8 @@
     "shopee:51317158411": "2026-12-24T12:20:22.279545+00:00",
     "ml:MLBU3789799020": "2026-12-24T12:40:22.956796+00:00",
     "shopee:21763102817": "2026-12-24T13:00:24.928993+00:00",
-    "shopee:58250028129": "2026-12-24T13:20:23.744258+00:00"
+    "shopee:58250028129": "2026-12-24T13:20:23.744258+00:00",
+    "ml:MLBU3780219739": "2026-12-24T13:40:27.506002+00:00"
   },
   "threads_postadas": [
     "t01",
