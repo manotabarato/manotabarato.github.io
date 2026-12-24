@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46919,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508140,
+    "ofertasdodia": 508149,
     "cupomorg": 612,
     "tudonapromo": 116275,
-    "promodeal": 75185,
+    "promodeal": 75186,
     "grupotempromo": 241241,
     "grupodepromocoes1": 205945,
-    "lobaopromo": 232381
+    "lobaopromo": 232385
   },
   "postados": {
     "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
@@ -398,7 +398,8 @@
     "ml:MLB64037971": "2026-12-24T02:20:38.436815+00:00",
     "ml:MLBU5820018030": "2026-12-24T02:40:24.083280+00:00",
     "ml:MLB68206703": "2026-12-24T03:20:38.008334+00:00",
-    "ml:MLB69981110": "2026-12-24T03:40:22.539269+00:00"
+    "ml:MLB69981110": "2026-12-24T03:40:22.539269+00:00",
+    "amazon:B0B848NLKJ": "2026-12-24T04:00:24.314805+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -418,7 +419,7 @@
       "desde": "2026-12-10",
       "lidas": 1920,
       "aprovadas": 588,
-      "postadas": 9
+      "postadas": 10
     },
     "nerdofertas": {
       "desde": "2026-12-10",
@@ -446,8 +447,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5254,
-      "aprovadas": 3055,
+      "lidas": 5263,
+      "aprovadas": 3061,
       "postadas": 204
     },
     "tudonapromo": {
@@ -458,7 +459,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5449,
+      "lidas": 5450,
       "aprovadas": 3154,
       "postadas": 37
     },
@@ -476,17 +477,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8735,
-      "aprovadas": 4406,
+      "lidas": 8739,
+      "aprovadas": 4410,
       "postadas": 310
     }
   },
-  "ultimo_post": "2026-12-24T03:40:22.539269+00:00",
+  "ultimo_post": "2026-12-24T04:00:24.314805+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
@@ -494,29 +491,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Monitor Lenovo LED 19.5\" para Escritório",
-        "preco_de": 950.0,
-        "preco_por": 313.17,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0B848NLKJ",
-      "loja": "amazon",
-      "dado": "B0B848NLKJ",
-      "msg": {
-        "id": 16343,
-        "canal": "achadosdotb",
-        "texto": "💻\nMonitor Lenovo LED 19.5\" para Escritório\n📉\n67% OFF\nDe R$ 950,00\nR$ 313,17\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/80i\n✨\nTamanho compacto para espaços reduzidos\n✨\nMarca confiável com garantia de 1 ano\n✨\nPreço acessível para uso básico\n✖️\nResolução possivelmente baixa (1366x768)\n✖️\nTamanho pequeno para multitarefas",
-        "foto": "https://cdn1.telesco.pe/file/sBpvAqF0L8EDWC1k-kKC60_i7W_c-itswlDGSGr7P6E8HDvHaEFVoCuXUbk1B7Gpnm00qkY_psyI0w7q1_hFZ4fLn74c0YxdnCKFJmf418p_eqnSJzYV1pSKVb8UAR_YhjwrIM_eENj0tTR0ve1pi4f-thLfMoL5-NQ5DEJQABR0-yOPb8OyDO7SQe7-4gBEFATFz-R8NArLVRli70-OsGvtDoZkFfFQ3vSQI6oWL5bC7ft__MwCdPKIcyXhqAlPgpxTy7kPF3J4mAkAGUGnaQtCFLJeVnEX_b-OprsVO0jMMfWW-E0yX5gStX2VNgLxUvgX2D3EeGKs47UrRG8xbg.jpg"
-      },
-      "quando": "2026-12-24T03:30:23.188818+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Adidas Duramo Rc2",
@@ -1340,6 +1321,26 @@
     },
     {
       "dados": {
+        "nome": "Vodka Absolut Raspberri 750ml",
+        "preco_de": 117.9,
+        "preco_por": 69.9,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09W65NNN6",
+      "loja": "amazon",
+      "dado": "B09W65NNN6",
+      "msg": {
+        "id": 232385,
+        "canal": "lobaopromo",
+        "texto": "DEU VONTADE DE UM DRINK DE FRAMBOESA\n🍸\nVodka Absolut Raspberri 750ml\n💵\nDe R$ 117,90 por R$ 69,90 (-41%)\n👉\nhttps://amzlink.to/az0TEsPhunTRT",
+        "foto": "https://cdn1.telesco.pe/file/mpuu5s-YgK_vHbkLFI8lkIeymzs1R4V6IVB8i2gQpuvMXPiHWm9c4WPJ2DswT2F0RVRQk4FBJEeo0VdEhr5bW-GBzs_6RvU7sSbew0HXihTbsSSq3Jv5koHKd0zxSh-HnRkfTmC0CIOWxyBn1tX5eFP-lU7te_xmSYQVMpZ-Hq5XD3K2u_7Zso-2lZujv3cDW1gpZmNX1rbmThjtypeiWCFotfZ0YErDbISFzYVzhMwskTH53E_2Rg5IfS2gBhkmsIud_SyyzZHR_nDYfJTAN-bsttn7LCck7r82FYu024Iy-yh9wpcH7aUb5Qzs4F7hydB7zNZuClPhI-fQuYC76w.jpg"
+      },
+      "quando": "2026-12-24T04:00:24.314805+00:00"
+    },
+    {
+      "dados": {
         "nome": "Gabinete Gamer Acegeek Ori Mini-Tower 3 Fans",
         "preco_de": null,
         "preco_por": 178.5,
@@ -1581,6 +1582,26 @@
     },
     {
       "dados": {
+        "nome": "Alho em pó BR Spices 50g",
+        "preco_de": 20.0,
+        "preco_por": 12.59,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DLBLYK6B",
+      "loja": "amazon",
+      "dado": "B0DLBLYK6B",
+      "msg": {
+        "id": 232383,
+        "canal": "lobaopromo",
+        "texto": "ALHO PRONTO SEM CHORAR PICANDO CEBOLA\n🍲\nAlho em pó BR Spices 50g\n💵\nDe R$ 20 por R$ 12,59 (-37%)\n↩️\nSelecione \"programe e poupe\". Cancele quando quiser.\n👉\nhttps://amzlink.to/az097AyDdTfX5",
+        "foto": "https://cdn1.telesco.pe/file/YulgksaruDTjGs0Ik2ocAPKApX_14FTKCimsnES3Kh_y0-zF1TgEBbpsuS051faH6SGz_XLJyq8LxhNLtIREiJM_dSIM6oHn33Xh6L2xoS7FZgUoWNoMYahhI_dD_ffKiipagRUef9UisJHR5iiCmXxk7igsJtfWgAkhhB5K0O-3WmwPxSf63r6WHzg3AVuFM3GIS1Gjwb_udhXVHrt0R6SSTpFTfKyH0GPiO_qeQbAwXCtmfi-rQ-kPmuwuN08y3B9qIQub7n2QUHArU9xdpXYrKABSxW2hMCtCW3zj_iKx8j9HDVrLwJ21Jgr_l7LcxWR2NJwVG45fVhfvARmxhA.jpg"
+      },
+      "quando": "2026-12-24T04:00:24.314805+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Furadeira Parafusadeira + Maleta + Pontas 25 Peças Bosch",
         "preco_de": null,
         "preco_por": 888.24,
@@ -1736,6 +1757,52 @@
         "foto": "https://cdn1.telesco.pe/file/KQUyq7YMwmS5ls8dCIU-cNKwZ6V2LKhpCN4QsycH8E515nUMCUEGRSZTSW6ibHu6C6FYdPgy-P1D2kxIkT3JbeBFCnXvd42pKC-HtmymVPJoFcsoR_Uy1sWK8bJ2fuj5Cel2lwvsgBdndz_U8LLcY8zG7wzakoznWmWBCjxU8yCp9403QjSdPTUTwBYul4ln2ZMr0IuLI9BTi78wK3Y8MiovEoTdTL5Dbi3-0WC3RJ4L-wIkUQVCwaQGScWPbmlfzSfUkgr3YEtCdV7y5DmuUbUYPdwvmguMak1bb1lLVEdFRuEJjvKReGzNyeVD-nddsBxQm5jKo2mZE8IRwLui6g.jpg"
       },
       "quando": "2026-12-24T00:40:20.730862+00:00"
+    },
+    {
+      "dados": {
+        "nome": "GOLDEN PRO POWER BOX 17 300W IPX6 Gravação Automotiva com 2 Microfones para Karaokê e Controle Remoto( Igual IMENSO X73)",
+        "preco_de": null,
+        "preco_por": 978.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58262777631",
+      "loja": "shopee",
+      "dado": [
+        "1710829865",
+        "58262777631"
+      ],
+      "msg": {
+        "id": 508147,
+        "canal": "ofertasdodia",
+        "texto": "💥\nGOLDEN PRO POWER BOX 17 300W IPX6 Gravação Automotiva com 2 Microfones para Karaokê e Controle Remoto( Igual IMENSO X73)\n✅\nPor: R$978,00\n🟡\nPreço comum. Já esteve R$881,00 em dez\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1W1ltv30vV?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/DIUZjO_dhMutCL5Ur9y3lhtBWPe_qOqr3oGU40gK_rHOfGbl8WFQMuUmSC9Qtq3LmqfNBccJrp8OJAo4PS3ynrGAJEvgfn7or_wswQWnVQINoDLtD2ApWtvP6sEMqlw1hw1_g1ofPn1pfkGvwoUzn7eEzzGPEvhuD5jzno82AnrWlMIYn1FzDi55Z9Y6aAASg3M3ictSUAhdMYtAqGqSJFGgiSeL5jL-5BDZfK12YKuyXemcuqzBMdkn_QtqLa43V0xJqIQFX6cewZzHNV6gYehaD3Iw8KQmDQedK-FS1QYv56klrHSAim-B8vsoi4u4ZL8Ydubna8ds35utL9LkPg.jpg"
+      },
+      "quando": "2026-12-24T04:00:24.314805+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Caixa de Som LG XBOOM Stage 301",
+        "preco_de": null,
+        "preco_por": 834.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58219515690",
+      "loja": "shopee",
+      "dado": [
+        "1929663743",
+        "58219515690"
+      ],
+      "msg": {
+        "id": 508148,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCaixa de Som LG XBOOM Stage 301\n✅\nPor: R$834,00\n🎟\nResgate o cupom aqui:\nhttps://s.shopee.com.br/1LiLhJXns8?lp=aff\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/80FFdZ3Xj6?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/QznbH3rWm1vkp4C4wmgGCLB7F8waIRxYklwfgUhvB1eJaymtO37gYlqnu7ahGwC05UgXlMBmUYhJYOrbebjIizhY-NsU2A_V-ZhXAWjMjNJ4INUcXQnDvbEb0OmCC2ANDbDt3B1ZvIXDCD8ECjlq4RiSEYWlkLLFweLpGbfrOQURYJLqDTdtBXCuUzcg0IJrQ3eJwXNendORPEImQSCZog8dd1zEqfAa_ekTPCiRvMlPUF5jevUQ_owVTj2G4KxWH7XhSBRx0AXx8SgCivCR2DMMt4JnBJ49M6FMJP__8oChdL8acKP9W86apwQWCOdTUL4GCy73TUQniN-9njku1A.jpg"
+      },
+      "quando": "2026-12-24T04:00:24.314805+00:00"
     },
     {
       "dados": {
@@ -2020,6 +2087,29 @@
     },
     {
       "dados": {
+        "nome": "Caixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS",
+        "preco_de": null,
+        "preco_por": 163.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB26826554",
+      "loja": "mercadolivre",
+      "dado": [
+        "caixa-de-som-speaker-aiwa-sp-01-20w-bluetooth-15h-ip65-rgb-usb-tws",
+        "MLB26826554"
+      ],
+      "msg": {
+        "id": 508144,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCaixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS\n❗\n✅\nPor: R$163,00\n[no pix]\n🟡\nPreço comum. Já esteve R$146,00 em nov\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2LTzk7d\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ZIQ3Rayvbm7683_D87EQT5iCj_nKiYLyKB7tKG_Djjoy5cBB-K3pobCy0Kb8kL6-Rjey-PJPZFfSU5RW_7KEbUuA_znqaU-OBWiNsEAuhfhWc8AJWgFWWGjujWMVHrn9Lst1wz_gKLOUk_bSeOYVRijpPiuCv-cnSXL8L1RAr8k1LcIgcQUrEChtt06VI6nZ1M5zj9VcjI5uVbUfk9l-of6clQ0wLhtnUqs3sHwkD9Go8rcVjSs256O-aKdiqW-r3RsmSrFbJo-FJbxIy_IFgCWsvYvnmus-FdCYan3BtaWZFKK9NpkIlqlV_oy4zIJXM5CRy3YsYRBehMWoxM1FXQ.jpg"
+      },
+      "quando": "2026-12-24T04:00:24.314805+00:00"
+    },
+    {
+      "dados": {
         "nome": "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
         "preco_de": null,
         "preco_por": 55.0,
@@ -2166,89 +2256,6 @@
         "foto": "https://cdn1.telesco.pe/file/NKdMoqdB_cQyvytMJxKMOAG27ThO2RyAqSs_5FPZSSefENWJ3N1hp3sO2ogBPEN7UE45I-OtZK8_9nBB-I5ujjSSRVOEvGBY9QpFbk2qrJ7vd4Lgbylb4XIj2cY6_9sGTuAXnxWCjIZOjLp28SmQDGEm0CNFDZJCnzZqC6HKrCgUwtPN_Sp9F7vf2OpVMq9c6LYY2m89NL8dBsPqlHvu2PGP76idfIt_2EJWd9ySHgLnUCgl_mVvQqFPbOEJ1LMIcFwiODiWKMVNI8uiin2GE3ddt8zWBJM3jIfHJDdjEvR-dEW8HOzfRhvT-AYWdG5MlvOtwymcwRlLLODHO3fl9g.jpg"
       },
       "quando": "2026-12-24T02:10:20.356280+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Samsung 32\" HD - Oferta Imperdível na Amazon",
-        "preco_de": null,
-        "preco_por": 984.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FF6FZF9Y",
-      "loja": "amazon",
-      "dado": "B0FF6FZF9Y",
-      "msg": {
-        "id": 16334,
-        "canal": "achadosdotb",
-        "texto": "💻\nSmart TV Samsung 32\" HD - Oferta Imperdível na Amazon\n📉\n28% OFF\nR$ 984,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/bso\n✨\nPlataforma Tizen intuitiva\n✨\nTecnologia HDR e PurColor para imagem aprimorada\n✨\nDesign Art Deco elegante\n✖️\nResolução HD (não Full HD ou 4K)\n✖️\nNão possui Bluetooth",
-        "foto": "https://cdn1.telesco.pe/file/uulVLnYtwv0paIlx1Unrpu_DafbhbalkCFr_z76mZO78GQ10TMImI2i-tvtvNQAW7z-N0kr5heW_bJcF8QfNFFE_7DQA-fcRBicmtfz3FT1alUagzCSbp0JnTPwE-41JFqHZSQV_1H6Rw-2KQXJM4Exh6q3lJ2lck_dsCkrIJIP6MQbX6w2A_qlevduGtZ30dIHvAEtQA26O1qlNBQTukPGMRHGnOViOhMu6nvCT-DEtyiYS4m5I4C_T8kXa2VwFgQXGRT-iLxvLAY4Q--q31y9jSmN67m1cmMfaLxHflUlpyGkba_0alTgUr3RckdoxaeU8BTYbVXWsPs_cS2twTA.jpg"
-      },
-      "quando": "2026-12-24T01:10:19.939851+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2 Calça Tactel Jogger Com Elastano Active Verão Dry Fit",
-        "preco_de": 127.97,
-        "preco_por": 87.28,
-        "desconto": 32,
-        "cupom": "OFERTAESPECIAL",
-        "descricao": null
-      },
-      "chave": "ml:MLBU5876414760",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-calca-tactel-jogger-com-elastano-active-verao-dry-fit",
-        "MLBU5876414760"
-      ],
-      "msg": {
-        "id": 232359,
-        "canal": "lobaopromo",
-        "texto": "2 CALÇAS NO PREÇO DE 1\n👖\nKit 2 Calça Tactel Jogger Com Elastano Active Verão Dry Fit\n💵\nDe R$ 127,97 por R$ 87,28 (-32%) no pix\n🎟️\nCupom:\nOFERTAESPECIAL\n👉\nhttps://meli.la/165wCoe",
-        "foto": "https://cdn1.telesco.pe/file/MVmBmx8bYXASrgbDUYT59oqSeHM9zEVFw3_bwagIB1GL61hpUvi_hEg-kTBzdGmpyZmeNIcQ_MrjASF4tsE2EZRykIS4m4wqdyRecV6PHExjzd_anvekJUes3brBNFTBWnSKcGYwalcgRaqya_E4hK-XF7U4igrYXD4YNl8WaWQN_D2SX-z5bjr69gp6y8EgjEPF1KOzakN9-0PFsIB15_yeZFyVYuxK6txYoq7pn_wcY1DOM7lClDYX4nrZvjcUP6Z5w4fXQxD6716Ce3Wzu_rirlFKxAbzYYt89G0wQqH2n8ojDvuHGXoWRfWNWDsNz513Fig6oK4F1RGfnA9-OA.jpg"
-      },
-      "quando": "2026-12-24T03:10:25.134079+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Basike Caixa de Som Estéreo Sem Fio, Boombox 120W, Bluetooth (azul)",
-        "preco_de": null,
-        "preco_por": 358.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H4TL3LB3",
-      "loja": "amazon",
-      "dado": "B0H4TL3LB3",
-      "msg": {
-        "id": 205921,
-        "canal": "grupodepromocoes1",
-        "texto": "🔊\nBasike Caixa de Som Estéreo Sem Fio, Boombox 120W, Bluetooth (azul)\n💰\nR$ 358\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🔊\nCompre aqui:\nhttps://cacadordelinks.com.br/p/0v0mqn69\n🎟\nresgate o cupom no anúncio\n⏰\nPreço visto às 21:15 na nossa conta. Na sua, pode mudar conforme região ou cupom\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/nwj9-r0PDxO2Lt54MFrkn0sKkzd1iNV50TJD7oo-TAE-i9XT972I-l3aS3gowbbr0E8WirZCATAR20bYP_d_UL4U3Ux6tbamSpCvkofX1zGvEmwjEW1CpxyLoAUzNEBEE_209g8wnIQDdu-ch8AJkFurHLCPtakDHJq3q26GSqCZvIM2DavpjWIGzVvjIMa-F37yjo34E_V6l3GrD65isBggqn6dS5_yjHYpSu0LNWnPxEMViZvcNSynl_tEC2tVK6EIB7Z-yKUQQrWqT06obDMF_qss4K8_CZkYuGP-jgyEK_Qblcn2-AdQpwYJzgwDYXU6wbddu_V48x0AUQtNEQ.jpg"
-      },
-      "quando": "2026-12-24T00:20:17.934118+00:00"
-    },
-    {
-      "dados": {
-        "nome": "CeraVe Gel de Limpeza Facial para Pele Oleosa 454g",
-        "preco_de": null,
-        "preco_por": 79.65,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07XP6N3BC",
-      "loja": "amazon",
-      "dado": "B07XP6N3BC",
-      "msg": {
-        "id": 508138,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCeraVe Gel de Limpeza Facial para Pele Oleosa 454g\n✅\nPor: R$79,65\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08AWaEpS\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/v_T9anb7T7nm1y2-4JZHVadyhE1ZSoo4dxP9ejbz5FP9xayTFSqHCDss2YRVn5EnEfX1mf3RmKIud_pvDoSqVSeLhv0oUHIykIs5z3dhe5KhTY79SmL-KfW5kSjvq0R1HIp4goa4wEKE1m78n7qwueMVQK45rHCxxletDu1hBIbzpMIAmt2zy2J_D8fAc02bLBPoTceQbWb7FSOWJDr6P2DezXkr3GaSct3fmpyjXdmU2wIN4gyRUlR_YA1enBmlQd9RLXq24KlUP9KHy1YJDVQRCRTheyaGwgw4Ec6ECQX-w3T_WwrlCEVIptwWyWJSk9sa4fBqsHqmoGpxJgEQYg.jpg"
-      },
-      "quando": "2026-12-24T03:50:22.698253+00:00"
     }
   ],
   "fila_postados": [
@@ -2660,7 +2667,8 @@
     "ml:MLB64037971": "2026-12-24T02:20:38.436815+00:00",
     "ml:MLBU5820018030": "2026-12-24T02:40:24.083280+00:00",
     "ml:MLB68206703": "2026-12-24T03:20:38.008334+00:00",
-    "ml:MLB69981110": "2026-12-24T03:40:22.539269+00:00"
+    "ml:MLB69981110": "2026-12-24T03:40:22.539269+00:00",
+    "amazon:B0B848NLKJ": "2026-12-24T04:00:24.314805+00:00"
   },
   "threads_postadas": [
     "t01",
