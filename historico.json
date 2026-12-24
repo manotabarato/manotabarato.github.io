@@ -9,16 +9,15 @@
     "achadinhos": 58483,
     "ninjaofertas": 46919,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508229,
+    "ofertasdodia": 508238,
     "cupomorg": 612,
-    "tudonapromo": 116275,
-    "promodeal": 75217,
+    "tudonapromo": 116276,
+    "promodeal": 75219,
     "grupotempromo": 241241,
-    "grupodepromocoes1": 205973,
-    "lobaopromo": 232403
+    "grupodepromocoes1": 205983,
+    "lobaopromo": 232406
   },
   "postados": {
-    "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
     "amazon:B076N2S8FV": "2026-12-19T16:40:22.656518+00:00",
     "ml:MLB46051336": "2026-12-21T13:00:24.738401+00:00",
@@ -401,7 +400,8 @@
     "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00",
     "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00",
     "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00",
-    "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00"
+    "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00",
+    "ml:MLB80304092": "2026-12-24T12:00:24.681007+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -449,19 +449,19 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5337,
-      "aprovadas": 3109,
-      "postadas": 212
+      "lidas": 5345,
+      "aprovadas": 3116,
+      "postadas": 213
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2484,
-      "aprovadas": 643,
+      "lidas": 2485,
+      "aprovadas": 644,
       "postadas": 23
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5481,
+      "lidas": 5483,
       "aprovadas": 3169,
       "postadas": 38
     },
@@ -473,23 +473,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 5852,
-      "aprovadas": 3108,
+      "lidas": 5862,
+      "aprovadas": 3116,
       "postadas": 136
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8757,
-      "aprovadas": 4421,
+      "lidas": 8760,
+      "aprovadas": 4424,
       "postadas": 311
     }
   },
-  "ultimo_post": "2026-12-24T11:40:38.464104+00:00",
+  "ultimo_post": "2026-12-24T12:00:24.681007+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "barbearia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -497,6 +493,10 @@
     {
       "loja": "amazon",
       "categoria": "churrasco"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "academia"
     }
   ],
   "reserva": [
@@ -525,6 +525,29 @@
     },
     {
       "dados": {
+        "nome": "Relógio Mondaine Prata Fundo Azul",
+        "preco_de": 448.0,
+        "preco_por": 183.0,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB69911924",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original",
+        "MLB69911924"
+      ],
+      "msg": {
+        "id": 205974,
+        "canal": "grupodepromocoes1",
+        "texto": "ESSE COM UMA CAMISA SOCIAL FICA UM ESCÂNDALO.\nRelógio Mondaine Prata Fundo Azul\nDe R$ 448 por R$ 183 no Pix\n💥\nLoja Oficial DSG no ML:\nhttps://meli.la/23dVonB\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/J-Smg9bxeEwyV3Lb388SNogq9loxXByoSJ7tL3FBnRECLPgP7A5OxESiyQwbtZWmLM7fr4Vy8NkOwwgsNiYVxZxsnTtmfpq17NZNk_pD__q_L591iHTWYuyTCdlO5SA0rjfU6zit8Ga0cA6Yf0fgDQkhYFAm3bdn9zU9FXrKDhtdzrCl0OP40qdE2NpPMQzUFo6FASC6_HuHh7gvNxtKQlbpABEYBI7EayLL8mi-wFvIzhFCQX-0L7LSvnqH8b_VZF_3eAzx8_5uIG-WRxLTn6zAt9BTr0MzVmqj7DF7UYVPrEzYKacx_eN6hEtPj6Ulf5camcbRAmGL1Ux3lvcW8Q.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Lacoste T-base",
         "preco_de": 489.0,
         "preco_por": 211.0,
@@ -548,10 +571,33 @@
     },
     {
       "dados": {
-        "nome": "Garrafa Térmica Inox 900ml Tampa Flip Straw Canudo Com Alça",
+        "nome": "Kit 3 Bermuda Masculina Tactel Com Elastano Academia Treino",
+        "preco_de": 129.9,
+        "preco_por": 76.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3427878714",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-bermuda-masculina-tactel-com-elastano-academia-treino",
+        "MLBU3427878714"
+      ],
+      "msg": {
+        "id": 508235,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 3 Bermuda Masculina Tactel Com Elastano Academia Treino\n❌\nDe: R$129,90\n✅\nPor: R$76,00\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1KExqmV\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/VkbuCZMNra3Q8jpW1P7m5gbKjSY7TFZX-d61ewRSEU9P9mBz7GCxRXYFG61S92BCbK8a-AGQIJCVoGqQvvcEEOjKaachCi4E6N-HrJFC5QPHqjGFkynfER1JyK4D0_jiJnfx0SxG6QAiTHGtBT1wxeYURCrW_DfjRYem5YYdoGh3m8N0dHi_nSdg9pRif-yMI29T9VCPmv6Hrd4Hdgzuob_tkaXqAYK6HOMko6ok1KucUwEgMEEEqKCsuUDX-cEdyx5-PoyQcqY4dkAo1GFhi_aXPFAfpeSZBn5KVG54tWIYZJ7CnY_A4ouuVF2i9TlVwoEBCxclH-mIAevwXxpZRw.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Garrafa Térmica Flip Straw Romantic Crown 900ml",
         "preco_de": 128.0,
-        "preco_por": 44.0,
-        "desconto": 66,
+        "preco_por": 44.99,
+        "desconto": 65,
         "cupom": null,
         "descricao": null
       },
@@ -562,12 +608,12 @@
         "MLBU4608076935"
       ],
       "msg": {
-        "id": 508227,
-        "canal": "ofertasdodia",
-        "texto": "💥\nGarrafa Térmica Inox 900ml Tampa Flip Straw Canudo Com Alça\n❌\nDe: R$128,00\n🟢\nMenor preço dos últimos 18 dias\n✅\nPor: R$44,00\n🔻\n66% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1igQsgw\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/aNcNsd0fmiEshgTIvkeZa7_lJ-J7rWdW32Q0tdbxRK1xrEQy8TYzmvCG29TNWxhw5NAFJqtq8Q2O-GFMYyOXeE7EUJW7yzW9lEWmDTinUQb-bs-gq8FAktL0pA4cLX2hHKLPVPeDp2aMIZYNxpigCzXushWvKuBLUclrbzEuOINqp92Zp1Cdt3znFyu_A9j2cM36SCfw0qNXVdlXT0OFX257gMU3Ys2QF33xsfBxUZmWtXyQmU8GtSvlfOp04aJh1SS7_DuAjcxe9awl1RZ6WNRMZrCGwopoVdHc_bG3wCWo94zBkgs6Sb0LQTktB1bamE5gpvSfabiejrWnD5CgSg.jpg"
+        "id": 232405,
+        "canal": "lobaopromo",
+        "texto": "A DESCULPA DE ESQUECER A ÁGUA ACABOU\n🫙\nGarrafa Térmica Flip Straw Romantic Crown 900ml\n💵\nDe R$ 128 por R$ 44,99 (-65%) à vista\n👉\nhttps://meli.la/2cJrLd5",
+        "foto": "https://cdn1.telesco.pe/file/JvTq1nAu8pJywkgV1gZO6HxY7tC32SZNHr8-1kQ4yZ6-yRMsG_OyhoedfI7P1JG7NHpgqZs_cNo5tMDQXVQPIZrtD8nqXsy4qBOyFxVD5oTdeIMnlDNr8pJ-HegdBMggdwZYkpEQXplyMqOeiKBQsgwZXm20lU4KX8lThBUpv4z6ChwHILBArAfHx8mk1nAWJROdhouWyofMTP5vNqLVj8I3BpqPmdGi9ejHRm5SurMg-9I0Pxe3mYx2Z2ZvaYR1SIf36DR082oz-ElLVnFvP2mDPTkcLOUHnW9FyR8hCuJzVtyWOdz2j1M5Uokvkd6UQRjDaB1JuHxJxaoJyUtQsw.jpg"
       },
-      "quando": "2026-12-24T11:50:23.086343+00:00"
+      "quando": "2026-12-24T12:00:24.681007+00:00"
     },
     {
       "dados": {
@@ -588,6 +634,29 @@
         "foto": "https://cdn1.telesco.pe/file/NpljuYjWmwjsm45xIPqKzvztfr8kaKCphz2qrOogumwZEJ0apA8cK48A3cq2mWnqeFPoQo0hp3Uh3zbz0VCNgL1BF154hiF82aBC5Yt2wvdOIwsdza5xBHln5a34HlmuT9NufNkIcwe_gLS04i1X2opMUCEOZx23NHlsY8SGCnqcTyRGyyCMEypG3GL46CYv38y04DDm92tiSmfnypoL6eiAcdCG-FUgCg_zR9io2tDo9BqPUoaCpC5UXruCmf7viWPe5rnnJPCtRaSF6kGG4PI1wMLrnOOCzqDC2Ix7YJTA5Y9HYOk3amJpUnfivSdTiQqAPvV60JytDK8yZCaLhQ.jpg"
       },
       "quando": "2026-12-24T11:20:27.664298+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lustre Pendente Linear Retangular Infinity Infinito LED 3500K Preto Dourado Minimalista Para Mesa De Jantar Sala",
+        "preco_de": 402.23,
+        "preco_por": 179.6,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58218065566",
+      "loja": "shopee",
+      "dado": [
+        "1877620528",
+        "58218065566"
+      ],
+      "msg": {
+        "id": 205980,
+        "canal": "grupodepromocoes1",
+        "texto": "JANTAR À LUZ DO PENDENTE QUE TODO MUNDO VAI REPARAR!\n🔥\nLustre Pendente Linear Retangular Infinity Infinito LED 3500K Preto Dourado Minimalista Para Mesa De Jantar Sala\n💥\nde:\nDe R$ 402,23\n💰\nPor:\nR$ 179,60!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/2BHTEYvWZr?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/RfmR05-NI3ikhd4gJd-iERqSgkLWb5Q80FYDY5n_RycVYh0EpDETqyoJJ5AIZ0415QDllH4JrP0mnt3PJ9B72n91waxuHNAaXGD_MxqBcfMRyNwf1fXonRoF4m8ViaC4s9Zx5fHhGpGwUauiR1sUZX-7Q-NCtU0mFuYTmyZkbWFCv46SJy37OVT-CzmdEGZC3Y70o18cUyFklr0LVKUappMPXfXariqeCMornVMRADxfJWfI_AcEM-ofugYj0XwAlK7mJZ6eGxlU2-Z05Q4OjMM1YnFJypwGo4lDH4ESOGZJL8nR5wjut2GeFd-NVobQWvVFwnfYD4v2kSByWhweUQ.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
     },
     {
       "dados": {
@@ -683,6 +752,29 @@
     },
     {
       "dados": {
+        "nome": "Convide os amigos pro grupo",
+        "preco_de": 135.4,
+        "preco_por": 67.7,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:16047708932",
+      "loja": "shopee",
+      "dado": [
+        "398092801",
+        "16047708932"
+      ],
+      "msg": {
+        "id": 205982,
+        "canal": "grupodepromocoes1",
+        "texto": "TOALHAS FOFINHAS DE ALGODÃO: BANHO COM CHEIRO DE NOVO!\n🔥\nJogo de Toalhas  5 Peças - 2 Banho + 2 Rosto Dubai + 1 Tapete c/ Antiderrapante 100% Algodão\n💥\nde:\nDe R$ 135,40\n💰\nPor:\nR$ 67,70!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/2gDjpcPaTa?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/ECAXlh9xw3xrZHeUZDkiD_4DH0As7FCFbVEue1HOafAtlhiLUXiSPhb4oDMRVzbavfBZVeHSCCVxpqFkReTL9V1EaECLju7HpCs7HTNUh-UwfCfPD375BNl9dSbKhhM8q9DV4wxreXPZc6Ed2kg6GyFSB9Fy13PZWDoR5eA4YJsQjWMzM4mnJybhYq8oyQeMQIdeCofDV88O8UbxxcCn7hQrJU8epbR4kpI258iqklMWmXMNNgE-x8vwdF9dAfD7Wr9QjT8nKeyFeG_RIAsnancKxGE5zyYaddLq-rW2x-2iO7iV60X01uHVZhhBpVZwTRU-sQjZDcY2MQf0mGLlFA.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tomada Inteligente Wi-Fi Neo Smart Home Avant Alexa Google",
         "preco_de": 99.0,
         "preco_por": 47.0,
@@ -772,6 +864,29 @@
     },
     {
       "dados": {
+        "nome": "Tapete Grande 2,00x2,40m para Sala e Quarto com Relevo  Geométrico Macio e Antiderrapante",
+        "preco_de": 350.7,
+        "preco_por": 189.91,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58264058548",
+      "loja": "shopee",
+      "dado": [
+        "241613663",
+        "58264058548"
+      ],
+      "msg": {
+        "id": 205979,
+        "canal": "grupodepromocoes1",
+        "texto": "O TAPETE QUE TRANSFORMA A SALA INTEIRA NUM CLIQUE!\n🔥\nTapete Grande 2,00x2,40m para Sala e Quarto com Relevo  Geométrico Macio e Antiderrapante\n💥\nde:\nDe R$ 350,70\n💰\nPor:\nR$ 189,91!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/6q3In3AqIL?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/hiOU2bdmZhsPCaRNIvtraEf2Qo28q-9f3bBnOBQc7-OV5lfCBQjP6mg8DtE74Fa6wvGG2GAJdX43QTd3vDcYk9UxDMr0XDoyTChnA5KW6SUBNQ2DsyDPefL1mYMXxul8Ct7IMog0N6gnDj3E5f9ACbaM2mmELIIOmVRhRfTUd7kUvIjGKAvE17NvznICApGITbCIWriHGHOVOaA4BI9lSw9ptjBb2BVr8Uaq2KAO3UR0LKORhTVL15J3wQvKM97YaEM0OvRlKQeyjdfCoB00V15ahd6i2FJsYoLGITuD2XXHMply-G93DEl42gCg6FA7dGRzEU9LTwBTzY_Vsd3EaA.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
         "nome": "Deo Parfum Far Away Original 50ml (emb. Nova) - Avon",
         "preco_de": 119.0,
         "preco_por": 62.0,
@@ -838,6 +953,49 @@
         "foto": "https://cdn1.telesco.pe/file/DZkIlV050EjTI4kqZqKFRDXyb-s71UpX-F8bUeihBOZRuZHI0IVXyN2TYgylgA6nF-Ft6eWuS0FIiW4w_aSOcqGIpjGWwk3aiWLTjSfVeukHDIORfwHkGgGer9UHqS8mJeK7MFCT-HwnxKcbQ7VshAnh1RhZ4mP40SxZM69zADPy1UHt9ClcVAsrjZFhr2pRQil2uaj-N7oavPZDNPGjfu-9HXNPkPODFo4VSHfm8Mjd9q1g6BM0w3p2rRqtZw5Jcp1RozndvGP-vQdtG7pIt2ex84Y1ED0UMH1hmT82sTSsjR5fy9tUDn_DWmj73I9fxa4kTiAvtT6xNLU_EQ6Qtw.jpg"
       },
       "quando": "2026-12-24T11:00:28.214557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Painel Suspenso Madrid Com Prateleira TV 32\" Nicho",
+        "preco_de": null,
+        "preco_por": 137.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FB9KN987",
+      "loja": "amazon",
+      "dado": "B0FB9KN987",
+      "msg": {
+        "id": 508237,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPainel Suspenso Madrid Com Prateleira TV 32\" Nicho\n✅\nPor: R$137,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B056986xq\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/tBTk9nZN0TWAAvAh36f_fX4AaPVGLt2z1Gt5MXfBsmRf77n79sspzFsHg6hw9LAJG-IXNSLtmPAouDe6PRPGzTb-YE2Lquu9_S97AjmPB_35v3L_ELpnQKMJH2gDt9eQdv-jDILcLojEbhH5O2-wy9cHs7PcS_7pdFsG930Uor5hG8rLi6FedRFDKZLHHV6s3gYrCxNVEoxSNIAjjx31UkQgFLhkKoOcIFDdCtgz-iv01sWUNOunl7apIrRZTMjwf7o2Hs-YWNuRr21tnkDnUrk75wVCOiR3RX0C5gxQQkmp3oq-XXKTZ90FEp9f1gHaNCT96nWdAQElIT63cRmFCQ.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Moletom Feminino Canguru Liso Com Capuz",
+        "preco_de": 79.0,
+        "preco_por": 44.0,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3860593043",
+      "loja": "mercadolivre",
+      "dado": [
+        "moletom-feminino-canguru-liso-com-capuz-casaco-blusa-de-frio",
+        "MLBU3860593043"
+      ],
+      "msg": {
+        "id": 205983,
+        "canal": "grupodepromocoes1",
+        "texto": "MOLETOM BARATINHO PRA VC USAR EM CASA\n🏚\nMoletom Feminino Canguru Liso Com Capuz\nDe: R$ 79 Por: R$ 44 À vista\n💥\nLoja verificada no ML:\nhttps://meli.la/1opVadb\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/o5lCdGXN4DfZoJl9RqjmzBnze1tmwzqb3ydDR3YYukEi2sxWQBcrwBKOQrE7430miFWY8lfmjJIKmVKl5iVwaB1cHGfglEcGv-OlAPqiucgakTU2LC70YRswMLrfQ8oslM_OLybQtnw6LTFick_DoIdxurkPeVBhOqzdDXjkzy7CEts65j4Hs8dUyy5a-FlH3dWVCwRZltlXEuMvAIhfy8OwXbg9HT5au5vEQSvjuWXCmrFl9GE1DrI4TLMsYUOPmfJwkDz1H0KQDAHAV9TgSJAjlC_HQxQnTQ8PzeebjUj2Q4px8Xz0WzepK0kwoOSXKHOMDqqhn4pBKUtCsfDWhg.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
     },
     {
       "dados": {
@@ -953,6 +1111,29 @@
     },
     {
       "dados": {
+        "nome": "Espelheira Armario Organizador Espelho Para Banheiro Com Prateleira Nicho MADRI",
+        "preco_de": 198.49,
+        "preco_por": 126.35,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22198658543",
+      "loja": "shopee",
+      "dado": [
+        "655304924",
+        "22198658543"
+      ],
+      "msg": {
+        "id": 508236,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEspelheira Armario Organizador Espelho Para Banheiro Com Prateleira Nicho MADRI\n❌\nDe: R$198,49\n✅\nPor: R$126,35\n[no pix]\n🔻\n36% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/907nMs2IrL?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/O-Tide9F6ZgQxMS1z2DSEsbi1m5Q3o_Dz15pP_ngpolpo90vuX3h6M6kBYzJiFsZBssDMgPVcFS3dpN8R5vf2H9g0cfSAHoN1tlvsIVPa3fJa7sEHjFXFJNeXY0riFVbYCkzG7O7vYHWSfFpGxvApVMnKThd0BNuG1qF46YmGnRWS4VFYZtn7IEm2F77r4aUFRWfupqNBWMZwCAyvD8GSbCO-xoribmaKbj0InWk2qRZ_6adYASnX1Wy7tD39Fq1uq99yOlo6l49RPkZeJ0rSqIWiCvbN3C6VYzTQuHksm2TH7A-LJvws2kWMxSUz-zqEiIbS7qEVL4CssZn1Lg7Tg.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
         "nome": "Malbec Kit Presente Premium (4 Itens) O Boticário",
         "preco_de": 391.0,
         "preco_por": 253.0,
@@ -973,6 +1154,29 @@
         "foto": "https://cdn1.telesco.pe/file/bSFCL-U-fUW5J9__dvOh-vQTr-5-mg0iwLDvF73cmoaaYYOqeUyfg2vlLVGcqebnAa-A7LlAOebvonHCSWkBCGOLoCu_IWi4KSGYzIu8FYWicd4NcZb411j6ZobnXYg8loqeXitLN3UA_Y2J2RsabVCftlFskWf2BQm6eM-IQJSWO0330lJsGKxV27YY-X7Nd6dnrliFZk0kZ5-9ZyyEB1j75VuwuMOPl2OXy97WLSmFKJw9y2sZWknwPRrgo6vrbV2WGh3IRfOVBBunaFGRRXJh1NAkxOaI-0eQN77B2mw1Kr5YXIVd653c3OidywRCemnUiowvjEuuTTw84TLYzQ.jpg"
       },
       "quando": "2026-12-24T11:30:48.767754+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart TV LG 4K UHD OLED evo AI WebOS 26 2026",
+        "preco_de": null,
+        "preco_por": 6034.33,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58269443382",
+      "loja": "shopee",
+      "dado": [
+        "1929663743",
+        "58269443382"
+      ],
+      "msg": {
+        "id": 232404,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE MERECE UMA TV DE GENTE GRANDE\n🖥️\nSmart TV LG 4K UHD OLED evo AI WebOS 26 2026\n💵\nR$ 6.034,33\n🎟️\nResgate todos os cupons desta página\nhttps://s.shopee.com.br/6q3Imq6x0T\n👉\nhttps://s.shopee.com.br/9ARDZ7yYAK?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/bKJOI1iHE_OZVqwv1KTGsoQ3ObrWy8CSi-P3v61J33wrv9yh06WSoxQvX9BarEcvG8zuf8nto90xWbwFpY3KjR8cpfiFAV3kMHWE7687s1_aXtC3jvJTFv-yLWXKJoi1hSJYT_X9Z4W8whmEo8vF8MM48a3i7Nw4_9A-2WLoYjM4w1ADg7ofD9EoBWmDui4h-ILWi1SgNsR3Rs70HckJwci1VShK1Aprj3IWSkH3dLN5fo4wW-qVMKve2oq1RTNtgKSbKXf3av8Ti7lA0EEZySP6tXH8VHBACCk3tSSiPv0oDf8iKttVA0BnYzo6utdGkWTbR8-pS76dgyX2xKgGlw.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
     },
     {
       "dados": {
@@ -1039,6 +1243,29 @@
     },
     {
       "dados": {
+        "nome": "Kit com 3 Óleos de Tratamento Coco, Super Óleos e Multibenefícios",
+        "preco_de": 55.0,
+        "preco_por": 37.88,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23399292930",
+      "loja": "shopee",
+      "dado": [
+        "616222685",
+        "23399292930"
+      ],
+      "msg": {
+        "id": 508232,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 3 Óleos de Tratamento Coco, Super Óleos e Multibenefícios\n❌\nDe: R$55,00\n🔴\nAcima do preço comum (R$37,88): se puder, espere\n✅\nPor: R$46,20\n🔻\n16% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7KzZNPELZg?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ezJ7AltVvPo3UGQJBQRvsv3fLQ_TLLyvyFNH_DkMZ42SJRytrhcnHM5xzSRkBIlgY7zpoEifO7GJzdSt1RGsnSqx6iuUkNqKhPto9aW4sEmoSwE1qw3SfXRROwcYpDy7OytobwbOiUMcGLzTt9ad_493oYXN_r11vRuZwstEjZw0apvrU3dKQfV73rAmiDJpRzKNuaHNges9tbeILtgGssnnnJYqiZRE30Xy7-mHdgpd5FUf3cByiIbBj9R5ECtYTNge4j4aRMERu-OtwFGnZG89SaRci6b3i6g8pWbUzLmFu9aAJucy3_vRMhy0mcGZrzoV_JuRzzgmOBs-8OXcAQ.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
         "nome": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
         "preco_de": 32.49,
         "preco_por": 18.9,
@@ -1059,6 +1286,26 @@
     },
     {
       "dados": {
+        "nome": "Espremedor Premium Mondial 30W E-02 127v",
+        "preco_de": 99.0,
+        "preco_por": 55.0,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B076FFGXKK",
+      "loja": "amazon",
+      "dado": "B076FFGXKK",
+      "msg": {
+        "id": 508233,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEspremedor Premium Mondial 30W E-02 127v\n❌\nDe: R$99,00\n🟡\nPreço comum. Já esteve R$55,00 em dez\n✅\nPor: R$59,00\n[no pix]\n🔻\n40% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B07BXKcEf\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ZCbKUCDwPI4gVvJiuozh344c-EsLWC3QKD9kY0ixkD43NeEVYFnqBk64zeuv_MuFZrWSZhAgRNv2dVLOS8HGkAd_VQ3PzWPh4-UTjZ20l_1ku61Ug1rn9qYhm5dk_Bsiw5NpXKjH9Kd82SJt6U_Dl7ExhSS-dWJtwHoSvEIWT1KeQl3iuMw5rfZKMA8mgOwLNTtmJs5WaCTYoO8NU_1DmrsCJW6dk3FPZQaeC-fpKDHOYVbEwZSMxeAWdSM0EMZYv6-xuqsHepzK5D2j86i7O_kypWBZJ7782lAz9uDloMdHnbIu5RP7Xyo4KV931JTYW5dqpJrXatOGQGN9POeviQ.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
         "nome": "Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100 PR 127V",
         "preco_de": 153.0,
         "preco_por": 90.0,
@@ -1076,6 +1323,29 @@
         "foto": "https://cdn1.telesco.pe/file/jWGN0wdsrmkYFjRRB2AiekPbd_eTdzKwXJic1i3HR-ORE129MPRTmR9RjOr05Jy_nait4XsySfZl7zcqpywbR5Gu99SjdQEej9vEl7FnmV5BJAX_QO9t_L6Ev5bjYc-NKY_kZjHbQbRq_lVwS1C2Q9sF9UKMa53M1EcVX9XbqmnuvGGIGNB9qiLXosXGhrQZTceAf7s7m-AwlpjxFL0ouDq31FzIBZS66nXJdF1toyq-2MYzj5GxF0pfYTmupBlXs1oUWcJ9FueTqpRc5c8eOl6Fo5hDS0alm54YU0COJ40TesamCVVshWhrRfLBae8NhM1AhiIxmsdNcvm2Jt3bjQ.jpg"
       },
       "quando": "2026-12-24T11:30:48.767754+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Cuecas Boxer Algodão Mash",
+        "preco_de": 199.0,
+        "preco_por": 141.0,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-1931967899",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-10-cuecas-boxer-algodo-mash-box-masculina-adulto",
+        "MLB-1931967899"
+      ],
+      "msg": {
+        "id": 508231,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 10 Cuecas Boxer Algodão Mash\n❌\nDe: R$199,00\n✅\nPor: R$141,00\n🔻\n29% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2W8gdQo\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/BbNigchW6wTVdAJEds9HV-8_xR8QkXF2m7lmeBP6eQ0fiXMJt64RjZIbTVSmnPN6a6ah2HkbCPN5TE7wx93JbdtM30P3dJ7HO6oMInze5qkeYL2vFhCl4tla7Pgb-0BH-OER3zn6COIPHTq0wpUu3sCUudOKd8cWctkJOOKoHkbkWAXnz-CITzxt18QMbHIFRomAL1uELC10jAZ6VJIqbbC8a9k1IQlh31QwzJmAcNQU00Vonvfwe5wYMvz2a_f5J5rYL6mv51tCdq6iTL9L1QyXALVdxIc0_HIhSfPmFBXneIvSa8IjQdjacRYq48DadVl3snm-QnF-VM5JSerNkw.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
     },
     {
       "dados": {
@@ -1116,6 +1386,52 @@
         "foto": "https://cdn1.telesco.pe/file/ozdVz1CFTqplaBgpM7t60DDIoxaMv72JYrLFYJu2PFgTbjgwOoX25kFNp454OImFC1nX_70-qo0FWOzGers1s79iCN69cCfljWHWwM1KwNZz-4suZehEK2JRyI-jX4Ij4a3PjhspEABT7f92Tg8m77RJVcBJNp56_4ohMIhs1CyWaPNUOg3CiV-t6THfsJox4nzEtG2_LQyI8d11sfKQkzW9jtbKaXlOHUXmRIWrnXygSz9Mh3IvcjTnJ-VDZVOHtf1o0MtfqjL1E-ShMB7pOxMMee_Z-c6F-HflcG80REVP_m56yFaPwdLAWb467S7GlGWu5npiVJeGnzUcjK9dxQ.jpg"
       },
       "quando": "2026-12-24T11:00:28.214557+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Convide os amigos pro grupo",
+        "preco_de": 118.99,
+        "preco_por": 89.3,
+        "desconto": 25,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58269167305",
+      "loja": "shopee",
+      "dado": [
+        "1131324337",
+        "58269167305"
+      ],
+      "msg": {
+        "id": 205976,
+        "canal": "grupodepromocoes1",
+        "texto": "SUA JANELA COM CARA DE APARTAMENTO NOVO E ESCURIDÃO TOTAL!\n🔥\nCortina 100% Blackout Linho Vedação total\n💥\nde:\nDe R$ 118,99\n💰\nPor:\nR$ 89,30!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/Lpp2ts6jV?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/bFgba-3KRhGZVD4D0zfyan4Di-yfcHiW5mqT2Mgdd7LN312LCf06DpvnIp9le-eDotCG6D0FWwB_9Ravk_ZFYK3yzZEE5VBA7jNCy3GFgYq0ZF1PzjVlbExwTYJdOUY1oQMd8pWXloqMPk5Cw5_2_bDCeE7uw1kH66HVZcVe9RYV0CbaqzqVtsMw-PCq1M8Lfczd0x_-8O0kwnr1yi3WN3UGTG-ks8eD20mYZSZ3Go28i_X7FLA_MY5EHqTXDZX91XAfs4sqB5sN0P-a4174CxqyFh3zL_HsTH77EDKKAg_f4xwAZVeaf0MW4KD7ZdiQkD53g0LQeJRHXhr5vePzCA.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 4 Caixas Organizadora De Guarda Roupa",
+        "preco_de": 78.9,
+        "preco_por": 58.99,
+        "desconto": 25,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU2993936953",
+      "loja": "mercadolivre",
+      "dado": [
+        "4-caixas-organizadora-de-guarda-roupa-cesto-gaveta-dobravel",
+        "MLBU2993936953"
+      ],
+      "msg": {
+        "id": 232406,
+        "canal": "lobaopromo",
+        "texto": "CHEGA DE PROCURAR MEIA NA BAGUNÇA\n🧺\nKit 4 Caixas Organizadora De Guarda Roupa\n💵\nDe R$ 78,90 por R$ 58,99 (-25%)\n👉\nhttps://meli.la/1m7toZ8",
+        "foto": "https://cdn1.telesco.pe/file/l4JL2naSZROigWD-LoJhL1VuXbEaa8Tv7f6JwQDBL70qOLo3ErLTLMxmxz9GjKuApkjaxPfpfuQU1rqnG_0trS6g_y69XOi8xjc6A-rF6fiEMcSZoGhAxXwPo2JWGSoyRlQdm3vq531umEKCdS7USNPl_eNQZRaPS9BIyuVQrC5mLSjpD18j80onWHyO0BCj0Ye_levd_q5gzr-oUhjMWmDZxOiZYnxEEj1ZpBCOVikv0cjvH1sWuIcu98UrPlbnTaeL3Uz1Kn149ufLF45vCTkJHuF5vmapV3kER2Y7ckzqgFPlr19SiBF0ed1i4tZkzprySXtOHCBsc8RvCe3Yaw.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
     },
     {
       "dados": {
@@ -1205,6 +1521,26 @@
         "foto": "https://cdn1.telesco.pe/file/p5Nq3m2F-hfTxdSMMrA03LmerupUUkrTT1F9LcdzyRzllfoCNyT_iXYaTIrizMVuaz7oqGn8fLPSgTFe1tYWKGenzmDg81QDmL8YfkLk0PCExyB_T07RxQH2s_WShPWpzpNSjkDEuaU-JBZrL5hbDbrMWMAYpvZX9kY8bHqNYONmO4jFpQ_awo_ZOv4hUeBn9zH1uGdvHWy9h1fJFSZ0RlFc94-dCdK2mRbHkMAFRJPLuqbktX1UNwk9aaPCRBbrJsICybEs5_1PWhXnb3cJYnQs-_UkWooHaCyORpJVesFY11DrY3umCammsj5tp6Xo00wjRyZ_h-wFDr06RTp7VA.jpg"
       },
       "quando": "2026-12-24T10:40:31.517396+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Omo Sabão Líquido Ultra Power 1,8 L",
+        "preco_de": 32.0,
+        "preco_por": 22.0,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CBCRP3BS",
+      "loja": "amazon",
+      "dado": "B0CBCRP3BS",
+      "msg": {
+        "id": 116276,
+        "canal": "tudonapromo",
+        "texto": "OMÃO ULTRA PODEROSO NA PROMO\nOmo Sabão Líquido Ultra Power 1,8 L\n💵\nDe R$32 por R$22\n🛒\nhttps://link.tudonapromo.com/wsbZrmyF\n*Selecione a opção \"programe e poupe\", cancele quando quiser",
+        "foto": "https://cdn1.telesco.pe/file/Sf_6WCSXOilMKtxoCChFDY2DL3jB_Y4p0q2wroeKe74XokzVbgmvRjKWedL1vXaXq19-_vJ9wcUD6DpOefV3Hr2QrYd3Vl_JpFYkyFXOGYv8Ro30ZFSXWrca9Ie6tUQi8PJV9PDdQbc4kmZPVUt9Uq7SjzMGVdHI6Wo3HZVl2IdD6isGMrLTtMyNfUYhrCtchB9zRc2vuOypwNcX-23ffiTYosMNrT-c6dNUY-My6--ROEn8MohWLaq3bDpPQsXhZ9EpBhRya8wzDhuqWrDtITVmrlAsEXEizPj_5b12JGQ6K8IkIGdU0vy-8Alxk10HPdIdWBDZr25_6_-79keHgA.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
     },
     {
       "dados": {
@@ -1798,6 +2134,26 @@
     },
     {
       "dados": {
+        "nome": "LG Geladeira Duplex GN-B372PFM 375 Litros Inox Look",
+        "preco_de": null,
+        "preco_por": 2800.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FNRRFT95",
+      "loja": "amazon",
+      "dado": "B0FNRRFT95",
+      "msg": {
+        "id": 205975,
+        "canal": "grupodepromocoes1",
+        "texto": "DUPLEX INOX LOOK DA LG COM 375L\nLG Geladeira Duplex GN-B372PFM 375 Litros Inox Look\nPor: R$ 2.800 no pix\n💥\nLoja FID COMEX na Amazon:\nhttps://cacadordelinks.com.br/p/iv6alokz\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/BOZG-9izNSkAPjHf2r4iynUAuhE8aA06sB4kJGs8ZIDvHXNy66x0pfqkN0e8joBYTlrztiDptZmsAs9nfo45JS-lEjZ1QzxihVyTN9SywrqeDoi6sgUW2uZN0KY8ayS4aw2RZyUAnADPZZZtjJELXSUmI7q8sa_Bik1UDE0c_AL8mIoVZl7RftNbbFv7yKaWr5JsHXIAbMMOIb_99vq-LoR0JBjSon8H86KiRzp5CQ7q_grVOaSX-dhOt7Rqg-YIUojeu-lzcDGx0y4cssQE6DvjAzAKp6QY17WtOscMQw4Rk-ZqrIcZ0wy-WtTtetiHCkJhlKf8esd_5r_ww4VGgQ.jpg"
+      },
+      "quando": "2026-12-24T12:00:24.681007+00:00"
+    },
+    {
+      "dados": {
         "nome": "Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
         "preco_de": null,
         "preco_por": 1245.86,
@@ -1957,7 +2313,6 @@
     "shopee:48568273832": "2026-12-23T16:00:28.341426+00:00",
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
-    "amazon:B0CRTYZG5C": "2026-12-17T12:00:19.780929+00:00",
     "ml:MLBU2896447536": "2026-12-17T12:20:24.822913+00:00",
     "shopee:52768536168": "2026-12-20T17:20:22.853006+00:00",
     "ml:MLB1023553420": "2026-12-17T13:40:17.031634+00:00",
@@ -2289,7 +2644,8 @@
     "ml:MLBU3320054630": "2026-12-24T10:40:31.517396+00:00",
     "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00",
     "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00",
-    "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00"
+    "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00",
+    "ml:MLB80304092": "2026-12-24T12:00:24.681007+00:00"
   },
   "threads_postadas": [
     "t01",
