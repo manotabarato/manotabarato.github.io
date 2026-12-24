@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46925,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508661,
+    "ofertasdodia": 508669,
     "cupomorg": 612,
     "tudonapromo": 116372,
-    "promodeal": 75376,
+    "promodeal": 75378,
     "grupotempromo": 241287,
-    "grupodepromocoes1": 206217,
-    "lobaopromo": 232603
+    "grupodepromocoes1": 206222,
+    "lobaopromo": 232604
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -43,7 +43,6 @@
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLB79105879": "2026-12-23T22:40:28.432400+00:00",
     "ml:MLB-5225236028": "2026-12-22T14:40:36.817788+00:00",
-    "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
     "ml:MLB23181844": "2026-12-23T17:20:25.071365+00:00",
     "ml:MLB-4178458015": "2026-12-19T12:20:23.760656+00:00",
@@ -403,7 +402,8 @@
     "ml:MLB-6502619480": "2026-12-24T20:00:21.346992+00:00",
     "ml:MLB18617509": "2026-12-24T20:40:23.170359+00:00",
     "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
-    "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00"
+    "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00",
+    "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -451,20 +451,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5644,
-      "aprovadas": 3294,
+      "lidas": 5652,
+      "aprovadas": 3298,
       "postadas": 229
     },
     "tudonapromo": {
       "desde": "2026-12-10",
       "lidas": 2581,
       "aprovadas": 688,
-      "postadas": 25
+      "postadas": 26
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5640,
-      "aprovadas": 3247,
+      "lidas": 5642,
+      "aprovadas": 3248,
       "postadas": 40
     },
     "grupotempromo": {
@@ -475,23 +475,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6096,
-      "aprovadas": 3237,
+      "lidas": 6101,
+      "aprovadas": 3239,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8957,
-      "aprovadas": 4525,
+      "lidas": 8958,
+      "aprovadas": 4526,
       "postadas": 312
     }
   },
-  "ultimo_post": "2026-12-24T21:20:22.504652+00:00",
+  "ultimo_post": "2026-12-24T21:40:24.927893+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "academia"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -499,32 +495,13 @@
     {
       "loja": "amazon",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Aramis Stripe Knit",
-        "preco_de": 379.0,
-        "preco_por": 169.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4046786117",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-aramis-stripe-knit-confortavel-macio-dia-a-marrom",
-        "MLBU4046786117"
-      ],
-      "msg": {
-        "id": 116372,
-        "canal": "tudonapromo",
-        "texto": "ARAMIS CONFORTÁVEL\nTênis Aramis Stripe Knit\n💵\nDe R$379 por R$169\n🛒\nhttps://meli.la/2qaMN8A",
-        "foto": "https://cdn1.telesco.pe/file/k7mZ7deIgz9sYWjTaAY5KF0UGnWAZLoAM_SIPWPPNGwj3sKI-hcS-K-na7X4utwZ1LXy5W9CBwhRRrpoilXtpHdhFJY37i2dJbiwNLvz2rM84xR5e-vOXL_xVX_O4Xj61qibU3eIes0x1c3d9VroabV-obY4UYf7enbXjEfNGIPUYTLSZo0J50Ry9Dg2lsW4MLUGeAMW4_3rh5CcLnHFwwhN9zRJ5A3iqpuXhaYq4Bxp5Dr9mKoUiwHhqmLHdB2Ifi2R5Kirp9ffBU3juPp5RCoMD0CXD1FETe6dKj00HqtZOi_ECLbGtHnwXvzwAioYsKsWaREvKn4fbnUxj__Wxw.jpg"
-      },
-      "quando": "2026-12-24T21:00:24.322199+00:00"
-    },
     {
       "dados": {
         "nome": "COQUETELEIRA / SHAKER Academia BPA Free Cor Cinza Fosco - 600ml",
@@ -570,6 +547,26 @@
         "foto": "https://cdn1.telesco.pe/file/X2HvBgROQ6hHjrh5L1egKjX1P-FnPG2lqFkrerHoLSGrqjeJjL6Hlm9OoiFaZht5lTJwS4ZJ8_fxcTbmyvlNQDztopES8M-lT-1NtPYEyHyLSuIK6kFmKmPazVsjJJFv1mBLOb2GY4frSLwIGO6_VvVMohkF0KNo5rUqWagYCMaawldkuGnmAPDm32ltqk48R_Jou-5psDJ0lbwsVqvlnDXD7juXzKvRwl1MQ-r8-Uzad6LwT1shxusw-rdA5A1okVc4Q5RvtB2DVHvQvh_4gmtBtg1RF6L_Myu5Chv1uNZMqD_-O0dUNHebOKOtIRugzKucJy42BboMme9fmq2Gvw.jpg"
       },
       "quando": "2026-12-24T19:30:22.336030+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Pasta de Amendoim com Whey Protein Dr. Peanut 250g",
+        "preco_de": null,
+        "preco_por": 20.2,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BKH7R8Y2",
+      "loja": "amazon",
+      "dado": "B0BKH7R8Y2",
+      "msg": {
+        "id": 508669,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPasta de Amendoim com Whey Protein Dr. Peanut 250g\n✅\nPor: R$20,20\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0f7KkUSI\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ezHWtNXGyYi7MOxBmiHobQ20Jw6tzyanugRssGUeansZorbZhnUidv5QikGTObMMvFIQsietIpBxFg9nNVL9f-GwqmI7bOT5szNkdjEOjxeYihDDgyFy81e_1mJO603IF5YSUd4-AzHypXq2nS-K9-se_IK-_hfcesFl6Y72ZAy9ucZYXiyCrJyhJB5FuxkQ0KtEG7QJRwzqCcuQZUHOCjudQUWznbGh_LTbs8vBXwZba55IZYI7vso2y0Pe9QonB4UKAZ2le0qkScDX1zGVx41tHPGmDtEsp9ZyDzzBXMQspy3QU3px0jDUmNCuhreWXNeJZ2zZqsE7sdIKVCHrTQ.jpg"
+      },
+      "quando": "2026-12-24T21:40:24.927893+00:00"
     },
     {
       "dados": {
@@ -1142,6 +1139,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 4 Alto Falantes Triaxiais 6 Polegadas - JBL - 320w",
+        "preco_de": 730.0,
+        "preco_por": 569.0,
+        "desconto": 22,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB65377530",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-4-falantes-6-polegadas-jbl-6trms80-triaxial-320w-4-ohms-preto",
+        "MLB65377530"
+      ],
+      "msg": {
+        "id": 508668,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 4 Alto Falantes Triaxiais 6 Polegadas - JBL - 320w\n❌\nDe: R$730,00\n✅\nPor: R$569,00\n🔻\n22% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1CmDDLa\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/SP1d1GwMv6ZpZaI6jJWpiYRlKX1QR9M46tlrRc82wnkocxuZcTfuI24_ziOntLKbbBLc-Xd6VH2SivmAr7ko5v1DZJdNbozbzwk9nA0D0zk93E-HZDhSvmUaRzAL9PdHNfdDwphUhuvoEdl1pRHylSEtkbHYZZIcNv8nm_k_eYuqQ9tOfYAu89J0LX88iFw26DBwwq2eOdDZ0FZGP8fXl30KPMsXp1JEpCE4-YGaOfRLJwo6dHzaeoWo-H5S9ouaN4Q95E9HyNm61cQ-Sl3N79hsiSn4Zo8YK0wUFA6eLQo9bKCz4UeHIL8CEuaMQMLYwXO_vr9dr-86J-LDuyvyLw.jpg"
+      },
+      "quando": "2026-12-24T21:40:24.927893+00:00"
+    },
+    {
+      "dados": {
         "nome": "Poltrona Reforçada Para Sala Recepção E Escritório",
         "preco_de": 414.99,
         "preco_por": 164.8,
@@ -1300,29 +1320,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 3 Quadros Decorativos Modernos com  Vasos Brancos Flores Douradas e Escultura Abstrata para Sala Quarto Escritório Lu",
-        "preco_de": 90.45,
-        "preco_por": 19.9,
-        "desconto": 78,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58215139798",
-      "loja": "shopee",
-      "dado": [
-        "1531261389",
-        "58215139798"
-      ],
-      "msg": {
-        "id": 206112,
-        "canal": "grupodepromocoes1",
-        "texto": "TRIO DE QUADROS MODERNOS: SALA NOVA SEM REFORMA!\n🔥\nKit 3 Quadros Decorativos Modernos com  Vasos Brancos Flores Douradas e Escultura Abstrata para Sala Quarto Escritório Lu\n💥\nde:\nDe R$ 90,45\n💰\nPor:\nR$ 19,90!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/9Kke74Iu6T?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/XcJAOr3dmEwVeiTikql_JI_bGvT0sgxtdUnhxE7wqxQ0XV59RWO9638GXXdOG_4nOecxVZ62eQTYrnktY2BTgrADZVkqRxKo1wgVMy1C8bZvQwd1avdWNVL71vrdVwJvwVwc9XrKucvRYld6EB_tqDd3UDfJLfQlCCaCY5dFMQsc1N-6KabC4FgxOpZps0epzAxN9Z9vCd0SQDj_HVljH0LY0hmuRrG9vj0GPXrpuqJeM_4_XaiijDdEBiQeT7FlaUyIL2nOSN12W_cNG9xkdpagLjfsZuLbvQX-UHfapu3zx2gFPHOD4DvKA9Eja0-bFCTNTvoIFHqKLHor05h7Ow.jpg"
-      },
-      "quando": "2026-12-24T17:10:24.137553+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit 6 Cuecas Boxer Mash Microfibra Sem Costura Adulto (P ao GG)",
         "preco_de": 233.0,
         "preco_por": 99.0,
@@ -1366,6 +1363,29 @@
         "foto": "https://cdn4.telesco.pe/file/PyWbaWdmnOFHCOOh1mJQ1Kol9olGIh8BLk46-ywLbLI1Rhl4WozCs3UFdQLVF1TgwAzd5P9uPelR0Nu9S8O5sbxZaG9yxt4ApoxoHoxiQbe6pH-CvxD9qG1IpghAVP8pFKlHIPck3asssRz7FqC0IzCR3J8jg_XzKNZZMJPhXhIZ6AUxFHgt_vXOgP952FdOwKZs8QoFpcgRBNzCdc0pu9DhbRbYTLALTVtygHUvzISqyx7DMPjKaaklVYYntwOGutQJn_gY9bo8i-MMUVSVWAmLQMFt6pW6s6PcGC7CCTvr-rUrOdaA8fDwJSJN_L-ftYYQk1k3awCiIjKdisQQGg.jpg"
       },
       "quando": "2026-12-24T19:00:22.777206+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 3 Quadros Decorativos Modernos com  Vasos Brancos Flores Douradas e Escultura Abstrata para Sala Quarto Escritório Lu",
+        "preco_de": 90.45,
+        "preco_por": 19.9,
+        "desconto": 78,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58215139798",
+      "loja": "shopee",
+      "dado": [
+        "1531261389",
+        "58215139798"
+      ],
+      "msg": {
+        "id": 206112,
+        "canal": "grupodepromocoes1",
+        "texto": "TRIO DE QUADROS MODERNOS: SALA NOVA SEM REFORMA!\n🔥\nKit 3 Quadros Decorativos Modernos com  Vasos Brancos Flores Douradas e Escultura Abstrata para Sala Quarto Escritório Lu\n💥\nde:\nDe R$ 90,45\n💰\nPor:\nR$ 19,90!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/9Kke74Iu6T?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/XcJAOr3dmEwVeiTikql_JI_bGvT0sgxtdUnhxE7wqxQ0XV59RWO9638GXXdOG_4nOecxVZ62eQTYrnktY2BTgrADZVkqRxKo1wgVMy1C8bZvQwd1avdWNVL71vrdVwJvwVwc9XrKucvRYld6EB_tqDd3UDfJLfQlCCaCY5dFMQsc1N-6KabC4FgxOpZps0epzAxN9Z9vCd0SQDj_HVljH0LY0hmuRrG9vj0GPXrpuqJeM_4_XaiijDdEBiQeT7FlaUyIL2nOSN12W_cNG9xkdpagLjfsZuLbvQX-UHfapu3zx2gFPHOD4DvKA9Eja0-bFCTNTvoIFHqKLHor05h7Ow.jpg"
+      },
+      "quando": "2026-12-24T17:10:24.137553+00:00"
     },
     {
       "dados": {
@@ -1751,6 +1771,29 @@
         "foto": "https://cdn4.telesco.pe/file/bCXLXyWNf4sBNlCph_GZlV1bGFiKf13zLVMOo3PUGBDc8wJCELytNLw-zd1plOltJBjSw1cFjhC4LdtkeYpslzm2gYsQ9iXTXB8qVOBROAX-TXVgfXPq2D-kYITOFn-c7PijX1_pMyu2mivzHaplXrSOpQlRggS2LVJttQ98-U1SbLGgzpAs1iE60wC2SgAmBLiR20s2O63IU9_xDGu9gECHOMt8nxltRo9qys4Qjiqz_qEQkf0sMRsEkSo3DW1MU_m_6D_7uEt7CK9HVQRXyON0zqP3dAbXNJF3eFr4IJn4czL5yRFaICaR2x-Vsqiuch9bi8W7xYB2bnyDW9zaDQ.jpg"
       },
       "quando": "2026-12-24T21:10:22.738554+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Árabe Lattafa Yara Elixir EDP 100ml Feminino",
+        "preco_de": null,
+        "preco_por": 163.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6230735583",
+      "loja": "mercadolivre",
+      "dado": [
+        "yara-elixir-lattafa-100ml-perfume-arabe-feminino-edp",
+        "MLBU6230735583"
+      ],
+      "msg": {
+        "id": 508664,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Árabe Lattafa Yara Elixir EDP 100ml Feminino\n✅\nPor: R$163,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2AhtjJJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/fhdWAlIJzjNlVLpoLcPFQGkanEZpIAnU0I8WNTKzCMK39758MamvaNwwPP3Xy0tsw7L9AaRZkmAqotUG_IyX9swEqvPTr8DC3CV5aHT0G2Wt3pN8DRn4bzUI5zqKB2z-krxpwzJFid1tmoxnOzeREtkdqJ-JsKEBHkkD3SLcRxvo82VKBp401-NXzOXD7WDLOS0mzWCKVBcm14ww1fBW7f8wdCoU0bEb5mgR8q60megdex_yRJl5PAwjoQ5y7PNoa5jH7m6309il71VIvkhtguhfpBGOBRnDle3RtE-p6XcNKND5iIwL9vrmAMHhe7NRE1M1lofZht0lt-dVOweolQ.jpg"
+      },
+      "quando": "2026-12-24T21:40:24.927893+00:00"
     },
     {
       "dados": {
@@ -2186,26 +2229,6 @@
     },
     {
       "dados": {
-        "nome": "Mouse Gamer Logitech G305 Sem Fio",
-        "preco_de": null,
-        "preco_por": 170.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07GPRWFC5",
-      "loja": "amazon",
-      "dado": "B07GPRWFC5",
-      "msg": {
-        "id": 16377,
-        "canal": "achadosdotb",
-        "texto": "💻\nMouse Gamer Logitech G305 Sem Fio\n📉\n36% OFF\nR$ 170,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/xs2\n✨\nSensor HERO de alta precisão e eficiência energética\n✨\nConexão LIGHTSPEED com 1ms de resposta para jogos\n✨\nDesign compacto e durável, ideal para portabilidade\n✖️\nUtiliza pilha AA, sem bateria recarregável\n✖️\nTamanho pequeno pode não ser confortável para mãos grandes",
-        "foto": "https://cdn1.telesco.pe/file/nqMeXkEBE2eiQHG75up8GgOXn0cpe8r85EWFGonzoOawTxM5epoHzseGvfvjPolSoe3VXMV0MHO4mSjCXZVOEVt2tO7QYVooBTtu7IplJZuzy0IxQ7nDGZdvsnRBABOuVUHMgIPgaDokDdff8qV7oWJg0lAT9JzElGBfo63TahvzdT3cXZfPhV6bRD1PfLk9bm35QcOJ9bFlwrQkuHNyxwcqln9PBJ9w3sWTb_iqyOG7EIcAvZVJmrlbfQw2FQbjxr0RNLWktMcY6R2L4eUIIqUKaCL8lxaSW8IiThrUxfbVfQR0v1DunimhdTkDmlK6R2yYg_FKixgdQ_5cCR44pQ.jpg"
-      },
-      "quando": "2026-12-24T15:40:22.131994+00:00"
-    },
-    {
-      "dados": {
         "nome": "JBL, Fone de Ouvido Bluetooth, Quantum 950, Headset Gamer, Over Ear, Sem Fio, Cancelamento de Ruído - Preto",
         "preco_de": null,
         "preco_por": 1575.0,
@@ -2246,26 +2269,6 @@
         "foto": "https://cdn1.telesco.pe/file/He-QLp0EIohn44oSXyxtIowk2jBxqvyPTTyV0nFnFHqrhs4J2R3gUtWSjyprjKBdYBXLbQcbRlyC-AiHeDAZ-6BZVXD80NVe-NBryGfpY50wyt4Y7BcqT-dZih4qMwzSI2aa8zoqAJbNIaUc4Una2Rs2xJvD1oC0VkzjHbJ2tNiP9KM0Lj9JRbbS5cCAxNNn6ttEtneKL7f8Dn2TLYvD6KBLgwLThVcxnhcBSZCvu4Str0sgsy63uTEW_hRl-uReefnccSJ4yGm8yUJ63Gfa1ij3NbnziG4iMh0543GcHoo8Yn_6IT96AX2nU-Ocz-3RNJQQzeV2oApESrgy2lgOyg.jpg"
       },
       "quando": "2026-12-24T21:30:30.288037+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Decoração Festa Aniversário Rose Gold com Balões Metalizados",
-        "preco_de": 119.0,
-        "preco_por": 61.65,
-        "desconto": 48,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H46FSMR9",
-      "loja": "amazon",
-      "dado": "B0H46FSMR9",
-      "msg": {
-        "id": 508498,
-        "canal": "ofertasdodia",
-        "texto": "🔥\nKit Decoração Festa Aniversário Rose Gold com Balões Metalizados\n❌\nDe:\nDe R$119,00\n✅\nPor:\nR$61,65\n(48% OFF)\n⭐\nNota 4,0 (19 avaliações)\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇\nhttps://link.amazon/B0e1xolJC\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/snwttxe6GiM5XK8P0QkERDjqpQeA_sLJuLcP-RMNwVsyT41T_5OIBmLOSPxq4bFHwCyxqB2Nqi8uMQGZ6JBCeujdevX3OOItte1f6mEl7ZRcbaDQLyJwlI8wEMQw9DjomsEzvq7vM8J_rJiDdj055-0JHMBzFQSjJfmAEFTvDCcyj-5xl46DlcpqUdTqcZ7FvClaFNeb9sq2auNeZLQQPcWlXqqSdnJp4TOGYosUlFUQFf5Vz2xxv5V1AZzcxSkiraQLZBq2hS22BVEPAhU1Pt1SorZqJqJ5ktVlBDZUJ9nCYf2fmz_bqlJUrLtWeMtAums0gnllIaG6bputhAQgsw.jpg"
-      },
-      "quando": "2026-12-24T18:10:20.755529+00:00"
     }
   ],
   "fila_postados": [
@@ -2332,7 +2335,6 @@
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLB79105879": "2026-12-23T22:40:28.432400+00:00",
     "ml:MLB-5225236028": "2026-12-22T14:40:36.817788+00:00",
-    "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
     "ml:MLB26796581": "2026-12-22T14:00:27.909543+00:00",
     "ml:MLB17822926": "2026-12-19T16:20:25.063103+00:00",
@@ -2684,7 +2686,8 @@
     "ml:MLB-6502619480": "2026-12-24T20:00:21.346992+00:00",
     "ml:MLB18617509": "2026-12-24T20:40:23.170359+00:00",
     "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
-    "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00"
+    "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00",
+    "ml:MLBU4046786117": "2026-12-24T21:40:24.927893+00:00"
   },
   "threads_postadas": [
     "t01",
