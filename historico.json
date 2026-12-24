@@ -5,17 +5,17 @@
     "cuponomia": 13069,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160935,
+    "nerdofertas": 160936,
     "achadinhos": 58483,
     "ninjaofertas": 46925,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508644,
+    "ofertasdodia": 508651,
     "cupomorg": 612,
     "tudonapromo": 116372,
-    "promodeal": 75371,
+    "promodeal": 75372,
     "grupotempromo": 241287,
-    "grupodepromocoes1": 206211,
-    "lobaopromo": 232597
+    "grupodepromocoes1": 206213,
+    "lobaopromo": 232600
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -42,7 +42,6 @@
     "ml:MLB-3872187252": "2026-12-21T16:00:40.844215+00:00",
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLB79105879": "2026-12-23T22:40:28.432400+00:00",
-    "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-22T14:40:36.817788+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
@@ -403,7 +402,8 @@
     "ml:MLB-5577912010": "2026-12-24T19:40:20.973224+00:00",
     "ml:MLB-6502619480": "2026-12-24T20:00:21.346992+00:00",
     "ml:MLB18617509": "2026-12-24T20:40:23.170359+00:00",
-    "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00"
+    "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
+    "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -427,9 +427,9 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1576,
+      "lidas": 1577,
       "aprovadas": 801,
-      "postadas": 5
+      "postadas": 6
     },
     "achadinhos": {
       "desde": "2026-12-10",
@@ -451,8 +451,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5631,
-      "aprovadas": 3287,
+      "lidas": 5637,
+      "aprovadas": 3291,
       "postadas": 229
     },
     "tudonapromo": {
@@ -463,7 +463,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5635,
+      "lidas": 5636,
       "aprovadas": 3245,
       "postadas": 40
     },
@@ -475,23 +475,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6090,
+      "lidas": 6092,
       "aprovadas": 3234,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 8951,
-      "aprovadas": 4522,
+      "lidas": 8954,
+      "aprovadas": 4524,
       "postadas": 312
     }
   },
-  "ultimo_post": "2026-12-24T21:00:24.322199+00:00",
+  "ultimo_post": "2026-12-24T21:20:22.504652+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "academia"
@@ -499,69 +495,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Puma Darter Pro 2 Unissex, Preto, 34",
-        "preco_de": 549.99,
-        "preco_por": 180.43,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0F638YLMX",
-      "loja": "amazon",
-      "dado": "B0F638YLMX",
-      "msg": {
-        "id": 508638,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Puma Darter Pro 2 Unissex, Preto, 34\n❌\nDe: R$549,99\n✅\nPor: R$180,43\n🔻\n67% de desconto\n🤏🏽\n[em até 6x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0azWsY1y\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Hl4PA4DR0tzdsU0avNBVD2GuUgFYz5eAUPMswSLBV8M9u_DDxb-GKc0706cMGX7YD-cec07PSLV4lT5NYrtcpe3_rffVNVGBSL2NsirOfAibsxslvMvuHOf7djI8NodOVMdJG45RW3PkrNKL8l98NHaRI98INvF3N3wUinYTUgB5065M0eVG7ZaxXQx5Ie5JODdrebL8yP45aWs2SoGiYh6vqXay3UTvjPKTNr9dFh_zNkbNdaqXmuTxYC5E67U_h7pkOoD7R8i8u0JqbeuDPzvlDE0DHoUFEk39PVMflCdp20Q-yr_rl8cVSCaQ3kiLXmmnyuhOvqFXWPkZd4nteA.jpg"
-      },
-      "quando": "2026-12-24T21:10:22.738554+00:00"
-    },
-    {
-      "dados": {
-        "nome": "NAC N-Acetil L-Cisteína 600mg Suplemento 60 Cápsulas ZENVIT",
-        "preco_de": 68.9,
-        "preco_por": 31.63,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HGGPQ8GS",
-      "loja": "amazon",
-      "dado": "B0HGGPQ8GS",
-      "msg": {
-        "id": 508642,
-        "canal": "ofertasdodia",
-        "texto": "🔥\nNAC N-Acetil L-Cisteína 600mg Suplemento 60 Cápsulas ZENVIT\n❌\nDe:\nDe R$68,90\n✅\nPor:\nR$31,63\n(54% OFF)\n⭐\nNota 4,9 (16 avaliações)\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇\nhttps://link.amazon/B0cgfBmrN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/EcHdwv6nL0IawQhdBtu7FOKt23PkrMysdDa9WBE7zEeElNw0LZVF_f1x3-Y4MQfKUR6CkDx_XTSct1-NdCcp9ENcChveEHSsDIoPNCy_SJKm-D44AhjoG__E_ARJUv9N13BjfJrFLnhcT-W4t7UVqRr870MX6VAC_RmdHGVDStsYnYB49F6FPHMvxGjzzeijxMuOpvsdGSi9Hhu3sa9AIm2IV3HNWZldejCPySs7l3UqnKhg61KYYKCiMrpfAYF1TC6XMZau3uX_7-0xm3Kad-S0FMe2epycNcYvy_Qj0q6hCjdUfrq85ejbUVixXbQ4Ce_9aHzniF2TsjbkkD8Egg.jpg"
-      },
-      "quando": "2026-12-24T21:10:22.738554+00:00"
-    },
-    {
-      "dados": {
-        "nome": "adidas Tênis unissex CLIMACOOL LACED Night cargoCore branco/Night Cargo 12,5 EUA adidas Climacool Laced Shoes adulto-unissex",
-        "preco_de": 2301.0,
-        "preco_por": 646.0,
-        "desconto": 72,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FY73V31X",
-      "loja": "amazon",
-      "dado": "B0FY73V31X",
-      "msg": {
-        "id": 160935,
-        "canal": "nerdofertas",
-        "texto": "➡️\nadidas Tênis unissex CLIMACOOL LACED Night cargoCore branco/Night Cargo 12,5 EUA adidas Climacool Laced Shoes adulto-unissex\n✅\nDe\nDe R$ 2.301\npor\nR$ 646\n😱\n😱\n12x sem juros\n🛒\nhttps://link.amazon/B0hrxgZfs\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/BCrBg16ci5MgZxZu_SPCS5kWv56--GkYXAhkiDlY5tuFPNXw4CPrf5thtRS-R2qq1hx_CeR-oX8bfHr74ikLyvQbx3lBVJ8nxuMztXdNqtSEcsGLv3FEKtgHKCt6MQc3M3NJmirKimr2MCG9kQpHxGLP1ogeSA9rHXT_-GOXtNPjpYMB60QmM8d1ESe2Mf7pfNQNiPf7j72rEdznfl1gUzFZvlDThu5rvk45wy34Li-x9EDX_nGMZ1nY4Ahg9he2iwzTVSlTKEkTTo3nebP0DmaRdEWpu0A8V6NhEt-XSiJAE_LiW6_5VDhd-LhE-6r3soqDyHfqQGzCBJrrKMfN4w.jpg"
-      },
-      "quando": "2026-12-24T21:10:22.738554+00:00"
-    },
     {
       "dados": {
         "nome": "Tênis Olympikus Rush (37 ao 43)",
@@ -1709,26 +1649,6 @@
     },
     {
       "dados": {
-        "nome": "Kit de Protetores de Silicone para Joystick Analógico",
-        "preco_de": 69.9,
-        "preco_por": 23.05,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GTNB4T1T",
-      "loja": "amazon",
-      "dado": "B0GTNB4T1T",
-      "msg": {
-        "id": 508375,
-        "canal": "ofertasdodia",
-        "texto": "🔥\nKit de Protetores de Silicone para Joystick Analógico\n❌\nDe:\nDe R$69,90\n✅\nPor:\nR$23,05\n(67% OFF)\n⭐\nNota 4,4 (23 avaliações)\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇\nhttps://link.amazon/B0fZMQU5a\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/kECHMRX0KZIlCBzVtbKgm8WJW7KSWKmK_WtkAcFzjOxhU9seeB4M0nsu6XTUZK31vuaW0ZC9Z_cM6DFWXdfyNntltP73uCyRuFCSvlxtTEzmRlZK7h2EL69qk38F_D0FHse91qstishGzsID5vQI6IIwXny1mMGtaY4J11BOUdTEngnwtW33rKSo0be0l0JIVbQLy4OnwO4LF1oAIsJmqQ3GF_UoOg-E64J7C0Nhzn7G0pjmLpl8-55qXSNwQjut6RNoQbJ8O98dCe6YhnfC3BWHKpkgEvpPCKpQXrVzy0Ms1XUFvve7mLPxGaI3bWy169MCccuSeXSKGBvVyqsmRg.jpg"
-      },
-      "quando": "2026-12-24T15:10:26.825974+00:00"
-    },
-    {
-      "dados": {
         "nome": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V",
         "preco_de": 405.0,
         "preco_por": 175.91,
@@ -2010,6 +1930,29 @@
     },
     {
       "dados": {
+        "nome": "Mesa de Cabeceira Retrô",
+        "preco_de": 49.9,
+        "preco_por": 29.9,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:21599248399",
+      "loja": "shopee",
+      "dado": [
+        "594157579",
+        "21599248399"
+      ],
+      "msg": {
+        "id": 232599,
+        "canal": "lobaopromo",
+        "texto": "CELULAR E COPO D'ÁGUA AGORA TÊM ENDEREÇO\n🛋️\nMesa de Cabeceira Retrô\n💵\nDe R$ 49,90 por R$ 29,90 (-40%)\n👉\nhttps://s.shopee.com.br/5LEVciUkB5?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/Gh5_AirT4jOvtK3ngxEduWOnzB5-tnA845Fn6smmjoTXnzeF7b7NMvsCjLswXuHV77nFx6h_QCBI-qu7vgjQeRQgAHkw15sxTO2zKUFO4QOsd5stO53f3WuEqVYSgYSybyWmqmeRfNlBWpYm5W-gNb0MmwDahjyaPim6zh_HbB3piH7rQvniwx3bv6y1ZA864Pzy9h7n3duuAOc53_cyahAzu3hFnuiK-1ypZLCXPit5txM2BE_q4IX0mZG0ZTuyGGdNegVk2vhDYB9_NjypsimGK3__G1Hh51hqt0qiCw-5FMrQriWh7EgJZQUL_sUUHNjDGQIoYIWECCjE2OIplg.jpg"
+      },
+      "quando": "2026-12-24T21:20:22.504652+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Decoração Festa Aniversário Rose Gold com Balões Metalizados",
         "preco_de": 119.0,
         "preco_por": 61.65,
@@ -2254,6 +2197,72 @@
         "foto": "https://cdn1.telesco.pe/file/krPfXzZGAPkyzBfjoFzRcOcf94bz0M54GWx2ckO0ODSQgRxR2v3NzcK8IOaw8jXT1_1vWsjePMAXceMk7J6zrwNx-qywAK1_QV8N4ntOYqHQ2zcUe3E7zH5jClbsYHR9kBIOro9nSZGkBJ7oe1CXh1PZjmiAVmuaJ4ZHf8z8rywXmSy67Zirh69lRNp92cUoIGRnxNHbhzWKq67jN_uI0BOpVmPcmrubEHDX1zUpUqRedwvcb0Zet9BqBq1F25QL-jwBDtr9Tvq9F0QSmjy47iCX3Jz9kfs8XFpq5TAy_t-mJUhLsEnHJi3jO6xCwlZQvPe6_3Z7Zd9_2Q5lkl0FUg.jpg"
       },
       "quando": "2026-12-24T18:20:28.382694+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Puma Darter Pro 2 Unissex, Branco, 39",
+        "preco_de": null,
+        "preco_por": 305.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G881228F",
+      "loja": "amazon",
+      "dado": "B0G881228F",
+      "msg": {
+        "id": 508646,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Puma Darter Pro 2 Unissex, Branco, 39\n✅\nPor: R$305,00\n🎟\nResgate o cupom do anúncio aqui:\nhttps://link.amazon/B09w5kp5R\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ItyvIlZUZ3xrawME2Y0tdzncXYeSTMzsrcq1gRYkmS8osMBAY7Rjf0beSOoLR3X-XnIRMwfDYP5cr37ytDeWxW-hGb6u52HIHeD0RPFzwBNFO5ECj363ECVUsr5O0FjF4TZPCTH3bXTWRqlo3CUgmSWzA8K4TDjpK2_XWbcwoduFP4nuPQfBgj_4CNrsJakMZ0gpT3EQnZr3af8giyMbqjUVzBgKExOrHUgHwepiXyMot8E8QzXy9n8IPSUzUp6IkgXOlz8KjNuHZ6CehnSu30itPlq78n8IkbWSqvPxXl9uwx4Q4YTr5Xqi6jv3t-q9kYJwpwdhxI2loDJib5WI9A.jpg"
+      },
+      "quando": "2026-12-24T21:20:22.504652+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 12 Protein Crisp Integralmédica Avelã",
+        "preco_de": 154.0,
+        "preco_por": 83.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB18563013",
+      "loja": "mercadolivre",
+      "dado": [
+        "barra-de-proteina-integralmedica-protein-crisp-bar-sabor-leite-em-po-com-creme-de-avela-kit-com-12",
+        "MLB18563013"
+      ],
+      "msg": {
+        "id": 508649,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 12 Protein Crisp Integralmédica Avelã\n❌\nDe: R$154,00\n✅\nPor: R$83,00\n🔻\n46% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2L9i9nM\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/EyNtsDsn3mGLy8986sNstOOfVmJJh1cVvOT-A9kMVLmtPEB8IZtu2lNQgJzIE3k-Cru-4oMNsRadCfpdWV5VkhYq-5qyq3Spw28xCBXttR_uzIBO8nW285FWA68SYA2iBwqR1Lt2ZPRSFEiHbOAHhf0DIfqTouR5KKal1LIL8BMLMPtlERnyw0kUOLD_ZQSPfdXqWDnWmd49eLoBRE4NY_MNfljA-IvMki4WKXnn1wOI0LrslFxYOqztvJweNghcaR7o45ESVhd1YNzcFc3rLPuOti7X1EvbY-_B_7JC7IeJsln0SwDdqs0xuyJ282lPGyImqGqF-pSd_SsYmE7Vlw.jpg"
+      },
+      "quando": "2026-12-24T21:20:22.504652+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Calça Jeans Cargo Streetwear Cinza Grafite",
+        "preco_de": null,
+        "preco_por": 41.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5709835758",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf",
+        "MLB-5709835758"
+      ],
+      "msg": {
+        "id": 232598,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE CANSOU DE FALTAR BOLSO\n👖\nCalça Jeans Cargo Streetwear Cinza Grafite\n💵\nR$ 41\n🎟️\nResgate o cupom de 35% OFF no anúncio\n👉\nhttps://meli.la/1tQ9wrc",
+        "foto": "https://cdn1.telesco.pe/file/HQ7R0ZO_RCLSz0eRrypMQVf-b-r84DtJ8u9HvcndVm9ggP7oaju9a5-1PeSxMOJGJu8jEkQVwYPHRH5mKHMJuGUfm_2ehHIxjiUB-8yDemSDZf0fw9bZl1-y6Zhmlshc7KLnz0pCpKJR4BzmT26t998BhC3fCt2xi7ginx0RYeKQ7ZqT4mq9VUPMY3OvOzUNaxf_CET2nKV9HHovtORSjdDZqTPgMKhMA_hYPkVhuDl4-soPvBlNiBl423eaBKjK_7Rri2w32i-3GHlFJmD4iRC5Q3tGdswrYSJWU8uJ74Nf_VvivQBEhU2l_wR1fH3VIDWxqrP2NAnFbEszbGYeJw.jpg"
+      },
+      "quando": "2026-12-24T21:20:22.504652+00:00"
     }
   ],
   "fila_postados": [
@@ -2319,7 +2328,6 @@
     "ml:MLB-3872187252": "2026-12-21T16:00:40.844215+00:00",
     "ml:MLB70295753": "2026-12-21T16:40:23.408531+00:00",
     "ml:MLB79105879": "2026-12-23T22:40:28.432400+00:00",
-    "ml:MLB53397266": "2026-12-17T21:20:53.712445+00:00",
     "ml:MLB-5225236028": "2026-12-22T14:40:36.817788+00:00",
     "ml:MLB35200276": "2026-12-17T21:40:21.084072+00:00",
     "ml:MLB29149224": "2026-12-21T23:40:23.816844+00:00",
@@ -2672,7 +2680,8 @@
     "ml:MLB-5577912010": "2026-12-24T19:40:20.973224+00:00",
     "ml:MLB-6502619480": "2026-12-24T20:00:21.346992+00:00",
     "ml:MLB18617509": "2026-12-24T20:40:23.170359+00:00",
-    "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00"
+    "ml:MLBU2354741254": "2026-12-24T21:00:24.322199+00:00",
+    "amazon:B0FY73V31X": "2026-12-24T21:20:22.504652+00:00"
   },
   "threads_postadas": [
     "t01",
