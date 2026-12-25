@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16428,
+    "achadosdotb": 16429,
     "canaltechofertas": 14559,
     "cuponomia": 13068,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46930,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 509150,
+    "ofertasdodia": 509159,
     "cupomorg": 612,
     "tudonapromo": 116397,
-    "promodeal": 75546,
+    "promodeal": 75549,
     "grupotempromo": 241373,
-    "grupodepromocoes1": 206358,
-    "lobaopromo": 232731
+    "grupodepromocoes1": 206360,
+    "lobaopromo": 232733
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -63,7 +63,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "ml:MLBU3897261794": "2026-12-18T19:40:21.599803+00:00",
     "ml:MLBU3816469084": "2026-12-18T20:10:19.788942+00:00",
     "amazon:B0F9NG1H8K": "2026-12-18T20:30:26.524092+00:00",
     "ml:MLBU4515584709": "2026-12-18T21:20:17.940906+00:00",
@@ -383,7 +382,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2005,
+      "lidas": 2006,
       "aprovadas": 614,
       "postadas": 10
     },
@@ -413,8 +412,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6095,
-      "aprovadas": 3564,
+      "lidas": 6104,
+      "aprovadas": 3571,
       "postadas": 230
     },
     "tudonapromo": {
@@ -425,8 +424,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5810,
-      "aprovadas": 3330,
+      "lidas": 5813,
+      "aprovadas": 3332,
       "postadas": 40
     },
     "grupotempromo": {
@@ -437,14 +436,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6237,
-      "aprovadas": 3322,
+      "lidas": 6239,
+      "aprovadas": 3324,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9085,
-      "aprovadas": 4602,
+      "lidas": 9087,
+      "aprovadas": 4604,
       "postadas": 312
     }
   },
@@ -926,6 +925,26 @@
     },
     {
       "dados": {
+        "nome": "Vanish Oxi Action Tira Manchas em Pó 1Kg",
+        "preco_de": 79.45,
+        "preco_por": 31.41,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07PPQ5WW7",
+      "loja": "amazon",
+      "dado": "B07PPQ5WW7",
+      "msg": {
+        "id": 232733,
+        "canal": "lobaopromo",
+        "texto": "ROUPA BRANCA NÃO NASCEU PRA VIVER ENCARDIDA\n🧺\nVanish Oxi Action Tira Manchas em Pó 1Kg\n💵\nDe R$ 79,45 por R$ 31,41 (-60%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n↪️\nOferta regional (verifique se está disponível pra você)\n👉\nhttps://amzlink.to/az0WUW84YYk9O",
+        "foto": "https://cdn1.telesco.pe/file/WaiZJTN1nhLLQv7oBtwK4pXQnyUpdyr_vRTawT-C_mdVDTLWcj853VvnBEQca32180VvOoCnHReD05QnieZnIAQoooRp4-T5Jeian-bcop5PVahKdMx0T2ivHIoVYexpQJWJ5OSuQurU-HDeLpGKuHdPMVB-AVg2gRWhW286F0icY4QehgbZnb52wodT0dY7T7vU-YgnUXOmoUPyCqMjaWwpfftE_cfLx5COfZ7f9duIJaa7BjapHkvs84wdQQuiC1LI3b_zKwZAvfefNpI2B5mzL2ANJyQ2eOeyYhag8Yy6VmEB04rEcV76PtmIkSlUXOjOwOxV4Co4gvrQ_9WY5A.jpg"
+      },
+      "quando": "2026-12-25T19:40:34.217692+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis de Corrida Questar 3 Adidas",
         "preco_de": 599.0,
         "preco_por": 271.0,
@@ -946,29 +965,6 @@
         "foto": "https://cdn1.telesco.pe/file/MxcAhA8W7XEGoYo4sUidIv_tjuZqxKKNc98p27qmLBs8jebravIvwB7qgUXEyK-VkR7cuVuw5aLjsxbMMzFzbG8x-oUy0YYeZoMPChuYrkeyppmuGHeI6evdhgII0olHu9hIbYgaGlZ_nI4ajymf_324Y17FXk92sf0i6-C-xBPeyLqdulS8K-F7Vv3Ww1ANA9V10o4NYnSIUl1y1pT4aR0DMLQWQ6GTZqo1oyacEXhDLZtgn25BVgaFmbSLMUzx5AAGrmPoA2OMCUvzDsaFIF12SuyN8ihDLGSyS9r2ZBCq3YhA5EY3fLVO67jyR0x4xlrSsRtW4x5QLhJ_afN64A.jpg"
       },
       "quando": "2026-12-25T15:40:21.931391+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Relógio Masculino Lince Esportivo Dourado Dual Time Mrg4820l46",
-        "preco_de": 661.15,
-        "preco_por": 226.9,
-        "desconto": 66,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB50749457",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-masculino-lince-esportivo-dourado-dual-time-mrg4820l46",
-        "MLB50749457"
-      ],
-      "msg": {
-        "id": 508892,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRelógio Masculino Lince Esportivo Dourado Dual Time Mrg4820l46\n❌\nDe: R$661,15\n✅\nPor: R$226,90\n🔻\n66% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/31KM96a\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/m60vUzAEQm5OWj9aiLqSUMVGrdFmn3ck4NN82kFGHab_3kT1jSFLACTIy42SsLfHLeUMmIcrAchvQjqlpBtew42xRoQInClSgS-pxQVGntkAQGoqV4XvH0aSjoVVrFpw0xw0xtoVdWtkEmQKS0LxDOQJTi4mO_S9pxkj_u-wTBhaMC336SJyeqrlypef3aN93B7juXnKRV6N-OM9ECUNKLc5kvRU0-mVhOFJVpuLPJfeCO4gnLvtVaXnuZKrmCnHKU5Pyw5LRhI7vB58MOCkXxPcx7fJ02dqhxD1Nvfi_docyG04RSZ3Imsbs55HKHfcoYX7wLlME_Q1zDTB2_940A.jpg"
-      },
-      "quando": "2026-12-25T13:40:24.876416+00:00"
     },
     {
       "dados": {
@@ -1130,6 +1126,26 @@
     },
     {
       "dados": {
+        "nome": "Base de Carregamento Dualsense PlayStation 5",
+        "preco_de": null,
+        "preco_por": 179.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09JH4PD8Q",
+      "loja": "amazon",
+      "dado": "B09JH4PD8Q",
+      "msg": {
+        "id": 206360,
+        "canal": "grupodepromocoes1",
+        "texto": "BASE DE CARREGAMENTO PARA O SEU CONTROLE\nBase de Carregamento Dualsense PlayStation 5\nPor R$179 no Pix\n💥\nLoja oficial Amazon:\nhttps://cacadordelinks.com.br/p/rzwuasmx\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/eE9gsMNHZ-6L9FOgPG_zOegTJzrMbz3_jXKtybF7JgJU_wSSZp8IThgkBDGHW_RqMBhliqx3gilNcgb-GsyPNFFbhKTdzRRfW-1aF1qP-za6suZeRtA2hplmGxHQ-t5-IDpG91jxafabpoZkM4FAgDpiXGQd6XhILSWTSeLYuy9KOCq4-cC79O47EA3Co-SEC507vwuZ-ADHwJSaoN5n4RneixaSJHdpzJpUzLUl1ECIQOVzv9-VCahgrDAjAInkHWvZggoDXquQpHxq9tIB36ir9OpGsGjRSZPJhr7C0ApfF0XeZ_3gUHpbs_8v8csavOv_-oienjV5ZiWIY54VnQ.jpg"
+      },
+      "quando": "2026-12-25T19:40:34.217692+00:00"
+    },
+    {
+      "dados": {
         "nome": "Neutrogena Sun Fresh Protetor Solar Corporal FPS 70 200ml",
         "preco_de": 113.99,
         "preco_por": 48.21,
@@ -1147,6 +1163,29 @@
         "foto": "https://cdn1.telesco.pe/file/bBo4zRWMFLa6Zjtv5_II1wbT2VEJEBaew13weTZuaWf_kFMucpkbpKri64aQq5zGL_FwsL4a3QMSVPI06Fo_Puch180k0EBW8TsJ_CbMu2QecDlGEivj-5Q7fXmfwTiF7lBpDnxYjIjg7PvZ2HKFnQlJCrwc9t9HhGWg4H5e6oBuF8j5AsZSk1b5ti4stM-X6eInyRGr2zfc7qo4W9uf0i83wG-0Po5HrA8F9EKjVP7J5lYu5GUFGiKPP72UbTRTJ3Pye3C5tdiqpKfMrlhuNZYaK_zNMJOix4wcQQyGThY_WIqmyQ5XpMmCqm0AGc3VOmMPVP5om47xQN5__VpRCw.jpg"
       },
       "quando": "2026-12-25T18:40:20.731203+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Castanha Do Pará Inteira Premium SAFRA NOVA [COM ATM] - 200G/500G/1KG - Indústria Rei das Castanhas",
+        "preco_de": 64.22,
+        "preco_por": 28.9,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:17826385154",
+      "loja": "shopee",
+      "dado": [
+        "720953155",
+        "17826385154"
+      ],
+      "msg": {
+        "id": 509159,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCastanha Do Pará Inteira Premium SAFRA NOVA [COM ATM] - 200G/500G/1KG - Indústria Rei das Castanhas\n❌\nDe: R$64,22\n✅\nPor: R$28,90\n[no pix]\n🔻\n55% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/8AYiU8Tipi?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/qMY37bKxc-jv8PCh0QH0Y5QIHkpOYtlSZMnxqJU4jn0plgGQLBwdhgqpvhE4AGlmz4kBmgYRQxpX5OVoJzGaQx8o0oIi1wU9HDv7ffMfiB3o3qdLPfwKjOaQ4GexNoVoJJXErKRF98xYVLo5QpWOSuGuhtjZ3XcCNx62tCEcnLToZV8tH2dFahkYEOVAWbHN2C1Ba4EYE1_iuSta5ezw0UYLdLX1ELGSBBNffcrctViJzfKvBk62sBFX2IzshDyexZrkoxLmLny1kxAUP4Nilt4TaWmUSuu81i2fBuQc_p8gUO0y2ypkauG9R7gr3ajUUBSS1cKMQDVuGD6HiHoSow.jpg"
+      },
+      "quando": "2026-12-25T19:40:34.217692+00:00"
     },
     {
       "dados": {
@@ -1170,26 +1209,6 @@
     },
     {
       "dados": {
-        "nome": "Notebook Samsung Galaxy Book Go: Portabilidade e Windows 11",
-        "preco_de": 3099.0,
-        "preco_por": 2060.1,
-        "desconto": 34,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HD7RD8F1",
-      "loja": "amazon",
-      "dado": "B0HD7RD8F1",
-      "msg": {
-        "id": 16427,
-        "canal": "achadosdotb",
-        "texto": "💻\nNotebook Samsung Galaxy Book Go: Portabilidade e Windows 11\n📉\n34% OFF\nDe R$ 3.099,00\nR$ 2.060,10\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/4lc\n✨\nProcessador Snapdragon 7c com eficiencia energetica\n✨\nTela LED Full HD de 14 polegadas\n✨\nPeso leve de 1.38kg para facil transporte\n✖️\nApenas 4GB de RAM, limitado para multitarefa\n✖️\nArmazenamento UFS de 128GB, pouco para arquivos pesados",
-        "foto": "https://cdn1.telesco.pe/file/oArsLwTE0uWFj1BIElF9b6u94lb5GJ32kPJR0nv1HN-6WretZsWF0j8nBmIEOO_Jr_4QjG22dYR-nUk_NDw_hZOqUfhca0R-rz79oXuvkMR-zXlMcymCgL3-6o0GOIYyQk8C6T5ESX1RYPEdkYIhzxsC_P2ffWCdEtdiXz7RgyACvbCosMGe2hEfKyJdL2ADA5mLW-gpiTnj-zEIKLooIuRZYD2RwE9cogwqyZqEv2XTj9UZRAFhcyiV42lUpK9HC7b_rZexFjmWNVlMJwFhejP2dK9zQCbX7_YYaWBGbWz3-kcnXh_q0eBE4mjMqL3_AexWQfntrlPPJNfTkexNAA.jpg"
-      },
-      "quando": "2026-12-25T19:00:24.581003+00:00"
-    },
-    {
-      "dados": {
         "nome": "Aparador de Pelos Super Groom 06 Mondial 6W Bivolt",
         "preco_de": null,
         "preco_por": 76.0,
@@ -1207,6 +1226,26 @@
         "foto": "https://cdn1.telesco.pe/file/ughE_AkLUvnLyCbaQXjVjeH2-Z0UxjjRhIG-ESO2Xz7BejZAlh-Sb-K_RIWlYzXWCx1DRUnza1-YeeDZe0YSet7MCO1AS_wkUpN9DQ5ikJdzA5bc0s5jay5Sq1PADDjDR9s7-2uhpulfirn0Dp_QfHFczFwJ29bqfWnx8rLNiSE7OaUrw5YfaqCbGmQ3GTQo7zMnQliF7G0-4ZrKohgJ0t6QezBFATFU_snN3PujRI33ZUu3FGrIsaPXMzJQLEKldmHDPEPgRhnW22EPOdEalK_fBPaluf1KVzV2brVEEVbQRnVA_Mc8XeDi4VNS6Zd22-6W7-A4-__WcMxAXMfBzA.jpg"
       },
       "quando": "2026-12-25T19:30:24.715100+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Notebook Samsung Galaxy Book Go: Portabilidade e Windows 11",
+        "preco_de": 3099.0,
+        "preco_por": 2060.1,
+        "desconto": 34,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HD7RD8F1",
+      "loja": "amazon",
+      "dado": "B0HD7RD8F1",
+      "msg": {
+        "id": 16427,
+        "canal": "achadosdotb",
+        "texto": "💻\nNotebook Samsung Galaxy Book Go: Portabilidade e Windows 11\n📉\n34% OFF\nDe R$ 3.099,00\nR$ 2.060,10\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/4lc\n✨\nProcessador Snapdragon 7c com eficiencia energetica\n✨\nTela LED Full HD de 14 polegadas\n✨\nPeso leve de 1.38kg para facil transporte\n✖️\nApenas 4GB de RAM, limitado para multitarefa\n✖️\nArmazenamento UFS de 128GB, pouco para arquivos pesados",
+        "foto": "https://cdn1.telesco.pe/file/oArsLwTE0uWFj1BIElF9b6u94lb5GJ32kPJR0nv1HN-6WretZsWF0j8nBmIEOO_Jr_4QjG22dYR-nUk_NDw_hZOqUfhca0R-rz79oXuvkMR-zXlMcymCgL3-6o0GOIYyQk8C6T5ESX1RYPEdkYIhzxsC_P2ffWCdEtdiXz7RgyACvbCosMGe2hEfKyJdL2ADA5mLW-gpiTnj-zEIKLooIuRZYD2RwE9cogwqyZqEv2XTj9UZRAFhcyiV42lUpK9HC7b_rZexFjmWNVlMJwFhejP2dK9zQCbX7_YYaWBGbWz3-kcnXh_q0eBE4mjMqL3_AexWQfntrlPPJNfTkexNAA.jpg"
+      },
+      "quando": "2026-12-25T19:00:24.581003+00:00"
     },
     {
       "dados": {
@@ -1620,10 +1659,10 @@
     },
     {
       "dados": {
-        "nome": "Camisa Masculina Slim Fit Polo Wear",
+        "nome": "Camisa Masculina Slim Fit Polo Wear - (Mercado Livre)",
         "preco_de": 179.0,
-        "preco_por": 75.0,
-        "desconto": 58,
+        "preco_por": 79.0,
+        "desconto": 56,
         "cupom": null,
         "descricao": null
       },
@@ -1634,12 +1673,12 @@
         "MLBU3751242397"
       ],
       "msg": {
-        "id": 509145,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamisa Masculina Slim Fit Polo Wear\n❌\nDe: R$179,00\n🟡\nPreço comum. Já esteve R$75,00 em dez\n✅\nPor: R$79,00\n🔻\n56% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2AZfgJ5\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/NJPfx0v7L4ArMK8clUdrN4xBPCOWOoL6AEC-6AqBRiPpRIVC949W2Ttn383o6zs-1yuPnELhawOh3Pq1AVkrozfGU8Qwjxt6BlcF46dekx6qSmlptzqCwpcpa_nYgDEMkoshwf655aIvpil3NdEuTjR2hS5IwaX2jH9FXNZ17Q7ZxA6NSC2xXYnHszIdniWKYhaTSrTENu4BhLuCVQTJqHn0tVDpC4-oQdJgNg_v48saJ70VIXDoVB23Anbes1uKl6wX8lsamdOsFyY9nOo6oJvF-l4odHx_3Skcfx8VS9Ft9DZr0QkKSKRy1jtwBX-n0sjwjOWmU5z0Q5-KyaMRbw.jpg"
+        "id": 206359,
+        "canal": "grupodepromocoes1",
+        "texto": "Camisa Masculina Slim Fit Polo Wear - (Mercado Livre)\nDe: R$ 179,00\nPor R$ 79,00\n💳\nÀ vista\n🔗\nhttps://meli.la/2XDRhhF\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/dUHxoFZxpQfX1OR8kxOzqTulQFyd_-4i9grPa1VAvX1zSc2XG0Xg2GOY5JB9ZmK-9F3ugyZqvxA9M0T-XOvg2GieXz6NW8REZ7IHnN1LAk3VIMSjUGWV4GwYbX4MGcOXkP-xZjpGm6U6J2iSfozDVH00IT96pIkh10WZAT2fNSYZcAc4YkIB7fNFd1w54p9O4Xl0wQjBmeoJxx2N8qKL0VypzwIzDUWSxvBw5gqZHz9BJWAQFW5L35hsBXrvG6x6CgTZugUNe0u5yDhtmErxZ-MopAVSyHct-5F3sGnH_4wewOJFf_57w8GX5cW7ahQhApMGoPa-eWdFmEh1ifRFIA.jpg"
       },
-      "quando": "2026-12-25T19:30:24.715100+00:00"
+      "quando": "2026-12-25T19:40:34.217692+00:00"
     },
     {
       "dados": {
@@ -1732,6 +1771,29 @@
     },
     {
       "dados": {
+        "nome": "Monitor 19\" Led Bluecase Bm19k4hvw - 75hz / Hdmi / Vga",
+        "preco_de": null,
+        "preco_por": 213.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB35504239",
+      "loja": "mercadolivre",
+      "dado": [
+        "monitor-19-led-bluecase-bm19k4hvw-75hz-hdmi-vga",
+        "MLB35504239"
+      ],
+      "msg": {
+        "id": 509156,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMonitor 19\" Led Bluecase Bm19k4hvw - 75hz / Hdmi / Vga\n✅\nPor: R$213,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1ReDwqN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/BhNL-rPRjJVIXgQJcqqSwTjhTi49-w4O5z3GveKVz2xQ4eE6JwkacRcci7Wo-n6FOy8zKRTit6rtHtOsq9qJvekq8kh97hyGKSE5c1txpqGbV_5ZpODpzVQNk__RHvbZcM6rvP8Ts9F0qy2zpdWt81ywAYAQRPFhv0xKW_e1BIxNo19sIp21XQ0I0O9Tqr04YDE8Xd0mvZrD-bTSdU624R0NjpzEVJKBQVZB6qCnVCKKDYaTF5qFUPG-PJLh4_O3vbp_o9wyu_Mr-rdImmYzIavfho--My0E8X-SO5gLTWOcp0t_JXuVk0_U2GAgtLKcQ0hKf45pkRowAOIqPz2fBg.jpg"
+      },
+      "quando": "2026-12-25T19:40:34.217692+00:00"
+    },
+    {
+      "dados": {
         "nome": "Torneira Elétrica Enerbras 4T Plus Parede Preta 4 Temperaturas",
         "preco_de": 271.0,
         "preco_por": 105.0,
@@ -1815,6 +1877,29 @@
         "foto": "https://cdn1.telesco.pe/file/T3ZF6HzDbmMI333v1SXmc59Gn5RJ6gaHOtvF3kfbA9E7nxicHfrGEQSoXk4oPndJNLIyJIw04i0BoJao2QxYIUfaSleyOwoV37ZUtKPJv4u7WlRcUYhU8k1jADScaQYaHUXuC1CFugRxb9CpiiXrWffPo2ICzs1BDXTOAayEH7WV3Pss9AOmmbBgMQt1BfDk_U-fwzQFUsZTiCmNEgyMk1NKE68nteM1DJAcsbH20eSyHe7wXzQhrhZyCBX-s41Kmov7zNKAILVeP42ugqVeTPTt-73CfRdmHMvDaXqopRZ9hrR3YNzRpMaun7_2VEOIYkKRy4mMcgrxiBrdJajsxA.jpg"
       },
       "quando": "2026-12-25T15:20:24.654590+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Moedor Elétrico de Café e Grãos 150W Inox Potente Multifuncional Compacto 110V 220V Profissional",
+        "preco_de": 65.77,
+        "preco_por": 37.49,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58219854544",
+      "loja": "shopee",
+      "dado": [
+        "1933245535",
+        "58219854544"
+      ],
+      "msg": {
+        "id": 509155,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMoedor Elétrico de Café e Grãos 150W Inox Potente Multifuncional Compacto 110V 220V Profissional\n❌\nDe: R$65,77\n✅\nPor: R$37,49\n[no pix]\n🔻\n43% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/Lpr9XXSIR?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/hZiaE9LpmmzxpqS1ARV9gn2uN1S5lYT0VxgMmduNqF4uqb2JA7bLkJoeWYbIcD119jNom3vuclyW2CK3zFmhhqS0XUaf27rGfp6UFqWa_BWeTn93ioreN2rdfG_gVHWy5Ggv9zmncUWsbLQMCosZ0Q7hfGVvv2x2LtRtpV4nczl2-6YDhDvIuTRNfQ160COh1gm0wbV4-H1tDRWNKahkzw5yZaTw636p_1uQ76lD1euPUJu2ujQfllkSXfjvq78uvUN-vMxdBxzIQdlsQmWb9w4jXlNsBCVGzP8jly2joYwTxl7qGPdDkIfemO_nO3XiN0RV4oa1vCeVHkyeZEu0eA.jpg"
+      },
+      "quando": "2026-12-25T19:40:34.217692+00:00"
     },
     {
       "dados": {
@@ -2036,9 +2121,9 @@
     },
     {
       "dados": {
-        "nome": "Smart TV TCL 55\" 4K QLED Google TV",
+        "nome": "Smart TV TCL 55\" 4K QLED, Google TV",
         "preco_de": null,
-        "preco_por": 2699.99,
+        "preco_por": 2699.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
@@ -2047,12 +2132,12 @@
       "loja": "amazon",
       "dado": "B0HGBZH7DM",
       "msg": {
-        "id": 75543,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSmart TV TCL 55\" 4K QLED Google TV\nR$ 2.699,99\nhttps://www.amazon.com.br/dp/B0HGBZH7DM?tag=bsc034-20\nSUA SALA DE CINEMA EM CASA\nNatal com gostinho de desconto! Confira cupom e achadinhos na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/JVpwwGHQTdcBeYhuADnDc_mQYIdbsYIPG2mDgLgLGvInOlRHhQ9-f5J7H6yPCixFCx_x23cCt_W9oPRoUCYIkAtI_zWv0jtHg9xzu4G9ilMAyauQ6qKTeeIPMl6HiH7vlfDTV82aPZOY3RLL6iANFYYWEwrM3VXK-AM_MfBeqoucmQyBa4_hfAqBR8hpyC81wjCOcsK75wxDspjhLHtZR7fc-b-cHykU-l2X-DaB8NLD8WFyUTMgWj8IeTwqz_CU3R-1-TiocG6JDtxdHMSIoF8qhcjLRan-FSel4ot38HlkMnPVGUYJELMkbbacNfsqHgRrsuj919rrgs9bl86s1g.jpg"
+        "id": 509151,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSmart TV TCL 55\" 4K QLED, Google TV\n✅\nPor: R$2.699,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03rKthuW\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/EqwxIVOKLNyTn49iCdJGk-W_d0PWFkuisFs2rHrmzgecFKVbPRPFuWIwst9l1qTj_51HBzNWYFoZmMLkVoloSXQdaUFhIleVcoH9k6G-ahigyVMAuIO8V46mLt3mfkvXmiXe1FXe8uiwCoigRRidK36nZzpJp9L_rypKWZUWY9K3Yz1NCi-tVB0UDjWtfMWk5zwvrofbVxO1CePpuO71TXGAiwzftDXw6Fe4RnTnvq4mifYsrysObyZhS2otZ540jdw7Rmva6Aw82m_XSlnpTC5G1lRFT4xlXWO25US_HA07tntt063Qd02zRfZHhVns-1M5iITwYLE2mqmpQzh7CQ.jpg"
       },
-      "quando": "2026-12-25T19:20:22.653849+00:00"
+      "quando": "2026-12-25T19:40:34.217692+00:00"
     },
     {
       "dados": {
@@ -2139,98 +2224,6 @@
         "foto": null
       },
       "quando": "2026-12-25T17:50:30.094602+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Poltrona Puff Sofá Inflável Aveludado",
-        "preco_de": 108.0,
-        "preco_por": 43.0,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5283983472",
-      "loja": "mercadolivre",
-      "dado": [
-        "poltrona-puff-sofa-inflavel-aveludado-portatil",
-        "MLBU5283983472"
-      ],
-      "msg": {
-        "id": 232699,
-        "canal": "lobaopromo",
-        "texto": "🔥\nVOCÊ FALOU QUE IA COMPRAR QUANDO BAIXASSE... BAIXOU\n🛋️\nPoltrona Puff Sofá Inflável Aveludado\n💵\nDe R$ 108,00 por R$ 43,00 (-60%) à vista\n🎟️\nResgate o cupom no anúncio\n👉\nhttps://meli.la/2nbPu4K",
-        "foto": "https://cdn1.telesco.pe/file/kQZmyVkqaQX1E3NRykTSAJCJV2mG46NaD8XY_wBlCMQp7xEcb7VrZijzMnLKYvxwLSsexIjSk69VDpweVhT3gqgYrbIDDrZvkq4k_v8gU52ZwZQda-S2SDhocY7vi6iTZmPMvG1Qie9hcdb6gRKhLCFatAbtXkSKGcK-mIruSNmfBSpbr3rQwt-rULN-9QPakq6PQSHJx4t30SdCFX18b9jlrDdLKcFAYdFmD_HiB4dZIfdTTmMx1XCvQOJJ7HQplbZIxaq4aJ1ogCE4FpN3XnIpg0ftU03GAjqmLi6eRNCl9dRqom6mCxxmyBnThpFZEkOncilUcvGFWywpguiJUA.jpg"
-      },
-      "quando": "2026-12-25T15:20:24.654590+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Ventilador de Teto 120W 6 Pás Silencioso com Controle Remoto Luminária LED Bivolt",
-        "preco_de": null,
-        "preco_por": 37.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB85042802",
-      "loja": "mercadolivre",
-      "dado": [
-        "ventilador-de-teto-120w-6-pas-silencioso-com-controle-remoto-luminaria-led-3-cores-de-luz-branco-quente-neutro-e-frio-alta-vazao-de-ar-iluminacao-moderna-para-quarto-sala-cozinha-escritorio-dormitorio",
-        "MLB85042802"
-      ],
-      "msg": {
-        "id": 509036,
-        "canal": "ofertasdodia",
-        "texto": "💥\nVentilador de Teto 120W 6 Pás Silencioso com Controle Remoto Luminária LED Bivolt\n✅\nPor: R$37,00\n[no pix]\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2QvkZjT\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/vPm-U9SlTaoX3hz3cLkQjnIhk6MMzSEGVGXojDvHtZhvW4th53hFG8yTxnWMMP229wIbGVkYwE6VEBYTu49sfDGyqjyOKnACDKzzqz-7t9IHG9GZxrH3EngUk5iEOkHDsFl3fUL_8WcHNkCYkd54zLbq7pOmsiIbYSwMpeUKkTRpaXf2bo7OMcXmBJ28W0-YdG-1lqVKTDVjuuHLEod8IS6j0dFP_9WFAPkfpaNINuGML3aiHvDxfRgWZg4v7JNgq95tFtJ8LHogMUw1QdV7kw7bNfEigGI5t5BfwGb-FrKRg0N3BZKUqqSLbwLb_Xu8kdckbqYABTWWQB48Yxpoug.jpg"
-      },
-      "quando": "2026-12-25T17:00:29.082027+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila para Notebook Feminina Expansível 25L a 40L com USB",
-        "preco_de": null,
-        "preco_por": 63.0,
-        "desconto": null,
-        "cupom": "PAGUEMENOS",
-        "descricao": null
-      },
-      "chave": "ml:MLB75521100",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-para-notebook-feminina-expansivel-de-25l-a-40l-com-usb-e-impermeavel",
-        "MLB75521100"
-      ],
-      "msg": {
-        "id": 75479,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMochila para Notebook Feminina Expansível 25L a 40L com USB\nR$ 63,00\nhttps://meli.la/2PDQGQh\nUse o código: PAGUEMENOS\nLEVA TUDO PRA VIAJAR SEM APERTO\nSextou em clima natalino! Tem cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Hhw0E299UFvMM2Yhmhd9V9Vi5ru2p6NmVy37IkKyoLaAYyQWEP_gnUKhC83j6NLxzFHYgtflx1_xjkSkOJnXXDg1CYo-M_BrI5P2mPE6PMQZFxqHDgorUZOPQ88oHj2fN9BSa0LaPniVmygtCDzDzSmuIuUrKC4liOstEQhA6CMIUQQlKljCpqC17R3XNDj4pmDVUaz7By-48Cl-EBO0m-lkDVo2r4WfEYVX_dOxSZcXhfGK3sm798xsAbB0fTrkVm5lqtfOb_5kjFeza5C7b9KfY3DDWuWdzddRi63NQ5dOZaiKsj7yT2sd2wPEn4Sl7wZkSnBlfghRMFEp4_3HpQ.jpg"
-      },
-      "quando": "2026-12-25T14:00:28.754919+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Espelho Orgânico Corpo Inteiro 90x40",
-        "preco_de": 299.0,
-        "preco_por": 76.0,
-        "desconto": 75,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3937384271",
-      "loja": "mercadolivre",
-      "dado": [
-        "espelho-corpo-inteiro-organico-90x40-quarto-pinterest-grande",
-        "MLBU3937384271"
-      ],
-      "msg": {
-        "id": 508950,
-        "canal": "ofertasdodia",
-        "texto": "💥\nEspelho Orgânico Corpo Inteiro 90x40\n❌\nDe: R$299,00\n✅\nPor: R$76,00\n🔻\n75% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1P43NNo\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/eBSCq3ShW1cZ2KVcP5kayMxZ6NmkdK5SpkqN5ECQHxn8uq2wpkUWWayKUSO1qRC_b0pqlVEbiEtciU3jYUYJ_Omch1TdE4Vhc5Kj6J2i1UBiJH-7NWCl7qoaTrKF5JspXNJY9gTn8V4QHZGyyA-JFRAxiqqMMpbq6xxCRP6u7ANNcMQ5zDlhaMg93KW7HYWn6WDjh6EgPvRU0EY8s6PIa3O8jjf6hrKZ4zuvDoueFRJGdMrEJTbvPJ_K0t3cmCI0qCtMpHfXGtnnvb_Z83979o6Lpc4D8EoPTwVR09AdBBxpbNENm8gkE-dY4WHNmCgGScVDJisPuxc6NgLVugq3bA.jpg"
-      },
-      "quando": "2026-12-25T15:00:27.809071+00:00"
     }
   ],
   "fila_postados": [
@@ -2313,7 +2306,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "ml:MLBU3897261794": "2026-12-18T19:40:21.599803+00:00",
     "ml:MLBU3816469084": "2026-12-18T20:10:19.788942+00:00",
     "amazon:B0F9NG1H8K": "2026-12-18T20:30:26.524092+00:00",
     "ml:MLBU4515584709": "2026-12-18T21:20:17.940906+00:00",
