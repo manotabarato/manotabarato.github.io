@@ -2,20 +2,20 @@
   "ultimo_id": {
     "achadosdotb": 16418,
     "canaltechofertas": 14559,
-    "cuponomia": 13069,
+    "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
     "nerdofertas": 160952,
     "achadinhos": 58483,
     "ninjaofertas": 46930,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 508910,
+    "ofertasdodia": 508915,
     "cupomorg": 612,
     "tudonapromo": 116373,
-    "promodeal": 75482,
+    "promodeal": 75483,
     "grupotempromo": 241373,
-    "grupodepromocoes1": 206267,
-    "lobaopromo": 232685
+    "grupodepromocoes1": 206270,
+    "lobaopromo": 232686
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -424,8 +424,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 5874,
-      "aprovadas": 3432,
+      "lidas": 5879,
+      "aprovadas": 3436,
       "postadas": 230
     },
     "tudonapromo": {
@@ -436,7 +436,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5746,
+      "lidas": 5747,
       "aprovadas": 3295,
       "postadas": 40
     },
@@ -448,14 +448,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6146,
-      "aprovadas": 3269,
+      "lidas": 6149,
+      "aprovadas": 3271,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9039,
-      "aprovadas": 4571,
+      "lidas": 9040,
+      "aprovadas": 4572,
       "postadas": 312
     }
   },
@@ -475,29 +475,6 @@
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Mochila para Notebook Feminina Expansível 25L a 40L com USB",
-        "preco_de": null,
-        "preco_por": 63.0,
-        "desconto": null,
-        "cupom": "PAGUEMENOS",
-        "descricao": null
-      },
-      "chave": "ml:MLB75521100",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-para-notebook-feminina-expansivel-de-25l-a-40l-com-usb-e-impermeavel",
-        "MLB75521100"
-      ],
-      "msg": {
-        "id": 75479,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMochila para Notebook Feminina Expansível 25L a 40L com USB\nR$ 63,00\nhttps://meli.la/2PDQGQh\nUse o código: PAGUEMENOS\nLEVA TUDO PRA VIAJAR SEM APERTO\nSextou em clima natalino! Tem cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Hhw0E299UFvMM2Yhmhd9V9Vi5ru2p6NmVy37IkKyoLaAYyQWEP_gnUKhC83j6NLxzFHYgtflx1_xjkSkOJnXXDg1CYo-M_BrI5P2mPE6PMQZFxqHDgorUZOPQ88oHj2fN9BSa0LaPniVmygtCDzDzSmuIuUrKC4liOstEQhA6CMIUQQlKljCpqC17R3XNDj4pmDVUaz7By-48Cl-EBO0m-lkDVo2r4WfEYVX_dOxSZcXhfGK3sm798xsAbB0fTrkVm5lqtfOb_5kjFeza5C7b9KfY3DDWuWdzddRi63NQ5dOZaiKsj7yT2sd2wPEn4Sl7wZkSnBlfghRMFEp4_3HpQ.jpg"
-      },
-      "quando": "2026-12-25T14:00:28.754919+00:00"
-    },
     {
       "dados": {
         "nome": "Ventilador de Teto 100w Silencioso com Lâmpada 12w Led Bulbo Controle BF BQ Bivolt 6 Pás Flowers Com Bocal E27",
@@ -684,6 +661,29 @@
     },
     {
       "dados": {
+        "nome": "Par De Luva Mágica Multiuso Silicone",
+        "preco_de": 35.87,
+        "preco_por": 15.88,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:21699664150",
+      "loja": "shopee",
+      "dado": [
+        "1406964673",
+        "21699664150"
+      ],
+      "msg": {
+        "id": 232686,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE ODEIA ESFREGAR PANELA\n🧹\nPar De Luva Mágica Multiuso Silicone\n💵\nDe R$ 35,87 por R$ 15,88 (-56%)\n👉\nhttps://s.shopee.com.br/1BOxmJoMAd?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/IbF2N_pj9YQNkfO98oke5KFBYGPclz8PgfPdsZRz4MdS7iy1X4Z71_Xk2DZoeTRNKI6zMai_9gf85W6k_ZHR2jT1yeqIMmzEu7s3TEz3wZQkwYBOAT4hzmSoe2o8cmIcvaNPbkMs7q4U5nWjJx1AqZkhdPiq3_2W-GGQL3QTJIT7u-cSQgNH0IlmC-0ttYGmy_Q2a1BLa-sMTOeva68jrKHVODPU927LNgeuJRL-b9BVFskMAIQ5OxHVHmGq6eq1p9Ul0mj-dEvTBvXgDOJzb-U2OWLUvT70Ng1LfsL2slwDOIKB9l3TmT_D9h9wUu_5EVszs-lU6pCodyOi8ituAA.jpg"
+      },
+      "quando": "2026-12-25T14:10:22.776160+00:00"
+    },
+    {
+      "dados": {
         "nome": "Escova De Limpeza 9 Em 1 Recarregavél Elétrica Giratória Com Cabo Alongador",
         "preco_de": 222.55,
         "preco_por": 68.99,
@@ -836,6 +836,29 @@
         "foto": "https://cdn1.telesco.pe/file/Qx-1mneH0_lm7oiCn_H_Ww-v6mLEnUrGMj-RvSoXBwVUVeWY9pWalVnD3fwLMzZBkvP0zzTpmE8ba-izieVh5Hh2O57kdPPgWH4wP0-7W09hFexRSic5fkHCOPrPao6r2xwy4OwFAnd_s-eQLi9QyFaPDL6Hh9BK2g-c3R9TLoMnxQdF7ystm-xadjS7B-V0chbDOCC4OXD5ClrkFQuLGfDO9wusG8S9uD5iageN_uwqcYzeIvkUje2X2tab25dVyUaeLKHm4GfaNh6bFeai90BGdDzyJ4zrlFj7L3yHmBRx0-pKiCaMZB_IY4D4nviksEMmTbcUqohB_duxzLLpcw.jpg"
       },
       "quando": "2026-12-25T12:50:23.251134+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mochila para Notebook Feminina Expansível 25L a 40L com USB",
+        "preco_de": null,
+        "preco_por": 63.0,
+        "desconto": null,
+        "cupom": "PAGUEMENOS",
+        "descricao": null
+      },
+      "chave": "ml:MLB75521100",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-para-notebook-feminina-expansivel-de-25l-a-40l-com-usb-e-impermeavel",
+        "MLB75521100"
+      ],
+      "msg": {
+        "id": 75479,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMochila para Notebook Feminina Expansível 25L a 40L com USB\nR$ 63,00\nhttps://meli.la/2PDQGQh\nUse o código: PAGUEMENOS\nLEVA TUDO PRA VIAJAR SEM APERTO\nSextou em clima natalino! Tem cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Hhw0E299UFvMM2Yhmhd9V9Vi5ru2p6NmVy37IkKyoLaAYyQWEP_gnUKhC83j6NLxzFHYgtflx1_xjkSkOJnXXDg1CYo-M_BrI5P2mPE6PMQZFxqHDgorUZOPQ88oHj2fN9BSa0LaPniVmygtCDzDzSmuIuUrKC4liOstEQhA6CMIUQQlKljCpqC17R3XNDj4pmDVUaz7By-48Cl-EBO0m-lkDVo2r4WfEYVX_dOxSZcXhfGK3sm798xsAbB0fTrkVm5lqtfOb_5kjFeza5C7b9KfY3DDWuWdzddRi63NQ5dOZaiKsj7yT2sd2wPEn4Sl7wZkSnBlfghRMFEp4_3HpQ.jpg"
+      },
+      "quando": "2026-12-25T14:00:28.754919+00:00"
     },
     {
       "dados": {
@@ -1321,6 +1344,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Coenzima Q10 Ubiquinol 200mg CoQ10 Vital Z Forma Ativa 270 Cápsulas",
+        "preco_de": 299.0,
+        "preco_por": 152.29,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB69722176",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-coenzima-q10-ubiquinol-200mg-coq10-vital-z-forma-ativa-270-capsulas",
+        "MLB69722176"
+      ],
+      "msg": {
+        "id": 508914,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 3 Coenzima Q10 Ubiquinol 200mg CoQ10 Vital Z Forma Ativa 270 Cápsulas\n❌\nDe: R$299,00\n✅\nPor: R$152,29\n🔻\n49% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2pQK7ei\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/igBbJ1WQXUJco20B6Q1mj0u7Cgkl6hwb2IpfIzrA5VpqvD7ppHEUOM9MXchiLlhc6-H_W6uhXG95SVpmVvw2k4oup2riIo3Fui9wOhUwCm1eJ7FCNDdoxXZtsrd7MjzVihEppKX0ovDMP3H80qQ4dlimvLrNViUCZO_5BqG9R0mFislTLrq4jDZZamilbeLUcd7k4rgBou8HXjy7xvlQxukVh2YeLaiKoUifjUUDrhdFNHligcNIepsSXI6dvDJfdfswcBgyfO6mxBXXtOh2e_zi50mQaGwIQil8xGauHA--YgtNo105o-GnQ3d2_96RV07SkmVVIJLmVZHyWV5JQw.jpg"
+      },
+      "quando": "2026-12-25T14:10:22.776160+00:00"
+    },
+    {
+      "dados": {
         "nome": "PCYES RTX 3060 Ti 8GB DDR6 256 Bits Full Size Dual Fan",
         "preco_de": null,
         "preco_por": 2515.0,
@@ -1588,10 +1634,33 @@
     },
     {
       "dados": {
+        "nome": "Câmera de Ré Automotiva Visão Noturna HD Ângulo 120° IP67",
+        "preco_de": 32.0,
+        "preco_por": 19.0,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB23547595",
+      "loja": "mercadolivre",
+      "dado": [
+        "camera-de-re-automotiva-eks-tech-visao-noturna-hd-ngulo-120-ip67",
+        "MLB23547595"
+      ],
+      "msg": {
+        "id": 508913,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCâmera de Ré Automotiva Visão Noturna HD Ângulo 120° IP67\n❌\nDe: R$32,00\n✅\nPor: R$19,00\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1ANdXLi\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/LCO-48bfeaeh9SevHrsKrjbc7HWM1rAUSEgipDwtyZtDSSll7E61SbCQXYZrL4Lj84X6txCUgpjk4padOXzyRZ_RNHQwK32MZ9kmAFBlIU5-QhHHb-px8zNk5nLjFTrOhY0y7Gw5NzoXeo5WfPkz0JB5sVEj4KHdiDqug8k26Fj5iTLCMHc6zRceCNy7QzxnqEuTGA6NwiF3JqHRvtY0MYpyNd9zKx2hUZr3Pu4szUno4uGypc6Wx2-n_wPwLF0_jkDighHS6-Onq9YVXJEgUb6S4_zAlUOUrNwXjrwVJ6Wz-5mYDMFxAt_s4dmDP0RnEIUKfr94_Qh9_zhGr88APw.jpg"
+      },
+      "quando": "2026-12-25T14:10:22.776160+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Banderas The Golden Secret Eau de Toilette 100 ml",
-        "preco_de": null,
+        "preco_de": 249.0,
         "preco_por": 119.0,
-        "desconto": null,
+        "desconto": 52,
         "cupom": null,
         "descricao": null
       },
@@ -1602,12 +1671,12 @@
         "MLB38497638"
       ],
       "msg": {
-        "id": 508857,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Banderas The Golden Secret Eau de Toilette 100 ml\n✅\nPor: R$119,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2m3wLrD\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UA99dcUwN9__7bkTUd8W2hrguZGEBmUYNh2nk93uE9jbjgH6rmpuqQjmLD-V88uTImH8dkJh03D_N_WYtyM_9pdnOv5xWV5JG7aSiwFmKe1c4PrFTEjchbhffd840pERkBruIa8gvnnl7jndUuPNGfZl7NuNEpLZYP2r2f5G7tXqb0kwqgB95BfU73SfITm2XAhmAxNUuO3WWQKYL1E6jtqWBlEcIw5bh0syc1j8wuS_1RuMVnybq0av2d6RAqZ5WP9wXX-FE3ZYWbQafdAcn2Bm-Qp7_rinyoRQlCsC7-raYQk7n4eXrc6-26a6qkJgprrT4a_xHxO9zylvjod2Xg.jpg"
+        "id": 206268,
+        "canal": "grupodepromocoes1",
+        "texto": "PERFUME QUE MARCA PRESENÇA\nPerfume Banderas The Golden Secret Eau de Toilette 100 ml\nDe R$ 249 Por R$ 119 no Pix\n💥\nLoja oficial no ML:\nhttps://meli.la/2iLoFLn\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/nk4cGevWHef6u1Q6gWw4_UJfzy8yBMnwLmPAOoZqUOrZHmbXIXC5hC9WpmC811GWTql8ENMuq-uEMOGu5Vn3bWnww3HLPjfqkMbWlwner_C7OCZCSw34sKIJoaQIMpuk9rtdmpq4bVxHwtBGbqiI7tpdueb5nwHyw1S62JDDnWLK8cvZQPUmFnkVp19mkqWVjxh-ukS6PgNvDFtX6toLA-nieEGYMAYvXIshqUbxzQtb7xQ-b3E69SPPrORC3szt0w7r3yTqJyte2CwpmHpemdgLWKtYTN4ot6V4uVz9RFo5GpmyCdhTbuWjz113MoviBZx1ZB2o1msr59-Xt-9WFA.jpg"
       },
-      "quando": "2026-12-25T12:50:23.251134+00:00"
+      "quando": "2026-12-25T14:10:22.776160+00:00"
     },
     {
       "dados": {
@@ -1635,8 +1704,8 @@
     {
       "dados": {
         "nome": "Calça Alfaiataria Wide Leg Social Cintura Alta",
-        "preco_de": 73.9,
-        "preco_por": 41.57,
+        "preco_de": 73.0,
+        "preco_por": 41.0,
         "desconto": 44,
         "cupom": null,
         "descricao": null
@@ -1648,12 +1717,12 @@
         "MLB-3792649671"
       ],
       "msg": {
-        "id": 232650,
-        "canal": "lobaopromo",
-        "texto": "ALFAIATARIA PRA VOCÊ PARECER QUE GANHA BEM\n👖\nCalça Alfaiataria Wide Leg Social Cintura Alta\n💵\nDe R$ 73,90 por R$ 41,57 (-44%) à vista\n↪️\nVárias cores disponíveis\n👉\nhttps://meli.la/1f5tH9Q",
-        "foto": "https://cdn1.telesco.pe/file/h-jJg_KIOnB5lzMP_ecbYY3CFcZGp0qrWzgxQG-Ox7S5hTzKpku7zQ953nN1QYpX2VNsyH9N9sY6neIfvDoRsMoG0ici6iZt5U-5O1DiIdHIoqI5FistBa9X3qrtvlwaDYfBlOaLEYnqGV6uOKOwHqgHZo4b4xSk0KBiifi4wfJ-hRhn208PA-0c6HlV9lkQdxKxM4GT2IbrTD_oxCMpSt1BTJeVoEHIWR65TMOq8hWgP_0Ok71PAN4UidTW93DIDIJppHzVwr3CrfrtzeOmES8MqjHG3MGJBdsOLfYrnmLtnbQu0H8aI66GdXGv0qfYs3iuUepfOQqVXT8N7Tk3cA.jpg"
+        "id": 508912,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCalça Alfaiataria Wide Leg Social Cintura Alta\n❌\nDe: R$73,00\n🟢\nMenor preço dos últimos 21 dias\n✅\nPor: R$41,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2cmWQHH\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/RfDTOS6N69Lp0RMc2E50cUku7ewg0CGZmSsJ1KOCBn29Bfl2ry286MVPqcizlaK7Jlu8k2Z5Q0nyacovyTFNsVYFeM-8WqacPpSjuYi6HVPkPl-hNGejFe47uJlvBizhs8naPVqbDNKltKTdHhkIV_xxhkk9kPeEdS6gAyQDo5XGAHv1tBPWPrtsISNYHB6qC3ZkHijKeS3WXRiCQr0miIzNfN3yc6CQGSdOvKHGENljF_qMwNqu61a0VCNWfYURKxDpUGGQD4Y1-oqVJhsgZXR0GxtVxhORVTetxDHXviVXqr2oT4VyYQ_uFTRoWcdpgBnlhGPdHOxSLI8lNk5I1A.jpg"
       },
-      "quando": "2026-12-25T11:20:22.230795+00:00"
+      "quando": "2026-12-25T14:10:22.776160+00:00"
     },
     {
       "dados": {
@@ -1763,6 +1832,26 @@
         "foto": "https://cdn1.telesco.pe/file/sKvqeUegxKPMfQSp4sV5iMiAW-Vwxio3hcsl1ZSvUXzqtWAMeCfJ3UVAWgDsE9kGr4JqEB3BYIcl36-6OkJyKaTGoQUS53GCi7cJHPI8Osjd_0JNSKoALtWm8xfTgzf_oS3e7xefmojkKof1STPJi1MVZIaaw9kvfTBhG35HweH_GDZfJtdt-Ong1FTeeUePCmTZLfinzs_2tl7MCq6neQAkjrMfDgA7RWCM3GUl9txDs7GIpoOJQqfDUYE-G0ubdbalpZMzMTQSVq7abp3Tf-SnbV0y_Sl088MN06ccpcxboyTRTLOzxkM6_3mBuK8MrQXTHQfdSUSBet_AStoJ-w.jpg"
       },
       "quando": "2026-12-25T12:10:20.304339+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lâmpada Inteligente Smart Color 10W Elgin RGB Wifi Compatível com Alexa e Google Home",
+        "preco_de": null,
+        "preco_por": 32.62,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B088C4QZV2",
+      "loja": "amazon",
+      "dado": "B088C4QZV2",
+      "msg": {
+        "id": 508915,
+        "canal": "ofertasdodia",
+        "texto": "💥\nLâmpada Inteligente Smart Color 10W Elgin RGB Wifi Compatível com Alexa e Google Home\n✅\nPor: R$32,62\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01epOuAO\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/OZsRn2bCqceXEDLgKmCpMpdyjO2bNZqIQ373MWEf7jR-uOFjVSu5LGEXZYibRirTZKv1MLbfWWN1w9t4I-8JJn3onAfvzSzCmBUWGP3EEiI1nOr5om1UbjIrnvMyQhMGeL9XL-RyP2U817yQqhNmpMMdzI4HUR5k2Zwk7Wt126LO9wiADNHEHC-fKNnhjvIHfS9H6a5Evr7mxsroC2KD7UFi3FhYqA2kii2YSvgCCZFyMxVT33IqZEy3fNGy5TT4so1pDa17fFWra8T5Sz6kAbqLtd15lrA91W1h1ypnfuhcQ5qHqO3Cat13vQ71NW4uWZca-P37pTCOg1N52qFjPg.jpg"
+      },
+      "quando": "2026-12-25T14:10:22.776160+00:00"
     },
     {
       "dados": {
@@ -2147,98 +2236,6 @@
         "foto": "https://cdn1.telesco.pe/file/Ad2HKSemmjS0hhWP4KQDY8c5gjme6wyCVaN1szXU2g85eeWADsrlldtGZLkOpHNezHHg8hKZA-yWAGdWSVS_O3i476nk-2naEo9EYZOrHlpPYNJi9ovzBTKxNnm0HhGX-VWZLRIlQevWrrQE0DWyq_MHV_R7dEtGBxzCl9OmT_nJpplZKzyCOjYJHDup0j1-tJ9mIKsNvxmkilHZ4zi6nDQ2yNl_lK_o5nqy1J8YhVGsp_1pwnB7sTeyIqDg_x1TKsEeKKQ4LmvG88TGWJKxLmaKOrZW0ySFm2b9ndtqJaKP8vVi4QN7basTunUzcCmOdo1wjD0sWUUZQmrTunlpWg.jpg"
       },
       "quando": "2026-12-25T13:20:21.325252+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Prateleira Decorativa de Parede Freijó 30x15 cm em MDF – Design Moderno",
-        "preco_de": null,
-        "preco_por": 34.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58271612443",
-      "loja": "shopee",
-      "dado": [
-        "590451527",
-        "58271612443"
-      ],
-      "msg": {
-        "id": 241330,
-        "canal": "grupotempromo",
-        "texto": "Prateleira Decorativa de Parede Freijó 30x15 cm em MDF – Design Moderno\n🔥\nR$ 34,90\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/4qIG4eVs2b",
-        "foto": "https://cdn1.telesco.pe/file/lxiX0Q9cSqkBzBSnHNEVS5XzU6ES3xQCNXn0ruQgp7ouAL_zwhtZZCNNTgbTzzMBCDe_xDmHgBaq4Dl2m_kjl561HFxvw8SjkMt7zkAUU0OLrF_9lHlQNd5g7ncXKRA-lXjVtzLK3TF7OmbAPiR0FJhbEaqSVhHKYxJ2whMy-VAuMe4ECliGagOVfqct0THA7pBxE4PCzzgZSNYWhp5ZdwAH8_jKtTNE5Q302TXdIxmzwkI8qm6oduGijMUD_gAdouDLAX2RBVo7HVifXAYB1OKhXhEAN9-5V5Pf1YS0a6_Pyrqzxdat9m4rzNdApitHFdJdQKH6ji8NFAhoVh9HKA.jpg"
-      },
-      "quando": "2026-12-25T13:10:22.785340+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Luminária Arvore LED Folhas Dourada para Casa Decoração do Quarto Iluminação de Mesa de Cabeceira",
-        "preco_de": null,
-        "preco_por": 52.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58255099996",
-      "loja": "shopee",
-      "dado": [
-        "1687728213",
-        "58255099996"
-      ],
-      "msg": {
-        "id": 241332,
-        "canal": "grupotempromo",
-        "texto": "Luminária Arvore LED Folhas Dourada para Casa Decoração do Quarto Iluminação de Mesa de Cabeceira\n🔥\nR$ 52,99\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/6VQU3njVJe",
-        "foto": "https://cdn1.telesco.pe/file/j2Oi25bst7PtxvLNeV9ij0AKkXWJIqk0KFBfuOew2UjZzIngWcnO8DbzvzbjEekNLyRT1cwvGT6mKUnosPkPGkd_OPUor5qsEgii7Thg4L2q2B8GnzwyjhhysnrHkNlpM39w049Hlg8r8MKmF4IHl2EQvlFPZcCeqvltll4-XG0NFNlipNXdUQXvFwJEOkDvq6Ymm7UDzl4bQ8SC5A_yvQcWPlCNs66bmUFXP2HF18R7zIVpuOslHo41FjZehWRo3_OBs1_LKgV7vMUbpueTYd1mB4Famlu6QEQbWIdElkK-v87rjwPlNVnC99uS4FZmG8oA9j__MYJkONWTVF1Qug.jpg"
-      },
-      "quando": "2026-12-25T13:10:22.785340+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Porta Terço Nossa Senhora em Impressão 3D Decoração Religiosa",
-        "preco_de": null,
-        "preco_por": 28.4,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58218210024",
-      "loja": "shopee",
-      "dado": [
-        "838949599",
-        "58218210024"
-      ],
-      "msg": {
-        "id": 241333,
-        "canal": "grupotempromo",
-        "texto": "Porta Terço Nossa Senhora em Impressão 3D Decoração Religiosa\n🔥\nR$ 28,40\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/907p2QzzRU",
-        "foto": "https://cdn1.telesco.pe/file/MWNMEIE5a6edj2o-RMadWmcCwaNiGHrGo85SfgbLPlTXP_31Apb0XH0-ohC8vAUx-HTF7Z-Wykb9e21KbHIMJCrQtkeskl6eZBkw5FDqYUOU47AqZM4j1MceiBKK3BYdGfGIt2gxTSPWuzmgAUvi1z9hOTUOS0Cxmgp0NS5qhT2_q9O-7EihRB_9vHxNvs5pNfQJdLaXy0UQsGeqp5YSs1r7Tz4hxo7KkapoGOqOWsGs61xmGTX2zGo2svLQ9LlJjYSotvz2XrGefns7ALdNA9HcyG-3b6dkOhJZ-Luhyywl1rNZBx3WEK5BAPAQkiHJKYLIGjJYoM2Axo_RtC4efQ.jpg"
-      },
-      "quando": "2026-12-25T13:10:22.785340+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Rechaud Profissional Inox 12L com 1, 2 ou 3 Divisórias para Buffet Festas Eventos",
-        "preco_de": null,
-        "preco_por": 145.35,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:40619346163",
-      "loja": "shopee",
-      "dado": [
-        "1582998924",
-        "40619346163"
-      ],
-      "msg": {
-        "id": 241334,
-        "canal": "grupotempromo",
-        "texto": "Duas grades! Tem outras opções!\nRechaud Profissional Inox 12L com 1, 2 ou 3 Divisórias para Buffet Festas Eventos\n🔥\nR$ 145,35 no pix\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/8fUydvY6MC",
-        "foto": "https://cdn1.telesco.pe/file/L0-rjP7AbkGBwCUXcdKef9cbjOJ45zAkCmAAnB7GV4O9N50izbAqe9cQUiRz_EvEvAWwX8H23z5-OB9O0VUx1kE2fPgnMHqJ86QQaNZP8prYP_8NvTEHyEPEW76qW79lqw9tSeWCVTXcuIsBAnP7UEc8DWaMgQ7pDazGhaYEH8QLufIXP9XnEu_XDKdtMuKTtOOymDcb4nCI5WpZQvPZT6oj2Ms6aYt3mNWzJt8Z1_DehG_Ry05n6BnbFMyg4Ks1rsUBDi5UfGThYyl6Z0E4cjbDDFzceHJvUsiQP6cwK0BaAkIS5hDTddaM4NEYl-ayJ-k6bv9SAd6rSkBoJFYtww.jpg"
-      },
-      "quando": "2026-12-25T13:10:22.785340+00:00"
     }
   ],
   "fila_postados": [
