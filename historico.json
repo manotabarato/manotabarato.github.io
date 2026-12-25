@@ -5,17 +5,17 @@
     "cuponomia": 13068,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160952,
+    "nerdofertas": 160953,
     "achadinhos": 58483,
     "ninjaofertas": 46930,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 509075,
+    "ofertasdodia": 509081,
     "cupomorg": 612,
     "tudonapromo": 116389,
-    "promodeal": 75526,
+    "promodeal": 75528,
     "grupotempromo": 241373,
-    "grupodepromocoes1": 206335,
-    "lobaopromo": 232715
+    "grupodepromocoes1": 206337,
+    "lobaopromo": 232716
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -63,7 +63,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "shopee:22597310579": "2026-12-18T18:00:28.933106+00:00",
     "ml:MLBU3829337601": "2026-12-18T18:40:21.697888+00:00",
     "ml:MLBU5202220979": "2026-12-18T19:00:47.466787+00:00",
     "ml:MLB-3417706739": "2026-12-18T19:20:24.371470+00:00",
@@ -393,7 +392,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1592,
+      "lidas": 1593,
       "aprovadas": 807,
       "postadas": 6
     },
@@ -417,8 +416,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6026,
-      "aprovadas": 3522,
+      "lidas": 6032,
+      "aprovadas": 3527,
       "postadas": 230
     },
     "tudonapromo": {
@@ -429,8 +428,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5790,
-      "aprovadas": 3320,
+      "lidas": 5792,
+      "aprovadas": 3321,
       "postadas": 40
     },
     "grupotempromo": {
@@ -441,14 +440,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6214,
-      "aprovadas": 3309,
+      "lidas": 6216,
+      "aprovadas": 3310,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9069,
-      "aprovadas": 4592,
+      "lidas": 9070,
+      "aprovadas": 4593,
       "postadas": 312
     }
   },
@@ -468,29 +467,6 @@
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Mochila Notebook Viagem Casual Multifuncional Escolar Preto Liso",
-        "preco_de": null,
-        "preco_por": 39.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5491646394",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-notebook-viagem-casual-multifuncional-escolar",
-        "MLBU5491646394"
-      ],
-      "msg": {
-        "id": 75525,
-        "canal": "promodeal",
-        "texto": "Mochila Notebook Viagem Casual Multifuncional Escolar Preto Liso\n✅\nPOR:\nR$ 39\nhttps://meli.la/1nmJ3gu\n🏆\nAmazon Prime com 30 dias grátis\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/qTEraB3My4kWT_9fOgJoLg3ZvajOBSt0F6-xV2dnulQv067f2LFKiAdDYCtAvAzm3w6KOvsOvgo7BSnHzXcxCKg1LssYcnDdjySi1-s9yQwY5znlGhyAa_9-smY1Ei7z2GWcfuVI-Gqo38TtbL8iD-0LufYDtxobIStd6D-T5CkVGBO71UoIy7Ja2bfpnqwE9PQttFylxeKFqt9FnKlEwfDVd_G9AthoV6toWxrXGVf_3pGsaWipLkTnc4y4qFLRrwItDFyvnFTEjGm5kxNQz4aF3Futy1Ak94678SQSuKIsIEMx6SMCMn-LKq6OGgBLfqC6FoAErrwtGXJ1C89szg.jpg"
-      },
-      "quando": "2026-12-25T17:50:30.094602+00:00"
-    },
     {
       "dados": {
         "nome": "Fone Bluetooth Inova  TWS Clip-ear Gamer - (Mercado Livre)",
@@ -1590,6 +1566,29 @@
     },
     {
       "dados": {
+        "nome": "Mochila Notebook Viagem Casual Multifuncional Escolar Preto Liso",
+        "preco_de": null,
+        "preco_por": 39.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5491646394",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-notebook-viagem-casual-multifuncional-escolar",
+        "MLBU5491646394"
+      ],
+      "msg": {
+        "id": 75525,
+        "canal": "promodeal",
+        "texto": "Mochila Notebook Viagem Casual Multifuncional Escolar Preto Liso\n✅\nPOR:\nR$ 39\nhttps://meli.la/1nmJ3gu\n🏆\nAmazon Prime com 30 dias grátis\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/qTEraB3My4kWT_9fOgJoLg3ZvajOBSt0F6-xV2dnulQv067f2LFKiAdDYCtAvAzm3w6KOvsOvgo7BSnHzXcxCKg1LssYcnDdjySi1-s9yQwY5znlGhyAa_9-smY1Ei7z2GWcfuVI-Gqo38TtbL8iD-0LufYDtxobIStd6D-T5CkVGBO71UoIy7Ja2bfpnqwE9PQttFylxeKFqt9FnKlEwfDVd_G9AthoV6toWxrXGVf_3pGsaWipLkTnc4y4qFLRrwItDFyvnFTEjGm5kxNQz4aF3Futy1Ak94678SQSuKIsIEMx6SMCMn-LKq6OGgBLfqC6FoAErrwtGXJ1C89szg.jpg"
+      },
+      "quando": "2026-12-25T17:50:30.094602+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
         "preco_de": 59.0,
         "preco_por": 22.0,
@@ -1676,6 +1675,29 @@
         "foto": "https://cdn1.telesco.pe/file/QQ-jACDBYMP0TTvj_UHcsyYYAyGFwx4ACE48IhgdnhzE94OkoaCzqDvvz-vDlu2nf5TpYAnIrM4e1yAu-9em0rcuX2iN1AolLJpsQ-MVvjgGHEtsrdv5Qv9in4OEjRhI-_rnTe_Pfy7UXvqrqUmv8z8eIBfB8kGGHTc8q3jkNU-UvXGh_VVVsa2PG_4kNgxoDET-sATUrTR1Hyx8N7DOhXtvp15jacYffE-WfNquFYMo8xGzhKsXX69pum4I83MiWdkPDZKGYckaWs1sYZTqux8E-g5owmDrQxXI90ShsMw5lwEnqV1BusmMuwI072RpBY1_OhYwqgFSZyeUMNbQjw.jpg"
       },
       "quando": "2026-12-25T14:40:24.080207+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carrinho Rally Jipe Max 4x4 Off Road Recarregável Kizumba",
+        "preco_de": 149.0,
+        "preco_por": 64.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB61884199",
+      "loja": "mercadolivre",
+      "dado": [
+        "carrinho-controle-remoto-rally-jipe-max-carro-grande-bateria-recarregavel-off-road-com-amortecedores-4x4-brinquedo-kizumba",
+        "MLB61884199"
+      ],
+      "msg": {
+        "id": 509079,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCarrinho Rally Jipe Max 4x4 Off Road Recarregável Kizumba\n❌\nDe: R$149,00\n🟡\nPreço comum. Já esteve R$64,00 em dez\n✅\nPor: R$69,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/141VYGt\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/IjsuaOvfzw3I_Az6WgYs7kcGDTo5E3RNwjHvKt2od5tFaj2UQi5xy5nAePDYpAZc8mWbSknxdnTUNGaSlo_jkJmcWoUhtwhOMiQSbLOQDIBAAlYWWj4fqTrnnpJ8N2hljpfP8S27kvCiFq9MYfdSXp2r0M5klXWtJ6lPTOogLqDcLQAG2cwPYwakHo-OVf_dqrjZ5SJ3nDRp7EZDxklUzxTN65FV3CqlTaxL6ATKUi59jcOOxTkfQgT4mqtCHicz7jc7RBwtK72ZeqF4MHlOT-aEYLHRdig5qIn2h2-U0XLfY_aAprkIB6GwTRYvPGv6JBaAOLjWUS8ZBLTF8GW3Tg.jpg"
+      },
+      "quando": "2026-12-25T18:00:45.239589+00:00"
     },
     {
       "dados": {
@@ -1771,6 +1793,26 @@
     },
     {
       "dados": {
+        "nome": "Kit 2x Creatina 300g Max Titanium",
+        "preco_de": null,
+        "preco_por": 70.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08T6KMBXK",
+      "loja": "amazon",
+      "dado": "B08T6KMBXK",
+      "msg": {
+        "id": 509070,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 2x Creatina 300g Max Titanium\n✅\nPor: R$70,00\n🟡\nPreço comum. Já esteve R$62,00 em dez\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B05vgO5e8\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-25T17:50:30.094602+00:00"
+    },
+    {
+      "dados": {
         "nome": "Poltrona Puff Sofá Inflável Aveludado",
         "preco_de": 108.0,
         "preco_por": 43.0,
@@ -1791,26 +1833,6 @@
         "foto": "https://cdn1.telesco.pe/file/kQZmyVkqaQX1E3NRykTSAJCJV2mG46NaD8XY_wBlCMQp7xEcb7VrZijzMnLKYvxwLSsexIjSk69VDpweVhT3gqgYrbIDDrZvkq4k_v8gU52ZwZQda-S2SDhocY7vi6iTZmPMvG1Qie9hcdb6gRKhLCFatAbtXkSKGcK-mIruSNmfBSpbr3rQwt-rULN-9QPakq6PQSHJx4t30SdCFX18b9jlrDdLKcFAYdFmD_HiB4dZIfdTTmMx1XCvQOJJ7HQplbZIxaq4aJ1ogCE4FpN3XnIpg0ftU03GAjqmLi6eRNCl9dRqom6mCxxmyBnThpFZEkOncilUcvGFWywpguiJUA.jpg"
       },
       "quando": "2026-12-25T15:20:24.654590+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 2x Creatina 300g Max Titanium",
-        "preco_de": null,
-        "preco_por": 70.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08T6KMBXK",
-      "loja": "amazon",
-      "dado": "B08T6KMBXK",
-      "msg": {
-        "id": 509070,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 2x Creatina 300g Max Titanium\n✅\nPor: R$70,00\n🟡\nPreço comum. Já esteve R$62,00 em dez\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B05vgO5e8\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-25T17:50:30.094602+00:00"
     },
     {
       "dados": {
@@ -1883,9 +1905,9 @@
     },
     {
       "dados": {
-        "nome": "Gabinete Gamer Aquário Kalkan Midgard Digital Preto Micro-ATX Sem Fans Com Display de Monitoramento LCD Câmara Dupla KLK00085",
+        "nome": "Gabinete Gamer Kalkan Midgard Digital Preto Micro-ATX",
         "preco_de": null,
-        "preco_por": 189.9,
+        "preco_por": 189.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
@@ -1894,12 +1916,12 @@
       "loja": "amazon",
       "dado": "B0GTC4DTJZ",
       "msg": {
-        "id": 508847,
+        "id": 509081,
         "canal": "ofertasdodia",
-        "texto": "💥\nGabinete Gamer Aquário Kalkan Midgard Digital Preto Micro-ATX Sem Fans Com Display de Monitoramento LCD Câmara Dupla KLK00085\n✅\nPor: R$189,90\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iyqJ0uh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
+        "texto": "💥\nGabinete Gamer Kalkan Midgard Digital Preto Micro-ATX\n✅\nPor: R$189,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01K9LL2V\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/bV6V8viRyZ1e7mpH9JZladEXyDBVnk92ICTc7GnmVRZ1h2pYXrDSpJstLkNlXW7TuMJjCbRqVk6964lEk-PHsFYT3U-prW0io2hZV67srs5N6_ERqNgqH2VyRsGfmLpCBvQZwyMeAEovkKO_oRj2Wf5EkNGe32_H7uNEuO1m4J4cfnitVYFHapQMocOVWG6wJNN_ibH-ikXI5lG5BpLUu6zV0r1ncz3cfumLAjLFIwf3TfKBmgKuHyYDMokFha2B2P0rYcRZ6Al8-fV3vY_xFmDrzFd6KG3XaTKoZwHUtHyMzzVCux8R_Wue773oyt0xIvuefZAXOqMKwzYSCRzuoQ.jpg"
       },
-      "quando": "2026-12-25T12:40:23.142359+00:00"
+      "quando": "2026-12-25T18:00:45.239589+00:00"
     },
     {
       "dados": {
@@ -2233,26 +2255,6 @@
         "foto": "https://cdn1.telesco.pe/file/MfjItyDYw6E317bq7RRDQHIJ3ABj4dHalu90AzMbkJnLQf-a0NuN0WWzC6VhclSoV5u4KabWMrjfpRHVdIz2B5zV0e6QVl0I60dYOPII1ThuFEFYPs14MC1NV5L3PGE4z-06PAjb84n51in8sT_eo6VKNgbEoQhR1G6W7Jt2B-jfYsGUWLy-YEFORFcje2QsnLrL-ZI-51YX_yJJBiI-faJDqUrftzmsued0aawwp0XIrPPqppAnNDeS7BnoOudXxyPcUpJ2Kb9Ncrjx7pT5xfDUZa9GuKm5JLAUGjRk5I3aAR9PbrLdovYrynqE3o4tprWO3912SAzGQKWpXhefcQ.jpg"
       },
       "quando": "2026-12-25T16:00:26.095152+00:00"
-    },
-    {
-      "dados": {
-        "nome": "LEGO Editions Capacete do Lewis Hamilton da Scuderia Ferrari HP 43022",
-        "preco_de": null,
-        "preco_por": 568.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FMYWRNJJ",
-      "loja": "amazon",
-      "dado": "B0FMYWRNJJ",
-      "msg": {
-        "id": 508886,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLEGO Editions Capacete do Lewis Hamilton da Scuderia Ferrari HP 43022\n✅\nPor: R$568,00\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0edZ0dtr\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/AkHM4CNZ5iaTylZYudd-1C4mdta8Im3lxeJyDb2Rr5sC9hiRUsC0IRmwTyogg4ILMWI6STJExi-KYxgpEO_-V3qH3Nl1BtdsI6yMHulzLKcg8VcAW2E3J3WOXyxanKSHrODAGhMERO64BfX5Ga-MOt2kexXLTVx_-SMqtHn5A9DENvjCTZcTENMvTdRXEnGgYrsc_CovSOz9SnVqze5Gnpl9vKG9SjSMRfVzPK3MbkyeiASTcymUwI9zpHHhesDgUAbGxgq8i5RnGGNsQLjNrxdw8zynXpAiTOP4PReYjBX4C_gJDL3mnqX2R0ZUrh3XpwmBXCxyxzkC3xGxgsWgdQ.jpg"
-      },
-      "quando": "2026-12-25T13:30:22.609009+00:00"
     }
   ],
   "fila_postados": [
@@ -2335,7 +2337,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "shopee:22597310579": "2026-12-18T18:00:28.933106+00:00",
     "ml:MLBU3829337601": "2026-12-18T18:40:21.697888+00:00",
     "ml:MLBU5202220979": "2026-12-18T19:00:47.466787+00:00",
     "ml:MLB-3417706739": "2026-12-18T19:20:24.371470+00:00",
