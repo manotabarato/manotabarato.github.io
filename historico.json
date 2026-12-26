@@ -9,10 +9,10 @@
     "achadinhos": 58483,
     "ninjaofertas": 46930,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 509335,
+    "ofertasdodia": 509336,
     "cupomorg": 612,
     "tudonapromo": 116411,
-    "promodeal": 75600,
+    "promodeal": 75601,
     "grupotempromo": 241373,
     "grupodepromocoes1": 206455,
     "lobaopromo": 232758
@@ -63,7 +63,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00",
     "ml:MLB47889235": "2026-12-19T01:40:21.822615+00:00",
     "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00",
     "shopee:23098647051": "2026-12-19T02:20:25.930782+00:00",
@@ -398,8 +397,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6265,
-      "aprovadas": 3675,
+      "lidas": 6266,
+      "aprovadas": 3676,
       "postadas": 230
     },
     "tudonapromo": {
@@ -410,7 +409,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5864,
+      "lidas": 5865,
       "aprovadas": 3358,
       "postadas": 40
     },
@@ -520,6 +519,29 @@
     },
     {
       "dados": {
+        "nome": "Mochila Notebook Viagem Multifuncional",
+        "preco_de": 125.0,
+        "preco_por": 39.0,
+        "desconto": 69,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5491646394",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-notebook-viagem-casual-multifuncional-escolar",
+        "MLBU5491646394"
+      ],
+      "msg": {
+        "id": 116411,
+        "canal": "tudonapromo",
+        "texto": "MOCHILA PRO DIA A DIA\nMochila Notebook Viagem Multifuncional\n💵\nDe R$125 por R$39\n🛒\nhttps://meli.la/1Gnopys",
+        "foto": "https://cdn1.telesco.pe/file/qaP32gOSF-mizojQxxHCPE-_0j8agd5ou2Q_5xbEARUZqEsc2h70H0afX6GTaWLpJiadZMzxaQCpLdapDWnkZTTh4RF6XZkuGp8rY_49kSObBtAVbBesgAqatSjXMK746SlS_Ai7x1BXc43YElLzml4lpfucg5dyEeGKC0gqvxATAqEHTFVPJ2I5uJWKGe0l2tbi0YeHM1w7bzk-XaJOjjrpovDxyvByZLf9WN_gJMdDyvJbVxLp2WL862uk2kImERO-AHRjH8V8kJVvYVLSybwe6zrUdp50DJH1NKtSUFFOa1AU9xhtZ9yHfWww5VVNcNdqZR5plPUX0dpQOG7D4Q.jpg"
+      },
+      "quando": "2026-12-26T01:10:38.606037+00:00"
+    },
+    {
+      "dados": {
         "nome": "Suporte TV Fixo Universal 10\" a 71\" Polegadas",
         "preco_de": 17.0,
         "preco_por": 8.0,
@@ -606,29 +628,6 @@
     },
     {
       "dados": {
-        "nome": "Mochila Notebook Viagem Multifuncional",
-        "preco_de": 125.0,
-        "preco_por": 39.0,
-        "desconto": 69,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5491646394",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-notebook-viagem-casual-multifuncional-escolar",
-        "MLBU5491646394"
-      ],
-      "msg": {
-        "id": 116411,
-        "canal": "tudonapromo",
-        "texto": "MOCHILA PRO DIA A DIA\nMochila Notebook Viagem Multifuncional\n💵\nDe R$125 por R$39\n🛒\nhttps://meli.la/1Gnopys",
-        "foto": "https://cdn1.telesco.pe/file/qaP32gOSF-mizojQxxHCPE-_0j8agd5ou2Q_5xbEARUZqEsc2h70H0afX6GTaWLpJiadZMzxaQCpLdapDWnkZTTh4RF6XZkuGp8rY_49kSObBtAVbBesgAqatSjXMK746SlS_Ai7x1BXc43YElLzml4lpfucg5dyEeGKC0gqvxATAqEHTFVPJ2I5uJWKGe0l2tbi0YeHM1w7bzk-XaJOjjrpovDxyvByZLf9WN_gJMdDyvJbVxLp2WL862uk2kImERO-AHRjH8V8kJVvYVLSybwe6zrUdp50DJH1NKtSUFFOa1AU9xhtZ9yHfWww5VVNcNdqZR5plPUX0dpQOG7D4Q.jpg"
-      },
-      "quando": "2026-12-26T01:10:38.606037+00:00"
-    },
-    {
-      "dados": {
         "nome": "Tênis  Lacoste T-base - (Mercado Livre)",
         "preco_de": 489.0,
         "preco_por": 220.0,
@@ -698,29 +697,6 @@
     },
     {
       "dados": {
-        "nome": "Camiseta John John Relaxed Fit Stole My Soul",
-        "preco_de": 259.0,
-        "preco_por": 96.0,
-        "desconto": 63,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5181768624",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-john-john-relaxed-fit-stole-my-soul-off-white",
-        "MLB-5181768624"
-      ],
-      "msg": {
-        "id": 509138,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta John John Relaxed Fit Stole My Soul\n❌\nDe: R$259,00\n✅\nPor: R$96,00\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1nTJFBn\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/jrG8iycQluUc4yXSpqK1PRnCnYr_279mkjAiFdqj--XL978Kckgni05WxVwDkuX9zc5MHNOf5393N4dXPxTXvhIH7afUX8v4O7k2I5_31-squ7xpk5e7oYYH9TzK_1JkjvX2ETvdyjgEHGnBFbmtSHyAUEX1EN7-pxOEpD0xVqLdwNvpV7rfOjJMa91K2vvOcMUyvGl6TVphv1QZkIZw4kWz7HC4h4ioig7GQYwAOpG1v2hbiGzPznRm6V67RTs6ugrOnVwiKFg-7Uewsp90cobD-rgtm3yt7IBKlHRGean1uMjPUZq8fLdWKVBCu8wMTzWat6AzjDnQz4V2yrHP0A.jpg"
-      },
-      "quando": "2026-12-25T19:20:22.653849+00:00"
-    },
-    {
-      "dados": {
         "nome": "Óculos De Sol Quadrado Bambu",
         "preco_de": 44.0,
         "preco_por": 19.0,
@@ -787,29 +763,6 @@
         "foto": "https://cdn1.telesco.pe/file/O4H5jPj95OaTuX_ZPvwePsoQwQOnuxvWcout-ZN-3fZaQB2YOKDYuBPTlfKJLtEHSMCayscMXvR0HiGleD0mJDAjbiVorfeC_MgzMQzvFy44c0fdNxRzfWhMc8KKhPNbCuREowiLZjIJdCck39h2MVIdMG9_teLzzs-n3as1TMbKvCrRW8mzERF8764FLp5MOegDy07fQIRf-z0MkLeCkJnthDy10eBadyhmKHVOseAoZy7efHBm_9uIlkK7jSkRVE5m1-J4Z_U53J8OGjpLud0ZR_YInWCrZcnWjtnsx8bwwAx3Agx8cBehl7QPpYixCxwQH8yxltSp8YT4iDmRTQ.jpg"
       },
       "quando": "2026-12-25T22:20:17.442751+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 10 Potes Bowl 1300ml Plástico com Tampa",
-        "preco_de": null,
-        "preco_por": 23.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22294351861",
-      "loja": "shopee",
-      "dado": [
-        "322050038",
-        "22294351861"
-      ],
-      "msg": {
-        "id": 509335,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 10 Potes Bowl 1300ml Plástico com Tampa\n✅\nPor: R$23,90\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1gLC5F51MO?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/SBL5uAuU9X838LEvtepQfWs0razk0IOIofRRTbwOMIWdeByMydTJwZ6Yae-taIcbcCXfFkCO6-lRb39ldlawCL7IcNnYM2J5raKEwPhT2t19O7CWfXt4ydIHU7zRq3c4OEm47dOqgmrJ1ZMqWOapBzbgGIcxLCsZ1pXXx6fR3YikFCLIJnKQHA13aoqwWEBRjaVXECWqJG4d7JiMW8gXqqLC7ovuq8K29rDUeLh6U8vFyhKYkUCIwE3Po5AOv2ogXUTnvhX9_RNi4KDKDHAVOd9UlrM_kIGFYuHfAt-yj3mFwVnp-ZMM69LhiiyYNLei-Vh6gRdT-EskCqzGSqGuaw.jpg"
-      },
-      "quando": "2026-12-26T01:10:38.606037+00:00"
     },
     {
       "dados": {
@@ -1326,29 +1279,6 @@
         "foto": "https://cdn1.telesco.pe/file/W--YAGHfzxertJiUgASHh8UBhf6ACF07V5EF3qZ7whdle2rlkdV1O64NnOgyL0gqmgFCSPQUftue8EHeGHKnN-JabxuWcvEiu-5ndaZ-l6gg3mZh9V9_5vVMMEl0tt0Kafv86SphiQDjl3URImk0KrPbuzujAlIdG55zVFIzYA9B3brWHDwCxR-v6UjqSr3vSE-PLIFTvcEsiUVD2Eeo0T5IrAq8Rzzd83_ETcIhyKzM8hrZllpFlrMYAmzDPycMcTTyLlfJAVXp1LFdzl4V4Ka2T2ODn668bX_7ZQTEY9D4xT-hS0Krf6-umsRO6gviSIg6DRet5XUnT-jVaX29XA.jpg"
       },
       "quando": "2026-12-25T22:10:30.328361+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Básica Masculina Algodão (2 cores)",
-        "preco_de": 69.0,
-        "preco_por": 40.0,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4020676149",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-basica-masculina-algodo-lisa-malha-peruana-premium",
-        "MLB-4020676149"
-      ],
-      "msg": {
-        "id": 509135,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Básica Masculina Algodão (2 cores)\n❌\nDe: R$69,00\n🔴\nAcima do preço comum (R$40,00): se puder, espere\n✅\nPor: R$47,00\n🔻\n32% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2b7gubz\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/lc0mReVYfJg5t5d3iO_bY9puKPy33okfdwOXb5gAMrMOeExt29dyNGQp1hcQJySFfEvmJIYT5wKRApIEvZOwWa1E3DwDCRZfgg6THAtjpHGyTNVMIqXQOtjvmCVik436Isq4AISdj9eE2YnDZAbAonYgKzKv_mze_1FMySRCqyTGBRmyIhVhLvXq1gQ0rkLwBJ10sUKZ0-wNLmHjFMCxlN0pHl3Zvf37fVQqJUw95TK8yQwiMpcQPNzvrhHJdNToYgPTRa_an8gyyG7XSphjC40RSCn9OVx3tWistCj5ZvXHef15BjOIEucLD8X-BzUeRlEDyX1WsIrStreXG70NQQ.jpg"
-      },
-      "quando": "2026-12-25T19:20:22.653849+00:00"
     },
     {
       "dados": {
@@ -2081,6 +2011,49 @@
     },
     {
       "dados": {
+        "nome": "Jim Beam Bourbon 1L",
+        "preco_de": null,
+        "preco_por": 78.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B005HQNCLG",
+      "loja": "amazon",
+      "dado": "B005HQNCLG",
+      "msg": {
+        "id": 509336,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJim Beam Bourbon 1L\n✅\nPor: R$78,00\n🟡\nPreço comum. Já esteve R$71,42 em dez\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0f948neO\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": "https://cdn1.telesco.pe/file/MuLZbiVV1ZyzE6R7xGFZPwNVlzPyd79vxl64D-VdUik1YCX_EQTItD9pkoP5Cg9WNMY6roB6XLC8ydBDQwA5xfDSwu7PDkaGTN5wxRZcYgqkkx_AZhRdOC8HtvOycFm7oxrRF7lxUqB50x9KL6geSH_9IVi7hh9tX_VU0qQiL6j_zw5CigsQkkEeuk0qCvbmcV_p3nl0mwfqYM5Uz8a2cnmnJ4-sY_qVg0ekHeu1JI-9SkMuRhZtSgHSaxvgHbjRjkepCyce0TpvTQNKqhRkfW0VFYo60nK9KrVWlVpH08Zq7P2j9sY7dXFJ0t6haOlm0Zpcu7MtTEfkiPsHM053og.jpg"
+      },
+      "quando": "2026-12-26T01:20:22.825244+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Potes Bowl 1300ml Plástico com Tampa",
+        "preco_de": null,
+        "preco_por": 23.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22294351861",
+      "loja": "shopee",
+      "dado": [
+        "322050038",
+        "22294351861"
+      ],
+      "msg": {
+        "id": 509335,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 10 Potes Bowl 1300ml Plástico com Tampa\n✅\nPor: R$23,90\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1gLC5F51MO?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/SBL5uAuU9X838LEvtepQfWs0razk0IOIofRRTbwOMIWdeByMydTJwZ6Yae-taIcbcCXfFkCO6-lRb39ldlawCL7IcNnYM2J5raKEwPhT2t19O7CWfXt4ydIHU7zRq3c4OEm47dOqgmrJ1ZMqWOapBzbgGIcxLCsZ1pXXx6fR3YikFCLIJnKQHA13aoqwWEBRjaVXECWqJG4d7JiMW8gXqqLC7ovuq8K29rDUeLh6U8vFyhKYkUCIwE3Po5AOv2ogXUTnvhX9_RNi4KDKDHAVOd9UlrM_kIGFYuHfAt-yj3mFwVnp-ZMM69LhiiyYNLei-Vh6gRdT-EskCqzGSqGuaw.jpg"
+      },
+      "quando": "2026-12-26T01:10:38.606037+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 8 Sabonetes Phebo 720g",
         "preco_de": null,
         "preco_por": 34.99,
@@ -2249,7 +2222,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "ml:MLB74938179": "2026-12-19T01:20:22.268512+00:00",
     "ml:MLB47889235": "2026-12-19T01:40:21.822615+00:00",
     "ml:MLB38135756": "2026-12-19T02:00:26.298563+00:00",
     "shopee:23098647051": "2026-12-19T02:20:25.930782+00:00",
