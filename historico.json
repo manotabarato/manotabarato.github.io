@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46930,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 509333,
+    "ofertasdodia": 509335,
     "cupomorg": 612,
-    "tudonapromo": 116409,
+    "tudonapromo": 116411,
     "promodeal": 75600,
     "grupotempromo": 241373,
     "grupodepromocoes1": 206455,
-    "lobaopromo": 232757
+    "lobaopromo": 232758
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -398,14 +398,14 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6263,
-      "aprovadas": 3673,
+      "lidas": 6265,
+      "aprovadas": 3675,
       "postadas": 230
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2618,
-      "aprovadas": 710,
+      "lidas": 2620,
+      "aprovadas": 712,
       "postadas": 27
     },
     "promodeal": {
@@ -428,8 +428,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9111,
-      "aprovadas": 4616,
+      "lidas": 9112,
+      "aprovadas": 4617,
       "postadas": 312
     }
   },
@@ -606,6 +606,29 @@
     },
     {
       "dados": {
+        "nome": "Mochila Notebook Viagem Multifuncional",
+        "preco_de": 125.0,
+        "preco_por": 39.0,
+        "desconto": 69,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5491646394",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-notebook-viagem-casual-multifuncional-escolar",
+        "MLBU5491646394"
+      ],
+      "msg": {
+        "id": 116411,
+        "canal": "tudonapromo",
+        "texto": "MOCHILA PRO DIA A DIA\nMochila Notebook Viagem Multifuncional\n💵\nDe R$125 por R$39\n🛒\nhttps://meli.la/1Gnopys",
+        "foto": "https://cdn1.telesco.pe/file/qaP32gOSF-mizojQxxHCPE-_0j8agd5ou2Q_5xbEARUZqEsc2h70H0afX6GTaWLpJiadZMzxaQCpLdapDWnkZTTh4RF6XZkuGp8rY_49kSObBtAVbBesgAqatSjXMK746SlS_Ai7x1BXc43YElLzml4lpfucg5dyEeGKC0gqvxATAqEHTFVPJ2I5uJWKGe0l2tbi0YeHM1w7bzk-XaJOjjrpovDxyvByZLf9WN_gJMdDyvJbVxLp2WL862uk2kImERO-AHRjH8V8kJVvYVLSybwe6zrUdp50DJH1NKtSUFFOa1AU9xhtZ9yHfWww5VVNcNdqZR5plPUX0dpQOG7D4Q.jpg"
+      },
+      "quando": "2026-12-26T01:10:38.606037+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis  Lacoste T-base - (Mercado Livre)",
         "preco_de": 489.0,
         "preco_por": 220.0,
@@ -626,29 +649,6 @@
         "foto": "https://cdn1.telesco.pe/file/qksOp1ogjs1JSPxe2SXNWwFnuSd9fJq1iX6ERaH1o1cw9Xj4FHkkjIcdeoHwA_Pc0BBvT3m_BkTLuOkp5FGDVV9avZFGKDtjK7GQsj5UnFINmeSGsxPQwKOGnsXtyEKOJfeUlLJHAO1TNZSlz_spKn18uR2LkKRHhklelXPUf-a7a0Gmp9hIMDSnXb9ex4LaNgG5d2okIphIlISW1w_TozRaR1mkUbsJlt43NhM6FkJJu5NontGYuFuoV6mAf5o0vVJKNCobPoJuTooF80Ts5sY6GOsGXBO3L3b9OQ3QlrzPiS0_7YadJsUv4eXPA_gkgG_f21XAo0bTFAVLIvD0ww.jpg"
       },
       "quando": "2026-12-25T22:40:17.427548+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila Casual Multifuncional",
-        "preco_de": 125.0,
-        "preco_por": 39.1,
-        "desconto": 69,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5491646394",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-notebook-viagem-casual-multifuncional-escolar",
-        "MLBU5491646394"
-      ],
-      "msg": {
-        "id": 232742,
-        "canal": "lobaopromo",
-        "texto": "COMPRA ESSA E JOGA FORA AQUELA MOCHILA RASGADA\n🎒\nMochila Casual Multifuncional\n💵\nDe R$ 125 por R$ 39,10 (-69%)\n👉\nhttps://meli.la/1Kx3nAg",
-        "foto": "https://cdn1.telesco.pe/file/lYuGpykL8Utc_Nn2WRqQqpuUOPxsLkQXYjBiSbfqBdxjOAbt52dES572BHDmXUe2qn4KWQQIb4qGBYZnzkh7lzb1ySIAh670vYybHfdAJsH1vhIhq477wWytsCY3cOqYqwQ-Y1gDF1s_K3TKG8pjZpfyK9j0EpIMy29d3ELyJDYkt2TF2mUokKk3zTAdBNakH9spNKOaZL4xDBLcuQR9U_iPc0-56cMsEH-g1nW-sLn8rhNegMpqzJE90X7t29VNhEfYsQYipD41ppx_A8t3SznnRDDCUR-fhBui75s4s3w7XAf0iqbEH0K_bNjQ3mQElyQsKxWhhuPl_3vmtmf0dA.jpg"
-      },
-      "quando": "2026-12-25T20:40:19.183806+00:00"
     },
     {
       "dados": {
@@ -787,6 +787,29 @@
         "foto": "https://cdn1.telesco.pe/file/O4H5jPj95OaTuX_ZPvwePsoQwQOnuxvWcout-ZN-3fZaQB2YOKDYuBPTlfKJLtEHSMCayscMXvR0HiGleD0mJDAjbiVorfeC_MgzMQzvFy44c0fdNxRzfWhMc8KKhPNbCuREowiLZjIJdCck39h2MVIdMG9_teLzzs-n3as1TMbKvCrRW8mzERF8764FLp5MOegDy07fQIRf-z0MkLeCkJnthDy10eBadyhmKHVOseAoZy7efHBm_9uIlkK7jSkRVE5m1-J4Z_U53J8OGjpLud0ZR_YInWCrZcnWjtnsx8bwwAx3Agx8cBehl7QPpYixCxwQH8yxltSp8YT4iDmRTQ.jpg"
       },
       "quando": "2026-12-25T22:20:17.442751+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 10 Potes Bowl 1300ml Plástico com Tampa",
+        "preco_de": null,
+        "preco_por": 23.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22294351861",
+      "loja": "shopee",
+      "dado": [
+        "322050038",
+        "22294351861"
+      ],
+      "msg": {
+        "id": 509335,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 10 Potes Bowl 1300ml Plástico com Tampa\n✅\nPor: R$23,90\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1gLC5F51MO?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/SBL5uAuU9X838LEvtepQfWs0razk0IOIofRRTbwOMIWdeByMydTJwZ6Yae-taIcbcCXfFkCO6-lRb39ldlawCL7IcNnYM2J5raKEwPhT2t19O7CWfXt4ydIHU7zRq3c4OEm47dOqgmrJ1ZMqWOapBzbgGIcxLCsZ1pXXx6fR3YikFCLIJnKQHA13aoqwWEBRjaVXECWqJG4d7JiMW8gXqqLC7ovuq8K29rDUeLh6U8vFyhKYkUCIwE3Po5AOv2ogXUTnvhX9_RNi4KDKDHAVOd9UlrM_kIGFYuHfAt-yj3mFwVnp-ZMM69LhiiyYNLei-Vh6gRdT-EskCqzGSqGuaw.jpg"
+      },
+      "quando": "2026-12-26T01:10:38.606037+00:00"
     },
     {
       "dados": {
@@ -1174,29 +1197,6 @@
         "foto": "https://cdn1.telesco.pe/file/S_ewzNAQNPporTiutkvUWkhZqMw8yvzznZRg08ukxA0DkABpJRIZw3E2JeVUUo_7fqVlVHuEIzWNgbbOIb_C9B8TqJs0829D0wr59OioaqtkJ0uLGtgAs08r9vqNBofbnIWSBjsUVy0zr03TW16AchM8zLK1y72vIjv3F3igHQ73s7FFz49kUnSpNp6NLyXWooNaMtXbdTJY6A2ElQbtoRqdmSA3-z46gngjdpQiOrc_KjNxXs5E1t-uY8tBQ0etlMo4DTHnPSMTCSkm6V5Sse8I9CngkBtv1fJr5gozAwbOuGy0sQlsULy48XgDHc-LCWCsctmJeI42mF0HmDvpUw.jpg"
       },
       "quando": "2026-12-25T23:00:25.843822+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Kappa Pulse Evo Masculino Feminino - (Mercado Livre)",
-        "preco_de": 299.0,
-        "preco_por": 166.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3971889508",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-kappa-pulse-evo-masculino-feminino",
-        "MLBU3971889508"
-      ],
-      "msg": {
-        "id": 206351,
-        "canal": "grupodepromocoes1",
-        "texto": "Tênis Kappa Pulse Evo Masculino Feminino - (Mercado Livre)\nDe: R$ 299,00\nPor R$ 166,00\n💳\nparcelado\n🔗\nhttps://meli.la/2BRjTMG\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/vipEX6qD-IsRTGuyMf0heZfy4OmAbZkoI_C_sb4uYL3vwVeG5pJrD1dV9SNKc1aVyTJ_vjHoAalh1wRbyFh_vs8WGmHrQx96h680YWtUp-DnLmQw6Hzweb6t5kZHuoybbZfqedKCaGc2qybbm9eZtiNwc7NJXP3v6Dre8Dj7RrpcRhdSG5VWrTZoruiLOyihd9Mg9t9gPCEJpdjiq446E6RYujHj8BEYP9mgvAEGrDD8kvVzLcEtapO4NWBPnzda5TOh7vTtQJuWBpi_5hO7n82aFf5bhhMM3PbLJNX-TN3gyhWC4cmlq8I3OnSByiO3l3zXogwzla27zef0CAS1MA.jpg"
-      },
-      "quando": "2026-12-25T19:10:26.162878+00:00"
     },
     {
       "dados": {
@@ -1989,26 +1989,26 @@
     },
     {
       "dados": {
-        "nome": "Árvore De Natal Nevada Mini Pinheiro Mesa Decorativo Pequeno",
-        "preco_de": 214.2,
-        "preco_por": 78.9,
-        "desconto": 63,
+        "nome": "Saída De Praia Tricot Manga Longa Ajuste Na Lateral (6 cores)",
+        "preco_de": 59.0,
+        "preco_por": 33.0,
+        "desconto": 44,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU5064515461",
+      "chave": "ml:MLB-5830350956",
       "loja": "mercadolivre",
       "dado": [
-        "arvore-de-natal-nevada-mini-pinheiro-mesa-decorativo-pequeno",
-        "MLBU5064515461"
+        "saida-de-praia-feminino-tricot-manga-longa-ajuste-na-lateral",
+        "MLB-5830350956"
       ],
       "msg": {
-        "id": 509132,
-        "canal": "ofertasdodia",
-        "texto": "💥\nÁrvore De Natal Nevada Mini Pinheiro Mesa Decorativo Pequeno\n❌\nDe: R$214,20\n✅\nPor: R$78,90\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/21WzGUT\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/JM69uWOwxNL1vV-gV7Iyt1H0ZEWQcZsNHa-8qRM1DewTllXIphj26e7i-5-lmhrAccdIWtLRdGrZVvHUmdg3KvQSNYD0y-_oOsIocD349I1IWkcblbeQ3x8N0MCd2cZSi1HIATCr_-CQAfHcQZb-KbILshFshb7tNzZnGqC33QR7mbNCNaQkAmPH_OQ-bUkSzvK5r1PZkDV8KbGt83KpMyJw7bLyseP5dzwEnu2DEK6fXe4WGj2zF-AJiJQrW6e8ibqp2MBh3HCA6_qGsPbouqlyzaba7Y9YH0yIYgLY-sHBT1r6FNNUWKfd4lWIOTCyI3tnqpv6bbQFKNGWNhsBqA.jpg"
+        "id": 116410,
+        "canal": "tudonapromo",
+        "texto": "PERFEITA PRO VERÃO\nSaída De Praia Tricot Manga Longa Ajuste Na Lateral (6 cores)\n💵\nDe R$59 por R$33\n🛒\nhttps://meli.la/2gZdMAP",
+        "foto": "https://cdn1.telesco.pe/file/q7F3LkpN0ZSGlovrtMvip-7ytx1Xe82nq8x3qK61RpzmkhA9rMAA6id0p_uFM_y3qew5vNSBFpycITzjrWmXvxjKhKnaxck_2WOyFOAFglqDCMRQwKtyCfTthHA1ek3vc7JEQFS_23f9O7aalQmdZ6XVQykvF3daq3dPYs2b54ZQUnwfr21Ns1tm8FlCAIvxY4aDUcnIYU1dz8tcpzYgaRbHPBB-wdV49Z1hFWgZmtkdP3k8NSq4YFV3O4AoTNWKfqfPF0OCYiC3vF9ETmxBBFBSOGuUMtIYI0FmOvu0M0wiClig289sU81ybhO4o47edAgXpWqQDwAJnwVOA4Z9qw.jpg"
       },
-      "quando": "2026-12-25T19:10:26.162878+00:00"
+      "quando": "2026-12-26T01:10:38.606037+00:00"
     },
     {
       "dados": {
@@ -2121,6 +2121,29 @@
         "foto": "https://cdn1.telesco.pe/file/AFeu6cOXimuTvYBV_-KZnEy9WWKGHKa_5AgeluxAUJObRr_gYPV6-nDB4swnfM2ZRj-AKVfNgpw2IA2znv9SvuejdscrdYEUG9m2anFBFipJfKGMUHi6j0f76eUw0AlnT8SYaXP8eZP76dUXgBctyS9eOgTzAizxNRotF4vkzdkZ-Owb8ST2dFmtgBw-OPHFUtvWJMn-Dg_7pSuD0kUEG8zXwI4YgO25iwblmouFlxo9nylnjuW08KrNIEKHb3DngKWUYTgJjLFl68uas_XwCJTf675DIHZmcGfkSFbW0gDcPOsTnxzRqXRYSJoymMA-P_hR4BXtEHFaxSCyEnJFXg.jpg"
       },
       "quando": "2026-12-26T00:30:43.354990+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Body Splash Masculino Vibration + Blunn + Infalível Fero",
+        "preco_de": null,
+        "preco_por": 97.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4016038399",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-body-splash-masculino-vibration-blunn-infalivel-fero",
+        "MLBU4016038399"
+      ],
+      "msg": {
+        "id": 509334,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit Body Splash Masculino Vibration + Blunn + Infalível Fero\n✅\nPor: R$97,00\n🟢\nMenor preço dos últimos 17 dias\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2cjbVRY\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/gPErMS_HfgL_eYRSYqt9bFstKtTLqpLLvkiYLtL8UwgVEChSl3rRypGhn2IMdOa9nlvSjuabHfZj5A_KG-NfPJQVjP0_GZ8a3W9sNMsSvCt-9e6YMZ0gkSVVCQad7RrCBnp1MOePX8cOGf-D8lk2cxuOipqfex1KBxDzobMsBYsbqMhj5sVgqGLdaeX8oC_2noWWpcbEVABCeOzIpqy1wliiq0wJSNpVG3py1JxWJN8rl6hNBHNdohYRcCv_K1trxD--jbXguEmdGInTzg64yd676NmDf2c-v1YXEoGJ1_hI_vLx_omV_5-FzTUNkXcO-BFahbH2MSTUrMqPoWs6eA.jpg"
+      },
+      "quando": "2026-12-26T01:10:38.606037+00:00"
     },
     {
       "dados": {
