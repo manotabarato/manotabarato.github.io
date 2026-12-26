@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46935,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 509740,
+    "ofertasdodia": 509747,
     "cupomorg": 612,
     "tudonapromo": 116468,
-    "promodeal": 75775,
+    "promodeal": 75779,
     "grupotempromo": 241469,
     "grupodepromocoes1": 206709,
-    "lobaopromo": 232978
+    "lobaopromo": 232982
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -62,7 +62,6 @@
     "ml:MLB-5325422870": "2026-12-23T12:40:25.857436+00:00",
     "ml:MLB-4163067051": "2026-12-23T09:20:33.202890+00:00",
     "ml:MLB5360656": "2026-12-22T03:00:27.094606+00:00",
-    "ml:MLBU4108417121": "2026-12-19T21:20:21.018898+00:00",
     "ml:MLB75536050": "2026-12-19T21:40:22.936267+00:00",
     "ml:MLB-3867748633": "2026-12-19T22:00:27.318495+00:00",
     "ml:MLB-4045030911": "2026-12-19T22:20:25.666191+00:00",
@@ -359,8 +358,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6618,
-      "aprovadas": 3909,
+      "lidas": 6624,
+      "aprovadas": 3912,
       "postadas": 230
     },
     "tudonapromo": {
@@ -371,8 +370,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6039,
-      "aprovadas": 3461,
+      "lidas": 6043,
+      "aprovadas": 3463,
       "postadas": 40
     },
     "grupotempromo": {
@@ -389,8 +388,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9332,
-      "aprovadas": 4752,
+      "lidas": 9336,
+      "aprovadas": 4754,
       "postadas": 312
     }
   },
@@ -1280,6 +1279,29 @@
     },
     {
       "dados": {
+        "nome": "380ml Copo Térmico Inox Revestimento Cerâmico Para Café Chá",
+        "preco_de": 165.0,
+        "preco_por": 52.0,
+        "desconto": 68,
+        "cupom": "APROVEITAMAIS",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4238445359",
+      "loja": "mercadolivre",
+      "dado": [
+        "380ml-copo-termico-inox-revestimento-ceramico-para-cafe-cha",
+        "MLBU4238445359"
+      ],
+      "msg": {
+        "id": 232980,
+        "canal": "lobaopromo",
+        "texto": "SÓ NÃO VAI PERDER ESSE TAMBÉM\n🫙\n380ml Copo Térmico Inox Revestimento Cerâmico Para Café Chá\n💵\nDe R$ 165 por R$ 52 (-68%) à vista\n🎟️\nResgate o cupom APROVEITAMAIS\n👉\nhttps://meli.la/1HvuR1V",
+        "foto": "https://cdn1.telesco.pe/file/Ex0lvvlUUD3FnKTUovkdJzZgNWaE4vhIZmqunP-p4hMh-8zdXorI2dZr2EpSOZ4kIQAFKdDGl2qhxSuEgTTO5lgwnn0ex43AhTQ5V8yODXiSOR-aMwihPfBV4B5h_FM4xalfqw6UXq62a9O5jmURYf8GkaBsJAgo0nzsgiDcUnJbZtOJKa1qxIfhLhpMHSEcx__EcQ-rkDSavP59PnR0Rpz4su5UZpVY8L_P11UzwL3LSVNyXO8vI75PNQ9_XXeaIrRP0wjQG9-qQ4mmLWAg9OMtQvkepl4Cr6zsfa0CHJred5nL0SSo0GkHItuPpA24CUzAYKXVmC_Gg0FHSSxucQ.jpg"
+      },
+      "quando": "2026-12-26T21:20:23.863570+00:00"
+    },
+    {
+      "dados": {
         "nome": "Caixa de Som Basike Ba-RAD134 300W RMS Portátil com Bluetooth e IPX6",
         "preco_de": 2290.0,
         "preco_por": 1099.0,
@@ -1926,29 +1948,6 @@
     },
     {
       "dados": {
-        "nome": "Cesto Roupa Bambu Retangular Dobrável 60L Bege",
-        "preco_de": null,
-        "preco_por": 45.36,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB60396629",
-      "loja": "mercadolivre",
-      "dado": [
-        "cesto-roupa-bambu-retangular-dobravel-eps-3903-com-tampa-alcas-60l-bege",
-        "MLB60396629"
-      ],
-      "msg": {
-        "id": 75774,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCesto Roupa Bambu Retangular Dobrável 60L Bege\nR$ 45,36\nhttps://meli.la/1fV1vrQ\nROUPA SUJA SEM VIRAR BAGUNÇA\nFeliz Natal! Aproveite cupom e descontos na Shopee, Amazon e Mercado Livre\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/mvT1osdC60OTk8g8zD_m_O1al4Eelzs2ghsRL5Yxgnl2WKFNgjCTk2DNiKMG5rQbreo7LCO6s-gTG-qEdAjvWeczhJt90AVZnZOkY7cKAEZXL4z24R7XgPuw6psQ9uCoBqOTTVBX_Fo-kWpcs5Q_fzA0xvjFGliR42xc57NN0Xlw3Kk_Ut3yewG8paBvPpgaqXMCtQnqDc7IZHYU1aU4o4SqiLM3CNHnVA7yQJNwIdbBJPiN8V5VzrUSKLhstxuIEXTUFERONLHt2_-qxjdrM15GZW-_UIe0WyETIMENCY5uwgjcLq43x0PtoUwywZ5daFSfuWwiLPVOKWYWS5B6HA.jpg"
-      },
-      "quando": "2026-12-26T21:10:23.134614+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit com 3 Bermudas Masculinas de Tactel com Elastano para Academia",
         "preco_de": 110.0,
         "preco_por": 69.0,
@@ -2292,7 +2291,6 @@
     "ml:MLB-5325422870": "2026-12-23T12:40:25.857436+00:00",
     "ml:MLB-4163067051": "2026-12-23T09:20:33.202890+00:00",
     "ml:MLB5360656": "2026-12-22T03:00:27.094606+00:00",
-    "ml:MLBU4108417121": "2026-12-19T21:20:21.018898+00:00",
     "ml:MLB75536050": "2026-12-19T21:40:22.936267+00:00",
     "ml:MLB-3867748633": "2026-12-19T22:00:27.318495+00:00",
     "ml:MLB-4045030911": "2026-12-19T22:20:25.666191+00:00",
