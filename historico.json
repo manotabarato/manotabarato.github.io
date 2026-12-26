@@ -12,7 +12,7 @@
     "ofertasdodia": 509350,
     "cupomorg": 612,
     "tudonapromo": 116414,
-    "promodeal": 75626,
+    "promodeal": 75627,
     "grupotempromo": 241373,
     "grupodepromocoes1": 206455,
     "lobaopromo": 232759
@@ -63,7 +63,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "ml:MLBU5372901925": "2026-12-19T09:40:19.669213+00:00",
     "ml:MLB-3779386055": "2026-12-19T10:00:21.501465+00:00",
     "ml:MLB-4387699291": "2026-12-19T10:20:26.362297+00:00",
     "shopee:22198226469": "2026-12-19T10:40:18.326980+00:00",
@@ -397,8 +396,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5890,
-      "aprovadas": 3371,
+      "lidas": 5891,
+      "aprovadas": 3372,
       "postadas": 40
     },
     "grupotempromo": {
@@ -504,26 +503,6 @@
     },
     {
       "dados": {
-        "nome": "Notebook Acer Aspire 5 AMD Ryzen 5 5500U 8GB RAM SSD 256GB Tela 15.6\"",
-        "preco_de": null,
-        "preco_por": 3229.05,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B082Y9DXG4",
-      "loja": "amazon",
-      "dado": "B082Y9DXG4",
-      "msg": {
-        "id": 75615,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNotebook Acer Aspire 5 AMD Ryzen 5 5500U 8GB RAM SSD 256GB Tela 15.6\"\nR$ 3.229,05\nhttps://link.amazon/B0gTfxgHK\nNOTEBOOK COM TELA FULL HD PARA ESTUDAR E TRABALHAR\nSabadou com desconto! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/vm6-bajBXf4R08-zDX0swfrqXpzbJRU_pAhvONy7cF_pgT5pEJAiC7A4Jfp65trYQBgeKRgqn9DT39pLm8OecdC_pGVJ-ilu30qS60jDRkjRFsMNFBm2qgen1ptfCcMUIo1wqZy95F0-QCHeEjtE8Dszx_0ime5qc58TkmIN8hwhLqAomJGO-Z5IxBp3HTuvINDnDZMx8ujMhq-QAUrgyxy7MGvdg0KriKEk6VoV2-crQPsw7K0tAHMuVzxpGVEctld7QhCmEjCIMXd-vh4LsioYMudrxXkQAdjjVF4t16HNTVMgl1y-M2YHxOrtPEXGhpxVJcL3UeZOgtFf1ZBGSA.jpg"
-      },
-      "quando": "2026-12-26T03:40:21.578972+00:00"
-    },
-    {
-      "dados": {
         "nome": "GoPro HERO11 Black Mini: Ação Compacta e Poderosa",
         "preco_de": 1899.9,
         "preco_por": 1329.93,
@@ -541,6 +520,29 @@
         "foto": "https://cdn1.telesco.pe/file/rfsC7Ow4-G6D2HGmOfMKCoRWeJUJ0qnai2OF-NVzw4t0bxUhMMiPZTluX8IfeexbTdbn3crg83jfhJPeZL2hAvjUMdWmiasbQORH0Pd9zc030fpfCtoV9A1CODLn7cZU1RpbU2TJsKxojtspAm7tQzwt_9bvtUF78a43WdhfdwzN3oe-tmqnWQ-XZzqqfa-YTAM6nJnluQfk4rHrH3Xx5tcJhqkQ5RPHQu2gq3ZLdLmHknk7ZdBtr9IetuOjYipAddFEGSd8sKaTuv_hGrCgkas8Fyph9CSbbqXOYzoAiBafF8uCQdfbfB6-Jt2Sz9EsZjDqe6uXy5aEZZxNXb9DYw.jpg"
       },
       "quando": "2026-12-26T09:00:20.813662+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Placa-mãe Gigabyte B550m H Argb Am4 Ddr4 3200mhz preta",
+        "preco_de": null,
+        "preco_por": 574.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB78380303",
+      "loja": "mercadolivre",
+      "dado": [
+        "placa-mae-gigabyte-b550m-h-argb-am4-ddr4-3200mhz-preta",
+        "MLB78380303"
+      ],
+      "msg": {
+        "id": 75627,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPlaca-mãe Gigabyte B550m H Argb Am4 Ddr4 3200mhz preta\nR$ 574,00\nhttps://meli.la/2AB8KPC\nPC MONTADO COM ILUMINAÇÃO ARGB NA PLACA PRETA\nSabadou com desconto! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/WKnNZIn-1upZT2jgVM3QOsM0w9PlcFpIuTnelHd7HEE242BJY3i4b6cwFS9msn3Ft9xkAa2K8WsGSB2Eqg2JHvZA7_QrrG81LxDRx5rXHudi48u4s1_LD5WfNfnb9APpkTp3wdpiTGuOexJy7uVU9ULu9Kg_7ojffXjKm-dmQkLaVJ3W1t5ga-EoPtPErbReQdNUIvuh9-9TYVK0a2pXF8LJj9JHURVj9wRK_VaUgcSgJqdxApXLbGbSTFJg4Szln00qIO3dS_xYQKzFtgwMjsAx8829HbPtjb31DBWnlSm7--fFCyuKv6kVlDGpBggwyeuY93oMcwSF9g3whTms9w.jpg"
+      },
+      "quando": "2026-12-26T09:40:22.133884+00:00"
     },
     {
       "dados": {
@@ -715,7 +717,6 @@
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "shopee:58210582561": "2026-12-20T20:20:21.916567+00:00",
-    "ml:MLBU5372901925": "2026-12-19T09:40:19.669213+00:00",
     "ml:MLB-3779386055": "2026-12-19T10:00:21.501465+00:00",
     "ml:MLB-4387699291": "2026-12-19T10:20:26.362297+00:00",
     "shopee:22198226469": "2026-12-19T10:40:18.326980+00:00",
@@ -1075,7 +1076,9 @@
     "ml:MLBU5630742323": "2026-12-26T09:10:19.066207+00:00",
     "amazon:B082Y9DXG4": "2026-12-26T09:10:19.066207+00:00",
     "ml:MLB65036490": "2026-12-26T09:10:19.066207+00:00",
-    "amazon:B0BKNL3F92": "2026-12-26T09:30:32.730971+00:00"
+    "amazon:B0BKNL3F92": "2026-12-26T09:30:32.730971+00:00",
+    "ml:MLB78380303": "2026-12-26T09:40:22.133884+00:00",
+    "ml:MLB22569962": "2026-12-26T09:40:22.133884+00:00"
   },
   "threads_postadas": [
     "t01",
