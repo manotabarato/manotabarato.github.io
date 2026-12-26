@@ -12,10 +12,10 @@
     "ofertasdodia": 509350,
     "cupomorg": 612,
     "tudonapromo": 116414,
-    "promodeal": 75629,
-    "grupotempromo": 241373,
+    "promodeal": 75630,
+    "grupotempromo": 241380,
     "grupodepromocoes1": 206455,
-    "lobaopromo": 232759
+    "lobaopromo": 232760
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -395,14 +395,14 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 5893,
+      "lidas": 5894,
       "aprovadas": 3373,
       "postadas": 40
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2515,
-      "aprovadas": 1243,
+      "lidas": 2522,
+      "aprovadas": 1247,
       "postadas": 3
     },
     "grupodepromocoes1": {
@@ -413,8 +413,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9113,
-      "aprovadas": 4617,
+      "lidas": 9114,
+      "aprovadas": 4618,
       "postadas": 312
     }
   },
@@ -482,6 +482,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Regata Básica Suplex Forro Duplo",
+        "preco_de": 69.9,
+        "preco_por": 43.99,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5286560403",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-blusa-regatinhas-feminina-basica-suplex-forro-duplo",
+        "MLBU5286560403"
+      ],
+      "msg": {
+        "id": 232760,
+        "canal": "lobaopromo",
+        "texto": "REGATA PRA QUEM SUA ATÉ PARADO\n👕\nKit 3 Regata Básica Suplex Forro Duplo\n💵\nDe R$ 69,90 por R$ 43,99 (-37%) à vista\nLoja Oficial Doce Rio Fashion no ML\n👉\nhttps://meli.la/2hYFp5g",
+        "foto": "https://cdn1.telesco.pe/file/BK7gswUE4_GhQQ4yeekJRFVmCPulGBoJI8QbamOwo-j33Zn27VQDOHPhidBcdKUhFWYwQ9i_E_iqEG6j73OsWcFuAIG9OhZwg_WOiThoh_kiKi_OnpdnpaLaIqCmE5fGdKDatQicZQdt_czs4PLHCL7quwj__VHutlydHrvKHR1vYpCtvOTed_AItN5PSpaYkeziQtLO5Y94-VWuj_kSn8RHROkDsOZK4-AaxwGBzq_vsnKNJq-JZBzkUFpB793t9ZFHDNuO4wE9PTUU5kMcfrbSGCnZ68SykMR2dYwAPKE5jchHZYflwwJOHgHuphOBytsaipAQn1O96Tz32HSfXw.jpg"
+      },
+      "quando": "2026-12-26T10:10:24.963900+00:00"
+    },
+    {
+      "dados": {
         "nome": "JBL Caixa de Som PartyBox Encore Essential 2 Mic Bluetooth 100W RMS",
         "preco_de": null,
         "preco_por": 1869.15,
@@ -502,6 +525,26 @@
     },
     {
       "dados": {
+        "nome": "EDA Chaves Combinadas 6 Peças Eda Preto",
+        "preco_de": null,
+        "preco_por": 23.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0778WWZ6G",
+      "loja": "amazon",
+      "dado": "B0778WWZ6G",
+      "msg": {
+        "id": 241376,
+        "canal": "grupotempromo",
+        "texto": "Essencial em casa!\nEDA Chaves Combinadas 6 Peças Eda Preto\n🔥\nR$ 23,99\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/i3JYX9JyUQ",
+        "foto": "https://cdn1.telesco.pe/file/vD9udIpzk2OdLojzqdCbq2q7dCFNhw6cUUtAP7FG0pmMLTljJkEYT_iSFcJ1IU1ZrmI_InSXh2yWfDnC3y10k9g9b_RJOonpWILdyovzn5kZ7QAkLDPck1U9gi2p09572fkhPiSCavjq4xqkBMnUchP7HSmEYB4GkqEWdroSyVnWCEGpnBc1wpu3Hbo28V0bw4W3q7X85Da541goGYAtjinZJtyJbsYDVGXUBvEc9oNtylTqDX2OrP3t-HbK6bzwwfVsNmp-D4fai6sp1A3elGSvOqqHSdU9W3lrYpufV17Vwn6zjMUhVRtbh-wfiN4s0Pzt6xuamJYAwNje2d6-nA.jpg"
+      },
+      "quando": "2026-12-26T10:10:24.963900+00:00"
+    },
+    {
+      "dados": {
         "nome": "GoPro HERO11 Black Mini: Ação Compacta e Poderosa",
         "preco_de": 1899.9,
         "preco_por": 1329.93,
@@ -519,6 +562,52 @@
         "foto": "https://cdn1.telesco.pe/file/rfsC7Ow4-G6D2HGmOfMKCoRWeJUJ0qnai2OF-NVzw4t0bxUhMMiPZTluX8IfeexbTdbn3crg83jfhJPeZL2hAvjUMdWmiasbQORH0Pd9zc030fpfCtoV9A1CODLn7cZU1RpbU2TJsKxojtspAm7tQzwt_9bvtUF78a43WdhfdwzN3oe-tmqnWQ-XZzqqfa-YTAM6nJnluQfk4rHrH3Xx5tcJhqkQ5RPHQu2gq3ZLdLmHknk7ZdBtr9IetuOjYipAddFEGSd8sKaTuv_hGrCgkas8Fyph9CSbbqXOYzoAiBafF8uCQdfbfB6-Jt2Sz9EsZjDqe6uXy5aEZZxNXb9DYw.jpg"
       },
       "quando": "2026-12-26T09:00:20.813662+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Garrafa Térmica Gocase Urban Inox Parede Dupla Isolada 500ml",
+        "preco_de": null,
+        "preco_por": 69.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB29069639",
+      "loja": "mercadolivre",
+      "dado": [
+        "garrafa-termica-gocase-urban-inox-parede-dupla-isolada-500ml",
+        "MLB29069639"
+      ],
+      "msg": {
+        "id": 241375,
+        "canal": "grupotempromo",
+        "texto": "Agua geladinha sempre!\nGarrafa Térmica Gocase Urban Inox Parede Dupla Isolada 500ml\n🔥\nR$ 69,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/QkBn3WISao?r=1",
+        "foto": "https://cdn1.telesco.pe/file/BJjmbnLSlZRSCbX0F2B0pHmlnp6Ry7YnXVt3aJFZUVS7mwOMBmNFzvAE_5gavZaHfxoxatQrlFXC9AAsKrAQaAplKKNLk1UyRuBeyibQJt3lWepGVv4Ifo-_xJg7Js-fycgdy6KmcsiJUs5Hiy3oPVHC8fCaVmjy_YWO-BbgqTv1z6KM6QlFIy0TCq_mnuBxrKSn9PHnUgZT4WwtmYFaerqsFx0XSyvFCmRRniWiH_Fu7iFXb4RnWRIoHRc8FK48JQDbSSzIdtjGUUBEbcuKXVqSqRxOXnSW40C2VFoG7Ja1Tddy8FDc9TDpbYtth0mGEBBLMYfcgNFsXrC0bFSfng.jpg"
+      },
+      "quando": "2026-12-26T10:10:24.963900+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 4 Tapetes Mágicos Antiderrapantes Banheiro Bekel Textil Cinza 60x40cm",
+        "preco_de": null,
+        "preco_por": 39.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB62539075",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-4-tapetes-magicos-antiderrapantes-banheiro-bekel-textil-cinza-60x40cm",
+        "MLB62539075"
+      ],
+      "msg": {
+        "id": 241379,
+        "canal": "grupotempromo",
+        "texto": "Kit com 4, sai a R$10 cada!\nKit 4 Tapetes Mágicos Antiderrapantes Banheiro Bekel Textil Cinza 60x40cm\n🔥\nR$ 39,99\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/ZeuWGwhLqv?r=1",
+        "foto": "https://cdn1.telesco.pe/file/uLnIlllgn65cp4ZzfxxfUTxzFYyf4agoc1sHnWeOe_x62VTA1nGE1EFTIhx9G5wD4ZYNvfLbMVHCEDSpkOXOOi96JWPPLohSFuGUb_wtmTHSwi89bZSloJz0ptNMnSWdhNd2-avjwg6uvw2-Q0xxxAKE_GoBMH-6qHnQ7kKEARqQjfVHX-BaGsqQZbJlyoUr7IXjXkiQX1X3j94lptpPNwcBoW1xyf_7EtI7J6q5y1o3IHDcZnrCAJ5cBTIe8QAL2tYTwrZuTjKFRbkaV9MmI9T0g0R9Nhh6PSDjMvlFt2mfd2_SV6QMnTUm2RUy7aseuMZk29eqhtTh4boLfJJ5Vg.jpg"
+      },
+      "quando": "2026-12-26T10:10:24.963900+00:00"
     },
     {
       "dados": {
@@ -1075,7 +1164,9 @@
     "ml:MLB78380303": "2026-12-26T09:40:22.133884+00:00",
     "ml:MLB22569962": "2026-12-26T09:40:22.133884+00:00",
     "ml:MLB80263832": "2026-12-26T09:50:26.959559+00:00",
-    "amazon:B0FTMTP3VX": "2026-12-26T10:00:37.040536+00:00"
+    "amazon:B0FTMTP3VX": "2026-12-26T10:00:37.040536+00:00",
+    "ml:MLBU5286560403": "2026-12-26T10:10:24.963900+00:00",
+    "amazon:B0778WWZ6G": "2026-12-26T10:10:24.963900+00:00"
   },
   "threads_postadas": [
     "t01",
