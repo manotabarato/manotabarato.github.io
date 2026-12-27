@@ -12,7 +12,7 @@
     "ofertasdodia": 509899,
     "cupomorg": 612,
     "tudonapromo": 116473,
-    "promodeal": 75835,
+    "promodeal": 75836,
     "grupotempromo": 241469,
     "grupodepromocoes1": 206740,
     "lobaopromo": 233040
@@ -62,7 +62,6 @@
     "ml:MLBU5608062836": "2026-12-22T23:40:30.622980+00:00",
     "ml:MLB-4160515655": "2026-12-24T03:00:24.872110+00:00",
     "ml:MLB21030521": "2026-12-23T14:00:49.407062+00:00",
-    "ml:MLB79391475": "2026-12-20T04:40:33.637331+00:00",
     "amazon:B0CMQW497D": "2026-12-20T09:00:27.807060+00:00",
     "ml:MLB47090831": "2026-12-20T09:20:32.586837+00:00",
     "ml:MLB22897142": "2026-12-20T09:40:20.211040+00:00",
@@ -353,8 +352,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6099,
-      "aprovadas": 3492,
+      "lidas": 6100,
+      "aprovadas": 3493,
       "postadas": 40
     },
     "grupotempromo": {
@@ -1085,29 +1084,6 @@
     },
     {
       "dados": {
-        "nome": "Vitamina B12 Metilcobalamina - 30 Doses - (Mercado Livre)",
-        "preco_de": 79.0,
-        "preco_por": 29.0,
-        "desconto": 63,
-        "cupom": "TOPACHADO",
-        "descricao": null
-      },
-      "chave": "ml:MLB53926315",
-      "loja": "mercadolivre",
-      "dado": [
-        "vitamina-b12-metilcobalamina-formula-com-maxima-pureza-e-concentracao-30-doses",
-        "MLB53926315"
-      ],
-      "msg": {
-        "id": 206715,
-        "canal": "grupodepromocoes1",
-        "texto": "Vitamina B12 Metilcobalamina - 30 Doses - (Mercado Livre)\nDe: R$ 79,00\nPor R$ 29,00\n🎟️\nUse o Cupom:\nTOPACHADO\n💳\nÀ vista\n🔗\nhttps://meli.la/2jduWHj\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/ItPNFoCeqsa1sEUTHBoS4svxKOWhNBZH0xe32I3uFxpTXjhR5D5xhyZIDEDXHLrzJiggry2d8Yw0c46QXqtM1nh49nZsaw55i4GYiiH0ydgbI73oYt49lc9VdUX9OuIh5ecOlPKhSFfHZvdZZ1aQOGaFQjt85w5ZDkWRBQiYczj3j6QAkTxE0DeW43TZgqqmM4Part4ntLcdh7zYtNQ4_gFzLYa9vzgtEv6_CkKAMsUVBfRxMXDCGIau-AndIHFh-lmX75pwVAAsHvSd0brwkGu-ZGUIplGUPc-IksVnGq5Nh0BqrGW_l_bxezaKQDDwCo-knIgDHoD81iStjr-DmQ.jpg"
-      },
-      "quando": "2026-12-26T22:30:27.709171+00:00"
-    },
-    {
-      "dados": {
         "nome": "Controle GameSir Nova Lite Bluetooth e Sem Fio 2.4G Cinza",
         "preco_de": null,
         "preco_por": 147.69,
@@ -1570,6 +1546,26 @@
     },
     {
       "dados": {
+        "nome": "TP-Link Tapo C510W Câmera de Segurança Wi-Fi Externa 2K 3MP",
+        "preco_de": null,
+        "preco_por": 220.2,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H62Z5QWK",
+      "loja": "amazon",
+      "dado": "B0H62Z5QWK",
+      "msg": {
+        "id": 75836,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTP-Link Tapo C510W Câmera de Segurança Wi-Fi Externa 2K 3MP\nR$ 220,20\nhttps://www.amazon.com.br/dp/B0H62Z5QWK?tag=bsc034-20\nVIGIE O QUINTAL DE QUALQUER CANTO PELO CELULAR\nDomingou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/THAicSQRqZHCxrpUQQfestiPhgT4wRV-1ZZgK_EzpATbD0GL6ftXQL_drCWOTdvZGcJcbeYHk1nveYz5vgCRqdeOlPZKVZoINONtIwVnKU_-yr3OrqKPNW1NkrVcT8vb96-y3dmej17_3xX3e0w__ZdzWmmi_7buvB11JxyDoH8hfL_CjIF57q-gb5HZj5PaQbgaCYDDV3crZrEuXAjAlG9vOKv0MH0C0854wRiFU6pCr_L7mnUgWKt93tD92fZoAzSlRx_bXot9dkXY0rDg0qp2uN67E83xbv8UsWO4Bjd7w1-gwJj35mqSEH_VTwFSLVrwrrPRS9Be0nkl7gquJg.jpg"
+      },
+      "quando": "2026-12-27T04:40:26.547996+00:00"
+    },
+    {
+      "dados": {
         "nome": "EUCERIN Creme de Olhos Clareador de Olheiras 15ml Anti-Pigment",
         "preco_de": null,
         "preco_por": 152.91,
@@ -1867,7 +1863,6 @@
     "ml:MLB61653700": "2026-12-26T19:50:19.260636+00:00",
     "ml:MLB21030521": "2026-12-25T15:10:22.612928+00:00",
     "ml:MLB59660744": "2026-12-27T03:30:21.607580+00:00",
-    "ml:MLB79391475": "2026-12-20T04:40:33.637331+00:00",
     "amazon:B0CMQW497D": "2026-12-20T09:00:27.807060+00:00",
     "ml:MLB47090831": "2026-12-20T09:20:32.586837+00:00",
     "ml:MLB22897142": "2026-12-20T09:40:20.211040+00:00",
