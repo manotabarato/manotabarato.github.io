@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16584,
+    "achadosdotb": 16586,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46939,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510146,
+    "ofertasdodia": 510151,
     "cupomorg": 612,
-    "tudonapromo": 116509,
-    "promodeal": 75936,
+    "tudonapromo": 116513,
+    "promodeal": 75937,
     "grupotempromo": 241574,
-    "grupodepromocoes1": 206906,
-    "lobaopromo": 233174
+    "grupodepromocoes1": 206910,
+    "lobaopromo": 233175
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -62,7 +62,6 @@
     "ml:MLB-4160515655": "2026-12-24T03:00:24.872110+00:00",
     "ml:MLB21030521": "2026-12-23T14:00:49.407062+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
-    "ml:MLB68828807": "2026-12-20T18:00:25.040505+00:00",
     "ml:MLBU3974739496": "2026-12-20T18:20:39.845424+00:00",
     "shopee:45015513856": "2026-12-20T18:40:21.638854+00:00",
     "shopee:45468100867": "2026-12-20T19:20:21.865614+00:00",
@@ -287,8 +286,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2161,
-      "aprovadas": 685,
+      "lidas": 2163,
+      "aprovadas": 686,
       "postadas": 10
     },
     "nerdofertas": {
@@ -317,20 +316,20 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6963,
-      "aprovadas": 4122,
+      "lidas": 6966,
+      "aprovadas": 4124,
       "postadas": 230
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2718,
-      "aprovadas": 763,
+      "lidas": 2722,
+      "aprovadas": 766,
       "postadas": 27
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6200,
-      "aprovadas": 3556,
+      "lidas": 6201,
+      "aprovadas": 3557,
       "postadas": 40
     },
     "grupotempromo": {
@@ -341,14 +340,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6784,
-      "aprovadas": 3680,
+      "lidas": 6788,
+      "aprovadas": 3683,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9528,
-      "aprovadas": 4878,
+      "lidas": 9529,
+      "aprovadas": 4879,
       "postadas": 312
     }
   },
@@ -830,6 +829,29 @@
     },
     {
       "dados": {
+        "nome": "Conjunto Feminino Academia Top Short Duplo Cintura Alta (várias cores)",
+        "preco_de": 130.0,
+        "preco_por": 73.0,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3403422547",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-feminino-academia-top-short-duplo-cintura-alta",
+        "MLB-3403422547"
+      ],
+      "msg": {
+        "id": 116512,
+        "canal": "tudonapromo",
+        "texto": "É O TOP + SHORTS\nConjunto Feminino Academia Top Short Duplo Cintura Alta (várias cores)\n💵\nDe R$130 por R$73\n🛒\nhttps://meli.la/2oRA24b",
+        "foto": "https://cdn1.telesco.pe/file/MmMVff4IPmMe1kVbQM4qDYcJhBI0Qeg_4s0ZlnCic2c9l1gM2mEs5c4b65q-wtk2IaAlFNxXZ5tkOb-_Lq9DBxJCNaBGduaiH4n7fC7de6fDVrJaD_Oz2sQS7nKcPhPCq0OxByKexSzsjUnadc8Yp7FLzPtm2xZxowJ3QYuXQcqjkF-edy4hWuYVtBPduj4AEs8nDDfy_Tp79cyzsQgm6KvWPKcnL8zJw5-YLT1K_ocYzND7uJqlY5Tvq7F09jf5805e4vEwceDaevcnDHPhznndQMGMb1pVLu9KLPAiofOT8_0iFBzJ9KTc9AJIrjnZfzcMAVtM56DaLaSjfFc7yg.jpg"
+      },
+      "quando": "2026-12-27T18:00:21.710855+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Pré Treino Hórus + Creatina 7 Belo",
         "preco_de": 229.0,
         "preco_por": 102.0,
@@ -1307,29 +1329,6 @@
     },
     {
       "dados": {
-        "nome": "Conjunto Academia Short",
-        "preco_de": 130.0,
-        "preco_por": 62.0,
-        "desconto": 52,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3403422547",
-      "loja": "mercadolivre",
-      "dado": [
-        "conjunto-feminino-academia-top-short-duplo-cintura-alta",
-        "MLB-3403422547"
-      ],
-      "msg": {
-        "id": 510143,
-        "canal": "ofertasdodia",
-        "texto": "💥\nConjunto Academia Short\n❌\nDe: R$130,00\n🟡\nPreço comum. Já esteve R$62,00 em dez\n✅\nPor: R$73,00\n🔻\n44% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/25bJjyo\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/YAcEYvJ_1HYHbowDRTWodzl0mo0e5DVv-lTj1D7GXYnUSBgxfhleAEJS-6YXcaQwJ00nsMsM0LGLnnHveB4pfHau3cxrGSQXyiw7mQskP9EawaEP0ZM3iC-n9hsRDvdA8ooPkuo-5sCJKoy5Lkt2n8l2Bz0fYJOYhVZemFMD4QHb-Xk8B5yQJ8bWUHDaVhQpSiYAPLLUveNfPTnJ4agrUe2T-L2HIZ-by0sAed9YjUe2QeNriY3-pYyDsamGQmqAX-zK06RrQUWcT8s-UUIQ7_J4hfFIq95ldmUxsT5FK2A2DSKP-Mn7d5CH1aFDBjIXht1xFjn5_2bdeh9wMMywGg.jpg"
-      },
-      "quando": "2026-12-27T17:50:18.362130+00:00"
-    },
-    {
-      "dados": {
         "nome": "JBL Quantum 100M2: Som Profissional para Gamers",
         "preco_de": 219.0,
         "preco_por": 149.0,
@@ -1390,6 +1389,26 @@
         "foto": "https://cdn1.telesco.pe/file/USJ8723CQ5pk_zCa05x_VudowhYSj8LKK_bzRmZ52nW42VTYhMGfUTIV6g5VLpz_IIzREuCK29FS9XrlqDxx-JYNua5IzGvExPjPxJnOPnQ6vTrwKBFgz-hlOU99BXJx-q4zdNAqCyuRZyjLUQ2ECuigE8xwOiOYQ8QPWZYJYRTGEUDSd7bYI8UCcMvfbwYgp36gUA4zxld68yNTzPyQV3l98O1VfnW2W4LZCkNA-8kXCesC_YS8ZuWnuA_JOL06x0B3Ezn1vGfka-lzU4iv839Ck1UkFgrmjyT35j47NKhmp3DjJCag5kg_JQIEOMLaChGkHa1nFCgUulOTHu_m8g.jpg"
       },
       "quando": "2026-12-27T17:30:41.729290+00:00"
+    },
+    {
+      "dados": {
+        "nome": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml",
+        "preco_de": 50.0,
+        "preco_por": 20.54,
+        "desconto": 59,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BD6755LC",
+      "loja": "amazon",
+      "dado": "B0BD6755LC",
+      "msg": {
+        "id": 510150,
+        "canal": "ofertasdodia",
+        "texto": "💥\nNIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml\n❌\nDe: R$50,00\n🟡\nPreço comum. Já esteve R$20,54 em dez\n✅\nPor: R$22,00\n🔻\n56% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0h35rhxc\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/UGg79y8WPWBzs2lwbqLUL6sO0IvM-bfjAf26eaNWvf1L8P6V8mfUxRK33-areY4ER4dbOGv_gKDBdVwQyzqJv1qwwbacOajDLXHVegxPcg4sCKsE-1OjXEJQ_HlLDpgv3ajRKByneqfLqpG34GNzfqbwEEx2b3yTTp4kTV4-y4V9wrfpfgf8sT-_s3O9mDjyrHIFAgt5AOqZ52GPuiMeGXJPyyuDAjJcNS95ZNU5IJacoA6RubD5Uw201Wu5IKZ4hogovDf3hAMoQlnrfbv7StWwbxxx3NbJcED3YOlEajvKBfL-HfMEI7RVgvlWxDYdi5rTE5NJyIH4IxRTmTlDeg.jpg"
+      },
+      "quando": "2026-12-27T18:00:21.710855+00:00"
     },
     {
       "dados": {
@@ -1944,29 +1963,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-        "preco_de": 99.0,
-        "preco_por": 58.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4689433023",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra",
-        "MLB-4689433023"
-      ],
-      "msg": {
-        "id": 116509,
-        "canal": "tudonapromo",
-        "texto": "VOLTOU A CUECA POLO WEAR\nKit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra\n💵\nDe R$99 por R$58\n🛒\nhttps://meli.la/14aX4Cm",
-        "foto": "https://cdn1.telesco.pe/file/kPd0B2SK00KmPphZ5jBEfzuzpsNVuG-XXnrCm7v-kWRsqToc_m50YU-8IDOw2ihORhU9JG5suFvwkfwB1eVHTZ2MP-H34S5xqJuZpjlpBvCAcPnQ_0iM5dD2TXLnLTK_5sEFuCgZtUNH2aDXv9M1KKMROsxlbiKmrC_lWoD6csIVMCkBz2pW2Gv2sYGkzpOQSIi3LwBU_4Kad7fIMcThzo-bJxFsQisuGtWtutHhP7Mp26fL2JKExUjI8vxuDTALzb1vjNQ7NVokAXBfZfN3zr_antoZrliYxiao2AsvhIiNF1QCS-9u9ViDtg6_hsPpij2NPSTyBjllO62VQXrKOg.jpg"
-      },
-      "quando": "2026-12-27T17:50:18.362130+00:00"
-    },
-    {
-      "dados": {
         "nome": "Bota Botina Chelsea Masculina Country Couro Palmilhas De Gel",
         "preco_de": 163.0,
         "preco_por": 81.0,
@@ -2250,7 +2246,6 @@
     "ml:MLB21030521": "2026-12-25T15:10:22.612928+00:00",
     "ml:MLB59660744": "2026-12-27T03:30:21.607580+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
-    "ml:MLB68828807": "2026-12-20T18:00:25.040505+00:00",
     "ml:MLBU3974739496": "2026-12-20T18:20:39.845424+00:00",
     "shopee:45015513856": "2026-12-20T18:40:21.638854+00:00",
     "shopee:45468100867": "2026-12-20T19:20:21.865614+00:00",
