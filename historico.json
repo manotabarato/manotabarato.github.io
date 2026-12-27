@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16569,
+    "achadosdotb": 16570,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46937,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510012,
+    "ofertasdodia": 510016,
     "cupomorg": 612,
     "tudonapromo": 116494,
-    "promodeal": 75897,
-    "grupotempromo": 241533,
-    "grupodepromocoes1": 206797,
-    "lobaopromo": 233090
+    "promodeal": 75898,
+    "grupotempromo": 241540,
+    "grupodepromocoes1": 206803,
+    "lobaopromo": 233102
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -63,7 +63,6 @@
     "ml:MLB-4160515655": "2026-12-24T03:00:24.872110+00:00",
     "ml:MLB21030521": "2026-12-23T14:00:49.407062+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
-    "shopee:58250059775": "2026-12-20T14:20:18.581605+00:00",
     "ml:MLB65007277": "2026-12-20T14:40:39.125164+00:00",
     "amazon:B0H1XGM2TT": "2026-12-20T15:00:23.302306+00:00",
     "ml:MLBU3919853069": "2026-12-20T15:20:22.584304+00:00",
@@ -297,7 +296,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2146,
+      "lidas": 2147,
       "aprovadas": 682,
       "postadas": 10
     },
@@ -327,8 +326,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6849,
-      "aprovadas": 4049,
+      "lidas": 6853,
+      "aprovadas": 4053,
       "postadas": 230
     },
     "tudonapromo": {
@@ -339,26 +338,26 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6161,
-      "aprovadas": 3530,
+      "lidas": 6162,
+      "aprovadas": 3531,
       "postadas": 40
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2675,
-      "aprovadas": 1335,
+      "lidas": 2682,
+      "aprovadas": 1339,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6675,
-      "aprovadas": 3614,
+      "lidas": 6681,
+      "aprovadas": 3618,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9444,
-      "aprovadas": 4820,
+      "lidas": 9456,
+      "aprovadas": 4829,
       "postadas": 312
     }
   },
@@ -378,6 +377,52 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Mochila Notebook Masculina 17 Polegadas",
+        "preco_de": 300.0,
+        "preco_por": 117.0,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB45424163",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-notebook-masculina-17-polegadas-mochila-escolar-mochila-masculina-50l-grande-capacidade-para-viagem-adulto-trabalho-faculdade-yorepek-preto-liso",
+        "MLB45424163"
+      ],
+      "msg": {
+        "id": 233100,
+        "canal": "lobaopromo",
+        "texto": "NÃO VAI TE DEIXAR NA MÃO\n🎒\nMochila Notebook Masculina 17 Polegadas\n💵\nDe R$ 300 por R$ 117 (-61%)\n👉\nhttps://meli.la/2SKsCad",
+        "foto": "https://cdn1.telesco.pe/file/lpzc5MCOUd57An3UnaGfFW7LEOPJxRHQwzPkA-ZGZIXVw7MpZ0qieDSlTGmDuSZmMx6I6OBwndXqJjQZJUz9Wvkm8Kov9yJXdVN7z0Mc-9-QuI5GoIoxE6FImRpU3MmUUx3blP9-t0BmcD4_ib9eAdUjGSxJ05GDNUQnVog5gC7-YA9YTO-AZh1_BDzVJzMwYItw_j3cf63ubPFw8jZc-HgdALJ_LGu85qQ6pwM3fnDnHvJzaDU9PBmyZ4A58V2FsmMYMKpMeCosPLIGoLsccXsSx2tqVViW_FcKz7yt6nr93a6PUfsxJfUX6JgEHmdc2aiUGICvT7DRDfFCwaKDDg.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Martelete Perfurador Rompedor Gbh-28d Sds-plus Pesado",
+        "preco_de": 1499.0,
+        "preco_por": 567.0,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5512493023",
+      "loja": "mercadolivre",
+      "dado": [
+        "martelete-perfurador-rompedor-gbh-28d-sds-plus-pesado",
+        "MLBU5512493023"
+      ],
+      "msg": {
+        "id": 233098,
+        "canal": "lobaopromo",
+        "texto": "ESSE TEM POTÊNCIA\n🔫\nMartelete Perfurador Rompedor Gbh-28d Sds-plus Pesado\n💵\nDe R$ 1.499 por R$ 567 (-62%)\n👉\nhttps://meli.la/2vLv8h3",
+        "foto": "https://cdn1.telesco.pe/file/CQ7xi98lNFtHTpKG4OcHzQge_e5yrNPTY3jCns7xufEtZp1qbMVTOVudCHquLvhvQRS_TMhZeZmdCAmMDVfKq663_z8G4Xtgja_yzQwQL4kGE2g__ime557wuOTVKIRvkGfpdqfSbhSc3llevafIvtg6OIWGEDpvFB5VqZrQk0N7Yi8ZYsBIFBW0rxyzxDpjniItKcs5-_tHuHbgsKcV-QSuwUwRh7AfZv_y0xAv21UzjDv4YYKWbSDaLC9_I7GHhwIHTYUjjkH0npeWtB8XPg6qMbcRRn2hqfH_w6t8rTV8NMUGgnVPSicl9P9orbGlJPA6YWqu6JSjSszF_Mz0_A.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
     {
       "dados": {
         "nome": "Kit 3 Shorts Feminina Tactel Elastano Treino Praiab Academia",
@@ -730,6 +775,49 @@
         "foto": "https://cdn1.telesco.pe/file/jhoVJZ5RD9machKWaKTdAYxcDHou_d5W1WgQjGOusz8qjzt-OXAnZO2fi06fiXRphp5hhj4i3hMQ-RCn0p0FP_tyVByonS-41yxqcJMFoMklWObIYHdi3raAhIu9JgwfzJquFIAA27yZm9Fu6vZ9a0MdpT8wBSHSGwXZYO51Boyli_vJ7YRUk8Qf3c1pPeewIX0X4THQm7-7749YGrJGuSuMCEm99kwB2lgsvzi0GcllV4mPz6_Fox_UXljs_H2i7gj1WpW8Kc4uFWRONcCmBfJPbiZGcej4AQlsXAugIwIXj0ZtkYGRrIDWy7nvlma3qdmRhqeeuVBhhzWMrkVK_g.jpg"
       },
       "quando": "2026-12-27T14:00:23.450199+00:00"
+    },
+    {
+      "dados": {
+        "nome": "aquele que já tá com a tira pendurada",
+        "preco_de": 78.99,
+        "preco_por": 34.99,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:56768774958",
+      "loja": "shopee",
+      "dado": [
+        "908041635",
+        "56768774958"
+      ],
+      "msg": {
+        "id": 233102,
+        "canal": "lobaopromo",
+        "texto": "TÁ NA HORA DE APOSENTAR O SEU\n🩴\naquele que já tá com a tira pendurada\nChinelo Havaianas Slim Tira Fina\n💵\nDe R$ 78,99 por R$ 34,99 (-56%)\n👉\nhttps://s.shopee.com.br/50bjYF8ljw?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/Cz_DqJNKs_297E0a5231NocZ8W-zSId7zxBEwbtbSjj89OmUVhi8Odx_bxpOqyArUY80lxQfXDK7Clz9s-2W45UtZOHlxDd2inVeD8CIkcjp3b_tjPuRysHi321_z2Sx4HhCzOWfHglG6WswbA7syFrX6uv0xqagYGr80Vwr9I_Sui-7gWePnJ4PWqKHmInVDr4LAbwUU2OXrfWeZrLSKpUf2r0PQNyHv6JHcvybZcxv42czmSV3PaHJdaLCGf2lOKaUHd3ZC43sAwEeodmya5WiZa2cXLJcC_6iVB_2Bb5jk5Eupgs18gFWOevG9G077TWjRON1tqVuY5LbhNUsCA.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carregador Sem Fio 4 em 1 Basike - Carregador por Indução 15W",
+        "preco_de": null,
+        "preco_por": 161.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G2S2VV2G",
+      "loja": "amazon",
+      "dado": "B0G2S2VV2G",
+      "msg": {
+        "id": 206799,
+        "canal": "grupodepromocoes1",
+        "texto": "ADEUS NINHO DE FIOS NA CABECEIRA DA CAMA\nCarregador Sem Fio 4 em 1 Basike - Carregador por Indução 15W\nPor R$ 161 no pix\n💥\nLoja Oficial Amazon:\nhttps://cacadordelinks.com.br/p/oiheek2k\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/HaQ8-i4tpC1nCw8aJ5JqlEv0h9eHZElUrOejYViNUCg0vv7qGkbG-M1hyEg-mXBiAkT_wi8l7vjBgWZXR84UwMfo3SAqOLrzxW39a7vgVbtJ75v_E2XjzyAGXAFrLg8ytCUeML3_n7JnRUyQvLFGKhz2lQII27FmcIJgf-pYcAgNx4O6oMrmkZNx_tax9sIZ9wIElI9mMiNzczevTb_tg7IQ20ysYrPY6S_Rwc87o0TGkMzX0ZXM3oqhUi2jaK5-KlGhSdf64aqGewYlNixUqC9xmCdB5zNI4W9YUeEo1ec0s-Qb3JrajoNpLDgVwCcpzX98hi7HAb5TZztkxk0ZSQ.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
     },
     {
       "dados": {
@@ -1252,6 +1340,29 @@
     },
     {
       "dados": {
+        "nome": "Siáge Nutri Acid.complex Sh + Cd + Óleo Em Creme 30ml",
+        "preco_de": 149.0,
+        "preco_por": 66.0,
+        "desconto": 56,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2112696259",
+      "loja": "mercadolivre",
+      "dado": [
+        "siage-nutri-acidcomplex-sh-cd-oleo-em-creme-30ml",
+        "MLB2112696259"
+      ],
+      "msg": {
+        "id": 510013,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSiáge Nutri Acid.complex Sh + Cd + Óleo Em Creme 30ml\n❌\nDe: R$149,00\n✅\nPor: R$66,00\n🔻\n56% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2e92Mjd\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/FHDXoF4PbzynLscMhyPdAaIRBYmZBWkPuKUt95kXgWmOlRWKXle391BmbPzB4IlX0pcYWD2Bb1yKfRMpovy5uQdAMhC3mp-mVl1x_NTmzdIEiAe29VgifBEddNepfkKkU0QyW1YiIAVMEk7savZ4tNCRCk90WoJ2S1DX7VIUZqlMsU1NxXMHc9gp6DyFJwAwDl2zM24s7EP06DrWHb7mSTHGxM43JI3I5CnH_YJWUqzwd1A3h_iJRRV5XJW1l0rGd-smYyVGIM6TI5nfBVBB8Bc9PS2iAlILiPtrBAJKqP9n0mic4r6piWZ_LTVI9PAzSWHEYuG3cx5WTtL1bGGpQw.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 3 Unidades Caixa Organizadora 95 Litros Preta Injeplastec 95 Litros Com Travas Rodinhas e Alça",
         "preco_de": 412.72,
         "preco_por": 208.49,
@@ -1582,6 +1693,26 @@
     },
     {
       "dados": {
+        "nome": "Puravida Ômega 3 Pulse EPA DHA MEG-3",
+        "preco_de": 169.97,
+        "preco_por": 103.98,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0G2SWMYMV",
+      "loja": "amazon",
+      "dado": "B0G2SWMYMV",
+      "msg": {
+        "id": 510014,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPuravida Ômega 3 Pulse EPA DHA MEG-3\n®\n+ Coenzima Q10 60 Cápsulas\n❌\nDe: R$169,97\n✅\nPor: R$103,98\n🔻\n39% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00LkkrX3\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/YdtMmtvxnbWN-oPNvKL8-kj_emTk7BagFJFY6rfLWY94maoxS6IvRGfs8F52-GkKuh8n1KFQuwzDEiLyeMHWMotTUegy9MJzHdF4RjM9YwSiSuFXKwl4KvUopAI-kt7Uz2xsJ8OS2ladX9OYNwCithzvDI7TcmdAEBCaBT8ey5fNa7S3kB2lH8l9IED8gVQ3IHBEKdXIq_OAkqqJJUeY-pKjeDRvV0Nq_N4XH3Dd3zuSapRO-QisU0DlqE93TQfbZt0YLYYnirIeWtcfqPZRBUu5XhfeOxwW8u0hC7EVPPyiZ1cD0iYeDYHbNT2QOeUqySjiDjFZpggFP9uRtvbyLA.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
+    {
+      "dados": {
         "nome": "Hidrabene Protetor facial Solar FPS 70 Toque Seco Antissinais Clareia a pele 50g",
         "preco_de": 59.0,
         "preco_por": 28.0,
@@ -1817,6 +1948,29 @@
     },
     {
       "dados": {
+        "nome": "Conjunto Panelas Antiaderente 10 Peças Com Tampa De Vidro",
+        "preco_de": 300.0,
+        "preco_por": 172.0,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4009700791",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-panelas-antiaderente-10-pecas-com-tampa-de-vidro",
+        "MLBU4009700791"
+      ],
+      "msg": {
+        "id": 233094,
+        "canal": "lobaopromo",
+        "texto": "PANELA NOVA QUIE FAZ COMIDA BOA\n🍲\nConjunto Panelas Antiaderente 10 Peças Com Tampa De Vidro\n💵\nDe R$ 300 por R$ 172 (-43%)\n👉\nhttps://meli.la/23f6MjF",
+        "foto": "https://cdn1.telesco.pe/file/hquqX_IEQ_71IfutyF110POBjQ8eqp63DpQuIWbMXGf9cVsl4WmhUlQEHhrHv1jYF-b7bpn6h42yPuORsv1IH0f9gcp20aeG2d1uezg1AiJ_Uv2BVf_yOOQqhdLVCpV-SPCmQELv7-HI59-Xz-MO38AEEZ_GIE3H-sCzWncjyEbM50RhtU9Lq2HiY_6PzieEtncIr7TMudoO9butTPH3DVOpyXWjWEByDpCqQLYgSpLDsQFEFE99XGdWDb0tQGKhk17vbzraB-sQWhdxygSmc7KTwIRzguu0s2RDUCTduTXiyIsYHsD-s8Ww-qZU8v_zLgSuH7MCUofkZAKW2jAIEw.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 3 Bermuda Mauricinho Masculina Tactel Esportiva Verao",
         "preco_de": null,
         "preco_por": 76.53,
@@ -1929,6 +2083,29 @@
     },
     {
       "dados": {
+        "nome": "Fonte De Água De Aço Inoxidável Para Gatos E Cãe 3l Newpet",
+        "preco_de": 199.0,
+        "preco_por": 116.0,
+        "desconto": 42,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB53210095",
+      "loja": "mercadolivre",
+      "dado": [
+        "fonte-de-agua-de-aco-inoxidavel-para-gatos-e-cae-3l-newpet",
+        "MLB53210095"
+      ],
+      "msg": {
+        "id": 233095,
+        "canal": "lobaopromo",
+        "texto": "SEU PET PRECISA NESSE CALOR\n💧\nFonte De Água De Aço Inoxidável Para Gatos E Cãe 3l Newpet\n💵\nDe R$ 199 por R$ 116 (-42%)\n👉\nhttps://meli.la/1zQGtzC",
+        "foto": "https://cdn1.telesco.pe/file/eAPLwBqfoiZn5VcYMFbgLuwlNy6BoAwkjfN9gp21mHUhoujM3PXpI50mwtWgYZISKrsZXGzjLJM4ma9av78iJw_NGj5zIx1X4ICTUYmL68fcc9-M9ojC2EDJ7VAq47krPain5joDaIn4WI40FYpYCBgEmhFz2uaK3vlSfjcPjcWmF-7-gR-3Ddc-gK0L91O5W3afQflWGEa_3bxTIaRxeO12i52bsuIkoH3r2ISCIOu-5fa-nRz78chN8l4xy5NXp1HfRqGZxCqk1rCrJ1oXnjrei2JiBHy1KCmbV6AeOFMt2p7CuPmkRm3tEuKqlzE2Z3pQtSBg8TPqhA_mI1FVYQ.jpg"
+      },
+      "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Alfaiataria Wide Leg Social (10 cores)",
         "preco_de": 73.0,
         "preco_por": 41.0,
@@ -1949,190 +2126,6 @@
         "foto": "https://cdn1.telesco.pe/file/kjVWOiQlIalnIVB0YmiJo_FzhZRQhhQsrz6VuS56GOt2W51MuWUxQXGIi-rfzrp6ZwYAB2hmcBMV2XXrdaje_Nrk9SgrOo5DIWnr5gVD_GOdLcsFSwmat9Ex5sXcg1CaSl7y4KePOz5Xk7sqjEHyoaYSQhSZ0iI7tV_DdXAuDrLzWJv4rDkz5i1S_lsA5Dzj3q_58WurrY5QAbdwEd6tnx9CT-QfkLyWT0zrMN8XYqJFsRrj0BlChyQprFTjfBaQmOKGMBlPEVikQymY7DgfcYV951xEsTWxePoQjV6HbK2rEqdghqFZNU1j536XrHknOE5deFCdDM3aU_mGmm2iQw.jpg"
       },
       "quando": "2026-12-27T13:20:22.953283+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Óculos Esportivo de Sol Uv400 (5 cores)",
-        "preco_de": null,
-        "preco_por": 39.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5517871570",
-      "loja": "mercadolivre",
-      "dado": [
-        "oculos-esportivo-de-sol-ciclismo-corrida-beach-tennis-uv400",
-        "MLB-5517871570"
-      ],
-      "msg": {
-        "id": 116489,
-        "canal": "tudonapromo",
-        "texto": "SOL TÁ TÃO QUENTE QUE DAQUI A POUCO VÃO TER QUE CRIAR A PROTEÇÃO UV 5000\nÓculos Esportivo de Sol Uv400 (5 cores)\n💵\nR$39\n🛒\nhttps://meli.la/22UwCQf",
-        "foto": "https://cdn1.telesco.pe/file/Sy8qD_M7CFPTSon8vV1MyAF-yJ5dHw4x-lqXSRAtNkbcW_BUPMbf9jLllBFbFrQY1y2aVW7kB0ag7S3BCSVzP61luPg8N_lDadQxgigjKg7Y8AA1pQ4DSnUrav89hHBwhucy4jKfBjFXnRg2d5KCXJWWR1cAPM9AI9v_OncjDn2orUfKiaWYXbwov-Mjbi0-OB85iI_G-FWFKVTNTY4ng7xanIaLPYBwlRQVW8KSyH6GPM5znXeQTY033jQRHBeOeBt6LlTV1DP34pnouHUMBZIAuWjhMrZdce6tiFaGQMHgYO_DYf3Dw2D7Y57gPkHXjswawC7zDT5tjM5lrQzv7g.jpg"
-      },
-      "quando": "2026-12-27T13:30:26.091560+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Amplificador de Fone de Ouvido Profissional Vedo VD8000 com 8 Canais",
-        "preco_de": null,
-        "preco_por": 611.1,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB64888551",
-      "loja": "mercadolivre",
-      "dado": [
-        "amplificador-de-fone-de-ouvido-profissional-vedo-vd8000-v-com-8-canais-estereo",
-        "MLB64888551"
-      ],
-      "msg": {
-        "id": 75852,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nAmplificador de Fone de Ouvido Profissional Vedo VD8000 com 8 Canais\nR$ 611,10\nhttps://meli.la/2jZtV2d\nSOM DO FONE COM MAIS VOLUME NO SEU ESTÚDIO\nDomingou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/JmHyd93QUHaae7hMJyQE3qiSeybO-bgoETM3k7YY4JXBUyfpcfo6NlDgEJY53UTfER0bTNUqxRp-XDsgVcyV1OXy_FUVmBWAQcuTRImufYm2dwnc0lwn_uGgjWcZzDr-FQ263J6INr9yA1QwDeQi5uPsZPaDwltaiSx50HC5CuLjm_AeGGle_NKrWoA4p0RGJ6HCstf9zW0yBe1KiwdYVgPAL-Ks7kJ3kJHjMdfpeg8lUTqujg0WNwwpTGXpQHXUL9sd1Nsv66LWNMImgYZ6l4koM_kwiihTx_rnZ67ouQYQdigf83LXP2ErfXlH8kiEDa3JjxHsm9qGRDOxKY6jgQ.jpg"
-      },
-      "quando": "2026-12-27T11:20:23.153235+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Aspirador de Pó e Água Profissional WAP GTW 20 1600W",
-        "preco_de": 625.9,
-        "preco_por": 346.41,
-        "desconto": 45,
-        "cupom": "MELIL9",
-        "descricao": null
-      },
-      "chave": "ml:MLB15826088",
-      "loja": "mercadolivre",
-      "dado": [
-        "aspirador-de-po-e-agua-profissional-wap-gtw-20-1600w",
-        "MLB15826088"
-      ],
-      "msg": {
-        "id": 233054,
-        "canal": "lobaopromo",
-        "texto": "GRAU DE PROFISSIONAL NUM PREÇO NADA PROFISSIONAL\n🧹\nAspirador de Pó e Água Profissional WAP GTW 20 1600W\n💵\nDe R$ 625,90 por R$ 346,41 (-45%)\n🎟️\nResgate o cupom:\nMELIL9\n👉\nhttps://meli.la/2xgPQhJ",
-        "foto": "https://cdn1.telesco.pe/file/UyZJY22ICI6eW32M-Xtov3zi2qy9EmKXsZDvg5fOOdqMS85gb7r5DBzYpOKG3bbzPoZk2GrQBD4vruuw4Ecn2igKKyvSoN16gGH0qPkgFKhnDbqz5zKNUb-3_nADAhyELAKcKj9116Gged7lYEwC1N1FgVdqOGczbMzns6coa-3Lr23KITO8GSYoZirWX00N_JvvaXlx2jydvB33dUHI9IF3dQDZYuK9Est18do3O2TzWx8BwlN2DdpGHHCHR1ckCrtmXr7cK0DVlV2b9bzhOeenwYB1wBL3oJvma-s3fGNPFCXVMsvqCBiLjj64YPwixMCO-G8TXBHO92kRjgk_rQ.jpg"
-      },
-      "quando": "2026-12-27T12:20:21.731429+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-        "preco_de": 110.0,
-        "preco_por": 62.0,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5396883034",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger",
-        "MLB-5396883034"
-      ],
-      "msg": {
-        "id": 233059,
-        "canal": "lobaopromo",
-        "texto": "WIDE LEG É NO ESTILO\n👖\nCalça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger\n💵\nDe R$ 110 por R$ 62 (-44%)\n👉\nhttps://meli.la/33mMUuu",
-        "foto": "https://cdn1.telesco.pe/file/d4DllnQVfK4NQpmOMR8-mH9Zk43hIzLneVmS-uDOTOxxd6ej9OMyUof3SKWe-d313G31XzTncPm_g_Yoz40h4QHrwZFWIy39PrqfGmyBD5jFeH_GZ1vUDv8nagivANSQ0AK2qlOtJQ5oFbspv1pvyycEsjE1c02uuaWQ1HC_Tlz-AUn0ML0pwLuy7EOhtWVy-I7Hv0TgRDIbodTA7P85ze_cNeU7lwpGjFURoiiZGhYtVg7M4zpDRLnwyBBNzu1WhLJbcPB4sVUeh7-DwkVquhV0fulDaETkI9PxO-MLk0u7BQ2pe5s9pooUjK6ch7cJ83Vo8-qa8d7SlBO4aqPnQw.jpg"
-      },
-      "quando": "2026-12-27T12:40:21.799197+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Massa Corrida Suvinil 25kg",
-        "preco_de": 132.0,
-        "preco_por": 78.0,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB26443632",
-      "loja": "mercadolivre",
-      "dado": [
-        "massa-corrida-suvinil-25kg",
-        "MLB26443632"
-      ],
-      "msg": {
-        "id": 116493,
-        "canal": "tudonapromo",
-        "texto": "REFORME SEU LAR\nMassa Corrida Suvinil 25kg\n💵\nDe R$132 por R$78\n🛒\nhttps://meli.la/1ZUQfSr",
-        "foto": "https://cdn1.telesco.pe/file/l9MGcrd6GWYNVWZI21iG_4Y5gjjaO5osBJfswZpie42sQqcGTgMMWcBazHWwVsYsRMPu_9jFp_2NefRfTSKY9ogVbL6D8nGBdeFUICmfWKZvRgVYKMdnTJFPU6FraY_Mt-lH9uOzoWTXFTafJ8Qkf1cEjrh9Sr_32UeARMzqBx0Qu1kYsJDazOoxnI533aoa3l36ojZWMzNkSTtGHeFF_53C0730DmRz_RihpyxxkRpWG-zMUtUPFYQ367jPu9LwSMsoCYDrbu-Wca4Y39Uz9cQBHrlkSKzNkzIZSmlFBa_YzqLm7eNj6TSgONNB9dGjEgKcKWWDpAPZkzzQy6T7CA.jpg"
-      },
-      "quando": "2026-12-27T13:50:20.755845+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Varal de Chão KONTUZ Portátil 3 Andares Dobrável",
-        "preco_de": null,
-        "preco_por": 71.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB39340139",
-      "loja": "mercadolivre",
-      "dado": [
-        "varal-de-chao-kontuz-portatil-com-3-andares-dobravel-para-roupas",
-        "MLB39340139"
-      ],
-      "msg": {
-        "id": 75896,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nVaral de Chão KONTUZ Portátil 3 Andares Dobrável\nR$ 71,00\nhttps://meli.la/2DWrZkv\n🎟️\nAplique o cupom de 5% OFF da loja\n_Pegue o cupom na página do produto antes de finalizar a compra._\nROUPA SECA MESMO NO APARTAMENTO\nÚltimo domingo do ano! Aproveite cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/W1WZpzUJnkNvZb5gLEcH-SQD-UigLO2XwLsrSzfPvGI6dHq1b7LF0u2jQOxuut6dt9kFUvjuLLy8_UL4Y8zBz0LZXyureRtd8hQvy2BFwjh6L3PhEgRWa6yuay5a_6io96uKTsOq4Apwc8Gr5v2QjGpfla5h3YbLERBy8ZY8ObFgf6e2dWumic5zBDYYxWo8A4Tj5Yyc06GfhhEzoO-kc2NyPe2TXPc9SKJy0PbGe74-X92tqoALnP-bzb4J6RSCBtms8YiuSb1qUEUUduYY9dbsFPMzlQB9I6D1fX_CRAOZ_chjXynJtCkUKBldFNIPb725EyRpEw6SxfYsKJnJ9w.jpg"
-      },
-      "quando": "2026-12-27T14:10:20.617461+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Loção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml",
-        "preco_de": 143.9,
-        "preco_por": 85.02,
-        "desconto": 41,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB21361292",
-      "loja": "mercadolivre",
-      "dado": [
-        "locao-hidratante-corporal-3-ceramidas-hidratacao-120h-cerave-473ml",
-        "MLB21361292"
-      ],
-      "msg": {
-        "id": 509981,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLoção Hidratante Corporal 3 Ceramidas Hidratação 120h CeraVe 473ml\n❌\nDe: R$143,90\n✅\nPor: R$85,02\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1JxJH1W\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/jNWHEZKpsbR9pzkeZ90XwxNA32X1KIkF3SfbWuNCMOpx1HD55mDHvhzLzDPszfnDYzGJwGz25-mYJpIiMoCrJZ2J-tcPdfCGIVUdFE2rUj530uVkKIrlS9xcOBlKcxHhOp4l1JZHwHzRNIoGw0GoC5iLt_7uxnG2m2zNJQq415o5hfzcdEpwPMki-rSATJctfymAWOAaiAX8qpUhlxhH2dSofHxbSiTwvUaYC1kIDwbiWA7aOD4b8IIiZlU6DxwX3iO3XxGOSXoNSKs1d8FA1KEyCD2T3Ai9refOfe3BPx1fTWuolYb4Yk_Mt5KrMqA3mO29N2_H8A7t4oAJCHA19w.jpg"
-      },
-      "quando": "2026-12-27T13:30:26.091560+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mochila Fila Cut Logo Letter",
-        "preco_de": null,
-        "preco_por": 99.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB54493908",
-      "loja": "mercadolivre",
-      "dado": [
-        "mochila-cut-logo-letter-fila",
-        "MLB54493908"
-      ],
-      "msg": {
-        "id": 75862,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMochila Fila Cut Logo Letter\nR$ 99,00\nhttps://meli.la/2hCFV2Q\n🎟️\nAplique o cupom de 25% OFF no anúncio\n_Pegue o cupom na página do produto antes de finalizar a compra._\nPRA LEVAR TUDO DO FUT SEM AMASSAR\nDomingou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/io8rq9fT6BeT5I1V3mpLb0vy2NqhB7CKUUgxXvgH_3s3Ou97HAIa5UthDxv6PwjtTa3jtn3xJKPEQDIDgKA_dvd_WfHEp94vc2vnX9egA1iUncbjpebxzA_EzsdPLogWqMSplHHQtAtGZHDo6pF-gtDLDnYN9BWrfqwPoiVUSTR40Q_p4v3lYX7h2lKe5gQn0rz2IN5qQ4cOXDtf0quZRbj4zcetpzFOARIfpI9C9KSelQRgTo87Nc40Iq1Us9lV2gv2R56Rz-2G9KCVgSrRyQL9Cl7YjVsRRws8Ftt4NH3fTzBqga-OkFWFe0LmE7TPxTw0FkNAMCOy2DxfqJpSdQ.jpg"
-      },
-      "quando": "2026-12-27T12:10:22.748869+00:00"
     }
   ],
   "fila_postados": [
@@ -2176,7 +2169,7 @@
   "engajamento_ultimo": "2026-12-19-12",
   "telegram_postados": {
     "ml:MLB-5792527808": "2026-12-25T22:20:17.442751+00:00",
-    "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
+    "ml:MLB-5408593708": "2026-12-27T14:20:22.811499+00:00",
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
     "ml:MLB-5532075156": "2026-12-24T19:20:23.653208+00:00",
     "ml:MLB19603205": "2026-12-22T01:00:47.271486+00:00",
@@ -2219,7 +2212,6 @@
     "ml:MLB21030521": "2026-12-25T15:10:22.612928+00:00",
     "ml:MLB59660744": "2026-12-27T03:30:21.607580+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
-    "shopee:58250059775": "2026-12-20T14:20:18.581605+00:00",
     "ml:MLB65007277": "2026-12-20T14:40:39.125164+00:00",
     "amazon:B0H1XGM2TT": "2026-12-20T15:00:23.302306+00:00",
     "ml:MLBU3919853069": "2026-12-20T15:20:22.584304+00:00",
@@ -2598,7 +2590,9 @@
     "amazon:B09SJT773X": "2026-12-27T13:30:26.091560+00:00",
     "amazon:B0GVKTYR7V": "2026-12-27T13:40:34.434019+00:00",
     "ml:MLB18604015": "2026-12-27T13:50:20.755845+00:00",
-    "ml:MLB76415022": "2026-12-27T14:10:20.617461+00:00"
+    "ml:MLB76415022": "2026-12-27T14:10:20.617461+00:00",
+    "ml:MLB45424163": "2026-12-27T14:20:22.811499+00:00",
+    "ml:MLBU5512493023": "2026-12-27T14:20:22.811499+00:00"
   },
   "threads_postadas": [
     "t01",
