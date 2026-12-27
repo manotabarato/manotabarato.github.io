@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16583,
+    "achadosdotb": 16584,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46939,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510133,
+    "ofertasdodia": 510139,
     "cupomorg": 612,
     "tudonapromo": 116507,
-    "promodeal": 75931,
+    "promodeal": 75933,
     "grupotempromo": 241574,
-    "grupodepromocoes1": 206900,
-    "lobaopromo": 233168
+    "grupodepromocoes1": 206905,
+    "lobaopromo": 233170
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -62,7 +62,6 @@
     "ml:MLB-4160515655": "2026-12-24T03:00:24.872110+00:00",
     "ml:MLB21030521": "2026-12-23T14:00:49.407062+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
-    "ml:MLBU4320538947": "2026-12-20T17:40:20.647275+00:00",
     "ml:MLB68828807": "2026-12-20T18:00:25.040505+00:00",
     "ml:MLBU3974739496": "2026-12-20T18:20:39.845424+00:00",
     "shopee:45015513856": "2026-12-20T18:40:21.638854+00:00",
@@ -288,7 +287,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2160,
+      "lidas": 2161,
       "aprovadas": 685,
       "postadas": 10
     },
@@ -318,8 +317,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6950,
-      "aprovadas": 4114,
+      "lidas": 6956,
+      "aprovadas": 4117,
       "postadas": 230
     },
     "tudonapromo": {
@@ -330,8 +329,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6195,
-      "aprovadas": 3551,
+      "lidas": 6197,
+      "aprovadas": 3553,
       "postadas": 40
     },
     "grupotempromo": {
@@ -342,14 +341,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6778,
-      "aprovadas": 3678,
+      "lidas": 6783,
+      "aprovadas": 3679,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9522,
-      "aprovadas": 4874,
+      "lidas": 9524,
+      "aprovadas": 4875,
       "postadas": 312
     }
   },
@@ -532,6 +531,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Sandrini Aero Rush",
+        "preco_de": 199.0,
+        "preco_por": 78.0,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5521660107",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-sandrini-aero-rush-academia-confortavel",
+        "MLBU5521660107"
+      ],
+      "msg": {
+        "id": 510134,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Sandrini Aero Rush\n❌\nDe: R$199,00\n✅\nPor: R$78,00\n🔻\n61% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ir5oyS\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/i_wWuYvRvx57kYTJTH1u2Rw32oZDSyGH-0RSmMFehBrizsGxBtB--wVeKoKFVrylabFvN3MrPApTEz3KUKIazR_cQe0d6S7cZbqCUjj5O0UNX7-eA_7PU_uOfybQDmgnosS4nHDiqegLq5C4wHoB3xy5TAuSt6iOK3WaEwte3eWWx7cLpmM978GyZulv0q4WZOAfTn4SuogN-AT9U76B0fJXiFqxYF6ckih94l_AdnYQu_VANGiNlXKobTbmSGFf67yhLTZqn4YQUk3_mT11NMGgpWfdoZgcx22JQLEkLy4Oy9hV5wArGUAWZxksWN-R47ttfDMWHk0zOlF29gFgkA.jpg"
+      },
+      "quando": "2026-12-27T17:40:21.219873+00:00"
+    },
+    {
+      "dados": {
         "nome": "Caixa de Som Speaker Philco Extreme 15W PBSE15",
         "preco_de": 199.83,
         "preco_por": 113.91,
@@ -621,26 +643,6 @@
         "foto": "https://cdn1.telesco.pe/file/CQ7xi98lNFtHTpKG4OcHzQge_e5yrNPTY3jCns7xufEtZp1qbMVTOVudCHquLvhvQRS_TMhZeZmdCAmMDVfKq663_z8G4Xtgja_yzQwQL4kGE2g__ime557wuOTVKIRvkGfpdqfSbhSc3llevafIvtg6OIWGEDpvFB5VqZrQk0N7Yi8ZYsBIFBW0rxyzxDpjniItKcs5-_tHuHbgsKcV-QSuwUwRh7AfZv_y0xAv21UzjDv4YYKWbSDaLC9_I7GHhwIHTYUjjkH0npeWtB8XPg6qMbcRRn2hqfH_w6t8rTV8NMUGgnVPSicl9P9orbGlJPA6YWqu6JSjSszF_Mz0_A.jpg"
       },
       "quando": "2026-12-27T14:20:22.811499+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Controle Gamer Redragon Saturn G807 USB",
-        "preco_de": null,
-        "preco_por": 85.8,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B075NP48NJ",
-      "loja": "amazon",
-      "dado": "B075NP48NJ",
-      "msg": {
-        "id": 75930,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nControle Gamer Redragon Saturn G807 USB\nR$ 85,80\nhttps://www.amazon.com.br/dp/B075NP48NJ?tag=bsc034-20\nSEU JOGO COM VIBRAÇÃO REAL\nAno acabando, descontos rolando! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/SMsAkLz48AdK4PQO4J_xUA2m5Ty8ESJxCd5RuhYXBp_79YTO8UoKk8aDFAk1RdFCXDtC88ZHgerJ_ehBTmOvIdnqWSQswerEB_5QZ8RcB1UZPmdkJogbdfDLjxs_bRwYvKhgB_3hQXJCQCFk6zP_B5FhKu2xuRZH9reLGtLp_EbspblFGBpvRpE9NMSw9JBnkvgB3RjtyXlBzM5vCL8uJdgNofbXENKsAi9PJFH8PdPkMboP6AMkKTsFwP35y5I_hSR3vRJT3oKq2Tq5l9tX5p8PLEMLj_JsbLJix4l81WWwiYV_6ldZ5Iyo6iaHPdwKLzVeiE1vmywAYhxHJXCDPw.jpg"
-      },
-      "quando": "2026-12-27T17:30:41.729290+00:00"
     },
     {
       "dados": {
@@ -1391,6 +1393,26 @@
     },
     {
       "dados": {
+        "nome": "Controle Gamer Redragon Saturn G807 USB",
+        "preco_de": null,
+        "preco_por": 85.8,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B075NP48NJ",
+      "loja": "amazon",
+      "dado": "B075NP48NJ",
+      "msg": {
+        "id": 75930,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nControle Gamer Redragon Saturn G807 USB\nR$ 85,80\nhttps://www.amazon.com.br/dp/B075NP48NJ?tag=bsc034-20\nSEU JOGO COM VIBRAÇÃO REAL\nAno acabando, descontos rolando! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/SMsAkLz48AdK4PQO4J_xUA2m5Ty8ESJxCd5RuhYXBp_79YTO8UoKk8aDFAk1RdFCXDtC88ZHgerJ_ehBTmOvIdnqWSQswerEB_5QZ8RcB1UZPmdkJogbdfDLjxs_bRwYvKhgB_3hQXJCQCFk6zP_B5FhKu2xuRZH9reLGtLp_EbspblFGBpvRpE9NMSw9JBnkvgB3RjtyXlBzM5vCL8uJdgNofbXENKsAi9PJFH8PdPkMboP6AMkKTsFwP35y5I_hSR3vRJT3oKq2Tq5l9tX5p8PLEMLj_JsbLJix4l81WWwiYV_6ldZ5Iyo6iaHPdwKLzVeiE1vmywAYhxHJXCDPw.jpg"
+      },
+      "quando": "2026-12-27T17:30:41.729290+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 2 Blusas Long Tapa Bumbum Academia Fitness Ref 43",
         "preco_de": 59.0,
         "preco_por": 36.0,
@@ -1830,6 +1852,29 @@
     },
     {
       "dados": {
+        "nome": "Bota Botina Chelsea Masculina Country Couro Palmilhas De Gel",
+        "preco_de": 163.0,
+        "preco_por": 81.0,
+        "desconto": 50,
+        "cupom": "MEUDESCONTO",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3887294367",
+      "loja": "mercadolivre",
+      "dado": [
+        "bota-botina-chelsea-masculina-country-couro-palmilhas-de-gel",
+        "MLB-3887294367"
+      ],
+      "msg": {
+        "id": 233169,
+        "canal": "lobaopromo",
+        "texto": "ALÔ GALERA DE COWBOY\nBota Botina Chelsea Masculina Country Couro Palmilhas De Gel\n💵\nDe R$ 163 por R$ 81 (-50%)\n🎟️\nCUPOM MEUDESCONTO OU PAGUEMENOS\n👉\nhttps://meli.la/2G5uSAv",
+        "foto": "https://cdn1.telesco.pe/file/ElFadX7FLZg2VFahGJetsyIwwpSJvSQU3e0ymdMdJYNGkrrjDRXHNa7bSqjqQoy2bS5zFZlTN3J--9U3CJeEJP2hEmh_8jbEXPjqcOpkYysW2qyJnndA10hbYtL0WgNQnV4JZiVNLCGfeZ5uLwo6jYcwELtpOMqe-B4vthZjQxsclX0TrKgDYveB-mh3MjtT9bkxksxBeyF_XXBVbV0ALgd-D9sWflOkkvXi0ZTwDehdOO5UbF1Ta-Hq2j2Zm30Ln1G-JAwGrZj8GWSnqXZA1kuWCpCFz6OA2THu9r6kz_h0h8wRbK37Jy2bfyYzVrQ1HTM6eGvMO4uhy_UGPIpW9A.jpg"
+      },
+      "quando": "2026-12-27T17:40:21.219873+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 6 Cuecas Boxer Polo Wear",
         "preco_de": 149.0,
         "preco_por": 47.0,
@@ -2031,6 +2076,26 @@
     },
     {
       "dados": {
+        "nome": "Headset Gamer Havit H2232d, RGB, com Microfone, Falante de 50mm",
+        "preco_de": null,
+        "preco_por": 83.69,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07N78G8GB",
+      "loja": "amazon",
+      "dado": "B07N78G8GB",
+      "msg": {
+        "id": 206782,
+        "canal": "grupodepromocoes1",
+        "texto": "🎧\nHeadset Gamer Havit H2232d, RGB, com Microfone, Falante de 50mm\n💰\nR$ 83,69 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🎧\nCompre aqui:\nhttps://cacadordelinks.com.br/p/032me0vw\n⏰\nConferimos às 10:12. O preço pode variar de uma conta ou região para outra\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/jCx0UfpU5nYJBXBQ1f-w1jwwGOHFS7k2IZmePriSevlPfwYvaW0SIkNL4bjw1zChyHX9EvOrUJp3VC6sfEMIrteDy1yJ83yHjFYQfol1PNL4VVCDMqMfGu84acvznoJBQWFYWMrwsYngs3ZTlzhMyVASclMR_BTJf7ZKKrbkycNrnsLafPEEROKsR8nbu1RacJnG9CQkUxjipElyllnYmpYbfvc4Mgxu85F5T2B_AgIn7je7GI8_6jh30sDTu3c12k1_g-gE21iUfWixurpGFr-F6C-c1i3ImPDILIivS1Sv75Ke9CXG0MR61vm_7XeiCuq9kJ4GCFDI0qwFwmdFlA.jpg"
+      },
+      "quando": "2026-12-27T13:20:22.953283+00:00"
+    },
+    {
+      "dados": {
         "nome": "Rede de Dormir Casal Marina Celeste 3.90M x 1,50M Descanso Gigante Algodão Resistente",
         "preco_de": 145.25,
         "preco_por": 79.89,
@@ -2051,26 +2116,6 @@
         "foto": "https://cdn1.telesco.pe/file/H8br2eiryF0nwRNTlE0EC9CSpJj0Sw-xz0AXK9J7wnMlkEt-a3Cgcle3MmD4lsTCWLvu_azjoeNYwVRuro8bkqUVqn1YMsHy90_kshN7rBatZ1vLbzE7eQ1kEStvsGio5IfxGfFVXre73ZDVo7NmWmIf_T1wL1pCv42ScQjObX4K6uiZBIfjcWwbFDorbWN7RC0fz0fgwgfZzp7NX85eXtZQPK-TUCh3AIgeLe5nyRiv7nWFX4aihTxuTozEaDiR7MmY-pF-EdqIdDLV3gQIP1pZPRGz9vu7sW7JwHA2pNACHE-KSqPZ1a-sXKBOZ746BpSpRYDYhTZ728tNbXK_Vg.jpg"
       },
       "quando": "2026-12-27T17:30:41.729290+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Headset Gamer Havit H2232d, RGB, com Microfone, Falante de 50mm",
-        "preco_de": null,
-        "preco_por": 83.69,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07N78G8GB",
-      "loja": "amazon",
-      "dado": "B07N78G8GB",
-      "msg": {
-        "id": 206782,
-        "canal": "grupodepromocoes1",
-        "texto": "🎧\nHeadset Gamer Havit H2232d, RGB, com Microfone, Falante de 50mm\n💰\nR$ 83,69 no Pix\n🛒\nColoque no carrinho para segurar o valor antes que acabe:\n🎧\nCompre aqui:\nhttps://cacadordelinks.com.br/p/032me0vw\n⏰\nConferimos às 10:12. O preço pode variar de uma conta ou região para outra\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/jCx0UfpU5nYJBXBQ1f-w1jwwGOHFS7k2IZmePriSevlPfwYvaW0SIkNL4bjw1zChyHX9EvOrUJp3VC6sfEMIrteDy1yJ83yHjFYQfol1PNL4VVCDMqMfGu84acvznoJBQWFYWMrwsYngs3ZTlzhMyVASclMR_BTJf7ZKKrbkycNrnsLafPEEROKsR8nbu1RacJnG9CQkUxjipElyllnYmpYbfvc4Mgxu85F5T2B_AgIn7je7GI8_6jh30sDTu3c12k1_g-gE21iUfWixurpGFr-F6C-c1i3ImPDILIivS1Sv75Ke9CXG0MR61vm_7XeiCuq9kJ4GCFDI0qwFwmdFlA.jpg"
-      },
-      "quando": "2026-12-27T13:20:22.953283+00:00"
     },
     {
       "dados": {
@@ -2114,46 +2159,6 @@
         "foto": "https://cdn4.telesco.pe/file/tfP3x_8KSZczVJFiaoNg_-uvnejgSche8vvMNGvgp0093LY5qdu7PS-eSr-z-9UjdI5ONQZYdlrqfRw7EE5N0NzY0HEzirdS3nMZKeb5PZmDp_2irXOtPTjp0EArSrTqogvP2klgCV1mJri8wjZ0Js_90XYVKViK3T0s6unVHHsIgLrvkHf6A6Oy4DmNFcyNw3V4bZrxTTtKpKLd4LUT45pzvM4wAOyskqqhMROTdbMkLu47rUCQeYN8hEuJxuwkuLPyZbf4YfFT1AwlqC2g66KqUZFx3VFNpJ6l2qIbvW_C3Ney3ACFbwViUIBf1nwTM5CjCSIsaJMkJj2iqpfs5A.jpg"
       },
       "quando": "2026-12-27T17:20:21.915746+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pro Controller Nintendo Switch",
-        "preco_de": null,
-        "preco_por": 312.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08M141D9N",
-      "loja": "amazon",
-      "dado": "B08M141D9N",
-      "msg": {
-        "id": 510077,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPro Controller Nintendo Switch\n✅\nPor: R$312,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B06dQZ825\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\n⚡️\nProdutos em ALTA\n👇🏼\nhttps://cupom.cc/Ijoj1SbP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/LhVF-Bb-zhEl8eJmZ2sk-XX9Aj4dKJZdWuB2Jiri5jYzZ6a5K6CyhlHlC6EnkrVs6UYtGp2BZCAypeEK7W9ZdFmYm1i2iJBNsut4RGCgiMgNEAXNS-MCWGA7QJlLgbHq5iIRuZrrVtbqVhNpkm07nZdH26J9nAbpEICvkwMiBoIc5Nsdx73Z2XituJVlBrI7Gn3Bd4qN3z7ZStLYSO35zaWp57FnSwwvOKMMd1ZaTl1mFQfSUi4gbg7KWWx6inhA1lYYSOTulnj4_2oiTfPyotBast-zG4ozlSziKZnFtnwT4Y_oDTtSx-HAtrlnx6x2IBYOIbd3w1yFDhDH4Dn3gA.jpg"
-      },
-      "quando": "2026-12-27T16:00:24.274822+00:00"
-    },
-    {
-      "dados": {
-        "nome": "L'Oréal Paris, Água Micelar Solução de Limpeza 5 em 1 200ML",
-        "preco_de": 33.0,
-        "preco_por": 18.0,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B077BY6CB1",
-      "loja": "amazon",
-      "dado": "B077BY6CB1",
-      "msg": {
-        "id": 510115,
-        "canal": "ofertasdodia",
-        "texto": "💥\nL'Oréal Paris, Água Micelar Solução de Limpeza 5 em 1 200ML\n❌\nDe: R$33,00\n✅\nPor: R$18,00\n[no pix]\n🔻\n45% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0jfSkgtl\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/JZ3nuGgHvQlFnla_aEw6GvtHi1h7O5ftLFVqsWWZ3n5UPNAQAc9kuCPoK-19TL7KJ-mdeK29cXvpKCg9226DgBQ6xO9GhVj5tPvYdMQvLFuMsODsa7zIkEJPnneI3vqDBJfWRTNxzWJlKR2V3WrHXe4WngeCyEIRwixyFjoGOyLtJICYyT5ErOBpw7-xIQzDl9F2NN3pyyE3OOsEaUkRLLarT4T0spA-vJjEX1703LFYJtWRm_9t1L9aOj9Hap5CbVZpmwa0tv5c7cpoo5IV5XoP37F51DYdqa_KMYuZp9qEiOhxI-v_1merqmyB9qMyWtOf-kdTB6hw4-tJNlhc-A.jpg"
-      },
-      "quando": "2026-12-27T17:00:23.176433+00:00"
     }
   ],
   "fila_postados": [
@@ -2239,7 +2244,6 @@
     "ml:MLB21030521": "2026-12-25T15:10:22.612928+00:00",
     "ml:MLB59660744": "2026-12-27T03:30:21.607580+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
-    "ml:MLBU4320538947": "2026-12-20T17:40:20.647275+00:00",
     "ml:MLB68828807": "2026-12-20T18:00:25.040505+00:00",
     "ml:MLBU3974739496": "2026-12-20T18:20:39.845424+00:00",
     "shopee:45015513856": "2026-12-20T18:40:21.638854+00:00",
