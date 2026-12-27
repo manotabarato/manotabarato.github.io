@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16598,
+    "achadosdotb": 16600,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46945,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510332,
+    "ofertasdodia": 510341,
     "cupomorg": 612,
-    "tudonapromo": 116558,
-    "promodeal": 76003,
+    "tudonapromo": 116561,
+    "promodeal": 76004,
     "grupotempromo": 241574,
-    "grupodepromocoes1": 206990,
-    "lobaopromo": 233287
+    "grupodepromocoes1": 206995,
+    "lobaopromo": 233289
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -273,7 +273,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2175,
+      "lidas": 2177,
       "aprovadas": 688,
       "postadas": 10
     },
@@ -303,19 +303,19 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7106,
-      "aprovadas": 4201,
+      "lidas": 7108,
+      "aprovadas": 4203,
       "postadas": 230
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2767,
-      "aprovadas": 789,
+      "lidas": 2769,
+      "aprovadas": 790,
       "postadas": 27
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6267,
+      "lidas": 6268,
       "aprovadas": 3602,
       "postadas": 40
     },
@@ -327,14 +327,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6868,
-      "aprovadas": 3741,
+      "lidas": 6873,
+      "aprovadas": 3745,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9641,
-      "aprovadas": 4943,
+      "lidas": 9643,
+      "aprovadas": 4945,
       "postadas": 312
     }
   },
@@ -402,7 +402,30 @@
     },
     {
       "dados": {
-        "nome": "Tênis Kappa Pulse Rx Unissex (6 cores)",
+        "nome": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
+        "preco_de": 99.8,
+        "preco_por": 39.94,
+        "desconto": 60,
+        "cupom": "MELISUPERCLUB",
+        "descricao": null
+      },
+      "chave": "ml:MLB26796581",
+      "loja": "mercadolivre",
+      "dado": [
+        "creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g",
+        "MLB26796581"
+      ],
+      "msg": {
+        "id": 233287,
+        "canal": "lobaopromo",
+        "texto": "COMPRA ANTES QUE A SUA ACABE\n💪\nCreatina Dark Lab Premium Pure em pó Sem sabor x 500g\n💵\nDe R$ 99,80 por R$ 39,94 (-60%) no pix\n🎟️\nCupom:\nMELISUPERCLUB\n👉\nhttps://meli.la/21x1t1C",
+        "foto": "https://cdn1.telesco.pe/file/aEIEzn4_EyS7okmc0ggfjm7-qVgHRvu9k16Hs-9OC-sJ7NZq2tfNzpBf0QvQ19wE0wX9KDM170NtIqzkD9HSqkf3v14tP-zopNG9ASZ2r5vfi29wvN9gmc7nQ2TVEY26hZ4CUor4WyA368j61kymgkvl580fMdxLQyAgOv8xphFbwXhqwCkFftrkgwtVMY4N_YGvzzYZlaVD9gQepaV4NJjRquq-66vYFtl1JOqmweReFEfXvRoc_2ekjKaWcI374C0cKR1B-8ogFumuBU9atI7n1iYb71vMVsgJm5aLjCzSSlWmLsqAK3pg92En_mNgYiH0vKLL5DSvgnDvaOFI8A.jpg"
+      },
+      "quando": "2026-12-27T22:40:24.441147+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tênis Kappa Pulse Rx (9 cores)",
         "preco_de": 289.0,
         "preco_por": 104.0,
         "desconto": 64,
@@ -416,12 +439,12 @@
         "MLB-5532075156"
       ],
       "msg": {
-        "id": 116554,
-        "canal": "tudonapromo",
-        "texto": "TÊNIS KAPPA NO PRECINHO\nTênis Kappa Pulse Rx Unissex (6 cores)\n💵\nDe R$289 por R$104\n🛒\nhttps://meli.la/1mMbpuV\n🏷️\nUse o cupom\nMILIKBS",
-        "foto": "https://cdn1.telesco.pe/file/eK1SM4Kob0oXM_4B8dAriYXEbyK5xaGpzjcXdZ8XH9aWnQXIYjE76IDA_tLuv4lWPAm51l9n6y8ahZGsAkuEyGPvtq8eo9r2Qn0FC3UnrUI8b1nd-ACdFfAlgIpvtcnuNMZxzQHoXw72N1wpwf3IxPr1uXEXjCC0C43UnrDeDQ1VVDzIyiawJj7zZKEXG0S_V6NJvt89ODHa_cSkNKtSRyGyj_-azjZq6_IXfexlBLildWs-CeLBClBL2YqQz01tpF-nXqrsNKTk_LnRIIlIBg112Z5l6asgyxoASbv1aDgae0JuDacW8dpN33GNEDXpnTsA5vYeNvhjo_VzLI1ApQ.jpg"
+        "id": 206991,
+        "canal": "grupodepromocoes1",
+        "texto": "KAPPA PRA SUA CORRIDA\nTênis Kappa Pulse Rx (9 cores)\nDe R$ 289 Por: R$ 104 à vista\n💥\nUse o cupom:\nMILIKBS\n⚠️\nLoja Oficial Kappa no ML\nhttps://meli.la/1A9xY7D\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/i1SXwhIIKkWeR5A93-y2wU4M5Q-ZPqGuHX3192YXovOiea0UTpaJI8mDuim7Hm2QXlEH1sjCNYAwwi5v3mpA6S7PsI4LgjoAxpOqtiFi66TjHdoGeWQYXV5mswZjGJlZ6eTS5s2FvXhGGWLLbSOZ4SOk30vktsT7lQ302d1Ro5EchKNH7vGETT6_1hTaGLzb4Nt-j7z5WdBcvxHbgVVu3O3NYN8LmAG0LgfZ4Y4PbxPrt4TIT-doWgZaBI3HgpPR17f3qG9JQq1X1-avBzkbbKqtlreQZQusM-BVJSRGTx8dOHHvnDjCGDmEEJMN98p0ad4dfl_wYBhlQTMl6XnL_A.jpg"
       },
-      "quando": "2026-12-27T22:30:25.909344+00:00"
+      "quando": "2026-12-27T22:50:16.974196+00:00"
     },
     {
       "dados": {
@@ -698,26 +721,6 @@
     },
     {
       "dados": {
-        "nome": "NIVEA Sabonete em Barra Hidratante Leite 85g - 6 unidades",
-        "preco_de": null,
-        "preco_por": 14.18,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08MQVNSM8",
-      "loja": "amazon",
-      "dado": "B08MQVNSM8",
-      "msg": {
-        "id": 76002,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNIVEA Sabonete em Barra Hidratante Leite 85g - 6 unidades\nR$ 14,18\nhttps://www.amazon.com.br/dp/B08MQVNSM8?tag=bsc034-20\nBANHO REFRESCANTE PARA O CALOR\nAno acabando, descontos rolando! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/oHfJuaZo0HHG4D--IeBbsp0xCwxsZan0Te6KTlA0TVzYSQZK6NsGbmJFGB2JeAJ9lsrly0eKdtwFVHyrTORuqv-vDmUZspPDrX8Nb6sj8GISnvjpVTZqOB3IO0dWFSGJk2VJ3ByV08Ie-eRDC0TA-xZv3YJnwQ_vU-K0eJZ1NZERD8X4s4cgVS7SFOBF2KCm1Q_EEdSxmi71vx56lng1Mw_6-S8PKGGZTMx1P9y6DmJtqj5exGQx1GLksdhHClZKlK_Qn-SXDlr54nvf2TOwCZDAwBlDeHh5aaGu8ngSbbW4pKwzmhb2rYGu4VR2eSnb712qURb9Tu0uc4iI3Xs36w.jpg"
-      },
-      "quando": "2026-12-27T22:40:24.441147+00:00"
-    },
-    {
-      "dados": {
         "nome": "Mochila De Viagem Feminina Prática E Reforçada",
         "preco_de": 249.0,
         "preco_por": 80.0,
@@ -810,6 +813,29 @@
     },
     {
       "dados": {
+        "nome": "Rack para TV  Life 120 cm ou Vegas 90 cm com 2 Portas e Pés para Sala ou Quarto Sala de Estar | QUEIMA DE ESTOQUE",
+        "preco_de": 188.31,
+        "preco_por": 137.75,
+        "desconto": 27,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22894402486",
+      "loja": "shopee",
+      "dado": [
+        "812486980",
+        "22894402486"
+      ],
+      "msg": {
+        "id": 206995,
+        "canal": "grupodepromocoes1",
+        "texto": "RACK NOVO PRA TV COM CARA DE SALA NOVA!\n🔥\nRack para TV  Life 120 cm ou Vegas 90 cm com 2 Portas e Pés para Sala ou Quarto Sala de Estar | QUEIMA DE ESTOQUE\n💥\nde:\nDe R$ 188,31\n💰\nPor:\nR$ 137,75!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/3BA5vpxw3C?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/evuC7CPl9X-J4uqkflChkQ_LMdFrxHAL8OOUrKdGRJDwNmjdGsvWRFwWNdB0jamPrlpVkTzPy6OwVGuYNaxzqXflimhbd5QhGeaOcdAqpfrQYNlng0bThcoAekWwoknvJ4jBd_PSX-yqWKKRHatpJ6d8-2GFqzLf64-ornCKNi8UQ3XBPD3oC2vmNi9rqUobuS7p552SfBH5PqQhC8jiyqH6yjCbvBGHNoP2-inv_6U8bDcIVamL5FFdfKdH9uGVVfMNtIr74bFUUPWp7GRgzQhkPmRsKYpOHHWm2LMIf-31pyawB9ENru9InVpI8_MQf7XxR-ltjjHJwj2mtMHvZg.jpg"
+      },
+      "quando": "2026-12-27T22:50:16.974196+00:00"
+    },
+    {
+      "dados": {
         "nome": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens",
         "preco_de": 366.0,
         "preco_por": 208.0,
@@ -830,29 +856,6 @@
         "foto": "https://cdn1.telesco.pe/file/fPQj2IhKnUvhLK8EQ5oMxhLov0E6yFBSeUTp2CrwdMIuXdsesJZR9CMqGPW5CWNicbJecLAOmqphz2QQb6dVClRhchhHHG0wjqZeYoJfxECfjnq4QOMNLax3TkXF7nP002e1QDxoRlxw_UwSNWFwRJAPg5yvt97S0BtST5t9GGzEwO-bOnkY3KFoY1aimKA760GfoPqGpesHgnMLOfoxQEcgYfE2QfydrE9FA-DIS5FSnmCmRF152_B9y8BNDvAMYFZE0XLnB7dEwDUp5BTyzxYpIPpgzuZNYMxaIJhWjwQloJHLnTzyR5d5Tr5v6uSIU0PrVLXaXveJ5dnLz0B6hg.jpg"
       },
       "quando": "2026-12-27T20:30:23.808373+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
-        "preco_de": 99.8,
-        "preco_por": 39.94,
-        "desconto": 60,
-        "cupom": "MELISUPERCLUB",
-        "descricao": null
-      },
-      "chave": "ml:MLB26796581",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g",
-        "MLB26796581"
-      ],
-      "msg": {
-        "id": 233287,
-        "canal": "lobaopromo",
-        "texto": "COMPRA ANTES QUE A SUA ACABE\n💪\nCreatina Dark Lab Premium Pure em pó Sem sabor x 500g\n💵\nDe R$ 99,80 por R$ 39,94 (-60%) no pix\n🎟️\nCupom:\nMELISUPERCLUB\n👉\nhttps://meli.la/21x1t1C",
-        "foto": "https://cdn1.telesco.pe/file/aEIEzn4_EyS7okmc0ggfjm7-qVgHRvu9k16Hs-9OC-sJ7NZq2tfNzpBf0QvQ19wE0wX9KDM170NtIqzkD9HSqkf3v14tP-zopNG9ASZ2r5vfi29wvN9gmc7nQ2TVEY26hZ4CUor4WyA368j61kymgkvl580fMdxLQyAgOv8xphFbwXhqwCkFftrkgwtVMY4N_YGvzzYZlaVD9gQepaV4NJjRquq-66vYFtl1JOqmweReFEfXvRoc_2ekjKaWcI374C0cKR1B-8ogFumuBU9atI7n1iYb71vMVsgJm5aLjCzSSlWmLsqAK3pg92En_mNgYiH0vKLL5DSvgnDvaOFI8A.jpg"
-      },
-      "quando": "2026-12-27T22:40:24.441147+00:00"
     },
     {
       "dados": {
@@ -1060,6 +1063,29 @@
         "foto": "https://cdn1.telesco.pe/file/a9PLkE1VpBPK29o3ozMxoJnkRV4OiROr8Of0OiZNmgt2YnR63g-CZtHqSjpjozmLPFqKoY0PALp-oJ7q0sgX36pLXNzEdlWeTFx90JBZbbvPD8Zb9JlRXZWVGTev2fXvmVnUylHWjW4kLYco-ihOkad0ohfxAG6SL1BPvdlWc2AHvY1TCxe088pPeVTzdeYSHsTL3sgByReEXOI11187_GnNEzDsCdTED2Pu3eNhFgWUK11p5-8rAe5cniIpJTHH13Bi14jcVJm_ep0DbJ-wQixcEnYoMyl6DmzqIpzt17DKCSD4c1uz-Vj_ctILLrwabPPUIj8NkKcA_uxm_TNP-A.jpg"
       },
       "quando": "2026-12-27T21:50:22.595703+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mala Bordo Wilson Viagem P 10kg Rodinhas Removíveis Anac",
+        "preco_de": 239.0,
+        "preco_por": 179.0,
+        "desconto": 25,
+        "cupom": "MILIKBS",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3906617484",
+      "loja": "mercadolivre",
+      "dado": [
+        "mala-bordo-wilson-viagem-p-10kg-rodinhas-removiveis-anac",
+        "MLBU3906617484"
+      ],
+      "msg": {
+        "id": 116560,
+        "canal": "tudonapromo",
+        "texto": "MALA DO WILSOOOOOON\nMala Bordo Wilson Viagem P 10kg Rodinhas Removíveis Anac\n💵\nDe R$239 por R$179\n🛒\nhttps://meli.la/2SxifoL\n🏷️\nUse o cupom\nMILIKBS\n+\nAplique o cupom de 20% do anúncio\n(aparece abaixo do preço)",
+        "foto": "https://cdn1.telesco.pe/file/Jaz3KE8DiCQwcXtGkBGdZ5ippX77JOl2DKRCdFnZ5A9qrCecpfYz7rK1ycaLJabK9n2RNB19mEgWK-dEah_B_wFXmyioRIaHyUK72Il5dGoXBn5QKd_Ub5TS1zlvyeHC4RNxjFA5lmJJhVgzkJyqGYil0AfS5v3MfOIn7zyqOcv90VtwcCL3fPt22EoYz3afmofRfhGBqK7W4qDrA0No8Da7oj_8-5ccjtS2zLQE34dNSevm7I96NpM8CM3tuHVJfVhCltlEJZFQoJPVtNUAfmwRNWm1ZIVmncgMkmjJl1_jlcuyeLXbz-retEMm4hORqCsYkhYXbPLbTSWHvfLXYQ.jpg"
+      },
+      "quando": "2026-12-27T22:50:16.974196+00:00"
     },
     {
       "dados": {
@@ -1962,6 +1988,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Masculino Terrex Anylander 2 adidas",
+        "preco_de": 600.0,
+        "preco_por": 423.0,
+        "desconto": 30,
+        "cupom": "SNEAKERS",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5294322506",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-terrex-anylander-2-adidas",
+        "MLBU5294322506"
+      ],
+      "msg": {
+        "id": 233288,
+        "canal": "lobaopromo",
+        "texto": "ESSE VOCÊ PRECISA TER\n👟\nTênis Masculino Terrex Anylander 2 adidas\n💵\nDe R$ 600 por R$ 423 (-30%)\n🎟️\nCupom:\nSNEAKERS\n👉\nhttps://meli.la/2ti3qFG",
+        "foto": "https://cdn1.telesco.pe/file/uX0vSDjzs31QW51EGJCs6Jzw81L7pigiSjBkpg3RNKQOHpeO8E0ic05z_tRvHi9gweyr7N5nYbXin_Go3Zei2br66OTP7oiBHYiR9GiO-Ovpj6O--puK2L00CkOYQjx9MXE6Ofq4_GYJSwaDMrXUDgAbr1g7e9Xkg0wK65CivXmrf-wxTY643bnth9MIOM8RfJRM_JIsYYf5Fphgr6hmg5vrccr2x_lULUFv0C8B0AUvre-CsIxfJkUGtz8xHUiortxxf70My03g72WgY_DNQXmHYVmJG9I9dP-MwJt3VbqPhpr91HLgLnaSW2rvYLLpxRAMjmCKxxJjfRF3tSZ47g.jpg"
+      },
+      "quando": "2026-12-27T22:50:16.974196+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mondial Ventilador de Mesa 30cm 220V",
         "preco_de": 154.0,
         "preco_por": 89.91,
@@ -2074,29 +2123,6 @@
     },
     {
       "dados": {
-        "nome": "Monitor Gamer Samsung Essential S3 IPS 24” FHD, 120 Hz, HDMI, Preto",
-        "preco_de": null,
-        "preco_por": 446.0,
-        "desconto": null,
-        "cupom": "VADSJYE",
-        "descricao": null
-      },
-      "chave": "ml:MLB51435621",
-      "loja": "mercadolivre",
-      "dado": [
-        "monitor-gamer-samsung-essential-s3-24-fhd-120-hz-hdmi-preto",
-        "MLB51435621"
-      ],
-      "msg": {
-        "id": 75996,
-        "canal": "promodeal",
-        "texto": "🔥\nMonitor Gamer Samsung Essential S3 IPS 24” FHD, 120 Hz, HDMI, Preto\n🔥\n✅\nPOR:\nR$ 446\nUse o cupom: VADSJYE\nCompre aqui:\nhttps://meli.la/31vHyYV\n🏆\nAmazon Prime com 30 dias grátis\n🏆\nAtive seu teste gratuito por aqui:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\nAno acabando, descontos rolando! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/pXTl0Nblb8XxOsl0XFxFtjT_dckcny-judHxdEn3s-XGLeTdT317UHZBpQOpVkaAMjhBjwRZnvkhKi-0Cqd1pqXSVKkTPHp7YAH0a1qvIDOkTUJe-dRqzUKFFQ_YyG1Et3BXpJ25J7gp6JxXr5nSIpJOXelOUoOLaWSdaog0gfr40VOLgA_eVJrUkmSzaazxgJ30_F5gkrhVev7XecfSQrvHf71C90nN1n1ta5AUjgLUJNv_dvPt86VIuHxtnXmop9NZ9LBZWO1GYNMgHv468sAHM_Uo3Ae_kA3S1gN4oJZwViiTm-mngGxCkk84c8p6szzI0eSs_umg4bp0aNnaWw.jpg"
-      },
-      "quando": "2026-12-27T22:30:25.909344+00:00"
-    },
-    {
-      "dados": {
         "nome": "Short Masculino Bermuda Tactel Com Elastano Dry Fit Academia",
         "preco_de": 49.0,
         "preco_por": 32.0,
@@ -2120,49 +2146,26 @@
     },
     {
       "dados": {
-        "nome": "Kit 10 Spot Luminária 7w - (Mercado Livre)",
-        "preco_de": 66.0,
-        "preco_por": 30.0,
-        "desconto": 55,
-        "cupom": "PAGUEMENOS",
-        "descricao": null
-      },
-      "chave": "ml:MLB-4033721319",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k",
-        "MLB-4033721319"
-      ],
-      "msg": {
-        "id": 206932,
-        "canal": "grupodepromocoes1",
-        "texto": "Kit 10 Spot Luminária 7w - (Mercado Livre)\nDe: R$ 66,00\nPor R$ 30,00\n🎟️\nUse o  Cupom:\nPAGUEMENOS\nou MELIOFF18*\n💳\nÀ vista\n🔗\nhttps://meli.la/1iaVyrV\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/hb0-FcxiBEY3lb_pPpQB-NgjRpVskeVDMPKHaeJYdb9kxoFeVk5BReISm2FJGhuBC1EHC_oL6UTpO0VFep8f1qO-40bWQdHJM00cU2-0I7bxEx_0jD6-RVWVem1QTruab6j7hQcTb0lhvqss3_psc8E2tnnK2OLhdadHdkJetu5AKfrNRAzc2DDBBDUprPGnerUPVVYKx5FJ9DyuTp2RGFVz0GXG7tqQOdN7ji70HqCdRJku0BZd_aLsPvidHqv7z_Z09Kln-tWd47bfoK5ItXYwZd-7Aek3jIn-WFMxlyxQwN8vyCVXXuFRNutJ41vfKUd7m9EGUNDo0tDyZBerkw.jpg"
-      },
-      "quando": "2026-12-27T19:40:21.033349+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Samsung Galaxy A17 SM-A175F 256GB 8GB RAM Dual SIM Desbloqueado + Galaxy Buds Core",
+        "nome": "Monitor Gamer Samsung Essential S3 IPS 24” FHD, 120 Hz, HDMI, Preto",
         "preco_de": null,
-        "preco_por": 1168.0,
+        "preco_por": 446.0,
         "desconto": null,
-        "cupom": null,
+        "cupom": "VADSJYE",
         "descricao": null
       },
-      "chave": "ml:MLBU3597820193",
+      "chave": "ml:MLB51435621",
       "loja": "mercadolivre",
       "dado": [
-        "kit-samsung-galaxy-a17-sm-a175f-256gb-8gb-ram-dual-sim-desbloqueado-galaxy-buds-core",
-        "MLBU3597820193"
+        "monitor-gamer-samsung-essential-s3-24-fhd-120-hz-hdmi-preto",
+        "MLB51435621"
       ],
       "msg": {
-        "id": 76001,
+        "id": 75996,
         "canal": "promodeal",
-        "texto": "📱\nKit Samsung Galaxy A17 SM-A175F 256GB 8GB RAM Dual SIM Desbloqueado + Galaxy Buds Core\n💵\nPor\nR$ 1.168\n🎟️\nUse o cupom de\nR$ 100 OFF\nna finalização e pague no Pix\nCompre aqui:\nhttps://meli.la/2fXMo7Z\n📢\nAnúncio\n🏆\nAmazon Prime\ncom\n30 dias grátis\n:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/DdIlkIm0m8U2rqYGGzQQfHT_ilLcId-ykX7B3h6NZL72-Mz2TrEGZxNJ01SNYYn9V0VVczSY8zA-xPZFMNSSdGCt73NJmD3fnqJ6bbus-uvpFoKcft-Vf79LCI2bOQ93oz12L43Rzo6G7X21SKn0N_g3TfoNhaYscAmZbniPllFiG2f2Us4uPJNQAJPsVItgFb2x5pkwh3vjAEn2a__PmzRg3P_dMwXWtJ5t3mN4g1KQ0esbMGJ4xi0qNtVxvMGzeYjS_LsnvnxJd9ME7-HYJIzJzD-KYrypzdVXVyZ5JZG5Hv3LkjXBINXmTnDzcOxEJLHYEOsJcks28Qd7mYDCyw.jpg"
+        "texto": "🔥\nMonitor Gamer Samsung Essential S3 IPS 24” FHD, 120 Hz, HDMI, Preto\n🔥\n✅\nPOR:\nR$ 446\nUse o cupom: VADSJYE\nCompre aqui:\nhttps://meli.la/31vHyYV\n🏆\nAmazon Prime com 30 dias grátis\n🏆\nAtive seu teste gratuito por aqui:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\nAno acabando, descontos rolando! Aproveite cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/pXTl0Nblb8XxOsl0XFxFtjT_dckcny-judHxdEn3s-XGLeTdT317UHZBpQOpVkaAMjhBjwRZnvkhKi-0Cqd1pqXSVKkTPHp7YAH0a1qvIDOkTUJe-dRqzUKFFQ_YyG1Et3BXpJ25J7gp6JxXr5nSIpJOXelOUoOLaWSdaog0gfr40VOLgA_eVJrUkmSzaazxgJ30_F5gkrhVev7XecfSQrvHf71C90nN1n1ta5AUjgLUJNv_dvPt86VIuHxtnXmop9NZ9LBZWO1GYNMgHv468sAHM_Uo3Ae_kA3S1gN4oJZwViiTm-mngGxCkk84c8p6szzI0eSs_umg4bp0aNnaWw.jpg"
       },
-      "quando": "2026-12-27T22:40:24.441147+00:00"
+      "quando": "2026-12-27T22:30:25.909344+00:00"
     }
   ],
   "fila_postados": [
