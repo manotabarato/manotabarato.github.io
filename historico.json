@@ -5,17 +5,17 @@
     "cuponomia": 13070,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160974,
+    "nerdofertas": 160976,
     "achadinhos": 58483,
-    "ninjaofertas": 46937,
+    "ninjaofertas": 46939,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510042,
+    "ofertasdodia": 510049,
     "cupomorg": 612,
     "tudonapromo": 116497,
-    "promodeal": 75907,
+    "promodeal": 75909,
     "grupotempromo": 241574,
-    "grupodepromocoes1": 206832,
-    "lobaopromo": 233117
+    "grupodepromocoes1": 206837,
+    "lobaopromo": 233123
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -300,8 +300,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1613,
-      "aprovadas": 815,
+      "lidas": 1615,
+      "aprovadas": 816,
       "postadas": 6
     },
     "achadinhos": {
@@ -312,7 +312,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 584,
+      "lidas": 586,
       "aprovadas": 175,
       "postadas": 2
     },
@@ -324,8 +324,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 6877,
-      "aprovadas": 4066,
+      "lidas": 6882,
+      "aprovadas": 4069,
       "postadas": 230
     },
     "tudonapromo": {
@@ -336,7 +336,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6171,
+      "lidas": 6173,
       "aprovadas": 3537,
       "postadas": 40
     },
@@ -348,14 +348,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6710,
-      "aprovadas": 3638,
+      "lidas": 6715,
+      "aprovadas": 3640,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9471,
-      "aprovadas": 4840,
+      "lidas": 9477,
+      "aprovadas": 4843,
       "postadas": 312
     }
   },
@@ -375,6 +375,52 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Caixa de Som Speaker Philco Extreme 15W PBSE15",
+        "preco_de": 199.83,
+        "preco_por": 113.91,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23199196193",
+      "loja": "shopee",
+      "dado": [
+        "811034337",
+        "23199196193"
+      ],
+      "msg": {
+        "id": 510049,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCaixa de Som Speaker Philco Extreme 15W PBSE15\n❌\nDe: R$199,83\n✅\nPor: R$113,91\n[no pix]\n🔻\n43% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/4qIJP5VPm9?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HlP0eUxZrdk0R0KcTO-OjoD4dRtTi0QKfymcF-7JoHC_IhGbPWT1gIxBnxknD3AnKaaJIUB-lFjb3qHcFdsefDeRh2mRYNqSiCsGcWRKn_3C3fkOw2ssedxXIIhCg2I7FFCjwIaFEZXtn7P-NEdxGI_cBNrunMlkinJ27AFcmaY83-TR0DpTpB0BL9_4ArxrOhBPFo28oXsArgeTe1x1EvViBhm1tDaQDrB_vkAn56L9hIZlUzYsqtQ6gbVAhNyBGf7QB0PdygqdvFAycMhSk8gD-sb921f6JE0JdzNso0vt8VZ39wpYfkagV1JwDJzygXFZMcDTrEYJE0Irw_ESAg.jpg"
+      },
+      "quando": "2026-12-27T15:10:20.511944+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Óculos de Sol Club Premium Proteção Uv400",
+        "preco_de": 149.0,
+        "preco_por": 62.0,
+        "desconto": 58,
+        "cupom": "FORTUNAPRAIA",
+        "descricao": null
+      },
+      "chave": "ml:MLB-4208552841",
+      "loja": "mercadolivre",
+      "dado": [
+        "oculos-de-sol-club-masculino-feminino-premium-original-uv400",
+        "MLB-4208552841"
+      ],
+      "msg": {
+        "id": 206837,
+        "canal": "grupodepromocoes1",
+        "texto": "PRECINHO PRA FICAR NO ESTILO\nÓculos de Sol Club Premium Proteção Uv400\n❌\nDe R$ 149\n🔥\nPor R$ 62\n🏷\nUse o cupom:\nFORTUNAPRAIA\nLoja Oficial Fortuna no ML:\nhttps://meli.la/1LbJmUz\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/oq1EU7URhYcVzGxz2J5FaGQKMXkCCrpM6C5C12LlWXOIOIg5Tk6bRNyOAF_3sS9hVJo2DOuehU_10zYZgep2PHTLQ2ZE-P_28RdzPey6d8kKMc817espu8U7dITuFeaRR9W98GKOI0uj6KTeQexRBAdFjNnJxPDLFo6mqX8Nd1bUhQM2F-b-cHln7zPKDcbDIWMtARmAVZ5HJFmWZuGBBdhwkdIsfXnmgNvpoRXHocB4magsTcXD8B2Mz8WRUh-To7kG1JvhvCIugFOtZSYopZRnO8FFq_6Mmw0iCKFYMvlDG2gr__AM5Df_P8H0vV-dV7kZVNcDlIYO1FZiqElsyQ.jpg"
+      },
+      "quando": "2026-12-27T15:10:20.511944+00:00"
+    },
     {
       "dados": {
         "nome": "Martelete Perfurador Rompedor Gbh-28d Sds-plus Pesado",
@@ -489,6 +535,29 @@
         "foto": "https://cdn1.telesco.pe/file/Hz8_125CiNTdRx00aGcIn2bRi0pxeA-6soiMmHNCJIaPiRNVaxuaD231o3IC1ME9UEYa2yqsFRDLFMmlJLGTqwUNmkxiTRNIRacCaKjvx9r0NhjvJS7jnq3zsvAXFj-3GypnWH4d_HyrywZY6AmDb3Zwehnlmu9Be3tamSwObnoGFFNgsZbwMkdfavi3fhewHMZvvCZsTdHqA_hYzMHMPy3w-SuXNERZKsU2XtHwzI3KYXyhwob1_lWyuHt_K7bReLouCKDNKk7wct3hOK07Z8r7n9-OQ19b2IohtVrccKeqkpbq5rpMQJJqZbkSyvldf7ioI835l-IUEY3i5IE2Ug.jpg"
       },
       "quando": "2026-12-27T14:50:21.482903+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit8 Escovas Para Roda De Carro Para Pneu Limpeza Automotiva",
+        "preco_de": 89.0,
+        "preco_por": 50.0,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2069901305",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit8-escovas-para-roda-de-carro-para-pneu-limpeza-automotiva",
+        "MLB2069901305"
+      ],
+      "msg": {
+        "id": 206833,
+        "canal": "grupodepromocoes1",
+        "texto": "CADA PEÇA COM SUA FUNÇÃO, SEM GAMBIARRA\nKit8 Escovas Para Roda De Carro Para Pneu Limpeza Automotiva\n❌\nDe R$ 89\n🔥\nPor R$ 50\nCompre aqui:\nhttps://meli.la/1NJrdk7\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/oCh74jvAJUe-N8PkmpCwQHl5CLWt3ZW6J9n2CC4_qJuTCeSepRf7GDFpy8gfXJTMm7-yBDXTwb4YjtFTShZLGPZ9PmxKb-U2Ft95J92IQjI6_N8JhLhBNCbTvqGre-YSroKXvi98LIg39LM67oNjDMesngbfubPcmbtE6tvVrjJLU1LW5sznXfAx2YRZO_mqTjLbk0eiNlmxXTEBQrPEMefVdN8L1bUK6ionOdpwwYVZvQYu8W8YKd_JXjSl7FFJQjs-KjwRMCLme2HAXFgOjfi6BAfAII13t0KZLoSZfmFZQ4ek29m2KrdTBh1OiFZfAH-gzgweF0DQduvFxm-HWg.jpg"
+      },
+      "quando": "2026-12-27T15:10:20.511944+00:00"
     },
     {
       "dados": {
@@ -914,6 +983,26 @@
     },
     {
       "dados": {
+        "nome": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g",
+        "preco_de": 83.0,
+        "preco_por": 36.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08NVMP2YZ",
+      "loja": "amazon",
+      "dado": "B08NVMP2YZ",
+      "msg": {
+        "id": 510048,
+        "canal": "ofertasdodia",
+        "texto": "💥\nProtetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g\n❌\nDe: R$83,00\n✅\nPor: R$36,00\n🔻\n57% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dVF0s37\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/taOSXbYXtN-GxHJIycQv214HBdmju2w9WcU9X8yTcVKM8YKLDY3z_9IKPURoyd_AD1ZlvKaCkov2MLqlrtPD-oPGyoBrQ8YT2r4SiIPnomAshkYpX-9kWDMT8ZuA5pbG7xUicPanwXLraITB_3LMnuTd1EvQmU1BgbXHOKg39_Wdau-6zhBQV3DvPTI9pInmyEABa6F9K_WKPL9x5oGMtYRA-foGynrdkqO5myCe8aBnLixuFs_T4dPGF-Vgw9ArjjA6OpSRz805TS4gr-amqUi-sg-Dfc2ALAgaTpbkzsodUx7FgaNqIM60UVD_25Mdc7gVjjQLC7Zfhp0pvnthGQ.jpg"
+      },
+      "quando": "2026-12-27T15:10:20.511944+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mouse Logitech MX Master 3S sem fio Bluetooth Grafite",
         "preco_de": 599.9,
         "preco_por": 419.9,
@@ -931,26 +1020,6 @@
         "foto": "https://cdn1.telesco.pe/file/B0yRhNGI4yuycBGtSzOj-SuE0prvtKQP_ArnSq43zJk9nRS-0knDIt-RuLS2ve0cwzhbvpFDfqUnyqCq7J3LsCEFuhsolgy4g198AxO85kCsVfK0zvMaMu1fo7HxFMkWKOHhYIqj0ghgRqrI-BdHFMMU8Pq_fJNVouzZDWf_tEN5uX-yWmLz-sRP1WvSeUDBd8RZWVTryn-vtFihJjDQny4kgTy6-4oGI4E0-hDjql-AI-6ufP5J6U93KwiXJcWu4vywvN1AAtpr8fCFDkEcHZ_ke09JGbXSp7IYm_HwCXfMLc3VuIgATTuKwYqvIKuxuoqNp3Us9h252Ec7_TS_uw.jpg"
       },
       "quando": "2026-12-27T13:40:34.434019+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g",
-        "preco_de": 83.0,
-        "preco_por": 36.0,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08NVMP2YZ",
-      "loja": "amazon",
-      "dado": "B08NVMP2YZ",
-      "msg": {
-        "id": 206830,
-        "canal": "grupodepromocoes1",
-        "texto": "PROTEGER O ROSTINHO DO SOL\nProtetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g\nDe R$ 83 Por R$ 36 à vista\n💥\nLoja oficial Amazon:\nhttps://cacadordelinks.com.br/p/okytvb78\n*Selecione a opção programe e poupe\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/c3TzzqVcnProdRhv3jnL83sBVKDuXjjeTG4lQWxqkOm3dtpDd7jlDiiXvrSwOOaIJHZ4_iItwN6qbHLYXRvGqP9K8NV9o1rfO7hVEfcUXbQTE5iYjSB0vtAgnUhNdKbHh5o5kNRldlglQmi8rhfQ0_RtqDp-AzRD3ABQmhBTV9XkGCNWkSQSUI-X8ElaYoapmfirEtka_BykTfbPo_xkyxp-_RdmZ1IUZtVrpUbAWiFNp_DcD4khnIZry51te_YcK5nymLgewL9xEp7ioG2d6lmxPGusfuZps_UCQB5vG9ezzodLAyUGHHKkuiQl5OaLBPU4FDoZnUhWGtiwAyYLyQ.jpg"
-      },
-      "quando": "2026-12-27T15:00:22.433884+00:00"
     },
     {
       "dados": {
@@ -1453,6 +1522,29 @@
     },
     {
       "dados": {
+        "nome": "Sérum Facial Melano CC Rohto Vitamina C 20ml Japonês",
+        "preco_de": 199.9,
+        "preco_por": 89.79,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB20204816",
+      "loja": "mercadolivre",
+      "dado": [
+        "serum-facial-melano-cc-rohto-vitamina-c-20ml-japones",
+        "MLB20204816"
+      ],
+      "msg": {
+        "id": 510047,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSérum Facial Melano CC Rohto Vitamina C 20ml Japonês\n❌\nDe: R$199,90\n✅\nPor: R$89,79\n🔻\n55% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/214pdFJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/kdsgDSZXodR_eE3tM3DfznodcR0PmlgH4SEe3WQ5dOohPZs1GvGB58ZT-gRlg8qiKlyF0p26AA7EzB0LAjTrEPSEPacRws-4_0jsuofxrH6RZ5twS3LtyZ__uDGiEjxXXxdSQY4c6ol2ZKlTiIh70oXFd_irXs06yOscHLpSBsNUjPtwfrpzzodtbeYqg6X23v94hfceFzpvbE9mNAquOFm8gJecltyUacPWcKs_ZwEE6-JeUOMHFDRnhpNlONI-1Ss8LyfAbipnzbIOuZarHFKwIHbPTtaji64PJ3sB4uuyuGbScdgMrHnKg6MpAaDbpt_dll4ooG-9syPmsFZ0Gg.jpg"
+      },
+      "quando": "2026-12-27T15:10:20.511944+00:00"
+    },
+    {
+      "dados": {
         "nome": "Serra Marmore Belffe 1300w Profissional Corta Piso Concreto",
         "preco_de": null,
         "preco_por": 158.93,
@@ -1671,6 +1763,29 @@
         "foto": "https://cdn1.telesco.pe/file/FHDXoF4PbzynLscMhyPdAaIRBYmZBWkPuKUt95kXgWmOlRWKXle391BmbPzB4IlX0pcYWD2Bb1yKfRMpovy5uQdAMhC3mp-mVl1x_NTmzdIEiAe29VgifBEddNepfkKkU0QyW1YiIAVMEk7savZ4tNCRCk90WoJ2S1DX7VIUZqlMsU1NxXMHc9gp6DyFJwAwDl2zM24s7EP06DrWHb7mSTHGxM43JI3I5CnH_YJWUqzwd1A3h_iJRRV5XJW1l0rGd-smYyVGIM6TI5nfBVBB8Bc9PS2iAlILiPtrBAJKqP9n0mic4r6piWZ_LTVI9PAzSWHEYuG3cx5WTtL1bGGpQw.jpg"
       },
       "quando": "2026-12-27T14:20:22.811499+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mop Spray Com Reservatório Esfregão Vassoura Mágica",
+        "preco_de": 69.84,
+        "preco_por": 39.99,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22816294190",
+      "loja": "shopee",
+      "dado": [
+        "408653169",
+        "22816294190"
+      ],
+      "msg": {
+        "id": 233121,
+        "canal": "lobaopromo",
+        "texto": "CHÃO LIMPO SEM CARREGAR BALDE\n🧹\nMop Spray Com Reservatório Esfregão Vassoura Mágica\n💵\nDe R$ 69,84 por R$ 39,99 (-43%)\n🎟️\nResgate o cupom no anúncio\n👉\nhttps://s.shopee.com.br/70MnyrkQhh?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/VRwgUBz6LbHErxri0LsIt7bZP-gTacOTe8yO1jUqvvpzmdCQa0OR8fhba3P4-tnY4a8Dp1VTpnvpLY_L6yiz99KP-2Etn7MO1hCnMg-4tDJ2N2NUDtJGBqXQ6G9pnzTuQuExlkCaYOd-WdV3c5TdEHh95Tbl15_uu_hYmavTjAtrvZOF-DB-Tz4hHjfPfoerV2WvdgHWqXAll9j_ge-GpZ_gr2nfb5lY_mT4FRjSMxsyHgjkOkyYDM1SHuGNkw37J3keTvRAkVFoyoWloLEz8u5S4RkMOMFFCSO3NTDBx4uFfsT2Zajr5rSj7f_Iu4aIkkEuMppOhLt2L9_viTX0yA.jpg"
+      },
+      "quando": "2026-12-27T15:10:20.511944+00:00"
     },
     {
       "dados": {
@@ -2027,115 +2142,6 @@
         "foto": "https://cdn1.telesco.pe/file/vz4wHqUVO5JNNjnqUwV9uD2huhY5EmBz7F8GBgartinGXS0nQrdaQZFgQBrqNkGrJlTzYPcIQmSMFh7MrY-ai8MwrvWGw9ajWh5VI3JzrLsMW8M_Bdh3EISvcY8iPLeKCnWWYgDoKsH3unF8jvyFB2oYj_RFjhYUcrm1hGTC6AwjCYIKH9dV_UpsCJolcH5YfdnS24-yp61A1oGEI1NgpTAua0w3IiNYP09YFnRyrIF66Q213y6JzeRerzaIGzHaessmFRPe3_ZXPgP3hDYL3IJlJHN_5FFNLyQc3rKaE8qwoolwVz5XgcrOdCwGELOAjL9cROd1YpRTPy-rywgsIg.jpg"
       },
       "quando": "2026-12-27T14:10:20.617461+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tumbler Térmico Flip Straw Stanley|887ml",
-        "preco_de": 319.0,
-        "preco_por": 177.44,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DMV2VL35",
-      "loja": "amazon",
-      "dado": "B0DMV2VL35",
-      "msg": {
-        "id": 509952,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTumbler Térmico Flip Straw Stanley|887ml\n❌\nDe: R$319,00\n✅\nPor: R$177,44\n🔻\n44% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0hcthQ4Z\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/glleHVwfKoFJzZH-6I5lmDe7VA_xrcQVvwLtHJmlYYQ-7P0JbZxIeT3CysAqhd7wkTVfA_RFdGtFBjV8aips-3VkoPUeEmtRllcJLN9u6aQPR_Xe8JUTv8WFJDRokIuj6lL7F08FhdZ5SrHvevz_zgHXrytAlr-dwFiHvUJF3bH2GofgCSD71-WumnXiBQrvBsleGSkvyx-6fBIdkEbjwA8ckjow5Vy6kqAE6qvC0UzODFwmL7FHEjRAclazxS0izO1IazTLu4wcQcGZIQP7iuOUoySYJZwHyPyzbZ5wSUuFCAaF1UP3KT2htKZaE84Ey36dvO-CzbYxrLd4Zob0jw.jpg"
-      },
-      "quando": "2026-12-27T12:40:21.799197+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 Camisetas Masculinas Premium Polo Wear Sortido",
-        "preco_de": 180.16,
-        "preco_por": 104.41,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58252712719",
-      "loja": "shopee",
-      "dado": [
-        "1670999424",
-        "58252712719"
-      ],
-      "msg": {
-        "id": 509973,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 3 Camisetas Masculinas Premium Polo Wear Sortido\n❌\nDe: R$180,16\n✅\nPor: R$104,41\n[no pix]\n🔻\n42% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/gSkJM3Lcf?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/DxGiWGz4VMSLLKpiLMKZAYnQfpUsKoRkPNETTUAu2XJwjKhyFZhhO1ArxOuBQjWk3wpZOXYY3VEZvSuvAqmERPyHsH0bJ2sxp7SUM_-9n1rgKYzNHSQ2ivdwyY4WiuTqMZ5hfxDMFmVyNySklY7D77tAeybOKQiegPYhv8v2vmrzPRG70es39QfsxnA6Rp0mBQNnxvY7PBmUEEM2pdnEBvbn2_046yylV5nZ_53JuXcKP9S6tQeYz4MP0bUM9chKlue_kE9pvzal7rl9JIBygDod5Rms1rXyq-0myqcEsu9HGTyW0W-yItIVR8fQYF5W65BH2iuxqv6KZTohA3AsEw.jpg"
-      },
-      "quando": "2026-12-27T13:20:22.953283+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Suporte para Microondas Forno Elétrico Air Fryer Prateleira de Parede Nicho Multiuso Industrial Aço",
-        "preco_de": 120.6,
-        "preco_por": 69.95,
-        "desconto": 42,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58267184646",
-      "loja": "shopee",
-      "dado": [
-        "1278504333",
-        "58267184646"
-      ],
-      "msg": {
-        "id": 206780,
-        "canal": "grupodepromocoes1",
-        "texto": "PREÇO DESPENCOU, GARANTA O SEU AGORA!\n🔥\nSuporte para Microondas Forno Elétrico Air Fryer Prateleira de Parede Nicho Multiuso Industrial Aço\n💥\nde:\nDe R$ 120,60\n💰\nPor:\nR$ 69,95\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/9pgzETVtzH?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/regHyLbft25_ZS1280aipYMqFAiQ9jfHqLBfDnQWs4bipBv2DEUAvnlLP1X4spIwvraldOSLBA9j20vpNxErZfKBjB1SgpJqY5WCwUZNm3L2ai2wLjta39ls9AKsQpWfV_6prM2hAGcvypAKMBaMW4u7K2b4HlMBFLuXhfYtszBwBINiDxn6y-kQCYC2eeXE3ZjRpG_u2zbAvwyMKT39vDHG_aDpZjOVfs1W7hgvWlG_m_RTfhTzd9VFuFJahYtTgtV0KvuM6vIaJOArU9WMSVk2EH7TkuqcYWwJ77DzMhopZi1DE9OEQB9HIYqXKODSe9G0dhxevpQ4lN3N0sTjHw.jpg"
-      },
-      "quando": "2026-12-27T13:20:22.953283+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Puravida Ômega 3 Pulse EPA DHA MEG-3",
-        "preco_de": 169.97,
-        "preco_por": 103.98,
-        "desconto": 39,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0G2SWMYMV",
-      "loja": "amazon",
-      "dado": "B0G2SWMYMV",
-      "msg": {
-        "id": 510014,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPuravida Ômega 3 Pulse EPA DHA MEG-3\n®\n+ Coenzima Q10 60 Cápsulas\n❌\nDe: R$169,97\n✅\nPor: R$103,98\n🔻\n39% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00LkkrX3\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/YdtMmtvxnbWN-oPNvKL8-kj_emTk7BagFJFY6rfLWY94maoxS6IvRGfs8F52-GkKuh8n1KFQuwzDEiLyeMHWMotTUegy9MJzHdF4RjM9YwSiSuFXKwl4KvUopAI-kt7Uz2xsJ8OS2ladX9OYNwCithzvDI7TcmdAEBCaBT8ey5fNa7S3kB2lH8l9IED8gVQ3IHBEKdXIq_OAkqqJJUeY-pKjeDRvV0Nq_N4XH3Dd3zuSapRO-QisU0DlqE93TQfbZt0YLYYnirIeWtcfqPZRBUu5XhfeOxwW8u0hC7EVPPyiZ1cD0iYeDYHbNT2QOeUqySjiDjFZpggFP9uRtvbyLA.jpg"
-      },
-      "quando": "2026-12-27T14:20:22.811499+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Celimax The Vita A Retinal Shot Tightening Booster 15ml",
-        "preco_de": 220.16,
-        "preco_por": 136.5,
-        "desconto": 38,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:25293647491",
-      "loja": "shopee",
-      "dado": [
-        "457864097",
-        "25293647491"
-      ],
-      "msg": {
-        "id": 510027,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCelimax The Vita A Retinal Shot Tightening Booster 15ml\n❌\nDe: R$220,16\n✅\nPor: R$136,50\n🔻\n38% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5VY0ADFsL1?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/IjwT5LIv5VASq1zP9KMu0S1K2-p_AWUEwIqXpvfC7EEXFnzXkLkiHU4JRqvV1zeYzQ5Tx2aa6HTOCwjPuQifBJlyUz3y4tUagaYE_GBSxGRMFd_pEk2veg3PNyQZceeelM7HPqIQNKFUKWVX4HGTfArR7SmYFtQmeZe9HrFn_H0GFwoAKBcM7FnUiMz15MKvl2y6gy32QOFFZ8xxCALFJ_ZLHyTLgxic4tOt9O0nJctOaWPIkZDFr21aW_Df1o436CboxZBe-d1yV99d7phS6ofSFL89SFX4p7mecWItlYgFbY-WxB9mQqqek3YZj6RbC6FEGO956ydEfPpduBWKcw.jpg"
-      },
-      "quando": "2026-12-27T14:40:24.753108+00:00"
     }
   ],
   "fila_postados": [
@@ -2272,7 +2278,7 @@
     "ml:MLB69639878": "2026-12-21T15:40:25.749012+00:00",
     "shopee:23997821333": "2026-12-21T16:20:22.338566+00:00",
     "ml:MLB74001251": "2026-12-21T17:00:22.859625+00:00",
-    "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
+    "ml:MLB-4208552841": "2026-12-27T15:10:20.511944+00:00",
     "amazon:B07Z55NZ7G": "2026-12-21T17:40:21.374863+00:00",
     "ml:MLB64896669": "2026-12-21T18:00:46.513665+00:00",
     "ml:MLB40367709": "2026-12-21T18:40:18.000705+00:00",
@@ -2604,7 +2610,8 @@
     "ml:MLB61910691": "2026-12-27T14:30:21.768336+00:00",
     "ml:MLB80572140": "2026-12-27T14:40:24.753108+00:00",
     "ml:MLB85806594": "2026-12-27T14:40:24.753108+00:00",
-    "ml:MLBU4464034047": "2026-12-27T14:50:21.482903+00:00"
+    "ml:MLBU4464034047": "2026-12-27T14:50:21.482903+00:00",
+    "shopee:23199196193": "2026-12-27T15:10:20.511944+00:00"
   },
   "threads_postadas": [
     "t01",
