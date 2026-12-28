@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16719,
+    "achadosdotb": 16720,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46966,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510750,
+    "ofertasdodia": 510756,
     "cupomorg": 612,
     "tudonapromo": 116687,
-    "promodeal": 76195,
-    "grupotempromo": 241821,
-    "grupodepromocoes1": 207472,
-    "lobaopromo": 233576
+    "promodeal": 76200,
+    "grupotempromo": 241827,
+    "grupodepromocoes1": 207475,
+    "lobaopromo": 233580
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -226,7 +226,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2296,
+      "lidas": 2297,
       "aprovadas": 740,
       "postadas": 10
     },
@@ -256,8 +256,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7431,
-      "aprovadas": 4394,
+      "lidas": 7436,
+      "aprovadas": 4396,
       "postadas": 230
     },
     "tudonapromo": {
@@ -268,26 +268,26 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6459,
-      "aprovadas": 3726,
+      "lidas": 6464,
+      "aprovadas": 3729,
       "postadas": 40
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2959,
-      "aprovadas": 1494,
+      "lidas": 2965,
+      "aprovadas": 1499,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7349,
-      "aprovadas": 4019,
+      "lidas": 7352,
+      "aprovadas": 4020,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9930,
-      "aprovadas": 5120,
+      "lidas": 9934,
+      "aprovadas": 5122,
       "postadas": 312
     }
   },
@@ -1188,6 +1188,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Flyer Runner Mesh Bdp Puma",
+        "preco_de": 349.99,
+        "preco_por": 189.99,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3806655487",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-flyer-runner-mesh-bdp-puma",
+        "MLB-3806655487"
+      ],
+      "msg": {
+        "id": 233579,
+        "canal": "lobaopromo",
+        "texto": "O CLÁSSICO DA PUMA PRO SEU TREINO\n👟\nTênis Flyer Runner Mesh Bdp Puma\n💵\nDe R$ 349,99 por R$ 189,99 (-46%) no pix ou R$199,99 em 6x\n👉\nhttps://meli.la/13pA7tj",
+        "foto": "https://cdn1.telesco.pe/file/XM6dgUs-wMvHO-UV-58wCCsNEDE-UUkRmbWMt1v7WodQPHTeeXFIMnMV1OQXT12CbInEkDshZb-mYrNyVaIyEgLtROpkAU87Y-B8Z0v_uj1RKlYF0hpGfUaeqXHIP3Zu44oLYceQVD3zKCOn-POTJrN3HvKRLBlgL0bMJPo-gOh5Szp9DF4GklB_g0CNLjhCUbwo_SJ7brADR7IhrVgvU8XXztS0tzp0-ffV7i5qNLpiprvKlxzg_KrGxNHD1pFP-32SYjw2VO52v5NsZ8wxncv0VMEQ2mRI1rICrMwHX4rvWto0NJ-hj4ySi7IQcuKnn9UijvqZe-cFIsF0QkDeyQ.jpg"
+      },
+      "quando": "2026-12-28T19:50:22.782464+00:00"
+    },
+    {
+      "dados": {
         "nome": "Notebook Acer Aspire Go 15 fica em promoção com parcelamento na Amazon",
         "preco_de": 6999.0,
         "preco_por": 3799.0,
@@ -1323,26 +1346,6 @@
     },
     {
       "dados": {
-        "nome": "Camiseta Manga Curta New York Yankees",
-        "preco_de": 129.0,
-        "preco_por": 69.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H34RL8XW",
-      "loja": "amazon",
-      "dado": "B0H34RL8XW",
-      "msg": {
-        "id": 207217,
-        "canal": "grupodepromocoes1",
-        "texto": "Camiseta Manga Curta New York Yankees\n❌\nDe R$ 129\n🔥\nPor R$ 69\nDisponível na Amazon:\nhttps://cacadordelinks.com.br/p/hcuga0sw\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn4.telesco.pe/file/qOIPkQ_5hvBe_M0YA1fGYp63T5MZEt2Yr7meTU4rVgLwQG7gqdS-ngrRFRbbRL0Fb8zW3zc5qNNdJxGYnZyo3NFDyF8xA7Zis1XT72mGUPAoRAfyQ4pBP3mmvjD6ARSQZbaaThvtctg5TVgHly6lWvYtImpGgSKJDYynC5nN5NKNWlniOCm9_A-MSaEIGzcekgVu6527MC8LcDSJcysRDoFdGbRWt9Hq3QuBNaMuOdZz5ggQnZoNv4Ws141oezaNDbdm3JFrBvF43EXrWpoMX5mJ5e3QfhJIfkqyUxOWHOnnVR-d48xu3TjiXpgLee7_cDAOsV5tsdUUbH7cEGNLTA.jpg"
-      },
-      "quando": "2026-12-28T13:50:22.452876+00:00"
-    },
-    {
-      "dados": {
         "nome": "Ventilador de Teto 60W Silencioso Lâmpada Forte com LED, Controle e 6 Pás Soquete E27 Para Residencial Comercial Interno Externo Quarto Sala Cozinha Escritório Gourmet Apartamento Casa - Commlite.",
         "preco_de": 99.0,
         "preco_por": 59.9,
@@ -1452,6 +1455,46 @@
         "foto": "https://cdn1.telesco.pe/file/E6aySfKesxMSSHaDay3xzdREiOYJJDeiImeXqZOUVrKv_0REKTvG6Jv5MpXzDUfWJ56Zfy_zxG81OBCQ6R3b5VfVIjOeSO9ShUlhGp3Mg0kkg88aeFsr9WYlXE4Vp_ym8onLDVvJpDUG0Da2AE89xk8dBvUtjl0eaBEIVt_EiFCBCDkIBTtiZMLxqt9ZtiVPI24xqAYasJYffckDiWkzSybs7V6eTDfQJUrvXDMg_DWEFRIvxDPlGWjF10Md9mUWEZM8KqmZErr09qBCej21vNQ5r3FCPy-TSqTozLUnNCMsMzZY6wtCPlUpJbT_9T0UZUiO7HeefNNcRmo5CKmgDQ.jpg"
       },
       "quando": "2026-12-28T18:10:24.366662+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Marvel's Wolverine - PlayStation 5",
+        "preco_de": null,
+        "preco_por": 199.5,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GWCCBDRR",
+      "loja": "amazon",
+      "dado": "B0GWCCBDRR",
+      "msg": {
+        "id": 76196,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMarvel's Wolverine - PlayStation 5\nR$ 199,50\nhttps://link.amazon/B02wIJUCx\nO WOLVERINE PARA JOGAR NO CONSOLE DA SALA\nGarimpo de fim de ano liberado! Confira cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/KVz62QSbyisoE4Q2KvK7GZvwfnGP_TYTbePy5-ekRMHuvjgYLhtBsAdfxRl96Cy6f04-65TNOUMPp-Uiss-wH6EZNuaGuEDjcvcuaGRDnL7b7R2xhn3fPQodb0-YKtKL3KaOzWmyQZ7BEXo0KGd2v0boZ2XxlomCo_jCalElLs380jnyHtuemK9PDoitSL9m2N76O5AVEL2Xsskl9O5nAKoz6Who3iou2doUZ_dKO9b74fbaTPXMLtpV-KT9qcVfXDEI-RFpglF2N23CgGCNaSKVa_Fdhp9tuG_68exhZiWioQvbJk-eeV88ca7h5JGobd9AWvhtVSzkv4DGoh2i5g.jpg"
+      },
+      "quando": "2026-12-28T19:50:22.782464+00:00"
+    },
+    {
+      "dados": {
+        "nome": "GameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G",
+        "preco_de": null,
+        "preco_por": 144.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DQY49JJ9",
+      "loja": "amazon",
+      "dado": "B0DQY49JJ9",
+      "msg": {
+        "id": 76198,
+        "canal": "promodeal",
+        "texto": "🎮\nGameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G\nPara PC Windows, Android, iPhone, Nintendo Switch e Steam Deck, com Hall Effect anti-drift, turbo, vibração e dongle USB (verde)\n✅\nPOR R$ 144\nCompre aqui:\nhttps://www.amazon.com.br/dp/B0DQY49JJ9?tag=bsc034-20\n🏆\nQuem tem a Amazon Prime ganha 30 dias grátis:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ok1e2qZjf_56XD9WwA2sv271FC02PYw_4IMm83GzlAEvm7Bhn95nBrtZTP3IwYZFbdUVEIuaaWEbGXcjRwcmXJP7jA000ASQFqiHli_0ZBxRBKnI2vdlwklfGck0CoCMYfDe--LWDHbWXLSAd_VRO1r35XKyOpMlvnKTg21QGCnBDJ2QXfmxhZsGhb2-J4tME3VoJV-vp9_KDld_8qUHORizMSTYhQRQAjd56fu_5Rdh7wdoftSkG52AGGwYjjxodt2q2Qklw2gkT71bvEl3lfHO7xM35eIj3Vu077n72Y9c2JpHQNDeo-eF3Xlz1OgQHhgE4lBKYJK_84CmAg011A.jpg"
+      },
+      "quando": "2026-12-28T19:50:22.782464+00:00"
     },
     {
       "dados": {
@@ -2043,52 +2086,6 @@
         "foto": "https://cdn1.telesco.pe/file/sNOmWNbZdQqWZ4f12cvfcPROMKNtULwP_o7E0pmnXI4ooC925o1yQS7MpTvpmc37UB9pzfptd-aXU_NK5K1TxaSqxvLAchS2mBzQ1RD_OnkQdFIDmr76DMOEU_6uTJ2YoKVsYasazVJvFZwjwZPvwPgb1tAfyx1YSV59n7l9LpF7kL1BRrQ6QEjQfZ1h-Qe2ZdZNjGfRKlKQ4DX1jQb8K0TtBwPsw1s7Y67L3yZjC3ejEvW_oERbJ93uEAuzGDCuQevdU8lHeAP7zyIRXJGldOvyDbU0K4OtrxgYFBWKCSLkaLOKIIA7qeCz63FDx1C7eZUNm-WB-MGRw5wYjjNGjQ.jpg"
       },
       "quando": "2026-12-28T19:40:22.690562+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Óculos de Sol Quadrado Premium Proteção Uv400",
-        "preco_de": 99.0,
-        "preco_por": 62.0,
-        "desconto": 37,
-        "cupom": "FORTUNAPRAIA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3679312175",
-      "loja": "mercadolivre",
-      "dado": [
-        "oculos-de-sol-quadrado-premium-masculino-protecao-uv400-moda",
-        "MLBU3679312175"
-      ],
-      "msg": {
-        "id": 116648,
-        "canal": "tudonapromo",
-        "texto": "PRA FICAR NO ESTILO NESSE VERÃO\nÓculos de Sol Quadrado Premium Proteção Uv400\n💵\nDe R$99 por R$62\n🛒\nhttps://meli.la/19PCTxG\n🏷️\nUse o cupom\nFORTUNAPRAIA",
-        "foto": "https://cdn1.telesco.pe/file/tPH1SobCqu3sCH9Y5uhiepPhbseEaNjz5KNrivmj8_hEKQ3FY8QV1h4QyGNoAu8itZOwBe4G_nnQIYOslyDAXiAayyaQA86B9A46244-eMZ5eMgp1eD4JmFwDSZkSzfO4OulguzgqM50f_6v4a0glNLMNqud5pH3Z8dec6VL3y_w9xR2owXTvuLy3dkrPywGJoUOfg8eybhlTEP1-23Iqe9bFHZB5wkn4Wju0TtFCEuB3Qy2oxVnaHnin1p7SzDtL8pofNZ3i5bDcX8byRT7t3kjIexItqrRj0L7Agt9Rplp5EGIeLfLDXJ0-dfJ08KALSTZvsk0WgBIlvoJmtvVig.jpg"
-      },
-      "quando": "2026-12-28T15:40:27.981011+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Fruteira de Acrílico Diamantada Borda Dourada com Pedestal 25,5cm para Mesa Posta Cozinha e Decoração Sofisticada",
-        "preco_de": 55.8,
-        "preco_por": 27.9,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58218546596",
-      "loja": "shopee",
-      "dado": [
-        "766187556",
-        "58218546596"
-      ],
-      "msg": {
-        "id": 207458,
-        "canal": "grupodepromocoes1",
-        "texto": "🏃\nCORRE QUE ACABA!\n🔥\nFruteira de Acrílico Diamantada Borda Dourada com Pedestal 25,5cm para Mesa Posta Cozinha e Decoração Sofisticada\n💥\nde:\nDe R$ 55,80\n💰\nPor:\nR$ 27,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/8AYnF2ds81?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/XU3rOnpgIByD9_CKen8EJ0Y0-olGJvYUtJrqEpeVfNw6kURwYQRa32AjktcKJJpwxUIQhbrJRXU8aQ5TjZ1EhdQpVzykUTbJQJF2edUkFSRfazhVPMYLoRUn85lwjBhv3lj_x_rgh1xiEqZVeSwtxsPQYO1Jia0xnkHLrRMgZfTVuQaf-2BhhJPMhgYNO2eCYAV-Wk0ousQAZgR_81J9KFzu5rMBSgcKEfJifdgtAUEoX6iknammQaKyl9mtTqWr4fTAxbkY_LC1IkXtZNCPFdXXAE68ms_bxHRsc5Ww3PDnv2Tv1xjxMDRtvY4MGMHPOQHJTcvLUPC7x4bxS0i_IA.jpg"
-      },
-      "quando": "2026-12-28T19:20:36.218589+00:00"
     }
   ],
   "fila_postados": [
