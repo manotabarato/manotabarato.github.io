@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16685,
+    "achadosdotb": 16688,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161019,
+    "nerdofertas": 161020,
     "achadinhos": 58483,
     "ninjaofertas": 46962,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510659,
+    "ofertasdodia": 510665,
     "cupomorg": 612,
-    "tudonapromo": 116661,
-    "promodeal": 76155,
-    "grupotempromo": 241715,
-    "grupodepromocoes1": 207351,
-    "lobaopromo": 233501
+    "tudonapromo": 116664,
+    "promodeal": 76161,
+    "grupotempromo": 241722,
+    "grupodepromocoes1": 207352,
+    "lobaopromo": 233508
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -232,13 +232,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2262,
-      "aprovadas": 719,
+      "lidas": 2265,
+      "aprovadas": 720,
       "postadas": 10
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1655,
+      "lidas": 1656,
       "aprovadas": 834,
       "postadas": 6
     },
@@ -262,38 +262,38 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7359,
-      "aprovadas": 4349,
+      "lidas": 7362,
+      "aprovadas": 4352,
       "postadas": 230
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2869,
-      "aprovadas": 848,
+      "lidas": 2872,
+      "aprovadas": 850,
       "postadas": 27
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6419,
-      "aprovadas": 3699,
+      "lidas": 6425,
+      "aprovadas": 3702,
       "postadas": 40
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2856,
-      "aprovadas": 1433,
+      "lidas": 2863,
+      "aprovadas": 1438,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7228,
-      "aprovadas": 3943,
+      "lidas": 7229,
+      "aprovadas": 3944,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9855,
-      "aprovadas": 5068,
+      "lidas": 9862,
+      "aprovadas": 5073,
       "postadas": 312
     }
   },
@@ -470,6 +470,29 @@
     },
     {
       "dados": {
+        "nome": "Camiseta Calvin Klein Piquet",
+        "preco_de": 299.0,
+        "preco_por": 119.0,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4155152773",
+      "loja": "mercadolivre",
+      "dado": [
+        "camiseta-calvin-klein-masculina-piquet-orgnico-preta",
+        "MLB-4155152773"
+      ],
+      "msg": {
+        "id": 510664,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCamiseta Calvin Klein Piquet\n❌\nDe: R$299,00\n✅\nPor: R$119,00\n🔻\n60% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1Lkm9em\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/jLeoUYkMtDhUmf4yN3WKrRqS42f3inec5Gd6SguBlqQlWKpyaVhZd8HkqCQsagpvsxR6ELHt7Ib4GpTKkQn5Vg_LEhxI7FJCVJKIW3VD_0cPPs1ZI-kBr1KJrG9uN5DtcnIzZ1b4k9DMORH2EkUjLe9Sfb488MlZWIdahcsydHLqBDfmu08g7fr1zcwg80o54RR4QqtT5A_Byiwv9yxeDoT7nal-xiLlRe_KTvktRADm3SPvdXHGzGKKujLIrLWskiDFKOc8xyJDvx1sfm5el2iM6UbkV1MaWwBMwvvKP_p9ntrGPvxdJtVwK3whrqBdfSmF-NqFQS8cgT8qPEx8AQ.jpg"
+      },
+      "quando": "2026-12-28T17:20:21.514889+00:00"
+    },
+    {
+      "dados": {
         "nome": "Faca Descascador Fatiador 4 em 1 Inox Corta Couve e Repolho Fininha Legumes Abridor de Garrafa Cozinha Premium",
         "preco_de": 27.41,
         "preco_por": 15.9,
@@ -582,10 +605,10 @@
     },
     {
       "dados": {
-        "nome": "Creatina Growth Supplements 500g",
-        "preco_de": 289.0,
-        "preco_por": 59.0,
-        "desconto": 80,
+        "nome": "Creatina Monohidratada 500g Pouch - Growth Supplements Sem Sabor",
+        "preco_de": null,
+        "preco_por": 59.9,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -596,12 +619,12 @@
         "MLBU5177324326"
       ],
       "msg": {
-        "id": 510595,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCreatina Growth Supplements 500g\n❌\nDe: R$289,00\n🟢\nBom preço: perto do menor dos últimos 27 dias\n✅\nPor: R$59,00\n🔻\n80% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2Wy8VnF\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/oT83tzgoOLM4wwB0APV6bEXAiugeF5rv_9E_dpITTtjrZMdX7lspDXJXZ1zSNgPZUskR4tg-kP8W5U39WkZVOpA_qBeRDD8FRLRO3lzOekHdYyCxdy-etvi99ko4RVzIgqsxEBNw1k8UtBKLfrGE8nAcHBMQn-EWDeztd81z2xIF68szZRQW9MMHmMQPmiCvRl4_04REdHGqoB1n2q35ENiELOtVfUxAwAPo4OTYl4DKt6Do7AaZE2fgmWFVDzj9xGspyus0Y4CUJnbswIy0G2GQfs74qGPsqCZFUpD9Do4MQ5c5HHa7LCBWwn0tb0d_H8KN_QYWMQDTBlVkGE2i4w.jpg"
+        "id": 241716,
+        "canal": "grupotempromo",
+        "texto": "Creatina da Growth! De 500G!\nCreatina Monohidratada 500g Pouch - Growth Supplements Sem Sabor\n🔥\nR$ 59,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/AfdJlDm3Ep?r=1",
+        "foto": "https://cdn1.telesco.pe/file/RsVhQjUc0GeRJSfPddV-Jfjan3AckLmOvt1YAGJySAOpMUgBmMebiJzvEoZMtvcmERXxbBiqadltWR7UQTuoPJvYzvf4ZGtHPnlatRRzMYmZZKJ8mu7IIyTqtbHQKtsVoWymsYszXc-Tcn4hfNmM_PDonTz_o8BlRcneazeDpkafd2I8m-dfBttg4yb4g-gCJ0SBkiZ6LLMST_S6ZvnnQ_m8PRXSLccaa8a7ajh2V33l_4Bag7qWA1jUuDuKuIIGxCByxwn_Sw74sAG-JhJRXEcZKZpFlewkywf1o8K6GsN_mHESC_fgEQlet_gPnqQQ4Zir21mu28I1vx-S-7zN5A.jpg"
       },
-      "quando": "2026-12-28T15:20:22.046256+00:00"
+      "quando": "2026-12-28T17:20:21.514889+00:00"
     },
     {
       "dados": {
@@ -1033,6 +1056,26 @@
     },
     {
       "dados": {
+        "nome": "Máscara de Argila medicube Zero Pore Blackhead, 100g",
+        "preco_de": 262.05,
+        "preco_por": 97.19,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D1G7XF9X",
+      "loja": "amazon",
+      "dado": "B0D1G7XF9X",
+      "msg": {
+        "id": 510661,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMáscara de Argila medicube Zero Pore Blackhead, 100g\n❌\nDe: R$262,05\n✅\nPor: R$97,19\n🔻\n63% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B083S6IRh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/CXvlummC51O1AEp2ZhGfDO_FYT6rQYcP_qIjWZApSHAHM1aW8432VT0FmTLeE6Fz2fzKrwNwwcYE8U9jncYP84xYTbSwR_M5CX06iiR6UVcPJSdoppNcCcqZDL-L96-1Fufazu1_AaXhbI9xj0W7gVpliJOZElDvHG64EI8h4I1T_60cOQT1lYffJwJGGkDVC8yu_w28ExVCuVlpQjfPsG1xfEDwEmFlipTD8Wzn8Y21Sb2fw9vGhZhQyULO3enx0EczKbXnLnMA6ZaGVmhZVypId4cXhA5ml6c_rWqjKohLniJzFbVaVZ4LnmdIOlFn07-onTE-PXwsop0lQexWfA.jpg"
+      },
+      "quando": "2026-12-28T17:20:21.514889+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit com 4 Camiseta Regata Dry Fit",
         "preco_de": 199.0,
         "preco_por": 76.0,
@@ -1168,6 +1211,29 @@
     },
     {
       "dados": {
+        "nome": "Marmita Elétrica Portátil 12V/24V e 110V/220V com 2 Cabos – Ideal para Viagens e Trabalho",
+        "preco_de": 119.02,
+        "preco_por": 49.99,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23399451459",
+      "loja": "shopee",
+      "dado": [
+        "343183760",
+        "23399451459"
+      ],
+      "msg": {
+        "id": 207352,
+        "canal": "grupodepromocoes1",
+        "texto": "QUEM VÊ, APROVEITA!\n🔥\nMarmita Elétrica Portátil 12V/24V e 110V/220V com 2 Cabos – Ideal para Viagens e Trabalho\n💥\nde:\nDe R$ 119,02\n💰\nPor:\nR$ 49,99\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/1BP2mKlBUc?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/q4J9ZNiCLeGXezbktJdoEGWWPGw-lv8BTvushziEJwPfXpgGx124uUZCLdSuQwJDgi8l81967wTMrdRPm7qNicJlJyl5mpOPARmoQag1W9RjV7NHITJOha4Lj2-_mmil4glSXE6FluZgRXtlnssyWQWdPNYDpxS84FrjD4tgX8nKwwHKZBTyIMxQS-Cc0689JOuSQoZuDPUjUWpHG0p8suL5x8qseoJRCim-R17mVTW8jkHxGR-b6rPaZV1EgrctvAF16cMCaZsprEG2T9SrY3zLTEywLzM9kQreAiEGRZ_ByrqNoFjLt8hWzwpDdhplvN9YyUVJmrE3V6VuNDtu_A.jpg"
+      },
+      "quando": "2026-12-28T17:20:21.514889+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Shakira Dance Red Midnight EDT 80ml",
         "preco_de": 219.0,
         "preco_por": 101.0,
@@ -1257,6 +1323,26 @@
     },
     {
       "dados": {
+        "nome": "Smartwatch Feminino 1.83\" com Alexa e IP68",
+        "preco_de": null,
+        "preco_por": 94.05,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HRLCRMFS",
+      "loja": "amazon",
+      "dado": "B0HRLCRMFS",
+      "msg": {
+        "id": 16688,
+        "canal": "achadosdotb",
+        "texto": "🔊\nSmartwatch Feminino 1.83\" com Alexa e IP68\n📉\n32% OFF\nR$ 94,05\nno cartão\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/k8m\n✨\nLeve e confortável (apenas 38g)\n✨\nTela HD de 1,83 polegadas com cores vibrantes\n✨\nResistente à água (IP68)\n✖️\nRequer carga inicial para ativar\n✖️\nDepende do aplicativo VeryFit para sincronizar",
+        "foto": "https://cdn1.telesco.pe/file/cgy3w9DLgKSbUK5XG3MiFU2-pDxIf8c3j20BpveGewgO7airx3E2V5bvEOA1RHTaQSv3hhZ0by-_rajGX4h3dtt1OTBTfsoca02QnWNdskInqGg_O0Vo-6XIBD-ieqzugWTKVTSsSC4fsM6GgvNbMQDiB10V3k5w1eQsk8HlFKEEu7e09hbxVlBIskIpP5HvZ6TSdOAyvjs1Y5s7Ppn1cz0uBNQzcL4VK68E3J-L2ffO70I0iR2bIaS8FgDnPxR5nCDaKO54i2oIaMhRr7iD42XEFI_rPiWuM_iMnuAQtNR1xg_w23a99N6GugEObBvfnzZa_-sf9A0MqNmFhJmVIA.jpg"
+      },
+      "quando": "2026-12-28T17:20:21.514889+00:00"
+    },
+    {
+      "dados": {
         "nome": "Óculos de Sol Quadrado Premium Proteção Uv400",
         "preco_de": 99.0,
         "preco_por": 62.0,
@@ -1280,27 +1366,7 @@
     },
     {
       "dados": {
-        "nome": "Kit 10 Potes Herméticos de Vidro 640ml com Tampa 4 Travas e Válvula de Respiro para Micro-ondas, Marmitas, Refeições, Armazenamento de Alimentos e Org...",
-        "preco_de": null,
-        "preco_por": 81.6,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HFB7X39Y",
-      "loja": "amazon",
-      "dado": "B0HFB7X39Y",
-      "msg": {
-        "id": 241706,
-        "canal": "grupotempromo",
-        "texto": "Os melhores potinhos pra organizar a dieta!\nKit 10 Potes Herméticos de Vidro 640ml com Tampa 4 Travas e Válvula de Respiro para Micro-ondas, Marmitas, Refeições, Armazenamento de Alimentos e Org...\n🔥\nR$ 81,60 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/AlQIaNA8a0",
-        "foto": "https://cdn1.telesco.pe/file/qftISy9AtICVwiHQhLszHE14g8nmAv8Fqk9UKWUuvSf1HdeRi36YVBrDFZ5-wuozn7wwkYC6Zv_Dj_ctgKHnvm33WuT0DfPVw8gwp77tXo9KvJNGgZ8pkl0z9b_x01wKzgNccJDHcrT7Sp0CW1WR5xrY3KYa7Cp4kOCuXeCp4Po7iey4-SRqCHvQ-y7oaMMkWd7GZDuvA0o3D7GP3VJPtzRQZLj6zGJt8cxoXINPIqDauNLvNVQoIOX8sgQcbI46B2JmVO_BUV2wi0-i-ouEie3etZQfg-Kf8ymuvjRMRSr11rAH52ogSs0nop-x13SvUSuNQ2pvWCGcWLixunkHhg.jpg"
-      },
-      "quando": "2026-12-28T17:10:20.615442+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Relógio Casio Masculino Vintage Digital Preto Quadrado F-94WA-8",
+        "nome": "Relógio Casio Vintage Digital",
         "preco_de": 204.0,
         "preco_por": 95.0,
         "desconto": 53,
@@ -1314,12 +1380,12 @@
         "MLB19721941"
       ],
       "msg": {
-        "id": 207084,
-        "canal": "grupodepromocoes1",
-        "texto": "Relógio Casio Masculino Vintage Digital Preto Quadrado F-94WA-8\n❌\nDe R$ 204\n🔥\nPor R$ 95 no Pix\nDisponível no ML:\nhttps://meli.la/1J348iD\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/nO-iq5YLq2aiL_mjO8yA1TydEnQ_qaymqOlIIQEOd6uR6k-rbLU3OGE-LTjlwNPoMSuexYzZTz3ZMM0OJtLyTK-CZx3uXETApN7FOwadi5AoHsLnmbE7jzJoyvriUylrp-XYFvPVCOltbLACfT3tvnYvlzlk4_uLH4_EcZotaxw0zq4iozig8uY0OvhKN8GUKumi-5t39JbFOhVTNpQjqKM9TwaorQ29uudIJ2Wze8WuCVObFz6eNX2yDJgVPyrxv30jnhZMqCslxO_SMeNQFhJUr0m1Ozztc8YhxMR3QVGRukQYb-dXT5wQgGZm2eW52NNFa4ZdcLnbExpAOoChPA.jpg"
+        "id": 116662,
+        "canal": "tudonapromo",
+        "texto": "NESSE EU SEI VER AS HORAS\nRelógio Casio Vintage Digital\n💵\nDe R$204 por R$95 pix\n🛒\nhttps://meli.la/2SZdaY4",
+        "foto": "https://cdn1.telesco.pe/file/RC51dGq5AqcsWbyr1-xOf9mmdeuLmZ-xawMxD8GODj-vFJi5ahDhe3vmUXXdFOoexoaLQx7dO1jfT2HX_1PBOQwiMdf3Vbyoa-DjDPCXT0zoaKaUQjMFICm95pF2ZI49D_YazWrWfsLuCHWG__8fBXQe_BcEWbMJ-7AOgQ08_o9U-Yi8BNMY5h3YQWwZBsWofWwvBddZPHi8zGfanHiuN4czuwwtmntvEvQfwBaz11sDnYiFPhV_fll5zPsK_RLVrb5VwRWZUZ79DNOXg8Xc_rULTMLkSuKJUPJI_RLzSKYS8DGe-t7vgQDN00MDOBDqc3GNlW7t0xHQlVQ35Edr3A.jpg"
       },
-      "quando": "2026-12-28T12:00:48.192064+00:00"
+      "quando": "2026-12-28T17:20:21.514889+00:00"
     },
     {
       "dados": {
@@ -1449,6 +1515,26 @@
     },
     {
       "dados": {
+        "nome": "Caderno Espiral Zip Tilibra Capa Dura Universitário 1 Matéria 80 Folhas",
+        "preco_de": null,
+        "preco_por": 9.3,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07897QMWS",
+      "loja": "amazon",
+      "dado": "B07897QMWS",
+      "msg": {
+        "id": 76156,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCaderno Espiral Zip Tilibra Capa Dura Universitário 1 Matéria 80 Folhas\nR$ 9,30\nhttps://www.amazon.com.br/dp/B07897QMWS?tag=bsc034-20\nCADERNO PARA ESTUDAR SEM ESTRESSE\nGarimpo de fim de ano liberado! Confira cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/aw1r8ZtaWDPhBOVjH6kNMl-Ju16X4QYcx5tmNisv4qYBndzAywaMNSHiMhMZn7CTmFtsVuistK0bhwf8G5yQagiva13kDK72eJj7kGHWVkuoeRWmrKM-flsDXQyw6dD7AsCrZjj8IDQDHWhbBHj4xlK4VvTYcYvjzHXoanCmINZGjvlgffgXAhQDfVrSCetY7jXAmvWXhMoRphMPUWCk2Xmv2IdwyWFDstGqFyRIC2UQEct_w6NxVLWMhtLZu3SgbgKGGXWeuNuBKemeEFCHAqIlEDjln5Yela1CwQStNYXnMkkePfeYuAuw8eaKOI2150-EpY3sqzeZ6toRMyyThg.jpg"
+      },
+      "quando": "2026-12-28T17:20:21.514889+00:00"
+    },
+    {
+      "dados": {
         "nome": "4 Spray Limpa Estofado Carro Sofa Espuma Remove Sujeira",
         "preco_de": 75.0,
         "preco_por": 46.0,
@@ -1558,6 +1644,29 @@
     },
     {
       "dados": {
+        "nome": "Espelho Orgânico 70cm",
+        "preco_de": 149.0,
+        "preco_por": 57.0,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB61640874",
+      "loja": "mercadolivre",
+      "dado": [
+        "espelho-organico-70cm-decoracao-lapidado-design-moderno-luxo-quarto-sala-banheiro-hall-decorativos-camarin-polido-sem-moldura-vmex",
+        "MLB61640874"
+      ],
+      "msg": {
+        "id": 233506,
+        "canal": "lobaopromo",
+        "texto": "UMA FOTO NESSE AQUI É LUXO\n🪞\nEspelho Orgânico 70cm\n💵\nDe R$ 149 por R$ 57 (-62%)\n👉\nhttps://meli.la/31iy6Bg",
+        "foto": "https://cdn1.telesco.pe/file/uWqQjNd2uOuc3dsZAv2sHmD8WVXEusXZb_UpkGTXXQtP6YFHKvSOt8XkqZ-yXx2p9gRrYMMUMp3_Q4w_KjivXjGU6CSPc_M1i-v3JT1AWfZEFpHBAHSQxdxZBP75GdZhTXR0Mbj2GtTcDAetpHOJjUM5wR0Jaw23in14HoxZrkZ47jpimMlLICCkoObReW5F6ryHcu3xLCWwxbjyUpL0c3WNc_7wxREgRHGj1pMoqIp1W7rCau-xqnlnbq6zb6ITiP3LYSNF3BHvBAHZ4tJnP5nV2PdSaDu5nGbirE9FID7drBwAzbWuK7Qg8T4RemwZQDNBHcV7Jj0smllqm05uvQ.jpg"
+      },
+      "quando": "2026-12-28T17:20:21.514889+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fone de Ouvido Gamer",
         "preco_de": 229.0,
         "preco_por": 159.83,
@@ -1664,26 +1773,6 @@
         "foto": "https://cdn1.telesco.pe/file/QVTUcKrPlv_oxqWfCnskyri002E6F95Jx6iVQXCL0hFTSQyGGllqK7zRSD0RP3_pCSihR9DVRkA5cBZ34JINE0aSKVI3umnVzkU0qNOI6-gMEMmyeAMTiGeYaPVYBJ-inluS2_oh6VugoteZ8c1in3syJ3mDxUNGbsdI6nJkczosZRqRd7btEnHkJZwROLENsjb8n0UhCZ3fo8IFPQO_eW16WcXjnCw6PvxGYFASrff0vZ1EXz9Pocy7rV-NmKJU99G6OeZNpAzD9D8NLU0DEc3iPJx5Dyq2dTvaXKgGb9up_O2S-TiiPJeEAI9EhB-7Ene9yrP7_XJqrZ6rUJ6OoA.jpg"
       },
       "quando": "2026-12-28T14:10:28.561910+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Deixa as roupas perfumadas e ainda desamassa",
-        "preco_de": null,
-        "preco_por": 18.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07RGQZ799",
-      "loja": "amazon",
-      "dado": "B07RGQZ799",
-      "msg": {
-        "id": 241708,
-        "canal": "grupotempromo",
-        "texto": "Deixa as roupas perfumadas e ainda desamassa\n🤌🏻\nComfort Perfuma e Desamassa Facil com Neutralizador de Odores Refresh 320 ml\n🔥\nR$ 18,99\n🔥\nR$ 18,04\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/QPg1seJStL",
-        "foto": "https://cdn1.telesco.pe/file/BJazBJW2b4lX_USbRzL3F3h45yfM4v2fbL7lMqYW8p8KxKMeSilG_S5o48l1iUyNSazyPwDpqw56Pxi93JkfcHxrlXWpWLZ1G7gIfsbZudlMV-hrnjKsut2KQauYBA4ZTAs2lLUeekVG-qUjQKXZTgRfkQv97PCOzfoEcUbqUX_48XngbX8TymevLlvN6XdpSSLLKv0FqfMPWNnwWhZPecondLiI2V8w--4nHHwfIhFijmwu5mU6heUGxTHqpJAdF65cvPJ7niMTFdtPe16ara4Ajpk1LXlwBWYwryg37Z54iNNyCZ-XKYtO7axOa-Z-QcF0c9XIJ5mpYyfEEeYfIg.jpg"
-      },
-      "quando": "2026-12-28T17:10:20.615442+00:00"
     },
     {
       "dados": {
@@ -1991,86 +2080,6 @@
         "foto": "https://cdn1.telesco.pe/file/uge0c9eFDaQX7iGH7fp5xpbLJx69uyKcIJgNzpo56VYPAvFIm1HKqFZqB1a5MbhJcpX8A4WpC6IspH3RwF_51ak40JgrjqiN3C_ZcV_A7azl_MnzyI-YnCDt_Pq4jkevJjGyQ9ru6kK2GFTFDgSomU4XbOmeqWhM5ZeRfF-E-kczww4oVwSW72eGEG2QdSweuujHrDWTdq01aYjXHe41S1mX1KGCLF0Wz8f5ahs9MMfIzYQdNgE2xDGR3ejP5KeBYwvpBIN3N_h5FwTuNmuJSSRqRA5fZBciTNYdyZ-Ztj7cDtZSLXwrns5HqsV-o8pX_2EHl8vliy0nmomAVmQo2A.jpg"
       },
       "quando": "2026-12-28T15:30:24.741770+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chiclete Trident X Gamers Citrus Mix 48,3g (6 un.)",
-        "preco_de": 83.94,
-        "preco_por": 41.4,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DXQYHD2F",
-      "loja": "amazon",
-      "dado": "B0DXQYHD2F",
-      "msg": {
-        "id": 233469,
-        "canal": "lobaopromo",
-        "texto": "BAFO DE ONÇA NÃO COMBINA COM VOCÊ\n🍬\nChiclete Trident X Gamers Citrus Mix 48,3g (6 un.)\n💵\nDe R$ 83,94 por R$ 41,40 (-51%) por un.\n🎟️\nResgate o cupom no anúncio\n↩️\nCompre em recorrência (cancele quando quiser)\n↪️\nAdicione 2 un. ao carrinho\n👉\nhttps://amzlink.to/az0JTsSeO1kss",
-        "foto": "https://cdn1.telesco.pe/file/PD8JD2Lt84QE5pZfJDr4O7lsuszs0_m46_c8HgEo87IuDYyaDc4gmOuGmo1-QQ5T2THQKNPuAVLoEjezocU6U_moSN9khoSqA4EFWdGHuUflxcTcKgWlttBn_mdW8jHpeP_sxMyMMhEX1Y-M-Bk7HI1uBptopY1M_6Xdna8mAlZvOmNNz110f2MOnFgEzmhOMizrB0O2KnCvLww0pmkz7GN1fysz1fsas8Yk4WeUZhp_yiQGi2B5MBYr1t422m0ZoH5NtOHmrVJ_Vu081COWzqa0uw45IuncRj1nqwk3kB-Uc2eLRZt_bJKjahbeRlxBIy32Iyj9iULmZzMU7UF-0A.jpg"
-      },
-      "quando": "2026-12-28T15:50:31.233343+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gabinete Gamer Kalkan Aquário Micro ATX Display",
-        "preco_de": null,
-        "preco_por": 189.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GTC4DTJZ",
-      "loja": "amazon",
-      "dado": "B0GTC4DTJZ",
-      "msg": {
-        "id": 16640,
-        "canal": "achadosdotb",
-        "texto": "💻\nGabinete Gamer Kalkan Aquário Micro ATX Display\nR$ 189,90\nà vista\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/mc5\n✨\nDisplay LCD frontal para monitoramento de temperatura\n✨\nLayout câmara dupla para melhor organização de cabos\n✨\nPainéis de vidro temperado para visão panorâmica\n✖️\nNão acompanha ventoinhas\n✖️\nSuporte apenas para placas Micro ATX",
-        "foto": "https://cdn1.telesco.pe/file/ocQJL1pQ3vfwkwbJ2lw8iIjZNRRtdVuzdA-sL0_W_S84ixQgqnGXfZGSlGx72lnuodZwWxkhxRoCvGjJcAoMJSqaAPUNLiVRi93VJolouQt6UUlGpfbVni_PHQ5KvCP9DhEuKH9Vm8srQ8Q4wr4W3CI5UqKhNFwkBS0X8Wa7WbyqJp85Dz6KMGLZ-ft9rBR-XyQbXsy2TgzBpszNAEzO0RsRUyLS99r1_SS_ravRq7DHmU4wvsvqQ3g7tZjwog3EC4Ouimebw2l4my8KyHCGTH7yjhSqdr_mUk6WkoRtI7cUsVoi7xSEjQviYqqAVByqZVFGk4nsa4EuSG3oeSawSw.jpg"
-      },
-      "quando": "2026-12-28T14:00:27.834728+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Star Fox – Nintendo Switch 2",
-        "preco_de": null,
-        "preco_por": 297.5,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H2JD6J6J",
-      "loja": "amazon",
-      "dado": "B0H2JD6J6J",
-      "msg": {
-        "id": 76113,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nStar Fox – Nintendo Switch 2\nR$ 297,50\nhttps://link.amazon/B00lyxsiY\nPILOTE A NAVE E DESTRUA O INIMIGO NO ESPAÇO\nGarimpo de fim de ano liberado! Confira cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/ZXkDtNCQRs6VZct1YHPOm02XWzFFu-7XeKoAa4Lg5KD3wVYgklGjCC8r8CFiJTti1JZPmiEuK0PhTLEvTyhxLJeX8yrh_0gvKvk8rjuGWhJbZItF2OmTSaCBNHCqamgM-F_VzXMYpmTwA6hJ8FqjgVTMnfrVnbn57XfDUeiqDBITnbPzdKPsp-8Dh8PQSE0bw00NqqCvfpxx_ckKyTlZ48hU0iFTw77yG9mFM9M_CWZitC6_1UkYMBuezFfMlvLotDptOPgRy5Xwfk83GOFoNAJCW1CY-iZ4__qt10-pE0TwpjPjrIygtq6E82-gVvPl4zJr3k-90ZiOFinvQIIssA.jpg"
-      },
-      "quando": "2026-12-28T14:00:27.834728+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whisky Chivas Regal 12 anos Blended Escocês - 1 litro",
-        "preco_de": null,
-        "preco_por": 98.89,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B075QHV5LD",
-      "loja": "amazon",
-      "dado": "B075QHV5LD",
-      "msg": {
-        "id": 241640,
-        "canal": "grupotempromo",
-        "texto": "1 LITRO DO CHIVAS!\nWhisky Chivas Regal 12 anos Blended Escocês - 1 litro\n🔥\nR$ 98,89\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/g7auVKzJgh",
-        "foto": "https://cdn1.telesco.pe/file/U-UhT_xtqBO-zhgT5Ec_3DO7sdZ6kMMUISTu1H1SKgTdXpkzMacAdPJ6WoytZa4rCwkWfJnd960u14CmtCj7ywh1ipLP4DPhlN7Kspf6v7nXMN6lpwGPS6nkrInTQjpPC9pFqOjr9ip2nuJ0XF1616VxMslC8ZfaV1Xeszk74yZbslxqi0c_w01Cm-0c_yNi_-jGGeUA7aAOfXK6Rw8uGba2xWg_SF7eQC-tJoXezNQsEnhphmVqXwvndS4G0bf2rtn3fp7s1tNfSp52R9550UxkxMHWkyGMLfWZmQq6Osq4tlxYc8diOu1bSgO5YoKgrzLjJFQWY1XvLBALQR9PsQ.jpg"
-      },
-      "quando": "2026-12-28T14:00:27.834728+00:00"
     }
   ],
   "fila_postados": [
@@ -2549,7 +2558,8 @@
     "amazon:B09D4T7VT6": "2026-12-28T16:00:23.273561+00:00",
     "shopee:58254729932": "2026-12-28T16:20:25.075219+00:00",
     "amazon:B0FHQ1SLMQ": "2026-12-28T16:40:26.327703+00:00",
-    "shopee:22494553033": "2026-12-28T17:00:26.532792+00:00"
+    "shopee:22494553033": "2026-12-28T17:00:26.532792+00:00",
+    "ml:MLBU5685965408": "2026-12-28T17:20:21.514889+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2576,7 +2586,7 @@
     "desde": "2026-12-28T16:10:21.212948+00:00",
     "avisados": [],
     "motivo": "limite",
-    "ultimo_teste": "2026-12-28T16:10:21.212948+00:00"
+    "ultimo_teste": "2026-12-28T17:20:21.514889+00:00"
   },
-  "telegram_ultimo": "2026-12-28T17:00:26.532792+00:00"
+  "telegram_ultimo": "2026-12-28T17:20:21.514889+00:00"
 }
