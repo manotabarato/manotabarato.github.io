@@ -12,7 +12,7 @@
     "ofertasdodia": 510421,
     "cupomorg": 612,
     "tudonapromo": 116568,
-    "promodeal": 76040,
+    "promodeal": 76041,
     "grupotempromo": 241574,
     "grupodepromocoes1": 207020,
     "lobaopromo": 233342
@@ -60,7 +60,6 @@
     "ml:MLB21030521": "2026-12-23T14:00:49.407062+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
-    "ml:MLB47519001": "2026-12-21T04:50:20.799034+00:00",
     "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00",
     "ml:MLBU3945391895": "2026-12-21T09:20:21.662529+00:00",
     "amazon:B0F62G4ZW5": "2026-12-21T09:40:22.418103+00:00",
@@ -298,8 +297,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6304,
-      "aprovadas": 3622,
+      "lidas": 6305,
+      "aprovadas": 3623,
       "postadas": 40
     },
     "grupotempromo": {
@@ -431,29 +430,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Kappa Pulse Rx (9 cores)",
-        "preco_de": 289.0,
-        "preco_por": 104.0,
-        "desconto": 64,
-        "cupom": "MILIKBS",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5532075156",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-kappa-pulse-rx-unissex-corrida-conforto",
-        "MLB-5532075156"
-      ],
-      "msg": {
-        "id": 206991,
-        "canal": "grupodepromocoes1",
-        "texto": "KAPPA PRA SUA CORRIDA\nTênis Kappa Pulse Rx (9 cores)\nDe R$ 289 Por: R$ 104 à vista\n💥\nUse o cupom:\nMILIKBS\n⚠️\nLoja Oficial Kappa no ML\nhttps://meli.la/1A9xY7D\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/i1SXwhIIKkWeR5A93-y2wU4M5Q-ZPqGuHX3192YXovOiea0UTpaJI8mDuim7Hm2QXlEH1sjCNYAwwi5v3mpA6S7PsI4LgjoAxpOqtiFi66TjHdoGeWQYXV5mswZjGJlZ6eTS5s2FvXhGGWLLbSOZ4SOk30vktsT7lQ302d1Ro5EchKNH7vGETT6_1hTaGLzb4Nt-j7z5WdBcvxHbgVVu3O3NYN8LmAG0LgfZ4Y4PbxPrt4TIT-doWgZaBI3HgpPR17f3qG9JQq1X1-avBzkbbKqtlreQZQusM-BVJSRGTx8dOHHvnDjCGDmEEJMN98p0ad4dfl_wYBhlQTMl6XnL_A.jpg"
-      },
-      "quando": "2026-12-27T22:50:16.974196+00:00"
-    },
-    {
-      "dados": {
         "nome": "Mochila Training Linear Essentials Adidas",
         "preco_de": 249.0,
         "preco_por": 117.0,
@@ -546,6 +522,26 @@
     },
     {
       "dados": {
+        "nome": "Fone de Ouvido Bluetooth soundcore P30i da Anker com ANC",
+        "preco_de": null,
+        "preco_por": 198.55,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CRTYZG5C",
+      "loja": "amazon",
+      "dado": "B0CRTYZG5C",
+      "msg": {
+        "id": 76041,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de Ouvido Bluetooth soundcore P30i da Anker com ANC\nR$ 198,55\nhttps://link.amazon/B0fuHFamr\nFONE SEM FIO COM CANCELAMENTO DE RUÍDO PARA O DIA\nSegundou com desconto! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/g8boDNqIlFhR6ObKFWYl32726rLChW0qVktsmr76tnLGi8lY-G-Xo9a4pypcgI6VEIB-rlD8kViNnVnxkNQKk7O8eVwTpC4vkWH97D-p5VNOycLgYNvrgxOq_pnrmePO_Tqc1C-MEY2CWNXptfOj8IXGoMxCU-dvKq1rYb8_47FTR1_NRM32e63iIzAEofkcEiu_EvZ-z3IvScB3AGlCFwtakdBGbWm3IJHNgANAQTTCjS8b8oVW3yuxVKqWdWk5skX93ypzJxZ35V5ODGkAUQXzM8yGuJuuedo9gVHxhfmHhz_MoyMj0j6bRoO5i7Q31O5bhlpWewZJ1vJqS46psA.jpg"
+      },
+      "quando": "2026-12-28T04:50:19.912772+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED 12.000 DPI Preto",
         "preco_de": null,
         "preco_por": 162.44,
@@ -563,29 +559,6 @@
         "foto": "https://cdn4.telesco.pe/file/g7wbP5Cj5RlMagS1nm72lbkHuZS9S3nFThaR-mikiPRo3MpPOOmfOzcbNb_fPvtgI3L-LoAePl_JWZyE6ZfPxHjIaFgiR3Axee7fhLjSCuvLy1Ftez4bO6rDGGd_Giqj5o4J6mbhsvWQFlETTnzWT1iDV5Vc2NJ9omQUWInMkt9PUEImF8IA_0qiEhOLqfYPgQsPuDGdvn9W6HrYZjZG1GQ2kxXqdvAr3SxRpdX1-xQxhQQR2UknTZO5VyVEVy-O2-wOcdNwPhDjCl76FXPFkFwcTV875P7v4JkMMTAyikVN6acTsW98cyhLQDa9j5XCp4i04c8_NeyfXeT2ZJ_QUw.jpg"
       },
       "quando": "2026-12-28T03:10:24.735196+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Rack para TV  Life 120 cm ou Vegas 90 cm com 2 Portas e Pés para Sala ou Quarto Sala de Estar | QUEIMA DE ESTOQUE",
-        "preco_de": 188.31,
-        "preco_por": 137.75,
-        "desconto": 27,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22894402486",
-      "loja": "shopee",
-      "dado": [
-        "812486980",
-        "22894402486"
-      ],
-      "msg": {
-        "id": 206995,
-        "canal": "grupodepromocoes1",
-        "texto": "RACK NOVO PRA TV COM CARA DE SALA NOVA!\n🔥\nRack para TV  Life 120 cm ou Vegas 90 cm com 2 Portas e Pés para Sala ou Quarto Sala de Estar | QUEIMA DE ESTOQUE\n💥\nde:\nDe R$ 188,31\n💰\nPor:\nR$ 137,75!\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/3BA5vpxw3C?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/evuC7CPl9X-J4uqkflChkQ_LMdFrxHAL8OOUrKdGRJDwNmjdGsvWRFwWNdB0jamPrlpVkTzPy6OwVGuYNaxzqXflimhbd5QhGeaOcdAqpfrQYNlng0bThcoAekWwoknvJ4jBd_PSX-yqWKKRHatpJ6d8-2GFqzLf64-ornCKNi8UQ3XBPD3oC2vmNi9rqUobuS7p552SfBH5PqQhC8jiyqH6yjCbvBGHNoP2-inv_6U8bDcIVamL5FFdfKdH9uGVVfMNtIr74bFUUPWp7GRgzQhkPmRsKYpOHHWm2LMIf-31pyawB9ENru9InVpI8_MQf7XxR-ltjjHJwj2mtMHvZg.jpg"
-      },
-      "quando": "2026-12-27T22:50:16.974196+00:00"
     },
     {
       "dados": {
@@ -1703,29 +1676,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Masculino Terrex Anylander 2 adidas",
-        "preco_de": 600.0,
-        "preco_por": 423.0,
-        "desconto": 30,
-        "cupom": "SNEAKERS",
-        "descricao": null
-      },
-      "chave": "ml:MLBU5294322506",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-terrex-anylander-2-adidas",
-        "MLBU5294322506"
-      ],
-      "msg": {
-        "id": 233288,
-        "canal": "lobaopromo",
-        "texto": "ESSE VOCÊ PRECISA TER\n👟\nTênis Masculino Terrex Anylander 2 adidas\n💵\nDe R$ 600 por R$ 423 (-30%)\n🎟️\nCupom:\nSNEAKERS\n👉\nhttps://meli.la/2ti3qFG",
-        "foto": "https://cdn1.telesco.pe/file/uX0vSDjzs31QW51EGJCs6Jzw81L7pigiSjBkpg3RNKQOHpeO8E0ic05z_tRvHi9gweyr7N5nYbXin_Go3Zei2br66OTP7oiBHYiR9GiO-Ovpj6O--puK2L00CkOYQjx9MXE6Ofq4_GYJSwaDMrXUDgAbr1g7e9Xkg0wK65CivXmrf-wxTY643bnth9MIOM8RfJRM_JIsYYf5Fphgr6hmg5vrccr2x_lULUFv0C8B0AUvre-CsIxfJkUGtz8xHUiortxxf70My03g72WgY_DNQXmHYVmJG9I9dP-MwJt3VbqPhpr91HLgLnaSW2rvYLLpxRAMjmCKxxJjfRF3tSZ47g.jpg"
-      },
-      "quando": "2026-12-27T22:50:16.974196+00:00"
-    },
-    {
-      "dados": {
         "nome": "Relógio Digital Mesa Despertador Inteligente Cabeceira Quarto",
         "preco_de": null,
         "preco_por": 23.0,
@@ -1880,7 +1830,6 @@
     "ml:MLB-5256505083": "2026-12-24T22:40:22.967389+00:00",
     "amazon:B0D6NLHV8N": "2026-12-27T12:00:27.284395+00:00",
     "ml:MLBU4693633257": "2026-12-26T12:10:22.620336+00:00",
-    "ml:MLB47519001": "2026-12-21T04:50:20.799034+00:00",
     "shopee:45867755711": "2026-12-21T09:00:34.976230+00:00",
     "ml:MLBU3945391895": "2026-12-21T09:20:21.662529+00:00",
     "amazon:B0F62G4ZW5": "2026-12-21T09:40:22.418103+00:00",
@@ -2017,7 +1966,7 @@
     "ml:MLBU6078652976": "2026-12-24T01:20:24.152298+00:00",
     "ml:MLB-3937349311": "2026-12-27T14:10:20.617461+00:00",
     "ml:MLB-4152617385": "2026-12-24T02:00:21.687531+00:00",
-    "ml:MLB64037971": "2026-12-24T02:20:38.436815+00:00",
+    "ml:MLB64037971": "2026-12-28T04:50:19.912772+00:00",
     "ml:MLBU5820018030": "2026-12-24T02:40:24.083280+00:00",
     "ml:MLB68206703": "2026-12-24T03:20:38.008334+00:00",
     "ml:MLB69981110": "2026-12-24T03:40:22.539269+00:00",
@@ -2250,7 +2199,8 @@
     "ml:MLB54145364": "2026-12-27T22:40:24.441147+00:00",
     "shopee:22892833180": "2026-12-28T00:40:35.665187+00:00",
     "ml:MLB82903155": "2026-12-28T02:20:24.630762+00:00",
-    "ml:MLBU3561603990": "2026-12-28T03:50:22.679108+00:00"
+    "ml:MLBU3561603990": "2026-12-28T03:50:22.679108+00:00",
+    "shopee:47869012796": "2026-12-28T04:50:19.912772+00:00"
   },
   "threads_postadas": [
     "t01",
