@@ -5,17 +5,17 @@
     "cuponomia": 13070,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 160991,
+    "nerdofertas": 160996,
     "achadinhos": 58483,
-    "ninjaofertas": 46945,
+    "ninjaofertas": 46951,
     "ofertasrelampago": 62031,
     "ofertasdodia": 510421,
     "cupomorg": 612,
     "tudonapromo": 116568,
-    "promodeal": 76030,
+    "promodeal": 76031,
     "grupotempromo": 241574,
-    "grupodepromocoes1": 207018,
-    "lobaopromo": 233313
+    "grupodepromocoes1": 207020,
+    "lobaopromo": 233323
   },
   "postados": {
     "amazon:B08VBXJY7P": "2026-12-21T12:40:22.416785+00:00",
@@ -61,7 +61,6 @@
     "ml:MLB21030521": "2026-12-23T14:00:49.407062+00:00",
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
-    "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
     "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
     "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
     "ml:MLBU4693633257": "2026-12-21T04:30:43.982627+00:00",
@@ -267,8 +266,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1628,
-      "aprovadas": 821,
+      "lidas": 1633,
+      "aprovadas": 824,
       "postadas": 6
     },
     "achadinhos": {
@@ -279,8 +278,8 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 592,
-      "aprovadas": 177,
+      "lidas": 598,
+      "aprovadas": 181,
       "postadas": 2
     },
     "ofertasrelampago": {
@@ -303,8 +302,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6294,
-      "aprovadas": 3619,
+      "lidas": 6295,
+      "aprovadas": 3620,
       "postadas": 40
     },
     "grupotempromo": {
@@ -315,14 +314,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 6896,
-      "aprovadas": 3759,
+      "lidas": 6898,
+      "aprovadas": 3761,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9667,
-      "aprovadas": 4959,
+      "lidas": 9677,
+      "aprovadas": 4964,
       "postadas": 312
     }
   },
@@ -666,6 +665,26 @@
     },
     {
       "dados": {
+        "nome": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED 12.000 DPI Preto",
+        "preco_de": null,
+        "preco_por": 162.44,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07GPRWFC5",
+      "loja": "amazon",
+      "dado": "B07GPRWFC5",
+      "msg": {
+        "id": 76031,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMouse Gamer Sem Fio Logitech G305 LIGHTSPEED 12.000 DPI Preto\nR$ 162,44\nhttps://link.amazon/B0avNYFan\nMOUSE SEM FIO PARA JOGAR SEM ARRASTAR CABO NA MESA\nSegundou com desconto! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/g7wbP5Cj5RlMagS1nm72lbkHuZS9S3nFThaR-mikiPRo3MpPOOmfOzcbNb_fPvtgI3L-LoAePl_JWZyE6ZfPxHjIaFgiR3Axee7fhLjSCuvLy1Ftez4bO6rDGGd_Giqj5o4J6mbhsvWQFlETTnzWT1iDV5Vc2NJ9omQUWInMkt9PUEImF8IA_0qiEhOLqfYPgQsPuDGdvn9W6HrYZjZG1GQ2kxXqdvAr3SxRpdX1-xQxhQQR2UknTZO5VyVEVy-O2-wOcdNwPhDjCl76FXPFkFwcTV875P7v4JkMMTAyikVN6acTsW98cyhLQDa9j5XCp4i04c8_NeyfXeT2ZJ_QUw.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
         "preco_de": 78.0,
         "preco_por": 35.0,
@@ -890,6 +909,98 @@
         "foto": "https://cdn1.telesco.pe/file/dKQX7dS8I7KNPw-2FNbbNiNmvSm8XufIpOqdKuA8gPlV_hBrvl2PP_759yxPrey7yuFzvzMRAl-ZUV1lC8lTUJ_Pra5zHkaeuRZSFdLdISGCd-CZQgGRWlUPSgWyWho6FgXzNvPzdyDN0SW2DChzZV4PvmN2t8ngbWjZjzYzRANngr0sBuARvKEYEKpYy0BXaqybQP5WAPFPCJU1frPqDqOtxSBqnlobBtWlJACK0mHR6QEuXjYI_rtkug36tfb-WxDAlKfU-51TMG-R5R59L_X9umaxG8_UExB0G51HW5vHTnyXCVeynhCLvrvtv8bbhu8C2BkW3GEJVhf3dVyZZw.jpg"
       },
       "quando": "2026-12-28T02:50:25.282834+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer TCL 24G54 24\" Full HD Mini Led Branco Bivolt",
+        "preco_de": null,
+        "preco_por": 547.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58275252194",
+      "loja": "shopee",
+      "dado": [
+        "1929663743",
+        "58275252194"
+      ],
+      "msg": {
+        "id": 46948,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor Gamer TCL 24G54 24\" Full HD Mini Led Branco Bivolt\n✅\nR$ 547\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/5VXzTLkLyv\nhttps://s.shopee.com.br/7pvuFdbx6U\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/qn5jh2cjZwxU7D2dYRux47J0LbXik_CiKRd9_r3hh5uMMre1euiCncmUO9pGs1UAGKqlSYK7GfJOkAZN_8nSFm97gg8cn8r33AJ_aBXQKS9qwD3x4d36NcNZJ59UVrVVo5tBQo4GBV5sfUM_UMgU1FrkEp-h_7Pe7zD51z0oj7Ock3Sn1nAX4pis8o09ED4EFWTTnQZcyYJiIO8AxxFg2lRg_ixrRml4QNWByO7X5fX83o1Xj_c1KE7Flq9WGrQYsLMQU4HqbX_5qVEs7NblOflYJ38urMaWL3KVO-PJpGCIB_B4T5cd4LGP5SFpaXkIIrOkv2uBDjVyx5PJZTchDQ.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor LG UltraGear OLED 27GX704A-B 27\" QHD 0.03ms (GtG) 240Hz NVIDIA G-SYNC AMD FreeSync Premium Pro Vesa Cle",
+        "preco_de": null,
+        "preco_por": 333.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:49856823630",
+      "loja": "shopee",
+      "dado": [
+        "1343318906",
+        "49856823630"
+      ],
+      "msg": {
+        "id": 46949,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor LG UltraGear OLED 27GX704A-B 27\" QHD 0.03ms (GtG) 240Hz NVIDIA G-SYNC AMD FreeSync Premium Pro Vesa Cle\n✅\nR$ 3335\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/5VY0zc3vqo\nhttps://s.shopee.com.br/5LEanJ4ZBn\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/kQK8m3TKkxgGwqMxUZqKx0CEIjbqfB3LAmkv6GhQVi7golsIPJGYrogMlOZJ6YCKIbD4HF__qPBnglAi-2gPUnvayibtpkTHcCzXgOQsR_7YSHy8UJ99k75CA-_cpGAMQSnHdu2n5pVo215i7xcNcY7AGfdt-KyJiDZKdEkM--lfxTFGlwTZNkRicwlkYKe9DleC0gH4aP8eufsdwqRWrc_yHnNNG6C7gMjkzr1Ff7ZRF1-96qdRdXtd2mSxNGrjXP55-v51squuTXIcurHfWyYVjw3rR71fOLVNXyOg0XT52-XPTG1GQ_kAmm3CiL_PVbWKW8RovV_kQ8KXONovvg.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer LG 200hz 25\" Full HD Preto UltraGear Bivolt",
+        "preco_de": null,
+        "preco_por": 652.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58222897608",
+      "loja": "shopee",
+      "dado": [
+        "1929663743",
+        "58222897608"
+      ],
+      "msg": {
+        "id": 46950,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor Gamer LG 200hz 25\" Full HD Preto UltraGear Bivolt\n✅\nR$ 652\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/6AnBszZWAi\nhttps://s.shopee.com.br/6AnhmqjnsJ\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/HnvAipddJwNM3L4UBn4GugiPgCQ_HmXoiKEBKggZ4gKfGpi06uuELWyL_OUdnQZoqmXz_0tB-g2aPK4LHByHKzRWQgV2Gf9IUHykj4G3bxez6SVo1sU6VLWI-bzFJQwdlygCAVzeoh1a7V77m4NKZwBsELSeJ-wg8jt7NcUZUExQ-OexS6OZresV_p3rxJ6vcVsxi1RKniZ6N6qpuWiTorgWFGWyo6TaZA2G3-9LLBqMwq_q7NbJAJ4zcHLPUBJxYuXRANey5HuFeXXOQ0jWIHIUXb3DnejnKshWVysZYkxRn9ABal2QFV1oNuLU0TKXzt8TsvIEkZdiNbrO3U5Mlg.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer TCL MINILED 300HZ 25G64 25\" Full HD Preto",
+        "preco_de": null,
+        "preco_por": 999.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58269535096",
+      "loja": "shopee",
+      "dado": [
+        "1929663743",
+        "58269535096"
+      ],
+      "msg": {
+        "id": 46951,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nMonitor Gamer TCL MINILED 300HZ 25G64 25\" Full HD Preto\n✅\nR$ 999\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/5VY0zc3vqo\nhttps://s.shopee.com.br/qmBRAND2K\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/PiFVDkngA94SJJ2p32Hj_nB-3i3zmRpmAkk3c3-ukDN6bx8ZbppsaJserO_yeWA7_kw7Si7TOb6IrQZ2s3rdUTzz6JPqc9Y6nM9AMydm9yW9J0kuIK0qjS3-Ca1lrrUz9oCSmy95smd4bCF5uVEURLMr8kU-3wd-uj1bvsSi8kYpt6SZ0YdpzzX5I0pNxREwbj3Ru_ReY12QwvodzdkY9Ewx6sFJkJc5bR4pLQvmOrivJH9gjtSr_8o3ewwyOZ7zwRffdwF2fnx_JWYmZyp6_8OuXYnWXkIihC9k5a0L5mYSEmPLe3kWfBfImCxlGl_-_DDdmuMafaSURwZepNwRpA.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
     },
     {
       "dados": {
@@ -1186,6 +1297,66 @@
     },
     {
       "dados": {
+        "nome": "Bermuda Mizuno Run Easy 6 Masculina",
+        "preco_de": null,
+        "preco_por": 65.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H5MQXPKM",
+      "loja": "amazon",
+      "dado": "B0H5MQXPKM",
+      "msg": {
+        "id": 160992,
+        "canal": "nerdofertas",
+        "texto": "➡️\nBermuda Mizuno Run Easy 6 Masculina\n✅\nR$ 65\n😱\n😱\n🛒\nhttps://link.amazon/B035CqQ4a\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/H39TPVuXCdZRBUOP8oeKiQFaAplp1Ca36EW7FH_E2rD32gUsRNyoZ-vnUo8_teGE-8omGPswd-GayHanT48dMxH0pCp3u3jGmZ_8J2r6ij7Q4R4OJB-NcdAN6kUHhns3Gm8z92bi_pglG5TeFPZQe65PAl9QFND8sx1q7r8nQJdyVdGGmkDGZg4BqhmAljzX8x0-GntRZYrzN0G9kBYk-gHjQOaT2UYhzHfBIvudMCOFMLhF4JAwvC4GmE4fYsZmXlvVFepmasNFDNE1Q0jNobPqQpYnI3D__n49IJVgtkjnzeaQVl_7VB_AWTQ6nlCRAvZjb7p7QdCWIsVU0pMJNg.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Camiseta Mizuno Ml Pro Uv 2 Feminina",
+        "preco_de": null,
+        "preco_por": 55.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H5MF3C68",
+      "loja": "amazon",
+      "dado": "B0H5MF3C68",
+      "msg": {
+        "id": 160993,
+        "canal": "nerdofertas",
+        "texto": "➡️\nCamiseta Mizuno Ml Pro Uv 2 Feminina\n✅\nR$ 55\n😱\n😱\n🛒\nhttps://link.amazon/B03RFgFsU\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/nA5TsTVBqmuMcP9GkCVVogYxq0iVyj1eVLtCqFDIWBuasfeZ3NNmkftuADvqoiomXc73D7ylheLBo27hsTKgUFkO55DqZvg3rhwHhBvfHl-PIr-1Q3ECWnpDVNZ2Rm0eHR1iyWUCHAtf2GthiNyNaGPN6Rp5IEqRPXPo6RP0f2NnzcOzLhpKVv1UFvlCc8vFXivjiB8xesjjnM9UVSackBcR1ntd-FdTXO1I54D9pTSbDjdkul_6oZkiweBksg9roOdAkPinrz_KeAG19UaHhqOXofHlNXLa9arlxbl2B2JSzH6oRA6me2csljA_pORtIbQpHQdXmyRcClHXrFLlfQ.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Tenis Glide Masculino, Off White, 41",
+        "preco_de": null,
+        "preco_por": 194.8,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H37SQ9SG",
+      "loja": "amazon",
+      "dado": "B0H37SQ9SG",
+      "msg": {
+        "id": 160996,
+        "canal": "nerdofertas",
+        "texto": "➡️\nTenis Glide Masculino, Off White, 41\n✅\nR$ 194,80\n😱\n😱\n💳\n6x sem juros\n🛒\nhttps://link.amazon/B07h95Teo\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/qNgKPwRugCKuEBAna0HS03Onf_AdaaHuG0uVkiIQ93hUDavisgzahuQGulEAu63zTHO4rs5iZj7HCqkvW5TVfqG2aF-48ILdPupoFehtun-kPlF2AtcyQT-gjVaY599o9YZtwj1hgXdnpzDLyvjsO1b7hd9vcAGYzEcnqiNvzz5x0o6IqJZVQY_qQVbqSb-qMkK9hPjnYmAYh1DfBXUAbyIcr3HbfDD6WZFkHtuyfvuQ17wL_49v1awOtGBOCy56C5hqpvUj3dsjDF_55FOI6SQBLrxvRsSJwuBjk7yi8jhtZAUsAFHh2Q_L584nGmb2o3YcyobqbnoJ80SLf-swCw.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
         "nome": "Par De Controles Sem Fio Tipo Joycon P Switch Cinza",
         "preco_de": null,
         "preco_por": 113.74,
@@ -1462,6 +1633,29 @@
     },
     {
       "dados": {
+        "nome": "Smart TV LG 43\" 4K UHD NanoCell AI – 43UN85CBPSA.AWZ",
+        "preco_de": null,
+        "preco_por": 1584.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58217556174",
+      "loja": "shopee",
+      "dado": [
+        "1630032069",
+        "58217556174"
+      ],
+      "msg": {
+        "id": 207020,
+        "canal": "grupodepromocoes1",
+        "texto": "🖥️\nSmart TV LG 43\" 4K UHD NanoCell AI – 43UN85CBPSA.AWZ\n💰\nR$ 1.584 no Pix\n🤑\nResgate o cupom de tecnologia:\nhttps://s.shopee.com.br/AKdGkukJH1\n🖥️\nCompre aqui:\nhttps://s.shopee.com.br/9V49lNrkDY\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/ZTrmJHlAFthuSF7jRGZ0ZO1ZCBQRE4D-8YX5Xkb4MHTHx1q50naSEU8nnVgsiZ_GJV_Iz97bjNyPnbrmFdAdYJJbQNMMYnJtqFoBxUNix5x5YTSja5SOQ-UoJGwT2R3VAU59A0MYzPY__FlUaSN2aZNWR6jUmA4c1EHFv5E4yimol00NXWZ979C6O1gUgXI1g1gCAyLitliUuYjc5-Sbk1TFPqSc2BEWelqPNGqGj_MngCJTSCui3x9fEWYNuHIYGCzGDN8FL8ffK1Ub6CdV8arL74H4rcLAbFDU1SVHwufHbJJxvo3Jh_VuSyavcronryY_HGFP775pCkn4fNHgPQ.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
+    },
+    {
+      "dados": {
         "nome": "Pcyes Frost Pulse ARGB Cooler White Ghost",
         "preco_de": null,
         "preco_por": 135.0,
@@ -1617,6 +1811,29 @@
         "foto": "https://cdn1.telesco.pe/file/pocHgTD2jtrZjFkU4nXsCK4twULpXH9Fh7rd7mE2YQ_8wWK-hbSHc92aRK8wupvgjj18VhAZ5MvkCRogZd2mRep5WriQDUi4M0cMaO1XkDO4UOwJBk1LtUIZyCGbHNsINmyyTBda7iaCYhysmoXRMWORT-P6_wnPocMdjC-Bg_j44qMebjo5l75RmM5maJ2yl0C6mJm0hEkfthirn9C6yIbGzqY6dJleqIz-CRmBXT7s1nHvkdX7NxdoocoucclxKPOpbKqxuN1S_BG38QsC2PswTTVEAUdAYhpud6DBEwawKEdW0REY4zhj7NCqPxE_3T7VNTd8PsgD_2tTklvwSg.jpg"
       },
       "quando": "2026-12-27T22:20:24.452474+00:00"
+    },
+    {
+      "dados": {
+        "nome": "e seu olho também",
+        "preco_de": 1842.0,
+        "preco_por": 992.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:50000750367",
+      "loja": "shopee",
+      "dado": [
+        "564780452",
+        "50000750367"
+      ],
+      "msg": {
+        "id": 233320,
+        "canal": "lobaopromo",
+        "texto": "SEU PC MERECE UMA TELA DESSAS\n🖥️\ne seu olho também\nMonitor Gamer AOC Agon QUAD 27\" QHD 180Hz 0\n💵\nDe R$ 1.842 por R$ 992 (-46%)\n🎟️\nResgate todos os cupons dessa página\nhttps://s.shopee.com.br/3LTWPknQoG\nProduto\n👉\nhttps://s.shopee.com.br/7VJ5NPXV8V?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/Wb-wHRXHaMEkf_otG1D1vXNkeJzO_kKtExlXxsNuCkHSJUJNMHKcrW7EJ4Y9Srj_bVppACRc2fuhn4tfn8EPkDlMYjPYqSbuSWL4O2p2aYZPlCgmJFr1R8OzRCkPIvPTjU9jzh7v96V5T9Rruo-kpOzbdmzQgcAoafM5wm69yzNSI0AVVNzsfwQlPrWat3WZ7xl6ZTylQ9lCH-35STlzApbs3WUau6Il3rYXnTE8kVJsNBQMj0aqcUlTqYacASTV4Gr8U5znFYKSQnVFbjNx_ulmjFjhp2GQlwV7yMOYdr_AntnRGOJxTT1k-p5Aceuezj4rSiWBzx5a5Ka8_J2hlQ.jpg"
+      },
+      "quando": "2026-12-28T03:10:24.735196+00:00"
     },
     {
       "dados": {
@@ -1841,29 +2058,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 3 Meias Cano Alto Canelada - Mercado Livre Basics",
-        "preco_de": 160.35,
-        "preco_por": 50.0,
-        "desconto": 69,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3980079039",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-meias-cano-alto-canelada-mercado-livre-basics",
-        "MLBU3980079039"
-      ],
-      "msg": {
-        "id": 510272,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 3 Meias Cano Alto Canelada - Mercado Livre Basics\n❌\nDe: R$160,35\n✅\nPor: R$50,00\n🔻\n69% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1ddxwnX\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UrcROwOniLxDnfPpPCa5WuSdKVVS8DVYdhEK5jN7zaqHJhFSzzdiGhV-IlyCqEErFPCEHCQ6l870ii3tBpdwPBSKfsBh6EX2GvBSGONahBD0jQtQ-cg8D4qWX2QFcoHIBOF7NRx9z39BSX_V2xUOBK1K4BpjNTMKicwRhTBxnmTUgXEiTFW4pPIDBxQhi7Ok9Rw4DT2S7EPKJ0YWQ6sbc_eIMcrtx0sRViJB-IAPw0E0zhtdWdv-lEhWqGkvRBbZJHANMVuYFFmbgT-UVqMWQAhExHcDHtTWgZVySdfOxciYrqljoN28wKHznTt34cnzP65NQV2fVx6nS4Ezc4VWtw.jpg"
-      },
-      "quando": "2026-12-27T21:10:22.353592+00:00"
-    },
-    {
-      "dados": {
         "nome": "Smartphone OPPO A5 Pro 5G 256GB 8GB RAM Rosa",
         "preco_de": null,
         "preco_por": 2069.1,
@@ -1930,49 +2124,26 @@
     },
     {
       "dados": {
-        "nome": "Câmera Trilha Visão Noturna Digital 1080p À Prova D'água 32GB",
+        "nome": "Relogio Apple Watch Apple Series 12 GPS caixa 42mm Pulseira esportiva Lacrado Pronta Entrega",
         "preco_de": null,
-        "preco_por": 169.0,
+        "preco_por": 2897.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB66054470",
-      "loja": "mercadolivre",
+      "chave": "shopee:58273046238",
+      "loja": "shopee",
       "dado": [
-        "camera-trilha-de-visao-noturna-digital-1080p-trilha-caca-camera-prova-dagua-para-deteccao-de-animais-32gb",
-        "MLB66054470"
+        "426640215",
+        "58273046238"
       ],
       "msg": {
-        "id": 76030,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCâmera Trilha Visão Noturna Digital 1080p À Prova D'água 32GB\nR$ 169,00\nhttps://meli.la/1xpyMFy\nCAPTURA O MOVIMENTO DO BICHO NA MATA ENQUANTO VOCÊ DESCANSA\nSegundou com desconto! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/LaBmuxzkAIY1v6-jo7GqD_KlgPmQ_E8dZlvpxYYX4D8fTGhFameX2ZETFW1wVHfzD8IKT-JRklSwabc-G1qnLZasqV01OLAvbp66vjw82uziIOgUDoZGy6lEp8wdeRhz2E9HR_5l4lWGbqG42R1MWiAXKHvpTVfvc1pWI9nr7j2qRr89cYMTS1qT3WJpchqB0qEXMNldKx9bF9tGL0FSNfd7AOO5AWgMQiToN8T8_n4_KAJUPJADaxSmX13P83ga6QYgeIz5T4oTPgTtLuV5gjFSxe6smIXuvk0_42qktsPAABM-m7aUERLcQ8kB05O3JE7MTtqhCNHYJNtQxZqSvg.jpg"
+        "id": 207019,
+        "canal": "grupodepromocoes1",
+        "texto": "Relogio Apple Watch Apple Series 12 GPS caixa 42mm Pulseira esportiva Lacrado Pronta Entrega\n💰\nR$ 2.897 no Pix\n🤑\nResgate o cupom de tecnologia:\nhttps://s.shopee.com.br/2LazDsA36C\n⌚\nCompre aqui:\nhttps://s.shopee.com.br/gSlEoKJPq\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/M_lsDqm7ZaNys2x6SRM35I-wZQMKqVoROw-57TjE3bAtLkKM664jyFk6i5lMAPmfvMT70coLbR223TVtYqgTWqgRPJxXrcAwi0L8W5r7vneUYriD2DVyJwOv856h2Xonh_b5vgAIbjCNkPFiRcrpbwDoMIXKeypI3hhG6CZnmHJeCLV8S5ezYY0lTGpxa1J0lFgutXF2Sqp_CUsUC-vc39siFd4yPYAKBRRvDkl9BsNQLOL59-xBHFIfME86hHPwZgNCrivStle0wnPOyKBfEcYTqTGIA-75kbLSDlZj9KAnYBk9c_MzJcpICC3jd8HKfNbVicdu0VqIl5ojB8OktQ.jpg"
       },
-      "quando": "2026-12-28T03:00:27.528670+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Câmera De Ação 4k Wi-fi Video Log Portátil",
-        "preco_de": null,
-        "preco_por": 358.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3901622214",
-      "loja": "mercadolivre",
-      "dado": [
-        "camera-de-acao-4k-wi-fi-video-log-portatil",
-        "MLBU3901622214"
-      ],
-      "msg": {
-        "id": 76027,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCâmera De Ação 4k Wi-fi Video Log Portátil\nR$ 358,99\nhttps://meli.la/2Ehd2n9\nGRAVA SUA TRILHA E MOSTRA NA HORA PELO WI-FI\nSegundou com desconto! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/sEjQ0uHVpdcHZ7PLNlNpk2iKlV057FOxo7eXZUegOo-GxibDTLKLuY9CEsNN1rJfge1xROKoZKWE9G_q4_GGS6AmP-ZIkgWC0OzqR-yZujO0rNeLzyMhT7qd6Yo0_CVGIG3REvbR5Qnb1m3_nhIjm3OteR6KKFOZaJe31dVcCa3Mv9tAq1MjbBkOksbZ0YvrPA1AHeMXY6MN3puCsxyc9KjkMRnr62jo-tTApqnbkHccYoDGmX6oqfbY8Ngx7Jdz_t7e3L1cbSvOMgZqTo4fnxqQ_G8xIhfCYwETXwtJkNErVSQSV5Iisf4p9Bkfg7lw-RJdzHptxBosp80VINTsnA.jpg"
-      },
-      "quando": "2026-12-28T02:30:36.755595+00:00"
+      "quando": "2026-12-28T03:10:24.735196+00:00"
     }
   ],
   "fila_postados": [
@@ -2061,7 +2232,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-5256505083": "2026-12-24T22:40:22.967389+00:00",
     "amazon:B0D6NLHV8N": "2026-12-27T12:00:27.284395+00:00",
-    "ml:MLB75910152": "2026-12-21T03:10:24.495460+00:00",
     "ml:MLB-5215649175": "2026-12-21T03:50:25.177520+00:00",
     "shopee:58273283720": "2026-12-21T04:10:23.256190+00:00",
     "ml:MLBU4693633257": "2026-12-26T12:10:22.620336+00:00",
