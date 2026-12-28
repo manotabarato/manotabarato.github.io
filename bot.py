@@ -40,6 +40,8 @@ SHOPEE_SECRET = os.environ.get("SHOPEE_SECRET", "").strip()
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
+# conversa privada que recebe os avisos (segredo: o repositório é público)
+TELEGRAM_AVISO_CHAT = os.environ.get("TELEGRAM_AVISO_CHAT", "").strip()
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
 NAVEGADOR = {
@@ -890,6 +892,93 @@ def enviar_telegram(legenda, botao, foto):
 
 # ---------------------------------------------------------------- etapa 5: Buffer
 
+class XForaDoAr(RuntimeError):
+    """O X não vai aceitar post nenhum agora: não adianta tentar a próxima oferta."""
+    def __init__(self, motivo, detalhe):
+        super().__init__(detalhe)
+        self.motivo = motivo  # "desconectado" ou "limite"
+
+
+def erro_do_buffer(prefixo, mensagem):
+    texto = f"{prefixo}: {mensagem}"
+    if re.search(r"disconnected|reconnect|reauthori[sz]e", str(mensagem), re.IGNORECASE):
+        return XForaDoAr("desconectado", texto)
+    if re.search(r"too many requests|rate.?limit", str(mensagem), re.IGNORECASE):
+        return XForaDoAr("limite", texto)
+    return RuntimeError(texto)
+
+
+def x_liberado(historico, agora):
+    """Com o X fora do ar, só testa de novo 1 vez por hora (não gasta o limite do Buffer)."""
+    fora = historico.get("x_fora")
+    if not fora:
+        return True
+    return (agora - datetime.fromisoformat(fora["ultimo_teste"])).total_seconds() >= 57 * 60
+
+
+def avisar_dono(texto):
+    """Mensagem privada no Telegram. True se foi entregue."""
+    if not (TELEGRAM_TOKEN and TELEGRAM_AVISO_CHAT):
+        log("  Aviso não enviado: falta o segredo TELEGRAM_AVISO_CHAT.")
+        return False
+    try:
+        telegram("sendMessage", {"chat_id": TELEGRAM_AVISO_CHAT, "text": texto})
+        return True
+    except Exception as e:
+        log(f"  Aviso não enviado ({type(e).__name__})")
+        return False
+
+
+AVISOS_X = {
+    "desconectado": "⚠️ O X parou de postar: a conta foi desconectada no Buffer.\n"
+                    "Reconecte em https://publish.buffer.com\n"
+                    "Telegram e site continuam normais.",
+    "limite": "⚠️ O X parou de postar: o limite de envios do Buffer estourou.\n"
+              "Não precisa fazer nada, o bot testa de novo a cada hora.\n"
+              "Telegram e site continuam normais.",
+}
+
+
+def marcar_x_fora(historico, erro, agora):
+    fora = historico.setdefault("x_fora", {"desde": agora.isoformat(), "avisados": []})
+    fora["motivo"] = erro.motivo
+    fora["ultimo_teste"] = agora.isoformat()
+    log(f"  X fora do ar ({erro.motivo}): {erro}. Próximo teste em 1 hora.")
+
+
+def avisar_x_fora(historico):
+    """1 aviso por motivo em cada queda; se não deu pra entregar, tenta na próxima rodada."""
+    fora = historico.get("x_fora")
+    if fora and fora["motivo"] not in fora["avisados"] and avisar_dono(AVISOS_X[fora["motivo"]]):
+        fora["avisados"].append(fora["motivo"])
+
+
+def marcar_x_voltou(historico):
+    fora = historico.pop("x_fora", None)
+    if fora:
+        log("  X voltou a aceitar posts.")
+        if fora["avisados"]:
+            avisar_dono("✅ O X voltou a postar.")
+
+
+def responder_numero_da_conversa():
+    """Só enquanto o segredo TELEGRAM_AVISO_CHAT não existe: quem manda mensagem privada
+    pro bot recebe de volta o número da própria conversa. O número nunca vai pro log."""
+    if TELEGRAM_AVISO_CHAT or not TELEGRAM_TOKEN:
+        return
+    try:
+        novas = telegram("getUpdates", {"timeout": 0, "allowed_updates": ["message"]})
+        conversas = {u["message"]["chat"]["id"] for u in novas
+                     if u.get("message", {}).get("chat", {}).get("type") == "private"}
+        for c in conversas:
+            telegram("sendMessage", {"chat_id": c, "text": f"O número desta conversa é {c}"})
+        if novas:  # marca como lidas, para não responder de novo
+            telegram("getUpdates", {"offset": novas[-1]["update_id"] + 1, "timeout": 0})
+        log(f"Avisos: {len(conversas)} conversa(s) respondida(s)")
+    except Exception as e:
+        log(f"Avisos: não deu pra ler as mensagens ({type(e).__name__})")
+
+
 def buffer(query, variaveis=None):
     r = requests.post(
         BUFFER_URL,
@@ -897,10 +986,12 @@ def buffer(query, variaveis=None):
         json={"query": query, "variables": variaveis or {}},
         timeout=30,
     )
+    if r.status_code == 429:
+        raise XForaDoAr("limite", "Buffer respondeu 429 (limite de envios)")
     r.raise_for_status()
     resposta = r.json()
     if resposta.get("errors"):
-        raise RuntimeError(f"Buffer respondeu com erro: {resposta['errors']}")
+        raise erro_do_buffer("Buffer respondeu com erro", resposta["errors"])
     return resposta["data"]
 
 
@@ -930,6 +1021,8 @@ def enviar_oferta_x(canal_id, texto, foto, chamada):
     rascunho = CONFIG["publicacao"]["modo"] != "automatico"
     try:
         return enviar_thread(canal_id, [(texto, foto), (chamada, None)], rascunho=rascunho)
+    except XForaDoAr:
+        raise
     except Exception as e:  # a chamada nunca pode impedir a oferta de sair
         log(f"  Thread com a chamada falhou ({e}); enviando só a oferta")
         return enviar_buffer(canal_id, texto, foto)
@@ -954,7 +1047,7 @@ def enviar_buffer(canal_id, texto, foto):
     )
     resultado = buffer(mutacao)["createPost"]
     if resultado.get("message"):
-        raise RuntimeError(f"Buffer recusou o post: {resultado['message']}")
+        raise erro_do_buffer("Buffer recusou o post", resultado["message"])
     return resultado["post"]["id"]
 
 
@@ -1345,7 +1438,7 @@ def enviar_thread(canal_id, posts, rascunho=False):
                "... on PostActionSuccess { post { id } } ... on MutationError { message } } }")
     resultado = buffer(mutacao)["createPost"]
     if resultado.get("message"):
-        raise RuntimeError(f"Buffer recusou a thread: {resultado['message']}")
+        raise erro_do_buffer("Buffer recusou a thread", resultado["message"])
     return resultado["post"]["id"]
 
 
@@ -1393,6 +1486,8 @@ def hora_de_postar(historico, agora):
     """Respeita o intervalo mínimo entre posts (o cron pode atrasar uns minutos)."""
     intervalo = CONFIG["publicacao"].get("intervalo_minutos", 0)
     ultimo = historico.get("ultimo_post")
+    if historico.get("x_fora"):  # X parado: o ritmo é contado pelo Telegram
+        ultimo = max(ultimo or "", historico.get("telegram_ultimo") or "")
     if not intervalo or not ultimo:
         return True
     passou = (agora - datetime.fromisoformat(ultimo)).total_seconds() / 60
@@ -1728,26 +1823,42 @@ def rodada(teste=False):
     for c in candidatas[:5]:
         log(f"  nota {notas[c[1]][0]:>5} | {c[2]:<12} | {notas[c[1]][1] or '-':<12} | {c[0]['nome'][:50]}")
     canal_x = None if teste else achar_canal_x(historico)
-    engajamento = None if teste else vez_do_engajamento(historico)
-    thread = None if (teste or engajamento) else vez_da_thread(historico)
+    x_ok = teste or x_liberado(historico, agora)
+    engajamento = None if (teste or not x_ok) else vez_do_engajamento(historico)
+    thread = None if (teste or engajamento or not x_ok) else vez_da_thread(historico)
     thread_saiu = False
     if thread:
         # horário de thread: as vagas são preenchidas com ofertas conferidas agora
         try:
             thread_saiu = postar_thread(historico, canal_x, *thread, candidatas, agora)
+            if thread_saiu:
+                marcar_x_voltou(historico)
+        except XForaDoAr as e:
+            marcar_x_fora(historico, e, agora)
+            x_ok = False
         except Exception as e:
             log(f"  Falha ao enviar a thread {thread[0]['id']}: {e}")
     if engajamento:
         # horário de pico: sai 1 post da fila no lugar da oferta desta rodada
-        escolhidas = []
         try:
             postar_engajamento(historico, canal_x, *engajamento, agora)
+            marcar_x_voltou(historico)
+        except XForaDoAr as e:
+            marcar_x_fora(historico, e, agora)
+            x_ok = False
+            engajamento = None  # a oferta desta rodada ainda vai pro Telegram
         except Exception as e:
             log(f"  Falha ao enviar o engajamento #{engajamento[0]['id']}: {e}")
-    elif thread_saiu:
+    if engajamento or thread_saiu:
         escolhidas = []
     elif teste or hora_de_postar(historico, agora):
-        escolhidas = candidatas[: CONFIG["publicacao"]["posts_por_rodada"] + 6]
+        fila = candidatas
+        if historico.get("x_fora"):
+            # X parado: primeiro as que o Telegram ainda não recebeu
+            no_tg = historico.get("telegram_postados", {})
+            ineditas = [c for c in candidatas if no_tg.get(c[1], "") <= janela]
+            fila = ineditas or (candidatas if x_ok else [])
+        escolhidas = fila[: CONFIG["publicacao"]["posts_por_rodada"] + 6]
     else:
         escolhidas = []
         log("Ainda não deu o intervalo desde o último post: só guardando na reserva.")
@@ -1760,6 +1871,9 @@ def rodada(teste=False):
     for dados, chave, loja, dado, msg, _ in escolhidas:
         if enviadas >= limite:
             break
+        if not x_ok and (not telegram_ligado()
+                         or historico.get("telegram_postados", {}).get(chave, "") > janela):
+            continue  # X parado e o Telegram já recebeu: nada a enviar
         if loja in ("amazon", "mercadolivre"):
             # confere produto e preço agora; se não bater, tenta a próxima da lista
             conf = oferta_confirmada((dados, chave, loja, dado, msg))
@@ -1792,15 +1906,22 @@ def rodada(teste=False):
             enviadas += 1
             continue
         # canal do Telegram: independente do X (se o Buffer falhar, o canal recebe igual)
+        foi_pro_telegram = False
         if telegram_ligado() and historico.setdefault("telegram_postados", {}).get(chave, "") <= janela:
             try:
                 mid = enviar_telegram(legenda_tg, botao_tg, msg["foto"])
                 historico["telegram_postados"][chave] = agora.isoformat()
+                historico["telegram_ultimo"] = agora.isoformat()
+                foi_pro_telegram = True
                 log(f"  Enviado ao Telegram: {chave} (mensagem {mid})")
             except Exception as e:
                 log(f"  Falha ao enviar {chave} ao Telegram: {e}")
+        if not x_ok:
+            enviadas += foi_pro_telegram  # continua na reserva, pro X quando ele voltar
+            continue
         try:
             post_id = enviar_oferta_x(canal_x, texto, msg["foto"], chamada)
+            marcar_x_voltou(historico)
             historico["postados"][chave] = agora.isoformat()
             historico["ultimo_post"] = agora.isoformat()
             historico["recentes"] = (historico.get("recentes", []) + [
@@ -1812,10 +1933,16 @@ def rodada(teste=False):
             enviadas += 1
             log(f"  Enviado ao Buffer: {chave} (post {post_id})")
             time.sleep(3)
+        except XForaDoAr as e:
+            marcar_x_fora(historico, e, agora)
+            x_ok = False
+            enviadas += foi_pro_telegram
         except Exception as e:
             log(f"  Falha ao enviar {chave}: {e}")
 
     if not teste:
+        avisar_x_fora(historico)
+        responder_numero_da_conversa()
         postadas |= {k for k, v in historico["postados"].items() if v == agora.isoformat()}
         if cfg_site().get("ligado"):
             try:

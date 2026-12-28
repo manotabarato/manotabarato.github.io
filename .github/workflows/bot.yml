@@ -44,6 +44,7 @@ jobs:
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_AVISO_CHAT: ${{ secrets.TELEGRAM_AVISO_CHAT }}
         run: python bot.py
 
       - name: Salvar o histórico
