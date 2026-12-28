@@ -5,17 +5,17 @@
     "cuponomia": 13070,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161018,
+    "nerdofertas": 161019,
     "achadinhos": 58483,
     "ninjaofertas": 46962,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510654,
+    "ofertasdodia": 510659,
     "cupomorg": 612,
-    "tudonapromo": 116659,
-    "promodeal": 76154,
-    "grupotempromo": 241705,
-    "grupodepromocoes1": 207343,
-    "lobaopromo": 233498
+    "tudonapromo": 116661,
+    "promodeal": 76155,
+    "grupotempromo": 241715,
+    "grupodepromocoes1": 207351,
+    "lobaopromo": 233501
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -238,8 +238,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1654,
-      "aprovadas": 833,
+      "lidas": 1655,
+      "aprovadas": 834,
       "postadas": 6
     },
     "achadinhos": {
@@ -262,38 +262,38 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7356,
-      "aprovadas": 4347,
+      "lidas": 7359,
+      "aprovadas": 4349,
       "postadas": 230
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2867,
-      "aprovadas": 847,
+      "lidas": 2869,
+      "aprovadas": 848,
       "postadas": 27
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6418,
+      "lidas": 6419,
       "aprovadas": 3699,
       "postadas": 40
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2846,
-      "aprovadas": 1425,
+      "lidas": 2856,
+      "aprovadas": 1433,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7220,
-      "aprovadas": 3939,
+      "lidas": 7228,
+      "aprovadas": 3943,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9852,
-      "aprovadas": 5066,
+      "lidas": 9855,
+      "aprovadas": 5068,
       "postadas": 312
     }
   },
@@ -743,6 +743,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis New Balance Fresh Foam Arishiv4",
+        "preco_de": 499.0,
+        "preco_por": 229.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4969095106",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-new-balance-fresh-foam-arishiv4-casual-confortavel",
+        "MLBU4969095106"
+      ],
+      "msg": {
+        "id": 116659,
+        "canal": "tudonapromo",
+        "texto": "NEW BALANCE CONFORTÁVEL\nTênis New Balance Fresh Foam Arishiv4\n💵\nDe R$499 por R$229\n🛒\nhttps://meli.la/1yKzV1Z",
+        "foto": "https://cdn1.telesco.pe/file/ZwvLSM6D9Yt4OBTRDSxUnJLZ4xfB_sSw0rppaU68ijQOgSwgvYsVMaVvY3l5nRuXDpgiBY7JawuZ0Jiys0aNh1CzbiBLeQB5F1wM9RZS5WVXgBuugj1eHAkael3txI5w1b-Dd7srRknhIOE4FzGnuH1Tkpo91-JE_VLfzPT127Z_GKFW5GUj50Vco_KJ6EP7B3UqdKbtaLCmjr4kL03NmzCbbiKHC2jkDhQkJ34Q9qoBHeKDrM1DDiRU6BSW_Hu76jhT7jBBseQ9UATwHDeMNuSBCLmiOCM2RnheXSPJBq2fFGzsI0o9eEUoZpa7qxDN1n5ADSLnBugVudHhQd0EEA.jpg"
+      },
+      "quando": "2026-12-28T17:00:26.532792+00:00"
+    },
+    {
+      "dados": {
         "nome": "Notebook Acer Aspire Go 15 fica em promoção com parcelamento na Amazon",
         "preco_de": 6999.0,
         "preco_por": 3799.0,
@@ -1010,29 +1033,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis New Balance Fresh Foam Arishiv4",
-        "preco_de": 499.0,
-        "preco_por": 229.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4969095106",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-new-balance-fresh-foam-arishiv4-casual-confortavel",
-        "MLBU4969095106"
-      ],
-      "msg": {
-        "id": 116659,
-        "canal": "tudonapromo",
-        "texto": "NEW BALANCE CONFORTÁVEL\nTênis New Balance Fresh Foam Arishiv4\n💵\nDe R$499 por R$229\n🛒\nhttps://meli.la/1yKzV1Z",
-        "foto": "https://cdn1.telesco.pe/file/ZwvLSM6D9Yt4OBTRDSxUnJLZ4xfB_sSw0rppaU68ijQOgSwgvYsVMaVvY3l5nRuXDpgiBY7JawuZ0Jiys0aNh1CzbiBLeQB5F1wM9RZS5WVXgBuugj1eHAkael3txI5w1b-Dd7srRknhIOE4FzGnuH1Tkpo91-JE_VLfzPT127Z_GKFW5GUj50Vco_KJ6EP7B3UqdKbtaLCmjr4kL03NmzCbbiKHC2jkDhQkJ34Q9qoBHeKDrM1DDiRU6BSW_Hu76jhT7jBBseQ9UATwHDeMNuSBCLmiOCM2RnheXSPJBq2fFGzsI0o9eEUoZpa7qxDN1n5ADSLnBugVudHhQd0EEA.jpg"
-      },
-      "quando": "2026-12-28T17:00:26.532792+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit com 4 Camiseta Regata Dry Fit",
         "preco_de": 199.0,
         "preco_por": 76.0,
@@ -1280,6 +1280,26 @@
     },
     {
       "dados": {
+        "nome": "Kit 10 Potes Herméticos de Vidro 640ml com Tampa 4 Travas e Válvula de Respiro para Micro-ondas, Marmitas, Refeições, Armazenamento de Alimentos e Org...",
+        "preco_de": null,
+        "preco_por": 81.6,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HFB7X39Y",
+      "loja": "amazon",
+      "dado": "B0HFB7X39Y",
+      "msg": {
+        "id": 241706,
+        "canal": "grupotempromo",
+        "texto": "Os melhores potinhos pra organizar a dieta!\nKit 10 Potes Herméticos de Vidro 640ml com Tampa 4 Travas e Válvula de Respiro para Micro-ondas, Marmitas, Refeições, Armazenamento de Alimentos e Org...\n🔥\nR$ 81,60 no pix\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/AlQIaNA8a0",
+        "foto": "https://cdn1.telesco.pe/file/qftISy9AtICVwiHQhLszHE14g8nmAv8Fqk9UKWUuvSf1HdeRi36YVBrDFZ5-wuozn7wwkYC6Zv_Dj_ctgKHnvm33WuT0DfPVw8gwp77tXo9KvJNGgZ8pkl0z9b_x01wKzgNccJDHcrT7Sp0CW1WR5xrY3KYa7Cp4kOCuXeCp4Po7iey4-SRqCHvQ-y7oaMMkWd7GZDuvA0o3D7GP3VJPtzRQZLj6zGJt8cxoXINPIqDauNLvNVQoIOX8sgQcbI46B2JmVO_BUV2wi0-i-ouEie3etZQfg-Kf8ymuvjRMRSr11rAH52ogSs0nop-x13SvUSuNQ2pvWCGcWLixunkHhg.jpg"
+      },
+      "quando": "2026-12-28T17:10:20.615442+00:00"
+    },
+    {
+      "dados": {
         "nome": "Relógio Casio Masculino Vintage Digital Preto Quadrado F-94WA-8",
         "preco_de": 204.0,
         "preco_por": 95.0,
@@ -1300,26 +1320,6 @@
         "foto": "https://cdn1.telesco.pe/file/nO-iq5YLq2aiL_mjO8yA1TydEnQ_qaymqOlIIQEOd6uR6k-rbLU3OGE-LTjlwNPoMSuexYzZTz3ZMM0OJtLyTK-CZx3uXETApN7FOwadi5AoHsLnmbE7jzJoyvriUylrp-XYFvPVCOltbLACfT3tvnYvlzlk4_uLH4_EcZotaxw0zq4iozig8uY0OvhKN8GUKumi-5t39JbFOhVTNpQjqKM9TwaorQ29uudIJ2Wze8WuCVObFz6eNX2yDJgVPyrxv30jnhZMqCslxO_SMeNQFhJUr0m1Ozztc8YhxMR3QVGRukQYb-dXT5wQgGZm2eW52NNFa4ZdcLnbExpAOoChPA.jpg"
       },
       "quando": "2026-12-28T12:00:48.192064+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 10 Potes Vidro 640ml Hermético",
-        "preco_de": 189.0,
-        "preco_por": 76.0,
-        "desconto": 60,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HFB7X39Y",
-      "loja": "amazon",
-      "dado": "B0HFB7X39Y",
-      "msg": {
-        "id": 510593,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 10 Potes Vidro 640ml Hermético\n❌\nDe: R$189,00\n🟡\nPreço comum. Já esteve R$76,00 em dez\n✅\nPor: R$81,00\n[no pix]\n🔻\n57% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B09FUOmHZ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/fr4cI48K4cgARBcEfeb-r4XVLyFuSvj1hJzAiafSFmLN6fk5N854Ggpkr393u-QKQWiQ-AU0DaRkMW21LgU01Fw9tJ-HR3QHtBpYvs4zSfV9fS-Uge4UaU2_tf5bGmBVQYVGihByxMmbU-N4e8oCs7GpURtRJLaXNAeMsG_T0EP2ZTT4um1sGXK4tPBfa6aGo6IPnIExzYIQIg2hOuo1_h-IBNKCWUl90syYdIIHWl6fwmvLnO65TJI-M9Oad2lRLrO3-Q59FIbGAO_4A0Q2prZmfdTVoQKYjiQJVYHWuzS6XPu62pW1V7ypIEvvlfVlMy_I7pT49GgyAgH4qfuVFw.jpg"
-      },
-      "quando": "2026-12-28T15:10:22.184284+00:00"
     },
     {
       "dados": {
@@ -1366,6 +1366,46 @@
         "foto": "https://cdn1.telesco.pe/file/I9d9zpGblqvFH0G8sny4WMdeMoMf68cFki6K7aWYDFOL1TI4C-VTSp4UVLzZbxv6ASbAAAveZiFXxt-SYHXLdBJdtgZZir1OhfXOFjgCdBIDNp0wAIj4mc-B-tlGSlCV3DrwHiaRhKIBanMtQU6dqjjWMSdJsT9myx0TrvHH-yQ1lna1Vy150_A9kgiSED8VSQjFn7NnLyZarXqymbt5PNrbtrjyMPaeNZRDY8HpG5ugVyfXR83wbyvghcNZKBUc6_GNcwFnrV_5B3qMPWzK5VJexEldH4b-AJG4IolGZfcto_S1oZQjfic5YYb0CvIfRb6vH_j5sq0uoDxTwN_vCg.jpg"
       },
       "quando": "2026-12-28T13:00:31.717136+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ventilador de Mesa Mondial 30cm Super Power 127V",
+        "preco_de": 159.0,
+        "preco_por": 73.93,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B09B16MNQQ",
+      "loja": "amazon",
+      "dado": "B09B16MNQQ",
+      "msg": {
+        "id": 510659,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVentilador de Mesa Mondial 30cm Super Power 127V\n❌\nDe: R$159,00\n🟡\nPreço comum. Já esteve R$73,93 em nov\n✅\nPor: R$99,00\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08vouZWz\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Lxf1J7cxL7IV-2jcAjXnMUQ2emUmIfS8RQHJex_9P_kxHj0nK_CK6kAAIVSam7jtN3LKa-3MI0kVb_0U-9JOFU_3Fnnd4G9Aj5b5ohA3cHbN1wA4Ym5V-B5rDiTa-xnhS8qsbSdRGQNbIMMDcZKcHM84hEJRAjVh-khy1ojC_SDE8GpuVLBBqTDu6RAwnM5VlstjcXNJhRqne0vob29IZf0uclf1rpztoY8SAtw5VS91Mfzr6T_ENQKhsvk6UrVIp3piuskR8-xUbue3o33AQ9PR6B-1Cpp4bS5Tz3oEGq2nxDdGaQqS55P1FZ8jJCbAR6SkR9pLzFH1g6uuYBoY5g.jpg"
+      },
+      "quando": "2026-12-28T17:10:20.615442+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Protetor Solar Corporal Spray Neutrogena Sun Fresh FPS 30 180ml",
+        "preco_de": 120.0,
+        "preco_por": 55.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08NVQHCDM",
+      "loja": "amazon",
+      "dado": "B08NVQHCDM",
+      "msg": {
+        "id": 116661,
+        "canal": "tudonapromo",
+        "texto": "PROTEÇÃO SOLAR EM SPRAY\nProtetor Solar Corporal Spray Neutrogena Sun Fresh FPS 30 180ml\n💵\nDe R$120 por R$55\n🛒\nhttps://link.tudonapromo.com/Y7123hPa\n🏷️\nSelecione \"programe e poupe\" + Aplique o cupom de R$1,51 do anúncio (aparece abaixo do preço)",
+        "foto": "https://cdn1.telesco.pe/file/key7mu-krIKAnErdUOyN87UwAC6g-TtmXu2oB6FEk-MCi2sb0uBXRNl2hjzUp08R-H9IN2Vysd9WSxC_vA7kELp5TY8uQaGruuc659j1U3pGfs1aSuOKFHxrZimh1vszso-IXukoJdqQpkh3aP5ZOuAWX_uDx2LiGwHAV48dGlxwR7IP1XH3fSwKBHV56EAtJ5Izh3csyiD-y_If01A65fUjiVZd-JB8orjB-tIB9tR5AOs1xPrhikTje9sgZs7t6Jn6ReEVSilMjj6LNJt_b3E3ApEoVc_BIA5nSydJYMteQVrn-l3ASFRRf3jwReiMS13FXu0W6QqFRDpG2CctVg.jpg"
+      },
+      "quando": "2026-12-28T17:10:20.615442+00:00"
     },
     {
       "dados": {
@@ -1627,6 +1667,26 @@
     },
     {
       "dados": {
+        "nome": "Deixa as roupas perfumadas e ainda desamassa",
+        "preco_de": null,
+        "preco_por": 18.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07RGQZ799",
+      "loja": "amazon",
+      "dado": "B07RGQZ799",
+      "msg": {
+        "id": 241708,
+        "canal": "grupotempromo",
+        "texto": "Deixa as roupas perfumadas e ainda desamassa\n🤌🏻\nComfort Perfuma e Desamassa Facil com Neutralizador de Odores Refresh 320 ml\n🔥\nR$ 18,99\n🔥\nR$ 18,04\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/QPg1seJStL",
+        "foto": "https://cdn1.telesco.pe/file/BJazBJW2b4lX_USbRzL3F3h45yfM4v2fbL7lMqYW8p8KxKMeSilG_S5o48l1iUyNSazyPwDpqw56Pxi93JkfcHxrlXWpWLZ1G7gIfsbZudlMV-hrnjKsut2KQauYBA4ZTAs2lLUeekVG-qUjQKXZTgRfkQv97PCOzfoEcUbqUX_48XngbX8TymevLlvN6XdpSSLLKv0FqfMPWNnwWhZPecondLiI2V8w--4nHHwfIhFijmwu5mU6heUGxTHqpJAdF65cvPJ7niMTFdtPe16ara4Ajpk1LXlwBWYwryg37Z54iNNyCZ-XKYtO7axOa-Z-QcF0c9XIJ5mpYyfEEeYfIg.jpg"
+      },
+      "quando": "2026-12-28T17:10:20.615442+00:00"
+    },
+    {
+      "dados": {
         "nome": "Pulverizador Elétrico de Espuma 2L - (Mercado Livre)",
         "preco_de": 299.0,
         "preco_por": 59.0,
@@ -1691,26 +1751,6 @@
         "canal": "ofertasdodia",
         "texto": "💥\nTênis Feminino Kolosh Zíper Original Confortável Casual Leve\n❌\nDe: R$289,80\n✅\nPor: R$175,99\n🔻\n39% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1pZHY25\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/mxzyae2qNRbr-41lExerte3ccuFkpPS_cOEKjWGI7iZZ8QeYw8EIOXlX4emXw80zHUQv40J-w-fhkCn--N4pGK9B8eShOb6tCjWODAVYcyJXr6SMUfOl5Dukd42HPN1udxees5sxSGlVipcvbYsO1Jb6zNuIFvPCThM0GpVvH7JMQ96jlwTH_FZJ3j9M7sGYTp5o0FR_Ikm4jk_Dgnq8tacp9rwgdm41w8-ku3YkJD69whe9GDN2M4lj7q_Rv8v-LzuJu9gggAcPMHCUFt4RtYnjFixIwLn_MIG_3sNiva4QYHUU3gBjrmdcPDBPCjHIWEPz5m0EZhx-zvXk8TGXiA.jpg"
-      },
-      "quando": "2026-12-28T15:10:22.184284+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Refresh Comfort Revitalizador Instantâneo para Roupas 320ml",
-        "preco_de": 39.0,
-        "preco_por": 18.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07RGQZ799",
-      "loja": "amazon",
-      "dado": "B07RGQZ799",
-      "msg": {
-        "id": 510594,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRefresh Comfort Revitalizador Instantâneo para Roupas 320ml\n❌\nDe: R$39,00\n✅\nPor: R$18,00\n🔻\n54% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02DKl1VK\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/g71TojCB6lkDF9O10vdMGnIXv65xQypuJOWsk6Qx2d3GTOI8Bnd-VBwwi2QjIZJvmPthr_xNT37UFiaqZ9itPT6kLrEBTQR4Cvc4r3LYxfTjId7xHyMBQNrqeFdQuAIG1owtJRL_urAtSSPlp3i_jUt4axI8KYiMW2Ecud4YOKok5YcW_Fkf9s--2XCyza_qqjGiht8aXMojia3JU5gx07hKhnLjp2XAhLeZiyeBOAWA8MXuNUoPSWdsixY5hdHvMmIIzd6CH73TYlWZEam8qrRVXMQTLINWAcmKVfpmh4VxChviiggYgMybMCT1M4A7qj-n4nzGJmtF9wYk5MEDKg.jpg"
       },
       "quando": "2026-12-28T15:10:22.184284+00:00"
     },
@@ -2031,49 +2071,6 @@
         "foto": "https://cdn1.telesco.pe/file/U-UhT_xtqBO-zhgT5Ec_3DO7sdZ6kMMUISTu1H1SKgTdXpkzMacAdPJ6WoytZa4rCwkWfJnd960u14CmtCj7ywh1ipLP4DPhlN7Kspf6v7nXMN6lpwGPS6nkrInTQjpPC9pFqOjr9ip2nuJ0XF1616VxMslC8ZfaV1Xeszk74yZbslxqi0c_w01Cm-0c_yNi_-jGGeUA7aAOfXK6Rw8uGba2xWg_SF7eQC-tJoXezNQsEnhphmVqXwvndS4G0bf2rtn3fp7s1tNfSp52R9550UxkxMHWkyGMLfWZmQq6Osq4tlxYc8diOu1bSgO5YoKgrzLjJFQWY1XvLBALQR9PsQ.jpg"
       },
       "quando": "2026-12-28T14:00:27.834728+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Vanish Oxi Action Tira Manchas em Pó 1Kg (mín. 2 un.) + Frete Grátis",
-        "preco_de": 79.45,
-        "preco_por": 24.43,
-        "desconto": 69,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07PPQ5WW7",
-      "loja": "amazon",
-      "dado": "B07PPQ5WW7",
-      "msg": {
-        "id": 510480,
-        "canal": "ofertasdodia",
-        "texto": "💥\nVanish Oxi Action Tira Manchas em Pó 1Kg (mín. 2 un.) + Frete Grátis\n⛔️\nDe R$79,45 Por R$24,43 por un. (desconto aplicado na finalização)\n❌\nDe: R$79,45\n✅\nPor: R$24,43\n🔻\n69% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01Bjr3IU\n🔗\nMais na Amazon\nhttps://link.amazon/A0empGgzt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/r8s1SCO5_udVNLOSC6a-_I4P0_EPX9XjdewQwmTVUwbzJdnxHM423HmeVol2wcaEppDCOmEvnCNzHDijHzuGtcJTAPz2w_GsDUpydCiAy9ty-kg52YfuuEZq7c6dwXROWmTTqWTfL4HArylvNtt1jSxeGDMEOezuy3YvMgFpQelgjutX6bhklkEpzb_t5Q4I6mgX9PwOrQLoYz-IawX_Gw0jSFuPK5LEI2T9I07pwqdYyOLdM0krB-BGIbqBKLK9H3uNdpdMG0mA3jADJYsymyJ8_QPcjwxiEgzziOXWGDnc4dRH1wyucywC--GVNmuCi_1FolCH-DMERX9vvjzRWQ.jpg"
-      },
-      "quando": "2026-12-28T12:00:48.192064+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Umidificador Ultrassônico Easy Air 1.8L Branco Multi Saúde - HC620E",
-        "preco_de": 209.07,
-        "preco_por": 89.9,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23198950988",
-      "loja": "shopee",
-      "dado": [
-        "389315825",
-        "23198950988"
-      ],
-      "msg": {
-        "id": 207155,
-        "canal": "grupodepromocoes1",
-        "texto": "PREÇO DE OPORTUNIDADE\n😱\n🧡\nUmidificador Ultrassônico Easy Air 1.8L Branco Multi Saúde - HC620E\n❌\nDe R$ 209,07\n🔥\nPor R$ 89,90\nCompre aqui:\nhttps://s.shopee.com.br/6L78dgBFsM?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/pfImV1yyzHaIQwV_rJ6IfO-nomf05jJkFHMe5Ub0j1WLo7ZcJJPVE7cT5_3A07Mt884DzxajfOwAW8rIQUXKg-JWZSj0Z2BxFCk_bLO7JEePbf3lUz8F3Imd7N886tZpi-h94b_2zQe33J3O9yblhZB1vKripTlJkwV0D9DTw4p28SsotctTN03QSZR68FA0nlLRjrTg_0ijAaNvcZp0tUU0QEPGoyWR6py9NzM017bwXC0pF8eKuY093gz2FCxMvzDOIpDKKGyimQM515CgE1dz3k0-y_zoDKVCN8VA0zB9IewZi_z5m35wPE5dNFb5M5i1oxEztI0SPGzjqnqppg.jpg"
-      },
-      "quando": "2026-12-28T13:10:23.465804+00:00"
     }
   ],
   "fila_postados": [
