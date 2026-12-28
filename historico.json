@@ -12,7 +12,7 @@
     "ofertasdodia": 510421,
     "cupomorg": 612,
     "tudonapromo": 116568,
-    "promodeal": 76047,
+    "promodeal": 76048,
     "grupotempromo": 241574,
     "grupodepromocoes1": 207020,
     "lobaopromo": 233342
@@ -49,7 +49,6 @@
     "amazon:B07G56XF47": "2026-12-23T04:20:36.776480+00:00",
     "ml:MLB57490795": "2026-12-21T19:40:26.986397+00:00",
     "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
-    "ml:MLB-4069609105": "2026-12-21T10:00:47.699207+00:00",
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-21T23:20:21.041515+00:00",
     "ml:MLB-5325422870": "2026-12-23T12:40:25.857436+00:00",
@@ -294,8 +293,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6311,
-      "aprovadas": 3627,
+      "lidas": 6312,
+      "aprovadas": 3628,
       "postadas": 40
     },
     "grupotempromo": {
@@ -333,6 +332,26 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB 8.000 DPI Preto",
+        "preco_de": null,
+        "preco_por": 106.66,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B087CT8PWY",
+      "loja": "amazon",
+      "dado": "B087CT8PWY",
+      "msg": {
+        "id": 76048,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMouse Gamer Logitech G203 LIGHTSYNC RGB 8.000 DPI Preto\nR$ 106,66\nhttps://link.amazon/B03BoWwe0\nMOUSE COM LUZ RGB QUE MUDA DE COR NO JOGO\nSegundou com desconto! Confira cupom e ofertas na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ZlXXEuclRHSjmD-_D9tPrOTP69RQe-3uqIgilTUTfaXleKKRORiL2ToQ80DqU8mr-spIUwgJDofKZ3W5md1Tt7a2mAnoKKeaD0HTUDas0j-AfzllJbYgWY7xc-4Y3qSQxOTOXjQX4EztN_B9Ql8SADYwqFpHJwigTejoYFpLT_yzlrxQcxOxnL2o_eqFLdBQz2_AoxFeYoE1FNsQfPxN55sUbepDcTtYa33rOEbhT3-gijW7IxiRyrrrzyVf7Mrnkdtwe6pPHVxbAcVEgfD9CrbV73J2wxEl2wi9r6rV31jhhQ3I4ogIGcYdB-dyoMowXWTD13o7lp_Lm4LSU48qwA.jpg"
+      },
+      "quando": "2026-12-28T10:00:26.383917+00:00"
+    },
     {
       "dados": {
         "nome": "Smartphone Motorola Moto g35 5G 128GB 12GB Garfite",
@@ -592,7 +611,6 @@
     "ml:MLB21993307": "2026-12-21T15:00:22.502405+00:00",
     "amazon:B07G56XF47": "2026-12-25T19:20:22.653849+00:00",
     "ml:MLB24028629": "2026-12-22T12:40:23.996711+00:00",
-    "ml:MLB-4069609105": "2026-12-21T10:00:47.699207+00:00",
     "ml:MLB23181844": "2026-12-27T12:30:25.129549+00:00",
     "shopee:44852505821": "2026-12-23T21:00:42.810717+00:00",
     "ml:MLB-4486290011": "2026-12-27T13:00:24.490271+00:00",
@@ -986,7 +1004,9 @@
     "amazon:B0H1282J24": "2026-12-28T09:20:47.142309+00:00",
     "ml:MLBU3425964430": "2026-12-28T09:30:27.300552+00:00",
     "amazon:B0F4M66XWL": "2026-12-28T09:30:27.300552+00:00",
-    "amazon:B0FV3KP4Y4": "2026-12-28T09:40:24.080696+00:00"
+    "amazon:B0FV3KP4Y4": "2026-12-28T09:40:24.080696+00:00",
+    "amazon:B087CT8PWY": "2026-12-28T10:00:26.383917+00:00",
+    "amazon:B0DQQCNBRR": "2026-12-28T10:00:26.383917+00:00"
   },
   "threads_postadas": [
     "t01",
