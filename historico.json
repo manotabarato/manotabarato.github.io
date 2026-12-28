@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16706,
+    "achadosdotb": 16708,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46964,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 510713,
+    "ofertasdodia": 510720,
     "cupomorg": 612,
-    "tudonapromo": 116676,
-    "promodeal": 76185,
-    "grupotempromo": 241794,
-    "grupodepromocoes1": 207433,
-    "lobaopromo": 233549
+    "tudonapromo": 116678,
+    "promodeal": 76186,
+    "grupotempromo": 241805,
+    "grupodepromocoes1": 207443,
+    "lobaopromo": 233557
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -229,8 +229,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2283,
-      "aprovadas": 732,
+      "lidas": 2285,
+      "aprovadas": 734,
       "postadas": 10
     },
     "nerdofertas": {
@@ -259,38 +259,38 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7403,
-      "aprovadas": 4374,
+      "lidas": 7409,
+      "aprovadas": 4378,
       "postadas": 230
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2884,
-      "aprovadas": 859,
+      "lidas": 2886,
+      "aprovadas": 860,
       "postadas": 27
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6449,
+      "lidas": 6450,
       "aprovadas": 3719,
       "postadas": 40
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 2935,
-      "aprovadas": 1480,
+      "lidas": 2943,
+      "aprovadas": 1483,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7310,
-      "aprovadas": 3994,
+      "lidas": 7320,
+      "aprovadas": 4000,
       "postadas": 142
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 9903,
-      "aprovadas": 5103,
+      "lidas": 9911,
+      "aprovadas": 5110,
       "postadas": 312
     }
   },
@@ -625,29 +625,6 @@
     },
     {
       "dados": {
-        "nome": "Kit Ferramentas Soquetes Multiuso 40 Peças Maleta Completa",
-        "preco_de": 49.0,
-        "preco_por": 31.0,
-        "desconto": 37,
-        "cupom": "CHEGOUCUPOM30",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3774404590",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-ferramentas-soquetes-multiuso-40-pecas-maleta-completa",
-        "MLBU3774404590"
-      ],
-      "msg": {
-        "id": 233543,
-        "canal": "lobaopromo",
-        "texto": "KIT PRA TE AJUDAR QUANDO PRECISAR\n🛠️\nKit Ferramentas Soquetes Multiuso 40 Peças Maleta Completa\n💵\nDe R$ 49 por R$ 31 (-37%)\n🎟️\nCUPOM CHEGOUCUPOM30\n👉\nhttps://meli.la/2JkVHYC",
-        "foto": "https://cdn1.telesco.pe/file/MIJhOh-S1viosAfcv2klugCKLm93RTlIyb5SFII2vhIndZ5F9PjI_mPRNrfgmcTLaM4PId9vMrAZwmvOgRltLlwEtJ6616awnjsCvnUu111W4x6SCXV-xUzeAAezwj4nJkJuWy0oXzZNHNHFSGWGRohRz7hfFHPre2NJrLZf0AD0V1200WEUoy-4tfoJg-qR8CrXbzdkX6dB4XH9Y5moXeHZNSPuMqyNCk0-mdREUZdALUyMkIjF3AeV9ORq75CG8pZpzy3eavjloe_CIf8R-Nn5AEOH_bQc7eYV06CUx7T3OyypSO9e8a1Ux-cnYo9jDbbDO7ctJhH216mtYiGk1Q.jpg"
-      },
-      "quando": "2026-12-28T18:30:23.934532+00:00"
-    },
-    {
-      "dados": {
         "nome": "Faca Descascador Fatiador 4 em 1 Inox Corta Couve e Repolho Fininha Legumes Abridor de Garrafa Cozinha Premium",
         "preco_de": 27.41,
         "preco_por": 15.9,
@@ -668,6 +645,29 @@
         "foto": null
       },
       "quando": "2026-12-28T15:20:22.046256+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Ferramentas Soquetes Multiuso 40 Peças Maleta Completa",
+        "preco_de": 49.0,
+        "preco_por": 31.0,
+        "desconto": 37,
+        "cupom": "CHEGOUCUPOM30",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3774404590",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-ferramentas-soquetes-multiuso-40-pecas-maleta-completa",
+        "MLBU3774404590"
+      ],
+      "msg": {
+        "id": 233543,
+        "canal": "lobaopromo",
+        "texto": "KIT PRA TE AJUDAR QUANDO PRECISAR\n🛠️\nKit Ferramentas Soquetes Multiuso 40 Peças Maleta Completa\n💵\nDe R$ 49 por R$ 31 (-37%)\n🎟️\nCUPOM CHEGOUCUPOM30\n👉\nhttps://meli.la/2JkVHYC",
+        "foto": "https://cdn1.telesco.pe/file/MIJhOh-S1viosAfcv2klugCKLm93RTlIyb5SFII2vhIndZ5F9PjI_mPRNrfgmcTLaM4PId9vMrAZwmvOgRltLlwEtJ6616awnjsCvnUu111W4x6SCXV-xUzeAAezwj4nJkJuWy0oXzZNHNHFSGWGRohRz7hfFHPre2NJrLZf0AD0V1200WEUoy-4tfoJg-qR8CrXbzdkX6dB4XH9Y5moXeHZNSPuMqyNCk0-mdREUZdALUyMkIjF3AeV9ORq75CG8pZpzy3eavjloe_CIf8R-Nn5AEOH_bQc7eYV06CUx7T3OyypSO9e8a1Ux-cnYo9jDbbDO7ctJhH216mtYiGk1Q.jpg"
+      },
+      "quando": "2026-12-28T18:30:23.934532+00:00"
     },
     {
       "dados": {
@@ -740,6 +740,29 @@
     },
     {
       "dados": {
+        "nome": "VOLTIS - Econômico Ventilador De Teto LUZ E27 3 Tons Com controle",
+        "preco_de": 485.6,
+        "preco_por": 286.74,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB87676689",
+      "loja": "mercadolivre",
+      "dado": [
+        "voltis-economico-ventilador-de-teto-luz-e27-3-tons-com-controle-92cm-luz-led-ambiente-3-pas-6-velocidades-quarto-sala-cozinha-escritorio",
+        "MLB87676689"
+      ],
+      "msg": {
+        "id": 233553,
+        "canal": "lobaopromo",
+        "texto": "JÁ VAI TE SALVAR NESSE CALOR DO GARAI\n💨\nVOLTIS - Econômico Ventilador De Teto LUZ E27 3 Tons Com controle\n💵\nDe R$ 485,60 por R$ 286,74 (-41%) no pix ou R$296,74 em 6x\n👉\nhttps://meli.la/1BM7bX9",
+        "foto": "https://cdn1.telesco.pe/file/e1kG7ohN1MIr29vIZ2HrtRwZNtRLT9wrs5izhWfOJFa7mQBfiBH9rrC_89TF1-5HUdtfJ6Rdjczg-QD5sJ2ouMpjiFckNvngpZyIEwPVTMvKxVHtRbxnm-HWNdIW-QLZuqGeFGNY4lgHR5G-JAFZ8boHqrzOJML7nXzdy6ENcvE9WyOuWnbIxo7TacQUuACEultissmkHjbW6WDkSjzaeRSA_VTN8G8g2bDjaKaueqjYsfu5qiX0fFpcMctc_no6Tsltm_De9GrctdJX6i1O3FYb1mAyvS7xZVxWaC8QoVSaEaDPfbXdUE-Ctl_jkTOUw3YH0f9B9sJVaZr9PEeikg.jpg"
+      },
+      "quando": "2026-12-28T18:50:27.959700+00:00"
+    },
+    {
+      "dados": {
         "nome": "Martelete Rompedor Rotativo De Impacto A Bateria 21V 1400 Rpm 4800 Ipm Cor Amarelo The Black Tools",
         "preco_de": 753.0,
         "preco_por": 349.0,
@@ -806,29 +829,6 @@
     },
     {
       "dados": {
-        "nome": "Furadeira Impacto Einhell 710W 13mm Reversível Com Acessórios",
-        "preco_de": 299.9,
-        "preco_por": 179.9,
-        "desconto": 40,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB20534808",
-      "loja": "mercadolivre",
-      "dado": [
-        "furadeira-impacto-einhell-710w-13mm-reversivel-com-acessorios",
-        "MLB20534808"
-      ],
-      "msg": {
-        "id": 233540,
-        "canal": "lobaopromo",
-        "texto": "ESSA TEM IMPACTO EM\nFuradeira Impacto Einhell 710W 13mm Reversível Com Acessórios\n💵\nDe R$ 299,90 por R$ 179,90 (-40%)\n👉\nhttps://meli.la/1tpv9pt",
-        "foto": "https://cdn1.telesco.pe/file/ZdRfcgtLc-0HBxh9bgTdRcEIkvh3LA_CJcENsDa-BVKRsNtPuSKWVV8ixvDkgLdJNVAxA3MRJJa0nAzoV4izzTgSkcdTCNh0n3myLqBX5YdB4xiUcWQLChf5PBPXmUApGBFmV-SLsn7rh2M1VdRT5dReat5OdNsE4zRJV7YrmQG5ZAy3wcc_BZt7wCgz4_ADb1_s08X30qZojR_A8ENJYycN_Nhf3G0TdBEdVhUYDQ821Hwaf_pB1lwBqNyzlWb-hc1tGEGaiJwsaSFyw7lYZ7Bhz64fi2Ug1lS3Ig79YdXZn2adXFNJLSNshoV1reYiHj_VfEFvFDpUUXM_pcGj9g.jpg"
-      },
-      "quando": "2026-12-28T18:30:23.934532+00:00"
-    },
-    {
-      "dados": {
         "nome": "Bolsa Ferramentas Grande Reforçada Manutenção Eletricista Amarelo",
         "preco_de": 75.0,
         "preco_por": 39.0,
@@ -849,6 +849,29 @@
         "foto": "https://cdn1.telesco.pe/file/ijyF9rMTt00KDYJCTnwaVX1GOHI6bYUs_5HYkCoAw6YoJyChLOEY1kUhqAexvOpoP1chV87khitzh6_W_dJS3WBLCgxOXruD-4mQayBGgRLlXR3uLvkd8dewW3AE0C0ihJ3Hx2CSgMg_DZ6NPvKTArLybpQAgjWY8SZuP6NedoGpJnLKez1FCiwJlVopCqzS5fWKJ4dL7-qDJn5L43rjkNmDAvgrVV3Yn74j-jqcBbKyVKKhdfRtHb9c12_2445IT7C8E1JaU4lYrC2qUAa6wMRONmnPltIq4V_XeRH7jHiChGQjyZebCDYtkqOtgxPe0qOUj1Ocp3_jKrrNsQCYIQ.jpg"
       },
       "quando": "2026-12-28T15:20:22.046256+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Furadeira Impacto Einhell 710W 13mm Reversível Com Acessórios",
+        "preco_de": 299.9,
+        "preco_por": 179.9,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB20534808",
+      "loja": "mercadolivre",
+      "dado": [
+        "furadeira-impacto-einhell-710w-13mm-reversivel-com-acessorios",
+        "MLB20534808"
+      ],
+      "msg": {
+        "id": 233540,
+        "canal": "lobaopromo",
+        "texto": "ESSA TEM IMPACTO EM\nFuradeira Impacto Einhell 710W 13mm Reversível Com Acessórios\n💵\nDe R$ 299,90 por R$ 179,90 (-40%)\n👉\nhttps://meli.la/1tpv9pt",
+        "foto": "https://cdn1.telesco.pe/file/ZdRfcgtLc-0HBxh9bgTdRcEIkvh3LA_CJcENsDa-BVKRsNtPuSKWVV8ixvDkgLdJNVAxA3MRJJa0nAzoV4izzTgSkcdTCNh0n3myLqBX5YdB4xiUcWQLChf5PBPXmUApGBFmV-SLsn7rh2M1VdRT5dReat5OdNsE4zRJV7YrmQG5ZAy3wcc_BZt7wCgz4_ADb1_s08X30qZojR_A8ENJYycN_Nhf3G0TdBEdVhUYDQ821Hwaf_pB1lwBqNyzlWb-hc1tGEGaiJwsaSFyw7lYZ7Bhz64fi2Ug1lS3Ig79YdXZn2adXFNJLSNshoV1reYiHj_VfEFvFDpUUXM_pcGj9g.jpg"
+      },
+      "quando": "2026-12-28T18:30:23.934532+00:00"
     },
     {
       "dados": {
@@ -1053,6 +1076,26 @@
         "foto": null
       },
       "quando": "2026-12-28T16:50:23.919744+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Basike Caixa de Som Bluetooth Portátil 80W RMS (Pico 120W), TWS Estéreo | Bluetooth 5.3, Modos EQ, Luzes RGB, IPX6 Resistente à Água, Bateria 8000mAh,...",
+        "preco_de": null,
+        "preco_por": 274.61,
+        "desconto": null,
+        "cupom": "PRIMEELETRO",
+        "descricao": null
+      },
+      "chave": "amazon:B0FPXFBDPM",
+      "loja": "amazon",
+      "dado": "B0FPXFBDPM",
+      "msg": {
+        "id": 241797,
+        "canal": "grupotempromo",
+        "texto": "Basike Caixa de Som Bluetooth Portátil 80W RMS (Pico 120W), TWS Estéreo | Bluetooth 5.3, Modos EQ, Luzes RGB, IPX6 Resistente à Água, Bateria 8000mAh,...\n🔥\nR$ 274,61 no pix\n🎯\nUse o cupom: PRIMEELETRO\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/nWlVz9xDZZ",
+        "foto": "https://cdn1.telesco.pe/file/FltSQc7HVueFFg0EgOkZFbbxlmDg3AL5RFeI1Zs0oziEVHkMsOdn5hzyMSrBwgv8TOitRSk_B_jro0gbPwns0Veyu9Gbd7mjR6pLeQz39htb335JJgG_01k3pEfSA8vj1pmJu6-BaW9W1c_JCbXyQEkDQBbOUWS8YRNwoCND057h-KP57c-axx28N-71rRcFlqTxvEWPabnlRdBa4jlQc3B7RzMl9RDX-UOkQKXTmUuJRl2Wy1FSjquemn2KCFQzM5f44jv5iSJBIDeameiU06rScz6craxKoUxTw920IU5V8H9rd6j-nsxjiC1c4OPikkn7ZqV76dZ_LUTKvnz2Cg.jpg"
+      },
+      "quando": "2026-12-28T18:50:27.959700+00:00"
     },
     {
       "dados": {
@@ -1438,6 +1481,26 @@
     },
     {
       "dados": {
+        "nome": "Mouse Vertical Ergonômico Silencioso com RGB",
+        "preco_de": null,
+        "preco_por": 50.25,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0H5156VBG",
+      "loja": "amazon",
+      "dado": "B0H5156VBG",
+      "msg": {
+        "id": 16708,
+        "canal": "achadosdotb",
+        "texto": "💻\nMouse Vertical Ergonômico Silencioso com RGB\nR$ 50,25\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/15r\n✨\nDesign ergonômico que reduz desconforto muscular\n✨\nConexão sem fio estável com receptor USB\n✨\nIluminação RGB para visual moderno\n✖️\nA descrição não informa a duração da bateria recarregável\n✖️\nPode não ser adequado para mãos muito grandes ou pequenas",
+        "foto": "https://cdn1.telesco.pe/file/i-n9hxeYgZ8FYhlV1HTsRO1WeyzdyYkgtM8i6_qOzwGOVh1GYxDa4KfabwuP4Mf0Y0eb35VAFI80v5_SuFCLm01kW0DJnIb6j9rffi2tt3K2x5paM9Dc_mdBj3VCuxyufxpnwcIw5r1CBnd4W-wfobbh2Tra3Ay1Fpnltq9YCWbSVrZQjICZLW28eJIB_2qmYIuifABZzldRQKGcJvdx4laSftYSYKgqqh0p5n5uFevbTEBuCgur0T1i09oBcSRnNJbkoniTRNAkq4jINRQ_Pii2m0BuCEl0_e0a2AsIuWLqRTPkBnS88IeY_vLzTXzwJl5KIJuofbe85UA5LRTjeA.jpg"
+      },
+      "quando": "2026-12-28T18:50:27.959700+00:00"
+    },
+    {
+      "dados": {
         "nome": "Porta Frios Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
         "preco_de": 40.24,
         "preco_por": 14.89,
@@ -1659,29 +1722,6 @@
     },
     {
       "dados": {
-        "nome": "Perfume Shakira Dance Red Midnight EDT 80ml",
-        "preco_de": 219.0,
-        "preco_por": 101.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB1019715854",
-      "loja": "mercadolivre",
-      "dado": [
-        "edicao-shakira-dance-red-midnight-80ml",
-        "MLB1019715854"
-      ],
-      "msg": {
-        "id": 510507,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Shakira Dance Red Midnight EDT 80ml\n❌\nDe: R$219,00\n✅\nPor: R$101,00\n[no pix]\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1g5MSRQ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GwfNAZix1SFO4Lg43bRkuPIvtGEa4hkhoDQ_1_opb53pIDdHpPnIKV5ip9tXnbZNp3WqWPEfVmSbA_cyn65564yMEjJ3QS2j_VXsOHRQLHn_nuwCY8zzUBLvdbQlhdllDRuwRIO_tIZji48-06lK32Cv3qjPwMdpYWuF6ANmRNpwEudsW2g6M2XXnebX4rVYCimSeSAPHqToiEkwm-lJOHkJAKqSgh0B9rFPuzdp8sR63uk0rwr7QYWrP_SqjE7cMPYTKBDfoKftBHhFbWTOw7aYVOdBw_096LUyVH_qUL-7YQKw1D6H4BBjXJ0fJeTkQhkA45VWNXImhjoyVSPndQ.jpg"
-      },
-      "quando": "2026-12-28T12:50:22.607011+00:00"
-    },
-    {
-      "dados": {
         "nome": "Bettdow Smartwatch GPS FB041, Relogio Smartwatch Alexa, 100 Esportes, 3ATM",
         "preco_de": 183.0,
         "preco_por": 142.0,
@@ -1811,6 +1851,29 @@
     },
     {
       "dados": {
+        "nome": "Proteína Adaptogen Science Tasty Whey Gourmet em pó Sem sabor x 900g",
+        "preco_de": 299.0,
+        "preco_por": 191.0,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19592785",
+      "loja": "mercadolivre",
+      "dado": [
+        "proteina-adaptogen-science-tasty-whey-gourmet-em-po-sem-sabor-x-900g",
+        "MLB19592785"
+      ],
+      "msg": {
+        "id": 233554,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM QUER WHEY DE QUALIDADE E COM DESCONTO\n💪\nProteína Adaptogen Science Tasty Whey Gourmet em pó Sem sabor x 900g\n💵\nDe R$ 299 por R$ 191 (-36%) no pix ou R$201 em outros meios\n👉\nhttps://meli.la/2K2mpJ8",
+        "foto": "https://cdn1.telesco.pe/file/h9im_6DbF8HHB3z6INXPK3FOyPGlk2zYwD3RZi0hM-NnBWENfu0NUUg5pnZsxoLgdmzc_daCmf2DPkQA8K2BqITBbRnWg64bAff7jNXCHqEbyhMsC9-6bizCNvUT5fOu42_LplMFWsnOOyVb7FaSNsQZNHE6WRbwAOf9xHoO0mJP9IXC64oagmRefSLWjmA5jAr5OcH97iciOBUZp57Q8CTJTR8j2-jboN_Bl0lzrKGuMhQUDLiXrXv2FmzzGx39xevKqgHdMDI2oKXyLjmi9FJ46UVqzy9-VDCpK6bYscrY5OQvLhHj3pVkqv3xLR38IRt2qQJRBGvkIVyCSyvMmg.jpg"
+      },
+      "quando": "2026-12-28T18:50:27.959700+00:00"
+    },
+    {
+      "dados": {
         "nome": "Lixeira Lixinho Lixo Pia  Cozinha 5 Litros Dispenser Porta Sabão Detergente Luxo Moderno Arthi",
         "preco_de": 80.22,
         "preco_por": 36.9,
@@ -1917,6 +1980,75 @@
     },
     {
       "dados": {
+        "nome": "Cadeira Escritório Presidente Ergonômica Sweet Studio Preta 507",
+        "preco_de": 782.0,
+        "preco_por": 278.73,
+        "desconto": 64,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB81060058",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-escritorio-presidente-ergonomica-sweet-studio-preta-507-com-apoio-lombar-e-encosto-mesh-premium",
+        "MLB81060058"
+      ],
+      "msg": {
+        "id": 233555,
+        "canal": "lobaopromo",
+        "texto": "BORA TROCAR SUA CADEIRA TORTA\n🪑\nCadeira Escritório Presidente Ergonômica Sweet Studio Preta 507\n💵\nDe R$ 782 por R$ 278,73 (-64%) no pix ou R$309,70 em outros meios\n👉\nhttps://meli.la/1XE9k6X",
+        "foto": "https://cdn1.telesco.pe/file/EdLOddzkkN_2C0BTw1_oIUTWUb0xvZi_TL13cuuWXdK5zoZmHxEVJRMzlFDcyHR8UAleII3ssiTKZuWjovdVD_epjWrfCZPcX_Lk4aEpLuvDusRfeNMdyw6fxwZTNSQ3aZRLQb-DsiOjx3vtxLTMKuYsvFoBnhUAuOZxddauCgxqrDOQaBen0yOqTjApkWqmpnlXAa1P0hQ7a-hBwUBMKzOplRiL7vdFg72Z11NWlH2-hULukpWLaRZZbKzhlAXXD2hDQCIYadZJvGzciDdRbkKXpUruFuiJelfPrg4ZNM4JaG8G9waf4xZ_e-m5ccEFLGsBVOQ-3wuY21hXTvyK8g.jpg"
+      },
+      "quando": "2026-12-28T18:50:27.959700+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
+        "preco_de": 799.6,
+        "preco_por": 220.71,
+        "desconto": 72,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2124293289",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-hidrabene-k-glass-serum-completo-tratamento-facial",
+        "MLB2124293289"
+      ],
+      "msg": {
+        "id": 233557,
+        "canal": "lobaopromo",
+        "texto": "O KIT QUE A LOBA GOSTA NO PRECINHO PRA ELAS\n🧴\nKit Hidrabene K-glass Sérum Completo Tratamento Facial\n💵\nDe R$ 799,60 por R$ 220,71 (-72%) em 12x\n👉\nhttps://meli.la/1V89yDk",
+        "foto": "https://cdn1.telesco.pe/file/HanewaRqe3C1FjeprIEiO7sFaLNf10j_ZQkVErioeaq7fG9YPgGg4r89Vq2VlsIJspi5aej7VMetVmNKWGtEu_uklG6wSWiedvbyqNWuXVfkzYIrFMt5kmorp_JOk2uFXEel3Y5WCDVrYaECIsQd3efWG3momTAfwpxpX-3DWHF2Q8jHvswiwQDtPw7FH96cWplU73VfqGsjQDPDf0X0OTj1pxvnwNhStNfzIkgSdYkk1Pdr4g2AvEFDr78zEa4V0e5noQwT8wzasNaX6i2gqi6xRUAFk7Vsp6f-TXemf6Aln-Ee82Dt4h6ZJSKApbuY4YQLzHvYk44G-nMz56icZw.jpg"
+      },
+      "quando": "2026-12-28T18:50:27.959700+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Leiteira  Lyor Classic de Vidro Borossilicato",
+        "preco_de": 56.67,
+        "preco_por": 28.9,
+        "desconto": 49,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:48855512318",
+      "loja": "shopee",
+      "dado": [
+        "869809385",
+        "48855512318"
+      ],
+      "msg": {
+        "id": 207443,
+        "canal": "grupodepromocoes1",
+        "texto": "BARATO ASSIM NÃO DURA O DIA TODO!\n💰\n🔥\nLeiteira  Lyor Classic de Vidro Borossilicato\n💥\nde:\nDe R$ 56,67\n💰\nPor:\nR$ 28,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/AUwhzn7liN?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/A15ed81iogXnR1uEfPaGRXTUijp6q6uYGtArKYe3ta6hfr4lXPy40y1Vy98F-dXoXho8JAksehpx8E8hhSBs8KdJCC-mXIhHHtz4-5LV34T4NU-iXXDXa4RIiXZ86CcmIpD6oKlP7NIO5N4MtlE1e00EnJ4qmTy3GqIFaCTX6QaZvsWGDr08TmSjTyFdFRPVc3pJbJWKPEehogWh5NAlMeuAnf3Pc6SjvuO8sHS6nog8VLyKZfAyUvX65bDIfnJV1mEqOxqbwjNgGZhWOs_V87YZCszl4UiNRWa-AMhT4UR6sqqkqMx8ftsluJ4ttET-x1epyUwWfOszCZ7bR3IDLA.jpg"
+      },
+      "quando": "2026-12-28T18:50:27.959700+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cesto De Roupa Suja De Bambu Com Tampa E Alças 50 Litros Kontuz",
         "preco_de": 119.9,
         "preco_por": 34.0,
@@ -1960,141 +2092,6 @@
         "foto": "https://cdn1.telesco.pe/file/s49HToJztJGqEuomgbQydNFn5OsrzNQv-ytf2Tg2D8oo8A4mfb6Fludoq776vRAGBpiv1z2oxU3R1j-D29uuSt2hL52OkBvdJ573RG3N9LjkEl5C_Uj8j94AnDuAkAOdoTMbxnfnU8P9vzr-AaQSSHZOJ1H8oWwWuZMIgI_mQLdD5ZUFFcpgMfFj0PbMP19bNfVgSybEb0CgKyNO_kFcKzLXOINzVA9fiMXbuNn7IpIauPCtkoVkhl-68W9zYbilefK3pGiwDioW8guviPEL2a0nCsp4RkbeWItSMDIV6q-7lIyEFq33vvOSMPQkohscNaXlcK5m3Pajr20h3rz2oQ.jpg"
       },
       "quando": "2026-12-28T18:40:26.086492+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo de Petisqueira 3 Bowls com Bandeja em Cerâmica Retangular Para Servir Domus Brisa Oxford",
-        "preco_de": 159.9,
-        "preco_por": 79.95,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:55555773232",
-      "loja": "shopee",
-      "dado": [
-        "316557325",
-        "55555773232"
-      ],
-      "msg": {
-        "id": 510694,
-        "canal": "ofertasdodia",
-        "texto": "💥\nJogo de Petisqueira 3 Bowls com Bandeja em Cerâmica Retangular Para Servir Domus Brisa Oxford\n❌\nDe: R$159,90\n✅\nPor: R$79,95\n🔻\n50% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/6q3PZsM2am?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/XsWDCvTE6oje67k-Ckrd7ohP71I26-I8v-znpiaexeNCZu7KyDM40KIeZkP_sRIh6vsk8xclbTRgdO6iMNVdulYJXJ6X6kCSnq7bXd52AGuzKkhFKxbXdtyNEXSnyIDir_-yTg8F0yQDPAi9Cyk7T5gDGCYHHr4SPUiTu0b6tRC8u3Mz5D_pYxS5lxemVdxS0UQby0gxgSoWw6nSItcjvprAWnzGtm7_Mdvj2-Gw1vnOo85nVaJwhRVGCUtYq3b6yiNCTxuuk2Lh4RnLen4X0iOL4p5s5fW9tzNtT9TUKVWUAKjFJXNuOZTATu9qabO7sxZywL7lAGs6WORJ5rTUMQ.jpg"
-      },
-      "quando": "2026-12-28T18:10:24.366662+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Compressor De Ar Mini Bomba Calibrador De Ar Portátil Recarregável",
-        "preco_de": 199.98,
-        "preco_por": 69.9,
-        "desconto": 65,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB61376192",
-      "loja": "mercadolivre",
-      "dado": [
-        "compressor-de-ar-mini-bomba-calibrador-de-ar-portatil-recarregavel-para-pneus-de-bicicleta-moto-carro-bolas-inflaveis",
-        "MLB61376192"
-      ],
-      "msg": {
-        "id": 233528,
-        "canal": "lobaopromo",
-        "texto": "ESSE AI TODO MUNDO QUER\nCompressor De Ar Mini Bomba Calibrador De Ar Portátil Recarregável\n💵\nDe R$ 199,98 por R$ 69,90 (-65%)\n👉\nhttps://meli.la/1C927R2",
-        "foto": "https://cdn1.telesco.pe/file/QTyNRifbvocomrT6JzwRNpimQfsWBigDDQOJc8cJdv5dd1Ass0ABkMYyyo50GZxCoO_FsGuHfpNzgpUOqRVhzEcc99dMV81XuxurihPoVZHiD_KLuvhjJSfpXRCehLod2zlXe8bKmY4gOI824RVCSgTDVGVvIhNN-EEHV8s2rPmAhRIwqe9FgLSrD03jr7A5qVqQa8PkwO5nxn7Z-TrWhXhWdKWERtQ8zJSfLQOY1uV7acz5-d4T0I-AFGq0uMi_GVCw6t2Aei9YkmsfU3TRKviX681z2ydSgNS9p0I9XdyMg1k2B7WDclJaXJUM8ehOHDyC-PjtCadncm2M1aQSew.jpg"
-      },
-      "quando": "2026-12-28T18:10:24.366662+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Massageador De Mãozinha Para Pescoço Ombro Corporal Elétrico",
-        "preco_de": 259.0,
-        "preco_por": 66.0,
-        "desconto": 75,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4193891569",
-      "loja": "mercadolivre",
-      "dado": [
-        "massageador-de-maozinha-para-pescoco-ombro-corporal-eletrico",
-        "MLBU4193891569"
-      ],
-      "msg": {
-        "id": 510685,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMassageador De Mãozinha Para Pescoço Ombro Corporal Elétrico\n❌\nDe: R$259,00\n🟢\nMenor preço dos últimos 24 dias\n✅\nPor: R$66,00\n🔻\n75% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1UHy5Qg\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/g_8Cj0huQdYCg52JB7mPZXP3JbZwAbT_Q9gJmRoV6pAla86IGGs4bXpUOTkbauTBzdU5E-yNbe_Ip45inrwI4JK7n9YSYvi3T_ZmJnjFTJR3BX-_Z41_7Qx308nlyrN3XcCGmQPpaNqanWpF7GlZFcCHJTN3xOAMQ3hiFD4KVXLJbcyWjW-xnOldcbWK0m4WFSAwPFRumxsxhuFr7UEAWYjUMwJPwWtxc5sCcPs7rw6TJYWrtmuZoUT6V1ZV-kv8REpx9OP3Zkps9adhEhqcrYfAToohgKSi5qSMFRvNmothtgmisFBxOgIYIZdV4Y1Ea3FWcneoYTJK1QwfzewRRg.jpg"
-      },
-      "quando": "2026-12-28T18:00:25.191624+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 6 Pares Meias Lupo Algodão Cano Médio Alto",
-        "preco_de": 149.0,
-        "preco_por": 53.0,
-        "desconto": 64,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5277588776",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-6-pares-meias-lupo-cano-medio-sport-academia-original",
-        "MLB-5277588776"
-      ],
-      "msg": {
-        "id": 207385,
-        "canal": "grupodepromocoes1",
-        "texto": "MEIA DA LUPO É MUITA QUALIDADE\nKit com 6 Pares Meias Lupo Algodão Cano Médio Alto\n❌\nDe R$ 149\n🔥\nPor R$ 53\nLoja Oficial no ML:\nhttps://meli.la/1jUJzqf\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/PQl-1AE6XYkrNdhI_Me97dePnFkYxCiQAcr8ZIFAZAn4JPkSWNHkzgC8BjR-ZC1gSXDD6JlpW9GO09O0WlP5gAhwbTYX4chfT4xhmTk-2N9UIDwveHQg60-RK96rJvAciMOSq9Layu_cI2CWXlXViRWKbuGNEZT0vXwKPompVMrQogEr534BVAqSIuAmsiwLo8OEKqfU19empZqaOuPt7zKxZuFK-q3xuAzq8q2-Vn9Kf0fa8UhK4tm1d54Zzs_95vxnUtdzWu_S0Y20_C8VVRPcfEe3oGeSAUi0Z0GyJzCKnlHv-wFXq_mc9-l94KA_wE2v_8QUzCKh8AXgA86Sew.jpg"
-      },
-      "quando": "2026-12-28T18:00:25.191624+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Saponáceo Cremoso Cif, 450ml",
-        "preco_de": 22.0,
-        "preco_por": 11.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07DTNB6SY",
-      "loja": "amazon",
-      "dado": "B07DTNB6SY",
-      "msg": {
-        "id": 510674,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSaponáceo Cremoso Cif, 450ml\n❌\nDe: R$22,00\n🟡\nPreço comum. Já esteve R$11,00 em nov\n✅\nPor: R$13,00\n🔻\n41% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0h6gHj4y\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/JLS37pQELe3A6WEFtzobrTgV_9qJXDNRN8SLyohWs5HG8jLejjS9998fUh-qt4YFqoO63bwPEM1cuA22sVI4ClyAy53Ncngs5LvYupTHDVhDO2QkFiACMCpglLTNiPVbulnAF_ktG6Ip9Km33fddGLwdImPJXkuxnJS0fFHkVNRs-y8q_unnobjvc_U10Co2BzHHjMxjMM81KVJKMAWldzGqTjGsly6GWx7YjIKTGqTYXM3D-p15txnXiXTlmlvRWnMGCCyox2FXwjEJGb7ovRvzHytE2e7OjOuoN6qh9Nv3_NmutnGxoZuoFLvp7sv69y4nj_eOgk6GgBu1m3GKxw.jpg"
-      },
-      "quando": "2026-12-28T17:40:23.541086+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tapioqueira 2 em 1 | Peneira  + Armazenador de Tapioca | Praticidade Sem Sujeira na Cozinha - BARUCH",
-        "preco_de": 83.0,
-        "preco_por": 24.9,
-        "desconto": 70,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22293894480",
-      "loja": "shopee",
-      "dado": [
-        "1509818453",
-        "22293894480"
-      ],
-      "msg": {
-        "id": 207186,
-        "canal": "grupodepromocoes1",
-        "texto": "NÃO MARCA BOBEIRA!\n🔥\nTapioqueira 2 em 1 | Peneira  + Armazenador de Tapioca | Praticidade Sem Sujeira na Cozinha - BARUCH\n💥\nde:\nDe R$ 83,00\n💰\nPor:\nR$ 24,90\n> COMPRE AQUI ↓\nhttps://s.shopee.com.br/W9LirgvLB?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/E3Xf5ZGBnbcs8JFER5j_NvgF4_yihjH7mkqElMwZvTwseKVPxWyiy96CdtOH2m3kdzy8KiJ4s0HmWDlZZGlOwMCMRwX4VutJtYif4iG53fSahbmuZkxlUOkccNrgZOa0aacH5p7RlQ3kWfrD6Afyjzu0fkAJevTxqerAnWBD79-yrrVlRBO0XvjWGibGNHT-mrM-Mb1WvzjKrC1j1hAhMCkucNwdh3fPQG8owP-oRnML4_R1irqDPkxyJauXY3cpM7_T7jqvOJPShO18BLVPiRlN4pKReah4GBIbRMlLdzSCL-teAeQSsIWm7VJuqrbHn-o1KGX9mZ0jFy1spXhK5w.jpg"
-      },
-      "quando": "2026-12-28T13:30:27.848676+00:00"
     }
   ],
   "fila_postados": [
