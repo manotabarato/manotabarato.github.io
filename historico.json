@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16783,
+    "achadosdotb": 16784,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -14,8 +14,8 @@
     "tudonapromo": 116706,
     "promodeal": 76297,
     "grupotempromo": 241850,
-    "grupodepromocoes1": 207592,
-    "lobaopromo": 233764
+    "grupodepromocoes1": 207597,
+    "lobaopromo": 233765
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -49,7 +49,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
     "amazon:B00E0EUP66": "2026-12-22T11:00:24.621621+00:00",
     "ml:MLB-5745165272": "2026-12-22T11:20:24.393968+00:00",
     "shopee:23799143609": "2026-12-22T11:40:22.793623+00:00",
@@ -197,7 +196,8 @@
     "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
     "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00",
     "amazon:B09D4T7VT6": "2026-12-29T09:40:20.573610+00:00",
-    "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00"
+    "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00",
+    "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -215,7 +215,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2360,
+      "lidas": 2361,
       "aprovadas": 762,
       "postadas": 11
     },
@@ -269,23 +269,19 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7469,
-      "aprovadas": 4092,
-      "postadas": 148
+      "lidas": 7474,
+      "aprovadas": 4096,
+      "postadas": 149
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10118,
+      "lidas": 10119,
       "aprovadas": 5238,
       "postadas": 324
     }
   },
-  "ultimo_post": "2026-12-29T10:00:31.661973+00:00",
+  "ultimo_post": "2026-12-29T10:20:25.153667+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "amazon",
       "categoria": "gamer"
@@ -293,9 +289,36 @@
     {
       "loja": "mercadolivre",
       "categoria": null
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "QUEIMA DE ESTOQUE - Buffet Aparador Retrô 4 Portas Multiuso Moderno",
+        "preco_de": null,
+        "preco_por": 138.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:23699429861",
+      "loja": "shopee",
+      "dado": [
+        "1177302411",
+        "23699429861"
+      ],
+      "msg": {
+        "id": 207594,
+        "canal": "grupodepromocoes1",
+        "texto": "O CHARME RETRÔ QUE FALTAVA NA MINHA SALA.\nQUEIMA DE ESTOQUE - Buffet Aparador Retrô 4 Portas Multiuso Moderno\npor R$ 138 no pix\n💥\nLoja Oficial na shopee:\nhttps://s.shopee.com.br/5LEcrkYvNh?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/aKQchb9NWLaJ-O7pIqzO1XuT3lhmOnB6MVmA--TglcPrbiIN-C526KXW7PixHzdBe970qxcT7GuzE-vfinHcKhhrHWQbRx5_XOpg9svad59fJzDO_45-rrYzTiqRX6irORoom2eel2-qDmgFl-TnuJhRVIuVeFuh1qXoIK_jzqTiATg-vBCDObbVnFiXtYPKGaVKRISvCBZmrmzqg2-NxTx33P2qrUVIOEL0uZ6CRkLAxo6nSY74G9e22e1rkMLN3kLGEAADRK5Jx5UtNE-ig67wzHHTHxFzBKWjwrHFgzfiBizRYbcg5TAw3g8gMXO5JYbBzX-blm5O0nWJyYH_Gg.jpg"
+      },
+      "quando": "2026-12-29T10:20:25.153667+00:00"
+    },
     {
       "dados": {
         "nome": "JBL Go 5 Caixa de Som Bluetooth Portátil à Prova d'Água - Preta",
@@ -338,6 +361,29 @@
         "foto": "https://cdn1.telesco.pe/file/dO_j7qFIvFetq2rwJZzYO16HpiHNZzKBSkONjtCeRJFlp7WFiqAuHnRRzvnY976FtVP1JYytHQexzDtdU-Er49OTU2qoz5jsFmQiwaAHxZ8dgX61W5MVVBz1gXY1VHIrQNPIb9tfxxzIWr0yv8spzVxh0iAipaPuxjOumO3JbeIj8aVbl1JmGIp3sFeAMoQUs2UVJWwAB2Q5CvCZaZ0eABqj4Rxo7eXLLjmWJHY-YN90zsaytFmufrYo-Knr68UO83n7BialrnisFDKtiVcL7dWV4kQ1G_Z7NkwQYy69uAGzb0hKUX5veO3KJ8KMNlxA9vj4MZxAT-r_FTufILGbKw.jpg"
       },
       "quando": "2026-12-29T04:23:34.592691+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml",
+        "preco_de": null,
+        "preco_por": 249.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU691118914",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-tommy-hilfiger-tommy-girl-feminino-edt-100ml",
+        "MLBU691118914"
+      ],
+      "msg": {
+        "id": 207595,
+        "canal": "grupodepromocoes1",
+        "texto": "PERFUME QUE CHAMA ATENÇÃO NA MEDIDA CERTA\nPerfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml\nPor: R$ 249 À vista\n💥\nLoja Oficial Rocha Importados no ML:\nhttps://meli.la/1gg3rs3\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/E_uIU29uEQ9v3YLIhgwtKkvPgqfES1bIW8sj6VrtW9fpN2QZ5xArpAGFMsNkieqx2YWdRuVMCiXDU13F8GTn3NKop8kc_FONF20mmXNdQIzkkalAwPd_t3c8tYkvFyR-EgLdFGErWq1iMrz9aaYLvMub1-nUhi3nFlaTbIM3mGFgvhVwXUcFjR6-wGkh_IOeqUCfFTjmWTsocSeOcsmuU8u9ktz5RLaORRKjUQlUkn73jDPl-rl9Rs-ZG0DFdWLYYDrwNFuZcyvrh8Xd9wUWG5iON3ep86SeN9Y_K1Df4F6l_K4_D-fs_t8twaj-vwPG9VlauAPj8DGC7_GLYH_yOA.jpg"
+      },
+      "quando": "2026-12-29T10:20:25.153667+00:00"
     },
     {
       "dados": {
@@ -588,6 +634,26 @@
     },
     {
       "dados": {
+        "nome": "Geladeira Refrigerador Compacto Defrost 140L Preta HQ-140RDF 110v",
+        "preco_de": null,
+        "preco_por": 1289.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GYZH7JXM",
+      "loja": "amazon",
+      "dado": "B0GYZH7JXM",
+      "msg": {
+        "id": 207597,
+        "canal": "grupodepromocoes1",
+        "texto": "PRA NÃO OCUPAR MUITO ESPAÇO NA SUA COZINHA\nGeladeira Refrigerador Compacto Defrost 140L Preta HQ-140RDF 110v\nPor: R$ 1.289 no pix\n💥\nLoja Belmicro na Amazon:\nhttps://cacadordelinks.com.br/p/14wxcn7r\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/KfIjPfLZpQqEySFir4viqlqSKF5Ht9GsO43KNpbt_PoASRaO3ksc1CscJ6ugRAdmfcRg6qHmWDzHJO0SU84MvmSHduOF8DpazTQiozEmH0gdXlEtpm-YEc8m2W5Ykp03uRJoMBqh-QmKDtCWavJynDj_HmLKDFEgALggQL8Defq0nz4UqPW08p-Pk-ug6tFrhor34ujYliRGPJQl19z-qCvuc1WTDLPMOTQwqsSXCE8u5kyJVBi6wRzdOLJzppEoqkKU_by-oUUTx-0AKuevRzGIGbJxwZnlMDuPtAIOhnlJPRKCV066J11ScocZkz01aD-XkmmqZgw2_Xj5UtvgyQ.jpg"
+      },
+      "quando": "2026-12-29T10:20:25.153667+00:00"
+    },
+    {
+      "dados": {
         "nome": "Microfone De Lapela Duplo Zcco J6 Anti Ruido Type-c/lightni",
         "preco_de": null,
         "preco_por": 247.0,
@@ -696,7 +762,6 @@
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
-    "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
     "amazon:B00E0EUP66": "2026-12-22T11:00:24.621621+00:00",
     "ml:MLB-5745165272": "2026-12-22T11:20:24.393968+00:00",
     "shopee:23799143609": "2026-12-22T11:40:22.793623+00:00",
@@ -1079,7 +1144,8 @@
     "ml:MLB54014512": "2026-12-29T04:50:21.005155+00:00",
     "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
     "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00",
-    "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00"
+    "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00",
+    "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -1102,5 +1168,5 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T10:00:31.661973+00:00"
+  "telegram_ultimo": "2026-12-29T10:20:25.153667+00:00"
 }
