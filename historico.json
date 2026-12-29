@@ -12,10 +12,10 @@
     "ofertasdodia": 510995,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76272,
+    "promodeal": 76273,
     "grupotempromo": 241850,
     "grupodepromocoes1": 207588,
-    "lobaopromo": 233712
+    "lobaopromo": 233716
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -49,7 +49,6 @@
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
-    "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
     "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
     "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
     "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00",
@@ -198,7 +197,8 @@
     "ml:MLBU4370465789": "2026-12-29T01:00:23.058921+00:00",
     "ml:MLB84721396": "2026-12-29T01:20:24.463683+00:00",
     "ml:MLB-4340888693": "2026-12-29T01:40:21.699755+00:00",
-    "ml:MLB78986925": "2026-12-29T02:00:25.940742+00:00"
+    "ml:MLB78986925": "2026-12-29T02:00:25.940742+00:00",
+    "ml:MLBU3950150428": "2026-12-29T02:20:21.113022+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -258,8 +258,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6536,
-      "aprovadas": 3782,
+      "lidas": 6537,
+      "aprovadas": 3783,
       "postadas": 40
     },
     "grupotempromo": {
@@ -276,17 +276,13 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10066,
-      "aprovadas": 5199,
-      "postadas": 315
+      "lidas": 10070,
+      "aprovadas": 5202,
+      "postadas": 316
     }
   },
-  "ultimo_post": "2026-12-29T02:00:25.940742+00:00",
+  "ultimo_post": "2026-12-29T02:20:21.113022+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -294,32 +290,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Masculino Grand Court Alpha adidas",
-        "preco_de": 599.0,
-        "preco_por": 296.0,
-        "desconto": 51,
-        "cupom": "FASHION",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3950150428",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-masculino-grand-court-alpha-sk8-adidas",
-        "MLBU3950150428"
-      ],
-      "msg": {
-        "id": 233712,
-        "canal": "lobaopromo",
-        "texto": "ESTILOSO DEMAIS ESSE AQUI\n👟\nTênis Masculino Grand Court Alpha adidas\n💵\nDe R$ 599 por R$ 296 (-51%)\n🎟️\nCupom FASHION no anúncio\nLoja oficial Adidas no ML\n👉\nhttps://meli.la/1H3oDHA",
-        "foto": "https://cdn1.telesco.pe/file/g1ABB_sE64TDypnr4roFkqX4E8NeVL8yaQDkRKyehl5Mfv7DWYcSQlp4iwD0X03klhvfn1ugQH6P0MK5rPvKSxLjWBx8O9wsLNpkLBmtf6iim6HZj0gDYK-0e3DhQhY-RuN6gFLdyoJEU5dM-OvwQB8GlceRMqrsWmIHcHfrr1i14wcRTvh1gQsdOuLipDFwR7KCYURQUHsCMFxggBOVRsUhNTQmm7soLOt_oGRPzz6gz0HGPMQvmFlDkICOHvANy2WuFa9CoBqJPUyPHKDJoCzNwqApfjXZw_bCsZeJ3kconS_IhyhP4hsp-XyHnEdq2NTpdsOBztajhxTlv2f5ow.jpg"
-      },
-      "quando": "2026-12-29T02:10:24.329115+00:00"
-    },
     {
       "dados": {
         "nome": "Controle Power A Enhanced Com Fio Nintendo Switch Spectra",
@@ -758,6 +735,29 @@
         "foto": "https://cdn1.telesco.pe/file/jwvLuVqh4P4oqKrNyRYGX8WaoW3SbNaEO_xea-R0IOuxidiSTVJ1B-VpCxDuXxZ7ZhF-1_8lGgt10ANDdMpZ_y7m1apfPSQWuNtoh3t0NLZLLxsapU5PJOdgc4FlKCK8elnZMeO9ZNsg3RuoirFyRIUNWOzWr8oPDLJUjU0ISm2H-UF6LgS4uXgHeBqETrwiH55YVhHNq0a3mD21LlAZKrss_TK234Iorskqsyf_t-wiIw1u_Qz65rzPQOZAdzR826psyf94YnIVAVP1sr1RvFSXhKBq3uqp2GfM3M_0btVDTKB9rUjP-S3JwbJ3v4EwsByk5I5R9M-ohmAOR_JBKA.jpg"
       },
       "quando": "2026-12-28T22:10:25.420376+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 6 Cuecas Boxer Polo Wear Microfibra Sem Costura Original",
+        "preco_de": 149.99,
+        "preco_por": 59.9,
+        "desconto": 60,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4359564659",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-6-cuecas-boxer-polo-wear-microfibra-sem-costura-original",
+        "MLB-4359564659"
+      ],
+      "msg": {
+        "id": 233716,
+        "canal": "lobaopromo",
+        "texto": "GARANTE JÁ A SUA\nKit 6 Cuecas Boxer Polo Wear Microfibra Sem Costura Original\n💵\nDe R$ 149,99 por R$ 59,90 (-60%)\n👉\nhttps://meli.la/1SfbMxf",
+        "foto": "https://cdn1.telesco.pe/file/rbtDzdCrY1nuoqJoiF_zeTN_HxmsiDFHMkPidzpvuqiEUkDDhQeOTRrT8Hm4ce9oBDyoJec4VBXTe1aV6_4eyqFLJGHDjH1ikKKh1WeUU-dIwaFMjTUT2JNVoyNl8zXs6Fcsx6HziBp-WwvbUOqaWZ6f3Ogfy9K_53PAiO9omVsP1It--EDgFnFh4-cKEFl4G9lhKXGpsvLpviCDi31VQnRnHA4gEHzy4enF96ny8XsfrmUyunvKzmd1ja1oqlAg2zaKbmvWDVV72DRKmDuVRKgItwwlNo2Ld1ynGw1IAi6Kt5JZIfJt7WMyVOs2qDrRL8dEKCruzCj6sBkQEj-2_g.jpg"
+      },
+      "quando": "2026-12-29T02:20:21.113022+00:00"
     },
     {
       "dados": {
@@ -1883,6 +1883,29 @@
     },
     {
       "dados": {
+        "nome": "Sandália Feminina Platforma Cozy Slide M-lover Bold  Melissa",
+        "preco_de": 300.0,
+        "preco_por": 190.0,
+        "desconto": 37,
+        "cupom": "FASHION",
+        "descricao": null
+      },
+      "chave": "ml:MLBU4434021486",
+      "loja": "mercadolivre",
+      "dado": [
+        "sandalia-feminina-platforma-cozy-slide-m-lover-bold-melissa",
+        "MLBU4434021486"
+      ],
+      "msg": {
+        "id": 233714,
+        "canal": "lobaopromo",
+        "texto": "DEIXA ELAS COM AS PAPETES DELAS\n👠\nSandália Feminina Platforma Cozy Slide M-lover Bold  Melissa\n💵\nDe R$ 300 por R$ 190 (-37%)\n🎟️\nCupom:\nFASHION\n👉\nhttps://meli.la/2vD3bBc",
+        "foto": "https://cdn1.telesco.pe/file/C1Ia8h25kl1z7gK9-UIj_yuAsFAltDtQkqG0i_wiyePAzaeWkuGEV186zEC5dCHXt7QZMBaTDH3iI-Jg-49AH8eVX2llCsHEItClehePW8NTMSHBw2lJI-UNxLMOyPBDeENBKlwAnuVJZEgv0-sGmkNpaWm3LOCt6-cGIpFC4wyDV3XAUD_q_d2_Rxem1LR2kewa3r_Ndq97svlVcdWD1jGPAQYyRf3ufWUzL6uijJZVoXp_VyL4bHgVr12akNvR4sXzF_w0j9eMk3II54q4zq7QtV5sCjJXlP7GN0OquAS_OZ169mqnEitA4j1jTRe91hrVPilMxg56XRWyfRjyzg.jpg"
+      },
+      "quando": "2026-12-29T02:20:21.113022+00:00"
+    },
+    {
+      "dados": {
         "nome": "Nicho Para Banheiro E Cozinha Parede Embutir 30x60cm (3 cores)",
         "preco_de": 79.0,
         "preco_por": 42.0,
@@ -2041,26 +2064,6 @@
         "foto": "https://cdn1.telesco.pe/file/kulNh0PY1Weq6jBk8nrRjuNV1ErZ3Je_5OyGakBIfy6iGwkO2LSBkgkmb4Df4HpK9XwnB1QEnHrW-ep3DFyakpHyc2rY0bEb4xbn6MBeMgh0mHzzxdV455HiSwkQzRdEtp3r13T61LqwGQX3tREDouKRsfbLK_fegiF-v3pegNcBkBnsPVSOG3bSjJaKfn8X6ewbGJx9-mDgOZdAVWjdE-iY-TleLIIkH8pmqEKMWNMw3uey1Tdtp08KHYTiO4ow83MQLkcEHVBIMD46e2wj4PZgnxK26L8COxeN0IbSrBivzBe2zGNGWmOqRSK7VugW0d5obsUbXiVfreuTx5tqfA.jpg"
       },
       "quando": "2026-12-29T02:00:25.940742+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Toshiba QLED FHD de 50 polegadas, modelo 50V45SS, com processador HG, inteligência Toshiba AI e áudio potente multicanal",
-        "preco_de": null,
-        "preco_por": 1794.53,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HCRDWF9C",
-      "loja": "amazon",
-      "dado": "B0HCRDWF9C",
-      "msg": {
-        "id": 510972,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSmart TV Toshiba QLED FHD de 50 polegadas, modelo 50V45SS, com processador HG, inteligência Toshiba AI e áudio potente multicanal\n✅\nPor: R$1.794,53\n[no pix]\n🟢\nMenor preço dos últimos 19 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0jepvpix\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\n⚡️\nProdutos em ALTA\n👇🏼\nhttps://cupom.cc/Ijoj1SbP\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/syLELg-VNY8oFh1KArgnoVN3dQVXBzTDrxIkXDjA3foducHNfk5q35crv-Lr9CV1wCCP8SsOsLU6y8ZwldooRqL_6Fu1ukBgqNCrCqtDShTttT0zWo1FheQaIGsWd7quNAxDYsYWESemAKTM_QI8AulV3V8yipBW6VfESgFJskHd9uqECnXRl9HpiYL0a2yNrAfX2qwOLgKu1jsMIWFKVI9xTfGrSu0pztQTGd1hbK3m_fI2aF07qMI-ADO5GOxQhtYRSBVY-F1Xx6e9CZpFQzgC8tEO0K1pgwjCX9xatTkU2AiAEJ9AFIO4Z1qb153aqc6jKzdgqkhBALMc4GBn6Q.jpg"
-      },
-      "quando": "2026-12-29T01:30:22.793216+00:00"
     }
   ],
   "fila_postados": [
@@ -2149,7 +2152,6 @@
     "ml:MLB40291031": "2026-12-27T20:40:28.858571+00:00",
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
-    "amazon:B09CC39PR1": "2026-12-22T02:20:22.824911+00:00",
     "ml:MLB79642293": "2026-12-22T02:40:27.133129+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
     "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00",
@@ -2535,7 +2537,8 @@
     "ml:MLBU4370465789": "2026-12-29T01:00:23.058921+00:00",
     "ml:MLB84721396": "2026-12-29T01:20:24.463683+00:00",
     "ml:MLB-4340888693": "2026-12-29T01:40:21.699755+00:00",
-    "ml:MLB78986925": "2026-12-29T02:00:25.940742+00:00"
+    "ml:MLB78986925": "2026-12-29T02:00:25.940742+00:00",
+    "ml:MLBU3950150428": "2026-12-29T02:20:21.113022+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2558,5 +2561,5 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T02:00:25.940742+00:00"
+  "telegram_ultimo": "2026-12-29T02:20:21.113022+00:00"
 }
