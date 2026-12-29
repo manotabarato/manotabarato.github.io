@@ -12,7 +12,7 @@
     "ofertasdodia": 510995,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76293,
+    "promodeal": 76294,
     "grupotempromo": 241850,
     "grupodepromocoes1": 207592,
     "lobaopromo": 233764
@@ -49,7 +49,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "amazon:B0GP8M96YY": "2026-12-22T09:40:37.104306+00:00",
     "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
     "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
     "amazon:B00E0EUP66": "2026-12-22T11:00:24.621621+00:00",
@@ -197,7 +196,8 @@
     "ml:MLBU3786734061": "2026-12-29T04:23:34.592691+00:00",
     "ml:MLB54014512": "2026-12-29T04:50:21.005155+00:00",
     "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
-    "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00"
+    "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00",
+    "amazon:B09D4T7VT6": "2026-12-29T09:40:20.573610+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -257,9 +257,9 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6557,
-      "aprovadas": 3798,
-      "postadas": 40
+      "lidas": 6558,
+      "aprovadas": 3799,
+      "postadas": 41
     },
     "grupotempromo": {
       "desde": "2026-12-10",
@@ -280,12 +280,8 @@
       "postadas": 323
     }
   },
-  "ultimo_post": "2026-12-29T09:20:21.594806+00:00",
+  "ultimo_post": "2026-12-29T09:40:20.573610+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
-    },
     {
       "loja": "shopee",
       "categoria": "eletronicos"
@@ -293,29 +289,13 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "amazon",
+      "categoria": "gamer"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Death Stranding Versão Do Diretor - PlayStation 5",
-        "preco_de": null,
-        "preco_por": 106.02,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B09D4T7VT6",
-      "loja": "amazon",
-      "dado": "B09D4T7VT6",
-      "msg": {
-        "id": 76291,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nDeath Stranding Versão Do Diretor - PlayStation 5\nR$ 106,02\nhttps://www.amazon.com.br/dp/B09D4T7VT6?tag=bsc034-20\nCAMINHE PELO MUNDO ABERTO E ENTREGUE CADA PACOTE\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/bn9M2Tb2FVMQGmi7OuCcna-97MTHnidx2SYKXsPQX2hQjjQPkO5VX_qeRJVvEmWMGpkgIeeM6mqCQwyBo1-OwNd2ek9Pjc2sE8bbJShC8CAvfdr3Nn1sEgk5RVz-er1XoX1booRY_aMQkenc_v1XMgDFXNA24pUPLyvlLsXnIflGgxHQE36NwySLjVZPC1pnUCg4ogPcd2elTLMkWPx1-2bjUgqhUUnQHtuYLDgCk8OBAk-R4L13GrrXEN18ss9a3dZwILI994DNjpvvqEuSOrpA08vIRZf-bQ0Jp7oPe5N9APDLWEJN0kqaz8OmmuYBKV6bm1OYwhSThSy4n295hg.jpg"
-      },
-      "quando": "2026-12-29T09:10:20.475403+00:00"
-    },
     {
       "dados": {
         "nome": "Controle Joypad Rgb Com Movimento Nintendo Switch Skyward Sword Blue",
@@ -341,29 +321,6 @@
     },
     {
       "dados": {
-        "nome": "Conjunto Fitness Virginia Top Shorts Meia Coxa Cintura Alta",
-        "preco_de": 69.0,
-        "preco_por": 29.0,
-        "desconto": 58,
-        "cupom": "SUPERPROMO35",
-        "descricao": null
-      },
-      "chave": "ml:MLB-5184808828",
-      "loja": "mercadolivre",
-      "dado": [
-        "conjunto-fitness-virginia-top-shorts-meia-coxa-cintura-alta",
-        "MLB-5184808828"
-      ],
-      "msg": {
-        "id": 233751,
-        "canal": "lobaopromo",
-        "texto": "PRA LOBA IR TREINAR DE LOOK NOVO\n💪\nConjunto Fitness Virginia Top Shorts Meia Coxa Cintura Alta\n💵\nDe R$ 69 por R$ 29 (-58%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/286Njwa",
-        "foto": "https://cdn1.telesco.pe/file/jliUyT0Fft8mnsOQaLSnJUuYY69n7eyDGmznDpjp19YBnSloAROyUOuwTk53xiWV2kk9AVYh2zh2199laNqg7xO8dY1bNXI8QOiMwvb0VS3iktErZ2uHV6ccIbPw68L56MBbrAFJ1pttTZLHHV_GrfpB5fZ46lA3pGxI_gvuBylsmzGOnFE2lKD0KzvDuXpj1Zn7LPZ6WcnmPTlRR5BYaGOBZfoROajOt22zvbnRokoa5sgmoGFsxzQCPGih-ntDBXP5gdjP6u24uCopIoDBQ8PQ_jNbPAuLNnWV33SOg_rVaTdwCeXFzsP1P2qoJdXyKqW_7kWe6yHhFhriANT5aw.jpg"
-      },
-      "quando": "2026-12-29T03:40:19.043448+00:00"
-    },
-    {
-      "dados": {
         "nome": "Chuteira De Futsal Masculina Predator Club adidas",
         "preco_de": 499.0,
         "preco_por": 219.0,
@@ -384,6 +341,29 @@
         "foto": "https://cdn1.telesco.pe/file/faJF09drADdXMAJvzcBHfjC8tkdAuxn-zp-HDRhuC_0FxOcUcNzJLCCfk8BsdlJamBCg6wo6KgQ4YI7247ePit44-dMl9Mx9cHYl9Jtb4ujLjlvkop2e16g6FKxkmO8i6V-SxK0a_HsF1iDNlUOS1F16P9X57jr1YenSqdCwzK9u07c0zk4DHoQH9QpWtpZ0zeGXl_TbfOAiMdlEve084A1EPFcMvvRK6v3RjHbyS41zW7RchDCpqo_dY2lLnzBr_qp56TvPEuypZVbjoepmCtsV_zypZBUeQPsQkAyzqynonJDaPBTHG53p6eX2xx_uvfsjZqka5_eD2s8GWrsICQ.jpg"
       },
       "quando": "2026-12-29T04:23:34.592691+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fone de ouvido gamer Microsoft Xbox com fio preto",
+        "preco_de": null,
+        "preco_por": 368.67,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB18589165",
+      "loja": "mercadolivre",
+      "dado": [
+        "fone-de-ouvido-gamer-microsoft-8li-00001-xbox-com-fio-preto",
+        "MLB18589165"
+      ],
+      "msg": {
+        "id": 76294,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFone de ouvido gamer Microsoft Xbox com fio preto\nR$ 368,67\nhttps://meli.la/26aqN6u\nFONE DO XBOX PRONTO PARA A PARTIDA SEM PRECISAR DE BATERIA\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/RodtZ3cQ7qGGs1IivDeeSZl23amxAmBa0cPuHBtZ6MO5aThu29vWedU8F0U2bCqnl7Q4jICjxAEik5CaEmLJF6CvS9rENI2urxY-Bje4LYxzLVG8QulaYLLclUPVdLkrkiU4vIFGKzbbJ-jhifyCHHmzzeNICht1tPBf_LzkEUHfZcPEPkTxb2zTC6lFmQ5FBEM8g8BDr_rIFeKruiXKrMmHcDLgEdy7Jex2V8jq8iTyEJdEUN0khAspbSDO2xrkBzkOwk4LZ8Oi_EmiE-WUOyHsFiBnahn4SiORSe_RWyAWjsywPz274mbFmQWdSklC8LJYeWvYgZqnNvdpfR-xjQ.jpg"
+      },
+      "quando": "2026-12-29T09:40:20.573610+00:00"
     },
     {
       "dados": {
@@ -476,29 +456,6 @@
     },
     {
       "dados": {
-        "nome": "Serra Sabre Elétrica Profissional Para Cortar Osso Lata Madeira 800w",
-        "preco_de": null,
-        "preco_por": 244.53,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB64636300",
-      "loja": "mercadolivre",
-      "dado": [
-        "serra-sabre-eletrica-profissional-para-cortar-osso-lata-madeira-800w",
-        "MLB64636300"
-      ],
-      "msg": {
-        "id": 76281,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nSerra Sabre Elétrica Profissional Para Cortar Osso Lata Madeira 800w\nR$ 244,53\nhttps://meli.la/1oYzyFB\nCORTE DE MADEIRA E METAL NA GARAGEM DE CASA\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/cg1rPYl0BAhZR-vLwOZNbrk8vs9PRNYZEClu5urB_QpNGHMlOuHV-bASQ6i9_ELah1FKeJ2OwTQPL1G5hepUYQJJpvs-_kYNb5CnkP0U4yJHufqI8qt3ZrfUrE8xg9nBQ8xM4kTzTX3UAagmUAGaIgi5-uru7P-SxVTSFKDa1o_vrlYpVFUmu2BSz94VjJGt-5g8M05LCjnO5i8PQ0aDxex8WqdC5EpvkX540v6yeckFBXbbSZQkEbnOYKaCmnulAcs3WiahlCeyV3t6_LWBgr7fuPAmAUywB6i30go-zWsh88qUBBJAtMpRhGXStTsMwPwWSX1dDLIOav3_4lSaew.jpg"
-      },
-      "quando": "2026-12-29T03:40:19.043448+00:00"
-    },
-    {
-      "dados": {
         "nome": "Par Aliança Namoro Prata 4mm Compromisso Anatômica + Anel",
         "preco_de": 99.0,
         "preco_por": 54.0,
@@ -519,29 +476,6 @@
         "foto": "https://cdn1.telesco.pe/file/Z8-Vux5odswZ1kwl5LNVI0klxsFtFWW4aC5girwV5hVO3tl9rwz69pW9W95Uo5saE3MI2ensfZEXiR3LWneXbkPnuySTTVP_o09dU4rlyhNKqIHgkokMgbTrQmDM1gJf2VjfNvDkppvDtLqZ6QWyLTjF7VOFNbf2XQPtUuXPWeAx14t_OhYVZAAEjMGkS88nvrLldqxsmJa6Yt6NwgVGFLV2XV75_jm15nOzZnIcloHviCPoprVzSYvuxqTPQ88qEAyDTDZ3xQDCQnD-CHFHzdBohW4ADjFlnoQkmC_0N96hyxYOBd6F56momSSOEzv9lGwwL09tQVVaV-plOpmZMw.jpg"
       },
       "quando": "2026-12-29T04:23:34.592691+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 3 Refletor Led 300w Holofote Bivolt Ip67 Externas 6500k",
-        "preco_de": 103.0,
-        "preco_por": 57.0,
-        "desconto": 45,
-        "cupom": "ACABA",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3326912140",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-3-refletor-led-300w-holofote-bivolt-ip67-externas-6500k",
-        "MLBU3326912140"
-      ],
-      "msg": {
-        "id": 233748,
-        "canal": "lobaopromo",
-        "texto": "ESSE CUPOM ACABA AMANHÃ HEIN\n💡\nKit 3 Refletor Led 300w Holofote Bivolt Ip67 Externas 6500k\n💵\nDe R$ 103 por R$ 57 (-45%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/33eRcC7",
-        "foto": "https://cdn1.telesco.pe/file/JChEHP74XZzGlBj_1xHuLl9BOZ-LY8q6lvR1Pd1OXVUIClI5u7CONZPHmjjkzPk21ICYD1py-XTYvTOUzOar6xtwM6QHxrmc1dRvtpaU2igPB231HUD_eQZvXAQzVsLv4X1nPrzWRmCtl9_fcslyhhnNktLnhsuGc-p236DgooLA5RVrlgoUuTztwqK89NhBpzD2XHB_s75_7gS1CzSiRYyESEzzDlBzJ3d6p54TA8FjG2_1HAw1GwZHmXM5oS1wqRU5LIvi32_NDE92t2UVXYm-vmya2XlPuWhb2yp6jvuqoO7aJlcXlIS3RwG8u1kscVWa-1Q9WBiggFYjRbMRHQ.jpg"
-      },
-      "quando": "2026-12-29T03:40:19.043448+00:00"
     },
     {
       "dados": {
@@ -765,7 +699,6 @@
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
-    "amazon:B0GP8M96YY": "2026-12-22T09:40:37.104306+00:00",
     "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
     "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
     "amazon:B00E0EUP66": "2026-12-22T11:00:24.621621+00:00",
