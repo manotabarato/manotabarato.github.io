@@ -12,7 +12,7 @@
     "ofertasdodia": 510995,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76295,
+    "promodeal": 76296,
     "grupotempromo": 241850,
     "grupodepromocoes1": 207592,
     "lobaopromo": 233764
@@ -49,7 +49,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
     "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
     "amazon:B00E0EUP66": "2026-12-22T11:00:24.621621+00:00",
     "ml:MLB-5745165272": "2026-12-22T11:20:24.393968+00:00",
@@ -197,7 +196,8 @@
     "ml:MLB54014512": "2026-12-29T04:50:21.005155+00:00",
     "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
     "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00",
-    "amazon:B09D4T7VT6": "2026-12-29T09:40:20.573610+00:00"
+    "amazon:B09D4T7VT6": "2026-12-29T09:40:20.573610+00:00",
+    "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -257,7 +257,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6559,
+      "lidas": 6560,
       "aprovadas": 3799,
       "postadas": 41
     },
@@ -277,15 +277,11 @@
       "desde": "2026-12-10",
       "lidas": 10118,
       "aprovadas": 5238,
-      "postadas": 323
+      "postadas": 324
     }
   },
-  "ultimo_post": "2026-12-29T09:40:20.573610+00:00",
+  "ultimo_post": "2026-12-29T10:00:31.661973+00:00",
   "recentes": [
-    {
-      "loja": "shopee",
-      "categoria": "eletronicos"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -293,32 +289,13 @@
     {
       "loja": "amazon",
       "categoria": "gamer"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": null
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Chuteira De Futsal Masculina Predator Club adidas",
-        "preco_de": 499.0,
-        "preco_por": 219.0,
-        "desconto": 56,
-        "cupom": "FASHION",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3950105020",
-      "loja": "mercadolivre",
-      "dado": [
-        "chuteira-de-futsal-masculina-predator-club-adidas",
-        "MLBU3950105020"
-      ],
-      "msg": {
-        "id": 233763,
-        "canal": "lobaopromo",
-        "texto": "MAIS OPÇÃO DE CHUTEIRA PRA VOCÊ\n👟\nChuteira De Futsal Masculina Predator Club adidas\n💵\nDe R$ 499 por R$ 219 (-56%)\n🎟️\nResgate o cupom FASHION no anúncio\nLoja oficial Adidas\n👉\nhttps://meli.la/2aaud8u",
-        "foto": "https://cdn1.telesco.pe/file/faJF09drADdXMAJvzcBHfjC8tkdAuxn-zp-HDRhuC_0FxOcUcNzJLCCfk8BsdlJamBCg6wo6KgQ4YI7247ePit44-dMl9Mx9cHYl9Jtb4ujLjlvkop2e16g6FKxkmO8i6V-SxK0a_HsF1iDNlUOS1F16P9X57jr1YenSqdCwzK9u07c0zk4DHoQH9QpWtpZ0zeGXl_TbfOAiMdlEve084A1EPFcMvvRK6v3RjHbyS41zW7RchDCpqo_dY2lLnzBr_qp56TvPEuypZVbjoepmCtsV_zypZBUeQPsQkAyzqynonJDaPBTHG53p6eX2xx_uvfsjZqka5_eD2s8GWrsICQ.jpg"
-      },
-      "quando": "2026-12-29T04:23:34.592691+00:00"
-    },
     {
       "dados": {
         "nome": "Relógio Mormaii Masculino Preto",
@@ -699,7 +676,6 @@
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
-    "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
     "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
     "amazon:B00E0EUP66": "2026-12-22T11:00:24.621621+00:00",
     "ml:MLB-5745165272": "2026-12-22T11:20:24.393968+00:00",
@@ -1082,7 +1058,8 @@
     "ml:MLBU3786734061": "2026-12-29T04:23:34.592691+00:00",
     "ml:MLB54014512": "2026-12-29T04:50:21.005155+00:00",
     "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
-    "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00"
+    "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00",
+    "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -1105,5 +1082,5 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T09:20:21.594806+00:00"
+  "telegram_ultimo": "2026-12-29T10:00:31.661973+00:00"
 }
