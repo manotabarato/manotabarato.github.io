@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16916,
+    "achadosdotb": 16917,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46988,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511377,
+    "ofertasdodia": 511383,
     "cupomorg": 612,
     "tudonapromo": 116843,
-    "promodeal": 76488,
+    "promodeal": 76490,
     "grupotempromo": 242038,
     "grupodepromocoes1": 207943,
-    "lobaopromo": 234039
+    "lobaopromo": 234044
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -42,7 +42,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "ml:MLB-4707967269": "2026-12-22T21:00:25.090409+00:00",
     "ml:MLBU5910345328": "2026-12-22T21:20:23.802444+00:00",
     "ml:MLB26989230": "2026-12-22T21:40:24.192914+00:00",
     "ml:MLBU5194989177": "2026-12-22T22:00:34.472364+00:00",
@@ -195,8 +194,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2493,
-      "aprovadas": 820,
+      "lidas": 2494,
+      "aprovadas": 821,
       "postadas": 11
     },
     "nerdofertas": {
@@ -225,8 +224,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7898,
-      "aprovadas": 4676,
+      "lidas": 7903,
+      "aprovadas": 4681,
       "postadas": 238
     },
     "tudonapromo": {
@@ -237,8 +236,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6752,
-      "aprovadas": 3923,
+      "lidas": 6754,
+      "aprovadas": 3925,
       "postadas": 41
     },
     "grupotempromo": {
@@ -255,8 +254,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10393,
-      "aprovadas": 5405,
+      "lidas": 10398,
+      "aprovadas": 5409,
       "postadas": 324
     }
   },
@@ -991,6 +990,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 2 Travesseiros Fibra Siliconada Toque de Pluma de Ganso",
+        "preco_de": 63.0,
+        "preco_por": 23.39,
+        "desconto": 63,
+        "cupom": "LEVEAGORA35",
+        "descricao": null
+      },
+      "chave": "ml:MLB43954645",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-travesseiros-70x50-antialergico-lavavel-fibra-siliconada-toque-de-pluma-de-ganso-oaktex-cor-branco",
+        "MLB43954645"
+      ],
+      "msg": {
+        "id": 234043,
+        "canal": "lobaopromo",
+        "texto": "TROCA ESSE TRAVESSEIRO QUE VIROU TÁBUA\n🛏️\nKit 2 Travesseiros Fibra Siliconada Toque de Pluma de Ganso\n💵\nDe R$ 63 por R$ 23,39 (-63%) à vista\n🎟️\nResgate o cupom:\nLEVEAGORA35\nLoja Oficial Barão das Toalhas no ML\n👉\nhttps://meli.la/25k14Ng",
+        "foto": "https://cdn1.telesco.pe/file/X1w_a_QtTIvergT_3k8CLk9HyvE1-gorgeH8i1_bISmBFcB9cvI3q5bfSSLj4UQOgANgpB7ihycomMWtGpxNKJ5bZMSoi5W4FUCGGEY2Cl-Z1Gn_CSmJlxLxansPK_kKEUol1-UFGvsuaY12QfSvg4bqhPQI0UWQkI1KVTXk_3zZiZVUvmrF9qV8M8Gv1YIRlKQBYqMsjitTNFryCuTDYjBWiSc3URqM0cEMXR_7LYFZPdROpTg6OhS6cRCEmVPe5n9m-jzJmLWB3HXT--xEMYPhSs7MvVEDvfz3ySStQaTnrvaxGKSGCbfyFkkO9N5-Wl2DpbwRcGlETQes5j8Twg.jpg"
+      },
+      "quando": "2026-12-29T21:00:23.996109+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis Lacoste T-Base (38 ao 43)",
         "preco_de": 489.0,
         "preco_por": 220.0,
@@ -1057,26 +1079,6 @@
         "foto": "https://cdn1.telesco.pe/file/YTlpWXb5xTlhn5wjQcFa8R3EvUGke9Qi2sjwdZW0yfXrayv7s_L_d34LFMn9XjmItXMF6F6B_woWmqMl7FVVHfSwjUjZWw2bELvSvkMAnOZ17zlET8vBvDzWLc5zuhUfAriNGQv7QTueLiFj2wqFztczNOhDPxUC2SKFyWlhhlArB0o_r66IwD4nidgwpa2EA0LS7cinnSlfbXC120-RcyC-B1-qFNh1RHTjejvwuzIXkQm1DHYNtuIpWKBQeqPvd8zgut1sk_PbEu739PI56Zaj3WwfDaLvBs2XEI0zOOfuneArBBBZfADGmdcaxSV0LWIqbzVnNmPaJn_tB4hBTQ.jpg"
       },
       "quando": "2026-12-29T18:50:22.804828+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Whisky Ballantine's Sunshine Abacaxi - 700 ml",
-        "preco_de": 84.0,
-        "preco_por": 54.0,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DRPMCBTD",
-      "loja": "amazon",
-      "dado": "B0DRPMCBTD",
-      "msg": {
-        "id": 207943,
-        "canal": "grupodepromocoes1",
-        "texto": "BALLANTINE'S DIFERENCIADO\n🍍\nWhisky Ballantine's Sunshine Abacaxi - 700 ml\nDe R$ 84 Por R$ 54 à vista\n💥\nLoja Oficial Amazon:\nhttps://cacadordelinks.com.br/p/z7t7rzgj\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/AF3OAYsIIv3vNdFpC4Zr8JYKQaKWVBHuu7ena5K9HG7uxaqYYxlmzCZPC5NE_l0AuV1IimL0QIJpR9azXp_GN74avfz5ry1Lcrt_gkc6nk1K7Ml0007ycLp6PSwzlCK_QfT3kA1njMzlF3HSyWERCjjN8hV2-gJ4dw0GjZkw6Vj-jisPd_bwO6O35l-r-vLbFG5rdnF5NNTMdvIjlRulzeKSN-MJpgFuM6LE1Y0q7A1n6uSEUHuBmxM00JvZhJ6ibxEp1AGv8Ay6nnF_R6m8Ol9oifwwrRXlcqZrkr0lIvC61hNb23ean7wRMg2Lom_Q3fNkoqT9sTZLMygnhno8dg.jpg"
-      },
-      "quando": "2026-12-29T20:50:26.814055+00:00"
     },
     {
       "dados": {
@@ -1218,6 +1220,29 @@
     },
     {
       "dados": {
+        "nome": "Kit com 3 T-shirts Oversized Classic Algodão Cléa Store",
+        "preco_de": 349.0,
+        "preco_por": 129.0,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4187952579",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-t-shirts-oversized-classic-algodo-clea-store",
+        "MLB-4187952579"
+      ],
+      "msg": {
+        "id": 511382,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 3 T-shirts Oversized Classic Algodão Cléa Store\n❌\nDe: R$349,00\n✅\nPor: R$129,00\n🔻\n63% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/22QNaeJ\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Hs8mLA1HDN7qcnqnMQtpFrGiqbIe0xdt8cGg_mhqZwXWmXWrZ4sIlu8G_0165ZSC-xbsBWPGc_u3pOYTDSxK2r4G1fyEvBdYf4jQ1gKXyQ94Ewn0ekyDfehbvC6zId2HSvfiuZOikaoewo4wLgyiNd0s6S3j6A5hpvgzXChGyeIDvoIBKNIsz_M3ixwArT4u9MR7PDAxfLQ8IXO3ank84-969qrkQjWKjqobL3DhU26IIu_YIY-R5pKoAaGemsPSqnuCrxhZNrXQom4gur8RjhBQXd9-qoaM9eW4IBBRLEBSEfoTl06NOZYUWl4LOlqsc_uKbmiZwFOY6byKyuvSZQ.jpg"
+      },
+      "quando": "2026-12-29T21:00:23.996109+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fone Bluetooth Samsung Galaxy Buds Core Preto",
         "preco_de": 349.0,
         "preco_por": 239.72,
@@ -1261,29 +1286,6 @@
         "foto": "https://cdn1.telesco.pe/file/RF3q08oX6Rg0Pgo836Oyn23PgxdIM0AaccBHE-ZTMUQlvXq3KVmtx9zzQULFQXyHw8fNZCb5-lKM_Vu2-8rSP2PFFijwapp87ITKxDJOi8Lf3T0NQ9lp2JO_52qPwb3EkurOzzfBkXHutZFKVMN4rRP_LuFdbT0NnZMrVscPQlb_sqKOABw8iczA5LQK-e_ips1060nWOXXBwL-pcTnTQkHNga9OlQ1A4XHizCpyoe_WlJzGeAUxlzq52GhJeabL0QIrA9riFnFz04QOIyjhRAjVME4cJQH6_NegZATmjEp3MNZVNsctw4CdZO6m17Pp8-xya3I7N_1q1qZ7YmpsqQ.jpg"
       },
       "quando": "2026-12-29T19:50:32.780024+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Aspirador Pó e Água WAP GTW Inox 20",
-        "preco_de": 809.9,
-        "preco_por": 278.89,
-        "desconto": 66,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB6346501",
-      "loja": "mercadolivre",
-      "dado": [
-        "aspirador-po-e-agua-wap-gtw-inox-20-com-soprador-1600w-160mbar-20-litros",
-        "MLB6346501"
-      ],
-      "msg": {
-        "id": 234034,
-        "canal": "lobaopromo",
-        "texto": "ESSE ASPIRADOR VALE A PENA DEMAIS\n💨\nAspirador Pó e Água WAP GTW Inox 20\n💵\nDe R$ 809,90 por R$ 278,89 (-66%)em 6x\n👉\nhttps://meli.la/2aWmSVc",
-        "foto": "https://cdn1.telesco.pe/file/DjNzs3_172JYTcIZgap5JIYBC60WaPesnrNpcjZ2F8IpoeUtxzSgVETyU0W6jcfCSsVHYQcdkOIGOL4zYDq3HWVE0WFVEmvkGy3pQ01Y17NAsbSrxEbywdOFeTTWjPVuK98sIr1-Cg1JBEdYRHkwfmJJCfyhedReFq3icKPP6NU0TuOMB7V9Lm-Clt07WiYW6iDSZV9pcsayXhlVYDXxOF8144e9vD1qIjmLKFsMmWC9t_bCs8AyfF_GHofO4_HCH6PY-n9LGFZ_I_GC6Xo-aj9niXg0uWiirexWOeBGBQ74kdhm21iqA4nAzXoLjGPMqgIpJoe7a1Z6Zwht8nh7tw.jpg"
-      },
-      "quando": "2026-12-29T20:40:22.374314+00:00"
     },
     {
       "dados": {
@@ -1333,6 +1335,29 @@
     },
     {
       "dados": {
+        "nome": "Aspirador Pó e Água WAP GTW Inox 20",
+        "preco_de": 809.9,
+        "preco_por": 278.89,
+        "desconto": 66,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB6346501",
+      "loja": "mercadolivre",
+      "dado": [
+        "aspirador-po-e-agua-wap-gtw-inox-20-com-soprador-1600w-160mbar-20-litros",
+        "MLB6346501"
+      ],
+      "msg": {
+        "id": 234034,
+        "canal": "lobaopromo",
+        "texto": "ESSE ASPIRADOR VALE A PENA DEMAIS\n💨\nAspirador Pó e Água WAP GTW Inox 20\n💵\nDe R$ 809,90 por R$ 278,89 (-66%)em 6x\n👉\nhttps://meli.la/2aWmSVc",
+        "foto": "https://cdn1.telesco.pe/file/DjNzs3_172JYTcIZgap5JIYBC60WaPesnrNpcjZ2F8IpoeUtxzSgVETyU0W6jcfCSsVHYQcdkOIGOL4zYDq3HWVE0WFVEmvkGy3pQ01Y17NAsbSrxEbywdOFeTTWjPVuK98sIr1-Cg1JBEdYRHkwfmJJCfyhedReFq3icKPP6NU0TuOMB7V9Lm-Clt07WiYW6iDSZV9pcsayXhlVYDXxOF8144e9vD1qIjmLKFsMmWC9t_bCs8AyfF_GHofO4_HCH6PY-n9LGFZ_I_GC6Xo-aj9niXg0uWiirexWOeBGBQ74kdhm21iqA4nAzXoLjGPMqgIpJoe7a1Z6Zwht8nh7tw.jpg"
+      },
+      "quando": "2026-12-29T20:40:22.374314+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mesa de Cabeceira Nicho de MDP Brovália",
         "preco_de": 200.0,
         "preco_por": 55.0,
@@ -1356,26 +1381,6 @@
     },
     {
       "dados": {
-        "nome": "JBL Tune 730BT Fone Bluetooth Over-Ear Sem Fio Azul",
-        "preco_de": 399.0,
-        "preco_por": 221.23,
-        "desconto": 45,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GR1DZZZX",
-      "loja": "amazon",
-      "dado": "B0GR1DZZZX",
-      "msg": {
-        "id": 511188,
-        "canal": "ofertasdodia",
-        "texto": "💥\nJBL Tune 730BT Fone Bluetooth Over-Ear Sem Fio Azul\n❌\nDe: R$399,00\n🔴\nAcima do preço comum (R$221,23): se puder, espere\n✅\nPor: R$303,05\n🔻\n24% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B04vfIG2M\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
-        "foto": null
-      },
-      "quando": "2026-12-29T15:40:19.129284+00:00"
-    },
-    {
-      "dados": {
         "nome": "Massageador De Mãozinha Para Pescoço Ombro Corporal Elétrico",
         "preco_de": 259.0,
         "preco_por": 64.0,
@@ -1396,6 +1401,26 @@
         "foto": "https://cdn1.telesco.pe/file/nAiTlHDS8Y2vMMclWiwWcG_E7kQCgPKgVhb-kEaRcySytlDDfPrONoXAGjWDfpbXHp0S7xIVYvA-Ccpelc693D797F7Kll0TLTnf5M5kL37LH2gDoj6OHi3VGMlqVrbScmIP6CTkUXkjMJtUvXHHYF96nSkuEKyY3xYQe_OzOnS3Li0s9qD9WPzChQDgnKVjgEPfJfhRTZNIwU4_R6eT-2N-bj2SubV_N1pnyu53Mcz_4DAdBwdo5WbsdRkxIESnFRh9_EH3cPfp_UnKBQmPjOn2DbU6lw7_KH8hiWi2QlpkCDtrko0am15uSwT6djasX6gnsf6dijwiPiiFTO5_3w.jpg"
       },
       "quando": "2026-12-29T20:30:24.041078+00:00"
+    },
+    {
+      "dados": {
+        "nome": "JBL Tune 730BT Fone Bluetooth Over-Ear Sem Fio Azul",
+        "preco_de": 399.0,
+        "preco_por": 221.23,
+        "desconto": 45,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GR1DZZZX",
+      "loja": "amazon",
+      "dado": "B0GR1DZZZX",
+      "msg": {
+        "id": 511188,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJBL Tune 730BT Fone Bluetooth Over-Ear Sem Fio Azul\n❌\nDe: R$399,00\n🔴\nAcima do preço comum (R$221,23): se puder, espere\n✅\nPor: R$303,05\n🔻\n24% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B04vfIG2M\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-29T15:40:19.129284+00:00"
     },
     {
       "dados": {
@@ -1577,6 +1602,29 @@
     },
     {
       "dados": {
+        "nome": "Varal De Parede Dobravel Alumínio O Mais Resistente Ate 80kg",
+        "preco_de": 109.0,
+        "preco_por": 49.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3601304465",
+      "loja": "mercadolivre",
+      "dado": [
+        "varal-de-parede-dobravel-aluminio-o-mais-resistente-ate-80kg",
+        "MLBU3601304465"
+      ],
+      "msg": {
+        "id": 511380,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVaral De Parede Dobravel Alumínio O Mais Resistente Ate 80kg\n❌\nDe: R$109,00\n✅\nPor: R$49,00\n🔻\n55% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2QwLyAY\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/F7k-ouUdfUgaKqbR8Yt9-pon2f0ujPRKIlFkNmuS8SviRWU7K59yn80ElPt7dxzWYF50qKVA0cz86Oq_PFI-910SotoeyrWNx00JoV2QJDGnwXYgugXPmpFc3Ry7v-zR5HmKvZ4QY2jrvWGgk9kT7lL4U5fVWeskDaoGgjPONy5wtrPSgEUFEuwGxZZ62GDjT0rkkoMbajDA6_FLeTlok5sWh8exruBuRlxFX4uYpuc1B2jdwAoHBdsOgAl376597l-IiP8nq46x4skLtxPr-Idlf9C_KSIdL3ffZHnNT56ILa9W8w2oFFOIesZiKe9mFp95ieBBKZnP0KljohvYxQ.jpg"
+      },
+      "quando": "2026-12-29T21:00:23.996109+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit com 6 Pares de Meias Wilson",
         "preco_de": 89.0,
         "preco_por": 30.0,
@@ -1712,6 +1760,29 @@
         "foto": "https://cdn1.telesco.pe/file/BALSeMr4XObUpYr8Bi-FjTiI2WJMLtSX1wPHOQgencYlRqFZHY0ADkKFLptgWnPVXpu_AGptJ5ffHvYM133CSM__7qOFa050u1tyRLDWRHscSBIkMTqnug_1NF8wtc41cyhTvjbZ8wGDUoEfoiMMvgTKuZMz2dRI6XaNeYDQw-pPfeF89kTK4_bwaM3XAZqYJylMQqrCCRon6R07KVTKjM0WBeU5s862YVA5CsdZbe_RYcu3Tyz1iuIOn0W5zQkA1kOblU_m5qDl-44rvnaZLMi-XVTYnS5c9p_sZM76zSUc7xCD-foMv70de0vgLyOrMwaF_7_nGJg-tqGeYJgXvg.jpg"
       },
       "quando": "2026-12-29T18:40:23.102842+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit com 12 Utensílios de Silicone Cozinha",
+        "preco_de": 69.0,
+        "preco_por": 32.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB68350394",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-com-12-utensilios-de-silicone-premium-com-cabo-de-madeira-bahrein-preto",
+        "MLB68350394"
+      ],
+      "msg": {
+        "id": 511378,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit com 12 Utensílios de Silicone Cozinha\n❌\nDe: R$69,00\n✅\nPor: R$32,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1aemuyn\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/k7JRWy4VpCSaQ7QxZESl4J5rk7oRcoG2GE1vRwQ7rGTk-3K7lnup0jpBzl5YQzpNSRZmvxOX1WZTRX7lnj95HpPqjrLd1av2P2tG5Be9nczJ93gJoMh3IwP0RfQYv8kMnKdAxrOgGrC0HIvYskH45A-cDpQ3LoKDpwvksoIwUaII5Mqdf4l4Smj_H6OExe7asolKnC7hiazrMrj2rgYh80DVU-i8DpjSW550UAqGriLr62lERAUGTx0jn0fmP3x5ejOrkL98g03JpFV_ht4GG9he1b4HwnfPMEJNeL0F_OMGVpEwiBCNjkAiVFUuuhiVGmJfPC_WFZc5WqCB4mbZOA.jpg"
+      },
+      "quando": "2026-12-29T21:00:23.996109+00:00"
     },
     {
       "dados": {
@@ -1991,6 +2062,26 @@
     },
     {
       "dados": {
+        "nome": "Whisky Ballantine's Sunshine Abacaxi - 700 ml",
+        "preco_de": 84.0,
+        "preco_por": 54.0,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DRPMCBTD",
+      "loja": "amazon",
+      "dado": "B0DRPMCBTD",
+      "msg": {
+        "id": 207943,
+        "canal": "grupodepromocoes1",
+        "texto": "BALLANTINE'S DIFERENCIADO\n🍍\nWhisky Ballantine's Sunshine Abacaxi - 700 ml\nDe R$ 84 Por R$ 54 à vista\n💥\nLoja Oficial Amazon:\nhttps://cacadordelinks.com.br/p/z7t7rzgj\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/AF3OAYsIIv3vNdFpC4Zr8JYKQaKWVBHuu7ena5K9HG7uxaqYYxlmzCZPC5NE_l0AuV1IimL0QIJpR9azXp_GN74avfz5ry1Lcrt_gkc6nk1K7Ml0007ycLp6PSwzlCK_QfT3kA1njMzlF3HSyWERCjjN8hV2-gJ4dw0GjZkw6Vj-jisPd_bwO6O35l-r-vLbFG5rdnF5NNTMdvIjlRulzeKSN-MJpgFuM6LE1Y0q7A1n6uSEUHuBmxM00JvZhJ6ibxEp1AGv8Ay6nnF_R6m8Ol9oifwwrRXlcqZrkr0lIvC61hNb23ean7wRMg2Lom_Q3fNkoqT9sTZLMygnhno8dg.jpg"
+      },
+      "quando": "2026-12-29T20:50:26.814055+00:00"
+    },
+    {
+      "dados": {
         "nome": "Casa Laura Enxovais Cozinha Silicone jogo kit com 12 peças",
         "preco_de": 69.0,
         "preco_por": 35.0,
@@ -2009,92 +2100,6 @@
         "canal": "ofertasdodia",
         "texto": "💥\nCasa Laura Enxovais Cozinha Silicone jogo kit com 12 peças\n❌\nDe: R$69,00\n✅\nPor: R$35,00\n🔻\n49% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1tNgVy2\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/DyRKUUncyX5WIrsdZoq6MrCAwKr95ML_x5EpG6O4exAsQeuQm1GLI7j2_4pHD5BMvLllYDugmKS9H_RU1IZjI-aD9tBysgbImycRYACirZdhzSpxqW0IrVC-NVKhcf4NsKuFsTsuh89JmlBDS4TXJci5LQ6zPLzQIFX_8OwuadbuKnze7OgwrmmaWQLmB-uobIb-Gr4CUs2CwOA7m6udJ_QsbjyoF8epBp9ZamnSBF7wWJ8fodtbUCLX0mVwcEvHfWhIYd854vZItrtqkIjX-U14omxfuwALe-N1Uf8lEI3ZJfn_adK2W-I9QQFr-Jjv78LvLvse8gqghmLR_-GQ4Q.jpg"
-      },
-      "quando": "2026-12-29T20:50:26.814055+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Magnésio Inositol 210g Body Action",
-        "preco_de": 72.0,
-        "preco_por": 41.0,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB35959035",
-      "loja": "mercadolivre",
-      "dado": [
-        "mineralvitamina-bodyaction-nutri-science-magnesio-e-inositol-taurina-melatonina-210g-em-po-sabor-maracuja-x-210g",
-        "MLB35959035"
-      ],
-      "msg": {
-        "id": 511373,
-        "canal": "ofertasdodia",
-        "texto": "💥\nMagnésio Inositol 210g Body Action\n❌\nDe: R$72,00\n🟢\nMenor preço dos últimos 27 dias\n✅\nPor: R$41,00\n🔻\n43% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2mrojeS\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Tz5jfXYAJ2Ft10TaoNQDFQ8eL4GPpfExhNrRpZ2oLxW0KqAuLW9rUpxfOm5eSqX1JtrQpzGwNhfZPq2ibKSRN8yppI3iS79mYzDGYad9cvmTctnEKwDN5oTECdVzJuemyraxLfYMDa3xlw9dK9e-3JrIvRad39fhUhdTQ5dXDqWmQTsEjcaYvIP-oLhHk658W_fNvCPTRK8YfURi3SfaaF07_Febr-J9OhBAWyk-9fjRg4R9jXx7HS3nzIx9Rne3m3rHOKENC5ja8dzwnuVh8QJtHQC08qHVrbakxhwhNNmEJEI6nk4quYR-DHAhvNpz8IZgWDJx8ieumgvOV3RQqQ.jpg"
-      },
-      "quando": "2026-12-29T20:50:26.814055+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Larios Gin Espanhol Rosé 700ml",
-        "preco_de": 111.0,
-        "preco_por": 60.0,
-        "desconto": 46,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B019H9VQ52",
-      "loja": "amazon",
-      "dado": "B019H9VQ52",
-      "msg": {
-        "id": 511375,
-        "canal": "ofertasdodia",
-        "texto": "💥\nLarios Gin Espanhol Rosé 700ml\n❌\nDe: R$111,00\n✅\nPor: R$60,00\n🔻\n46% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0fh8Rv5d\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/V7IxG7YWVQnMhSCK6a5tt_2wubc3D3CZWJlxoIVc2OTQPc3KjJB269D5YrgDjePYIaLKeW2sXf9mitnRouKVHR9JfkOCWma4w0AjCVi058O8FKz_E-52_5Y-P3nNrwF1ABfW99EDeyWGDoECHErxIOxw6ots38QsuaxCgMjQ_kouWjxhbNfDzAk-YvP1NbZaG9HxoGNXXLSQDHXHnOd_bzxdFUpkQXoWUYusofrFNtFmLkKS3DNSV6XUVN5Q33oipIqcJH92_INgM6EqqM7hRKe7xJn1mggQ6WuS1IvU80eAAYZJQ6sOK-Y6SFneBNo1wH1BmxWd0n-xnnnhSfwy7w.jpg"
-      },
-      "quando": "2026-12-29T20:50:26.814055+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Gloss Franboesa By Franciny Ehlke",
-        "preco_de": null,
-        "preco_por": 34.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3808089517",
-      "loja": "mercadolivre",
-      "dado": [
-        "gloss-franboesa-by-franciny-ehlke",
-        "MLBU3808089517"
-      ],
-      "msg": {
-        "id": 76484,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nGloss Franboesa By Franciny Ehlke\nR$ 34,90\nhttps://meli.la/24aa82K\nBRILHO COR DE FRAMBOESA NO SEU DIA\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Htc82ONr43Owi0L-7M_0J7V4-qL92eF1fkvLkudZymU2oke7Bywfcso26xfVsWiiYtSHEVDx7bmjkcSF2TCyFOx2XGlUOjPVDN9LtDJVpInhvU3wW1hhhmI_Oo8zwpOqJf7C-Hn3VI22l0mJyKZrXcwe__goDC5FvsdAgeU2BKkext2c21b6aUBS4OwhTrbDHxY_MrzbCgJeYaqpMGqSsHuZdT4Anc-3VhxyA6_n4_hK59Xklt3JX5Lddzp1anlZ7kZewqDVDoW7mLYBV2NB2bSmWJSDV-BOlDIBfN1-XKzG7IbdUQj19qvA31lMUEcYWfUsKflrcH5suGLktAw34g.jpg"
-      },
-      "quando": "2026-12-29T20:40:22.374314+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Cafeína e Maca Peruana, Ultra Focus 60 Cápsulas e Maca Peruana Negra Dourada 250g",
-        "preco_de": null,
-        "preco_por": 9.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B07P861TF4",
-      "loja": "amazon",
-      "dado": "B07P861TF4",
-      "msg": {
-        "id": 161065,
-        "canal": "nerdofertas",
-        "texto": "➡️\nKit Cafeína e Maca Peruana, Ultra Focus 60 Cápsulas e Maca Peruana Negra Dourada 250g\n✅\nR$ 9\n😱\n😱\n🏷\nResgate o cupom do anúncio\n🛒\nhttps://amzn.to/4AQXGQp\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/fMIDy2dMBZp4tRuC60faWEKdScZGrEbiLGQc1qMt_CuDD2CncJxd_ylJ3kGRoHYet1n4TMg7huAB6NuXRWx05Pbk0mHEjVVI476OeiI8npxIQp2C-aN6MCAEqHZyqP6rzrCbOlVs39hTgG19zSPSXSoEaPcpzpxcpfy9H5liIxLco_1gKLRx7bGDaByEFmxpiLX4dIdZejuSjpnYSmtF-5A_B_VkbHc9y6FtB7g6Wg52z1LZz6Um04UuprwBCWoDwzrqWaU6vju6NjzsDXrLb4kesx9WXq3AMeYrdIk1cUfGXlo0_QbmLix5T-W2tWCjnrWW2eeupvL7MDCCooFC9w.jpg"
       },
       "quando": "2026-12-29T20:50:26.814055+00:00"
     }
@@ -2181,7 +2186,6 @@
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
-    "ml:MLB-4707967269": "2026-12-22T21:00:25.090409+00:00",
     "ml:MLBU5910345328": "2026-12-22T21:20:23.802444+00:00",
     "ml:MLB26989230": "2026-12-25T19:10:26.162878+00:00",
     "ml:MLBU5194989177": "2026-12-22T22:00:34.472364+00:00",
@@ -2566,7 +2570,8 @@
     "ml:MLB37318481": "2026-12-29T19:40:25.699682+00:00",
     "ml:MLB81585263": "2026-12-29T20:00:29.159981+00:00",
     "ml:MLB-4326752557": "2026-12-29T20:20:19.937748+00:00",
-    "ml:MLB-1510206534": "2026-12-29T20:40:22.374314+00:00"
+    "ml:MLB-1510206534": "2026-12-29T20:40:22.374314+00:00",
+    "ml:MLB6204289": "2026-12-29T21:00:23.996109+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2589,11 +2594,11 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T20:40:22.374314+00:00",
+  "telegram_ultimo": "2026-12-29T21:00:23.996109+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
     "motivo": "desconectado",
-    "ultimo_teste": "2026-12-29T20:00:29.159981+00:00"
+    "ultimo_teste": "2026-12-29T21:00:23.996109+00:00"
   }
 }
