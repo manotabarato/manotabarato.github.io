@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16822,
+    "achadosdotb": 16824,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46975,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511139,
+    "ofertasdodia": 511143,
     "cupomorg": 612,
-    "tudonapromo": 116760,
-    "promodeal": 76373,
-    "grupotempromo": 241947,
-    "grupodepromocoes1": 207736,
-    "lobaopromo": 233857
+    "tudonapromo": 116767,
+    "promodeal": 76380,
+    "grupotempromo": 241950,
+    "grupodepromocoes1": 207738,
+    "lobaopromo": 233862
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -46,7 +46,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "shopee:54166806189": "2026-12-22T14:20:25.950465+00:00",
     "shopee:23299143621": "2026-12-22T15:00:27.574552+00:00",
     "ml:MLBU3950107202": "2026-12-22T15:20:24.701539+00:00",
     "ml:MLB-4842714153": "2026-12-22T16:00:26.357661+00:00",
@@ -195,7 +194,8 @@
     "amazon:B0DCKD3M48": "2026-12-29T12:00:32.431014+00:00",
     "shopee:54308194635": "2026-12-29T12:40:40.661296+00:00",
     "ml:MLB-4133864909": "2026-12-29T13:00:24.821026+00:00",
-    "amazon:B0F8P16K2L": "2026-12-29T14:00:25.705159+00:00"
+    "amazon:B0F8P16K2L": "2026-12-29T14:00:25.705159+00:00",
+    "ml:MLBU4346693814": "2026-12-29T14:20:27.671276+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -213,7 +213,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2399,
+      "lidas": 2401,
       "aprovadas": 782,
       "postadas": 11
     },
@@ -243,47 +243,43 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7741,
-      "aprovadas": 4581,
+      "lidas": 7743,
+      "aprovadas": 4582,
       "postadas": 237
     },
     "tudonapromo": {
       "desde": "2026-12-10",
-      "lidas": 2968,
-      "aprovadas": 910,
-      "postadas": 29
+      "lidas": 2975,
+      "aprovadas": 913,
+      "postadas": 30
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6637,
-      "aprovadas": 3846,
+      "lidas": 6644,
+      "aprovadas": 3852,
       "postadas": 41
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 3084,
-      "aprovadas": 1574,
+      "lidas": 3087,
+      "aprovadas": 1576,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7613,
+      "lidas": 7615,
       "aprovadas": 4176,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10211,
-      "aprovadas": 5287,
+      "lidas": 10216,
+      "aprovadas": 5290,
       "postadas": 324
     }
   },
-  "ultimo_post": "2026-12-29T14:00:25.705159+00:00",
+  "ultimo_post": "2026-12-29T14:20:27.671276+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
@@ -291,6 +287,10 @@
     {
       "loja": "amazon",
       "categoria": "estilo"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "churrasco"
     }
   ],
   "reserva": [
@@ -343,9 +343,9 @@
     {
       "dados": {
         "nome": "Camiseta Básica Polo Wear",
-        "preco_de": 99.0,
-        "preco_por": 49.0,
-        "desconto": 51,
+        "preco_de": null,
+        "preco_por": 49.99,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -356,12 +356,12 @@
         "MLBU4212406312"
       ],
       "msg": {
-        "id": 511120,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Básica Polo Wear\n❌\nDe: R$99,00\n✅\nPor: R$49,00\n🔻\n51% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2bjSVkS\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/aN34l9xsJT9f6IdvBeU_L3bl8VjWVOmOfrqQlA2LV3Usj7nQwKDSY22uO6ETh32sLFoIMmFGxbrybaOfca1sI1GhCP7gGNAh1UpTSV5nXTuNEx9uF8PR7oUrVgrZVk5NyAyMXgIWie6kqTJCT2b1ZVFfdUGaSORZAC2CKi6PmVcoh-_zMRx1AuO0kt83s2V2IdnLY6o3Tp5HOj_IaSe_3ZkuI-Xa7zhzOZTj0ryyZLqNMb46yOMtK1zRjDpsIgz5XX_uyL_IJBBYbW3yWCKa-9lPb-lzxcoNfTUDTPWqXxueZH-2aw7g1837Br1CxW-sSy0i7PHXVgrFxhRrgYa5iw.jpg"
+        "id": 76379,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCamiseta Básica Polo Wear\nR$ 49,99\nhttps://meli.la/2sb1XMH\nA BÁSICA QUE VAI COM TUDO\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/vOvlz_o7-EVKTlg45giOAi6XV75dqCN86dYphYp__27U0VQ6ov_w7ailfqgPm3RpMi6k035K8WszUJPNYoCPkbbfYSv0BcdmAB2HGfjnsy434P-Hmhz4styOwG42x_A6ghnLmFrZBXx88_kwMsVc760Sywh0MnMFb2JxC_-3m3RNtl9w3OHZtR6tcZiKVE6ff7NH0htddYOuf_UVlrPYNCLKPdoTiBPf-D29_4gDlxyUfxEUDIOJO7bSpJU0avhn6ZUHfXh3iqWts8870nVXVTIuFDIakQkyKHYoqKyQAqnQ9xUQ9duXkNPwcNYe5YBXZImcSOgseICnL7YYIn1VaQ.jpg"
       },
-      "quando": "2026-12-29T13:40:20.936736+00:00"
+      "quando": "2026-12-29T14:20:27.671276+00:00"
     },
     {
       "dados": {
@@ -572,6 +572,29 @@
     },
     {
       "dados": {
+        "nome": "Jaqueta Casaco Corta Vento Rock Saints Liso",
+        "preco_de": 99.0,
+        "preco_por": 44.0,
+        "desconto": 56,
+        "cupom": "MELISUPERCLUB",
+        "descricao": null
+      },
+      "chave": "ml:MLB-3141412477",
+      "loja": "mercadolivre",
+      "dado": [
+        "jaqueta-casaco-corta-vento-rock-saints-liso",
+        "MLB-3141412477"
+      ],
+      "msg": {
+        "id": 207735,
+        "canal": "grupodepromocoes1",
+        "texto": "PRA QUANDO O FRIO VOLTAR\nJaqueta Casaco Corta Vento Rock Saints Liso\nde R$ 99 por R$ 44 À vista\n💥\nUae o cupom:\nMELISUPERCLUB\n⚠️\nLoja Verificada no ML:\nhttps://meli.la/222oX6G\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/q-Owl6-uDzNYflx59tmkhlW6QgKLHZE5Gf9AhI0qMJdfPjBivhsJhftgxCJ2NmE6fMJa6JArzTLx5Mhr21MhyrPfs4fV8o_T9EJxPFlGxvbG89RBTKr0CzLzDD88xGANsB3QRVsUGuGTvGwL6EwPmRXAKWQbqXdQHDuvu8nXNg_goSoPZj-HDvmX2HNUe2R8uLwJRvnrSNmyt4uX7d81HrNrJfZW9WUYmuAc26IpyvXGJjWqNNHQel0HADx7bQuyAr2B2qdUtoXg5XGQaSBgDWzo3kQq8Q-Vl88GTsFEkyieLN435vPujleo-tj7V9fRIbmcziszBVCskBQWclwFvg.jpg"
+      },
+      "quando": "2026-12-29T14:10:25.456621+00:00"
+    },
+    {
+      "dados": {
         "nome": "Notebook Gamer 15,6 Polegadas Intel N5095 (2026) - 16GB RAM + 512GB SSD, Live Streaming, Leve e Rápido",
         "preco_de": 4994.0,
         "preco_por": 2697.0,
@@ -687,26 +710,26 @@
     },
     {
       "dados": {
-        "nome": "Jaqueta Casaco Corta Vento Rock Saints Liso",
-        "preco_de": 99.0,
-        "preco_por": 44.0,
-        "desconto": 56,
-        "cupom": "MELISUPERCLUB",
+        "nome": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
+        "preco_de": 119.9,
+        "preco_por": 78.0,
+        "desconto": 35,
+        "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB-3141412477",
+      "chave": "ml:MLB-5755197830",
       "loja": "mercadolivre",
       "dado": [
-        "jaqueta-casaco-corta-vento-rock-saints-liso",
-        "MLB-3141412477"
+        "kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato",
+        "MLB-5755197830"
       ],
       "msg": {
-        "id": 207735,
-        "canal": "grupodepromocoes1",
-        "texto": "PRA QUANDO O FRIO VOLTAR\nJaqueta Casaco Corta Vento Rock Saints Liso\nde R$ 99 por R$ 44 À vista\n💥\nUae o cupom:\nMELISUPERCLUB\n⚠️\nLoja Verificada no ML:\nhttps://meli.la/222oX6G\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/q-Owl6-uDzNYflx59tmkhlW6QgKLHZE5Gf9AhI0qMJdfPjBivhsJhftgxCJ2NmE6fMJa6JArzTLx5Mhr21MhyrPfs4fV8o_T9EJxPFlGxvbG89RBTKr0CzLzDD88xGANsB3QRVsUGuGTvGwL6EwPmRXAKWQbqXdQHDuvu8nXNg_goSoPZj-HDvmX2HNUe2R8uLwJRvnrSNmyt4uX7d81HrNrJfZW9WUYmuAc26IpyvXGJjWqNNHQel0HADx7bQuyAr2B2qdUtoXg5XGQaSBgDWzo3kQq8Q-Vl88GTsFEkyieLN435vPujleo-tj7V9fRIbmcziszBVCskBQWclwFvg.jpg"
+        "id": 233859,
+        "canal": "lobaopromo",
+        "texto": "QUERO VC ESTILOSO FI\n🩳\nKit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato\n💵\nDe R$ 119,90 por R$ 78 (-35%)\n👉\nhttps://meli.la/2CLWWuw",
+        "foto": "https://cdn1.telesco.pe/file/fAdLRyaqiO2WQ2gY85Q_ndEFLD3WRs4DUnyNgOkVj_C2I2KQMlF9g6I4K2FHmlaOOYVJhQ0xhgfLGLOYkYfl1DJbiDr4GcEKukX2EL7gME6_Z5nRc_OY1jCVlaZWnjJgoHFbP1DcLX8S84IpvpS3WoM2OZuKv6de9djYgrtLgZDCZtbmhQkjFIsnFnzu_VMTvlvoqjW7XJ4v5FUWYJ2CyqNz9o62k-RYCCkeHkNe_nUESUDzTfIKQk8axNWDAzFiiupYI79gp0hXWBzw_SXyzr8hEXAfGlpHSZvPP_h0bb__17z5SUY3FFH0vyvKimTn8Byhji7NEO-cE6pIFNGIMQ.jpg"
       },
-      "quando": "2026-12-29T14:10:25.456621+00:00"
+      "quando": "2026-12-29T14:20:27.671276+00:00"
     },
     {
       "dados": {
@@ -733,6 +756,29 @@
     },
     {
       "dados": {
+        "nome": "Smartwatch Samsung Galaxy Watch 8 40mm",
+        "preco_de": 1707.0,
+        "preco_por": 1079.0,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB52053574",
+      "loja": "mercadolivre",
+      "dado": [
+        "smartwatch-samsung-galaxy-watch-8-40mm-prateado-com-bluetooth-e-wi-fi",
+        "MLB52053574"
+      ],
+      "msg": {
+        "id": 76376,
+        "canal": "promodeal",
+        "texto": "Smartwatch Samsung Galaxy Watch 8 40mm\n⌚\n❌\nDE:\nDe R$ 1.707\n✅\nPOR:\nR$ 1.079 no Pix\n► Clique aqui para comprar\nVale a pena conferir na Loja Oficial Samsung no Mercado Livre.\n🏆\nAmazon Prime: 30 dias grátis\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!",
+        "foto": "https://cdn4.telesco.pe/file/SAktb8EELXjI3ocqol_SDY1tAacUCy_fNzYBa9kXFs9TB3pKp2q40l_y_iRdON0lXMB6OtSI8kfm_OG6PkV4Uh_K4nu2XDRfSCIPgjiq4qgkrMR0C8WQMyV26DlKggD9DX_RGjazYl0fFJhB8r5DOPrpDWWuNdKslXSQjiEgRMLeCaBO8sJW5InL3TejzUuUznq8yow4-r-zckg_hG4Tkg1dDs9ZJnEtzEG2os-dqTBYc3C_9BGAGPKX55n1Tz18pBMcYXL9NwZ4_47YjUrljfQ8cSU5voorvKGFS-NJgb7QyIgnndTYoaEBaH8HSJ0deF9LHYuxc7Ntc92NFQumXg.jpg"
+      },
+      "quando": "2026-12-29T14:20:27.671276+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha",
         "preco_de": 289.9,
         "preco_por": 105.54,
@@ -756,26 +802,26 @@
     },
     {
       "dados": {
-        "nome": "Perfume Banderas The Golden Secret Eau de Toilette 200 ml",
-        "preco_de": 329.0,
-        "preco_por": 196.0,
-        "desconto": 40,
+        "nome": "Kit 9 Pares Meias Puma Sapatilha Cano Baixo Original Algodão",
+        "preco_de": 199.0,
+        "preco_por": 69.0,
+        "desconto": 65,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB1036460316",
+      "chave": "ml:MLB-3240424598",
       "loja": "mercadolivre",
       "dado": [
-        "perfume-banderas-the-golden-secret-eau-de-toilette-200-ml",
-        "MLB1036460316"
+        "kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original",
+        "MLB-3240424598"
       ],
       "msg": {
-        "id": 207626,
-        "canal": "grupodepromocoes1",
-        "texto": "200ML DE THE GOLDEN SECRET POR 196\n🥷\nPerfume Banderas The Golden Secret Eau de Toilette 200 ml\n❌\nDe R$ 329\n🔥\nPor R$ 196\nLoja Verificada no ML:\nhttps://meli.la/1GTeeaR\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/DFkJWZqEU4Sc-da6y0nKoY-a36yOfOHlnz9rn8_UBkL63FCT4QlJ9bi95h7jMCThKzIjE_kv-iLz_wVOv0rP_fi5km66NO9xAJQVp1JIwXSEVRx9Mr6aM0z3JWYuqsBAIYcIcnUJ8D01LDWK5Fy92xZ7AHvZkmg7YdMALf2XIrPc_Cmvxlyk63F_SfLt-nRgG4d-Cj3hIKec7IqptjET99gGejflo4JIxw-yTnplL9Z7YvSedtT7r1tpWDkRFLt7UMdmTn6h3hWG5p9pycgyL85k5pybe_b36pvsP14c1UoiZ-a22DLs8w91riJceK8RayTbCKn6fesaiT4u1aHxVw.jpg"
+        "id": 233851,
+        "canal": "lobaopromo",
+        "texto": "ANO NOVO MEIAS NOVAS\n🧦\nKit 9 Pares Meias Puma Sapatilha Cano Baixo Original Algodão\n💵\nDe R$ 199 por R$ 69 (-65%)\n👉\nhttps://meli.la/1ABEp9k",
+        "foto": "https://cdn1.telesco.pe/file/qCk9EM9x2LWx6L18I217VpqDkLVlcpei6bbXuHjf8oiU3k1jnp81Vne4euIUwe8oh6OJT_KYp1H6gmdjvS-DwFnHB3DSejSXEW6d59kPK9zacypWoGvF9DEBsy53KukwZJZUkSm4f1XEJKxA4qV24B1zvVbbEur6sidA346SNGq_CJpD3vTIv5BQJhaWg-FJoconkpZ5hnRJBwJ0fcxTxfVKD-ePUpl_4HayM6MiYgqCvp9CMotjjv5BwvCWkb51nlVUJC2v9IFM-JLkZDJaNdxpfGZ85sC2SbDBfronGLOqq22qL06t79gFtmTjh2ATbrQx8sJWWmvs0Ag-_zcuxQ.jpg"
       },
-      "quando": "2026-12-29T11:30:26.663293+00:00"
+      "quando": "2026-12-29T14:10:25.456621+00:00"
     },
     {
       "dados": {
@@ -799,6 +845,29 @@
         "foto": "https://cdn1.telesco.pe/file/K085Fu-EB1UqLrcODXMdhJPsFQwJEqL0Dlc3IDr4NqMvcCWovklF4-fBIvAvKOh-Q8o5WfHChlCvhDCCPz2P6R09H8A55o1iGo_BTMT6RO2JT6ywF6lYDSftSesR2qdizipayS9G2Hyu_Xg2iE_ZSgsSl99S9GU5XF0hgmisgPwMgcJQwZ2EARZewzdfImAiTs_kAmZvc_ZD0ukmUdKrUnFIqjNXXNGGRytnER7wogjr6VhNlwen3rxpEFl-F5jRk8vZZ-zcRZyPbKYReSF9JLwVvW-81sD9ssHqRbx067Dbq7KHzaR356KejTaeL7qYFNocVA2Ba0FS1Cpsx3jDWA.jpg"
       },
       "quando": "2026-12-29T12:30:42.044502+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Banderas The Golden Secret Eau de Toilette 200 ml",
+        "preco_de": 329.0,
+        "preco_por": 196.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB1036460316",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-banderas-the-golden-secret-eau-de-toilette-200-ml",
+        "MLB1036460316"
+      ],
+      "msg": {
+        "id": 207626,
+        "canal": "grupodepromocoes1",
+        "texto": "200ML DE THE GOLDEN SECRET POR 196\n🥷\nPerfume Banderas The Golden Secret Eau de Toilette 200 ml\n❌\nDe R$ 329\n🔥\nPor R$ 196\nLoja Verificada no ML:\nhttps://meli.la/1GTeeaR\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/DFkJWZqEU4Sc-da6y0nKoY-a36yOfOHlnz9rn8_UBkL63FCT4QlJ9bi95h7jMCThKzIjE_kv-iLz_wVOv0rP_fi5km66NO9xAJQVp1JIwXSEVRx9Mr6aM0z3JWYuqsBAIYcIcnUJ8D01LDWK5Fy92xZ7AHvZkmg7YdMALf2XIrPc_Cmvxlyk63F_SfLt-nRgG4d-Cj3hIKec7IqptjET99gGejflo4JIxw-yTnplL9Z7YvSedtT7r1tpWDkRFLt7UMdmTn6h3hWG5p9pycgyL85k5pybe_b36pvsP14c1UoiZ-a22DLs8w91riJceK8RayTbCKn6fesaiT4u1aHxVw.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     },
     {
       "dados": {
@@ -868,29 +937,6 @@
         "foto": "https://cdn1.telesco.pe/file/sLRDShjJmofIywaFwH-wt6WDUersa0rrNVAN1NtNGZCCLTm1NVuib5jLPZvdsmJbuuWTK6OYZc4NXKMoctZbun1aJXohMeOwodsYrIgNByCNJ338XBNieCQA0dv5Giz4tXqvWESnL5YdYkGNH1CZuNKyNM4PncBvVmXPYJ_fEzg6g_3yHC6co4csrjjVHyqgrZUp987JPfUDeR6Z34HYGCc3Ac_2T9Yd9m9jT3zme7NOKrbs62h1Ypqj7KeHBu2fHYjg9jVWZbgKAIxy9i_YdFaBn-96puGbrOCgM7xb9goZ9QxwlPQ5KU5BOkXNTF_-kjcAy6BIxwdu9SB244AOOw.jpg"
       },
       "quando": "2026-12-29T13:40:20.936736+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 9 Pares Meias Puma Sapatilha Cano Baixo Original Algodão",
-        "preco_de": 199.0,
-        "preco_por": 69.0,
-        "desconto": 65,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-3240424598",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original",
-        "MLB-3240424598"
-      ],
-      "msg": {
-        "id": 233851,
-        "canal": "lobaopromo",
-        "texto": "ANO NOVO MEIAS NOVAS\n🧦\nKit 9 Pares Meias Puma Sapatilha Cano Baixo Original Algodão\n💵\nDe R$ 199 por R$ 69 (-65%)\n👉\nhttps://meli.la/1ABEp9k",
-        "foto": "https://cdn1.telesco.pe/file/qCk9EM9x2LWx6L18I217VpqDkLVlcpei6bbXuHjf8oiU3k1jnp81Vne4euIUwe8oh6OJT_KYp1H6gmdjvS-DwFnHB3DSejSXEW6d59kPK9zacypWoGvF9DEBsy53KukwZJZUkSm4f1XEJKxA4qV24B1zvVbbEur6sidA346SNGq_CJpD3vTIv5BQJhaWg-FJoconkpZ5hnRJBwJ0fcxTxfVKD-ePUpl_4HayM6MiYgqCvp9CMotjjv5BwvCWkb51nlVUJC2v9IFM-JLkZDJaNdxpfGZ85sC2SbDBfronGLOqq22qL06t79gFtmTjh2ATbrQx8sJWWmvs0Ag-_zcuxQ.jpg"
-      },
-      "quando": "2026-12-29T14:10:25.456621+00:00"
     },
     {
       "dados": {
@@ -986,6 +1032,29 @@
     },
     {
       "dados": {
+        "nome": "Barra Proteína Crisp Integralmédica Ovomaltine 12 Un 45g",
+        "preco_de": null,
+        "preco_por": 88.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB48937886",
+      "loja": "mercadolivre",
+      "dado": [
+        "barra-proteina-crisp-integralmedica-12-un-45g-ovomaltine",
+        "MLB48937886"
+      ],
+      "msg": {
+        "id": 76377,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nBarra Proteína Crisp Integralmédica Ovomaltine 12 Un 45g\nR$ 88,00\nhttps://meli.la/25CwYw1\nLANCHE QUE NÃO PESA NA CONSCIÊNCIA\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/BEkXOz9dYB4Vbd2hJUpFgiTjvpuHgdfMPfQMBX6mt1zz3Lgnovy9xMKMQTIJr2LF4JdcE54Mv_fk8IDgQd25LZCA79mpQLmyne__FKn4pgWXdRYX1I7qh7BEMvF66CAOj68RvlQcnoeqyRNabwfHF4ahO2rKImNZcXI8lsPfoqV-VJAJne_pjAw5qejvAqVqKBjyR5IejWoF5v6kIkXAkfZvJzLX5WJNzRnpIoO7zndMHMK2fKmh-266Z7f66XEUqpxth2TB95VLxGvsnq4YNITSXEjGHcDfkCZh8Rnt7DaPlJSD1-lpDq1K-b1L0nSzWodPGuwPNT_0eowdVCDGvA.jpg"
+      },
+      "quando": "2026-12-29T14:20:27.671276+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit com 2 Chinelos Polo Wear",
         "preco_de": 109.0,
         "preco_por": 44.0,
@@ -1055,29 +1124,6 @@
     },
     {
       "dados": {
-        "nome": "Shoulder Bag Transversal Cavalera",
-        "preco_de": 149.0,
-        "preco_por": 67.0,
-        "desconto": 55,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-2187071514",
-      "loja": "mercadolivre",
-      "dado": [
-        "shoulder-bag-mini-bolsa-transversal-esportiva-resistente",
-        "MLB-2187071514"
-      ],
-      "msg": {
-        "id": 511133,
-        "canal": "ofertasdodia",
-        "texto": "💥\nShoulder Bag Transversal Cavalera\n❌\nDe: R$149,00\n✅\nPor: R$67,00\n🔻\n55% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1Uwkc1x\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/BgIC0yBXYqEgQ0Tm0Ml5Kf65FG-FDN41_21QSFangSIHevLTeHrBQUfqSS-0HMdFZEauZ59OXCIsa2LWtF2_mS3AAGKh7M-IyxwkUTXdExGTA2APNPLfgMQpOTi2eRM9X3e6rySfIkMrGiIEHFFw67yeVgpNfb1SReGVgC9iC8-VSxPyRpUaVAFVqTbndQP0gDtJsnvSL3uAC1FqVfc3WSWZ2rLGq3IvqhQxJYuQ5h_y7alarQUOU0vBoP3beGaMoJWCZQpZwE9mSkRvmuSQZ44Mjwd8Gt4UFoe96Fv2lcVJJ1sLeKPfd7rie5PchjHRwpl-e35qLYghbztOHYnnnA.jpg"
-      },
-      "quando": "2026-12-29T14:00:25.705159+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit Com 4 Cuecas Mash Microfibra Sem Costura",
         "preco_de": 154.0,
         "preco_por": 64.0,
@@ -1098,6 +1144,29 @@
         "foto": "https://cdn1.telesco.pe/file/TrioK6KVEXnrwb40LlLrEXlBlnogav2wovd6aksz5oEHjZwJEj4UsckhzwjRfnE1YskMgJVV_VZ8E_BEghv-kIxM8lBe-_4h5SmdpCuu0U3FDPPd_bZ7RYjXQriuNLQ9jm3-u4qblj_4VJKVQulgAAMIV61WZtKIKAfexhoCd6KmzKRX8w1bg6P5Ngln4HITlvJF7XJxNWFeXFb9ZubUtsPQtn6Wa7acg9s9jrZwQedGaURR0pQ213GyKrfI01P3hWqaEH-IWRHPzP4O_jWA4coR1YeDE5n6GdZL-MUYtkqMtlMoBhUrPdIb6M970Uj0dLYLxdI1HHS_UHRsNCDSmg.jpg"
       },
       "quando": "2026-12-29T12:50:22.444337+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Shoulder Bag Transversal Cavalera",
+        "preco_de": 149.0,
+        "preco_por": 67.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-2187071514",
+      "loja": "mercadolivre",
+      "dado": [
+        "shoulder-bag-mini-bolsa-transversal-esportiva-resistente",
+        "MLB-2187071514"
+      ],
+      "msg": {
+        "id": 511133,
+        "canal": "ofertasdodia",
+        "texto": "💥\nShoulder Bag Transversal Cavalera\n❌\nDe: R$149,00\n✅\nPor: R$67,00\n🔻\n55% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1Uwkc1x\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/BgIC0yBXYqEgQ0Tm0Ml5Kf65FG-FDN41_21QSFangSIHevLTeHrBQUfqSS-0HMdFZEauZ59OXCIsa2LWtF2_mS3AAGKh7M-IyxwkUTXdExGTA2APNPLfgMQpOTi2eRM9X3e6rySfIkMrGiIEHFFw67yeVgpNfb1SReGVgC9iC8-VSxPyRpUaVAFVqTbndQP0gDtJsnvSL3uAC1FqVfc3WSWZ2rLGq3IvqhQxJYuQ5h_y7alarQUOU0vBoP3beGaMoJWCZQpZwE9mSkRvmuSQZ44Mjwd8Gt4UFoe96Fv2lcVJJ1sLeKPfd7rie5PchjHRwpl-e35qLYghbztOHYnnnA.jpg"
+      },
+      "quando": "2026-12-29T14:00:25.705159+00:00"
     },
     {
       "dados": {
@@ -1306,9 +1375,9 @@
     {
       "dados": {
         "nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-        "preco_de": 99.99,
-        "preco_por": 48.53,
-        "desconto": 51,
+        "preco_de": 99.0,
+        "preco_por": 58.0,
+        "desconto": 41,
         "cupom": null,
         "descricao": null
       },
@@ -1319,12 +1388,12 @@
         "MLB-4689433023"
       ],
       "msg": {
-        "id": 233832,
+        "id": 233858,
         "canal": "lobaopromo",
-        "texto": "JÁ COMEÇA O ANO COM CUECA NOVA\n🩲\nKit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra\n💵\nDe R$ 99,99 por R$ 48,53 (-51%) no pix\n👉\nhttps://meli.la/1tRXgTA",
-        "foto": "https://cdn1.telesco.pe/file/OEzAn9PHXuwODQuI7jcN9EsiC92np2DlIVWRR1z85TmDVT851r7lymW2_b7RHYFMbWI3VnLntJ-TnyjSpD0UxFDQ1LHo5NIVZJW8YKcvaaLB-M-5JllALwgE-xK4LWf6uMLp2glPIYQOR7rRY3Zu-5efjbZMUw1Y3MNQQ5ZB02TlIpF6k9ePhpF88QlGD7aYJKFXm-r_u_19SxwZse_SZJQ5T_5P7gRwXwD_Lm1Q5iIh97K3b4N03I8rgQPCkysB_wIJzXBN3vzrEmTRsZnNUoIYH8oi8Ml-ligZeyhu9L96PuOgDnTXtWJsZuwDnL3FE77hGWP98L1TBLmXy4hTSA.jpg"
+        "texto": "CUECA RASGADA NAO DA MAIS\n🩲\nKit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra\n💵\nDe R$ 99 por R$ 58 (-41%)\n👉\nhttps://meli.la/2kBtyEj",
+        "foto": "https://cdn1.telesco.pe/file/bqs7NbJJn1tQyt3EivOjWhAs0pidYqh_i-GKWV-8mqTGZ6VOPQ53CXwyktvQLE57eLDkegfSC-VW4f0qWhbaGL9Lk324ytJ-xUvCcfZ-l-tQZNHC8jHMYtlmRH5LrW-br4W_fMjUtx0G4QSw6ZQN5Yj6WR2AV-CjoHITfVvJgVcONr4sRxuhD_kp0yv6iTKDpw_3sPf24eqUdxlXme5-4ISZ6L6_LimWbiZIFlLkzQKMmzUQA2ZYvAgXMPoEjCsKe9bR8f4wbpgqHmbmbmercjZm1lb1ozh7jaO1evV9sEMz1C3g5P3Xug6IiEsEOB3jMNOMjXcDVeSC-I7XbaOVIA.jpg"
       },
-      "quando": "2026-12-29T13:40:20.936736+00:00"
+      "quando": "2026-12-29T14:20:27.671276+00:00"
     },
     {
       "dados": {
@@ -1466,33 +1535,10 @@
     },
     {
       "dados": {
-        "nome": "Kit Conjunto Feminino Fitness Top Nadador + Legging + Short",
+        "nome": "WAP Chaleira Elétrica WCE1 com Base Giratória 1,7 Litros, Filtro que Retém Impurezas, Indicador Nível D'Água, 1850W 220V",
         "preco_de": null,
-        "preco_por": 74.59,
+        "preco_por": 81.15,
         "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5308441535",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-conjunto-feminino-fitness-top-nadador-legging-short",
-        "MLBU5308441535"
-      ],
-      "msg": {
-        "id": 241946,
-        "canal": "grupotempromo",
-        "texto": "4 cores desse Conjunto!\n🥰\nKit Conjunto Feminino Fitness Top Nadador + Legging + Short\n🔥\nR$ 74,59\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/xrO5oRr6EL?r=1",
-        "foto": "https://cdn1.telesco.pe/file/IACzeeeezUzaqTi7SgyLLjjGh6jrJ2X-5s4iwhiSH1uZenVvwqBRXn104Lz7LVrGQTbRITKY0WyPHb4giToIyLymIFwk04gegheYa8MnLEQ1ukEubXZP4cZaMwUQs9ebjPY4ZtCNKYoM7v8_4xBs6UMA1kZwNhKvicQTTx7JihKuGEbvtP5diCi3TkqUU_YjiErL8iOTTbYoZ2Hb8yXkKOx-z2mJnMA1EfcuIjjP9pClBfCaW6jEQLVDRHJS47ooUNjpm8j1mR_ZZ9bpx1TQLmxx99NTyrmy0ecK2g4WhZatCvykigZhkhf1cmPNp1Y6d0kWWIoYUeELXakipiZF6A.jpg"
-      },
-      "quando": "2026-12-29T14:10:25.456621+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chaleira Elétrica Wap com Base Giratória 1,7L 220v",
-        "preco_de": 219.0,
-        "preco_por": 81.0,
-        "desconto": 63,
         "cupom": null,
         "descricao": null
       },
@@ -1500,12 +1546,35 @@
       "loja": "amazon",
       "dado": "B0CH5PTDY1",
       "msg": {
-        "id": 511128,
-        "canal": "ofertasdodia",
-        "texto": "💥\nChaleira Elétrica Wap com Base Giratória 1,7L 220v\n❌\nDe: R$219,00\n🟢\nMenor preço dos últimos 20 dias\n✅\nPor: R$81,00\n🔻\n63% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iNADNAJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/IULDChsxg4dYpHnzF5ovKRVPPni5lBqiICJ_Ni5orgpfD6HBTqAdOVIiBoGD_GYaEsl5fW3PHhj6NGZNnbDdwfizdRDhztBmg57PVnttxJsPbJhnwmL6Ma1wxJhTA9_JKYW9odqc7FHqqMdzoi1ZG7xoz8gvlkn1i-sdR0-5Ap_Tj2QocREm-rPKAsEctfAm2tpFoaBVP_BPL40BoXOFcc0bq5CJBGc-_0V84Mqr3f77cs5MiZ0WbXgbB-bQbbiEmfNJRKzgd-jhhXY3gAAU5k9YF2LMMjy9r6DDAo_uOn2O2Lpdi44b715IcC-ec0umgII1jgwTJa7nhiejWHKsfA.jpg"
+        "id": 241949,
+        "canal": "grupotempromo",
+        "texto": "WAP Chaleira Elétrica WCE1 com Base Giratória 1,7 Litros, Filtro que Retém Impurezas, Indicador Nível D'Água, 1850W 220V\n🔥\nR$ 81,15\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/dlu2hnIxSA",
+        "foto": "https://cdn1.telesco.pe/file/dhBIqGGpw44afGfawbsTvs8eCIf9zXWuKrQgrg5zFQ7o6CfAXnBpdqHdCoIszI-a0_lWauiJylx7Cl0YonN82U_WSQcYKAN1EyglhqA6b9bpiNzzIGCRrlX3A7iLXfR7vUphUNjlPT7RXTp73k68FhYDH9nmf8xcw3_F-o41fE2NvNBDVmOZeRFIxv1-8Z0EgI_acZ_LQKit2cwCXetur5tU80CBS6q_lZCl1JybRcUSrWw3NXoL6Wjd0rfWb7f4k1zAMJ0Uc5TtZaBcaQFp6ZopNWovCFxYaWNtdImyC7eq6xjBOGmeh7dC3kGSXXm0XHXhfjnLJoIhmdVqLkRLPg.jpg"
       },
-      "quando": "2026-12-29T14:00:25.705159+00:00"
+      "quando": "2026-12-29T14:20:27.671276+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carrinho Ferramentas 400kg Oficina Mecânico Organizador Preto/Laranja",
+        "preco_de": null,
+        "preco_por": 452.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB36762439",
+      "loja": "mercadolivre",
+      "dado": [
+        "carrinho-ferramentas-para-400kg-oficina-mecanico-organizador-pretolaranja-the-black-tools",
+        "MLB36762439"
+      ],
+      "msg": {
+        "id": 76380,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCarrinho Ferramentas 400kg Oficina Mecânico Organizador Preto/Laranja\nR$ 452,00\nhttps://meli.la/2NYuPiK\nFERRAMENTAS ORGANIZADAS NA GAVETA DA SUA OFICINA\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/rg385mePjJ9BIdPgfSJ355NHCJXufcW7ZGMUHAuEyeivYDeRs1VReb09tr4tiem3oNhB9tQRTUd-1-K-CiyEiujsdt21C4aRBjf9rmw8jnOqxxeMAdsqkxohrb6c8yW6AZa6yenAv6kwkUH7MkmOV4wYo1QJSPXdFLUL7BMv4XlRA-xuDA3dK-y0ySzUfk90Orywgk5kOquk6JZ1ra7Nj4Kd566cqTZlpTUoNTVAekOdNtncU9YX_GgmyqKXRaBe2r8KnqQtGclODnB4XVADLjeg6d4xwRm9xuZaETrS2xLbVWasfoBMdglsgN8ndvW2DLorffD3bMTt4QtwrCQ-Mg.jpg"
+      },
+      "quando": "2026-12-29T14:20:27.671276+00:00"
     },
     {
       "dados": {
@@ -1858,6 +1927,26 @@
     },
     {
       "dados": {
+        "nome": "Ômega 3 Epa Dha 120 Cápsulas Vitafor",
+        "preco_de": 168.0,
+        "preco_por": 81.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07939CW22",
+      "loja": "amazon",
+      "dado": "B07939CW22",
+      "msg": {
+        "id": 511141,
+        "canal": "ofertasdodia",
+        "texto": "💥\nÔmega 3 Epa Dha 120 Cápsulas Vitafor\n❌\nDe: R$168,00\n✅\nPor: R$81,00\n🔻\n52% de desconto\n🎟\nAplique o cupom R$11,69 no anúncio\n🎟️\n:\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0eiRaFv9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Mspo5M6Ebr4jElVaynBa2NFd7CQuARmJpu1a5O-qjW9vQcDPorz-onAWwBobub9Eu4dXp1NkJv9N0n4lhvnPEmaDwHT3HIi9F5e67-xGepsatGx-54URdWqJUalZFP2G7PyjTtDYSaaVuyA53UmeX3dZLbDYtalJwI0EVS6aUuBwE4f9o7_o9rKUR2mYDQOThFRlDiKCeQ74sCi_GG7SWGi8CTQHrHo2zaZk1nJDiPUasDtoEoFmpZBi_t7o5JPVtIwUJnZe85ZdwvVFGpURd1IHvLY4faQ7TrX1lOYtTY-sITbgqrM3nB6csmz75KcdrV0rQkb98j27XjJZAjEwTg.jpg"
+      },
+      "quando": "2026-12-29T14:20:27.671276+00:00"
+    },
+    {
+      "dados": {
         "nome": "ELG Suporte Articulado para Monitor 17 a 35 Polegadas Pistão a Gás Branco | Monitores de 2 a 9kg, VESA 75x75 e 100x100mm, Altura 14 a 42cm, Avanço 54,3cm, Giro 360°, NR17, Modelo F80W",
         "preco_de": null,
         "preco_por": 118.0,
@@ -1975,86 +2064,6 @@
         "foto": "https://cdn1.telesco.pe/file/H9cDOi6Fyr234sC3Aa37XoXs-w7y11ck0am5oSho4bCZ7xeK7tTZVAQbd2cW_YZEikibDKlQHBOqxxkl2nws999hW2xaOTaCsybKv1BA_h-UZgenBjWYIx5pLtnhtWrk6ACPEwtUBOZVlfOeKcIpnlLv8JTKIvLJLeZT1KK5pfOAXcYMb_nqf93oLj4Vf5qyuPUtiKyyS45BRVo6AHKAqfEaPb08wxJBLJDzshpOCRfDiYonWxOM3BeR7vUH-3dmt41ZFxPs0Y9jWvWe8uxitsewVL5OvR3MwEKs5tI1Scr7-zWl5kBEiMP0GDWBkvpG4VrWBrKo8fyOhKmthTfCeQ.jpg"
       },
       "quando": "2026-12-29T12:40:40.661296+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse Gamer Redragon M612 RGB Sensor Pixart 3104",
-        "preco_de": null,
-        "preco_por": 79.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B08T68T1T6",
-      "loja": "amazon",
-      "dado": "B08T68T1T6",
-      "msg": {
-        "id": 16788,
-        "canal": "achadosdotb",
-        "texto": "💻\nMouse Gamer Redragon M612 RGB Sensor Pixart 3104\n📉\n44% OFF\nR$ 79,99\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/h54\n✨\nPreco acessivel\n✨\nSensor Pixart PAW 3104 de alta performance\n✨\nIluminacao RGB\n✖️\nMarca pode ser desconhecida para alguns usuarios\n✖️\nDesign pode ser simples para quem busca estetica avancada",
-        "foto": "https://cdn1.telesco.pe/file/i4I8_wT2vtBqChOVYwT1nSisNy_V_wnFwj0QGfmgIq8rGgCWcDKP0swDxDBb7aUw-Ape1hK1RrMuBFNH7HgXU5HiHcUEirdC6BUCpDM67s7ONcg-nZTmO3Mnx5HVi8sNGFsS5lGuo_9El6SfqMkc93mV_KsUZvi6VXfta0il3m8WPlTxZ9U4VfK0XD1n3g06cWTTgQFVb8FoXD0DMBfCovqeeKgS-Om7rUX6xHoiFR4zHrihJfKuOUZvnnnm2SVk3JWt0O1bMMJH_H5Fp7NgwPj83bbIn1-_lfyEO-7laGajgqMMDuKMMFyD1mufID6yk7kXR1YqNH-RrUNcMi2XmA.jpg"
-      },
-      "quando": "2026-12-29T11:40:28.434928+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Philips Walita, Liquidificador Série 3000 Turbo, 110V, Preto, 1000W - HR2270/90",
-        "preco_de": 249.0,
-        "preco_por": 124.0,
-        "desconto": 50,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CX1TKC62",
-      "loja": "amazon",
-      "dado": "B0CX1TKC62",
-      "msg": {
-        "id": 511119,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPhilips Walita, Liquidificador Série 3000 Turbo, 110V, Preto, 1000W - HR2270/90\n❌\nDe: R$249,00\n🟡\nPreço comum. Já esteve R$124,00 em dez\n✅\nPor: R$137,00\n🔻\n45% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B07xVt2iR\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/rm92IOWXLIaO8Wept-D_XSI-ItA1jG18uaN5yWXASYf283VBxDyxyntESuJlq12A4LUt5tCn8KI1p0LdFdR7qWWNLy9Qqr0GAoXMbLhb9ig2UmfrmxQitbI1oSkQj49lD1n91_VELkqjCChgqq2EFT5IfmBsKec-lC6doWG9s2fHe9jS88hjWs6CtzntxPEBVyE5A9YU4-JbI_K8rpfIdvST2BqRajJ-yfjuzhiIvB10PPHeObRzB-aTKa8PBzO-cjbiY2O-dcudIxgTLIEbXV9t5diW7NimHoFiqxXqVI4vv6wpm4BPClvf89_n_NZeZQe2Oe9Y1yt7Gg-6XDu_GA.jpg"
-      },
-      "quando": "2026-12-29T13:40:20.936736+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Nautica Voyage Sport EDT 100ml",
-        "preco_de": 168.0,
-        "preco_por": 86.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B01HT60GU6",
-      "loja": "amazon",
-      "dado": "B01HT60GU6",
-      "msg": {
-        "id": 233842,
-        "canal": "lobaopromo",
-        "texto": "NAUTICA NÃO TEM ERRO\n🧴\nNautica Voyage Sport EDT 100ml\n💵\nDe R$ 168 por R$ 86 (-49%) à vista\n👉\nhttps://amzlink.to/az0X7HNTAZe5K",
-        "foto": "https://cdn1.telesco.pe/file/YGefu-jAjuEKyEdu0r30399ck1h4rsBCvw98l0nFAwzy_E375qhYDxys_n5sh9CvNqeXpjD6hpEGgsG4U4dwmc_2NqzYPrFmaMsJH8N1S6xJCFQgN6Q8XxWhUy3vGQhaPYrmhuijR1ADzvkaPGno6yUSgPXChbjb48fFmASo5jr8qoCPXQTX-_otm8grasvgOB0NUL4UG_lzIMzYbxex4ctanzMXNvUl12VF_Tl1iUFRVrsKNJod7R3dh5psQItEFtwIbTpC5eXL6PYG25lqFMicw_2qW_IKBP5qGlS7_0xFIpWWHf3BuComjyZK1kIAl2v01vF0rPremkurCXzhZA.jpg"
-      },
-      "quando": "2026-12-29T13:50:33.800009+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Gamer Samsung Odyssey G5 27 QHD 165Hz",
-        "preco_de": null,
-        "preco_por": 949.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0DWQK1Q8S",
-      "loja": "amazon",
-      "dado": "B0DWQK1Q8S",
-      "msg": {
-        "id": 76371,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMonitor Gamer Samsung Odyssey G5 27 QHD 165Hz\nR$ 949,00\nhttps://www.amazon.com.br/dp/B0DWQK1Q8S?tag=bsc034-20\nFLUIDEZ PRA TRABALHAR MELHOR\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/SpRDaF7npuvsk5dyNj__tegaX0LDX9lX5sDkQpDbBca-Xv7yQGh3NkPVuH0b8H_5bUgm1Ogkj6sDKrjhlO0LgTmw7X05BJ1dNFtrLXiWaQ5PW8bRVHp89l949LBBvVPNlAy0Guj26d7EhZvuDBYYE7WnPH1uMb4ybZbz3ui0Y5YSLP1vbh5BW4SwgqcQKhD2rcLfd8xpYa6z_GybIJfbzQWI2JR-1T5UMZlzdOLA2vXg9O1aKitAZ7NZ0-OmKJ3d8WsUmwSlB1GSyTa94L2OtB7i-3unAJ1c6_a-eSQcEZNr_Q0qpwNmdQui7wxBk6AEzJyqu3ohp0J4jdXQLIpmvA.jpg"
-      },
-      "quando": "2026-12-29T14:10:25.456621+00:00"
     }
   ],
   "fila_postados": [
@@ -2142,7 +2151,6 @@
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
-    "shopee:54166806189": "2026-12-22T14:20:25.950465+00:00",
     "shopee:23299143621": "2026-12-22T15:00:27.574552+00:00",
     "ml:MLBU3950107202": "2026-12-22T15:20:24.701539+00:00",
     "ml:MLB-4842714153": "2026-12-22T16:00:26.357661+00:00",
@@ -2526,7 +2534,8 @@
     "amazon:B0DCKD3M48": "2026-12-29T12:00:32.431014+00:00",
     "shopee:54308194635": "2026-12-29T12:40:40.661296+00:00",
     "ml:MLB-4133864909": "2026-12-29T13:00:24.821026+00:00",
-    "amazon:B0F8P16K2L": "2026-12-29T14:00:25.705159+00:00"
+    "amazon:B0F8P16K2L": "2026-12-29T14:00:25.705159+00:00",
+    "ml:MLBU4346693814": "2026-12-29T14:20:27.671276+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2549,5 +2558,5 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T14:00:25.705159+00:00"
+  "telegram_ultimo": "2026-12-29T14:20:27.671276+00:00"
 }
