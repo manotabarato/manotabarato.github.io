@@ -9,10 +9,10 @@
     "achadinhos": 58483,
     "ninjaofertas": 46974,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511026,
+    "ofertasdodia": 511032,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76302,
+    "promodeal": 76304,
     "grupotempromo": 241850,
     "grupodepromocoes1": 207618,
     "lobaopromo": 233774
@@ -48,7 +48,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "ml:MLB-5745165272": "2026-12-22T11:20:24.393968+00:00",
     "shopee:23799143609": "2026-12-22T11:40:22.793623+00:00",
     "ml:MLB54514525": "2026-12-22T12:00:23.740976+00:00",
     "shopee:41310511491": "2026-12-22T12:20:23.228562+00:00",
@@ -197,7 +196,8 @@
     "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00",
     "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00",
     "shopee:23699429861": "2026-12-29T10:40:21.608646+00:00",
-    "ml:MLB-3254583335": "2026-12-29T11:00:31.738719+00:00"
+    "ml:MLB-3254583335": "2026-12-29T11:00:31.738719+00:00",
+    "ml:MLBU5959821492": "2026-12-29T11:20:38.197035+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -245,9 +245,9 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7654,
-      "aprovadas": 4526,
-      "postadas": 232
+      "lidas": 7660,
+      "aprovadas": 4530,
+      "postadas": 233
     },
     "tudonapromo": {
       "desde": "2026-12-10",
@@ -257,8 +257,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6566,
-      "aprovadas": 3802,
+      "lidas": 6568,
+      "aprovadas": 3803,
       "postadas": 41
     },
     "grupotempromo": {
@@ -280,12 +280,8 @@
       "postadas": 324
     }
   },
-  "ultimo_post": "2026-12-29T11:00:31.738719+00:00",
+  "ultimo_post": "2026-12-29T11:20:38.197035+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "shopee",
       "categoria": "barbearia"
@@ -293,38 +289,19 @@
     {
       "loja": "mercadolivre",
       "categoria": "academia"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
     {
       "dados": {
-        "nome": "Relógio OPK 8112 à Prova D’Água",
-        "preco_de": 236.0,
-        "preco_por": 76.0,
-        "desconto": 68,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5959821492",
-      "loja": "mercadolivre",
-      "dado": [
-        "opk-8112-relogio-masculino-original-quartzo-a-prova-dagua",
-        "MLBU5959821492"
-      ],
-      "msg": {
-        "id": 511022,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRelógio OPK 8112 à Prova D’Água\n❌\nDe: R$236,00\n✅\nPor: R$76,00\n🔻\n68% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/19QnN1q\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ce71NLQ3J9GbdOPJ7M2yUETiX_BaH0ltNdEQoWpAgIWxh0lgQNjnBnITAX8zao4-cHeciYNfpcV6nmzcrhbUoKP2xY-imIBLvsL2S4dbe2UyxkfKHoR5XuHNtBq4CDz0LJvLfBtNfLCG7kZ0hxxtJQOAlfld4tCxfZA2baciDv6SVsXuMNyGdDkjRbrJM116D2Ku9b6vvaMweSRfr0FgicW93WtwMwfDjg88sHDGfT6TVij1ybobnrVlkVY2HxxxP36VzXd-DTA-Oo-8cDaTCQFFKRORbJmUHxFHgeliQZjPeVmS3xO7krVclEiCcz502Hcz6Q4fTzczTUcCjvOBLg.jpg"
-      },
-      "quando": "2026-12-29T11:10:21.277097+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L",
+        "nome": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L + Frete Grátis",
         "preco_de": 34.99,
-        "preco_por": 21.62,
-        "desconto": 38,
+        "preco_por": 19.0,
+        "desconto": 46,
         "cupom": null,
         "descricao": null
       },
@@ -332,12 +309,12 @@
       "loja": "amazon",
       "dado": "B0FNQ2TPDZ",
       "msg": {
-        "id": 233766,
-        "canal": "lobaopromo",
-        "texto": "SUA ROUPA MERECE MAIS QUE ÁGUA E ESPERANÇA\n🧹\nBrilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L\n💵\nDe R$ 34,99 por R$ 21,62 (-38%) à vista\n↩️\nCompre em recorrência (cancele quando quiser)\n👉\nhttps://amzlink.to/az0wVdxaRDMPx",
-        "foto": "https://cdn1.telesco.pe/file/e-pNGcw8BFN56Krw4K9Ji-KV-Cc6bLQf5GwRVdVFsN2g9tNuo39nSPYHD7amaphyIWVvAw5Y3Z35NsK6ECInfAnM1wzY9FRnxebLOTR0IaZrD9bVwEHhrmKE6ztJWcQDJ5o7jQ1i6Q_-bbwWrMB5Gjd5jWH-NY__Y3qHTMsyvi-4domawkNtF4aKsxxfzGrxVaqLnrSud4BxVdkQuyNGnFrzsTr61sLQEE-1je6pWTxsiuJcVjlYTQ3KH26HOQ5jRYet1KeG1WOpW-kib9cXuOCorDNYsTjonAVHJUq3TATZwMp4pdnU_JnqbQnmMbrViNDIlufGt5TQGcI00gKPPQ.jpg"
+        "id": 511028,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBrilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L + Frete Grátis\n❌\nDe: R$34,99\n🟡\nPreço comum. Já esteve R$19,00 em nov\n✅\nPor: R$21,62\n🔻\n38% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00cmxJ7n\n🔗\nMais na Amazon\nhttps://link.amazon/A0empGgzt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/WnZcaJDKU5A7n4T0UBonHCQC0Iz59yCZvC6IyeH2-sE805YdufBT5WNd8mQkwVbczacjuqnOB_MLcabhDZCWBPuMj9WxOCfrZr2ACNRRghxVDLv9hSZgWqIK-d6A0sCaM7SQWuIpFE1Zb84A3PQ97lvFrWVoZAozNDYN1Q61Eu0Fph8mxhcGjgxwaTSbku-8Zi1pMVsvx8nLsU6-sK7H-tZX35r4hHX4xGjBs_kOTyfw2RBf3jshcxARQhblhhvN_aUP8snjwaZc4O1fQVIDBT93L_s30-hgdvaR6KV_BxD0i6qAEd_iy5U1ua_WtFl6huMh1Jyk7xi5018o4452Kg.jpg"
       },
-      "quando": "2026-12-29T10:30:21.519353+00:00"
+      "quando": "2026-12-29T11:20:38.197035+00:00"
     },
     {
       "dados": {
@@ -404,6 +381,26 @@
     },
     {
       "dados": {
+        "nome": "Café em Cápsula Nescafé Farmers Origins Compatível com Nespresso 10 Cápsulas",
+        "preco_de": 23.0,
+        "preco_por": 11.0,
+        "desconto": 52,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0D8CM9LNB",
+      "loja": "amazon",
+      "dado": "B0D8CM9LNB",
+      "msg": {
+        "id": 511031,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCafé em Cápsula Nescafé Farmers Origins Compatível com Nespresso 10 Cápsulas\n❌\nDe: R$23,00\n🟡\nPreço comum. Já esteve R$11,00 em dez\n✅\nPor: R$13,00\n🔻\n43% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0iOkpz05\nhttps://link.amazon/B056H1rjw\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nh3wus1Ba0tJnDVyL6-wZGoGJ6nMEw-qyLY6KtYqyVzSLxkWgrBlNuW-ejWEqYk756N8s2fOefjMjFPgZ5DAcstYEVMBOkNQTLtFPjoRNrYH2GAe3Xh7EZfWGk58pKHCTTdHUwjw480qu5Ld75Fx9JJneGoHiG6fjIL7CTe1cJcskmqqZ-CK2cHdmAXY4ywI4RcFsaqYFR9dma7HtSN5HXmpn0xOs2N_2vyYGyUecpuPiu-N6G1mcJIDlHJHEMpr_h25FXTxsmRogya6OmfRCHrN1q9McLyNzSdhwe9Jj-o-HYfI4gQutyPZJmqzmc5gXIbXrxGd-hZxx0hCYc9EfQ.jpg"
+      },
+      "quando": "2026-12-29T11:20:38.197035+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml",
         "preco_de": null,
         "preco_por": 249.0,
@@ -467,29 +464,6 @@
     },
     {
       "dados": {
-        "nome": "Controle Joypad Rgb Com Movimento Nintendo Switch Skyward Sword Blue",
-        "preco_de": null,
-        "preco_por": 149.32,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB2055194713",
-      "loja": "mercadolivre",
-      "dado": [
-        "controle-joypad-rgb-com-movimento-nintendo-switch-skyward-sword-blue",
-        "MLB2055194713"
-      ],
-      "msg": {
-        "id": 76290,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nControle Joypad Rgb Com Movimento Nintendo Switch Skyward Sword Blue\nR$ 149,32\nhttps://meli.la/1bJMPy2\nCONTROLE JOYPAD COM LUZ RGB PRA SUA PARTIDA\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/v00XpCoxSrnntxpefcQgEtExA9vJXaWmO4ndWMal3hiJ-e9IGL24b51shARStPdDycEKdO3BWsk1MHARvX2TskdLOtfGwV_zlmhhSTAYEje86EQS7t5DOMBwb8gIr2jCSVX1UDmJnzWAeijFyY1SXWbEKspzd-57lGOP8ovBZ0o6xRX8zAwMQGgOv7gpq5GB_FxBZDK7SC3Q8zCfd_KzsQ7FUAlZSgBHG3-IfFJNyZb-0FxwjD0KNpPzaLcJAnBhufs27A6LLVV6OjI0VK1e5K3xgb5PZFJhmQW3D38WqlsSlXpXT7NtAncnRiMWY_31PkQMq907PVa5_lBZEZMpng.jpg"
-      },
-      "quando": "2026-12-29T09:00:27.711884+00:00"
-    },
-    {
-      "dados": {
         "nome": "Toshiba Smart TV QLED FHD 50\" Polegadas 50V45SS",
         "preco_de": null,
         "preco_por": 1789.0,
@@ -510,6 +484,29 @@
         "foto": "https://cdn1.telesco.pe/file/dD5AAF-HxNJKRqE5y39BfNONNxuIhxXraYGcSVu6llgHFlz6vPYvjBj_MbLGy5t6Ok21X87KIyJD2Hhu5TkXRQrAwi6lsOe5LKZ3ZKtIKwhssp7sjJLA5w7VO8xm7zP4rXA0vrCeJsfXXUO_7WCU0a6N09WwFMH1fWwOO_U_qZERMDvbID0BcEOdYgUfxfn0b-MhXcsp_O9orcto70803wXX1Mgoaon5XmrBYw_uqtJBbfq5FD2veUKIRVhqd9FKQoyFsaCdSMtEVpl3DT7-a_v-Vbz8EkgBRvPL2wDSSR4DeAUDcJKNwMWka1ZZUKaCpoh-NBpPqPtvUjT0dcSImQ.jpg"
       },
       "quando": "2026-12-29T10:50:23.646208+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Controle Joypad Rgb Com Movimento Nintendo Switch Skyward Sword Blue",
+        "preco_de": null,
+        "preco_por": 149.32,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2055194713",
+      "loja": "mercadolivre",
+      "dado": [
+        "controle-joypad-rgb-com-movimento-nintendo-switch-skyward-sword-blue",
+        "MLB2055194713"
+      ],
+      "msg": {
+        "id": 76290,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nControle Joypad Rgb Com Movimento Nintendo Switch Skyward Sword Blue\nR$ 149,32\nhttps://meli.la/1bJMPy2\nCONTROLE JOYPAD COM LUZ RGB PRA SUA PARTIDA\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/v00XpCoxSrnntxpefcQgEtExA9vJXaWmO4ndWMal3hiJ-e9IGL24b51shARStPdDycEKdO3BWsk1MHARvX2TskdLOtfGwV_zlmhhSTAYEje86EQS7t5DOMBwb8gIr2jCSVX1UDmJnzWAeijFyY1SXWbEKspzd-57lGOP8ovBZ0o6xRX8zAwMQGgOv7gpq5GB_FxBZDK7SC3Q8zCfd_KzsQ7FUAlZSgBHG3-IfFJNyZb-0FxwjD0KNpPzaLcJAnBhufs27A6LLVV6OjI0VK1e5K3xgb5PZFJhmQW3D38WqlsSlXpXT7NtAncnRiMWY_31PkQMq907PVa5_lBZEZMpng.jpg"
+      },
+      "quando": "2026-12-29T09:00:27.711884+00:00"
     },
     {
       "dados": {
@@ -642,6 +639,29 @@
     },
     {
       "dados": {
+        "nome": "Jogo De Frigideiras Francesas 3 Peças 14 18 24cm Preto Nacional",
+        "preco_de": 79.0,
+        "preco_por": 55.0,
+        "desconto": 30,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:10747178878",
+      "loja": "shopee",
+      "dado": [
+        "359066629",
+        "10747178878"
+      ],
+      "msg": {
+        "id": 511026,
+        "canal": "ofertasdodia",
+        "texto": "💥\nJogo De Frigideiras Francesas 3 Peças 14 18 24cm Preto Nacional\n❌\nDe: R$79,00\n✅\nPor: R$55,00\n🔻\n30% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5qAtW8uZsq?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/up9rf81sdtUqOy_YhjS3GUf46skKUvbT-GrUlroqsDmif8WP0aKYwtjutW14RUDprAGbcz4RKnywLCYXjLs9I-RwUBOLFgI_CnHRRbCmysuG7S2j6XNi7E64kwYSo1cCFKXiT79P0f0Tt7iim4p2Z9O9IRY3_CRNzp0NUIr5mMGJguuCCTQpO4IiHTFrnLeyOVAsXTUmiNNI7fIxpsYipTkcdoI-5cMI5oqrxX8sN119ab4kbala1BveWAsv6jOqw4dFdSez6eOcGBi9g0mPM5BAlLoJhIP55otk_5bb2ITiZXf8fZX46y3kHKRR0Z2ZL7B1ziXtbHxMYL7Quf7S_g.jpg"
+      },
+      "quando": "2026-12-29T11:10:21.277097+00:00"
+    },
+    {
+      "dados": {
         "nome": "Webcam Full HD 1080p com Microfone USB Foco Automático",
         "preco_de": 59.0,
         "preco_por": 35.0,
@@ -728,26 +748,23 @@
     },
     {
       "dados": {
-        "nome": "Jogo De Frigideiras Francesas 3 Peças 14 18 24cm Preto Nacional",
-        "preco_de": 79.0,
-        "preco_por": 55.0,
-        "desconto": 30,
+        "nome": "Chocottone Bauducco 400g",
+        "preco_de": null,
+        "preco_por": 19.75,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:10747178878",
-      "loja": "shopee",
-      "dado": [
-        "359066629",
-        "10747178878"
-      ],
+      "chave": "amazon:B01NCDUZXD",
+      "loja": "amazon",
+      "dado": "B01NCDUZXD",
       "msg": {
-        "id": 511026,
-        "canal": "ofertasdodia",
-        "texto": "💥\nJogo De Frigideiras Francesas 3 Peças 14 18 24cm Preto Nacional\n❌\nDe: R$79,00\n✅\nPor: R$55,00\n🔻\n30% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5qAtW8uZsq?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/up9rf81sdtUqOy_YhjS3GUf46skKUvbT-GrUlroqsDmif8WP0aKYwtjutW14RUDprAGbcz4RKnywLCYXjLs9I-RwUBOLFgI_CnHRRbCmysuG7S2j6XNi7E64kwYSo1cCFKXiT79P0f0Tt7iim4p2Z9O9IRY3_CRNzp0NUIr5mMGJguuCCTQpO4IiHTFrnLeyOVAsXTUmiNNI7fIxpsYipTkcdoI-5cMI5oqrxX8sN119ab4kbala1BveWAsv6jOqw4dFdSez6eOcGBi9g0mPM5BAlLoJhIP55otk_5bb2ITiZXf8fZX46y3kHKRR0Z2ZL7B1ziXtbHxMYL7Quf7S_g.jpg"
+        "id": 76303,
+        "canal": "promodeal",
+        "texto": "🍞\nChocottone Bauducco 400g\n🍞\n🔥\nPOR R$ 19,75\n_(mínimo de 2 unidades)_\n🛒\nCompre aqui:\nhttps://www.amazon.com.br/dp/B01NCDUZXD?tag=bsc034-20\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/UdI6Y6RLArQH22kLj9cE69MEebbTXGxQABVrMs4rqN5JEvDL__mIggfIOIV1h757yds8UxLtaSRql_-AfA8H0o4MdQsvt9zPUuw6NhTUmDIGpQjNZXQut5O_8z_cw5P40rLFUsYcd5U9hxdZgzBe4lVSuJWaCZHbAvEwfKOsXn4O0No1SSwtQLqVufR9kuIWUgX_howNYz5rOaxUUz2MJl2eqz1WJzRVjsFjcsneZUvUnbDxmdSbIp2RHEq4bjGbgMundoR_fnz09UKsTU9niRw6mNG7gwQ3BuXqlE_9CALjFaJWozRCjPeohNLAidxSSUEYNSRWuNiLnxXINa8Qmw.jpg"
       },
-      "quando": "2026-12-29T11:10:21.277097+00:00"
+      "quando": "2026-12-29T11:20:38.197035+00:00"
     },
     {
       "dados": {
@@ -771,26 +788,6 @@
         "foto": "https://cdn4.telesco.pe/file/TMBAZQlI7vSybXFGeobiyaz0pjmdpuRyMtGrixJKp9XtXF26BUdil6HNMBQtTkp3ti5lAwCOLZnyOW6Xts9rS_ie8cuYSFS80nPyCNcpFoiX7hiScbZRhNDfhs5l6UC0-hkpbtZy0fKht3n2_7rPKg8o5gW_ioZxXDIkCR3Xw08oQYo5-hSl8LO3xl2K4pJ5MVzkHMzLGq5ms-N8WettU3JIFzEh-PQ7l8drPGQfsNrpBpsm_fC7dbp-4ZrYAtXJ2fO0ghKIzsdUTvSXj3BxP1wRoj7f1MEIWvWIlKde0wpfwHmYCC92h1GIPjqQJaIMXxYNo1uSuhe3CeHfF5OdgA.jpg"
       },
       "quando": "2026-12-29T10:30:21.519353+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chocottone Bauducco 400g",
-        "preco_de": 24.99,
-        "preco_por": 19.75,
-        "desconto": 21,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B01NCDUZXD",
-      "loja": "amazon",
-      "dado": "B01NCDUZXD",
-      "msg": {
-        "id": 233772,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE NÃO ABRE MÃO DE CHOCOLATE NA CEIA\n🍲\nChocottone Bauducco 400g\n💵\nDe R$ 24,99 por R$ 19,75 (-21%) à vista\n👉\nhttps://amzlink.to/az0BbGxufg8H9",
-        "foto": "https://cdn1.telesco.pe/file/suGAgT6Ru9Cap-VY0YuE5Zc3c_vuoMdrlEJcYzURlHVf9MjCs-H2N0hQcp34kFNXANEXQ6VNCbRW1_1UL-iKbTN5vY3kGbC9Ci7kyPVa9fx99LAzAUyYb0wnn1Xd__XtiGy-Ki8xOweLJBr3QlwTxL4Y2FnG_HhGVFl5kcTDlQoJjFn46bV2tT7dLsyzcQ2fMnlSXiKGonAXLA7Z103xUmYQunJ1YSD6jKzal2rFq4YrJSPkhmMgRxDqDllkssC7bBG_cmdkbK_AhZMJRiOi7x1VPPWEscirzCehr_W-2-QJoCB0ciKIxvxp6NdvkLR9EO7VY6UDnbm66lHW2mnH2g.jpg"
-      },
-      "quando": "2026-12-29T11:10:21.277097+00:00"
     },
     {
       "dados": {
@@ -894,6 +891,29 @@
         "foto": "https://cdn1.telesco.pe/file/N6yLuse0qtp9uVAIuzEORfTJFu-d1vmTnamSk-atUdK1toiFRR5rw6okOXbnWDEdTzXVFgvXk0HrB6u-mxsC0SLr7YeRlXaDIQvThfmMQXb8tWbrEUhjUbyxn5GvqxUQg5m_r2RS3jTR97PHGp4Rbj-UHQhsnK2fzELIwDhQTdWKwRnF4-3cS1wJDQnrlBmbZW9gPwHtiEtMvgBw3uOdnYKTvTdX3ltVn_5WxO7Qh81qZl1lcPF4JuwM0sQhd7fJOhApxWmKssJMIJot0MCWP-US7j0LnDc7aITLVnZPHkv9Tfy4GcHXB95QjxUjRdeQo1Hxopk8aOnpjgq6KNMfPQ.jpg"
       },
       "quando": "2026-12-29T10:50:23.646208+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Coberdrom Edredom Grosso Dupla Face Blend Conforto Solteiro Altenburg",
+        "preco_de": 179.0,
+        "preco_por": 139.0,
+        "desconto": 22,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB64885321",
+      "loja": "mercadolivre",
+      "dado": [
+        "coberdrom-edredom-grosso-dupla-face-blend-conforto-solteiro-altenburg",
+        "MLB64885321"
+      ],
+      "msg": {
+        "id": 511029,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCoberdrom Edredom Grosso Dupla Face Blend Conforto Solteiro Altenburg\n❌\nDe: R$179,00\n✅\nPor: R$139,00\n🔻\n22% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2soPBaQ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/S0_cuPKJT5CWYdB0z40HAzPiHia6_RDE4Ajf-yPRGhY73L8Nue6BQYnuTYFXiAmhRP058m3lX-9H7UtsttOuRJjlX00j-5osHHgJaIf4tuReFdqj2CqutSJtGyBqSJzA9F-M_o8e4DRrPIcmgFkAdehK6oO_eyJZOtCbKiyj2s4H5kBx_uGZDpBl96FHltJDpRcysnY6okyFHGj4gSpgm_FcE7snzGxUsy1exRZKXiF989PrzRFJGa2jznxbzf5Vj_v6zbOolU3NeYC5oeu5NlJiRdTvwNwUGAyML14H268PIgODmmAGAnWj3L_MaYJXSeONvzxSmNB8yV7hAKoaVw.jpg"
+      },
+      "quando": "2026-12-29T11:20:38.197035+00:00"
     },
     {
       "dados": {
@@ -1003,6 +1023,29 @@
         "foto": "https://cdn1.telesco.pe/file/um9zlLICm40PtzHQCAJP3hFpTnNH7J8tJKyfbewaOywApg-JE6LqSUOseKfAofzFknuWKUqtl1n9O81M_cwYRlNA6P-p1jws1zY4RVvpFpZ_lFD1Geiqk6Ozhy8h1CN0PXIvU0Qjwoy6WZQAvmV__leYYKZey_00m74FVxTaSNiDa5MRl9Y0EvMN5_flTD5Me9z1gX6XB1rQ4B00L2Sj9WUivw4hxxmEy7AS1ZyG5i4QXr-UB2C3B5xFQ3QYdOG3Pgd0Q44g0EVkWce26vCgHgLDnNemIpfyvJ1d23G-4ZzvlkQdCJOaHpMC1lw4RNqEdvPDArzfJsErt-X9d-p3dw.jpg"
       },
       "quando": "2026-12-29T10:40:21.608646+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ar-Condicionado Haier Split Inverter Frio 12000 BTUs",
+        "preco_de": null,
+        "preco_por": 1664.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58223814218",
+      "loja": "shopee",
+      "dado": [
+        "822103155",
+        "58223814218"
+      ],
+      "msg": {
+        "id": 511030,
+        "canal": "ofertasdodia",
+        "texto": "💥\nAr-Condicionado Haier Split Inverter Frio 12000 BTUs\n✅\nPor: R$1.664,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/W9MeOaLos?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HBjlpi5XZQVQIYZEdxQ007Fo3vz7Nh6W_OAqxXMpAwNncVxH9VL0x1AsOX6e-tRPW-TlyT6zh9_Upj4vaQCahybE6g59oBJNdumdmLVXaw282Xgu_31pxxIDYkqj2tkmKaCjwJKNgGqYyhpQDt0dZjxAMPsPW9_LYN1A6sv9HMGGENU3OV0tEAKJCaHBdOTNsP0d3aNJKbt7DpbYDdX7mGL99fN_OdhqKIHkt4Y4mX0eDehI9HZFXp27FvbfwyKrmisQdmlxiYKW35gCwjiaTL6yHsV0XN4YnxMqBpmMrulzktRwTbDoVRUbqHY_G0dNaOqaQMwuLgPHj-SKtsbGvQ.jpg"
+      },
+      "quando": "2026-12-29T11:20:38.197035+00:00"
     },
     {
       "dados": {
@@ -1156,7 +1199,6 @@
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
-    "ml:MLB-5745165272": "2026-12-22T11:20:24.393968+00:00",
     "shopee:23799143609": "2026-12-22T11:40:22.793623+00:00",
     "ml:MLB54514525": "2026-12-22T12:00:23.740976+00:00",
     "shopee:41310511491": "2026-12-22T12:20:23.228562+00:00",
@@ -1540,7 +1582,8 @@
     "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00",
     "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00",
     "shopee:23699429861": "2026-12-29T10:40:21.608646+00:00",
-    "ml:MLB-3254583335": "2026-12-29T11:00:31.738719+00:00"
+    "ml:MLB-3254583335": "2026-12-29T11:00:31.738719+00:00",
+    "ml:MLBU5959821492": "2026-12-29T11:20:38.197035+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -1563,5 +1606,5 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T11:00:31.738719+00:00"
+  "telegram_ultimo": "2026-12-29T11:20:38.197035+00:00"
 }
