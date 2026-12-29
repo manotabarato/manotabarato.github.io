@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16784,
+    "achadosdotb": 16785,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,12 +9,12 @@
     "achadinhos": 58483,
     "ninjaofertas": 46974,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511000,
+    "ofertasdodia": 511007,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76298,
+    "promodeal": 76299,
     "grupotempromo": 241850,
-    "grupodepromocoes1": 207603,
+    "grupodepromocoes1": 207607,
     "lobaopromo": 233768
   },
   "postados": {
@@ -22,7 +22,6 @@
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
     "ml:MLB-5532075156": "2026-12-24T19:20:23.653208+00:00",
     "ml:MLB-4182420507": "2026-12-22T19:20:27.851310+00:00",
-    "ml:MLB67146264": "2026-12-22T10:40:21.314913+00:00",
     "ml:MLB-3806655487": "2026-12-24T15:20:22.585368+00:00",
     "ml:MLB-6485174168": "2026-12-23T23:20:22.716568+00:00",
     "ml:MLB-2665876730": "2026-12-22T22:40:46.407589+00:00",
@@ -197,7 +196,8 @@
     "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00",
     "amazon:B09D4T7VT6": "2026-12-29T09:40:20.573610+00:00",
     "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00",
-    "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00"
+    "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00",
+    "shopee:23699429861": "2026-12-29T10:40:21.608646+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -215,7 +215,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2361,
+      "lidas": 2362,
       "aprovadas": 762,
       "postadas": 11
     },
@@ -245,8 +245,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7631,
-      "aprovadas": 4510,
+      "lidas": 7637,
+      "aprovadas": 4514,
       "postadas": 231
     },
     "tudonapromo": {
@@ -257,7 +257,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6562,
+      "lidas": 6563,
       "aprovadas": 3801,
       "postadas": 41
     },
@@ -269,9 +269,9 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7480,
-      "aprovadas": 4098,
-      "postadas": 149
+      "lidas": 7484,
+      "aprovadas": 4101,
+      "postadas": 150
     },
     "lobaopromo": {
       "desde": "2026-12-10",
@@ -280,12 +280,8 @@
       "postadas": 324
     }
   },
-  "ultimo_post": "2026-12-29T10:20:25.153667+00:00",
+  "ultimo_post": "2026-12-29T10:40:21.608646+00:00",
   "recentes": [
-    {
-      "loja": "amazon",
-      "categoria": "gamer"
-    },
     {
       "loja": "mercadolivre",
       "categoria": null
@@ -293,6 +289,10 @@
     {
       "loja": "mercadolivre",
       "categoria": "estilo"
+    },
+    {
+      "loja": "shopee",
+      "categoria": "barbearia"
     }
   ],
   "reserva": [
@@ -318,26 +318,23 @@
     },
     {
       "dados": {
-        "nome": "QUEIMA DE ESTOQUE - Buffet Aparador Retrô 4 Portas Multiuso Moderno",
+        "nome": "MONDIAL, Serra Tico-Tico 3000 GPM, Vermelho, 450W, 220V - FST-04",
         "preco_de": null,
-        "preco_por": 138.0,
+        "preco_por": 100.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "shopee:23699429861",
-      "loja": "shopee",
-      "dado": [
-        "1177302411",
-        "23699429861"
-      ],
+      "chave": "amazon:B0H2BH7W2B",
+      "loja": "amazon",
+      "dado": "B0H2BH7W2B",
       "msg": {
-        "id": 207594,
-        "canal": "grupodepromocoes1",
-        "texto": "O CHARME RETRÔ QUE FALTAVA NA MINHA SALA.\nQUEIMA DE ESTOQUE - Buffet Aparador Retrô 4 Portas Multiuso Moderno\npor R$ 138 no pix\n💥\nLoja Oficial na shopee:\nhttps://s.shopee.com.br/5LEcrkYvNh?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/aKQchb9NWLaJ-O7pIqzO1XuT3lhmOnB6MVmA--TglcPrbiIN-C526KXW7PixHzdBe970qxcT7GuzE-vfinHcKhhrHWQbRx5_XOpg9svad59fJzDO_45-rrYzTiqRX6irORoom2eel2-qDmgFl-TnuJhRVIuVeFuh1qXoIK_jzqTiATg-vBCDObbVnFiXtYPKGaVKRISvCBZmrmzqg2-NxTx33P2qrUVIOEL0uZ6CRkLAxo6nSY74G9e22e1rkMLN3kLGEAADRK5Jx5UtNE-ig67wzHHTHxFzBKWjwrHFgzfiBizRYbcg5TAw3g8gMXO5JYbBzX-blm5O0nWJyYH_Gg.jpg"
+        "id": 511007,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMONDIAL, Serra Tico-Tico 3000 GPM, Vermelho, 450W, 220V - FST-04\n✅\nPor: R$100,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B07Z9VISI\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Iv4MFtNZPslf06njm_ssCa8lWmlZTViiZiE1NGZK8sUifARZY4-fDCNXW9WfTKHhvM9V4YwyOJc4LiAoE-pBP1sK-pSyNcEKhcTVyh3i5LZtygXAFhH91q0hB4HjvvYriHBqDwh7m991fN_DYrdOjb0NjJ5YRCSO1XgeRZ4c0fbnBqIcetSxe0YOZllZQ9l-95FBw6tsfcZS2PCvL5z9U5XD3o7_iuE-9Pafv0NcysaxNm_mwVueCsT9UrffbefRgzyYA80Y-trROya8_3wyy1rTfD4Tkyu7LVhofv0nuiDtkk6u88fkKS2iAUCpl8rohNGFFutq2EWo6Hr9UKLgyQ.jpg"
       },
-      "quando": "2026-12-29T10:20:25.153667+00:00"
+      "quando": "2026-12-29T10:40:21.608646+00:00"
     },
     {
       "dados": {
@@ -404,6 +401,29 @@
         "foto": "https://cdn1.telesco.pe/file/WzGGaPovYAHtr7A-WwYKVpOuyZqwxhwcBcUGysSfeLIFMUbKr9xEwwjY4fZ8naLQ15VWOu5Wd6QzCRZm4Iu4b1n8TpaUQlmyYeM8aOL53-5TXsNHSSCpTdNIjcI1MMkbk17TYJxu_fdGDVWHZkA-LtVo-Rfwc0cvJZ4mQfpBwExYw1cVyg33NQN0C7MEibuTHdRfas-BGNfoKUHzg3RZBLgLfDFCTbstuDYX1KFt9HqajRYQtm4hBmIrEhy5DTGRGnHhhS-2RmhPl1o7_7O6FsW1WRCzcagBOGGnGx3DMn3HyPc0HolZLT_cVKVm30YIDq55lN94UjIBojhdr4jICA.jpg"
       },
       "quando": "2026-12-29T10:30:21.519353+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Regata De Linho Feminina Decote V Hering",
+        "preco_de": 159.0,
+        "preco_por": 79.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-2801100614",
+      "loja": "mercadolivre",
+      "dado": [
+        "regata-de-linho-feminina-decote-v-hering",
+        "MLB-2801100614"
+      ],
+      "msg": {
+        "id": 511002,
+        "canal": "ofertasdodia",
+        "texto": "💥\nRegata De Linho Feminina Decote V Hering\n❌\nDe: R$159,00\n✅\nPor: R$79,00\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2obLedj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/LMG7dM_CP39hJmWLFdJb5WnZsxx_kJDMPb03tejpBWH3qBLToHBGH1Cx5W4N4Pi1YtU64B_Dusw3WhfAXUfMrBA_pw13B7sAFlyYWXJLE-7x7_aSbK3BLTByI4iBqpA_mSJrDdctYnBR5-BYJ4jicqGfImdv67VcFHM11kz6FVpJbFIB4RgAh9QYK_E9LiVfFI6jI_RelQRLe5Q86fEWAELLsD-Qev-B9SztIxKnfKMAjo1di6bTdnX-zadU5JcWi1NN5kmweOGqrXRBh7FJXy0W4IgLrm4d8qaxeAC7H8kz2OaiaeY6lzQDkW6QsWqCBGf2YE3v8VUMd2eg9tJCFA.jpg"
+      },
+      "quando": "2026-12-29T10:40:21.608646+00:00"
     },
     {
       "dados": {
@@ -516,6 +536,49 @@
     },
     {
       "dados": {
+        "nome": "Armário de Cozinha Completa Aéreo 7 Portas e 2 Gavetas Planejada Suspenso",
+        "preco_de": 799.0,
+        "preco_por": 425.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB47436166",
+      "loja": "mercadolivre",
+      "dado": [
+        "armario-de-cozinha-completa-aereo-7-portas-e-2-gavetas-planejada-suspenso-branco-off-white-ripado-3d-carvalho-nature-amadeirado-juliana",
+        "MLB47436166"
+      ],
+      "msg": {
+        "id": 207605,
+        "canal": "grupodepromocoes1",
+        "texto": "ARMÁRIO SUSPENSO POR MENOS DE R$450\n😍\nArmário de Cozinha Completa Aéreo 7 Portas e 2 Gavetas Planejada Suspenso\nDe: R$ 799 Por: R$ 425 À vista\n💥\nLoja Oficial no ML:\nhttps://meli.la/28tDR6B\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/jRWEdHr3Dvxse2RK1CJzEQzA1SrcL7i63c_PCkc6HJDqXFRUw365B9IQ4Ic3rZTDfDdt8ZCV9RjVfjEIhf3S5xeWQSfGqMMRv1HR87VeThOifQ4pr1Z50zPkjHLrkWd1ynTYcmEkRpF_ZYMCHHxXPUC86t5jlnjlpjTRXlBBHcla-3nPQDr2thFHUPhY7Ly3tuK6oTpOSOSky-AaavBaBTuPQPV7mFdYc3HfctmOIfA4-JXgBKd3GlFbbsbbA2xMVDsfbimLmmsZAH404c98l5oDJErMgqcM8zjoNgSCqfQkLvgrqB4YJ5gWBRYbwklOXWC2HgOwhnLVTuS2W8wbCg.jpg"
+      },
+      "quando": "2026-12-29T10:40:21.608646+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mustela Gel Lavante Suave 500ml Sabonete Líquido 500ML",
+        "preco_de": 93.0,
+        "preco_por": 66.0,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B08NQNXMPL",
+      "loja": "amazon",
+      "dado": "B08NQNXMPL",
+      "msg": {
+        "id": 207607,
+        "canal": "grupodepromocoes1",
+        "texto": "MUSTELA VALE CADA CENTAVO\nMustela Gel Lavante Suave 500ml Sabonete Líquido 500ML\nDe: R$ 93 Por: R$ 66 à vista\n💥\nLoja oficial Amazon:\nhttps://cacadordelinks.com.br/p/36nofbus\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/nVphVYRvKfT0TslwGjGAfNIFA-YYkly1WJkiaet4WkibCZHbBnvpPC3A2cs3VLHjF_3KRSMLxM8DGvLHW3xDpiwvGc7vbIKnobhqs6MBHcAMJ0uhdKOfSeS2obF5r28JbM7HZyxUCi5plrqt8nFSkgGw7Chf3R6HEvBokhDf4KbmWuz4l42KsI9jUDjK_z2L52GtYSIZrIat7cI7_tbJCyy96vjOzGDYwQzvvlMeq9NLVx29ul65IqSMUxjMTuNdrpyiKjXCkElAFxzjugCtS6NVRBBzo9zSnrF6g72o3ZI3649j5_277ydrRHQaZoMGsnwanBKk0T1cQV2l19k3FA.jpg"
+      },
+      "quando": "2026-12-29T10:40:21.608646+00:00"
+    },
+    {
+      "dados": {
         "nome": "Notebook Acer Aspire Go 15 Intel Core i5 8GB 512GB SSD",
         "preco_de": null,
         "preco_por": 3224.0,
@@ -536,6 +599,52 @@
         "foto": "https://cdn4.telesco.pe/file/TMBAZQlI7vSybXFGeobiyaz0pjmdpuRyMtGrixJKp9XtXF26BUdil6HNMBQtTkp3ti5lAwCOLZnyOW6Xts9rS_ie8cuYSFS80nPyCNcpFoiX7hiScbZRhNDfhs5l6UC0-hkpbtZy0fKht3n2_7rPKg8o5gW_ioZxXDIkCR3Xw08oQYo5-hSl8LO3xl2K4pJ5MVzkHMzLGq5ms-N8WettU3JIFzEh-PQ7l8drPGQfsNrpBpsm_fC7dbp-4ZrYAtXJ2fO0ghKIzsdUTvSXj3BxP1wRoj7f1MEIWvWIlKde0wpfwHmYCC92h1GIPjqQJaIMXxYNo1uSuhe3CeHfF5OdgA.jpg"
       },
       "quando": "2026-12-29T10:30:21.519353+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 2 Jarras De Vidro 1 Litro Tampa Plástica Branca E Alça",
+        "preco_de": 31.0,
+        "preco_por": 22.0,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU6230317822",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-jarras-de-vidro-1-litro-tampa-plastica-branca-e-alca",
+        "MLBU6230317822"
+      ],
+      "msg": {
+        "id": 511005,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 2 Jarras De Vidro 1 Litro Tampa Plástica Branca E Alça\n❌\nDe: R$31,00\n✅\nPor: R$22,00\n🔻\n29% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1uEdNFT\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Bx8XJVUqL1JB6_-FC5zMbejeiFzQRv3iA7-F07wou3LaQ3I4H0IQVnhxDVUgTj5X577-b2axQ5w0zUDPpr1YD5fE9qtPxa-dGomMCX5pH8HG3NWqNs9qbGl12oaLAN-WKuPXj_7PBOuXtz41iSAd7NZqFPRLLIYIN0_U21pjBKlOcOW6oOWN8MeLJIMuyCTtqb-SlvVkKsEVsZZLjFw8KUplgQjlstNn6xq7X7zeVAScEvXPZx8BjYd-a1-SE5sEEOTnFXCtW_L3eO0paasXq8Y2KrctgOCU7wezTyhB3JfApAUZOpD8-y5ZNm9dQt4QI_neMSij10wvw5rD8Cpgkg.jpg"
+      },
+      "quando": "2026-12-29T10:40:21.608646+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Guitarra Elétrica Konig St Stratocaster Sienna sunburst",
+        "preco_de": 616.0,
+        "preco_por": 469.0,
+        "desconto": 24,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4363170880",
+      "loja": "mercadolivre",
+      "dado": [
+        "guitarra-eletrica-konig-st-stratocaster-brilhante-6c",
+        "MLB-4363170880"
+      ],
+      "msg": {
+        "id": 511004,
+        "canal": "ofertasdodia",
+        "texto": "💥\nGuitarra Elétrica Konig St Stratocaster Sienna sunburst\n❌\nDe: R$616,00\n🟡\nPreço comum. Já esteve R$469,00 em dez\n✅\nPor: R$519,00\n🔻\n16% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1ezQoTZ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/um9zlLICm40PtzHQCAJP3hFpTnNH7J8tJKyfbewaOywApg-JE6LqSUOseKfAofzFknuWKUqtl1n9O81M_cwYRlNA6P-p1jws1zY4RVvpFpZ_lFD1Geiqk6Ozhy8h1CN0PXIvU0Qjwoy6WZQAvmV__leYYKZey_00m74FVxTaSNiDa5MRl9Y0EvMN5_flTD5Me9z1gX6XB1rQ4B00L2Sj9WUivw4hxxmEy7AS1ZyG5i4QXr-UB2C3B5xFQ3QYdOG3Pgd0Q44g0EVkWce26vCgHgLDnNemIpfyvJ1d23G-4ZzvlkQdCJOaHpMC1lw4RNqEdvPDArzfJsErt-X9d-p3dw.jpg"
+      },
+      "quando": "2026-12-29T10:40:21.608646+00:00"
     },
     {
       "dados": {
@@ -671,7 +780,6 @@
     "ml:MLB-5408593708": "2026-12-27T14:20:22.811499+00:00",
     "ml:MLB-5532075156": "2026-12-27T22:30:25.909344+00:00",
     "ml:MLB-4182420507": "2026-12-22T19:20:27.851310+00:00",
-    "ml:MLB67146264": "2026-12-22T10:40:21.314913+00:00",
     "ml:MLB-3806655487": "2026-12-24T15:20:22.585368+00:00",
     "ml:MLB-6485174168": "2026-12-27T16:50:20.865010+00:00",
     "ml:MLB-2665876730": "2026-12-26T20:30:22.255043+00:00",
@@ -1096,7 +1204,8 @@
     "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
     "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00",
     "ml:MLBU3950105020": "2026-12-29T10:00:31.661973+00:00",
-    "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00"
+    "ml:MLB19441260": "2026-12-29T10:20:25.153667+00:00",
+    "shopee:23699429861": "2026-12-29T10:40:21.608646+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -1119,5 +1228,5 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T10:20:25.153667+00:00"
+  "telegram_ultimo": "2026-12-29T10:40:21.608646+00:00"
 }
