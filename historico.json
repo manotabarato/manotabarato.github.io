@@ -5,17 +5,17 @@
     "cuponomia": 13070,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161069,
+    "nerdofertas": 161070,
     "achadinhos": 58483,
     "ninjaofertas": 46989,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511486,
+    "ofertasdodia": 511494,
     "cupomorg": 612,
     "tudonapromo": 116856,
-    "promodeal": 76538,
+    "promodeal": 76540,
     "grupotempromo": 242038,
     "grupodepromocoes1": 207955,
-    "lobaopromo": 234102
+    "lobaopromo": 234104
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -192,7 +192,7 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1700,
+      "lidas": 1701,
       "aprovadas": 856,
       "postadas": 7
     },
@@ -216,8 +216,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7987,
-      "aprovadas": 4733,
+      "lidas": 7994,
+      "aprovadas": 4736,
       "postadas": 238
     },
     "tudonapromo": {
@@ -228,8 +228,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6802,
-      "aprovadas": 3960,
+      "lidas": 6804,
+      "aprovadas": 3961,
       "postadas": 41
     },
     "grupotempromo": {
@@ -246,8 +246,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10456,
-      "aprovadas": 5448,
+      "lidas": 10458,
+      "aprovadas": 5450,
       "postadas": 324
     }
   },
@@ -267,6 +267,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Kit 3 Regata Academia Feminina Camiseta Blusa Fitness Tela",
+        "preco_de": 122.0,
+        "preco_por": 37.0,
+        "desconto": 70,
+        "cupom": "SUPERPROMO35",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3971315373",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-regata-academia-feminina-camiseta-blusa-fitness-tela",
+        "MLBU3971315373"
+      ],
+      "msg": {
+        "id": 234103,
+        "canal": "lobaopromo",
+        "texto": "PRA LOBA IR TREINAR\n👚\nKit 3 Regata Academia Feminina Camiseta Blusa Fitness Tela\n💵\nDe R$ 122 por R$ 37 (-70%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/1iMpA33",
+        "foto": "https://cdn1.telesco.pe/file/s1oGSHz90KVSSoEOPBEIXe2ka1LEXAberqLpV2sknCNHDGVhDfnGM53uuklLOb-YKVJOSxu9R9Ccz13jGrwTwQbzKmFl5QGZa2ica-oevRydedWZqjGeg65xrgqRYfPdjqUWBYnv_lFH5M8hPDd1SYkiMMA628q12RWlDm2JG3dtcEHjb5InZXyd3dljMPPWBIgzWFsQe8sYN0RKHj-P628CH2mzJC0mrf83TUVl6EaiyoDlucyY33zbZLFmA6Kga3feIMdBaVUcHlkZGlF5hKOjuRdt7ZGW4IqXvwEt3-fSKDAgQCMODQZ02TrnvdedQxlth1WnYdGLUoqkyQEPdA.jpg"
+      },
+      "quando": "2026-12-29T23:50:23.628954+00:00"
+    },
     {
       "dados": {
         "nome": "Fone de Ouvido para Capacete Intercomunicador",
@@ -1048,6 +1071,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Fila Masculino Jogger 95",
+        "preco_de": 329.0,
+        "preco_por": 219.0,
+        "desconto": 33,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3982965326",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-fila-masculino-jogger-95",
+        "MLBU3982965326"
+      ],
+      "msg": {
+        "id": 234104,
+        "canal": "lobaopromo",
+        "texto": "ESTILOSO E COMBINA COM TUDO\n👟\nTênis Fila Masculino Jogger 95\n💵\nDe R$ 329 por R$ 219 (-33%)\n🎟️\nResgate o cupom “fashion” no anúncio\n👉\nhttps://meli.la/2iHNarX",
+        "foto": "https://cdn1.telesco.pe/file/ICZPHMTQFPS6YcOEEJEiWG74KS-5s5D5ijOGqYkCgf9oTLO5uZ5PNDgGawj1pOn5-q0pIHy3Jpc-l-VSc3XsYEuUTxQYpSioW2xCP6-fjpMDK7TMzKl4gR8gqclO_YX3NY0J52nUXzPC8ZLv2jUBSlcJ7mPN3koLpp_4qh-ITy4BwmsyGGKc7wrmSsqyldzimLi2f10SstK-s5eqcp4VVjBV84sqTdj0QaEi-V-AAf8nOI9u2VnFl2upLllZ_AITYQfUn7fr6dwYoqb0nOs7kYVHYU89XoGHruL7RRYPGC-0UfjUhTBDMEUo4czPE23XrxtJqJBHsKJhDorcIEWQrg.jpg"
+      },
+      "quando": "2026-12-29T23:50:23.628954+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto",
         "preco_de": 1499.0,
         "preco_por": 956.99,
@@ -1114,29 +1160,6 @@
         "foto": "https://cdn1.telesco.pe/file/elU2kVPw7ClomfzmSCwwXRQHUuMLLHB9kbl4-X_5ec-BZYnfZmSif8huMHc8ZmsDHEfp42i7lnxHK7_n_vnmh_ZuyLWaHIHvdqXrg4dz0mJB4PfreN32bRIjUGhl0d5ab3O6jW8d_ZLRRJVgVLsugfYeLpMnUPCY2IYR1VhA-Ci9MBmOCxb61TkKb0bKbVKiQES9SThK5KIjEJ7GBMhbDvWPVRBL1qpH6cjJ1DN9i3yt5JWbtZatR3pE0Zq-0Y4MvJPug8-usL084M0dms1Bt0Nk2h48sR5QoRqae6n9mko8qV6w4els8HV2qbJ3jWIlFzIzGKcrcbKYnrKKT2UvsA.jpg"
       },
       "quando": "2026-12-29T22:40:39.461293+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camiseta Dri-FIT Nike Flex",
-        "preco_de": 129.0,
-        "preco_por": 69.0,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4159759018",
-      "loja": "mercadolivre",
-      "dado": [
-        "camiseta-dri-fit-nike-flex-masculina",
-        "MLBU4159759018"
-      ],
-      "msg": {
-        "id": 511256,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamiseta Dri-FIT Nike Flex\n❌\nDe: R$129,00\n✅\nPor: R$69,00\n🔻\n47% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2YQXAtw\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/A_ZvQyWPB5Jdmjy1DSrocss_L4mQwZnFK2h82u1Pk3jRF2KwLsfHTk68i4-rW3yeMHXhtpU-WxVTrJ9I2gC4_LdqenuYY6e7d4F0W631odP9GBtfsDA8Db15BePxMGE6neARy7QcDJmBh3BVyljdbS-tZVsZfTi6VbcLfEGJv59n3blaW4VoHtIwTib_IwTeOWE_vfRg7SeffCML1BZQHJ3fX4TiDRwd5XIj32JYdRaooZCZdNT1bctCC3yeRpgIKBW7dLJbRU6gokUzZSHfLlFUD9KqkGOWev1L5NeZGkbirHfp-OWk9_02Td706RnQV6CD4AXuOTnzmbcBaQLzZA.jpg"
-      },
-      "quando": "2026-12-29T17:40:48.011134+00:00"
     },
     {
       "dados": {
@@ -1531,52 +1554,6 @@
     },
     {
       "dados": {
-        "nome": "e de PC fresquinho",
-        "preco_de": 284.0,
-        "preco_por": 64.0,
-        "desconto": 77,
-        "cupom": "4FFD3Z3MBR0",
-        "descricao": null
-      },
-      "chave": "shopee:58259416616",
-      "loja": "shopee",
-      "dado": [
-        "1655406395",
-        "58259416616"
-      ],
-      "msg": {
-        "id": 233947,
-        "canal": "lobaopromo",
-        "texto": "DEIXA SEU GABINETE COM CARA DE SETUP DE STREAMER\n🖥️\ne de PC fresquinho\nKit 3 Ventoinha Cooler Fan ARGB Estilo Ring 120mm Gabinete PC Gamer 5V\n💵\nDe R$ 284 por R$ 64 (-77%)\n🎟️\nResgate o cupom:\n4FFD3Z3MBR0\n👉\nhttps://s.shopee.com.br/AKdJJ7q3Ll",
-        "foto": "https://cdn1.telesco.pe/file/b3qNd-KmbqRmetop9E_CLAYXd-EWbCANTIbE8gBZKk7LvnBxoBwjNCdXF5_wXyZjphXrVI7oxy3IjtUgAGeKDqFkhzpyDUaMmMypz1So2MxgsQBLeMjBLX-lwL6V-cvD46ysQZwT_Z3jKnsKuj0osyNdE6Q_xuVf9MoUAWxTacyBA3XWCSDGhrHcJjJrqdrRxFY6PLRvAjEem9INTowwCtU2ndeVup7f3RWPJd9HuVjawnU-HBCTrK0aXJcC36wflwDW_T3Vm3q_sQwetBVY9xhXjs_OU7lBVdZeLKeK-Y_2LpXfQbPUG6r2RPU09QWgj8k17yFcVINwc32ZdC2iBA.jpg"
-      },
-      "quando": "2026-12-29T17:40:48.011134+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Dissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5v 3 Pinos Aura Sync",
-        "preco_de": 132.0,
-        "preco_por": 35.0,
-        "desconto": 73,
-        "cupom": "4FFD3Z3MBR0",
-        "descricao": null
-      },
-      "chave": "shopee:54261362044",
-      "loja": "shopee",
-      "dado": [
-        "1232299933",
-        "54261362044"
-      ],
-      "msg": {
-        "id": 233948,
-        "canal": "lobaopromo",
-        "texto": "SEU SSD VAI PARAR DE FERVER\n💾\nDissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5v 3 Pinos Aura Sync\n💵\nDe R$ 132 por R$ 35 (-73%)\n🎟️\nResgate o cupom:\n4FFD3Z3MBR0\n👉\nhttps://s.shopee.com.br/2VuRyvjpBb",
-        "foto": "https://cdn1.telesco.pe/file/cxGDLwAzW4xgs2PZvIPIxla9rBLu2HVatPVlV_Hnsv9l42X5HgAPDfmWA84i2ylYob9hgRdQarRa3uUmnqySESUQSJ3H9pGnozpshCABc94XC-qexh9AaVQw8BNwacLJTnyipI-_Cicli4o61gKND3VNjpngWoNa26rz9L_rmbnv8oy5ocW6VI8FqNYXdksuU60h3pMeJuu2wwFSjPUzf-CBvLCldoG7xJHdT81UOKwmFpBIYq4DiP3MNQlRW6yZp-695c921vdTKXm48wTNGdcTAn97IoNU-Esshfo4VN6uCfN4M9qCkrorwcqCJvG8zcoyrBNqFJAzIe_mZyLRyQ.jpg"
-      },
-      "quando": "2026-12-29T17:40:48.011134+00:00"
-    },
-    {
-      "dados": {
         "nome": "Aspirador Pó e Água WAP GTW Inox 20",
         "preco_de": 809.9,
         "preco_por": 278.89,
@@ -1853,26 +1830,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Under Armour Charged Endless",
-        "preco_de": 499.0,
-        "preco_por": 254.0,
-        "desconto": 49,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0HKYLHMQB",
-      "loja": "amazon",
-      "dado": "B0HKYLHMQB",
-      "msg": {
-        "id": 511264,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Under Armour Charged Endless\n❌\nDe: R$499,00\n✅\nPor: R$254,00\n🔻\n49% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01uG8NLX\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/b2m4MZRXcpXcJNvyFfB2SMhq6W34NU36ogTEVk6qER2KSWg28SyMk429bKtD7DTPMIZ98kxX4KFXWy6kb3YSh5QnEotdhH0CSKRnSV4qtIVPAQoUQpPBkxrjHFoiPXqV89ZQEKjJkNXHJoswuOHd6b5z9o_TwvjyKNIxsqGQmzVq7Jf3N6f07QRlvaRrVq2-o-tjqoohHvEUv3BpNx2t93Vxdq087QYjLY8zSLsLoiKoahmA_vkV0XRNs1BOYrX8FLro312I9gP4r-RpPRlr4Wf9oz3awmb5HZsmAWHfZJKRrJEuAYHig8IJGsuPcNhFNhyAQU9tJ2garHv15z6NFg.jpg"
-      },
-      "quando": "2026-12-29T17:50:19.606719+00:00"
-    },
-    {
-      "dados": {
         "nome": "Lavadora De Alta Pressão Philco 1750psi 12 Mpa 1500w",
         "preco_de": 449.0,
         "preco_por": 319.0,
@@ -1988,6 +1945,26 @@
     },
     {
       "dados": {
+        "nome": "Stellar Blade PS5",
+        "preco_de": null,
+        "preco_por": 222.42,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CZ7CDRSV",
+      "loja": "amazon",
+      "dado": "B0CZ7CDRSV",
+      "msg": {
+        "id": 76540,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nStellar Blade PS5\nR$ 222,42\nhttps://link.amazon/B05LDJdOT\nO JOGO DE AÇÃO PRA ZERAR NO SEU PLAYSTATION\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/TW9NpFrv5npdCtSeAVWI5F40vhruB8aGY_RZ8inXyQwK9QF3Kws9-cUV7OaxFSiItIb-UUDh5vh_wI7ZEbQlgGgSrpPHzSEs4QkzQVGm5BNjscpTRylOLl2lQtTeT-BFwiV22WDtsHisIgdf0V1LL0l3eXQMezax3dRlNSJWdpCBvWQx1YKJvJ-m0DW43217CJc1DwQtt5TmVBMo7BHkJX5M6Oepag_09IYcuGTo_DFvNZsQQo4STSvNlhWNcG6gn6jbJYDmp0gEpETMujKKUPLLgYARZdVbgijdDZck2vMdMBYG_0DbmAo5mQV-MWdpd3-KWG0xYPa0J3YJYMFdsA.jpg"
+      },
+      "quando": "2026-12-29T23:50:23.628954+00:00"
+    },
+    {
+      "dados": {
         "nome": "Microfone Gamer Rise Mode Elite 02 RGB, USB, Preto - RM-ME-02-B",
         "preco_de": null,
         "preco_por": 85.71,
@@ -2005,6 +1982,29 @@
         "foto": null
       },
       "quando": "2026-12-29T23:40:24.783034+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Celular Xiaomi Redmi 17 256gb 6gb Ram 7500mah 50mp 4g Global",
+        "preco_de": null,
+        "preco_por": 1939.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5023980965",
+      "loja": "mercadolivre",
+      "dado": [
+        "celular-xiaomi-redmi-17-256gb-6gb-ram-7500mah-50mp-4g-global",
+        "MLBU5023980965"
+      ],
+      "msg": {
+        "id": 511493,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCelular Xiaomi Redmi 17 256gb 6gb Ram 7500mah 50mp 4g Global\n✅\nPor: R$1.939,00\n🟢\nMenor preço dos últimos 19 dias\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2yQ5NMJ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/QLaCQkcoHJdgte_jfm_mPJuj4ud8BfJq3P3X0EQaYc1NNoNd3D6S71eruHCZ1edGjzgf09Ui8OWJ5Uni2BZRg8H4Xc682Kb9MQ13B9_zCfNUgeyDalgO4nN5wAqDHzzKHQrw_Q8MCqkvmxNQPDR8VZ3PN4Z7GVn3wV4U3i3cKxfs3W1_l7ltfeYjDX_2F98dlhqBFdtuH4UVHAzLrybtmFEHI9GZmFXM2iytZxLsjY4HTJsVMGBlwoAbNJaybiWzcvNlW96n-HyBuMtGkdroe_ssAU44PU7IIp4W04IXLiVuJKMmWyKYIB6lvqbD5XFtWpRooL3EtqEu_C2vEzAorA.jpg"
+      },
+      "quando": "2026-12-29T23:50:23.628954+00:00"
     },
     {
       "dados": {
@@ -2048,6 +2048,26 @@
     },
     {
       "dados": {
+        "nome": "Toshiba Smart TV QLED FHD 50\" Polegadas 50V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
+        "preco_de": null,
+        "preco_por": 1794.53,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HCRDWF9C",
+      "loja": "amazon",
+      "dado": "B0HCRDWF9C",
+      "msg": {
+        "id": 511492,
+        "canal": "ofertasdodia",
+        "texto": "💥\nToshiba Smart TV QLED FHD 50\" Polegadas 50V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal\n✅\nPor: R$1.794,53\n[no pix]\n🟢\nMenor preço dos últimos 20 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08DznqZw\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/qC5aRlhT3JCTcVxLAhyQUv6diTec2uuua9qbL3sSceVlJlao82omP7zVkTvBdlkCBB-uWUk_TjGxaDQ9Bj0vh6fbKkvFggGUk-GeuLQUzQw9Xa3GSpvzst3vlYVA5v2EwXSeyzhq9gOV6SU6Ah02p9Z-3rYrQvM-Cc0AiWjkd3wWVNi6SWBzQtIiWokle_eLdmqqa8DAPjYVa9f7EK6kRVx9e6XcW40Ktb7M4KrzsA93jdkX2nFkSbxp3FoPSV6RdaDQZDfl5VcsaB2flhSDHdYBCgLv8rlNu6EMHbTSl0waWQRBDnWNjbXA0-LPLxoycIpUJzLfC3W2DmbU5ZFMzQ.jpg"
+      },
+      "quando": "2026-12-29T23:50:23.628954+00:00"
+    },
+    {
+      "dados": {
         "nome": "Caixa de Som JBL Boombox 4 Bluetooth IP68 Preto",
         "preco_de": null,
         "preco_por": 2232.5,
@@ -2065,29 +2085,6 @@
         "foto": "https://cdn4.telesco.pe/file/aqGn5No7ws0E527L-Lf319bzURTMh_RJumQnn7r_LwKLz_rzGRtCR1Wja8JLRSFFH0eLpgpmyAyGlsT3l8XXr2ruK7A1d1Zoag1LUdko6K7HRFSB4Hswzkqgit5OfH3IxZsmKw2Jr9feqOxdWnoSPC2U9WWYLnHwFW_UK2X3zUawaCd5nhXEv0piqWxoilTxSYiW1vHe8fxTcwIFnNamhBiLKHI4rkqJKuBKs4AaCWZ2MJaRJTyhGxgWBxjzcvxp8ecH7OnDXtByPosSaLp0AZTLjkf1OyQYRzKZEOFFbMoR0gviIy3LfHh4QrGu_Soam_3QO03wUaZIhYpmtci8_w.jpg"
       },
       "quando": "2026-12-29T23:40:24.783034+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 20 Itens Esportivos Para Treino Em Casa",
-        "preco_de": null,
-        "preco_por": 48.97,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB63281934",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-20-itens-esportivos-para-treino-em-casa-academia-fitness-funcional-com-elasticos-extensor-puxadores-massageador-faixas-elasticas-mini-band-p-exercicios-ginastica-fisioterapia-topsand-activewear",
-        "MLB63281934"
-      ],
-      "msg": {
-        "id": 76532,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nKit 20 Itens Esportivos Para Treino Em Casa\nR$ 48,97\nhttps://meli.la/2sbodap\nTREINO COMPLETO EM CASA\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/ISLYS5YS-96mPV5PeVK978SOdtpq4WCdpocuGXg0DZBuayRv9LKfDNSHErTYHw1w9z295gRUB_8zc9klkt4Z9AEjfTCzVs9VBet3d75hgsK5jCJ6IBe_HZkTr08BkFqhdg3ydiEMIfuNcXLpAY6U3eI8E_n_THOv03-t_BZxT_gRLfNo2THhBKbb8aoI19ICCoxpZoorT0l3m-Oja6AGpOAAjJDolftxMdSXZuG4xtqr4XHX7fp6XS93jmrfwJqrBsRi2SBy2GxqvxlEKlX-Kqxcl_7M5qdgRNoZeQqmIsg6mdFMtUabEk_TPdDpumQKZu_C2RnJ1oRsUXeyRAEkrw.jpg"
-      },
-      "quando": "2026-12-29T23:30:24.021194+00:00"
     }
   ],
   "fila_postados": [
