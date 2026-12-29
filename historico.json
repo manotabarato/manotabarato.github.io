@@ -7,15 +7,15 @@
     "pechinchou": 245072,
     "nerdofertas": 161033,
     "achadinhos": 58483,
-    "ninjaofertas": 46972,
+    "ninjaofertas": 46974,
     "ofertasrelampago": 62031,
     "ofertasdodia": 510995,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76278,
+    "promodeal": 76279,
     "grupotempromo": 241850,
     "grupodepromocoes1": 207592,
-    "lobaopromo": 233733
+    "lobaopromo": 233742
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -48,7 +48,7 @@
     "ml:MLBU4398970507": "2026-12-24T04:20:22.056024+00:00",
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
-    "shopee:53163487684": "2026-12-22T03:20:21.402822+00:00",
+    "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
     "ml:MLB-4184437127": "2026-12-22T03:40:23.136766+00:00",
     "shopee:23395023935": "2026-12-22T04:00:25.818223+00:00",
     "amazon:B0GTRNTYDH": "2026-12-22T04:20:22.444296+00:00",
@@ -234,8 +234,8 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 619,
-      "aprovadas": 185,
+      "lidas": 621,
+      "aprovadas": 186,
       "postadas": 2
     },
     "ofertasrelampago": {
@@ -258,7 +258,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6542,
+      "lidas": 6543,
       "aprovadas": 3785,
       "postadas": 40
     },
@@ -276,12 +276,12 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10087,
-      "aprovadas": 5216,
-      "postadas": 318
+      "lidas": 10096,
+      "aprovadas": 5223,
+      "postadas": 319
     }
   },
-  "ultimo_post": "2026-12-29T03:00:24.262433+00:00",
+  "ultimo_post": "2026-12-29T03:20:44.203395+00:00",
   "recentes": [
     {
       "loja": "mercadolivre",
@@ -289,14 +289,60 @@
     },
     {
       "loja": "mercadolivre",
-      "categoria": "estilo"
+      "categoria": "gamer"
     },
     {
-      "loja": "mercadolivre",
-      "categoria": "gamer"
+      "loja": "shopee",
+      "categoria": "eletronicos"
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Basic Whey 1kg Growth Supplements",
+        "preco_de": 104.0,
+        "preco_por": 59.0,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB79160251",
+      "loja": "mercadolivre",
+      "dado": [
+        "basic-whey-1kg-growth-supplements",
+        "MLB79160251"
+      ],
+      "msg": {
+        "id": 233736,
+        "canal": "lobaopromo",
+        "texto": "DE 1KG VAI DURAR MUITO\n💪\nBasic Whey 1kg Growth Supplements\n💵\nDe R$ 104 por R$ 59 (-43%)\n👉\nhttps://meli.la/2yunPzD",
+        "foto": "https://cdn1.telesco.pe/file/gCg1REk6GcBePBZK6phXBD4FipIkkEvlslegDgt04fnHyf-FYC4op30D1tWT4ncRnVyNkAf6WygdU-7Tp5n951FSN3lmqtNyrNWzsXP0hWbBQmyUuva7AZKuU4PTv5-v7TfxjzQm0CEmctUoZ2RDuc3IdTWIWfDWdqDnkVqbyXHE7mVsZ1e6T26w4hVxo-H9rkyD3YhDUqL9R486Ki5_pUAzmsLpds6ICz25QHKXwqucJEi6ncHSTA2xou1dC7yNQiqR7DI0gGLAywGF6fmA5LLUlwsp1_JkfxfYwlWhhL2E_vG_ww81u2KoiC0pjPaZflT5DjS_t5BBUVC28lRJdw.jpg"
+      },
+      "quando": "2026-12-29T03:20:44.203395+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
+        "preco_de": 499.0,
+        "preco_por": 249.0,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB54014512",
+      "loja": "mercadolivre",
+      "dado": [
+        "roku-streaming-stick-para-tv-hdfhd-controle-por-voz",
+        "MLB54014512"
+      ],
+      "msg": {
+        "id": 233739,
+        "canal": "lobaopromo",
+        "texto": "TRANSFORMA SUA TV\n📺\nRoku Streaming Stick Para Tv Hd/fhd Controle Por Voz\n💵\nDe R$ 499 por R$ 249 (-50%)\n👉\nhttps://meli.la/27c2TPU",
+        "foto": "https://cdn1.telesco.pe/file/bDxLetN3He-CDcm63Kq1PW-Y_n_WHdwdyBuASKNaSZ1AL8Q3IvHUD4MWRneMyV1cP2vdgSWj1xUCKbizhe_E2ZszgDpcnbOhb1YMyFuQ9HTbOHHDyT05xzdwRrWljsrfkFaOxqT8eu5dVeJS7LtBT92k6u-HdC00hDdjcHBeV9f28QqvnnaknRTXhBE5U1y22bXKjzWc1_zjjhQAXDesdeeRjzD7v4egQR_ppWxw3wmMU_dM41ThatBXca2M14aIBPragTr5jvILRgest9ZUMy0C-nCuese_ZdKhouNqz-09RliCJNm-cnkYjoFTQN0Flm8G0zJ-Zxg45UxHV4FQIw.jpg"
+      },
+      "quando": "2026-12-29T03:20:44.203395+00:00"
+    },
     {
       "dados": {
         "nome": "Cerveja Heineken Premium Garrafa 6 Long Neck 330ml",
@@ -342,6 +388,29 @@
         "foto": "https://cdn1.telesco.pe/file/u95n3BSBT-iWCfV-1_aS8_aUXgJHs2Y4EWMWhWC5u-I95l10mRgEX9I45O2q6V-c4jERTDEY2TpY5ONWi-PaNHW-4dSwasvBPY2WBe8SBnYB44pm7fTBT82mRRHPX_VtF9Ltaq1FCEVobKWDUl0jUl5I8F7Lpz7IEWvy6Yvm2ifatPWhPl7Pjozl0NOK8fATY06LrDcA_U3IuyBN--MZUGqPr6hqes0WfeFI-JFDtBalli1P-20SE2KMXY6DnkO6asbZdypvMrKHYr6W6YnRakVJljH29NtFWS_zOUJDZF3SRnqwgsn77KHH9JTmi6oxB4WKSqnYAkdkBUcj4TMasA.jpg"
       },
       "quando": "2026-12-29T02:30:29.442747+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bundle Nintendo Switch",
+        "preco_de": 2952.0,
+        "preco_por": 1546.0,
+        "desconto": 48,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:48801945007",
+      "loja": "shopee",
+      "dado": [
+        "1343318906",
+        "48801945007"
+      ],
+      "msg": {
+        "id": 233740,
+        "canal": "lobaopromo",
+        "texto": "NÃO TEM GTA VI NO SWITCH, MAS TEM MARIO E TÁ VALENDO DEMAIS\n🎮\nBundle Nintendo Switch\n💵\nDe R$ 2.952 por R$ 1.546 (-48%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/A00Rxih0Pq\nProduto\n👉\nhttps://s.shopee.com.br/115dFBFgFc",
+        "foto": "https://cdn1.telesco.pe/file/WWW0dGI_-vFCDjx7qlZtsTH82Qc4NwEAiKIQmMVbfpx7dzngy7m0xDjrY1e8rKaA46lWTV8Y350-fyrJHCEPnPyMVqmFtxGdF9Bt8ssU3bMZwUMdGRtuw6L1nGDxTsUkFY2BIkXueEPWqOCfHcgIrf3cczUbEgwkAZp0mXh5EuJvpmJSrj-B2NUAWFRhNFV7rUDnXhGR3CUkY42ghNRJlaJSevSZuoTZnPHzq95AJNsEnryFqTixfxWQ8id123paviuZ-kJK7szWQpMsIalDtj4boKf1FDB9yCRPZqAiZPB5x-lJIaLKlD2RZ1kXBcg1Td0Gl9ROQpZVLZ4y6w4p0w.jpg"
+      },
+      "quando": "2026-12-29T03:20:44.203395+00:00"
     },
     {
       "dados": {
@@ -1088,6 +1157,52 @@
     },
     {
       "dados": {
+        "nome": "Tênis Masculino Terrex Anylander 2 adidas",
+        "preco_de": 600.0,
+        "preco_por": 442.0,
+        "desconto": 26,
+        "cupom": "SNEAKERS",
+        "descricao": null
+      },
+      "chave": "ml:MLBU5294322506",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-masculino-terrex-anylander-2-adidas",
+        "MLBU5294322506"
+      ],
+      "msg": {
+        "id": 233741,
+        "canal": "lobaopromo",
+        "texto": "BRABO COM CUPOM\n👟\nTênis Masculino Terrex Anylander 2 adidas\n💵\nDe R$ 600 por R$ 442 (-26%)\n🎟️\nCupom:\nSNEAKERS\n👉\nhttps://meli.la/2Y2S2oX",
+        "foto": "https://cdn1.telesco.pe/file/SWm0YzxNy-Sz8IvKxOsS5LCXG6nmM-OncK3s60DJ0RA03Xm9Q7eH_BLxRIfMtr_Th_UYwpIyBfo86ndQ1gSLyjj1qlqjqdg9u8Vj7UzWlZnETrOcNbdaCkrqwgXhEM9f-IXi7VPGL_i0ORZei5ge61usiLtEBcKWDRX2UaqWDkQ0WDTAQZL_RRmqayN5Mm3y1X9GMUhsMI_WUQZLusyMKsqUGi2JI6hMdgmj6YKzFpqaXhakNoz1eY7HKgx0BFD14BpRiZdXGgZm2njuslmoK4ZeAga0O16GM74w5pYSsi9rlzKZ-BZlmxl9IFAkx2Y-EwiETOWt_j5MEHzV4GhD3A.jpg"
+      },
+      "quando": "2026-12-29T03:20:44.203395+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bicicleta Ergométrica Fitness Para Cardio E Musculação",
+        "preco_de": 1094.0,
+        "preco_por": 459.0,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB63065118",
+      "loja": "mercadolivre",
+      "dado": [
+        "bicicleta-ergometrica-fitness-para-cardio-e-musculacao-com-base-cor-preto-e-verde-6kg-inercia-marca-sevenfit",
+        "MLB63065118"
+      ],
+      "msg": {
+        "id": 233742,
+        "canal": "lobaopromo",
+        "texto": "CARDIO TÁ GARANTIDO\n🚲\nBicicleta Ergométrica Fitness Para Cardio E Musculação\n💵\nDe R$ 1.094 por R$ 459 (-58%)\n🎟️\nCupom: Resgate 10% OFF em Sevenfit\n👉\nhttps://meli.la/2o7WqJ3",
+        "foto": "https://cdn1.telesco.pe/file/PnfohZzbjY24SXcp3AYr_eZlMU1tpeVvrnxqd9WM6aAWLO-uZ6ER_1rxlKyzotm_s0ZF_CgcBg3Iw1zHa-IgV-GmYzQb0Arpwb5WsT6MQhTx7qoSLuHGd9h9hllRgrsnxCrg0gEWV7IgQIApnZpAqpBY8gdJiXTc2K1pgoNHmuHbc6NWLz4lkbCP0MhXYvALd6C7PACDRBmLjWdpR8-FawA6jOQNK4zEn79tvV_clm3Ykn3phcCyiK65UKcUO59BEJi3bZke4ApD3XUzS53cfaqUdve--gu1p2WDSLOy2dU-WCXxsexmURZBdwjSeKCiD6mDReFHFHhQnIdGa46fng.jpg"
+      },
+      "quando": "2026-12-29T03:20:44.203395+00:00"
+    },
+    {
+      "dados": {
         "nome": "Camiseta Tommy Hilfiger Essential Cotton Cáqui Claro",
         "preco_de": 199.99,
         "preco_por": 135.79,
@@ -1395,6 +1510,29 @@
     },
     {
       "dados": {
+        "nome": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
+        "preco_de": null,
+        "preco_por": 341.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58220525611",
+      "loja": "shopee",
+      "dado": [
+        "1930141978",
+        "58220525611"
+      ],
+      "msg": {
+        "id": 46973,
+        "canal": "ninjaofertas",
+        "texto": "🔥\nPlaca de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038\n✅\nR$ 3413\n🎟\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/1qekEDXPxC\nhttps://s.shopee.com.br/50bkR9xJEm\nanúncio",
+        "foto": "https://cdn1.telesco.pe/file/IAVl8gDoXOUfrBWeOoD6WPFD_a3Fs7BiblImrdpZiAHCF6P_ZXg8c38pVv67KREcVr2zR6zcd47XTa3RDS8aM_ugpjEjFrGMJhiVmTyi98WEl9-1Qp_8rpev5FUxLh-oNId_fOGEgz77p_6fEoUezErCeDijtM54GYtlkaz5xhVGsCCsYgBsbaM0rloe1c0Bg9x3I0EVxT-czadMkrIHA-tDdRdVYMCHkyxg7U9H0w6Z7lHCzxbkdKmrnsW33u2yx1MBf5RDBBtoqSdUf39mvDzOqfxmKwDhTQPAoiwgebiPZB1jnH3ctFdzFFq2ItvJmxBMKIPOlRVnrACg2gXKSQ.jpg"
+      },
+      "quando": "2026-12-29T03:20:44.203395+00:00"
+    },
+    {
+      "dados": {
         "nome": "Gabinete Gamer Acegeek Ori Mini-Tower 3 Fans",
         "preco_de": null,
         "preco_por": 178.51,
@@ -1590,52 +1728,6 @@
         "foto": "https://cdn1.telesco.pe/file/FwFH1C8_GQpeClChvUB6cZSXwCStoIJhux4U8kgF25ml0P1ZykQ4t2uo1bCv68ZVnWMTQjGLPFjHkliAWOUFrIHqNRdcirY02k37rDgc5_Zms5rOHjollpGO-lFgv6pZkjt-yfqIOSLfPvXQXUMUa_0Ce64D5FFOnZH--zBPZHW7TbmCDY5vSJbMFozfe5rk2lfavInk7qp6-H0ZmVDMnOdUmBGSAoM5OdgFGAH9Dngoobs8hnG-rDesUAURmDy1H2fDReG6H7h0fayRGnS98IJZf8-Ty6uwShrzNyxOFDpgCB9h_4HflghkydOFoVZUOfQ5aNiAIFiw1EwQ1KHj5Q.jpg"
       },
       "quando": "2026-12-28T23:10:22.055835+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cama Pet Ortobom – tamanho grande",
-        "preco_de": 199.0,
-        "preco_por": 59.0,
-        "desconto": 70,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5674012930",
-      "loja": "mercadolivre",
-      "dado": [
-        "cama-pet-ortobom-grande-bege",
-        "MLBU5674012930"
-      ],
-      "msg": {
-        "id": 510813,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCama Pet Ortobom – tamanho grande\n❌\nDe: R$199,00\n✅\nPor: R$59,00\n🔻\n70% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1pyr7H4\nVendido por Loja Oficial no ML\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/BJ6uSF4Jmv42ZU9ggJhJzWWLKt7A-ZuhDBDhkwOwB3TiBSfKxz4Loaub-lrZ1VppmHA0eS__Fiywtl4kmY2gNqZjQD-jOEDywX1M8AdQg2OnWmOPzCb4kFk69_5nwKqV2bkX7D7dLZ4j8u-sLezjikUqUAhrksHplz7ut4fKTx-O3dqbRhDw4Hnx5Lb08f8ZOJF5h2aScAG88cRC4LFNc6N11UT_kiDdCwdsHZ2YT8oDr18mjOl4NLdwQ_D_gMv8cvSZKvkMV7-FQt7fOcc0rKXETgd9QMM4E_V_tsRW8qZ10LFtSo5jQoxHs_4jpM3wv_Wc2gxEGxsCbD1oB_G4Ww.jpg"
-      },
-      "quando": "2026-12-28T21:20:23.755115+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Top Esportivo Alta Sustentação Koenig",
-        "preco_de": 78.9,
-        "preco_por": 29.95,
-        "desconto": 62,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5779977522",
-      "loja": "mercadolivre",
-      "dado": [
-        "top-esportivo-alta-sustentaco-fitness-academia-koenig",
-        "MLB-5779977522"
-      ],
-      "msg": {
-        "id": 233629,
-        "canal": "lobaopromo",
-        "texto": "PRA QUEM NÃO QUER NADA BALANÇANDO NO TREINO\n👕\nTop Esportivo Alta Sustentação Koenig\n💵\nDe R$ 78,90 por R$ 29,95 (-62%) à vista\n👉\nhttps://meli.la/2Xy6LDy",
-        "foto": "https://cdn1.telesco.pe/file/qdvFof29217VMq92Oit1GNiO_2qbZEegkV4KUVGZ0p6RVsLUc05qEzp0CtOA3TKxh_4SiDbks9UDhj83la8jttatUePlmK-LKU_BGJ39356B8tENXKEETsj1wFd5pwSrCHMcJn850VKhWlH_sj9m2qgYJKyuIu5asANgD8XCzZK-RiV4itv7z6MNBU-O5Rr2bfvclCLiwYmT1W6I1qg_SzmAPkpRES5agyr3V1MpcvulEdq3gwmpZbvx-fg4fGip77uGVPWvVqTSqgMK-YkwY6UbbSJ1E96uBjpk0FeRTR5uMDx7waD1XBq-2VyLCStSAuDeo5yEmIqzW__rDsPjIA.jpg"
-      },
-      "quando": "2026-12-28T21:20:23.755115+00:00"
     },
     {
       "dados": {
@@ -1972,89 +2064,6 @@
         "foto": "https://cdn1.telesco.pe/file/kmk5OOadivT78UXaqssia0MNKm5OyN_k7bG-1NuDLZz5WtuC6cxsLALi1HrtWsdbPP9fKnl8HPyxPcD5GwsgnZmJ7TWwwqBMmmQ6y1NBbiX-yeAzKfajutp9SXv2CRrhWs2mIQLY_TkyamERSZyhuLNelz0v70j2R1cAGwCu07FXcCqwAvtlUyqQt7hJB7l4A3407JNUqNNGIuaKJl3YYwScrO259MwXO0RPg5acJUssKU1J00VhDXxPTqU4uttBlKcgLbcc7QisW_jAEUcqS9utS5ZRwZUDP88ni3_6vGvuB9L_TdCTcGgmRe8c24KGHkPUR7lx0CwahDDkwEo7wg.jpg"
       },
       "quando": "2026-12-29T02:00:25.940742+00:00"
-    },
-    {
-      "dados": {
-        "nome": "HyperX Alloy Origins Core: Teclado Mecânico Gamer RGB",
-        "preco_de": null,
-        "preco_por": 399.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0B11JGD2P",
-      "loja": "amazon",
-      "dado": "B0B11JGD2P",
-      "msg": {
-        "id": 16771,
-        "canal": "achadosdotb",
-        "texto": "💻\nHyperX Alloy Origins Core: Teclado Mecânico Gamer RGB\n📉\n33% OFF\nR$ 399,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/sks\n✨\nSwitches HX Red lineares e responsivos\n✨\nDesign tenkeyless compacto que economiza espaço\n✨\nRetroiluminação RGB personalizável\n✖️\nAusência de teclado numérico (tenkeyless) para alguns usuários",
-        "foto": "https://cdn1.telesco.pe/file/LeM0QCn0pfDxqUL88NOP_oVHK68k-QNdCqCfHFeYQjxEHXZ2mmFnOhbXlI6cG4bqdCigiTUCvB4O0yO4phxR1sh4dDQWVOevgx3WOr6Qid7TN95gLt5CxmtnuVe4k10u2RkHmJM9hSiwpYgST6pobx1uIAvV_ZcoDWE11l8HPC19If1H002PU4Rj98mmcAxIA408APWtOkemM6PlTIxWpAq-CHj6FmCc2xlRAqQbgW40K8EedYjrw6BcVvtSMuPXZrXyMDT4gHrEaA3i1FVxFBnDU2L9WpW1mk-r6i9J6lFhtlson4H-4zW91YSWgtbkHg2cyk2IVFFY-6mYo8GuTQ.jpg"
-      },
-      "quando": "2026-12-29T00:20:21.866223+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Combo Teclado e Mouse Sem Fio Dell KM3322W 1858 Receptor USB 2,4 GHz",
-        "preco_de": null,
-        "preco_por": 124.7,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0BPTK4P38",
-      "loja": "amazon",
-      "dado": "B0BPTK4P38",
-      "msg": {
-        "id": 76226,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCombo Teclado e Mouse Sem Fio Dell KM3322W 1858 Receptor USB 2,4 GHz\nR$ 124,70\nhttps://www.amazon.com.br/dp/B0BPTK4P38?tag=bsc034-20\nTECLADO E MOUSE SEM FIO PARA TRABALHAR SENTADO NA MESA\nGarimpo de fim de ano liberado! Confira cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/hbUpm8-mcfByI3RPVfqyECes42_DDSI8Ux9VfVxt64Sq4DsteMw5iaKNnkfeh1Mw4uYAqETvewWQIhNRHyVGKeuWNcyfrzly-voqvqKrugU4cr-PltVZ85FAZBpJA2j8tQcf2fcnFifxlE9d5blO79Y3XWYIbCTEcq_tGiV97hn48kBPKYT4X6xqsx3yItU_CvoKIMGrqXIPrZyGy9b773gaCG9jI73GXdWRBj5AqA5f9dBgkvA9xD9TG1f-knODudCfw5IywSUhzs5PZ0d7Va7LSLAjITIaPmxjNavOG5dPoqyfqHq3Mawp_iIu6VqVuYCC3XGjbeBmgWDYOf9DDg.jpg"
-      },
-      "quando": "2026-12-28T21:20:23.755115+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode",
-        "preco_de": null,
-        "preco_por": 174.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB75910152",
-      "loja": "mercadolivre",
-      "dado": [
-        "mouse-sem-fio-redragon-king-ultra-m999-preto-com-base-de-carregamento-tri-mode",
-        "MLB75910152"
-      ],
-      "msg": {
-        "id": 207584,
-        "canal": "grupodepromocoes1",
-        "texto": "🖱️\nMouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode\n💰\nR$ 174\n🖱️\nCompre aqui:\nhttps://meli.la/1NZFwBM\n⏰\nNa nossa conferência às 22:13 estava esse preço. Pode variar por conta, região ou estoque\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/ekfE1cDyWtEoSxkRq8TaabaXPnx73nodi9GzPyeNI7cxM5_HHeuO9t0Got82t1EPIVFYkfFhOfh3y9vAFJQMSpS8A1tNoRWtWInfojyQCE6JyTZJQkJ4f3pz2fz6QXwCaYuS75sULAoI3uBVpM6uJz5HqP28fVw5eMSdFcoARuTXOCbrnJi8_wwDqnkm8o-jTUIrA1CdLupTYLSDJXLOk1qnSNLxCuJKlCzSovWpEOb8nwq5hoivrQORgb7HPe9AAs6hrzknNg-1kGWZ3ie6AQ27PFRSJNw6g7GiW-MgsfUxNivGbwarhvXuQpoEHr0CTWMSDPXEJ3YlsqNjBtUyVw.jpg"
-      },
-      "quando": "2026-12-29T01:20:24.463683+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Pokémon TCG: First Partner Illustration Collection (Q2 2026) Português",
-        "preco_de": null,
-        "preco_por": 65.0,
-        "desconto": null,
-        "cupom": "COLLECT20",
-        "descricao": null
-      },
-      "chave": "amazon:B0GXGK6VRG",
-      "loja": "amazon",
-      "dado": "B0GXGK6VRG",
-      "msg": {
-        "id": 161028,
-        "canal": "nerdofertas",
-        "texto": "➡️\nPokémon TCG: First Partner Illustration Collection (Q2 2026) Português\n✅\nR$ 65 no app\n😱\n😱\n🏷\nCupom:\nCOLLECT20\n🛒\nhttps://link.amazon/B0a0CI1an\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/Ye-189wFFuSJl5dUys4AjhrEHlud6HW5lX9xES74k41k6t9qLnItq8_BctGUkXQocoqUO9voMDMC_sbXBbvKfcYNXzhZospQIMIY7EmI4iPLH8Sngfvn1sy_pz_rO2OBQEqurKtsfL2G7ahLgrRNks0G2eJdidJV786x6QT3oFT430299mxwaqomoPJ2BsByjsPh8R_JZiILDmgcPTaqDk1Ie_KdHjb4iEkBEQFovOcyxUa8kmSUw6R4n9R14sO4TU6EcRH0ckMREkoWlej6ValQCxG7WnH_jNZA7DljIympugdd8xxF6Eej8F4tDNjBt9JFQnkhjo9Y-FiYY049aQ.jpg"
-      },
-      "quando": "2026-12-29T02:40:21.456233+00:00"
     }
   ],
   "fila_postados": [
