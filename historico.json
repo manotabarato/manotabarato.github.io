@@ -12,7 +12,7 @@
     "ofertasdodia": 510995,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76291,
+    "promodeal": 76292,
     "grupotempromo": 241850,
     "grupodepromocoes1": 207592,
     "lobaopromo": 233764
@@ -49,7 +49,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "ml:MLBU4024666277": "2026-12-22T09:20:24.284421+00:00",
     "amazon:B0GP8M96YY": "2026-12-22T09:40:37.104306+00:00",
     "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
     "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
@@ -197,7 +196,8 @@
     "ml:MLBU4112428636": "2026-12-29T03:40:19.043448+00:00",
     "ml:MLBU3786734061": "2026-12-29T04:23:34.592691+00:00",
     "ml:MLB54014512": "2026-12-29T04:50:21.005155+00:00",
-    "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00"
+    "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
+    "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00"
   },
   "buffer_canal_x": "6b11cfa58541f09ecb361cf1",
   "placar": {
@@ -257,8 +257,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6555,
-      "aprovadas": 3796,
+      "lidas": 6556,
+      "aprovadas": 3797,
       "postadas": 40
     },
     "grupotempromo": {
@@ -277,15 +277,11 @@
       "desde": "2026-12-10",
       "lidas": 10118,
       "aprovadas": 5238,
-      "postadas": 322
+      "postadas": 323
     }
   },
-  "ultimo_post": "2026-12-29T09:00:27.711884+00:00",
+  "ultimo_post": "2026-12-29T09:20:21.594806+00:00",
   "recentes": [
-    {
-      "loja": "mercadolivre",
-      "categoria": "estilo"
-    },
     {
       "loja": "mercadolivre",
       "categoria": "gamer"
@@ -293,32 +289,13 @@
     {
       "loja": "shopee",
       "categoria": "eletronicos"
+    },
+    {
+      "loja": "mercadolivre",
+      "categoria": "estilo"
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Tênis Ramarim 25-75131",
-        "preco_de": 250.0,
-        "preco_por": 156.0,
-        "desconto": 38,
-        "cupom": "FASHION",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3803657088",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-ramarim-25-75131",
-        "MLBU3803657088"
-      ],
-      "msg": {
-        "id": 233761,
-        "canal": "lobaopromo",
-        "texto": "GARANTE O DA SUA LOBA ANTES QUE ACABE\n👟\nTênis Ramarim 25-75131\n💵\nDe R$ 250 por R$ 156 (-38%)\n🎟️\nResgate o cupom FASHION no anúncio\n👉\nhttps://meli.la/1ksofQ1",
-        "foto": "https://cdn1.telesco.pe/file/CsF-fVqmVOvo0S9VyNVili5CqJI4R1Pez6_X4pjW9dRmx0CubPEbxBS9aUz0g2Or3oDq-y8qRLG8hh1SfSd_XmoVV_pz5Aaf7HmfyJxAMP5zYYdrFLl_WHp1MFZ1xbN8r62wOneHJSVUZMMi3Mb_a1H_9XNkJtM2Jz3zm7J8E6rckzrhumx5-1HlGmz6QOlVbZ_h7V0esBtleqwpNJ37jef59yac3QLEPGDOjNOCk7I4oWoX5eqyVznOnJNXclSUrMuGIm6lO9QL2Qdz0UIMTSIgIsF1xhAHENOzkACFjnilXytu3_dYvfUKs34eqobvKn3lCx-k_HE0_VbQT6zhMA.jpg"
-      },
-      "quando": "2026-12-29T04:23:34.592691+00:00"
-    },
     {
       "dados": {
         "nome": "Relógio Mormaii Masculino Preto",
@@ -663,26 +640,6 @@
     },
     {
       "dados": {
-        "nome": "Basike Fone de Ouvido Bluetooth 5.4 OWS, Fone Corrida Open-Ear(Preto)",
-        "preco_de": null,
-        "preco_por": 30.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H8SNTTPM",
-      "loja": "amazon",
-      "dado": "B0H8SNTTPM",
-      "msg": {
-        "id": 46969,
-        "canal": "ninjaofertas",
-        "texto": "🔥\nBasike Fone de Ouvido Bluetooth 5.4 OWS, Fone Corrida Open-Ear(Preto)\n✅\nR$ 30\nhttps://amzn.to/4DjGqWx\nanúncio",
-        "foto": "https://cdn1.telesco.pe/file/d6XFkkQIPndj2zbsuKTcQXAg4iq5-1MuIqLxjcaSCYPEEcCIEH3a7x0GNRcgFbbKM4j485l8IT36FXKwO-vz-48VbR672nX0UDf9-UceWX4ktirpGvtGfblBdJLEHOfMggEB1n4U_aBb6kce0YAsIpfT0rhCUB6PwLfMk8Xbf5p4MasIfW1wq8UHgU_n7iZ2w_2UQ25jO5xbXqpsUzpHaX8CQ6mS-vQ3XIrh9DbJLmRkC9TZc1VqADwIiqfAtol4-3ExNDIAqBGrMuOHaFn-FdOh4gk1ax7Stun0VGWGzXPtvQ2zk1DldUeWMpRUQklKCI_v55sIzGMgS-9AQEcpGQ.jpg"
-      },
-      "quando": "2026-12-29T03:10:25.135144+00:00"
-    },
-    {
-      "dados": {
         "nome": "Smartphone OPPO A60 256GB 8GB RAM Vinho 4G Desbloqueado",
         "preco_de": null,
         "preco_por": 1299.0,
@@ -743,6 +700,29 @@
         "foto": "https://cdn1.telesco.pe/file/iBJiXcI79xdkUqDwPUgo0k6U73fD9AiiaC7FvKPz6zwuOs_4xSqn019jOBtZHHany6u_2xFz8ik24PEoj9wyQaVgt02KtuTJnP_BQkciaEohQPt29y-EIVXRk9DH3GtX6eBo3vOJFBz8RapuSK0awI21jI5o5qDJR4e1DK-Jntg1Ok0NgdFe5EoL5wWfieNFM-FhF5zE8GadupRNtGNODL050DipALIj40mC4L9taNZ2JGyT8CzCXS5YEEAiUsfKXfntF-_-7bFaPoueocyo6mTw-Wr-X5Tpmpg8lZLxcGray81kb9xU7KSqxl8EkIanLYcZZa60pbN9MAJsBKSqoA.jpg"
       },
       "quando": "2026-12-29T03:30:27.392910+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Liquidificador Turbo Full Mondial 900W - L-900 FB",
+        "preco_de": null,
+        "preco_por": 108.44,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB23223959",
+      "loja": "mercadolivre",
+      "dado": [
+        "liquidificador-turbo-full-mondial-900w-l-900-fb",
+        "MLB23223959"
+      ],
+      "msg": {
+        "id": 76292,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nLiquidificador Turbo Full Mondial 900W - L-900 FB\nR$ 108,44\nhttps://meli.la/2yVyXQy\nVITAMINA CREMOSA EM SEGUNDOS NA SUA BANCADA\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/G23WrW0H5Ka3C1g4Cz9I3N60oTHXiSf0tZpA65YXDooU3qxI5WjTs9ISnYMTrLa5TaZu6AxPpHNosHNO3S4_37RdMwZntSCkMTmAJGAq8uSnnSNFHQmKQ3ONjqi3QvM7pOhocipb6zDuxgrpTAT_DKTQmtnIb9THRpJu5ZrNAMit6B0jUMztk5_wz-XZUn_6K928VKkFY8jaon8EwhLV9wfPdRhdPgiodvnSxvaoTKZH751fsLPVIYfWyN_fV9KHvJvnqnjLVK_44-stgtkcAHzsEI7GQcVEMtBFSdi8kncH9__nDmtfC2INV9ofhu0v-7j5g8CUGCyXU-0Z45iHXA.jpg"
+      },
+      "quando": "2026-12-29T09:20:21.594806+00:00"
     },
     {
       "dados": {
@@ -877,7 +857,6 @@
     "ml:MLB23277147": "2026-12-25T21:30:21.988540+00:00",
     "shopee:58257776035": "2026-12-26T11:20:21.163352+00:00",
     "shopee:53163487684": "2026-12-28T03:20:28.963087+00:00",
-    "ml:MLBU4024666277": "2026-12-22T09:20:24.284421+00:00",
     "amazon:B0GP8M96YY": "2026-12-22T09:40:37.104306+00:00",
     "ml:MLB23207728": "2026-12-22T10:00:24.263812+00:00",
     "ml:MLBU792700845": "2026-12-22T10:20:22.505437+00:00",
@@ -1261,7 +1240,8 @@
     "ml:MLBU4112428636": "2026-12-29T03:40:19.043448+00:00",
     "ml:MLBU3786734061": "2026-12-29T04:23:34.592691+00:00",
     "ml:MLB54014512": "2026-12-29T04:50:21.005155+00:00",
-    "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00"
+    "shopee:58201242402": "2026-12-29T09:00:27.711884+00:00",
+    "ml:MLBU3803657088": "2026-12-29T09:20:21.594806+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -1284,5 +1264,5 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-29T09:00:27.711884+00:00"
+  "telegram_ultimo": "2026-12-29T09:20:21.594806+00:00"
 }
