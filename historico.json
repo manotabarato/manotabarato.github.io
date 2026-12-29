@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16786,
+    "achadosdotb": 16787,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46974,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511032,
+    "ofertasdodia": 511038,
     "cupomorg": 612,
     "tudonapromo": 116706,
-    "promodeal": 76304,
+    "promodeal": 76306,
     "grupotempromo": 241850,
-    "grupodepromocoes1": 207618,
-    "lobaopromo": 233774
+    "grupodepromocoes1": 207628,
+    "lobaopromo": 233776
   },
   "postados": {
     "ml:MLB-5792527808": "2026-12-22T18:40:22.499201+00:00",
@@ -215,7 +215,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2363,
+      "lidas": 2364,
       "aprovadas": 763,
       "postadas": 11
     },
@@ -245,8 +245,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 7660,
-      "aprovadas": 4530,
+      "lidas": 7666,
+      "aprovadas": 4535,
       "postadas": 233
     },
     "tudonapromo": {
@@ -257,8 +257,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6568,
-      "aprovadas": 3803,
+      "lidas": 6570,
+      "aprovadas": 3805,
       "postadas": 41
     },
     "grupotempromo": {
@@ -269,14 +269,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7495,
-      "aprovadas": 4109,
+      "lidas": 7505,
+      "aprovadas": 4115,
       "postadas": 150
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10128,
-      "aprovadas": 5243,
+      "lidas": 10130,
+      "aprovadas": 5245,
       "postadas": 324
     }
   },
@@ -296,6 +296,49 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Whey Protein Concentrado 1kg FTW Sabor Cookies",
+        "preco_de": 199.0,
+        "preco_por": 75.0,
+        "desconto": 62,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB60959546",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-protein-concentrado-1kg-sabor-cookies-ftw",
+        "MLB60959546"
+      ],
+      "msg": {
+        "id": 207625,
+        "canal": "grupodepromocoes1",
+        "texto": "SÓ PRA QUEM QUER CRESCER\nWhey Protein Concentrado 1kg FTW Sabor Cookies\n❌\nDe R$ 199\n🔥\nPor R$ 75 no Pix\nLoja Oficial FTW no ML:\nhttps://meli.la/1a3XuYu\nLink adicional:\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/OSyGHWfQO8KFZzLohY_NL5ynbQfexnmLC8cZTLrSW6gI7Dfzj37tSEWa7ZupC8HOi5Al6Sk8Wqs8zCRQS_8Am_7eF-rHglCtUSO_zTNtrbsLmXSNXjHZQBjbcX02BYBf5uIYlS0eil8C4MKj7fM9tQ4_oVydi7QlTG6UqSXtymhKlLtfJEyadywJzcBEuFchk6cCxWHZdxYxKCMod_rLr1Om4uGXLJUt4maGT20mm_bDbei90AgbXE-rXqihd3EMXN-lCJo0XJG8Mcjq4HZXRDosBQ7E_jj-UckaLOdjMXGZvL3giM6L4WDD0TXjuCKXm9BQ1Yr-Jt8Pi4UuJYRN5Q.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Churrasqueira Elétrica Britânia 1500W Menos Fumaça BCQ10A 220v",
+        "preco_de": 174.0,
+        "preco_por": 111.0,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DCKD3M48",
+      "loja": "amazon",
+      "dado": "B0DCKD3M48",
+      "msg": {
+        "id": 511036,
+        "canal": "ofertasdodia",
+        "texto": "💥\nChurrasqueira Elétrica Britânia 1500W Menos Fumaça BCQ10A 220v\n❌\nDe: R$174,00\n✅\nPor: R$111,00\n[no pix]\n🔻\n36% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B06tZpWop\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/mS3ueZFXj2VcjKhPUQfaHDQOFtfPKnaCgRrmUWAk5ISTlR7pevezaIpo_HKcZrmErzAvAfYN7zpSVEBEyS5lNV-8CaBxwKAiEVdjToILPwc4zMRokhM7LpT-aR_iATYp2yZsahPUPbSWm1izxdIwmAScL1fcty-cggx2NpnfPMyx5E93ucD5yt-fwMU3NjsB4zu45XjkoCxKBXhSj3lBIbes-YpYyr0Kmeao2AS3VmuXRqHV0zDmyg4sWMsdjxndaHTbzjhQvZ-vVjmjks9yiHd4Il30t94fcq76eJ5dP7Fq3QwcRXWU7GYxghuecZ_atC7nrQfFv7Qx7YlZiMF-KQ.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
+    },
     {
       "dados": {
         "nome": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L + Frete Grátis",
@@ -338,6 +381,29 @@
         "foto": "https://cdn1.telesco.pe/file/r8NFaoxjxtddHlloLCGkL94yu2XC6xvbadP-6bwB-XSssekUDWXoWTsrXlTDafsQlklfd23U3win_BDp3ZrHs0iOKgO5y6lFRxHuHVz6LLx1OXx16E1yfHs565pCZbxl4Tz3Mlc57r8mKO0QPyzxz4nkVmJkiyAPsjBPHvN526ZsxMsqD2q9ZWNmwth2H2Xwd61AkRmglfprRZnNYfj_mFX9NXaQqDdV7tww1zYaOhVKxrEs3CRQDy_PfIPT8fBr9zAXOZS44vToB4t9uM9Z6s34r35Mvu7zALS_JWQY2J7drDqXviWgAPHOCCCsOJJQgwdk_G3x7piHGJ_FmWSLCQ.jpg"
       },
       "quando": "2026-12-29T11:10:21.277097+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Banderas The Golden Secret Eau de Toilette 200 ml",
+        "preco_de": 329.0,
+        "preco_por": 196.0,
+        "desconto": 40,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB1036460316",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-banderas-the-golden-secret-eau-de-toilette-200-ml",
+        "MLB1036460316"
+      ],
+      "msg": {
+        "id": 207626,
+        "canal": "grupodepromocoes1",
+        "texto": "200ML DE THE GOLDEN SECRET POR 196\n🥷\nPerfume Banderas The Golden Secret Eau de Toilette 200 ml\n❌\nDe R$ 329\n🔥\nPor R$ 196\nLoja Verificada no ML:\nhttps://meli.la/1GTeeaR\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/DFkJWZqEU4Sc-da6y0nKoY-a36yOfOHlnz9rn8_UBkL63FCT4QlJ9bi95h7jMCThKzIjE_kv-iLz_wVOv0rP_fi5km66NO9xAJQVp1JIwXSEVRx9Mr6aM0z3JWYuqsBAIYcIcnUJ8D01LDWK5Fy92xZ7AHvZkmg7YdMALf2XIrPc_Cmvxlyk63F_SfLt-nRgG4d-Cj3hIKec7IqptjET99gGejflo4JIxw-yTnplL9Z7YvSedtT7r1tpWDkRFLt7UMdmTn6h3hWG5p9pycgyL85k5pybe_b36pvsP14c1UoiZ-a22DLs8w91riJceK8RayTbCKn6fesaiT4u1aHxVw.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     },
     {
       "dados": {
@@ -401,33 +467,10 @@
     },
     {
       "dados": {
-        "nome": "Perfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml",
-        "preco_de": null,
-        "preco_por": 249.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU691118914",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-tommy-hilfiger-tommy-girl-feminino-edt-100ml",
-        "MLBU691118914"
-      ],
-      "msg": {
-        "id": 207595,
-        "canal": "grupodepromocoes1",
-        "texto": "PERFUME QUE CHAMA ATENÇÃO NA MEDIDA CERTA\nPerfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml\nPor: R$ 249 À vista\n💥\nLoja Oficial Rocha Importados no ML:\nhttps://meli.la/1gg3rs3\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/E_uIU29uEQ9v3YLIhgwtKkvPgqfES1bIW8sj6VrtW9fpN2QZ5xArpAGFMsNkieqx2YWdRuVMCiXDU13F8GTn3NKop8kc_FONF20mmXNdQIzkkalAwPd_t3c8tYkvFyR-EgLdFGErWq1iMrz9aaYLvMub1-nUhi3nFlaTbIM3mGFgvhVwXUcFjR6-wGkh_IOeqUCfFTjmWTsocSeOcsmuU8u9ktz5RLaORRKjUQlUkn73jDPl-rl9Rs-ZG0DFdWLYYDrwNFuZcyvrh8Xd9wUWG5iON3ep86SeN9Y_K1Df4F6l_K4_D-fs_t8twaj-vwPG9VlauAPj8DGC7_GLYH_yOA.jpg"
-      },
-      "quando": "2026-12-29T10:20:25.153667+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Café em Cápsula Compatível Nespresso Farmers Origins — Cx 10 un.",
+        "nome": "Cx 10 un. Café em Cápsula Compatível com Nespresso Farmers Origins + Frete Grátis",
         "preco_de": 23.39,
-        "preco_por": 13.29,
-        "desconto": 43,
+        "preco_por": 11.0,
+        "desconto": 53,
         "cupom": null,
         "descricao": null
       },
@@ -435,12 +478,32 @@
       "loja": "amazon",
       "dado": "B0D8CSWFJ8",
       "msg": {
-        "id": 233769,
-        "canal": "lobaopromo",
-        "texto": "10 CÁPSULAS PRA SEGUNDA-FEIRA NÃO TE DERRUBAR\n☕\nCafé em Cápsula Compatível Nespresso Farmers Origins — Cx 10 un.\n💵\nDe R$ 23,39 por R$ 13,29 à vista\n↩️\nCompre em recorrência (cancele quando quiser)\nColombia:\nhttps://amzlink.to/az06HqR9s1yNE\nBrasil:\nhttps://amzlink.to/az00lLoY8x4a7",
-        "foto": "https://cdn1.telesco.pe/file/qfdb8miByIuD4yQcYGcneKlhK2BtkM5uFDhUJcXibrtuu1KgMp8g8PtR6Li3sJLLd28sdKCqUqrjDC0rjFCf2yILcp_dZuG5abTTdCZ7BnPYaQtVgLSfqCOi8AecHEN3sWQ7hp9HP7qoTQqIcbP1GwIt6CcOMspguhB9-KAdVLknhSqjPSmgU7vDfVNitmGmMbGP0XuU0l4PbsJBFlwCkEMqsLZ4A2cIFhlA_d6zw-vAhBp_YpjUgZm92noSFmoPUMIE9tghFsCIixMugkPM0AHv04nDGRjOu2gWbDB3XxTtiYuqu1TeB-ftAmbGgoK_cBumxn0jAs3SHv0R7DofRg.jpg"
+        "id": 511035,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCx 10 un. Café em Cápsula Compatível com Nespresso Farmers Origins + Frete Grátis\n❌\nDe: R$23,39\n🟡\nPreço comum. Já esteve R$11,00 em dez\n✅\nPor: R$13,29\n🔻\n43% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B05FeszF5\n🔗\nMais na Amazon\nhttps://link.amazon/B08sYblfb\nhttps://link.amazon/A0empGgzt\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HCKf80Io9Zc9hKuTBVyYzsqAQCnhUWkNLvZ6wrvnHFlZCwRUc8_Tc5Xo1-9bqF3YWY548zJHQyjRRXj5MBwOTkBW6ehvY7WHRddV4CPk7Ok5e-mmSGCdUw4gbbj-RV2HCCFgJ3l8X46G2w36b8SWfddwfXEABBkIsQjaHhgGy-CXM01motNC3MdlUdX_m2OKfSY5RWHhOJTYVpZn5I0PprbSatt5IFnFjyjlMH2bAOXDuLo-t5yLnFqUS06kjwtZVwNiHSV071pCZZuRjclJ_XSHv2j7ppvi6NqvpQ7As_zmCjzd4HctvJ-pfpM2HB-iIr3NuA_sp_BzLCFYKSRWuA.jpg"
       },
-      "quando": "2026-12-29T10:50:23.646208+00:00"
+      "quando": "2026-12-29T11:30:26.663293+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Monitor Gamer TCL 25 Polegadas Full HD 300Hz 1ms Freesync",
+        "preco_de": null,
+        "preco_por": 1067.89,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FPDW9PLB",
+      "loja": "amazon",
+      "dado": "B0FPDW9PLB",
+      "msg": {
+        "id": 76306,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nMonitor Gamer TCL 25 Polegadas Full HD 300Hz 1ms Freesync\nR$ 1.067,89\nhttps://link.amazon/B06JX7znR\nMONITOR GAMER COM IMAGEM FLUIDA PARA JOGAR SEM ARRASTAR\nContagem regressiva para 2027! Aproveite cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/dz0ll3x7vnVPnQFNGQ41PUEakyqTdUa8lbn-QZlPkU__6NxyPIq7DiR0y1SxYayHHdZLwajz3QI21S139-ZFnZbLR1jyt4gHSdE4lI63paFf7GuHpCOeI9UUTzswjvW-ffJtNEfe5VAedFVDi3N2PY4TOqEXfZ1SsBA-5BRXGTCXHbGTBM6MtbzEQ260GO8sQ4lc1RD9Z4HRH0oY3f6iQhLiO3flZgFUVuvq_UI5lQFiN2LsQDNH0kmESqoa34Y_POwsdzJDsC90I40ZW7IZ1Usa_ZyoSp6oolmI_QS0jVJPCzEX10roG1wKZ7pOy0ikWNyX4epQc5wVpgEMXTUMRQ.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     },
     {
       "dados": {
@@ -533,10 +596,10 @@
     },
     {
       "dados": {
-        "nome": "Regata De Linho Feminina Decote V Hering",
-        "preco_de": 159.0,
-        "preco_por": 79.0,
-        "desconto": 50,
+        "nome": "Regata de Linho Feminina Decote V Hering",
+        "preco_de": null,
+        "preco_por": 79.99,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -547,19 +610,19 @@
         "MLB-2801100614"
       ],
       "msg": {
-        "id": 511002,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRegata De Linho Feminina Decote V Hering\n❌\nDe: R$159,00\n✅\nPor: R$79,00\n🔻\n50% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2obLedj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/LMG7dM_CP39hJmWLFdJb5WnZsxx_kJDMPb03tejpBWH3qBLToHBGH1Cx5W4N4Pi1YtU64B_Dusw3WhfAXUfMrBA_pw13B7sAFlyYWXJLE-7x7_aSbK3BLTByI4iBqpA_mSJrDdctYnBR5-BYJ4jicqGfImdv67VcFHM11kz6FVpJbFIB4RgAh9QYK_E9LiVfFI6jI_RelQRLe5Q86fEWAELLsD-Qev-B9SztIxKnfKMAjo1di6bTdnX-zadU5JcWi1NN5kmweOGqrXRBh7FJXy0W4IgLrm4d8qaxeAC7H8kz2OaiaeY6lzQDkW6QsWqCBGf2YE3v8VUMd2eg9tJCFA.jpg"
+        "id": 76305,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nRegata de Linho Feminina Decote V Hering\nR$ 79,99\nhttps://meli.la/1dtFbFC\nFRESCOR PARA OS DIAS DE CALOR\nContagem regressiva para 2027! Aproveite cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/Hqjtg9xrvHQpvdxc-eiR2CTpnxjEnl53k7jCjh1JYATQZZu-ci0faZpZUeCKDGW4n9Eeyj-pvphfPNtI_IM9BqmWMAIs5r6mfJBk9XnYbBjQR-oUjLeveQr-eqCJf7foATmReWmuTkTIvLfo71IWpYz6zysbyPiyXzsKbVbeCZJYXd1sXFD74N9mGlz2qi96BaONNp2mHW9-4HENkYqiqKWijnWK5QBX-7v11QJz1HuCZLWhdvicbOXztkPvmUVGkrPalxIn0qtSLNxmwQwV6-n0R728NW9HcBSnXRMGNRSzbb0pt311oiYlLw2KdZIKs8pcr7Z6Bx2RHM3qajrT7Q.jpg"
       },
-      "quando": "2026-12-29T10:40:21.608646+00:00"
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     },
     {
       "dados": {
-        "nome": "Kit Limpa-Telas Flash Limp, 120ml",
-        "preco_de": 31.0,
-        "preco_por": 19.0,
-        "desconto": 39,
+        "nome": "Kit Limpa-Telas Flash Limp 120ml",
+        "preco_de": 31.22,
+        "preco_por": 20.9,
+        "desconto": 33,
         "cupom": null,
         "descricao": null
       },
@@ -567,12 +630,12 @@
       "loja": "amazon",
       "dado": "B0GHPKZ1CF",
       "msg": {
-        "id": 510997,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit Limpa-Telas Flash Limp, 120ml\n❌\nDe: R$31,00\n✅\nPor: R$19,00\n🔻\n39% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00q1GdJx\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/n_MEU1_hoUJ4R-YhvsU55Wgf5lI9tX-vmZjJUYIC3TyUOT2ToOLs13RrquiLe7j9DsEd9erPUg3pEZh24GAfxIqpcY4pX-7gKW2GIO4-OouM50DE0x3QQdnmoHCn2VTy7WgPXaaC62_SIhFZR2XnGEjHgOqzVoK9BbK-g7g9y4RujVQdg4w5TUNC4Lji8VlsinmCA5X0NxjRgoYFxOMNs-NV7aY0FWkHuAxYDsM0MjQbORBQNEpncbRtUoTWgtS3XQb6nLfU5yAF8ZFkx8Qr92eQVo8u-UjMn6DtToXOAqx11ebyxJGAwDo-vakjUz3xuZXiE-65Tv1AONy9YZ-dCA.jpg"
+        "id": 233775,
+        "canal": "lobaopromo",
+        "texto": "PARA DE LIMPAR A TELA COM A CAMISETA\n🧹\nKit Limpa-Telas Flash Limp 120ml\n💵\nDe R$ 31,22 por R$ 20,90 (-33%) à vista\n👉\nhttps://amzlink.to/az0tZzrvWX4R9",
+        "foto": "https://cdn1.telesco.pe/file/mJx0s-N9hOdr8kGIRgBcoulOUVMDtvWLhRmsl_JtPMLKn9PM6Jfbu9BCdaFM40_yOiN72GAUP7I-puqpWERjXsEZp47s3kPXL4PX53VJEBrSLOUFfXE1JVcY7ZpYrE7OoLu2LcFsKSBU8k35yROQ-XY4RzDqo7sqiWk7OYCGnVzI0mlUM93-CIDAuUpsLlZzi9RGii8m2dO7aKZNceg3aDR2luxAePoDI7ETiSEWHjY7OmDPXSxWEc2no1WGYw6ApcqWeMkrU1JtX8Ya-TuE3lSLdfG-DTsAnIgmxSJ4aAGmEkDoCNH9hVV6ZU1TdNLdHHHtWwF7XNNF_0OcSrcwLQ.jpg"
       },
-      "quando": "2026-12-29T10:30:21.519353+00:00"
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     },
     {
       "dados": {
@@ -593,6 +656,29 @@
         "foto": "https://cdn4.telesco.pe/file/GhG_RL2XzJfQoDVCz3LOE9RG2EuIGZvwe_Z-6cGxuSgy4dRhKJggoqDRDkCBDxsy1Eqf8qWiQBhIlRP6j0_QCrHl6yzJtBWkwvwZ2PD2xMxn1yXzSrAyfN4L7m_x5ufZfB_p1Qfe8LVWw2O41sY3v5sTofgcTaFxX2zOOSIGbRcyR2_nJO5EMmYC6FIhgB4NFgYDX2RyhsB9LYFg0lQDZZylBR3r5hkuJloEFZNzDcVDopPUX0yuSwpHk8hcyM7nKXnypc_luhGk8HVuZRxdW6G55l9vKB-5LNSTJ2m5yPi7YbKNSOYmmQ86R5Ro81q4Y_FUmncQWk9VGRGJDuAZrg.jpg"
       },
       "quando": "2026-12-29T09:00:27.711884+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Creatina Monohidratada 250g Growth Supplements",
+        "preco_de": null,
+        "preco_por": 37.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB19603205",
+      "loja": "mercadolivre",
+      "dado": [
+        "growth-supplements-creatina-monohidratada-100-pura-po-250g",
+        "MLB19603205"
+      ],
+      "msg": {
+        "id": 207627,
+        "canal": "grupodepromocoes1",
+        "texto": "não esquece de tomar a creatina em!!\n💪\nCreatina Monohidratada 250g Growth Supplements\n💰\nR$ 37,90\n💊\nCompre aqui:\nhttps://meli.la/1bGmLWF\n⏰\nConferimos às 08:27. O preço pode variar de uma conta ou região para outra\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/baUBVjDmb6MurgT5Ql0XMJQaNJLpx0gfNhfb_FEEaJ5jmt83xiSb_wX3bAnOqKF3BYVZk3UgXgw48GJZscXqPbZttxjzTjpZ2CfdfIdWVh_qbyAkLvnL5w5DPxmppnkRuluYLYESgfZQgko5-efyONWh_yL_4wWjPQwouSa9_jprRJrtdl5GcDOsHEZqUa6LxXe2NhgDf2edy4JEYIwG5xP2fCiibO4nPSfoYJVABBylD7e3pWmElTvsFr_6FWDYNb3K-muCU_YufjklY_saFMPJlEH_e0kD6043tM1w1UlXKvvYpImWsA_Muz-ZoJbZsNmihtGF7VbulSSEN-x_jQ.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     },
     {
       "dados": {
@@ -636,6 +722,29 @@
         "foto": "https://cdn1.telesco.pe/file/skbP9cDPJb61SlxNRkERzhJtKmxxL9ZiB8FhqD6msTp1F6HYb-CWP8DBaz01GDMv_XePS_urEVeMq7febm5kNE83wVXN-Dv81txkfMLy9jmI38mDHLFgugA22rdSXVq8QSQCBfHMrf85ItN_elzKpC-Kwkk6CJ3r5sGEX9qTJBY0Vb4X6dYxmSab-npr7ZY1SvtKvIgVTng8vSbSoBbUFaASFKd3RxyA1-RdgVTHw14ZftmHKjCYh-D6oj8h55zDjRewCgOlBsswXX3FnVWPmlqwLrUveFeVOqK6Mzo5IxOXuCCKjRUZX7mG6SsuIm4elZKdvlnonPnV5ifew_hK0g.jpg"
       },
       "quando": "2026-12-29T11:00:31.738719+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml",
+        "preco_de": null,
+        "preco_por": 249.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU691118914",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-tommy-hilfiger-tommy-girl-feminino-edt-100ml",
+        "MLBU691118914"
+      ],
+      "msg": {
+        "id": 207595,
+        "canal": "grupodepromocoes1",
+        "texto": "PERFUME QUE CHAMA ATENÇÃO NA MEDIDA CERTA\nPerfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml\nPor: R$ 249 À vista\n💥\nLoja Oficial Rocha Importados no ML:\nhttps://meli.la/1gg3rs3\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/E_uIU29uEQ9v3YLIhgwtKkvPgqfES1bIW8sj6VrtW9fpN2QZ5xArpAGFMsNkieqx2YWdRuVMCiXDU13F8GTn3NKop8kc_FONF20mmXNdQIzkkalAwPd_t3c8tYkvFyR-EgLdFGErWq1iMrz9aaYLvMub1-nUhi3nFlaTbIM3mGFgvhVwXUcFjR6-wGkh_IOeqUCfFTjmWTsocSeOcsmuU8u9ktz5RLaORRKjUQlUkn73jDPl-rl9Rs-ZG0DFdWLYYDrwNFuZcyvrh8Xd9wUWG5iON3ep86SeN9Y_K1Df4F6l_K4_D-fs_t8twaj-vwPG9VlauAPj8DGC7_GLYH_yOA.jpg"
+      },
+      "quando": "2026-12-29T10:20:25.153667+00:00"
     },
     {
       "dados": {
@@ -748,23 +857,23 @@
     },
     {
       "dados": {
-        "nome": "Chocottone Bauducco 400g",
-        "preco_de": null,
-        "preco_por": 19.75,
-        "desconto": null,
+        "nome": "Sabão Líquido Omo 5L Puro cuidado",
+        "preco_de": 61.0,
+        "preco_por": 47.0,
+        "desconto": 23,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B01NCDUZXD",
+      "chave": "amazon:B08XMB1XFJ",
       "loja": "amazon",
-      "dado": "B01NCDUZXD",
+      "dado": "B08XMB1XFJ",
       "msg": {
-        "id": 76303,
-        "canal": "promodeal",
-        "texto": "🍞\nChocottone Bauducco 400g\n🍞\n🔥\nPOR R$ 19,75\n_(mínimo de 2 unidades)_\n🛒\nCompre aqui:\nhttps://www.amazon.com.br/dp/B01NCDUZXD?tag=bsc034-20\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/UdI6Y6RLArQH22kLj9cE69MEebbTXGxQABVrMs4rqN5JEvDL__mIggfIOIV1h757yds8UxLtaSRql_-AfA8H0o4MdQsvt9zPUuw6NhTUmDIGpQjNZXQut5O_8z_cw5P40rLFUsYcd5U9hxdZgzBe4lVSuJWaCZHbAvEwfKOsXn4O0No1SSwtQLqVufR9kuIWUgX_howNYz5rOaxUUz2MJl2eqz1WJzRVjsFjcsneZUvUnbDxmdSbIp2RHEq4bjGbgMundoR_fnz09UKsTU9niRw6mNG7gwQ3BuXqlE_9CALjFaJWozRCjPeohNLAidxSSUEYNSRWuNiLnxXINa8Qmw.jpg"
+        "id": 207621,
+        "canal": "grupodepromocoes1",
+        "texto": "OFERTA DE OMO COM 5L, APROVEITEM\nSabão Líquido Omo 5L Puro cuidado\nDe R$ 61 Por: R$ 47 no programe e poupe\n💥\nLoja Oficial da Amazon:\nhttps://cacadordelinks.com.br/p/eroctcq1\n* Selecione a opção Programe e Poupe\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/eaOpcDOWqCjZ5JEzhNhPu6bVFe3vKDMq1RjWDZY8rok0_YWZEr4jGF5MltWuJpeNaoytlfmV_A5zuKMaB8RhkcU_j7dSORbVr1dyoMlBzEnko0UK4NyvicMxGZgYrDssw7BscczD8vKtJV7ecVYn-ifi9nZ7YRFxlsapNx6_JwV5AafShTDZ7cCms9_2bF-etxZdTa37yJEfMvq4RpdXsoyw0KCsH6MtNWLNGBwmyoLlInEQzNPC5O10JcRGgI4u6AFH739Ul2T8LSBtsYeIkMgMbs_oB8YdFh7kEs6MZ34sS7K7NnbUlPpChYBY4tAEzlpqVRf7OhvQcKMHMjQFbg.jpg"
       },
-      "quando": "2026-12-29T11:20:38.197035+00:00"
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     },
     {
       "dados": {
@@ -788,6 +897,95 @@
         "foto": "https://cdn4.telesco.pe/file/TMBAZQlI7vSybXFGeobiyaz0pjmdpuRyMtGrixJKp9XtXF26BUdil6HNMBQtTkp3ti5lAwCOLZnyOW6Xts9rS_ie8cuYSFS80nPyCNcpFoiX7hiScbZRhNDfhs5l6UC0-hkpbtZy0fKht3n2_7rPKg8o5gW_ioZxXDIkCR3Xw08oQYo5-hSl8LO3xl2K4pJ5MVzkHMzLGq5ms-N8WettU3JIFzEh-PQ7l8drPGQfsNrpBpsm_fC7dbp-4ZrYAtXJ2fO0ghKIzsdUTvSXj3BxP1wRoj7f1MEIWvWIlKde0wpfwHmYCC92h1GIPjqQJaIMXxYNo1uSuhe3CeHfF5OdgA.jpg"
       },
       "quando": "2026-12-29T10:30:21.519353+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cesto de Roupa Bambu de 72L com Tampa e Forro de Linho",
+        "preco_de": 77.0,
+        "preco_por": 55.0,
+        "desconto": 29,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB66267207",
+      "loja": "mercadolivre",
+      "dado": [
+        "cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho",
+        "MLB66267207"
+      ],
+      "msg": {
+        "id": 511033,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCesto de Roupa Bambu de 72L com Tampa e Forro de Linho\n❌\nDe: R$77,00\n🟡\nPreço comum. Já esteve R$55,00 em dez\n✅\nPor: R$57,00\n🔻\n26% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2ftxA6W\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/esrrHcPqLQDWSP3LnvHkefib920bLUWwF_lz-q_TjfTvb6uuijhurCz57GK3sdgwBsiPAtJCNO3yRkVXeLi4W97Mxh36y_jdUD-mKgod2pl9Pvdw4S-9ujeCAIa1PeP9vsHxfYohZ_P4zJ91lGsRRXjBRKm2Rcjg1fNW5GfEk0lWCA1JVB-NhlvCwPPElCGiO8HlhUq6iA8Tto4xWDJC1hcfvP0BpO1Gc-4_QnuJ2AIVhQvZM_96S8N71JfzqB28j78WKXECdnZqFKmzcdmdYXY47PQO1A9zWkGa-zoz_5Wg7lJM3pC9e9BzUttR9BMVCMq_SMjvh456xkcJXWcfzw.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Macacão Longo Fitness Feminino com Bojo Removível",
+        "preco_de": null,
+        "preco_por": 43.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58262011645",
+      "loja": "shopee",
+      "dado": [
+        "762837382",
+        "58262011645"
+      ],
+      "msg": {
+        "id": 511034,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMacacão Longo Fitness Feminino com Bojo Removível\n✅\nPor: R$43,00\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1W1uNFbD7I?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!\n‍",
+        "foto": null
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cadeira Ergonômica de Escritório Giratória Malha Mesh",
+        "preco_de": null,
+        "preco_por": 246.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22693215139",
+      "loja": "shopee",
+      "dado": [
+        "984366979",
+        "22693215139"
+      ],
+      "msg": {
+        "id": 207620,
+        "canal": "grupodepromocoes1",
+        "texto": "MEU HOME OFFICE MERECE ESSE UPGRADE.\nCadeira Ergonômica de Escritório Giratória Malha Mesh\nPor R$ 246 no pix\n💥\nLoja Oficial na Shopee:\nhttps://s.shopee.com.br/6AnjvwPLcB?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/WbUFzLrnQqqzkjTTfg2aUrBYmspD2kRciKC73O-6vQMOgYYhYIAtHhGRWttup6gB0WvtBbvmuJv7BR7LV3SlxaUAPFq1o3qqqDCoNwhF-prYkwW_dXMx_hAe60Dk8kcWfTdqI2jlV4wsCzoAnhONv1hq37goSd3-nKqwVrvlRTr_AmvvN-uYB57u5Jb1kDrlq1YzvTYznA4DlIvhoXsYnvSvzU1A8Fk8giRQFR1SOmuGpHK3_XxvoQUZ-hAfQmCzCKzQBjwLtixkNHB2qNWvGpzPfQyJgUMZ6FVfaGtsRDTtU9rO3Tao87HjeagXJejCDYmS0yaBllPmPCPvo8NVnA.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Chocottone Bauducco 400g",
+        "preco_de": null,
+        "preco_por": 19.75,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B01NCDUZXD",
+      "loja": "amazon",
+      "dado": "B01NCDUZXD",
+      "msg": {
+        "id": 76303,
+        "canal": "promodeal",
+        "texto": "🍞\nChocottone Bauducco 400g\n🍞\n🔥\nPOR R$ 19,75\n_(mínimo de 2 unidades)_\n🛒\nCompre aqui:\nhttps://www.amazon.com.br/dp/B01NCDUZXD?tag=bsc034-20\nTerçou com preço baixo! Confira cupom e ofertas na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/UdI6Y6RLArQH22kLj9cE69MEebbTXGxQABVrMs4rqN5JEvDL__mIggfIOIV1h757yds8UxLtaSRql_-AfA8H0o4MdQsvt9zPUuw6NhTUmDIGpQjNZXQut5O_8z_cw5P40rLFUsYcd5U9hxdZgzBe4lVSuJWaCZHbAvEwfKOsXn4O0No1SSwtQLqVufR9kuIWUgX_howNYz5rOaxUUz2MJl2eqz1WJzRVjsFjcsneZUvUnbDxmdSbIp2RHEq4bjGbgMundoR_fnz09UKsTU9niRw6mNG7gwQ3BuXqlE_9CALjFaJWozRCjPeohNLAidxSSUEYNSRWuNiLnxXINa8Qmw.jpg"
+      },
+      "quando": "2026-12-29T11:20:38.197035+00:00"
     },
     {
       "dados": {
@@ -957,6 +1155,29 @@
     },
     {
       "dados": {
+        "nome": "Havaianas Top Branca Original",
+        "preco_de": null,
+        "preco_por": 34.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5730872566",
+      "loja": "mercadolivre",
+      "dado": [
+        "chinelo-havaianas-top-branca-original",
+        "MLBU5730872566"
+      ],
+      "msg": {
+        "id": 207623,
+        "canal": "grupodepromocoes1",
+        "texto": "A CLÁSSICA HAVAIANAS BRANCA\nHavaianas Top Branca Original\n🔥\nPor R$ 34 à vista\nLoja Oficial no ML:\nhttps://meli.la/31Tmyxw\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/UvRC0lxpjmMj48Pf0-Zkj2b_I2pqkEV5La5OUQzm7xbqG88LXe5fa9vNhOei-i1l4wWNvXamKfU0o9hHwxooAPo1hP1X4zjI9MGLUGUCaWZIXJfu471qivDHWs-F64LecuxjmY3lHlW017oUM1g2NpDJjjrGOYf31hDL1cepsgOdmb89wQNZNTprmv5TXKxNDyAyUTdvkWLhTbfSctiBgsXkpLcbin1V4cy0R760jj4vZSngaD0Df8Ooa7gVZ3nUEH3GXwpCMdRsqljYxW9GmJOB1AV_3UY2pv241QQTdJOgWtUb9Cq96p4ep12L_zDre5_cZdcnHyVwPfQEAYLmbg.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
+    },
+    {
+      "dados": {
         "nome": "Blusa Feminina Decote Canoa Manga Longa Com Sobreposição Her",
         "preco_de": null,
         "preco_por": 119.0,
@@ -1112,6 +1333,29 @@
         "foto": "https://cdn1.telesco.pe/file/KfIjPfLZpQqEySFir4viqlqSKF5Ht9GsO43KNpbt_PoASRaO3ksc1CscJ6ugRAdmfcRg6qHmWDzHJO0SU84MvmSHduOF8DpazTQiozEmH0gdXlEtpm-YEc8m2W5Ykp03uRJoMBqh-QmKDtCWavJynDj_HmLKDFEgALggQL8Defq0nz4UqPW08p-Pk-ug6tFrhor34ujYliRGPJQl19z-qCvuc1WTDLPMOTQwqsSXCE8u5kyJVBi6wRzdOLJzppEoqkKU_by-oUUTx-0AKuevRzGIGbJxwZnlMDuPtAIOhnlJPRKCV066J11ScocZkz01aD-XkmmqZgw2_Xj5UtvgyQ.jpg"
       },
       "quando": "2026-12-29T10:20:25.153667+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Depurador De Ar Continental 80cm Inox Dc8pg 127v",
+        "preco_de": null,
+        "preco_por": 359.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3840954688",
+      "loja": "mercadolivre",
+      "dado": [
+        "depurador-de-ar-continental-80cm-inox-dc8pg-127v",
+        "MLBU3840954688"
+      ],
+      "msg": {
+        "id": 511037,
+        "canal": "ofertasdodia",
+        "texto": "💥\nDepurador De Ar Continental 80cm Inox Dc8pg 127v\n✅\nPor: R$359,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2uqNCE3\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/rkSEfNt6eqvA9-5mXP_lRZWjsF-ogjqLa_4UlGGPm3hNagdrQ7jkPNJkxiaBe80CjFS6h583P6iGJpq7qc-YUNi0GDfr3IBmfOuOVvsyj3-LSPiO8uqshL_D5CnSdTxfuuT8mPwfPTlWTZKE4H5FW8wKR9rU0dDYpg2Se2q2_7WGc4Jl3m_jSyfpkL2DQP3oHYFdvQ-nWrMeyCX-FWa8lu_fGEb4iSUja-NbS6gn-wu8-_ZKLP2I75UzSGzxujgDAHTlFjc_ilivtNURKO6sRYDMzbPSI395QjN5_GaPZA79acVWTbEse9CYmVdHzlSsZlBj0rSQ3ze8_67VADQcAg.jpg"
+      },
+      "quando": "2026-12-29T11:30:26.663293+00:00"
     }
   ],
   "fila_postados": [
