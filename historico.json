@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16944,
+    "achadosdotb": 16946,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46989,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511557,
+    "ofertasdodia": 511563,
     "cupomorg": 612,
     "tudonapromo": 116858,
-    "promodeal": 76551,
+    "promodeal": 76552,
     "grupotempromo": 242038,
     "grupodepromocoes1": 207961,
-    "lobaopromo": 234128
+    "lobaopromo": 234134
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -40,7 +40,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
     "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
     "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00",
     "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00",
@@ -181,7 +180,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2521,
+      "lidas": 2523,
       "aprovadas": 825,
       "postadas": 11
     },
@@ -211,8 +210,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8049,
-      "aprovadas": 4767,
+      "lidas": 8055,
+      "aprovadas": 4771,
       "postadas": 238
     },
     "tudonapromo": {
@@ -223,8 +222,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6815,
-      "aprovadas": 3970,
+      "lidas": 6816,
+      "aprovadas": 3971,
       "postadas": 41
     },
     "grupotempromo": {
@@ -241,8 +240,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10482,
-      "aprovadas": 5471,
+      "lidas": 10488,
+      "aprovadas": 5476,
       "postadas": 324
     }
   },
@@ -402,6 +401,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 2 Conjunto Top E Shorts Academia Los Angeles",
+        "preco_de": 75.0,
+        "preco_por": 39.89,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4326752557",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-conjunto-top-e-shorts-academia-los-angeles",
+        "MLB-4326752557"
+      ],
+      "msg": {
+        "id": 234128,
+        "canal": "lobaopromo",
+        "texto": "PREPARA JÁ PRA VIDA FITNESS\nKit 2 Conjunto Top E Shorts Academia Los Angeles\n💵\nDe R$ 75 por R$ 39,89 (-47%)\n👉\nhttps://meli.la/2Sj6AW5",
+        "foto": "https://cdn1.telesco.pe/file/UyRn9AWh5Rk1oicJO3jscsdBAkgrx9eieWgVa-IHbA4KwmcTTcu1YmrJjPm47Rm42otlQvcgPI1YH8vp59BfdzPW3ve-xaWXvHPOy0x69AaiL8Yl84wlNWxxwnsXKZxAHElyLn5uj4iPvfbnbc6cQStPtLE8FReLu7UEeHCgjjIJadjpBRDnpDYUsT-6RCWmsdtAbUabu5luIiGgFmPGr8gfb2Gsrw869uU0AM8ka6T45SkViU_Gy_Xw0myZcD5TtxtZ9LbTULtRDCdJRPpzP7T4PCKVwO9CvtIYmqjWwZLTcqs4gDlxUEnQKTAbzuaLO0i5iTZwfUIGlbTlLCy7cA.jpg"
+      },
+      "quando": "2026-12-30T01:30:24.574178+00:00"
+    },
+    {
+      "dados": {
         "nome": "Relógio De Pulso Mondaine Masculino 99774gpmvdh1k3",
         "preco_de": 349.99,
         "preco_por": 143.99,
@@ -494,29 +516,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 2 Conjunto Top E Shorts Academia Los Angeles",
-        "preco_de": 75.0,
-        "preco_por": 39.89,
-        "desconto": 47,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4326752557",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-conjunto-top-e-shorts-academia-los-angeles",
-        "MLB-4326752557"
-      ],
-      "msg": {
-        "id": 234128,
-        "canal": "lobaopromo",
-        "texto": "PREPARA JÁ PRA VIDA FITNESS\nKit 2 Conjunto Top E Shorts Academia Los Angeles\n💵\nDe R$ 75 por R$ 39,89 (-47%)\n👉\nhttps://meli.la/2Sj6AW5",
-        "foto": "https://cdn1.telesco.pe/file/UyRn9AWh5Rk1oicJO3jscsdBAkgrx9eieWgVa-IHbA4KwmcTTcu1YmrJjPm47Rm42otlQvcgPI1YH8vp59BfdzPW3ve-xaWXvHPOy0x69AaiL8Yl84wlNWxxwnsXKZxAHElyLn5uj4iPvfbnbc6cQStPtLE8FReLu7UEeHCgjjIJadjpBRDnpDYUsT-6RCWmsdtAbUabu5luIiGgFmPGr8gfb2Gsrw869uU0AM8ka6T45SkViU_Gy_Xw0myZcD5TtxtZ9LbTULtRDCdJRPpzP7T4PCKVwO9CvtIYmqjWwZLTcqs4gDlxUEnQKTAbzuaLO0i5iTZwfUIGlbTlLCy7cA.jpg"
-      },
-      "quando": "2026-12-30T01:30:24.574178+00:00"
-    },
-    {
-      "dados": {
         "nome": "Headset Logitech H390 USB-A com Microfone e Controle de Volume",
         "preco_de": 299.9,
         "preco_por": 171.28,
@@ -537,6 +536,26 @@
         "foto": "https://cdn1.telesco.pe/file/MjJNbZvjgiEQZbREalAQDlssn3u3DrXornFQHuM3m4Vf8O8nm4UXvNqsFrC2WoeflmEUXY3GiVJ91ARaZ8b-gave8WHF4_L-jf-b2Fdusz2cg2mOSb8dEBegml5PMyRI1d9fqHIoRgHD1MJ5RVHon3W1X657irpi8S48NxWW9Ah8Aq_MXC5Cenj5i_P7btUnfxX4aX6IWleE18zKV66K7UoqTtHvnNbLH5JGrL_wN50wCnsLc8LHtLFlaGSyV8VshHcwjiAoKS5X3k9QBsZiDxfl-fPa1SArreLriCzzisXD-pra4T-z9MTrzPW3BcBvZ9God8nC055jXGM1S4i7fQ.jpg"
       },
       "quando": "2026-12-29T21:10:21.788357+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Case licenciada pela Nintendo para Switch 1 produzida pela Hori em um formato mais compacto",
+        "preco_de": 199.0,
+        "preco_por": 123.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B01ARQZ8TO",
+      "loja": "amazon",
+      "dado": "B01ARQZ8TO",
+      "msg": {
+        "id": 511559,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCase licenciada pela Nintendo para Switch 1 produzida pela Hori em um formato mais compacto\n❌\nDe: R$199,00\n✅\nPor: R$123,00\n🔻\n38% de desconto\n🤏🏽\n[em até 4x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0gDJIOr0\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HBj6pQXG5mHmvDvS8_aH7z0PUZ0JPBukJmaBeR0G0FQeExYUc9FF2o2zGaOHGOOYfD6n1G2f19dnIPpNawIUEohHOGTk3W_nUngBa2shDKINSH6fWR5FQNmHkh4ppxoFFdz23uq_1Jr5H85Udh5rPblSOFgHfo0nuAJZLGxzjwlLfYN7-ZVh96FcfrxgCaNzFBSdpc9Fd5ftw5tamlDUqEtxL9D3rQZzu8yLuSEbZcZ_N-ZGYj8FJA0Hz2XAngpNYdN5FDDpXWbo2gaK_HjXDeZLfVN95wMom5fntXcAwUpE2tsQWr-DSMN_oITbMVyCENacpgS2du81j6N8FEo7NA.jpg"
+      },
+      "quando": "2026-12-30T01:40:19.755269+00:00"
     },
     {
       "dados": {
@@ -583,6 +602,29 @@
         "foto": "https://cdn1.telesco.pe/file/CHExkxGSZ3KB5WZ88Y6ls5jgAWiPuwGbLf4V2YPvy388f1dl8PGVwVPKpM16o72uJx3W63MXIDaouD6JGbxQniI1ePi9gMWI8tZ2z6PKLgc_y0KntqLuP3xZ9l6o2kaiKufW3v47GZIvu07G_hfJQoy9XUqbitpaOJbdS8gRXw7R9G9In9MCu6mTDSk3rH3IatNRNeOfAvy647rf1AiyLoZET23Aolwx52Q3Hj_Yjt6JeXZK9VFZxa7qi52vNCFk8Notx49EsMxNBBM0CDiGuUySf6dz8upHpL9H-Se-JVm1ksMGovRLKlM-8cW9apYltfm-KhAJKknitK_bQOcO_Q.jpg"
       },
       "quando": "2026-12-29T21:50:25.789967+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart Tv Philco 50 P50vik 4k Uhd Led Roku Dolby Audio Wi-fi Hdr10",
+        "preco_de": 3499.0,
+        "preco_por": 2215.0,
+        "desconto": 37,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB67267597",
+      "loja": "mercadolivre",
+      "dado": [
+        "smart-tv-philco-50-p50vik-4k-uhd-led-roku-dolby-audio-wi-fi-hdr10-110220v",
+        "MLB67267597"
+      ],
+      "msg": {
+        "id": 234131,
+        "canal": "lobaopromo",
+        "texto": "TELONA PRA VER O SHOW DA VIRADA\n📺\nSmart Tv Philco 50 P50vik 4k Uhd Led Roku Dolby Audio Wi-fi Hdr10\n💵\nDe R$ 3.499 por R$ 2.215 (-37%)\n👉\nhttps://meli.la/23bUY9U",
+        "foto": "https://cdn1.telesco.pe/file/sQ-UrtqA3XLSUgD70z2aSof9iEe5Bzbfhc3rsV9GmAcFmEy08YCco2-hSoQNehoGqU7X2L601jEDcD9_vQtWKUJ-guuZ7YkC1YSERHTz4Y_qxL1Re055nxhIwElQxD0RZZ6yQ6HQ5gF5HLtyPSlvVzku0iuq21GsUlRdVJakp1vOMb6FMuIuLqfiIfwqwmGvuXxOmB_2V0DFipYLsRFZVhg2F_stU_uuEGX9Ze0WP-Dao-gSZantTv2tVUghgjjIQQ8TeklJpiQjqxh4DoIB_4QqJFcDhYlEMDIdbkmEWij2cDuKIkgtxMzgYOYEA_39_Cetyfl-aWqgT2HuKtj3qg.jpg"
+      },
+      "quando": "2026-12-30T01:40:19.755269+00:00"
     },
     {
       "dados": {
@@ -744,6 +786,29 @@
         "foto": "https://cdn1.telesco.pe/file/X1w_a_QtTIvergT_3k8CLk9HyvE1-gorgeH8i1_bISmBFcB9cvI3q5bfSSLj4UQOgANgpB7ihycomMWtGpxNKJ5bZMSoi5W4FUCGGEY2Cl-Z1Gn_CSmJlxLxansPK_kKEUol1-UFGvsuaY12QfSvg4bqhPQI0UWQkI1KVTXk_3zZiZVUvmrF9qV8M8Gv1YIRlKQBYqMsjitTNFryCuTDYjBWiSc3URqM0cEMXR_7LYFZPdROpTg6OhS6cRCEmVPe5n9m-jzJmLWB3HXT--xEMYPhSs7MvVEDvfz3ySStQaTnrvaxGKSGCbfyFkkO9N5-Wl2DpbwRcGlETQes5j8Twg.jpg"
       },
       "quando": "2026-12-29T21:00:23.996109+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Desforcimetro Torqueador 4800 Nm Soquetes 27 30 32 E 33mm Az",
+        "preco_de": 599.99,
+        "preco_por": 271.99,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5296811452",
+      "loja": "mercadolivre",
+      "dado": [
+        "desforcimetro-torqueador-4800-nm-soquetes-27-30-32-e-33mm-az",
+        "MLBU5296811452"
+      ],
+      "msg": {
+        "id": 234133,
+        "canal": "lobaopromo",
+        "texto": "APROVEITA A PROMOÇÃO\nDesforcimetro Torqueador 4800 Nm Soquetes 27 30 32 E 33mm Az\n💵\nDe R$ 599,99 por R$ 271,99 (-55%)\n👉\nhttps://meli.la/1yeE5Wj",
+        "foto": "https://cdn1.telesco.pe/file/T2JyYRbPA8-Z_wi3yPMw9nOq7pEkOdpQSYHWPEQevzLFk3chcMTewYGJqrYSPTNCDvLNdX97BSloOyJ92-8No3ZvnbGA2J_7eM3kfCpx9QlQ2hm150XjgxmT-CCsq6lpsK1LupJyeCEGlS8Rk94LRqxmdsPR3-Vre774HDQZup95JCp5WVTw1f-VQ-5y_AZ_qMmB0IIM4ZHgsx_oymdJqXlptgs2WefLqqnMnp_WlyYGpqMS4S7xeQ4gvy57mcHiXt8h2gQDc8bbOa5u_UKLTZgPIBgmvPBO5IWTY_-_v0G1CJVYlV83v2gOYum5RNWwDmkycYOugFqHZ_MpsmitWg.jpg"
+      },
+      "quando": "2026-12-30T01:40:19.755269+00:00"
     },
     {
       "dados": {
@@ -1017,6 +1082,29 @@
         "foto": "https://cdn1.telesco.pe/file/SjC_bLuLB7UMNi-Z6sgfaWs9V0s35piN5tIWoIATTWKY0S9Ji8OWBcEsy2v72CWDR42_U1nwcHojwt9ohVFK9Iq6Kk2xhwo5kNqA7XwW1hqPor-gXZBZ_-Yvc27RlMEj4FLBI8MpcFkg7VGSBAoB8FBAI5ilQVmsDmbhELGzj8kZfOHDiKYvhIk1AI5z3tZbOImbf5XKiULb0XHcOMuAJ2nVnANl822Q9ga7CcaPpUK3Mc8gFAFTTQXe9iiLn-sgza5eFIKwIv4OCUDDWUgtgevcRDMWh_lhmB63h0OeG6z6VGuQTrO7sjdu7nSa3a2mf-WnB6Imj1lD2umGx1JEXA.jpg"
       },
       "quando": "2026-12-29T22:20:23.209177+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 4 Cesto Organizador De Guarda Roupa Caixa Organizadora",
+        "preco_de": 108.0,
+        "preco_por": 60.0,
+        "desconto": 44,
+        "cupom": "SUPERPROMO35",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3874290132",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-4-cesto-organizador-de-guarda-roupa-caixa-organizadora",
+        "MLBU3874290132"
+      ],
+      "msg": {
+        "id": 234130,
+        "canal": "lobaopromo",
+        "texto": "PRA ORGANIZAR TEUS ARMÁRIOS\n🗄️\nKit 4 Cesto Organizador De Guarda Roupa Caixa Organizadora\n💵\nDe R$ 108 por R$ 60 (-44%)\n🎟️\nCupom:\nSUPERPROMO35\n👉\nhttps://meli.la/2Ev4gVr",
+        "foto": "https://cdn1.telesco.pe/file/sAgGgGon16khVJy-Wt6L3v-HgCy7O53lZYkyO05aXL7aXvyTqqtS5uU7FEyeNQnx7Xw1WM8I9ku224Kng8OrKnpFmXFocvFsOYeBa19SCP1lExxvjOpsn--jdns8GUK-O2z_XyLdasPZajyerGboI5NtTyFfIaQrZi7WNFjpXgCreumpvSG0iV9S91LqrUXNTo-4C3HVvtok8CwFb71pBj_35lx69uYGmyrAkrKOVrGQYXMdG4aRrSw7pSllxQR9R3DJ7RkxaafJoB7gyV8ityzgajKNZic3t1QpUHyTpOSdLk8J4jHCC9dJOFqJnMi7WfIhWP8V52gqfoxBWqFlNg.jpg"
+      },
+      "quando": "2026-12-30T01:40:19.755269+00:00"
     },
     {
       "dados": {
@@ -1658,6 +1746,52 @@
     },
     {
       "dados": {
+        "nome": "Perfume Azahar Radiante Nº 1 Feminino Eau de Toilette 150ml Victorio&Lucchino",
+        "preco_de": null,
+        "preco_por": 98.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB51047338",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-azahar-radiante-n-1-feminino-eau-de-toilette-150ml-victoriolucchino",
+        "MLB51047338"
+      ],
+      "msg": {
+        "id": 511561,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Azahar Radiante Nº 1 Feminino Eau de Toilette 150ml Victorio&Lucchino\n✅\nPor: R$98,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/13NQcMx\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/j1XqzxJfs1gOvjKAaWerp748Tb8em5Am27ra-BeyMRBmuaQ6iqHxE_M0Up7IKrZFKyXL9efYHEk0VEniduL9SaDrgIbe7mUKGSzx_V2UxyyeWE-HLhs9VMQKqEkvV2qYR4o9jqPd8PFvOuptXNsMeKVv_rnQ8qdKdJvTkwzt-c7xl9G9UXuooVufzSG5r77a363oh28_IyMYzS9L7YVXVjazgwxCX1WvaTU1T0dPdK5pWvfiO7-3Ji-G0j_agajokomZRzFbXo5hNVViQ1OTMVNinOIbBF771jVz6hW-n94aJadOtHWPMV-SD_hK9aqet_N3-jacSV6Pl5OcOWMqrw.jpg"
+      },
+      "quando": "2026-12-30T01:40:19.755269+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml",
+        "preco_de": null,
+        "preco_por": 249.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU691118914",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-tommy-hilfiger-tommy-girl-feminino-edt-100ml",
+        "MLBU691118914"
+      ],
+      "msg": {
+        "id": 511563,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Tommy Hilfiger Tommy Girl Feminino Edt - 100ml\n✅\nPor: R$249,00\n🟢\nMenor preço dos últimos 21 dias\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1UWWHEB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/b2oBXLeHgr-EZpBt3w2rbv_WNSarvWrbRopKz5r3UI9pMe9Mpf4mjoCLgY8XG2CIne9su9KH0umOyyWUrJdxtEteattn8WBQX6-Jz2JblRWzGREiiesMBdbuZuboFiP6dDtCIknZuKZpp0tAfsyzq_fXNT7M5e75pve76fsB24uqASRkBIUxHpA4HicvwwsGYbxFCcOYqK25j-Bvv6We6FpGWqwYEdZjuLMZOr1F8ZtBexYSrtOBL0QgwYEyyeJOXacUmOCVwmh3hh0BnIrenEYLMgHND5LGYTYGmCnWGpfcrNeFryU28aivNFte3_De_wAtFt14zJwa565xT6a6oA.jpg"
+      },
+      "quando": "2026-12-30T01:40:19.755269+00:00"
+    },
+    {
+      "dados": {
         "nome": "Varal De Parede Dobravel Alumínio O Mais Resistente Ate 80kg",
         "preco_de": 109.0,
         "preco_por": 49.0,
@@ -1701,6 +1835,29 @@
         "foto": "https://cdn1.telesco.pe/file/XTrssQLtz3m05HBF3WWFg8ssEf1nyG5PUXBXKmqpQxtLTx_DcunJG8BMZc6DkzIXjOxPQ8aHiFc3TFTWOisWroJRZzlUF4TFL2SBlgJMFKTx_6AVYtSRicyTzxrScEmhJbLm9D4cWXPVkmbuqt2wGL8-5a7KXFWyoVLvQOLcZPt3A9BOeYIVzymAZbYfg1Y6d9eAZmjp1BAnfIQGjmvFOSkbKDvizkI2od1aeUGVB6QOllmCzvmwXuLIYGwTX4ugj_x2KQ-5I-p2sngf-zN8UwsaG9iFMW1-f9av95plvJi53mk_rzUiydZyad7YEQVMenNECFkDQRfiu-Z_9IKYTw.jpg"
       },
       "quando": "2026-12-30T00:10:21.138520+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mop Spray com Reservatório",
+        "preco_de": 69.84,
+        "preco_por": 39.99,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22816294190",
+      "loja": "shopee",
+      "dado": [
+        "408653169",
+        "22816294190"
+      ],
+      "msg": {
+        "id": 234129,
+        "canal": "lobaopromo",
+        "texto": "CHEGA DE LIMPAR CHÃO DE JOELHO\n🧹\nMop Spray com Reservatório\n💵\nDe R$ 69,84 por R$ 39,99 (-43%)\n👉\nhttps://s.shopee.com.br/W9O7n3p85?lp=aff",
+        "foto": "https://cdn1.telesco.pe/file/uqIWdGHn_Cb1e7br2w1HPsvJeTfOHy-ObMH8KSGDgSgXI1T3Ji2-Yd3YAnWPAVyI3H6MJwtbLEDjt6iM1FpgJKOCirbk4c7I2ZlAh6LmxZRZwZvD4W9Mog6wjp9SRUQF7PpZHClC4xJDJAuElNasErXBBoEh76ZQCjZ1yiEjcTUnlTksixEnIZg9lcYqzPVhyTrTUK_cmWQ7hZFtzB4piClYa8SRIJYk-vMRws9WB1EadNvZSQIIbwELh0uvEuISi5gJDRtvZdbfvwVjDF78eIYHzjw5oDQhtHxTzlXvonvfE-tFSelz4zoWu-aAK9NHig-7pZS3X7MAHvkwYCPtvg.jpg"
+      },
+      "quando": "2026-12-30T01:40:19.755269+00:00"
     },
     {
       "dados": {
@@ -1896,184 +2053,26 @@
     },
     {
       "dados": {
-        "nome": "Microfone Sem Fio Ulanzi J12 P/ Android Tipo C - 2 Mics",
+        "nome": "PlayStation 5 Digital Slim 825GB",
         "preco_de": null,
-        "preco_por": 163.87,
-        "desconto": null,
-        "cupom": "MELHORNOML25",
-        "descricao": null
-      },
-      "chave": "ml:MLBU800174768",
-      "loja": "mercadolivre",
-      "dado": [
-        "microfone-sem-fio-ulanzi-j12-p-android-tipo-c-2-mics",
-        "MLBU800174768"
-      ],
-      "msg": {
-        "id": 76548,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nMicrofone Sem Fio Ulanzi J12 P/ Android Tipo C - 2 Mics\nR$ 163,87\nhttps://meli.la/1oWEWjo\nUse o código: MELHORNOML25\nDOIS MICROFONES SEM FIO PARA GRAVAR SUA VOZ NO CELULAR\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/b8yrX-UgZj4mwiDHPHOH11LrJTuaRBqTAzmi1yEheCmncHU7Atnq5b4WYAWhwSmLKlwJqQ3eAlnhAlw8iY0Q--1PjHpydyafNyfrUz1HTegTX1tcm0qSGxG8lj-V3bczUgSLjZ2hewmKFz0hPj5Gd0FB3T2BIRmPd9YS8T7LuxnfizjUqEoj35Nt_FznMKmWk4R3zyBqjyFw5MdJcR_0yVC8dQmgtnNg_3XGVVzaZh-hooORq-dpEMs3-wWqKpn3bh5LBjduK9b9xlSxPJEODLAuMejzGukRqsOfy5yzi_6i4yQBFHM4RUznyGqPZWLEPkV6w92Cf8PO0Pdh6Z-v7A.jpg"
-      },
-      "quando": "2026-12-30T01:00:27.856550+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Espelho Redondo Adnet Couro 40cm Suspenso Escandinavo Alça",
-        "preco_de": 69.0,
-        "preco_por": 52.0,
-        "desconto": 25,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-6203259128",
-      "loja": "mercadolivre",
-      "dado": [
-        "espelho-redondo-adnet-couro-40cm-suspenso-escandinavo-alca",
-        "MLB-6203259128"
-      ],
-      "msg": {
-        "id": 234121,
-        "canal": "lobaopromo",
-        "texto": "ESPELHO ESPELHO MEU\n🪑\nEspelho Redondo Adnet Couro 40cm Suspenso Escandinavo Alça\n💵\nDe R$ 69 por R$ 52 (-25%)\n👉\nhttps://meli.la/1RSVVEY",
-        "foto": "https://cdn1.telesco.pe/file/R8ctn_2XS8GImhO6jotQ1CRBtk1LMXRk7vZA7wu58rqEqUCJmf3hhAIInxcwJkq_VL-mtQZ8I0VNCouxf5mtUSGLGeLAteIyai7zj8OlBkua89FGQtXilIKr2ZEQ35znG0KSDV-ADDt7fzHUsqWldw8r8FXvGSZB5pl6PI9Riiu-6SyBhiD1899WPCzQuWUny5ubgXBw1KRzGWc_NSE3qgaR05WLftaDWP-DgP8WjqsqlEhvRbrvaItv5ZQUHFuKlaxMRFlH01IeKJ5woQuUOo2tfOymYmABxrAU4d4osSscfNoOTPR-ZW14KJQ1nD8tlw1d6FRmKEVuF-8758H58w.jpg"
-      },
-      "quando": "2026-12-30T01:10:25.980750+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Aparelho De Jantar 20 Peças Porto Brasil Roma Branco",
-        "preco_de": null,
-        "preco_por": 277.0,
+        "preco_por": 4231.0,
         "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB33483108",
-      "loja": "mercadolivre",
-      "dado": [
-        "aparelho-de-jantar-20-pecas-roma-branco",
-        "MLB33483108"
-      ],
-      "msg": {
-        "id": 511556,
-        "canal": "ofertasdodia",
-        "texto": "💥\nAparelho De Jantar 20 Peças Porto Brasil Roma Branco\n✅\nPor: R$277,00\n[no pix]\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2RnUoPj\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/haB9ZVA8alAzT1cZW1sd6O-xVP14wN9ASPzTI0hDWqkXkTs4VO4qDNoin9uOA5eenyN9g8PZ7hFMV5GBcnvixXdn-h8x8J35NJxOUFd9YtLT7oyj4qZ1MVBy1kksUCnwteXAhAb_yALRBGF-Lk2RTa5y7FuJgjBMj9O-HvzMUK_l2o5_OFfaXpqu_SayxOt4kPeVJu3Od4mxBGujkDR3lKDiRkxi2SV2oVbLPijZRIhpH_9EnJOLhur1xr7MvtA7PZzvWGEr9i_PnPBZUTrrTjeJZM4IVCWFEqQAUYyTIVMD--nidc9sWWySCZhOdKT4duDBJczJj6SA8ZXYA_Lw3w.jpg"
-      },
-      "quando": "2026-12-30T01:30:24.574178+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Console Portátil R36S 64GB",
-        "preco_de": null,
-        "preco_por": 180.5,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58264836912",
+      "chave": "shopee:58269935753",
       "loja": "shopee",
       "dado": [
-        "1635030612",
-        "58264836912"
+        "1929663743",
+        "58269935753"
       ],
       "msg": {
-        "id": 511557,
+        "id": 511562,
         "canal": "ofertasdodia",
-        "texto": "💥\nConsole Portátil R36S 64GB\n✅\nPor: R$180,50\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2qXIto2Hzq?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/BGWVkyP7e6c8HU2h3CwikVt4P9H72AUnsXJj9pBByZ_SYviCCceCZ72IWwOWgHp42dpxywAEtkuQluRnMQnr5g2L7yKVuqx7WxFr34onVSBU-8-OA0DPAbCZzow9RsBKqGq4adbPehHBfpzFNY5Hj4v_GAiyKzQv_GFFud7snxUBWNZelRK6xWHVlKMeOG2wsNPt0V8FESf0yw375IiCkHfcQEXWoauQ9Xi9qPcWBAxx5XOhdJACxuzjJ5b0O50gzRxd_0QjEDJbCE9ZtHvzQHSNbXihG23GgYyA4Ds6nJ7WiLyyDdZFmBpCJdB0sHdlgx7w1eX_G60Wm74hzKTHuA.jpg"
+        "texto": "💥\nPlayStation 5 Digital Slim 825GB\n✅\nPor: R$4.231,00\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2gDsiBYHng?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nWeMsyF2TSpJAtVLpGpzWia-ptfxcI-lNtyeWV8Lvwq3Z4Hlofx0YBXKmaHE-lyiwq-i6ak8U3tkb9K2rD-2geKxSTzJiRDrlwPd6nhFKmPpiCNjOEb7EtTh3JVSP_QKGQUSbDaw5O3LJnbPKo7wLzOYgkenE479wm7NsfK2sjAngXK97qXbirGTt4GhLXBvzp6LbEXIDEzhKh66w4ICE1tkkmp33aqirangBr4ELkUP-FL2NReIK4cWXeg1-uUmbk_qYnze5PrcR0ByJS-eMPlRRozmOWoAZKoYOgc3P2cY6orq-xbRh6O0Rm_fjDlPxJca1tmCD2S63jhw9xzdQw.jpg"
       },
-      "quando": "2026-12-30T01:30:24.574178+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Chocottone Bauducco 400G",
-        "preco_de": 24.0,
-        "preco_por": 17.0,
-        "desconto": 29,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B01NCDUZXD",
-      "loja": "amazon",
-      "dado": "B01NCDUZXD",
-      "msg": {
-        "id": 511539,
-        "canal": "ofertasdodia",
-        "texto": "💥\nChocottone Bauducco 400G\n❌\nDe: R$24,00\n🟢\nMenor preço dos últimos 23 dias\n✅\nPor: R$17,00\n🔻\n29% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08fixdoB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/vqZ26rJ1-iRksiGj4_ybNVWP5pwfi2Ps3M5Ve08WBJatblsBBpkk-h13aJ-4aT1bfIrooc1dPED0GnMYBPwSNIenBwdH5Mt8nm7wVo_9TREeJ_vDKOs7j_Pb3Js-cGq7Z0A8xojOPts8G0wA0T4SiwCHGWM2LPkYypDPx7U69t--eo0OpR8NlOSvL80ZpWxwFb9bMEmkOJu_dkIN79xBy0WO_mvxS-0oe3vw5s8U9dNuqzfh0GJ9DAN-LuiUbQh9ClGOZ_wzJ2jLjvUhZoGXR_dnjU-wk9PMvyACRq6zZ0ASWpA2L0p57FF0-qrHCjxlTjb1FT4kFzCl5iV1FxWrmg.jpg"
-      },
-      "quando": "2026-12-30T01:10:25.980750+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Camisa Vasco Da Gama Building Licenciada Original Crvg",
-        "preco_de": null,
-        "preco_por": 109.89,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4186469420",
-      "loja": "mercadolivre",
-      "dado": [
-        "camisa-vasco-da-gama-building-licenciada-original-crvg",
-        "MLB-4186469420"
-      ],
-      "msg": {
-        "id": 511538,
-        "canal": "ofertasdodia",
-        "texto": "💥\nCamisa Vasco Da Gama Building Licenciada Original Crvg*\n✅\nPor: R$109,89\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1Rh27kB\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/IU4kcSJqaW1deyXfJbEua0C-TgRPrR6kPMoPGiFM8ptzYIW3qAw4QMp0Luy3N0WeQy-bJZRYIWGN7Jti_J83ZHzV4rHhfAgT4iV3C_cU2kUSqj0mUvankmd47Abt5vVV96leOSfJN1DV9PstZHTIzcEqDUQXNgau75kOrMRvVTPzmSABE7HKp6ZzHjQ-ZlS5YYDzMg_omHQxr25I8CQ-IPqybivrTx7yNA-m32BfWeAOUSy0L6fahydKg64yEGkklORigFPnmbSGNlzl77YqDXZLfhcM39-6hAIoTsxjxYNcp4bWFfV_uBt63M7zRG4a_3-LLTLLankTpnnDye_aAA.jpg"
-      },
-      "quando": "2026-12-30T01:00:27.856550+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Piscina Inflável Easy Set Intex, 2.000 Litros, 244 x 61 cm",
-        "preco_de": null,
-        "preco_por": 227.91,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:20498547660",
-      "loja": "shopee",
-      "dado": [
-        "984366979",
-        "20498547660"
-      ],
-      "msg": {
-        "id": 511528,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPiscina Inflável Easy Set Intex, 2.000 Litros, 244 x 61 cm\n✅\nPor: R$227,91\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/5frUDv7SrQ?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/kTMRtgsEu4jegtJ2c4n1NruEKWra_rlvqfTUV7vvTcfbuRARjI7z3DXuyoKXsgVCImp9vp5tbTMxJXKnmSmUzuFAIlMh0K5_d-4m3Q7mO297wAvnpvOxL1sofrFT4xJZWR2FtEJq1N5QlFP3cgUnZWrt-qZfG0jRS8QxcXxs397S1Sc9DKwIUz8H0djYTkEjMMIpRsS8qtQbvsmSWxfx-AzqOMiQFNiWimitbi7xoyEzyBbCH_1HYs1KB0YKdYYCbGOnQg4Ki-9BrNSJ_EdRftfomJOy8-uSbdhhLA434dsiWrDtJQUeYZyUVrDtcbFogG24VGyt4I9yFxy612suHw.jpg"
-      },
-      "quando": "2026-12-30T00:50:24.362866+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 10 Peças para Acabamento 3D",
-        "preco_de": null,
-        "preco_por": 39.8,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58260408469",
-      "loja": "shopee",
-      "dado": [
-        "1142105992",
-        "58260408469"
-      ],
-      "msg": {
-        "id": 511521,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 10 Peças para Acabamento 3D\n✅\nPor: R$39,80\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/1D7STWPTM?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/JYr6FVrOK0fvRdePYJBP1GapbJ3aMY6fEeGitgxtkZMUN8itTTZTddsNuz3qQiJNvUPzGcZwB7R2xNg6ylRiw7YRE4j2hjtvoh7ou6vPcKSalKqK6jcPLblTm0QmmWBzRdWvjRzkrFLf00wVpm8biqf_9cWrXB73Z5u4fbfQpTb8VU-XLLWgUq2XvIiVaLkcbGD5-NMNho1bWktovTs1uMQ-A0ylei-i56OYUN3EGMWsWzT8r4smZ3ASvgZ4RnDbS2_iO9IH3PSi_2m7KxDL4DUws-HqxxiMr0tVzoCVTBy1fz3ZpT2uQveabfmBUAp7FWfwLYZXwPHEQUXE4fjp-Q.jpg"
-      },
-      "quando": "2026-12-30T00:40:43.036222+00:00"
+      "quando": "2026-12-30T01:40:19.755269+00:00"
     }
   ],
   "fila_postados": [
@@ -2161,7 +2160,6 @@
     "ml:MLB26989230": "2026-12-25T19:10:26.162878+00:00",
     "ml:MLB36197827": "2026-12-25T14:40:24.080207+00:00",
     "shopee:22092998564": "2026-12-25T13:10:22.785340+00:00",
-    "amazon:B0DRPMCBTD": "2026-12-23T01:40:20.825723+00:00",
     "ml:MLB-4732377691": "2026-12-23T02:00:23.293991+00:00",
     "ml:MLB37809946": "2026-12-23T02:20:23.238338+00:00",
     "shopee:23494198405": "2026-12-23T02:40:24.910245+00:00",
@@ -2547,7 +2545,8 @@
     "ml:MLB50157082": "2026-12-30T00:20:20.427834+00:00",
     "ml:MLBU4528750067": "2026-12-30T00:40:43.036222+00:00",
     "ml:MLB43207749": "2026-12-30T01:00:27.856550+00:00",
-    "ml:MLB77363281": "2026-12-30T01:20:24.280510+00:00"
+    "ml:MLB77363281": "2026-12-30T01:20:24.280510+00:00",
+    "ml:MLB67267597": "2026-12-30T01:40:19.755269+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2570,7 +2569,7 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-30T01:20:24.280510+00:00",
+  "telegram_ultimo": "2026-12-30T01:40:19.755269+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
