@@ -12,10 +12,10 @@
     "ofertasdodia": 511574,
     "cupomorg": 612,
     "tudonapromo": 116860,
-    "promodeal": 76558,
+    "promodeal": 76559,
     "grupotempromo": 242038,
     "grupodepromocoes1": 207963,
-    "lobaopromo": 234147
+    "lobaopromo": 234149
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -219,8 +219,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6822,
-      "aprovadas": 3976,
+      "lidas": 6823,
+      "aprovadas": 3977,
       "postadas": 41
     },
     "grupotempromo": {
@@ -237,8 +237,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10501,
-      "aprovadas": 5486,
+      "lidas": 10503,
+      "aprovadas": 5487,
       "postadas": 324
     }
   },
@@ -258,6 +258,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Brushless Furadeira Parafusadeira Eletrica Brushless Bivolt",
+        "preco_de": 599.0,
+        "preco_por": 157.0,
+        "desconto": 74,
+        "cupom": "MELISUPERCLUB",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3898823782",
+      "loja": "mercadolivre",
+      "dado": [
+        "brushless-furadeira-parafusadeira-eletrica-brushless-bivolt",
+        "MLBU3898823782"
+      ],
+      "msg": {
+        "id": 234148,
+        "canal": "lobaopromo",
+        "texto": "FERRAMENTA BARATA É NO LOBÃO\n🪛\nBrushless Furadeira Parafusadeira Eletrica Brushless Bivolt\n💵\nDe R$ 599 por R$ 157 (-74%)\n🎟️\nCupom:\nMELISUPERCLUB\n👉\nhttps://meli.la/1YXF4RW",
+        "foto": "https://cdn1.telesco.pe/file/BXDq_ClKYn0vG0jfoksK567sRiUjqomM9lTIMAO6n8E082QmVu0aqMVBJr30CzG4vvTAUS_0R7ghKC8oRurJty2B3jaiKg5D_9FSsM9oiUe8eP_nRXHQ08RDrm6QRTvwKCqio2igG2lqrquM5EJo_4Gso82ZE7oulmY0oQaTpDgYcOn0jQBYd1uKPBTEjoRTFsp6Upn_dIiapwzktCxgnhP_MsGb_G1CXgNDQlG9V7ppyzSymqzkKLE8YS-48NKfFoN2vVLYajot462qfXQ6BIm-t3apOhuBGy0isoZEapVCvWVVmLE2jVB-LqfEFYRivhr-Xpgnd_hSuQTahUlj_w.jpg"
+      },
+      "quando": "2026-12-30T02:50:21.312031+00:00"
+    },
     {
       "dados": {
         "nome": "Mochila Executiva Expansível de 40 Litros Impermeável Para Notebook",
@@ -2015,6 +2038,29 @@
         "foto": "https://cdn1.telesco.pe/file/nWeMsyF2TSpJAtVLpGpzWia-ptfxcI-lNtyeWV8Lvwq3Z4Hlofx0YBXKmaHE-lyiwq-i6ak8U3tkb9K2rD-2geKxSTzJiRDrlwPd6nhFKmPpiCNjOEb7EtTh3JVSP_QKGQUSbDaw5O3LJnbPKo7wLzOYgkenE479wm7NsfK2sjAngXK97qXbirGTt4GhLXBvzp6LbEXIDEzhKh66w4ICE1tkkmp33aqirangBr4ELkUP-FL2NReIK4cWXeg1-uUmbk_qYnze5PrcR0ByJS-eMPlRRozmOWoAZKoYOgc3P2cY6orq-xbRh6O0Rm_fjDlPxJca1tmCD2S63jhw9xzdQw.jpg"
       },
       "quando": "2026-12-30T01:40:19.755269+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Câmera Filmadora Digital Full Hd Zoom 28x 64mp Com Led",
+        "preco_de": null,
+        "preco_por": 412.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3246824991",
+      "loja": "mercadolivre",
+      "dado": [
+        "camera-filmadora-digital-full-hd-zoom-28x-64mp-com-led",
+        "MLBU3246824991"
+      ],
+      "msg": {
+        "id": 76559,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCâmera Filmadora Digital Full Hd Zoom 28x 64mp Com Led\nR$ 412,99\nhttps://meli.la/1eDzhZp\nGRAVAÇÃO EM FULL HD PARA REGISTRAR O QUE ACONTECE LONGE\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/EXqAfdJIy2pDaETFOAWpZECbu_wls5eAHgN6klMAIWM8M1_MufGyh7X2R22QzHNXNVfkSX_N-TMU4gqc1wgWaC-9F1bCd9a18YL0e71fOnbxYnOBeQBHj79CS34krBs8O0wO8CEJ8oglJSolxic1NBMggP-GPUekNczkJ5Hl561Ki6TdbmmEuva6CTW1Ppz2JC2mCWnl_U1w6KIxCWwjZABW0UKNzRRTiEZX8bh4I2nNyw2VWtt53J8sHDw1kIh9t-l4tiP-xmbLUdFaoCNWwqAEQtvMS6V2ezOBVoS0F-ZZHlX7kgDayg0Rf1BYaPKyz3WeG1nQZJAEQ5H5vd-6RQ.jpg"
+      },
+      "quando": "2026-12-30T02:50:21.312031+00:00"
     }
   ],
   "fila_postados": [
