@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16950,
+    "achadosdotb": 16951,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161073,
+    "nerdofertas": 161075,
     "achadinhos": 58483,
     "ninjaofertas": 46989,
     "ofertasrelampago": 62031,
     "ofertasdodia": 511574,
     "cupomorg": 612,
     "tudonapromo": 116860,
-    "promodeal": 76556,
+    "promodeal": 76557,
     "grupotempromo": 242038,
-    "grupodepromocoes1": 207962,
-    "lobaopromo": 234141
+    "grupodepromocoes1": 207963,
+    "lobaopromo": 234144
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -178,14 +178,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2527,
-      "aprovadas": 827,
+      "lidas": 2528,
+      "aprovadas": 828,
       "postadas": 11
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1704,
-      "aprovadas": 856,
+      "lidas": 1706,
+      "aprovadas": 858,
       "postadas": 7
     },
     "achadinhos": {
@@ -220,8 +220,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6820,
-      "aprovadas": 3975,
+      "lidas": 6821,
+      "aprovadas": 3976,
       "postadas": 41
     },
     "grupotempromo": {
@@ -232,14 +232,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7835,
-      "aprovadas": 4292,
+      "lidas": 7836,
+      "aprovadas": 4293,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10495,
-      "aprovadas": 5482,
+      "lidas": 10498,
+      "aprovadas": 5484,
       "postadas": 324
     }
   },
@@ -1382,6 +1382,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Cuecas Calvin Klein Masculino",
+        "preco_de": 269.0,
+        "preco_por": 145.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4896138410",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-cuecas-calvin-klein-masculino-u2664",
+        "MLBU4896138410"
+      ],
+      "msg": {
+        "id": 234143,
+        "canal": "lobaopromo",
+        "texto": "GUARDA BEM SE NÃO VOA\n🩲\nKit 3 Cuecas Calvin Klein Masculino\n💵\nDe R$ 269 por R$ 145 (-46%)\n🎟️\nAplique o cupom no anúncio\n👉\nhttps://meli.la/2Dcsxwz",
+        "foto": "https://cdn1.telesco.pe/file/sq7YeT8qTaZnquWCqcN7zMF6mj77JOK8n46nlrnqdO7oSq3QfHfarpiRnJxgin8vTZGr0N2AMDm-3S-AljKK3Skh-Hdh5rjdxoZOCkOlwTbrhfKD2kC21XaBJTSoXwaEctbOxIVj8xaM0x3IN3czzghv5YwEOvl-mAYd0TAxkA3j7bhbKo8IhAcz3tfxGHrwsKTnFxGW6MuQ8mgDclGqRNQDET68Gh6adwCCFs6D3Rk-6QY_gWRv769uQmFMpIyAMkjUULtETz0HAo0ZDrOOzFrq1jgn5gbN4SXK-JuGqwYDfbWxQzbRxQwLPi5XezxmOCYQqd4ZSDiK3sdjTyzeiA.jpg"
+      },
+      "quando": "2026-12-30T02:30:21.468643+00:00"
+    },
+    {
+      "dados": {
         "nome": "Aspirador Pó e Água WAP GTW Inox 20",
         "preco_de": 809.9,
         "preco_por": 278.89,
@@ -1916,6 +1939,26 @@
     },
     {
       "dados": {
+        "nome": "Teclado sem fio Logitech MX Keys S com Bluetooth e USB Logi Bolt",
+        "preco_de": null,
+        "preco_por": 584.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0C6K19YBH",
+      "loja": "amazon",
+      "dado": "B0C6K19YBH",
+      "msg": {
+        "id": 76557,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nTeclado sem fio Logitech MX Keys S com Bluetooth e USB Logi Bolt\nR$ 584,99\nhttps://link.amazon/B02SGNfAb\nTECLADO GRAFITE QUE DIGITA EM SILÊNCIO NA MESA\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ATXRz3hEi52-dXYBNfpfyokGDd4pK-IvrmcLrosjasMfSMd4By6F5I16rW7CsB6NZrpBizwfmYoYMnHtNE6pjIaQ7NL-9sHROLdqJlNipWMP8rFle12QuqNZcpUpZApyIiDgBux5RAAJyF0lDBWl-U0XXYLJ6slbFR4S7I-9PlsWZKAqOjuTGXtjiMBZFQw_dJBvIvRuNWgConmWUElz5Fj5_itgtmPm9-E7bL-hJmAWSCkNPkHT6-U-64ZqQa7eYSxITBWV0h6Ov0yM54cSTj0MVZ6BfmCXqs0pk2KboJjfSKUumbE-1xQ11bP6fmPcP4urAtDPu8xRNrvN6SccHw.jpg"
+      },
+      "quando": "2026-12-30T02:30:21.468643+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mini Processador Alimentos Moedor Elétrico Alho S/fio 250ml",
         "preco_de": 22.0,
         "preco_por": 14.0,
@@ -2022,46 +2065,6 @@
         "foto": "https://cdn1.telesco.pe/file/nWeMsyF2TSpJAtVLpGpzWia-ptfxcI-lNtyeWV8Lvwq3Z4Hlofx0YBXKmaHE-lyiwq-i6ak8U3tkb9K2rD-2geKxSTzJiRDrlwPd6nhFKmPpiCNjOEb7EtTh3JVSP_QKGQUSbDaw5O3LJnbPKo7wLzOYgkenE479wm7NsfK2sjAngXK97qXbirGTt4GhLXBvzp6LbEXIDEzhKh66w4ICE1tkkmp33aqirangBr4ELkUP-FL2NReIK4cWXeg1-uUmbk_qYnze5PrcR0ByJS-eMPlRRozmOWoAZKoYOgc3P2cY6orq-xbRh6O0Rm_fjDlPxJca1tmCD2S63jhw9xzdQw.jpg"
       },
       "quando": "2026-12-30T01:40:19.755269+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Fila Speedzone 2 Masculino",
-        "preco_de": null,
-        "preco_por": 432.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0H7LB8492",
-      "loja": "amazon",
-      "dado": "B0H7LB8492",
-      "msg": {
-        "id": 207962,
-        "canal": "grupodepromocoes1",
-        "texto": "PROS CORREDORES DE PLANTÃO\n🏃🏻\nO BRABO Speedzone VERSÃO 2\n🔥\n•  Tênis Fila Speedzone 2 Masculino\n🔥\nR$ 432 À vista\nAchado Amazon\n👇🏻\n🛒\nhttps://link.amazon/B0gYdCor2\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/Dus4y69l0OMv0L6br4dBwwiAwfECPZAlI1A1jSnjxBsWWzDYzcGRK6nNHqCDs_F1dwnKiK-9Zm8bLWKi2UImimXMBl9NcAM4X8UQhBOEWHlZIH8z7LOTBHWDvNTjToT6oqUScWAsxeJdHvWhOZmfjInRX1d4xyjqv-ogZOKGBsDANhoAOcYDPOZYhq7k55OOcX96EJ4YHD1CPUtYzN__jp-MeHoO4XWFaFWmXUSc0KFgCYHV_zY6R8twkIe_rgEnxG5CsKdRiO9OVObSMtR353ryj3KZd3WBUAK-6z9Pnfzo_88yTpO-Xp604JsFb2IU-RBJNKausW6xwWiUJoQ3_Q.jpg"
-      },
-      "quando": "2026-12-30T01:50:21.337789+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Console Nintendo Switch 2 - Modelo Nacional de Tomada",
-        "preco_de": null,
-        "preco_por": 3903.79,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0F6D7MQQB",
-      "loja": "amazon",
-      "dado": "B0F6D7MQQB",
-      "msg": {
-        "id": 76554,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nConsole Nintendo Switch 2 - Modelo Nacional de Tomada\nR$ 3.903,79\nhttps://link.amazon/B01urro9R\nVIDEOGAME PORTÁTIL PARA JOGAR ONDE QUISER\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/lon5eaoaPW7UFVJE44P4rSjn6dRaDoBI7qMtmwnQ7xKlJbvcYcA3hcPJqDY08ZobVq1Pr9BJOPHQ5yKDa4WEBcTvCLNS8VWbCoUoqdBJkIdT9SrTTLz4_f9Et8KlmwVHESAjlsnmjQDXWEI4qbl8eQ-donekUzy4ocUhNw0RYx9HNIT57vvmIU9jewhyjdOm8Xf5jiWbXrlbqR4TAcqF4YepYPEnLGdMzp30QeRdZ_VZKgbM4GcBO-6gCfmechL4MGo6GvObuivpG8LDq3VBoCO5VhtVFrkS4Llh2FBNp0GLb-uYz7iPCPRhPQfbYATavxJPUzK0IQnqK1y1Y_Gy1Q.jpg"
-      },
-      "quando": "2026-12-30T02:00:23.007691+00:00"
     }
   ],
   "fila_postados": [
