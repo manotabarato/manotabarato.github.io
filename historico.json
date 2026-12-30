@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16967,
+    "achadosdotb": 16968,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46990,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511636,
+    "ofertasdodia": 511641,
     "cupomorg": 612,
     "tudonapromo": 116865,
-    "promodeal": 76606,
-    "grupotempromo": 242089,
-    "grupodepromocoes1": 208016,
-    "lobaopromo": 234186
+    "promodeal": 76610,
+    "grupotempromo": 242090,
+    "grupodepromocoes1": 208020,
+    "lobaopromo": 234193
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -37,7 +37,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "ml:MLB-5048420616": "2026-12-23T12:20:40.783934+00:00",
     "ml:MLB-5857442960": "2026-12-23T13:00:28.267772+00:00",
     "ml:MLB-5865985238": "2026-12-23T13:20:21.822093+00:00",
     "ml:MLB6087974": "2026-12-23T13:40:24.742906+00:00",
@@ -161,7 +160,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2544,
+      "lidas": 2545,
       "aprovadas": 837,
       "postadas": 11
     },
@@ -191,8 +190,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8119,
-      "aprovadas": 4813,
+      "lidas": 8124,
+      "aprovadas": 4816,
       "postadas": 238
     },
     "tudonapromo": {
@@ -203,26 +202,26 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6870,
-      "aprovadas": 4008,
+      "lidas": 6874,
+      "aprovadas": 4010,
       "postadas": 41
     },
     "grupotempromo": {
       "desde": "2026-12-10",
-      "lidas": 3226,
-      "aprovadas": 1660,
+      "lidas": 3227,
+      "aprovadas": 1661,
       "postadas": 3
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 7889,
-      "aprovadas": 4324,
+      "lidas": 7893,
+      "aprovadas": 4326,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10540,
-      "aprovadas": 5512,
+      "lidas": 10547,
+      "aprovadas": 5518,
       "postadas": 324
     }
   },
@@ -242,6 +241,52 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Mouse Acer Sem Fio AMR100 Compacto",
+        "preco_de": 80.0,
+        "preco_por": 29.0,
+        "desconto": 64,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB45863489",
+      "loja": "mercadolivre",
+      "dado": [
+        "mouse-acer-sem-fio-amr100-compacto-ergonomico-1600-dpi-cor-preto",
+        "MLB45863489"
+      ],
+      "msg": {
+        "id": 234187,
+        "canal": "lobaopromo",
+        "texto": "SEM FIO É LUXO\n🖱️\nMouse Acer Sem Fio AMR100 Compacto\n💵\nDe R$ 80 por R$ 29 (-64%)\n👉\nhttps://meli.la/1sxTLZw",
+        "foto": "https://cdn1.telesco.pe/file/e7GFHIprcu8YdW6709cxzBajqub5pI2LEc70D5pUv2Y1atN5fmx-ZjFi9fkwsu2dcTkyNrDYjUu1Qua7-s-3qmwleJYAWddGGaB9KZsFe6o7erxTRwvjPEnx6eBURH094rNeFkLUpri-iv2RoR5W98wihriH1GQ9C3D3d8aKdQ_-vVEOqvTGDn3htR9I1P8afWR2iFNrgsPltrOoF4RTtYHrRufmhBXphkhLOvd9dLXHnr0hosscbmYUrSgsHqoFnW3-2C1osjyk8E-0VwqdtHLjKkH7GUQG2dLowmvXXo4LQ-CPbxu4bhRBgKSTI0V-PzlNdJqb0km4nIvOm8MXsg.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Carregador Portátil Power Bank I2go 10000mAh",
+        "preco_de": 149.0,
+        "preco_por": 69.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB21030521",
+      "loja": "mercadolivre",
+      "dado": [
+        "carregador-portatil-power-bank-i2go-10000mah-2-saidas-usb-preto-i2go-plus-preto",
+        "MLB21030521"
+      ],
+      "msg": {
+        "id": 234188,
+        "canal": "lobaopromo",
+        "texto": "FICAR SEM BATERIA NO ROLE NAO DA\n🔋\nCarregador Portátil Power Bank I2go 10000mAh\n💵\nDe R$ 149 por R$ 69 (-54%)\n👉\nhttps://meli.la/2tdiT3t",
+        "foto": "https://cdn1.telesco.pe/file/BGEti_QO16klUE6H9HoEHSo6sSmuRJjXCS7iCtZUXp2pi7bhiT_6Shah2ejGNvKbVBSVPHN-G-X9BegYAVUxV5oEtKbRorfFqtr9FGVm35b7t32Z42raRghcwDqCm_FFvQdAmHxOCFmDgsyM8rAhxaOeKZ8154bpoXNJGA95DtUqXaa__HboqCCgK4fu6OPlTMkMVUvBYcVFr2U6BZPOapHjDFdipmFadWBXnroOfnk8_PQeK_YaXSkmsRJ-BXHzAnknjzusaiL09MSEUgZgrxQ_64v8AOXfrHS0kDgaCMN8TQn_5_auAEdwit00wMGojVdsLbabXzksHCSbH1PBfw.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
+    },
     {
       "dados": {
         "nome": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
@@ -359,6 +404,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Casual Kappa Zenit",
+        "preco_de": 229.0,
+        "preco_por": 65.0,
+        "desconto": 72,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5408593708",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-casual-kappa-zenit-masculino-unissex-conforto",
+        "MLB-5408593708"
+      ],
+      "msg": {
+        "id": 511638,
+        "canal": "ofertasdodia",
+        "texto": "💥\nTênis Casual Kappa Zenit\n❌\nDe: R$229,00\n🟡\nPreço comum. Já esteve R$65,00 em dez\n✅\nPor: R$78,00\n🔻\n66% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/15rFTFU\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/GefH8HbhNUH0wGYWhLQezKnW_aFJ60uA2Re8piFSG8WDs1_g1i8CD56Idlxe6mT2YZpXptl7SYrXtDHEH2lfE2utnTQCLvF-bZULNk3ndmoXRHhPuOsFVCdfcJ_utKkJfE4mezZNz3x5AGuce3XddZG2rmcIWWev22OhowVj8pu999ZD2kSftX9cPdWSNjqwNRV6gkt0jCzMn74US9465JQzDxgTP-8E8G90stdnIsTtIm8pKqvHiQL0dTTsGsC7QQXZGTZNceNEJVUKXMoFSMgDeIBrKRm0QA1NA-_x2s9ga98SvwOWg1HaRvKtv_18rhK3gd5IQXx6L-xbyc2TiQ.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
+    },
+    {
+      "dados": {
         "nome": "Perfume Masculino Midnight Blue Alta Fixação Fero Blue 100ml",
         "preco_de": 239.9,
         "preco_por": 69.99,
@@ -379,6 +447,29 @@
         "foto": "https://cdn1.telesco.pe/file/TVQ-e51jDF2Wt_JDEv_PRbd7coYrdC6cDa01mV7fwDHcLrhLvNjw2IaGklTsztXLS8wkx5qUKqufzU5YJpArnOisE_1VNFgKz7E8cwXMv2lTrtEI9qQLs4tNU8wP6bu1rTqrSvR6yWc6ZCR5hG7Sz4Ipm1TYIk3QCqmiB1CGMe6R5Bw9TL2-4Q8Wh547nIPtJncA8LD4C3cB0uvRbM6o0MKRydOW_iTOBh1vQQxVhLNPgj7VAhMA7BzcGdOxffR6SM7TdeMW2Lsw_1lHDoIHLQWGq-BgW8FJGwLZkETjvU2m0gORuGWhKdBPjZ4DaGq2sB1yaHYtFTZlZgm_OHhO5Q.jpg"
       },
       "quando": "2026-12-30T11:10:26.992293+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens",
+        "preco_de": 366.0,
+        "preco_por": 208.0,
+        "desconto": 43,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB59660744",
+      "loja": "mercadolivre",
+      "dado": [
+        "projetor-hy320-hardline-smart-tv-android-wifi-6-390-ansi-1200-lumens-full-hd-1080p-suporte-4k-hdmi-bluetooth-85-200-polegadas-alto-falante-com-controle-remoto-bivolt-portatil-mini-casa-filmes-jogos",
+        "MLB59660744"
+      ],
+      "msg": {
+        "id": 234189,
+        "canal": "lobaopromo",
+        "texto": "PRA FAZER SEU CINEMA EM CASA\n📽️\nProjetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens\n💵\nDe R$ 366 por R$ 208 (-43%) no pix\n👉\nhttps://meli.la/1qhVqVQ",
+        "foto": "https://cdn1.telesco.pe/file/RCwDZdYF5JZtrVVba8f7kaCw5K3rpsm6yQ0LAw9RC3lGRG4uN-yvrukn_-BHcpBiQZ_2LvRL-QiXsmN3Z69jCQpVzmd-jPOztgrXqlzgV6CW7jp0VwF48PkMf5BkknUszKUEyYvu8g0Z7zaeeib9fbyduNulzVdoPOiSAQw5174rxFxgKQHqm1G-YXfYsBY4n3btiOwlqcUQDBfqCCmdn5nxJdoxnlXcSv8z-VWdMExcuP4rawhdT6T1N8X3Yz83Xa0IpOuwrLB4luEZtO0ZtfmbuCOk4KFTkL1D5E0O2KwFV06nAalm6f6Toa5e1FB1KOfxU0_-DvLvFnF7npnKYw.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
     },
     {
       "dados": {
@@ -790,6 +881,26 @@
     },
     {
       "dados": {
+        "nome": "Monitor Portátil Acer 15.6\" Full HD - Leve e Prático",
+        "preco_de": 609.16,
+        "preco_por": 436.49,
+        "desconto": 28,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FC711B6T",
+      "loja": "amazon",
+      "dado": "B0FC711B6T",
+      "msg": {
+        "id": 16967,
+        "canal": "achadosdotb",
+        "texto": "💻\nMonitor Portátil Acer 15.6\" Full HD - Leve e Prático\n📉\n28% OFF\nDe R$ 609,16\nR$ 436,49\nno Pix\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/9mf\n✨\nTela IPS Full HD com cores vivas e amplo ângulo de visão\n✨\nDesign leve (680g) e fino, fácil de transportar\n✨\nConexão USB Type-C única para simplificar o setup\n✖️\nApenas uma conexão USB-C pode limitar compatibilidade com dispositivos\n✖️\nNão menciona autonomia de bateria ou alimentação externa",
+        "foto": "https://cdn1.telesco.pe/file/fb1_SGskgGaQyCJHum5S7ZxhVJ4BQ3yZ_g75iWEHxyXLDB16WQz4zOX6QC9A6BnZxbrnHTHjN1VwfbQi4ROpFLnD06Pc9jKvmC9ccaLWYjfjOHwJHWGpPyvG8gLokx83ZHC50dTDjvSU5lV315NXoOzsNOEvGYIhonPLtHUdo3ThKTXKB4eVVLTUKXpjMU6BLm5IXKdphQWbCCh4aLFA9QuM8PfR1_SP5mt_e2RY4WVwBZbvcNJjuinBpdkryZYW8oCfxJwLMHZ1FCF3gT7YH0gdtgYllVKAjKcb_skH-N6LHGsJ6xusAv-kqmUfn6V-q6RUYKSlOmiMvzbHhoqPHQ.jpg"
+      },
+      "quando": "2026-12-30T12:10:40.783148+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mouse Gamer Attack Shark V2 Air Tri Mode 8k",
         "preco_de": null,
         "preco_por": 307.91,
@@ -945,6 +1056,26 @@
     },
     {
       "dados": {
+        "nome": "Harpic Bloco Sanitário para Caixa Acoplada Marine 3 unidades",
+        "preco_de": 51.23,
+        "preco_por": 25.41,
+        "desconto": 50,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DBJVQSWG",
+      "loja": "amazon",
+      "dado": "B0DBJVQSWG",
+      "msg": {
+        "id": 511639,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHarpic Bloco Sanitário para Caixa Acoplada Marine 3 unidades\n❌\nDe: R$51,23\n✅\nPor: R$25,41\n🔻\n50% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B03g2iuEc\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/nrU3qGjPdiagzTafirDJybFW3Ds4UTHy31L0UuljJLK3rGdEHir5-Y7MDNAKwxEOoLQvD9pWzC6o9WLOo6NpWnO9FKvtNmcuSMgwWJ94q_-BA1w3wqcAY9cGwdR-kPhjSa9tRCBaNiKVdbdCAUU9XcZHx8SMyrtLUmxLqk_9wPUJ2S4YKv3pjECE3juoCcIjcKodHmyElQfqhaZGE_v-qE2BDL1nGJeiEFrVsjwwx-4sf4BfPcHxcgPzFuzZuKIBw5SPuncS2GPeXom_0dsS-wNCNts8Cbcc2atqNWAxurXLibO_VjHAaXXMBI_V6lffK58L5fb3d2YKrmrs-Zi4Vw.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
+    },
+    {
+      "dados": {
         "nome": "Excelente para lavar os tênis na máquina",
         "preco_de": null,
         "preco_por": 29.69,
@@ -1011,6 +1142,49 @@
     },
     {
       "dados": {
+        "nome": "Jogo De Panelas 15 Peças Antiaderente Cerâmica Gás Indução",
+        "preco_de": 899.0,
+        "preco_por": 489.0,
+        "desconto": 46,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3746105017",
+      "loja": "mercadolivre",
+      "dado": [
+        "jogo-de-panelas-ceramica-antiaderente-15-pecas-gas-inducao",
+        "MLBU3746105017"
+      ],
+      "msg": {
+        "id": 234192,
+        "canal": "lobaopromo",
+        "texto": "PANELA DE TEFLON JA DEU NE\n🥘\nJogo De Panelas 15 Peças Antiaderente Cerâmica Gás Indução\n💵\nDe R$ 899 por R$ 489 (-46%)\n👉\nhttps://meli.la/1JmBAyp",
+        "foto": "https://cdn1.telesco.pe/file/UGLJfC5IVKNevQYFUN9pCOIzCvBk459dQ80fWEo3MguvaEqE3J9kxkvDsMvqp9__iMnwqn0mL52aCEC8XxnOJixLTBd-D-u_TeRxRfUHSOu_ZjYcyvqM625cYizpHcFkWQC_OyDLNNhhdDPhb4t7U0W2_nVBC3Dgk7Adr7O-fxwpENnGlodrPi3hQ4ew_caBLKRKtr2e0-NMtfOLlcBcDVugDbB2bKDOsMU8piMyDAq5MN4iYk2yGNSRClEmI_POgHRAMv_JragPIFcwkCLcsHlwxGjqXmhzqi2HEMPm7ulds5J1DVvnbcaJ-7KkWgYfx3Icox5nOopNXjMIu2BwzA.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20m",
+        "preco_de": 32.0,
+        "preco_por": 17.0,
+        "desconto": 47,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0FHGDL31P",
+      "loja": "amazon",
+      "dado": "B0FHGDL31P",
+      "msg": {
+        "id": 511641,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPapel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20m\n❌\nDe: R$32,00\n✅\nPor: R$17,00\n🔻\n47% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B00XU6fYN\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/A5OOUr0ykg-1Naz2h4cDwDxxw8TDO55eODsZ0QzHrIyUIiXevxaMDtfS5w_iM0vmQV5tmDEeCf7rizOSuzR8BFayd9y_QmHe-_CnLIh1dD8GJx-djFQowl1bMMkS-jj2k-e4PiZewsamafApGPQxd5Wp6JkURag_5sGuIAHAlLse0DlxtBMfEBf9NPAQbLfFtnqeysRPB1aCELZvb7qtNynWnNvUcBwJS5x3E7MKnaEaowruuOlIXocu7Aouz4HHM5C_SKSKuSV2cb2HkhK4K4UMySUgoMtk6GmX1_crRSRe5aWXykp4MSHHICrktAvZHITVetRpP8QmzBqKCgD2Zw.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
+    },
+    {
+      "dados": {
         "nome": "Smart Tv AOC 50'' Roku 4K UHD DLED Wi-Fi Dolby Audio 50U7066",
         "preco_de": null,
         "preco_por": 1746.0,
@@ -1031,26 +1205,6 @@
         "foto": "https://cdn1.telesco.pe/file/QDyLKiaxUbdQ_5La4IT66Sgi4xQ-krsTljJIY-eMgvNLJ6IJuOyBsTW_TRZNP1BYozFYnYmAFN2yM-YrB7lgZZPe-tKlA4GFQWZnYtAG-ubsJlFge7reBynny_jJ0fzp0-9x94ExYb2c_UWIFxwUXKxJw-HTOxxTNxUBQqpmvaL3vkggZi1w8RFdscAFl__lssH9rzt1QV49ZZttSl27iWfroUG_x3k-ulfy3Yf07W_yGb_HBGIue5OQS9KY3_jdaLGmOBgT2MDkVwEYgcbs32O72UtAMJr3rtc9DBp0XZDt3FeEjj_S8NdS5ts4FJg4CWPnO6cDZIoGq2EQZXo15g.jpg"
       },
       "quando": "2026-12-30T10:40:19.756394+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Monitor Portátil Acer 15.6\" Full HD - Leve e Prático",
-        "preco_de": 609.16,
-        "preco_por": 436.49,
-        "desconto": 28,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0FC711B6T",
-      "loja": "amazon",
-      "dado": "B0FC711B6T",
-      "msg": {
-        "id": 16967,
-        "canal": "achadosdotb",
-        "texto": "💻\nMonitor Portátil Acer 15.6\" Full HD - Leve e Prático\n📉\n28% OFF\nDe R$ 609,16\nR$ 436,49\nno Pix\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/9mf\n✨\nTela IPS Full HD com cores vivas e amplo ângulo de visão\n✨\nDesign leve (680g) e fino, fácil de transportar\n✨\nConexão USB Type-C única para simplificar o setup\n✖️\nApenas uma conexão USB-C pode limitar compatibilidade com dispositivos\n✖️\nNão menciona autonomia de bateria ou alimentação externa",
-        "foto": "https://cdn1.telesco.pe/file/fb1_SGskgGaQyCJHum5S7ZxhVJ4BQ3yZ_g75iWEHxyXLDB16WQz4zOX6QC9A6BnZxbrnHTHjN1VwfbQi4ROpFLnD06Pc9jKvmC9ccaLWYjfjOHwJHWGpPyvG8gLokx83ZHC50dTDjvSU5lV315NXoOzsNOEvGYIhonPLtHUdo3ThKTXKB4eVVLTUKXpjMU6BLm5IXKdphQWbCCh4aLFA9QuM8PfR1_SP5mt_e2RY4WVwBZbvcNJjuinBpdkryZYW8oCfxJwLMHZ1FCF3gT7YH0gdtgYllVKAjKcb_skH-N6LHGsJ6xusAv-kqmUfn6V-q6RUYKSlOmiMvzbHhoqPHQ.jpg"
-      },
-      "quando": "2026-12-30T12:10:40.783148+00:00"
     },
     {
       "dados": {
@@ -1157,6 +1311,29 @@
         "foto": "https://cdn4.telesco.pe/file/Hy4KpAUcWM7jeQw8qyT3Qe9LhCsO6IP-18Y3WbN718EZr_DklEFjs9biaSmVgsIg062IAcQe66hu468qU-GbmDWVX79EnCrtTZqQvkEGx8MwvXy4HTbZPWUaoVB95sNHJBzgUn-KuUDuxSG5N5_PA8QaJ2WF2X_zebFMEY2nmatYrf0kFUk_bmw1xYGGLoO5ZIojzMDm-ML-Y3V8CFL3TM_lLzJRVMiHz34n2eS40QWL2zeDt9gknXXzLQuDoxdbE0T-ODWXJ8yfoQ5BYfEqnW9cWwcS658NlTtk0urwfs3NP7HTy0eC7f0z1PdZg7Bxvb_4a5vvzBPdnaHuHH441g.jpg"
       },
       "quando": "2026-12-30T09:30:27.630298+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Notebook HP 200 G2i Intel Core 5-120U",
+        "preco_de": null,
+        "preco_por": 3846.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB78745134",
+      "loja": "mercadolivre",
+      "dado": [
+        "notebook-hp-200-g2i-intel-core-5-120u-16-intel-graphics-ram-16gb-1x16gb-ddr5-5200-ssd-256gb-pcie4x4-windows-11-home-pls-sl-e30q9atak4",
+        "MLB78745134"
+      ],
+      "msg": {
+        "id": 76607,
+        "canal": "promodeal",
+        "texto": "🔥\nNotebook HP 200 G2i Intel Core 5-120U\n🔥\n💵\nPor R$3.846 no Pix\n🎟\nResgate o cupom no anúncio\n► Clique aqui para comprar\n(ANÚNCIO)\n🏆\nAmazon Prime com 30 dias grátis:\nhttps://www.amazon.com.br/prime?primeCampaignId=prime_assoc_ft&tag=bsc034-20\nDestaques do equipamento:\n- Tela IPS de 16 polegadas\n- 16GB de RAM (expansível)\n- 256GB de armazenamento (expansível)\n- Windows 11",
+        "foto": "https://cdn4.telesco.pe/file/ZkUepYs17LqkJELkxZ8tcIG0Kousg36dlG07oUwBrFMYvnUT8MB92dk8ODBiqdbQu7kt2bJTxYAheTy7s_p2suxHxrGNOife0phgq7cvKDXlTCIejVhviTznc8rhv-RxDCFO9bPFQjDDjddj4nz6IcpgUCtu7p_66d1N7G-kK_Do0KV_qCXSPVXwsm5UhWBqQ-HwO1Si-nxWYrZ44GdSiRY6zsK77UYBT_OwIibCpBsbvF4BrGCt5z6lXyJvlSN3wlaVCQBhtMLxNZmz7ja9pyLfVyuvQWDdCRIjLfgO6ZJPpvYErZNLbPdILoLjabZD8d-eg0vA5v8MvIjKWc7iRw.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
     },
     {
       "dados": {
@@ -1280,6 +1457,26 @@
         "foto": "https://cdn1.telesco.pe/file/hl5-L8uIvQEIXmfwlGFc8KRd_Dkh7uZvWHWY-2ifBiiEmjhUhD8kFzPopS28KAMhylZL40gzctZ1-htkAhK3IycFSyI4KxjOn0Gv9QUphhGd4WGTI_2qapjno4Re8MFxtWhcsicrA-KmafBiEtQcvF_HcMxUAUfcbkpDNA6sAGK28zKottg0RM-WdhBaVcc4NZeHqpXxudV70tGE3ZyZc5fjcTxnAu6sk0b-jcD9IoxmQ33eqawRu0ARw67LeH2C115QVYOxBrzD7mQEAOsOcuGpDmgu7RewL4jH81R927Cu7BMxZcsztXtGTw5Wowgv2lRfoUK-Jm4JbnjmTneTGw.jpg"
       },
       "quando": "2026-12-30T11:20:41.193069+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone Motorola Razr 60-256GB 12GB RAM+12GB Ram Boost Tela dobrável 6,9\" pOLED e externa 3,6” Moto AI camera IP48 - Azul Marinho",
+        "preco_de": null,
+        "preco_por": 2898.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0F8LJSC9B",
+      "loja": "amazon",
+      "dado": "B0F8LJSC9B",
+      "msg": {
+        "id": 208017,
+        "canal": "grupodepromocoes1",
+        "texto": "DOBRA A TELA, NÃO A PRATICIDADE!\nSmartphone Motorola Razr 60-256GB 12GB RAM+12GB Ram Boost Tela dobrável 6,9\" pOLED e externa 3,6” Moto AI camera IP48 - Azul Marinho\n🔥\nPor R$ 2.898\nCompre aqui:\nhttps://cacadordelinks.com.br/p/u8vmz43w\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/JGB4JMJvPDdCaBIpEsXX7IJ7WnFCsDO3f-w6U6IiXftPoIj1909vqwXeqyUN3n0lSt43cv4BiVPOosfqBya0-pXaUOaHeMKpncSACFp2ZCSuDA87Lkx1abXzL4gejxkzarIDGbesGhr2x8Dx77hvqaAMozCmLKinuWcSoCpoIxcIrcoBZvaJQKSA0tfIWwch3PmFFEA8ePXbATaiZa4mVG80wZ21APjSev-F8bsSQTZsMQEdeqJ8CPhrAjleAjqMoPtBtYsUAwapoEnKY7bcXcu39sq7tlD4gQzm0bYEsp0oJ7kgr-VluZY7ncEve1T6m4CCGdcPfCeclnOuki-mOg.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
     },
     {
       "dados": {
@@ -1552,6 +1749,29 @@
     },
     {
       "dados": {
+        "nome": "Panettone Bauducco com frutas cristalizadas e uvas passas caixa 400g",
+        "preco_de": null,
+        "preco_por": 15.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB43003658",
+      "loja": "mercadolivre",
+      "dado": [
+        "panettone-bauducco-com-frutas-cristalizadas-e-uvas-passas-caixa-400g",
+        "MLB43003658"
+      ],
+      "msg": {
+        "id": 234191,
+        "canal": "lobaopromo",
+        "texto": "CADE A TROPA DOS QUE ESPEROU FICAR BARATO PRA COMPRAR?\n🍞\nPanettone Bauducco com frutas cristalizadas e uvas passas caixa 400g\n💵\nPor: R$ 15\n👉\nhttps://meli.la/2af2zFG",
+        "foto": "https://cdn1.telesco.pe/file/J0o9nFXkHWaBqMzWZuuHI87sZgJg9kM5AefTjpbJOGbzgkB94Ge9p1QDcVxf14fxUpmgq-40GUIwRfo9em6HRFmITbZjquIa9Y0J9HMKRcORE2VR4xtADzeYSQzVZsYUAOxjUFmnrCMYDZyPwQJ5W_d13GIhCQT7V5Bzb3CUp_KykH5PoFUf8MuvBu1icORRM5-MdKEsYpFPciVupSXCB_qieN73_yjUdUWJ9oe4CPk7ND1T1kLLMxRa1qu97tTpq5dpysOBf_Lb93R2dpnZzFzXF97_qOsB700JI7A_p95XWvlWKqNvq56u49zboX29yUIO92ZDNlpr6GwcDyAVXg.jpg"
+      },
+      "quando": "2026-12-30T12:20:22.403582+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mixer 2 Em 1 Turbo 500w Processador Preto Kian 127v",
         "preco_de": null,
         "preco_por": 89.0,
@@ -1621,10 +1841,10 @@
     },
     {
       "dados": {
-        "nome": "Sabão Líquido Omo Lavagem Perfeita 5L",
-        "preco_de": 69.0,
-        "preco_por": 50.0,
-        "desconto": 28,
+        "nome": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
+        "preco_de": null,
+        "preco_por": 52.98,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -1632,12 +1852,12 @@
       "loja": "amazon",
       "dado": "B07DYHDXX8",
       "msg": {
-        "id": 511623,
-        "canal": "ofertasdodia",
-        "texto": "💥\nSabão Líquido Omo Lavagem Perfeita 5L\n❌\nDe: R$69,00\n🟢\nBom preço: perto do menor dos últimos 30 dias\n✅\nPor: R$50,00\n🔻\n28% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0h02sV7w\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/H3gXu3X8NnlRnzcCZDwwdMdSlTST0gCN0D7jzBLTjt9Gz9t3hxHwcwyIswldR-7q55w8KaUNSb9qcG9aYUz1q6YWXP-arz8Y0Kxp3NsXJqmYyxUUL5jNZ6Cv3oSE-YbueRVdY9Px5Fi59PUqCDOJj2QX8Tjy_yuu6-PMEs9V00Mjf0mNB3NyE2oZwgcieLuA7-0SafddwQu8nzxtGBptUGsAEHdSfgxMViPerTL4W7Oo6t0o6yaJLIDLvZMZvwgQQ3N8fe9NxUnLdxOh3ECPvo5FB2QrdML7PjUsxGyZPPOIQrcNZ96OEnuDWFKE_4XjiwLYGl_JyGECwkhVSXtpSQ.jpg"
+        "id": 242090,
+        "canal": "grupotempromo",
+        "texto": "5 Litros do Omo, com frete grátis prime!\nOmo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar\n🔥\nR$ 52,98\n🔥\nR$ 50,33\ncomprando com recorrência\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/LQZ3ZMlGdR",
+        "foto": "https://cdn1.telesco.pe/file/vkgVbFsUbRjpoJmNPmm7PrcpioSmgHwnC6WnC22MLqGUinTK-LN8AgEJnhLDQ5aWDVJ4sL8EFnQWMqtX719jIvAgHLUI9nsX4HeB2HZ7lv5n97LfN27I5MafqBB6c9I8hyortucL4RbMnjcisKjyNAZuw-7Ny1WaNHDyeKQdOIFtBlFi5LOEzqivMLEb9mGttaQxMzGlSd1VFNj76NW-dR3o9KpUqgsMybCBw4OObMUKOD6WfNFNQeCXAFwenx6rZdPB3QV1QsEGXP2FgHoeNGrBdkyycZrdNfSD5XRZO2WnIJIPnSyu3p2ggjn0jWvvnxOWXD1Ts2GW61T7kYpr0g.jpg"
       },
-      "quando": "2026-12-30T11:50:36.658090+00:00"
+      "quando": "2026-12-30T12:20:22.403582+00:00"
     },
     {
       "dados": {
@@ -1776,233 +1996,6 @@
         "foto": "https://cdn1.telesco.pe/file/EafGySK5iDPhUWInMOPVsr7YcZI48RL3o8QMVuTyfUrymA0_BEbLu4CJ-HIfDFbnqAFcS3lPVS-riZRSuPCLOIycUPS1aqT6VKrvrv6L8V9iz5r2q0UtM80118ohlzd5KQTJLXq2y3IrVOoSbOmGtJcTB8MtTrTLvKMX5Ez6z1iqrBnQTZCdzB2SsrGHliJmxuAtbcpVnXpFr0Z52AZFiXu4yz-vN_9Ie1tZ0x_ZbqT7VbDG52SNz14yVHBVxzaKhwkTnv9IMTzJJoimlk7TOOUeKkogUvV6hEePWcFakiNLuArjUO9Bw1QRXAyRdm0phDQM69OqKvU3UjwF-Csd1g.jpg"
       },
       "quando": "2026-12-30T11:20:41.193069+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cesto Organizador De Roupa Bambu EPS-3903 Com Tampa Forro e Alças Dobrável Epsilon Grande",
-        "preco_de": null,
-        "preco_por": 44.95,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB81834421",
-      "loja": "mercadolivre",
-      "dado": [
-        "cesto-organizador-de-roupa-bambu-eps-3903-com-tampa-forro-e-alcas-dobravel-epsilon-grande",
-        "MLB81834421"
-      ],
-      "msg": {
-        "id": 242078,
-        "canal": "grupotempromo",
-        "texto": "Cesto Organizador De Roupa Bambu EPS-3903 Com Tampa Forro e Alças Dobrável Epsilon Grande\n🔥\nR$ 44,95\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/nB5APNecJJ?r=1",
-        "foto": "https://cdn1.telesco.pe/file/jx9MA7NR1vK_Z-piefAPOLg3BQd4psyv3GVqf7eCSEZU1hxVIzGdGk72lX-yOmBzqO9XZ9z1YIyAXSbeWuwftGKB92ukks8k9aLX9mqHTUKfxnAemGOOxHZBPs7OZ9nrq6pWXv36xF2mCrL2bToL85VkTxN2uktBVheDqNeWS0fZRFUEedGDvaqGUj8HhdR8ilMAMHPyVxlMBTB3tJaTFoBwN49F6JmL-Avf0gHd9MViBp6x85lMtDFooF-c9FEgQT6vbNUxxsrkscfCW5R1Pk0hd1VqxUQVY2Xh9SZvbo1qg2HJbgEXdnZKm3YrTPCQSzff6SgqNkELWGWUREVKjQ.jpg"
-      },
-      "quando": "2026-12-30T11:20:41.193069+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jogo Taça Champanhe Espumante 186ml Vidro Liso 6 Peças Nadir Cor Transparente",
-        "preco_de": null,
-        "preco_por": 56.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB29031189",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-taca-champanhe-espumante-186ml-vidro-liso-6-pecas-nadir-cor-transparente",
-        "MLB29031189"
-      ],
-      "msg": {
-        "id": 242072,
-        "canal": "grupotempromo",
-        "texto": "Jogo Taça Champanhe Espumante 186ml Vidro Liso 6 Peças Nadir Cor Transparente\n🔥\nR$ 56,90\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/IPGo7E5WO7?r=1",
-        "foto": "https://cdn1.telesco.pe/file/mzsNjdlbWjGFHxFusvYWg6-ex7UqsICeEgWTXgek06XSjIw6GudU4DMPzgVXdvtytqwKOW2MDGvlN8Po1OJ8Y-otNHLzik6AoXN45gruSReEP94G1IuiZsSgGnbXTp0RJPfa6m58UYkvNMw8HKE1H7cqHUEE4MwrDBP9_gGDrIVDbkyyCDxMVHKYf23zLWbMiTjvR0ZAoGfNqaSqr7fcb-DOOsGtWupU_bxro-HBi4qP25L3Ho0cqpfjh0mHRqZKbGJ2cwLuOdxLHCun1_7ZNbyM73v3OYZZQCsjOEXNTh5cmPJZAdGHvtXlAmKtUUMZWPcvWsMkgo_Rjbeui5xwRg.jpg"
-      },
-      "quando": "2026-12-30T11:10:26.992293+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit com 6 recipientes para frutas e verduras",
-        "preco_de": null,
-        "preco_por": 31.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58268733702",
-      "loja": "shopee",
-      "dado": [
-        "1929669048",
-        "58268733702"
-      ],
-      "msg": {
-        "id": 511597,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit com 6 recipientes para frutas e verduras\n✅\nPor: R$31,99\n[no pix]\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7KziAZqqN6?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/Hztqwz5Nh5VyslIrl5I0L9h2R0uNQi8AGsblMqt6MbJVAxGUv-5IPxQQz7-DZs8tk5GM1V8N0FcFWFU3AgFXXfUV-JRK0Zji6saM9FyGS32lgBYklADKxEUfSL3vZyHxV4M7V1tXPlKEIME0hj7SBR7jGtuOcIFtqCTnkqsYAtew2Nl-V4j2S6HyJj6za_bkpcUoLjv9AhrMw7OY5iObXAr0ZJmUubQJ09xfEhnZa92Z8nkQ-XqEUyNuQjfBFeDoDRpDiD59P3XNUbYhTPWpDWS15YgVB64wsSNVASm5yxRouvtb3aSHxSxvu3ARes-iVeYje65bgylehwacDakJZw.jpg"
-      },
-      "quando": "2026-12-30T11:10:26.992293+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Porta-Joias com Tampa de Vidro e Divisórias",
-        "preco_de": null,
-        "preco_por": 21.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23398107884",
-      "loja": "shopee",
-      "dado": [
-        "372103398",
-        "23398107884"
-      ],
-      "msg": {
-        "id": 511585,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPorta-Joias com Tampa de Vidro e Divisórias\n✅\nPor: R$21,99\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/7KzirdhMmm?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/hONvCe2u0viqcvPZru-iqtArB6k5XMgUxFU_caS6RJz4tTADBl1NIjNv7Twp7W5dt1sHpep7qgyMfsYr7a3EXArGFVaIFcEJT0kpYC-ndMJxttpQlKZ8hIFyPkgxXpSdP-eePQrNRrUDPT23qhwacoziPCW2tJZxwi_6Mu0RQcvb-mUCLILE8NaVorovhj5rX35MY3DzM4o6ezofOH_Gz-p7lmF83opw4i7nHelOrb7i4xjlxu0taY7o9xbe7pxfMySdfztQYyTlfWnhLZ4d1GW_AeWgVuhkPO90JHDt2KWAJlh65mn4wgwimqUIv7caG-h7E-TjOZeOPp6ob4CR2Q.jpg"
-      },
-      "quando": "2026-12-30T10:50:22.442296+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook ASUS Vivobook S14 Intel Core Ultra 5 16GB 512GB SSD",
-        "preco_de": null,
-        "preco_por": 5864.15,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GT61W3LM",
-      "loja": "amazon",
-      "dado": "B0GT61W3LM",
-      "msg": {
-        "id": 76573,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNotebook ASUS Vivobook S14 Intel Core Ultra 5 16GB 512GB SSD\nR$ 5.864,15\nhttps://link.amazon/B0iyTM05E\nNOTEBOOK PARA LEVAR O ESTUDO ONDE VOCÊ PRECISAR\nTá de olho em algum produto? Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/Vevv6tQ_eGtaK8vJwPJMK2_3PVIWqyEchZLEHFdAodMKyBogqpsrCXOGlNHOgf3mBg_FKltG3LVaRKH8y64OtV7kdA5qJado3CO4wYQTu65rSAubpq6rBqEL5rkpnwkwOLJZrllWlLOFQkbyjI08wcXaaDbyevdqYi8BA5TgFHBi5fv_EJoGl3DcoV0UDeIWnPp4HaKis1xW-1mHU6X-POwN8LB6Y9ANVBEf6UH-O5mbhrDg5fA5VBHbbZEX-kzJ0NQVW0r_DNZnVoIzcsYancLPSvNBGnnEAd-Fq6y0WiieKGdJmlEw81PJx0qFhgCQU6cpUOTM_eMXzjW_YzWTUw.jpg"
-      },
-      "quando": "2026-12-30T09:00:26.696206+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 5 Capas de Almofadas Estampadas em 3D 45x45",
-        "preco_de": null,
-        "preco_por": 49.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23993690595",
-      "loja": "shopee",
-      "dado": [
-        "484904594",
-        "23993690595"
-      ],
-      "msg": {
-        "id": 511580,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit 5 Capas de Almofadas Estampadas em 3D 45x45\n✅\nPor: R$49,90\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/9V4DQluBSR?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/KsUE_IGDAyJBR0zgCZ8FzRVIgrYz6p6So53haMm082lUtp0HJRYH19em4txIhVFDvxDWGRxL0EwT2CFMklL-pR8CIhYpLEe98yRCYdW3aD0WZHmbPL2B62Xof-7PjvGb1xdzpodUxpSqtODsswpan8RHNPkl2SCAQZT2RJQnUfH0KUk5pZmvIXuXCViSo6228Gi0t5M0r6UcDyKGKxygnY987wB66SlYCeeCim7WN57_pJE66hbj05pTe8fO7VDLPqGF_bjSkR554wl8mIx0jB_PjLmtMicClOqYQCSVDucquLSndu-YgqD9d0LxyZZ3aWSBAGBG9_E3NVjgrYLdDg.jpg"
-      },
-      "quando": "2026-12-30T10:40:19.756394+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Faqueiro Kenya 30 Peças Inox Preto Modelo Laguiole Apto Lava-louças",
-        "preco_de": null,
-        "preco_por": 189.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB45030060",
-      "loja": "mercadolivre",
-      "dado": [
-        "faqueiro-kenya-30-pecas-inox-preto-modelo-laguiole-apto-lava-loucas",
-        "MLB45030060"
-      ],
-      "msg": {
-        "id": 242040,
-        "canal": "grupotempromo",
-        "texto": "30 Peças!\nFaqueiro Kenya 30 Peças Inox Preto Modelo Laguiole Apto Lava-louças\n🔥\nR$ 189,00\n🛒\nCompre aqui:\nhttps://tempromo.app.br/p/ZA6q9xSvxG?r=1",
-        "foto": "https://cdn1.telesco.pe/file/SOAh9oR_3R89Xc1uTGrGve_2sSJPknvzXCjTNIAL3NxHTJrdKqqt9f7hgk6XCo_2D1jDpRHVBfOyqqNOQdNqEFO1c1AuHFvtpKaELg-io90cylW7mwcODGBn472AjNfcQbZpeZY5Im2N74uX5_PXn9pCxF793b0-hgcKHtZ4IXu-fasNZJf35tmvVXzgO7mooQd7AKvqCs8-DXXN5CoekYbc2kHo4Ix_xr7nwOkNMxhywfTA8jewCiSM8C1toAYmC2on6ugiRqJcrJc-DdhCp6lKFUaoPu6yPllFlCb-gPY44IvXfWTnERU1sADZesI2L5DA1gugecMmBT1pFTCVvQ.jpg"
-      },
-      "quando": "2026-12-30T10:30:22.794672+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Organizador Para Latas Cor Cristal - Linha Dry Coza - Organização de Geladeira",
-        "preco_de": null,
-        "preco_por": 47.85,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:18499724396",
-      "loja": "shopee",
-      "dado": [
-        "842996464",
-        "18499724396"
-      ],
-      "msg": {
-        "id": 242046,
-        "canal": "grupotempromo",
-        "texto": "Organizador Para Latas Cor Cristal - Linha Dry Coza - Organização de Geladeira\n🔥\nR$ 47,85 no pix\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/5AvE9Zu0Oi",
-        "foto": "https://cdn1.telesco.pe/file/c4beZ26T-jF2FJaU0sP1qGCABd5VPNrKs98qHilpIu-4q0HfYcOg4OnA1BywwHOOvnF8fYrYN_q-H_WJpeIAjewF1uX0mhccRMX8wwgkol6kuKkWFsxA8jxNSmZm7mui1508U0x-4LoGMKlxjwnQbUitH6Ftyg9ZYpsn9hvJ69_DKq0k8BkMg-4Q8F6q2E9tEi6SspoLs8p5rcBgoYHyBpD8VPJtr22TFjg4ZlMSTjodX1XitZ2WF3YaWUn34YQjF69eh-1wPHqFqkHHbKUlfsVzUSTYbP1ol1f36M0WRWwBIp99lqGrZ2_QHYKPyIgPROM8bBO8w7LUbBRfceYllA.jpg"
-      },
-      "quando": "2026-12-30T10:30:22.794672+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Bandeja de Bambu Café Da Manha Na Cama Em Bambu Pés Dobraveis 50x30cm Marca Kururuá",
-        "preco_de": null,
-        "preco_por": 32.9,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:41211202041",
-      "loja": "shopee",
-      "dado": [
-        "579881380",
-        "41211202041"
-      ],
-      "msg": {
-        "id": 242047,
-        "canal": "grupotempromo",
-        "texto": "Bandeja de Bambu Café Da Manha Na Cama Em Bambu Pés Dobraveis 50x30cm Marca Kururuá\n🔥\nR$ 32,90\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/8fV6Jwzxs7",
-        "foto": "https://cdn1.telesco.pe/file/ek-_il6DyNBh5LIXZhgqWpezTipu6SzrT6hVCrg-tCqxtkK60zMNj5XAX2W69ValbDFcQaeQpO7KiYAxwpUkiS_ljRcyOwKOGpEbbrXrIkN073SkSSmgCL3SoEa1MxW3SQ66TY0IHSK0gN75-Jlrndiz0PJe2mcNm2VktFvMME0E9LOj60jVdIdiXcnUO6_-nlwZaNPykCwa5grPOzfHMM5lcRGPfS2BNOj4kMhZ23R1f9Lz5oRqwrVSLa1qfDzifWs1f4B2uVSgJRHNUreNwicz-nq4Mm6kY07D9wIkFyHrw3LTfN53VVOfDCqTk1AbWILsXdApd_XApdQ6Zh0cgw.jpg"
-      },
-      "quando": "2026-12-30T10:30:22.794672+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Mesa De Centro Moderna Redonda Estrutura Metálica Sala Hall",
-        "preco_de": null,
-        "preco_por": 119.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58255658470",
-      "loja": "shopee",
-      "dado": [
-        "388883003",
-        "58255658470"
-      ],
-      "msg": {
-        "id": 242049,
-        "canal": "grupotempromo",
-        "texto": "Mesa De Centro Moderna Redonda Estrutura Metálica Sala Hall\n🔥\nR$ 119,99 no pix\n🛒\nCompre aqui:\nhttps://s.shopee.com.br/A00Ty05vvh",
-        "foto": "https://cdn1.telesco.pe/file/qNr3mLNulGKOsUCUIqQCto8nt8E5e8Q2sEn2Hxy2awv9fK3PEM-dAs07h_7gTjsk-RJxW2NAFvASSQ8VdWAwGmiqulDMkcM_29yQJb9qjuglMt9NZSksPZQ9srCbWNHCzGF1odZfPuR5I3eb7Y649KKUgkvPId6qpWGqdf0R39DgIGjTRd5FZcLlIzlvo3e0U58FVBBgwFEUJ_VFwXWV4z17PjJMIxRQ6-m7Z1USl1DR6hGajkWxz-g1yde_OIABjPNsbtoUEI3xYAa84IkuHSYrOLYzqelY_gcj3xzqn6V4o83dFRKDnkccUY56RXUn42TGdApbjudW6fndlu92uw.jpg"
-      },
-      "quando": "2026-12-30T10:30:22.794672+00:00"
     }
   ],
   "fila_postados": [
@@ -2088,7 +2081,6 @@
     "ml:MLB26989230": "2026-12-25T19:10:26.162878+00:00",
     "ml:MLB36197827": "2026-12-25T14:40:24.080207+00:00",
     "shopee:22092998564": "2026-12-25T13:10:22.785340+00:00",
-    "ml:MLB-5048420616": "2026-12-23T12:20:40.783934+00:00",
     "ml:MLB-5857442960": "2026-12-23T13:00:28.267772+00:00",
     "ml:MLB-5865985238": "2026-12-23T13:20:21.822093+00:00",
     "ml:MLB6087974": "2026-12-23T13:40:24.742906+00:00",
