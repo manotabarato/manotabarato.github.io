@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 16955,
+    "achadosdotb": 16956,
     "canaltechofertas": 14559,
     "cuponomia": 13070,
     "promocoesamazon": 555,
@@ -12,10 +12,10 @@
     "ofertasdodia": 511574,
     "cupomorg": 612,
     "tudonapromo": 116861,
-    "promodeal": 76563,
+    "promodeal": 76564,
     "grupotempromo": 242038,
     "grupodepromocoes1": 207964,
-    "lobaopromo": 234162
+    "lobaopromo": 234165
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -40,7 +40,6 @@
     "ml:MLBU5521660107": "2026-12-23T14:40:24.151645+00:00",
     "ml:MLB-4208552841": "2026-12-24T15:40:22.131994+00:00",
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
-    "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
     "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00",
     "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
     "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00",
@@ -175,8 +174,8 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2532,
-      "aprovadas": 829,
+      "lidas": 2533,
+      "aprovadas": 830,
       "postadas": 11
     },
     "nerdofertas": {
@@ -217,7 +216,7 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6827,
+      "lidas": 6828,
       "aprovadas": 3978,
       "postadas": 41
     },
@@ -235,8 +234,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10516,
-      "aprovadas": 5495,
+      "lidas": 10519,
+      "aprovadas": 5498,
       "postadas": 324
     }
   },
@@ -462,29 +461,6 @@
     },
     {
       "dados": {
-        "nome": "Jogo de ferramentas com 110 peças, embalagem fechada, VONDER",
-        "preco_de": 799.0,
-        "preco_por": 456.0,
-        "desconto": 43,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB28575093",
-      "loja": "mercadolivre",
-      "dado": [
-        "jogo-de-ferramentas-com-110-pecas-embalagem-fechada-vonder",
-        "MLB28575093"
-      ],
-      "msg": {
-        "id": 234056,
-        "canal": "lobaopromo",
-        "texto": "PEÇA ATÉ DIZER CHEGA\nJogo de ferramentas com 110 peças, embalagem fechada, VONDER\n💵\nDe R$ 799 por R$ 456 (-43%)\n👉\nhttps://meli.la/18jhyaZ",
-        "foto": "https://cdn1.telesco.pe/file/sqHLp69-t82j1NqpYVIdAWuw6UuXsaVjq6ZlHHx1Yw24KGdu-NjtA0CuJssGfriKfTHwjn3yfkbmJ-35zffmj69xifkF26QPDAuLbanlPvtXi55X3k9X1hTMJUSx2B807kzPhyjcvxgtZGV5PLpu0HUGT5CXlbfsDnQJG5T_ffpY64z9sQrcR7_PKkmGvB1g4bvSxiX7iZsb6j4qcxCC8H93f0q389KeCwUScDtPH_nyGQZWzjZoSi2-w2TuJd1Tkd5KF1t97vIG4b8ntFoIEhz4sPQ-g0kKrLQwv1amx48e8CYc9miKjaaXRzkmO6mN_SR0tSHlFVuDDH5VdYzc_A.jpg"
-      },
-      "quando": "2026-12-29T21:30:22.207584+00:00"
-    },
-    {
-      "dados": {
         "nome": "Espelho Orgânico 70cm",
         "preco_de": 149.0,
         "preco_por": 57.0,
@@ -643,6 +619,26 @@
         "foto": "https://cdn1.telesco.pe/file/LDihT50eeOGcui51i2l8nfKy4U2RWaIOI7gxAAleYWpgspNDFZkKrL3_L01CGFzpROxq2npcfu8cNXmr0c9DsQTOJCUT8yZpDNqWgfPjFf_4HNntzx5K10w2yX_SN55vrGdcCGQgqRVgazqhKXbRfw0hnJj73rk961c3FYAvuhLZW8NNYJZY6gvQ1B3FHpzcgX9v4_8bEPQzIb0OWEOk9oRWswsugJ1RthC-mxuvMyuwJy88F9krG3SziAd7k5eLpQknBJBCwr2mTqWMcp55UufRT5MAqHi5NWJ7BJ-kZgMXJp4VqUcK91rDUXi-8HSkYATMORCwY87fHpNQmI4udA.jpg"
       },
       "quando": "2026-12-30T00:10:21.138520+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smart TV Neo Vizzion 65\" 4K Google TV",
+        "preco_de": 3599.0,
+        "preco_por": 2179.0,
+        "desconto": 39,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0HK5XGDS2",
+      "loja": "amazon",
+      "dado": "B0HK5XGDS2",
+      "msg": {
+        "id": 16956,
+        "canal": "achadosdotb",
+        "texto": "🔊\nSmart TV Neo Vizzion 65\" 4K Google TV\n📉\n39% OFF\nDe R$ 3.599,00\nR$ 2.179,00\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/0zy\n✨\nTela UHD 4K de 65 polegadas\n✨\nSistema Google TV integrado\n✨\nPreço competitivo na Amazon",
+        "foto": "https://cdn1.telesco.pe/file/bLGRiRXSCQUtv8MnVqK6dEWeIGJFNdL_UQh6wEQHPoIc0HrT5Twie9nCd5_hDzlRWejOW4I-GJZa_E8LUHp4fYyK5aNUbinwsr59nlGZ1xZKa_j7WDwsfn0trsiYbN1zUQYkkqhP6E0tuzBoAbRr-rO0koFtdl37AFdWGZ6Kqa_k-o8ZR0QoCZzxK4XG_W3AxDlrDk1JLsGxpmfMLFgi9liv5LxWV_D6a5R1SjDw5YLN5F-WjiZ7X3QQIcQTLI-_Pn3i5GWhwkjFKb0UFv1NLFa6HXCmijv6pWA1CWvMPYCB3N9RNug5khXgsx6np52U-TNXcIaZ9uZXaudF6kW76Q.jpg"
+      },
+      "quando": "2026-12-30T03:40:37.392669+00:00"
     },
     {
       "dados": {
@@ -988,29 +984,6 @@
     },
     {
       "dados": {
-        "nome": "Tênis Sneaker Masculino Casual Estilo Sola Alta Camurça (38 ao 44)",
-        "preco_de": 169.0,
-        "preco_por": 109.0,
-        "desconto": 36,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3924160964",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-sneaker-masculino-casual-estilo-sola-alta-camurca",
-        "MLBU3924160964"
-      ],
-      "msg": {
-        "id": 511399,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Sneaker Masculino Casual Estilo Sola Alta Camurça (38 ao 44)\n❌\nDe: R$169,00\n✅\nPor: R$109,00\n🔻\n36% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1QufPJU\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/ulRyZSaElUPoAIlEaeY_Y7dcl7-LLdffP8zAqwNHpmSkCLKeeN1h7gdfHrJZOg8he6ooVSQGXjHo743zD9loZoADICUhVS5wPRmu3XaeAdV5-rcNSlAhTb4lqYnojbelX3GW8c2wmcmrB-_9dw4kmgpL5JURF8srH4ZFAoc44FAL6bGasmJiQpSPuAC9JLMI34b4qgZEVDM8m3-8QSBz6uKn3cw5o6Wg8Ws30fylXhoo8FHp-bODxDyHWnOtZff5J9HTo5xclxclSYf4R_7CkW7q8tj82lmCKLsMjImf6I5qbPSaxO1n7IFwXbAVhxtJcSpAkyvzyft6HylAES59Wg.jpg"
-      },
-      "quando": "2026-12-29T21:30:22.207584+00:00"
-    },
-    {
-      "dados": {
         "nome": "Kit com 2 Camisetas Femininas Colcci Slim em Algodão Canelado",
         "preco_de": 369.0,
         "preco_por": 139.0,
@@ -1126,6 +1099,29 @@
     },
     {
       "dados": {
+        "nome": "Microfone Sem Fio Sem Fio Recarregável Profissional Uhf Led Karaokê",
+        "preco_de": 78.0,
+        "preco_por": 49.0,
+        "desconto": 37,
+        "cupom": "MELISUPERCLUB",
+        "descricao": null
+      },
+      "chave": "ml:MLB27412807",
+      "loja": "mercadolivre",
+      "dado": [
+        "microfone-sem-fio-sem-fio-recarregavel-profissional-uhf-led-karaoke-palestras-shows-igrejas-apresentacoes-cancelamento-de-ruido-anti-larsen-cardioide-14h-bateria-para-palco-reunioes-risemberg",
+        "MLB27412807"
+      ],
+      "msg": {
+        "id": 234163,
+        "canal": "lobaopromo",
+        "texto": "SEM FIO PRA TE ATRAPALHAR\n🎤\nMicrofone Sem Fio Sem Fio Recarregável Profissional Uhf Led Karaokê\n💵\nDe R$ 78 por R$ 49 (-37%)\n🎟️\nCupom:\nMELISUPERCLUB\n👉\nhttps://meli.la/1HwgwZw",
+        "foto": "https://cdn1.telesco.pe/file/mqan1pMneFc993gNluk9OfPIjhvcYvFJjWyFEdawK2fn2C19HInCuRxIhE-pK5A7Unti4yUMDlSMiagdt2PjRvTg8uAW_NQL4XQssJJLLU-pv2k7pPtp_pF9ShnP3ZpjKWb2x_z4PqfzKSBhHJCkxhIJVV0DUfVqmaUkESPe2WHuOO7T8fKYlLo05luGKCkZfH8lYBkp5Dt-X_50ttIHOSsT9cVMUbzTOcz9Z17Fmj8yT24eBK_lzu6nelsaEOakJ1JS7AiElA9t49smzt_KcuwIBE97W5-SN650xrRoWF_ScIYipl9X-RD5o3TRQ-i3mT7kTwLDTz1jOMFB8meijA.jpg"
+      },
+      "quando": "2026-12-30T03:40:37.392669+00:00"
+    },
+    {
+      "dados": {
         "nome": "Pistola De Pintura 400w Profissional Elétrica Pulverizadora 800ml",
         "preco_de": 300.0,
         "preco_por": 149.99,
@@ -1146,29 +1142,6 @@
         "foto": "https://cdn1.telesco.pe/file/l3aSX1GLEalhIDFksFxcUltU67FyGxmq9J5WcugA-zjJytK0EXJgdCg2-otwqPO7f6CCwWp0_Si_OFJM33uydJmjywaxWjzta82Of_JYhe4WbNmEA8ePtlsEtOoE6SAbD856X4E0j3wDDbw3Hn2dAs1wYqNEtP553Nb1KtOADICjOLafzG5yTjxtCtLzLdPduajl6ncXQY8jImrsN-V5PIrzl_oPm0pCz9w7-8Ud8xtRL4qhrhf06PMgsa7TR8miQYmIxnqvd6kyd6HxEmHQ09hVNTdWl4AAjnkquBdAaQvjZl-7MonHCm9r23YeCJvtqFUCCaNQubfu2vqSBJjIVg.jpg"
       },
       "quando": "2026-12-30T01:30:24.574178+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit 10 Pares Meias Zhamaro Algodão Sapatilha Invisível",
-        "preco_de": 198.99,
-        "preco_por": 56.99,
-        "desconto": 71,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-4104507061",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-10-pares-meias-zhamaro-algodo-sapatilha-invisivel",
-        "MLB-4104507061"
-      ],
-      "msg": {
-        "id": 234060,
-        "canal": "lobaopromo",
-        "texto": "KIT NOVINHO PRA VOCÊ\nKit 10 Pares Meias Zhamaro Algodão Sapatilha Invisível\n💵\nDe R$ 198,99 por R$ 56,99 (-71%)\n👉\nhttps://meli.la/1A9AyQ3",
-        "foto": "https://cdn1.telesco.pe/file/X0jcWiCb6OwQeTg8I_2ve5jmYoNvspVNby5J7hzSDVrllOpr3jYXpsCtSFMAqLO7DudafRYPfc6ty2IUVhuu-XlYLDiLsKULi1zbZqWg_OAptdUyMaYHtUejlVlnJXXBf2k5-CsBt8R2RP2QZvMYqMaPv75a79QnxG-nTOMZNWy-h2Ae3KvfUnQi6R7TPqs0v07kqlEdFiswl4xhbiKi9ngwMGxdYUnTF-u3sGgumkOIK7wtnij2LVoCQ3uvF89GqsDZO3Pkc7UhwcrPBhaOenOu5ImuupoHVoxZmc78wWTk9iund-FIXICuNqZ-Pj6ERfxNQuINASywdPsJw4BOew.jpg"
-      },
-      "quando": "2026-12-29T21:30:22.207584+00:00"
     },
     {
       "dados": {
@@ -1390,29 +1363,6 @@
         "foto": "https://cdn1.telesco.pe/file/qjolfMgGhzeoV87VoarUm9NBCCHy3cqD1XPApjY-aVjL-pPqPgwEO2UWnGNS2Lx_w-6nHB17IVxpCHOCLLPidV4OzFzTxndJ2ooKOHBki9Vq0jeS-hRo1-8KMy44SPMmPKlj3Bo7_DWaL7qIcZ0PEf-lKqZQbRdHnQbt33A4T_WQPzWSovd6Tn8p9SNwvUnJe_ugah-n3JzVXhOIqRLrnScYE2foWhO2dGQzal0lLV8v7v8oDdhxPnTkuSiQWugw3ZLs_0AILWxoEatB2PcO2c6TfCuBnZ8sdlRYTPnIKPVCgRWPH8GeAXQ2170YnMgWZbVNt_yaUcdUSjjUsIkSGg.jpg"
       },
       "quando": "2026-12-29T23:20:23.736370+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Chuck Taylor All Star Linen Pack Cano Alto Converse",
-        "preco_de": 369.0,
-        "preco_por": 251.0,
-        "desconto": 32,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU4044145020",
-      "loja": "mercadolivre",
-      "dado": [
-        "tenis-chuck-taylor-all-star-linen-pack-cano-alto-converse",
-        "MLBU4044145020"
-      ],
-      "msg": {
-        "id": 234055,
-        "canal": "lobaopromo",
-        "texto": "ESSE TÁ VALENDO MUITO\n👟\nTênis Chuck Taylor All Star Linen Pack Cano Alto Converse\n💵\nDe R$ 369 por R$ 251 (-32%)\n🎟️\nCupom “converse” no anúncio\n👉\nhttps://meli.la/2BGCo4c",
-        "foto": "https://cdn1.telesco.pe/file/a3q6tK0FsUl66yZ0BVTp4w6fWNI-1BxPMdzCgqH3AVwtywVCoc8gzhhwdmQ0NpomiNW3SVmpy-foGWwOoabSlZtFGB0YzNUJZyi_nbT6-1r2Tn28ViisnCFGgC9J0AsibY3hdSfOHZ510vToJ9YgC4yax5OnBM9jcbgR569VIOHVtnowc5cjUQmQUUvhzt_hDlc9OnI3UNij9Bsn3e9El2EpezPKmn9KLlIMHof_2fG7wnDaP6Qp_mVkYcup3BOQlUxJUKaxzXVfTmpckLJ60bRbl188vjWkZF7k_87pgeM-4YAuspFHSVyKItFIAhA1kxeUVbwPHxEMlodWtrYtIw.jpg"
-      },
-      "quando": "2026-12-29T21:30:22.207584+00:00"
     },
     {
       "dados": {
@@ -1660,6 +1610,29 @@
         "foto": "https://cdn1.telesco.pe/file/uqIWdGHn_Cb1e7br2w1HPsvJeTfOHy-ObMH8KSGDgSgXI1T3Ji2-Yd3YAnWPAVyI3H6MJwtbLEDjt6iM1FpgJKOCirbk4c7I2ZlAh6LmxZRZwZvD4W9Mog6wjp9SRUQF7PpZHClC4xJDJAuElNasErXBBoEh76ZQCjZ1yiEjcTUnlTksixEnIZg9lcYqzPVhyTrTUK_cmWQ7hZFtzB4piClYa8SRIJYk-vMRws9WB1EadNvZSQIIbwELh0uvEuISi5gJDRtvZdbfvwVjDF78eIYHzjw5oDQhtHxTzlXvonvfE-tFSelz4zoWu-aAK9NHig-7pZS3X7MAHvkwYCPtvg.jpg"
       },
       "quando": "2026-12-30T01:40:19.755269+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 5 Refletor Led 300w Holofote Bivolt Ip67",
+        "preco_de": 157.0,
+        "preco_por": 110.0,
+        "desconto": 30,
+        "cupom": "DESCONTODOML30",
+        "descricao": null
+      },
+      "chave": "ml:MLB65326721",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-refletor-led-300w-holofote-bivolt-ip67-externas-6500k-carcaca-preto-luz-branco-frio",
+        "MLB65326721"
+      ],
+      "msg": {
+        "id": 234165,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE TEM MEDO DO ESCURO\n💡\nKit 5 Refletor Led 300w Holofote Bivolt Ip67\n💵\nDe R$ 157 por R$ 110 (-30%)\n🎟️\nCupom DESCONTODOML30\n👉\nhttps://meli.la/1YMkWGJ",
+        "foto": "https://cdn1.telesco.pe/file/Hsq6BH3oeKPdeo3q6N19yxUGmjSMld-WjZPqPMGbJc8o8CWEZMglQnqmExUgsSMIn5GBHQpU34hcXmOJemlf4kI9n4Hk9jUw4onI2cKMwjdSosGCVlUV4D26Y-V_kaH0oe_-7drbUc-QYebW9feWvSY_KCIP7V8rSmPET2qOKcyLZsjgzOJrQvCvCxl3LDBvmI_EyvmvCUhh5QWM28OafNqPuCRdga8jPAsZd-mPUUlDovCvf13e9Xp26LvdXVUjLDlvimRa1wnQvEoTsAPdqC3ZGKXK2WxsPw6JRdjfsDxdO-XeiahiD1BotUvIeU9VK9sYhOR5PFYYl8XRTd9frw.jpg"
+      },
+      "quando": "2026-12-30T03:40:37.392669+00:00"
     },
     {
       "dados": {
@@ -2134,7 +2107,6 @@
     "ml:MLB26989230": "2026-12-25T19:10:26.162878+00:00",
     "ml:MLB36197827": "2026-12-25T14:40:24.080207+00:00",
     "shopee:22092998564": "2026-12-25T13:10:22.785340+00:00",
-    "shopee:50000750367": "2026-12-23T03:40:20.527423+00:00",
     "ml:MLBU3950165198": "2026-12-23T04:40:32.667944+00:00",
     "shopee:45265648037": "2026-12-23T09:00:28.343204+00:00",
     "shopee:58210462086": "2026-12-23T09:40:25.921466+00:00",
@@ -2519,7 +2491,8 @@
     "ml:MLB22753557": "2026-12-30T02:00:23.007691+00:00",
     "ml:MLB61640874": "2026-12-30T02:20:27.396958+00:00",
     "amazon:B01ARQZ8TO": "2026-12-30T02:40:24.126121+00:00",
-    "ml:MLB-5091301850": "2026-12-30T03:20:24.490706+00:00"
+    "ml:MLB-5091301850": "2026-12-30T03:20:24.490706+00:00",
+    "ml:MLBU3971989962": "2026-12-30T03:40:37.392669+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2542,7 +2515,7 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-30T03:20:24.490706+00:00",
+  "telegram_ultimo": "2026-12-30T03:40:37.392669+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
