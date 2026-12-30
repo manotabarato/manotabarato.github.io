@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 17039,
+    "achadosdotb": 17041,
     "canaltechofertas": 14559,
     "cuponomia": 13071,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161112,
+    "nerdofertas": 161114,
     "achadinhos": 58483,
     "ninjaofertas": 46996,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 511841,
+    "ofertasdodia": 511847,
     "cupomorg": 612,
     "tudonapromo": 116956,
-    "promodeal": 76723,
+    "promodeal": 76728,
     "grupotempromo": 242162,
-    "grupodepromocoes1": 208251,
-    "lobaopromo": 234356
+    "grupodepromocoes1": 208259,
+    "lobaopromo": 234362
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -34,7 +34,6 @@
     "shopee:53163487684": "2026-12-29T03:20:44.203395+00:00",
     "ml:MLB-4732710425": "2026-12-29T12:20:18.487502+00:00",
     "ml:MLBU3780282879": "2026-12-28T23:40:24.974396+00:00",
-    "ml:MLB77579125": "2026-12-23T18:20:30.110239+00:00",
     "ml:MLB48886906": "2026-12-23T18:40:24.323189+00:00",
     "ml:MLB-3403422547": "2026-12-23T19:00:28.276333+00:00",
     "ml:MLB-4723259905": "2026-12-23T19:20:45.276793+00:00",
@@ -145,13 +144,13 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2616,
-      "aprovadas": 865,
+      "lidas": 2618,
+      "aprovadas": 866,
       "postadas": 11
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1743,
+      "lidas": 1745,
       "aprovadas": 880,
       "postadas": 7
     },
@@ -175,8 +174,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8274,
-      "aprovadas": 4906,
+      "lidas": 8278,
+      "aprovadas": 4908,
       "postadas": 238
     },
     "tudonapromo": {
@@ -187,8 +186,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 6987,
-      "aprovadas": 4094,
+      "lidas": 6992,
+      "aprovadas": 4095,
       "postadas": 41
     },
     "grupotempromo": {
@@ -199,14 +198,14 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 8124,
-      "aprovadas": 4434,
+      "lidas": 8132,
+      "aprovadas": 4439,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10710,
-      "aprovadas": 5614,
+      "lidas": 10716,
+      "aprovadas": 5618,
       "postadas": 324
     }
   },
@@ -412,6 +411,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Fila Spry",
+        "preco_de": 560.0,
+        "preco_por": 219.0,
+        "desconto": 61,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4117250205",
+      "loja": "mercadolivre",
+      "dado": [
+        "tenis-fila-spry-feminino-original-academia-confortavel",
+        "MLBU4117250205"
+      ],
+      "msg": {
+        "id": 234360,
+        "canal": "lobaopromo",
+        "texto": "TENIS BRABO NO PRECIN\n👟\nTênis Fila Spry\n💵\nDe R$ 560 por R$ 219 (-61%)\n👉\nhttps://meli.la/1Dkf7rp",
+        "foto": "https://cdn1.telesco.pe/file/nL0MjP17Q1kFt3ubWy12IFfuvI7orvxB92-nU7RjG3TM0fYTpmuo2ENgz1ZeC9dinmGWrl5gxzAZCer3LUmIFabpPr0oCxXsCgdVYmfKjaywxh7WOG38DCVYcQQxoR_-PhOTrKDN7YLxMbkxSGlVShI8j5cq7QvTrxTXjiyTNreEfXqL-RO51GZxkE9zir1FgmD2GQuUW2YBCPlBSpwtZXm7W6JinPsYD6loX4zxoB__zD42oSJojoNFzLHH36LIHXsUAC7mTa9_IRHb9QRQ25AZHWaWxWdHborpB9hrqBlXD0vO5_-pIUbqNrHZhIuPk4qi7J9ZcDBF08QW1rJlxg.jpg"
+      },
+      "quando": "2026-12-30T18:20:23.262792+00:00"
+    },
+    {
+      "dados": {
         "nome": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes",
         "preco_de": 299.0,
         "preco_por": 149.0,
@@ -527,26 +549,26 @@
     },
     {
       "dados": {
-        "nome": "Mouse Acer Sem Fio AMR100 Compacto",
-        "preco_de": 80.0,
-        "preco_por": 29.0,
-        "desconto": 64,
+        "nome": "Conjunto Feminino Academia Top Short Duplo Cintura Alta",
+        "preco_de": 130.9,
+        "preco_por": 73.0,
+        "desconto": 44,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLB45863489",
+      "chave": "ml:MLB-3403422547",
       "loja": "mercadolivre",
       "dado": [
-        "mouse-acer-sem-fio-amr100-compacto-ergonomico-1600-dpi-cor-preto",
-        "MLB45863489"
+        "conjunto-feminino-academia-top-short-duplo-cintura-alta",
+        "MLB-3403422547"
       ],
       "msg": {
-        "id": 234187,
+        "id": 234358,
         "canal": "lobaopromo",
-        "texto": "SEM FIO É LUXO\n🖱️\nMouse Acer Sem Fio AMR100 Compacto\n💵\nDe R$ 80 por R$ 29 (-64%)\n👉\nhttps://meli.la/1sxTLZw",
-        "foto": "https://cdn1.telesco.pe/file/e7GFHIprcu8YdW6709cxzBajqub5pI2LEc70D5pUv2Y1atN5fmx-ZjFi9fkwsu2dcTkyNrDYjUu1Qua7-s-3qmwleJYAWddGGaB9KZsFe6o7erxTRwvjPEnx6eBURH094rNeFkLUpri-iv2RoR5W98wihriH1GQ9C3D3d8aKdQ_-vVEOqvTGDn3htR9I1P8afWR2iFNrgsPltrOoF4RTtYHrRufmhBXphkhLOvd9dLXHnr0hosscbmYUrSgsHqoFnW3-2C1osjyk8E-0VwqdtHLjKkH7GUQG2dLowmvXXo4LQ-CPbxu4bhRBgKSTI0V-PzlNdJqb0km4nIvOm8MXsg.jpg"
+        "texto": "PRA LOBA TREINAR NO ESTILO\n💪\nConjunto Feminino Academia Top Short Duplo Cintura Alta\n💵\nDe R$ 130,90 por R$ 73 (-44%)\n👉\nhttps://meli.la/2gTdc4V",
+        "foto": "https://cdn1.telesco.pe/file/HhchJFSnZGLVeg_PYn6PISDs3n5CfKOFs_C6hPfCwfXC0rxaM-3auFvUbuKFNX0nmxCaFa3sAcIQy9BKG5vn6ByAQCJZePvcsODK0Mu8Jd38UYN1z45nON_g53uet9kQgtUcn100b5hTeW3iP0d33ymtigX2PCeFApnfOLOh319QxIgcTakDVoHMrWqepojN6emv30YoEmaLvSipA1pa6ozqdjtAWFkgEGEN-bvf7RHQiMZ6TIY8KUOol-PR6kzApVSLeYFGzzS3bCBvuCFVjchnLWrKIy1Fdnc4A0Nvp6cpu83PelvqiDFMXmx1ia5tWUUBC5G7mZvstq_tRbyg3w.jpg"
       },
-      "quando": "2026-12-30T12:20:22.403582+00:00"
+      "quando": "2026-12-30T18:20:23.262792+00:00"
     },
     {
       "dados": {
@@ -685,29 +707,6 @@
         "foto": "https://cdn1.telesco.pe/file/ipO-FL4jhEIzanHQzPR9qCE0zSRnbrYHFFI_uBXtyCUESE60_FHrgLKTcuqY0HQZwHlCkJHsBOS85ur2Atqib0Hnb8z61Ip0XDsc5MxUqwAqnBnCuF-U6FR46dhrLaw0CkmeG8pFTKjoIEyNKFBgpAX2ajF5Pq_tstJ2f1x4cA3ghL0qt7TJBLnthi7ngmxUm8QrKCf81izomZZc5lANJ84GyCoZjmpU4CPSPj-W-0fF_bb-Pllboawc2Ly_GvxF2VOzAcqaFsORfqFSX2d0ZRCGNyZXmk1JuhQDWccN3Nmb3xQKhTT1R3G24aYQrM4cmfeQ36BvZOPu_8D7iHUYog.jpg"
       },
       "quando": "2026-12-30T14:50:24.349938+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Carregador Portátil Power Bank I2go 10000mAh",
-        "preco_de": 149.0,
-        "preco_por": 69.0,
-        "desconto": 54,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB21030521",
-      "loja": "mercadolivre",
-      "dado": [
-        "carregador-portatil-power-bank-i2go-10000mah-2-saidas-usb-preto-i2go-plus-preto",
-        "MLB21030521"
-      ],
-      "msg": {
-        "id": 234188,
-        "canal": "lobaopromo",
-        "texto": "FICAR SEM BATERIA NO ROLE NAO DA\n🔋\nCarregador Portátil Power Bank I2go 10000mAh\n💵\nDe R$ 149 por R$ 69 (-54%)\n👉\nhttps://meli.la/2tdiT3t",
-        "foto": "https://cdn1.telesco.pe/file/BGEti_QO16klUE6H9HoEHSo6sSmuRJjXCS7iCtZUXp2pi7bhiT_6Shah2ejGNvKbVBSVPHN-G-X9BegYAVUxV5oEtKbRorfFqtr9FGVm35b7t32Z42raRghcwDqCm_FFvQdAmHxOCFmDgsyM8rAhxaOeKZ8154bpoXNJGA95DtUqXaa__HboqCCgK4fu6OPlTMkMVUvBYcVFr2U6BZPOapHjDFdipmFadWBXnroOfnk8_PQeK_YaXSkmsRJ-BXHzAnknjzusaiL09MSEUgZgrxQ_64v8AOXfrHS0kDgaCMN8TQn_5_auAEdwit00wMGojVdsLbabXzksHCSbH1PBfw.jpg"
-      },
-      "quando": "2026-12-30T12:20:22.403582+00:00"
     },
     {
       "dados": {
@@ -978,29 +977,6 @@
         "foto": "https://cdn1.telesco.pe/file/tMHx-bom3X7ih4p8gdDQ1CFQYPkppKtQovIroa5tRhCuszpeiOBTjWZI8TFCl7rK9BLxF3IEgpT3yZ4YPgneSggpxX67Ex2yax1-jmJwgVK7zea4sLZqDndt9AcXOAiiam33_ZeExMavxzi4vUjMyaTY1HOvJxcHftGyqWIeRcn0Gqayt99eSPpvHFQRySWXCrUFJGVgF3QY4iYVOa1x2fa6xYHMmEq3T-HUKpvC8tvB0ge1f2n4mlQL___Z19xxICvUVHuP1ntAMF257Qwe9UOG6fFeNb9l6wF7vfWibRRqyfEMefUeV_tWk8z3V3tLT-cUIaH1ZGIvWQPH7jKnAQ.jpg"
       },
       "quando": "2026-12-30T16:40:42.003031+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Casual Kappa Zenit",
-        "preco_de": 229.0,
-        "preco_por": 65.0,
-        "desconto": 72,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5408593708",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-casual-kappa-zenit-masculino-unissex-conforto",
-        "MLB-5408593708"
-      ],
-      "msg": {
-        "id": 511638,
-        "canal": "ofertasdodia",
-        "texto": "💥\nTênis Casual Kappa Zenit\n❌\nDe: R$229,00\n🟡\nPreço comum. Já esteve R$65,00 em dez\n✅\nPor: R$78,00\n🔻\n66% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/15rFTFU\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/GefH8HbhNUH0wGYWhLQezKnW_aFJ60uA2Re8piFSG8WDs1_g1i8CD56Idlxe6mT2YZpXptl7SYrXtDHEH2lfE2utnTQCLvF-bZULNk3ndmoXRHhPuOsFVCdfcJ_utKkJfE4mezZNz3x5AGuce3XddZG2rmcIWWev22OhowVj8pu999ZD2kSftX9cPdWSNjqwNRV6gkt0jCzMn74US9465JQzDxgTP-8E8G90stdnIsTtIm8pKqvHiQL0dTTsGsC7QQXZGTZNceNEJVUKXMoFSMgDeIBrKRm0QA1NA-_x2s9ga98SvwOWg1HaRvKtv_18rhK3gd5IQXx6L-xbyc2TiQ.jpg"
-      },
-      "quando": "2026-12-30T12:20:22.403582+00:00"
     },
     {
       "dados": {
@@ -1423,6 +1399,29 @@
     },
     {
       "dados": {
+        "nome": "Kit Hidrabene Linha Clareadora (Sabonete, Sérum e Protetor FPS 70)",
+        "preco_de": null,
+        "preco_por": 68.53,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2085859759",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-hidrabene-linha-clareadora-sabonete-serum-e-protetor-70",
+        "MLB2085859759"
+      ],
+      "msg": {
+        "id": 76728,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nKit Hidrabene Linha Clareadora (Sabonete, Sérum e Protetor FPS 70)\nR$ 68,53\nhttps://meli.la/2pFNaXE\nPELE CLARA SEM ESTRESSE\nÚltima quarta-feira do ano! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/jJjCqTTkGNgloO5PzVHUYx4L4RS5kCZuyDC8-J62ZtrCJBJq9-yaYejJkiiwCUGGE7dsHauR55eEZ4n1TFnSPeI5sk_5ojF5XkXt8ZGnBinqbPtSocE1HitX6ThycBb21l4ft7-XO3yWZIJrzKySVsGQkieJvZbCtOY6rjQscBQg2eE1ceib5pIQNWNlbWs0HTHjJrXoyRSGh5_aZpo4082IcXb2G9Bj5IbuWLNSpPn_G2hJCTDVcNX-KCvxfQfjEY0r15qQJQ0rqJQIvYv8ZYQdfZt_nnSvMqEoSgOM0LoLeE2PdIjJmqAX1Mk276vQqj5HsuBCbsNqTguysyI7uw.jpg"
+      },
+      "quando": "2026-12-30T18:20:23.262792+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tábua de Queijos e Frios em Madeira com 4 Espátulas Kit para Servir Petiscos e Aperitivos",
         "preco_de": 90.61,
         "preco_por": 57.99,
@@ -1443,29 +1442,6 @@
         "foto": "https://cdn1.telesco.pe/file/JhTNzEW7AEQcKARfhpxA-oCQEKckLFwQA4PIGBj8cJ1a_9thWG4zdtfm3O6eYL3cBvobD7ut6H2gJ0JZmyWW-VHSdl7Qk8so_vWCABqAviwvLldvVG_J1ksDiJ9a2a_zhyMNe87PZ8D2-GEjzcq9K-YXVk87_fFSoDlrXTiVpYA_UyLoyGfI0eUUVgIsdDuGS2YeovzuPm33UKczBkEQlbNMaUXKXtVVEZusGMLXyWApgvi6jb771WYDUbc2hbASj2Z2PW_OJhNiwK9sk_OuBg5grgCbfWW3t8dcl5iFiC3Mo81K_WNFO6ejYAOqanNP46eEJpku4sdMGi5QSQpFRw.jpg"
       },
       "quando": "2026-12-30T17:30:24.419478+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Hidrabene Linha Clareadora Sabonete Serum e Protetor 70",
-        "preco_de": 219.0,
-        "preco_por": 68.0,
-        "desconto": 69,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB2085859759",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-hidrabene-linha-clareadora-sabonete-serum-e-protetor-70",
-        "MLB2085859759"
-      ],
-      "msg": {
-        "id": 511841,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit Hidrabene Linha Clareadora Sabonete Serum e Protetor 70\n❌\nDe: R$219,00\n✅\nPor: R$68,00\n[no pix]\n🔻\n69% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2XAz5sQ\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/NI3E3gcHqtf06O5cS5MdJ9TqotTltO-jRUj7Sk7rzE_SBP6TgPNwO6odR87h_OlSKgzoj9xZohvgDrj8GqzwvFOTTcfHgzK7lW99B8V6Q0QoXMlZVw182TkbbtWZBIj5DM4aalALNG1ljuFpeLfO_HO6U_fUhLUuclSC8dIEKTW02qc4Le_vxyDQ_zTV9cmc7Dc2I0kOwiICm76P2ihoK_Sizh9F_iyI-4GzBBpTyckGbfGjAkfrXnCLdBbcdyYwzV4j4Ky5BrF9RDhJjd7VXBMZ8ZKBkqx9Wovv_R8kR8QVZqeUAmdDcnoKgqNUgGT-2_3JU1z0yiEPh5wmrQ-gsA.jpg"
-      },
-      "quando": "2026-12-30T18:10:44.890242+00:00"
     },
     {
       "dados": {
@@ -1532,29 +1508,6 @@
         "foto": "https://cdn1.telesco.pe/file/TvJegFpOjPVWue7HGLWgazdK41mLVtvOAXBbC-8DM3AA85pnDFcJMOUrtLdg0GlDIS35v_Aum0vf7BD9Ac_fUJ_tLcputmt47bcQO4K05pA-8SzghOL1xq0km-g3jI_xSvMICUUhNZrvIsFpe-ZmrQoN9MP-NH3ciDUgEePAg_2IrsV9YiDjjKUB8IZ8YDv1wQHwv1o-PyK75Kg_vxjdJn40LMs1jUBCHDxbalLKmQZdXcsjpIA20sWPYvl5wdcBUBuz5eemKnfimh1M3tHRgxMWd0txjlKOskzM79if1F40mwNiYu5UfIOEn91mkimsaqzlIzsa5S_ZEk04384lbQ.jpg"
       },
       "quando": "2026-12-30T17:50:25.657445+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Interruptor Inteligente Alexa Wi-Fi Touch 3 Botões",
-        "preco_de": null,
-        "preco_por": 50.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB68010360",
-      "loja": "mercadolivre",
-      "dado": [
-        "interruptor-inteligente-de-3-botoes-touch-forestory-wi-fi-para-alexa-e-google-home",
-        "MLB68010360"
-      ],
-      "msg": {
-        "id": 208251,
-        "canal": "grupodepromocoes1",
-        "texto": "PRA MODERNIZAR SUA CASA SEM GASTAR MUITO\n💡\nInterruptor Inteligente Alexa Wi-Fi Touch 3 Botões\n🔥\nPor R$ 50\nCompre aqui:\nhttps://meli.la/2oBBWBB\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/CbiRXsHcRujDgc9X-JPvVf0hE2ZqnRQojL4CD6OZ_nELXmMyMkCs0uuluF8b5izWbSuZq0PCouhlwYxlQIKO0NFJuqp-jX5tE2mEhorDrAY1zhFgEPI9RsRWiJ8zsX3tJfcxZnopL7KIKph4eZseuUq2iVC5vHHQYqiRw0itVVDXAdZittFPGXxsrvm23MHZC5MvW47AHfql8yKfwm3zM8Yl2khz9XDXwRFSjaPMxEItvkCzzrswp9u1oWKVUgQCIIqAtR0NMIvWPND8aAlAAEQZje-IYF4cC-i66ejiDzAcx8RcNVDwTFmi5TBdsT07d87WT1v1B-Bhz8lPHHAqCQ.jpg"
-      },
-      "quando": "2026-12-30T18:10:44.890242+00:00"
     },
     {
       "dados": {
@@ -1739,29 +1692,6 @@
     },
     {
       "dados": {
-        "nome": "Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v",
-        "preco_de": 393.0,
-        "preco_por": 168.99,
-        "desconto": 57,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22792399382",
-      "loja": "shopee",
-      "dado": [
-        "408715442",
-        "22792399382"
-      ],
-      "msg": {
-        "id": 511840,
-        "canal": "ofertasdodia",
-        "texto": "💥\nVentilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v\n❌\nDe: R$393,00\n✅\nPor: R$168,99\n🔻\n57% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/50boaO54XX?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/EVSDgd8aZEIaMLlwP1qYwHpR4mclOI6g2ZTyK3HrHAq-3FfDAmQ8pYd1_Dr8QPM13y2POWpuXYwbjYbqyNxcv2uMkUqlaGNmaNhyAoUlIFZffZKLZu_BOcMVkX-nh3CLQJopO8jrq0wfJX2dxg-lQKv1x2ReFNP-dyHPGJPkqLQNskDu1LXxUmAbwj-9BzSCGUu1rAspttfspQe7Rmh3mo9_sedgIQ5sP8Il8QmEoBmkxtem0QUGFiRKTNwlQiLtq8CPz2XB5gR4AFZbGury49IibzFQJsHOTDflIcu1mvsoIy0OnQZhS8AXwUVuqHF9ofeKEdNz0bCCdzGTlAaEBA.jpg"
-      },
-      "quando": "2026-12-30T18:10:44.890242+00:00"
-    },
-    {
-      "dados": {
         "nome": "Rastreador GPS Veicular 4G Com App Em Tempo Real",
         "preco_de": 188.0,
         "preco_por": 44.0,
@@ -1782,6 +1712,29 @@
         "foto": "https://cdn1.telesco.pe/file/ga3A81GwcaJzv0EhlZVvUvntC_1Nh43MAvxmiEXHBuJwcCJ_OkPlJ6wY34Pv88mVE8uALjfMsHOXNN8AfsU9RKxnm49bYzupRBkDVrOND1HU2h2hrFWGHch4q4vf0-cxBmIgohQemFgMvspBXRPnAAQbcun081wmCO7iVvUIQ7ZZfAALmBMS9sTGTCOKm0QehCswuMX3r26W-P3YhzWtlYd2uod7egZ9Hbq8AXlCyqd8VS9rm_PhCrKPFa_SNQ14KujPn4cX-9scOoOCz8qkpLhoMG1U4iX8MT-kily0B5WA3gLPokn5lmush9SnrixsG3EXBE51LEGU5lQeywfTrA.jpg"
       },
       "quando": "2026-12-30T14:00:29.069296+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v",
+        "preco_de": 393.0,
+        "preco_por": 168.99,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:22792399382",
+      "loja": "shopee",
+      "dado": [
+        "408715442",
+        "22792399382"
+      ],
+      "msg": {
+        "id": 511840,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVentilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v\n❌\nDe: R$393,00\n✅\nPor: R$168,99\n🔻\n57% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/50boaO54XX?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/EVSDgd8aZEIaMLlwP1qYwHpR4mclOI6g2ZTyK3HrHAq-3FfDAmQ8pYd1_Dr8QPM13y2POWpuXYwbjYbqyNxcv2uMkUqlaGNmaNhyAoUlIFZffZKLZu_BOcMVkX-nh3CLQJopO8jrq0wfJX2dxg-lQKv1x2ReFNP-dyHPGJPkqLQNskDu1LXxUmAbwj-9BzSCGUu1rAspttfspQe7Rmh3mo9_sedgIQ5sP8Il8QmEoBmkxtem0QUGFiRKTNwlQiLtq8CPz2XB5gR4AFZbGury49IibzFQJsHOTDflIcu1mvsoIy0OnQZhS8AXwUVuqHF9ofeKEdNz0bCCdzGTlAaEBA.jpg"
+      },
+      "quando": "2026-12-30T18:10:44.890242+00:00"
     },
     {
       "dados": {
@@ -1923,6 +1876,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 5 Toalhas De Banho - Gigante - Banhão 80 X 150 + Brinde",
+        "preco_de": 164.0,
+        "preco_por": 87.0,
+        "desconto": 47,
+        "cupom": "CLIENTETOP",
+        "descricao": null
+      },
+      "chave": "ml:MLB-1099320327",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-5-toalhas-de-banho-gigante-banho-80-x-150-brinde",
+        "MLB-1099320327"
+      ],
+      "msg": {
+        "id": 234362,
+        "canal": "lobaopromo",
+        "texto": "CHEGA DE TOALHA RASGADA ZÉ\n🛋️\nKit 5 Toalhas De Banho - Gigante - Banhão 80 X 150 + Brinde\n💵\nDe R$ 164 por R$ 87 (-47%)\n🎟️\nResgate o cupom:\nCLIENTETOP\n+ Cupom por seguir a loja\n👉\nhttps://meli.la/2aGn5p1",
+        "foto": "https://cdn1.telesco.pe/file/eZjI0YS-AB260-ldGoZdM020og3V0YYO78pr_1TP1ksuOECnN4owYDr-RhjETGSLtgc4BpS8BBO6gQDaJkPzT8G6ioSJpUzvQTn4ZxawqPOKjKKVh5tCjYnlHWNFr5JvzeVEfIbRFgyp5fxPhDN7VNgghaewGe6v69y5RLbFcPV4uwo7S-KbaAgermU5-UjmO0vGboXhqAJKwR61rqLpxYTaf3iDzB3rZRti80qFgPuIVBre1d9JPCFww15yYa5ZxOfKYSz-391QJklPvZKxgmMmJELa3GT0OMZlaXsXvxr9o5Y0H7AxVUU9fuFX6683rbvOdLjil6eaLTJchhP32Q.jpg"
+      },
+      "quando": "2026-12-30T18:20:23.262792+00:00"
+    },
+    {
+      "dados": {
         "nome": "Headset Acer Office Ohw303 Com Microfone Omnidirecional",
         "preco_de": null,
         "preco_por": 49.0,
@@ -1966,6 +1942,29 @@
         "foto": "https://cdn1.telesco.pe/file/VM27gb4uXcU6D61ZF0xCn4ehZzS3SFI4odQAvZHY1zp79X__9HZnMc_qMTXG2sJimWF5zSf-7DuVWvpjG4k9djia_5T9556UrLtKCBeQzZHojYwI4aXwt25y31pB2mmRD2mDbEze5Shzi7fQ8PsMG2S2Kr6_A1piCo_4qKrq4cNhQA5REw9_EUVZy43m0jFvsjXwETYF29z9HgfYSaaixklxzF9dhfmwpEJxsh_K8xLDMj53UyB-8mWoj5GnOjMStyfvcbZcrSJ1KH0xOZ59kKhaQfoCcWlPJJFlOq75H5e2RE6oX8yEHmNShV-KXPkCqfRTIsb1-Ig1asABJbR7Nw.jpg"
       },
       "quando": "2026-12-30T17:10:22.591823+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Polo Texturizada Sem Botão",
+        "preco_de": 78.0,
+        "preco_por": 36.0,
+        "desconto": 54,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3963270299",
+      "loja": "mercadolivre",
+      "dado": [
+        "polo-sem-botao-masculina-minimalista-com-tecido-texturizado",
+        "MLB-3963270299"
+      ],
+      "msg": {
+        "id": 511843,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPolo Texturizada Sem Botão\n❌\nDe: R$78,00\n🟢\nMenor preço dos últimos 23 dias\n✅\nPor: R$36,00\n🔻\n54% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2kHKfoa\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/MY9uZPWSU7zNev4pdAu56ijEO0d7CePz6jFgj6-ngWJaoA8I0PH91x9-ez7kG-ADHvvbqLNpmAPeDD6RwJtlQfq6PSzFg3CyD3LCTE_L5v1U2R4PNPoK6Fd4Kl1OKLH8M0TFN4yzvCngo2yRGQApMaDGKrLzUUwxK2eWfxmlmRwedVsM64LtwKvqlCoMz2wGaxBQOwGjXgpcXzrc-eaVpKtr7vohFTbhIVQ0IFZePjbllMOxh2CixAAqt8jU-m2BNbYwSZOgeT-64epPqtXXDGM5YbBXQx-PIPo6kEQ3OkRjvePn20Nwq2Q5ISyXppv0iXwiz2rXq-8zQb1kz-8DUg.jpg"
+      },
+      "quando": "2026-12-30T18:20:23.262792+00:00"
     },
     {
       "dados": {
@@ -2122,7 +2121,6 @@
     "ml:MLB-4732710425": "2026-12-29T12:20:18.487502+00:00",
     "ml:MLBU5177324326": "2026-12-30T17:30:24.419478+00:00",
     "ml:MLBU3780282879": "2026-12-28T23:40:24.974396+00:00",
-    "ml:MLB77579125": "2026-12-23T18:20:30.110239+00:00",
     "ml:MLB48886906": "2026-12-23T18:40:24.323189+00:00",
     "ml:MLB-3403422547": "2026-12-23T19:00:28.276333+00:00",
     "ml:MLB-4723259905": "2026-12-29T18:00:41.470878+00:00",
