@@ -12,10 +12,10 @@
     "ofertasdodia": 512132,
     "cupomorg": 612,
     "tudonapromo": 116987,
-    "promodeal": 76833,
+    "promodeal": 76834,
     "grupotempromo": 242188,
     "grupodepromocoes1": 208328,
-    "lobaopromo": 234580
+    "lobaopromo": 234583
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -155,8 +155,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7097,
-      "aprovadas": 4167,
+      "lidas": 7098,
+      "aprovadas": 4168,
       "postadas": 41
     },
     "grupotempromo": {
@@ -173,8 +173,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10934,
-      "aprovadas": 5762,
+      "lidas": 10937,
+      "aprovadas": 5765,
       "postadas": 324
     }
   },
@@ -194,6 +194,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Cadeira Gamer Couro Sintético Ergonômica Estofado Reclinável",
+        "preco_de": 980.0,
+        "preco_por": 437.0,
+        "desconto": 55,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB82644897",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-gamer-couro-sintetico-ergonomica-estofado-reclinavel-altura-ajustavel-com-apoio-para-cabeca-lombar-e-pes-sweet-studio-cor-preto-gamer",
+        "MLB82644897"
+      ],
+      "msg": {
+        "id": 234583,
+        "canal": "lobaopromo",
+        "texto": "PROS LOBOS GAMERS\n🪑\nCadeira Gamer Couro Sintético Ergonômica Estofado Reclinável\n💵\nDe R$ 980 por R$ 437 (-55%)\n👉\nhttps://meli.la/2S2Kp7z",
+        "foto": "https://cdn1.telesco.pe/file/f9vSfTGENBkvnnZWMEtFBZ0hM2NNP4GecHdGgP1JSrUc9QucvRB1UB-2b7ypM3Qg4-JfbznG_GdlhoT8km9bma3gOCTrdy-nqoTQxOIoHdxgs0mbMriVja3MPlwVoGN2UThpeDOQZnqrP_JcYFMpNHtszptPKK-_sBEcEd9nzl2FASYaN7wjb31iaBiJimwV109B343yTCuObebHjfsXpAXOqTl1i6nYyCtdY84w1D5hlqBmNMfMcOVxC84WIk4yqRfcHm1tBp14Ayb99hSjwQAzeVleGvBzFfwlPazSH3qOPY5YGweHRgEP4WBwoukLVLGXJKJrzR31hZlTL-C7_w.jpg"
+      },
+      "quando": "2026-12-31T04:20:48.324661+00:00"
+    },
     {
       "dados": {
         "nome": "Mochila Térmica Grande Capacidade Trabalho e Escola",
@@ -561,29 +584,6 @@
         "foto": "https://cdn1.telesco.pe/file/MevTEGl8CLwFppuwOlsFa0njpOyS_eiDtp4lIPbfrl6Adxy0ustkgYFV-ZWw2dbmL3qPpCJjkOKHVP8jd5cfUBMkQrSFkj3x00aWChIzXGXS8b1bJX8gphNG78i6hDUSX4TTiglPwxkC-uXC4esg-uhhh3hzYNvE9rgsXM0x0KEVpRCFnk7-ysBuiPd34fNM2lcULTAuvZ937X_bpzzCA6Env8kY9u_2DLXumxXDo5yi5aubwZYzHpTjD4sUKJdk__89dKhUaOCJwNezu6pPaWTt2y6sY8b-fBYKvM7CRv9sMH9DSBtJ57Ng7ptMfEFf7Z4eueFVdEPfP00wgCykGQ.jpg"
       },
       "quando": "2026-12-30T23:40:21.004681+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Relógio Mormaii Masculino Analógico Garopaba",
-        "preco_de": 287.5,
-        "preco_por": 141.29,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB20680754",
-      "loja": "mercadolivre",
-      "dado": [
-        "relogio-mormaii-masculino-analogico-garopaba-mopc21jakg-8y",
-        "MLB20680754"
-      ],
-      "msg": {
-        "id": 234459,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE GOSTA DE RELÓGIO NO PULSO E NÃO NO CELULAR\n⌚\nRelógio Mormaii Masculino Analógico Garopaba\n💵\nDe R$ 287,50 por R$ 141,29 (-51%) no Pix\n↪️\nSelecione Pix no pagamento\n👉\nhttps://meli.la/1KG2ypm",
-        "foto": "https://cdn1.telesco.pe/file/ZzwOcepUi75SSOPn4b6hePqLzdObPywkrYdzy80T9H4Mr4pYDKpf46a70Ica9c4j_3m5J7U9ZuRCFM8EqCNOi9cDb2yaySfLLNcUQ28gqO9zGWiCuXlyD1vd6m2O-oxO3zayUSDM-Amq-qOZoRQDyU7e1Tsg-5IQHysQ4r7c3hBG5ICNxvaxtYFfWQlocc2HLk4hBPlq34l_Xf0-g5PSsRLm8nDshOqKPItY-80l2IpnQaYJoAQb0W4i5z6_FttqPrJGF4jurto1QM0rO9zQ6ggnfpP_tVxpQod8ziJXRqgVjsdiOsBsyltMkgd_Pnrmxi2dvYy7YCfu_XCRkjt95w.jpg"
-      },
-      "quando": "2026-12-30T22:20:21.817147+00:00"
     },
     {
       "dados": {
@@ -1225,6 +1225,29 @@
         "foto": "https://cdn1.telesco.pe/file/qN4Yzi1ECNVhQINBX-HIGsrwCn-8TDzAweXbAm1J8b2fqUafPC1Wze3Hct3GF7-QcXHgAc_xQqt1U_-2W1V1IvE2EP6fMlTz3apKF1BqyT7RLG3bPI7jpdw9P08shdWgo4_sYPdJ6I9lLMSixJWJneIcTpfhVNRhq4QorTO_IKiWRhI_iHfw9shrJqjVwS6sD13q7Tp2LF46hVpw9HOR64zI6e2QUD7eXnNbjVMQKFGigo4uH8R-Mq4AVhWRlMnxkqIXEPFJcuMl3G-PKqbKyR5mmguwofTL4qzyckSe3LMwSiL1acNdW_YuqOI39bS2VTupbpiiXq0bcm86XfEgmA.jpg"
       },
       "quando": "2026-12-30T23:10:20.131840+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cadeira De Escritorio Noble Presidente Ergonomica Couro Sintetico",
+        "preco_de": 886.0,
+        "preco_por": 418.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB68609492",
+      "loja": "mercadolivre",
+      "dado": [
+        "cadeira-de-escritorio-noble-presidente-ergonomica-couro-sintetico-com-apoio-de-pes-cor-preta-vincere-brasil",
+        "MLB68609492"
+      ],
+      "msg": {
+        "id": 234581,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM TRABALHA SENTADO É LUXO\nCadeira De Escritorio Noble Presidente Ergonomica Couro Sintetico\n💵\nDe R$ 886 por R$ 418 (-53%)\n👉\nhttps://meli.la/1giEb4c",
+        "foto": "https://cdn1.telesco.pe/file/HT7k2K-wEkkdz9KE3XfZkdp5sYR54_HQsuiWG7B6mcNS7I50SIzazGHDsW4w-0VpLqTOd8wF_6W8d1P1Q6B87OsJyIWp1w6z51XB_ZQI-pj12GmyEvwgMssudYt_lHPIEn8J4Ww0QcPeMuMHsslF9MkEANe2VNhobjCsjX_JVlVyssJq0_te4jfLWqtcGYldBoteyG5XReqX04Sz-X7fZdiks4nUXsH7qOnEIZTWw7dgxiDkUm3OTq1tZka2AAOOciS3Dnvgp-mH_zI2h7gxorVMRHW0ka9M23Ygs3x1C86UZPr1OjRPmzZQhL6EMcOrrxZYwYQoGR-XxonClVUOkg.jpg"
+      },
+      "quando": "2026-12-31T04:20:48.324661+00:00"
     },
     {
       "dados": {
@@ -1940,6 +1963,29 @@
     },
     {
       "dados": {
+        "nome": "Chinelo Kivah Line Kenner",
+        "preco_de": null,
+        "preco_por": 149.0,
+        "desconto": null,
+        "cupom": "FASHION",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3968010010",
+      "loja": "mercadolivre",
+      "dado": [
+        "chinelo-kivah-line-kenner",
+        "MLBU3968010010"
+      ],
+      "msg": {
+        "id": 234582,
+        "canal": "lobaopromo",
+        "texto": "KENNER É CONFORTÁVEL DEMAIS\n🩴\nChinelo Kivah Line Kenner\n💵\nPor R$ 149\n🎟️\nCupom FASHION no anúncio\nLoja oficial Kenner no ML\n👉\nhttps://meli.la/1q7kARx",
+        "foto": "https://cdn1.telesco.pe/file/nPq1SOX9oPGzuCahnM2weOV7Ona2LYdLa589zki43Toswj7AdrCGxmq2c-S1D3zkAKMMreLXZYYwx8_uZzqQB0EkcZ6WdK_lndOFmC95Om0JGfRDDWoxDlRB0kTbSJAhOIBwFUOJTKjxZjBOGVgogbX0nMmGWJ4Ln-dMAeoP9XW7nPWHjSwEDr5IozUB1Ng5fGoXOQLlLb2gkVyeQCKWDYXbd2UX1A5_SHFn2D5ZHjaoFLJAbHEReXsmkdQYM6E2UCsv9nCBakhggKkxlp-0ZOD_LLg51KAot_XDgOyZc6G8M49pgF_j8vQ-RdbHGt9weXTOWt31co4n-slARnxTCA.jpg"
+      },
+      "quando": "2026-12-31T04:20:48.324661+00:00"
+    },
+    {
+      "dados": {
         "nome": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml Masculino",
         "preco_de": 949.99,
         "preco_por": 463.6,
@@ -1957,52 +2003,6 @@
         "foto": "https://cdn4.telesco.pe/file/PHx__gnO5jy231YLM151m09Peqsv5W1WB--jXTumaEsdVgYp27-KGxXvgZ2MVW9WAInXWspr4YCgbuTLF241h8l2vPFT8kryXA06CTOsdyhkUIxkkBbwOdO9rC8EgW1XN6FDkp55CaCQ_ZnUYKBOOqYczmWVbaDDNn1vwDIWo5pMlPLgWwmSyD4UUJ_grg0JmG1v7q0t7RMY1_761U2C00DXfN1B7st55OyMRZqYdQT6W_Du3QDFiO8UOX_LLpBsbZHmpU8K0_PjRYLULEjcG8EdCZksZGMW2BWZRZbn6Frj_NApXCtwvjK03RPJVCxtHUgJRC_53BFIn9uig-Y4Uw.jpg"
       },
       "quando": "2026-12-31T01:10:25.269380+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Short Gkd Sem Costura Na Frente",
-        "preco_de": null,
-        "preco_por": 24.0,
-        "desconto": null,
-        "cupom": "APROVEITANOML25",
-        "descricao": null
-      },
-      "chave": "ml:MLB-6258109596",
-      "loja": "mercadolivre",
-      "dado": [
-        "short-gkd-sem-costura-na-frente-zero-transparncia-original",
-        "MLB-6258109596"
-      ],
-      "msg": {
-        "id": 234532,
-        "canal": "lobaopromo",
-        "texto": "BOM PRA CORRER ATRÁS DO SHAPE\n🩳\nShort Gkd Sem Costura Na Frente\n💵\nPor R$ 24\n🎟️\nResgate o cupom:\nAPROVEITANOML25\n👉\nhttps://meli.la/2zNS8hB",
-        "foto": "https://cdn1.telesco.pe/file/KKect_ORBkikaxsyYgwAl1ps1uQu6ojkfH_AHb_LA7ovuOPp9bfr0hmEbU3LhbAbBobKOIMcditgv4izWZuuRJ1l060jssEJKR27c1kO4TVpTeYBqO2DWl1ycyoXeULF8pDTDYTJYFHSr_eYX7ebbilpSxKG2-2cy67KL4N0IzFr41BK4FSmsbZWWjShDzamkCTRhnmiaHbOY4kzPpvTuEByi5JcdouqQAx3v6gNCFuHN6VZI0DyTBzX0CE3iKERCCQALKoAjwz_tLMQkxLBRyjOShK_2RFpJJZH_S6-dlw4J7UITWytLDhb94YS7UbLo7wr0hfh54UUagtN1RTJXQ.jpg"
-      },
-      "quando": "2026-12-31T02:50:20.690804+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Cadeira Ergonômica de Escritório Giratória Malha Mesh Respirável Syberflex",
-        "preco_de": null,
-        "preco_por": 246.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:22693215139",
-      "loja": "shopee",
-      "dado": [
-        "984366979",
-        "22693215139"
-      ],
-      "msg": {
-        "id": 161141,
-        "canal": "nerdofertas",
-        "texto": "➡️\nCadeira Ergonômica de Escritório Giratória Malha Mesh Respirável Syberflex\n✅\nR$ 246\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/1qeeaQGOCd\n🛒\nhttps://s.shopee.com.br/2gBvSNTDBP\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/XwCOZpBDdlZY9i7a6jsg7W_t_XCPitNWim9v1aF63hx8kmMwOnpvjd7310tUF24wc0UILEhGLJaJiA0uDs-abHCn2NgnlZizgWas6utAcMBK4S2G_UZhkDrgnkuPXsLB_57g3QopIGfHFT3aqsExc6vx0JoMwB4hr7v3L0cwxAK7GKmNHxYP3jIoJJnOGOTYduNPDeQhXtLgdZ-9Zi2WJVSUzQ96mUzt10CHr_ujaf-_LJe175-FgVKSRMynvU7clxEokX7Qw0oMZfEqF3Sb7AkXwZStRwNSycw-qU0aSbIMZG8FeO-Lb11m_QyAzdqhPBt6uXlVpo8RvvUwKCtVPg.jpg"
-      },
-      "quando": "2026-12-31T03:40:24.095780+00:00"
     }
   ],
   "fila_postados": [
