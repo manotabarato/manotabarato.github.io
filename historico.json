@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 47013,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 512424,
+    "ofertasdodia": 512430,
     "cupomorg": 612,
     "tudonapromo": 117019,
-    "promodeal": 76952,
+    "promodeal": 76954,
     "grupotempromo": 242243,
-    "grupodepromocoes1": 208561,
-    "lobaopromo": 234682
+    "grupodepromocoes1": 208566,
+    "lobaopromo": 234683
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -114,8 +114,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8771,
-      "aprovadas": 5222,
+      "lidas": 8777,
+      "aprovadas": 5227,
       "postadas": 238
     },
     "tudonapromo": {
@@ -126,8 +126,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7215,
-      "aprovadas": 4251,
+      "lidas": 7217,
+      "aprovadas": 4252,
       "postadas": 41
     },
     "grupotempromo": {
@@ -138,13 +138,13 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 8434,
-      "aprovadas": 4602,
+      "lidas": 8439,
+      "aprovadas": 4604,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 11036,
+      "lidas": 11037,
       "aprovadas": 5812,
       "postadas": 324
     }
@@ -165,6 +165,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Prohibido Pré Treino 360g - Sabor: Citrus",
+        "preco_de": 125.99,
+        "preco_por": 55.29,
+        "desconto": 56,
+        "cupom": "PECHINCHA",
+        "descricao": null
+      },
+      "chave": "ml:MLB21362464",
+      "loja": "mercadolivre",
+      "dado": [
+        "prohibido-pre-treino-360g-sabor-citrus-a-combinacao-perfeita-de-8-ingredientes-que-proporcionam-energia-do-inicio-ao-fim-do-seu-treino-arginina-e-palatinose-extra-forte",
+        "MLB21362464"
+      ],
+      "msg": {
+        "id": 208563,
+        "canal": "grupodepromocoes1",
+        "texto": "🚨\nPRÉ TREINO PROHIBIDO\nProhibido Pré Treino 360g - Sabor: Citrus\n❌\nDe R$ 125,99\n🔥\nPor R$ 55,29\n🏷\nUse o cupom:\nPECHINCHA\nou ESQUENTA\nCompre aqui:\nhttps://meli.la/1TKjrUM\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/t7ZOhKl9RbAAh6IrT5LKNCLIlqAyRJe8BJIImb8gzP_VLqUrImf8N5TTfocU4zGMNiepNrIPNwzEy_jvOt9ltPUvfrjT-d9ojzsAd4SowSyEhrizuYSXyNg7NFiNda5y7eWYbCFuInBUPAeMA9XthFpY76C8bFy9zeIfeSVsDhShwL1JG4JUeK1Bq_iRjBNbQYMRwQpFGpwmQV_u7e_vAdUfz_b1es3iZFfaX5MBOZMP6ZVhi4wiN-zGORB1qvfXnbVoyeiAIMaTTZr-LAWCUPgOgL9cC669dBQiAo3ao9eOVhi8I9rhkYxYLY6Qb94bT17pb69wXo8cfc1HDPzIBQ.jpg"
+      },
+      "quando": "2026-12-31T18:10:19.552738+00:00"
+    },
     {
       "dados": {
         "nome": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon com 2 Baterias",
@@ -348,6 +371,29 @@
         "foto": "https://cdn1.telesco.pe/file/XQgiUuywJemfNO_CwtDsfNcBbt_ZpIWf9RyVLf8wYGJZNwsQTn4Fyv2JvY6W3vzq18u8VjVxW8mu9nxw0Tq5NGHD4Daws-P36Zk4Tqt0gJr_37R48GSPlnUmEpvHKL8GspKY1dtZbOLsuV_P-GYrKx1QY2TrjadSKNpnnBkXEo2bKdHlCHvqvS_0dhCCD6IGL43wbp7X4O8WF_FBD7sLcYu9mfOmP8Lat-2M_WtR0e0H0EU1P_okDaI4i58-XTp5NZb6XaZkhik2bdZZNTtxInJ0xjnEog98_pu2cWyKsV2aueQaoJQdwX8f74X8OiPGmCVtjZRajTswC-VxLgfWqw.jpg"
       },
       "quando": "2026-12-31T13:30:39.392679+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Relogio de pulso Mondaine 99812GPMVPE2",
+        "preco_de": 492.8,
+        "preco_por": 123.0,
+        "desconto": 75,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB68626819",
+      "loja": "mercadolivre",
+      "dado": [
+        "relogio-de-pulso-mondaine-99812gpmvpe2-cronografo-caixa-de-aco-preto-com-pulseira-metal-masculino",
+        "MLB68626819"
+      ],
+      "msg": {
+        "id": 512426,
+        "canal": "ofertasdodia",
+        "texto": "💥\nRelogio de pulso Mondaine 99812GPMVPE2\n❌\nDe: R$492,80\n✅\nPor: R$123,00\n[no pix]\n🔻\n75% de desconto\n🎟\nAplique o cupom de 25% OFF, abaixo do valor do produto\n⚠️\n:\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2nLKFkD\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/Px1zNjpp1nUKjLnscIbMAqVI0wncFt65dXz57tKl9j-7yLFOSAvzCvj2y64dumUf1O0U-w4A4itIGw2kcKjB8orDRpAYzkmP6a6voeVkwH7vGNjtjkkpuDjoKKRsInGQyueXPOwiv-s56Z7v4XRRJD4YnAv8mJ0kSKIkN7CFvTEsgxJlJtafAb7ngYisT_r9CMOI1LWkHJ6CHyq8SMRlEJVX-E-k61DBC_4CNpU2UpOzQJ5wz0Uxx6_x6xUKSVl3zKc2dYo5gerMLjYi86EktmzY5lw_YsK_9SFbI6qHI5RLQynBOOLlWBZmhhDGv6g64VOmA7Q5Jo-97qrLpiHzzA.jpg"
+      },
+      "quando": "2026-12-31T18:10:19.552738+00:00"
     },
     {
       "dados": {
@@ -581,6 +627,29 @@
     },
     {
       "dados": {
+        "nome": "Ventilador De Teto 120w Com Lâmpada LED E Controle Remoto Bivolt Soquete",
+        "preco_de": 114.8,
+        "preco_por": 67.8,
+        "desconto": 41,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB80573136",
+      "loja": "mercadolivre",
+      "dado": [
+        "ventilador-de-teto-120w-com-lampada-led-e-controle-remoto-bivolt-soquete-e27-42cm-3-velocidades-3-cores-de-luz-brilho-ajustavel-timer-2h4h-silencioso-branco-para-quarto-e-sala-commlite",
+        "MLB80573136"
+      ],
+      "msg": {
+        "id": 512430,
+        "canal": "ofertasdodia",
+        "texto": "💥\nVentilador De Teto 120w Com Lâmpada LED E Controle Remoto Bivolt Soquete\n❌\nDe: R$114,80\n✅\nPor: R$67,80\n🔻\n41% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/26Q9kXq\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/TifLWkxwneYhg_mAJDFJfoAshKSIfW96g_JhpZR2YREubffMH9WKC3lMAnSH4XQkKLFVibiw5-fVzjsqNsXaAOHRYt_32MJxBBcgpaenZxUG9ty_Q2cAvePqB1YlN1Fczvuy7txzzDvBtFOSe65F9wBVHdb6bxJniRK7kasvDAui91vYfWwFW_IWv-qcLNeKwPKW-zsC7A6m2rgCixj63u530lmhFTUNmMw3CbQ3FfkGbBBkSULMqVnWkGmfg0TeW0GzHvneMCp35U5kDlVmMgum23i2ly2LCOD-9WnPCh4Mt57pJ9lSux2hBCXAt9YX7pU6tMCy3dZXqOGitTWcfg.jpg"
+      },
+      "quando": "2026-12-31T18:10:19.552738+00:00"
+    },
+    {
+      "dados": {
         "nome": "Mini Caixa de Som Bluetooth Inova À Prova D’Água",
         "preco_de": 131.0,
         "preco_por": 70.0,
@@ -696,29 +765,6 @@
     },
     {
       "dados": {
-        "nome": "Creatina Monohidratada Pura Refil 1Kg Dark Lab",
-        "preco_de": 179.39,
-        "preco_por": 87.9,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:23297485141",
-      "loja": "shopee",
-      "dado": [
-        "1242044379",
-        "23297485141"
-      ],
-      "msg": {
-        "id": 512183,
-        "canal": "ofertasdodia",
-        "texto": "🔥\nCreatina Monohidratada Pura Refil 1Kg Dark Lab\n❌\nDe:\nDe R$179,39\n✅\nPor:\nR$87,90\n(51% OFF)\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇\nhttps://s.shopee.com.br/5LEfr1WQSe\n⚠️\nPreço do momento do post, pode mudar. Confira no carrinho.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/UJpqrDIXIavGAZLGz_1ozZFuRC_N-Us_1A3gu4o2edb83F4TSslRbMQFxZJRXcY_0KGuCOoMiczlGEYhY1tB8Vav5cN9un8UMwgjhRObWgDDXByo5njtGNCB6ATzoC-sVETHeYAEi8JEB0Dz9zdcAArrAwZWfsJymTkKKZ6JwVXmVgJlcLMU1pR-nPSMSLC-d-7YlTM6XE9v-Lp3YDvIvfc4RdFsVcSZlLvU-Kt8rqZ07YWD1vuc0vK9ag81aGd-RLTEncowziPLG3OSLR-Q1pTcrHIk2qwt0c2UkAbtlNnvfKGc0P_8-oU9UFETy3YYVY9QIa5E-_LiQYiSiqkyWA.jpg"
-      },
-      "quando": "2026-12-31T12:00:29.411690+00:00"
-    },
-    {
-      "dados": {
         "nome": "Camiseta Aramis Basic Mono Icon",
         "preco_de": 299.0,
         "preco_por": 109.0,
@@ -808,29 +854,6 @@
         "foto": "https://cdn1.telesco.pe/file/nvlPUqcF0ocVqBh0iz_QmwvkCRbKBi4XMaUfkiJRZZ9BB0yUR9tX3hWVJmS9XgxkwH4OiNZPXcakoutF7b39_NtnAdEpYqDSkbuD8XZv1gLwqtg2gU78PaNqX0pbkQ6DLUwW9Zz4aqpK3C_Sjn8yrsWIYEV2tur04jNQgW6NkL45VJ5FdEsV1875rS14JcBaQc2hT-ICjnCzyzbVylkIDwDcMWKfrVZ6ES9pu-2dZ2UcfxlEGXNTgdmt--onXBa4395dlDsrSUdDHUOpcAKtSNV7F6Bm4-xGS6Udg4M9ybLxfCZmbCak7rTIp_tdrJNtxJbeNUFCZJSYrHI8jPchCw.jpg"
       },
       "quando": "2026-12-31T14:10:19.727423+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Perfume Masculino Midnight Blue 100ml Alta Fixação Sedutor",
-        "preco_de": 249.49,
-        "preco_por": 84.9,
-        "desconto": 66,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU3780282879",
-      "loja": "mercadolivre",
-      "dado": [
-        "perfume-masculino-midnight-blue-100ml-alta-fixacao-sedutor",
-        "MLBU3780282879"
-      ],
-      "msg": {
-        "id": 512193,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPerfume Masculino Midnight Blue 100ml Alta Fixação Sedutor\n❌\nDe: R$249,49\n✅\nPor: R$84,90\n🔻\n66% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/18q3nHU\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/kmhE_IpMzw_drQkhI_MXJkw6QaLj18a9khSWzFa0DEExjGvh4TG7LS7m09Ed9VJ782DMFMPN5PWxC3OXLdUTdt8uDyzY5JlcZ15-N0h-psqYc7qdzN1m99ZGsm3bOzevpDPLWr92MoQNaCf3Ry10fyU3zsgTbZY6B9toOkLu6GEHNzIfLwrHG4ws7pWYYlaTqsYFiS6D56T0HdA6GJv0AnGMzrICqhcMpCRHTimArRBVso2sIM9NWmuUXAtLUJ_VN-ZSs83B4VzBHxyB3v28mp2aPrfTB6vquS2YITVf4JzRZWpW4JG7rRVDFXASlBhdb-JHPQTyc8iQjbGkT-moVw.jpg"
-      },
-      "quando": "2026-12-31T12:10:18.778897+00:00"
     },
     {
       "dados": {
@@ -943,6 +966,29 @@
         "foto": "https://cdn1.telesco.pe/file/caXnCEfU0ZTSNhshnTPLnbeQUPYVoFzSTp3tM3J9Fe9gK_d188SmOBqU3pOC5H3seyPx_7iMI6tRc4lCt0zhuLYm6zD0cPCIzC5hvNhi1BWpIoYXHJwVrDfXVAX8EctV0ox1EScyur5lJ8QSp9XKZtvZrC1ZXGO0O17Jx7ApupUqyzjLxci7JPr0I-W3_PpMDMsJqH0X6AR3w-z-ReJ-dzPdyeuQoorNZrLF-14ddIDEdZV_IwbDGC6C4JHP_CyjZdrdo_kYfqOxnyDPr20-IjYGHGAqR45kmrxZU7TOyBDwYJTfdcRr_bRa0U8ihdOuKg1uvUiJoJRm_JDKtqH_ig.jpg"
       },
       "quando": "2026-12-31T14:40:22.697178+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Bom preço: perto do menor dos últimos 28 dias",
+        "preco_de": 130.38,
+        "preco_por": 33.9,
+        "desconto": 74,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:9212570285",
+      "loja": "shopee",
+      "dado": [
+        "347988064",
+        "9212570285"
+      ],
+      "msg": {
+        "id": 512428,
+        "canal": "ofertasdodia",
+        "texto": "💥\nCreatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition\n❌\nDe: R$130,38\n🟢\nBom preço: perto do menor dos últimos 28 dias\n✅\nPor: R$33,90\n🔻\n74% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/2BHeo4Kd5r?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/L9IVheoyqECmYF1CWHwohpKfhyV1fJqFnBE5ZrqyHik4f_D0HDlawEjpaC8dYtOv3lbcYiPyMPPH_GHSehb1AqHXkFiP9Mpr9ki1ENicSLgD7tXNgV7DVRrbu9mMzHtq4L3LP7-GKC0Dhg9jlu6Lgt7YqGf-7_LpKoM4DSOfOcdrGLe5GGNDm0i2Onkqn-GApTIP_xlaGMZZP3YVurBZOjUQB3Vr-D8AZVh15If5bntUlnrw84q1ptySsve9RB4ta0I0KP6MCHYejSI78sCitJUi3enLNCs0umAi0gM3jIo-2Eu_bPBl6IIuQUDRM_QJm16Zj-yrsh-GyAmEgndXpw.jpg"
+      },
+      "quando": "2026-12-31T18:10:19.552738+00:00"
     },
     {
       "dados": {
@@ -1653,6 +1699,29 @@
     },
     {
       "dados": {
+        "nome": "Fechadura Elétrica de Sobrepor FX 500 Intelbras",
+        "preco_de": 219.0,
+        "preco_por": 108.0,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB21411050",
+      "loja": "mercadolivre",
+      "dado": [
+        "fechadura-eletrica-de-sobrepor-fx-500-intelbras",
+        "MLB21411050"
+      ],
+      "msg": {
+        "id": 208562,
+        "canal": "grupodepromocoes1",
+        "texto": "SUA PORTA TÁ PEDINDO UPGRADE\nFechadura Elétrica de Sobrepor FX 500 Intelbras\n❌\nDe R$ 219\n🔥\nPor R$ 108\nDisponível no ML:\nhttps://meli.la/1eVMWk9\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/XlVasDnnYWkcWkqsBrfh1Sj9m5Ybh9Pdw_TPoiG5yfcVwBxHKeJdqyZYMB2O34VCjKV_ktcRsWR-dMIUEWm8RTq7ZMZk6ekixmHU_uXGPI-XgcXX7u753HbzP_xchtpQayj3elI41ZhwTzmtpq1-Kz6zIRHDENbqT60Gfcpb-ZXCvCVJHWnRipJ4c8fbpMrxD00LODQVpD_6K55ssVI2xYMFrBlukopucNId2t7tl89jJbZldux77k7m15El0VvantFDdsoHruydbnZRFFrZJfVtTvR2pNusoBTLw13POXuftXO8-iGza53Fdk3pkjDSc-j5AoVq_bS8hnifswk-pQ.jpg"
+      },
+      "quando": "2026-12-31T18:10:19.552738+00:00"
+    },
+    {
+      "dados": {
         "nome": "Kit 9 Pares Meias Puma Sapatilha Invisível",
         "preco_de": 149.0,
         "preco_por": 50.0,
@@ -1762,26 +1831,6 @@
         "foto": "https://cdn1.telesco.pe/file/KL1n83cYTnKt1lFmc_RruebA2H9fzvhZlrH5kBFUX0ngUo-9Tty-OYUIugDTocyQXvtWbMwcMmmS52f1cj8k5JpoLLCf0-g1RUATRCSxNECP9A8-dpNYSaRVGbSUnV3fqhfKaf2FAjL7LlBck4Cji9EMG644_n6AKq4nxCVBJLi1UKxAA08qeTm4LrP5l-EPiixn_IiG_RwOe94DJhbGB2gLwm2t1_8NPTcTFLXAMRi6QPpJyNCqqM8PlCw4jcyXv2_qMXABEwmD8OZZ_kt85PV5Tes-FP2xNWkj81XomIIiOMFLdpGSfgy49o1f9go6gi63PfRi25WMkZffuNAe8g.jpg"
       },
       "quando": "2026-12-31T14:50:19.659163+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Aspirador de Pó WAP Automotivo Portátil 180W 12V",
-        "preco_de": 119.0,
-        "preco_por": 75.0,
-        "desconto": 37,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CLDRS18S",
-      "loja": "amazon",
-      "dado": "B0CLDRS18S",
-      "msg": {
-        "id": 208373,
-        "canal": "grupodepromocoes1",
-        "texto": "ATÉ OS CANTINHOS FICAM LIMPOS\nAspirador de Pó WAP Automotivo Portátil 180W 12V\n❌\nDe R$ 119\n🔥\nPor R$ 75 no Pix\nDisponível na Amazon:\nhttps://cacadordelinks.com.br/p/rurap0u8\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/vSiGyZ7ZV0e3Y-3BPvfvObPkLdxu4XJ1zN2oOCnVsg5EDIdJT4UGVUlxDfHHA-EyGQwVeBJxONCUy-BGP4zDBcm117RczQrTzi-_jxiJSv37irZ25gaxGws5L6XRL_GAZxzMHHameY8JCHwl12JdEm5_KPME4veGrQ_I_j3vSwhRGuGbeUfot_e0493JEOuc81GdMRuVNvDnaVWrl91T0sl3oA6uZcXP1ovV0knT_2hERL9RFFwt72oyB8kA732GlES6dxVRui6lZwSTI3eQanavpo3U7BVTQmxcOvpay1YztvbOBwaTsQeqX9qIHYsL3m1RjiWXw9suaHD6YGnjnw.jpg"
-      },
-      "quando": "2026-12-31T12:10:18.778897+00:00"
     },
     {
       "dados": {
@@ -1943,52 +1992,6 @@
         "foto": "https://cdn1.telesco.pe/file/cu32fcdG03XaNNMCOrDh4XJByWy75RWN32Kqg9A2eF0VXGEhSn4i38ZciLz8v_kE_vXfnv11kdhs1Qu77IwbaOYveaveQNEypU1ce-n0M10eoR3DuAXxgyN8dSBEyd1KyjmXzoc_l56TqE4eCOBd0Y5kSCSBKUHc7FhaAEy2B9TUNdjU3AiFF5UUnY4ZwwpojENbyrIk_NKOVOYMRuCW4sNICuTJHOILL__hSaf2aeGl0XoCi8NcTHXvRJlpT4yB4JQzBZp5uBObVTZKq67svGM0QizR4T-jGNpRbpY6PhdPYN0UVJfK0uPeLiJsuKu5FWL_Y9MTkKGvsk0Jjxv7_w.jpg"
       },
       "quando": "2026-12-31T16:00:24.898208+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Air Fryer Britânia 4, 2 Litros Cesto Antiaderente com Desligamento Automático 1500W",
-        "preco_de": 1016.8,
-        "preco_por": 254.2,
-        "desconto": 75,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:44769739381",
-      "loja": "shopee",
-      "dado": [
-        "1494297971",
-        "44769739381"
-      ],
-      "msg": {
-        "id": 512223,
-        "canal": "ofertasdodia",
-        "texto": "🔥\nAir Fryer Britânia 4, 2 Litros Cesto Antiaderente com Desligamento Automático 1500W\n❌\nDe:\nDe R$1.016,80\n✅\nPor:\nR$254,20\n(75% OFF)\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇\nhttps://s.shopee.com.br/40jISi6BIN\n⚠️\nPreço do momento do post, pode mudar. Confira no carrinho.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/lPG-awCZSe9jBxhu0x0vBWYrxUxQbQX6rKZoItJfMsSZRJUqcLuCeXc1zSvlL80vOFHyXZff1GLxVuFnvZa9D6xNUDX2TpVoC4JNhmuqEhBzcqM4JpPN3aZCY3-whBcU-MswHViQFdapEl0TpfO3QxE8mCs_lwxs-Qln6WDcLl9sgpn4RWEbdlFlZE4GBN_wGSzkkvCNpmkTVittBcm-84fwmp6vqLlOzCAbhUZpT86arIogvlKvXA7gChf_eaSmDzCx5VLdyTkH6fiKdcuV2H2Mcrh7rjv4Qzn3HUa7Gk0saVtVpK8hsZGnoP5J5pO6hPnRocP-6_mxy6-2TDQGAg.jpg"
-      },
-      "quando": "2026-12-31T13:00:40.861300+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Creatine Turbo 500g Refil Black Skull",
-        "preco_de": 79.99,
-        "preco_por": 25.9,
-        "desconto": 68,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB18617509",
-      "loja": "mercadolivre",
-      "dado": [
-        "creatine-turbo-500g-refil-black-skull-usa-sem-sabor",
-        "MLB18617509"
-      ],
-      "msg": {
-        "id": 208427,
-        "canal": "grupodepromocoes1",
-        "texto": "Creatine Turbo 500g Refil Black Skull\n❌\nDe R$ 79,99\n🔥\nPor R$ 25,90\nDisponível no ML:\nhttps://meli.la/31ARyQw\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/SozLQk-ruRQ9BGpJ8UjTcMrTCN_lbdh1lWC0T7JyQgDNd0weo_5Dr-S0NGoLB9d6GNH4CMKVnPg8rrL_qTDblQh2T8zdNruxmu4_VkN5ceEUfHNyoqxN-ohRNG325M0X_ppi3GRZhPmeq41PwNlTTYG74eo2qOo8bVUZrUfBqtGBMRFCuZu92DHIdfvm6-kMmPUDGmJwGvGnttLg9iVYZIPd5wpKWN6yG8shDHT2NRrvoiaeWxMH2H-5ZbBGFyXSS03rE2eJLT8hJC40ZuvCon0COxCvZPvdf7c0dS0ATC2-RY98GeKnhywoSmPTfpofwYC7i4qm9-OqB0gjM89ovg.jpg"
-      },
-      "quando": "2026-12-31T13:00:40.861300+00:00"
     }
   ],
   "fila_postados": [
