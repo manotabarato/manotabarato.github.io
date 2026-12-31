@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 47005,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 512142,
+    "ofertasdodia": 512148,
     "cupomorg": 612,
     "tudonapromo": 116987,
     "promodeal": 76850,
     "grupotempromo": 242188,
-    "grupodepromocoes1": 208342,
-    "lobaopromo": 234590
+    "grupodepromocoes1": 208346,
+    "lobaopromo": 234591
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -29,7 +29,6 @@
     "ml:MLB-4732710425": "2026-12-29T12:20:18.487502+00:00",
     "ml:MLBU3780282879": "2026-12-28T23:40:24.974396+00:00",
     "ml:MLB-4177720415": "2026-12-29T00:40:21.245163+00:00",
-    "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00",
     "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00",
     "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00",
     "ml:MLB80304092": "2026-12-24T12:00:24.681007+00:00",
@@ -136,8 +135,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8521,
-      "aprovadas": 5056,
+      "lidas": 8527,
+      "aprovadas": 5060,
       "postadas": 238
     },
     "tudonapromo": {
@@ -160,13 +159,13 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 8215,
-      "aprovadas": 4488,
+      "lidas": 8219,
+      "aprovadas": 4491,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10944,
+      "lidas": 10945,
       "aprovadas": 5769,
       "postadas": 324
     }
@@ -187,6 +186,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Kit 3 Short Malha Bermuda Elastano Masculina Academia Treino",
+        "preco_de": 199.0,
+        "preco_por": 48.0,
+        "desconto": 76,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-6737405802",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-short-malha-bermuda-elastano-masculina-academia-treino",
+        "MLB-6737405802"
+      ],
+      "msg": {
+        "id": 512148,
+        "canal": "ofertasdodia",
+        "texto": "💥\nKit 3 Short Malha Bermuda Elastano Masculina Academia Treino\n❌\nDe: R$199,00\n✅\nPor: R$48,00\n🔻\n76% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2eksDiv\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/DBMGw4zwQdydsfDVbt1UpfnvVR1-lVsysCoCzSA9ufrGN02g-Xq_4pA-mrug2dc8R9h69IaiCQhLWzi8MsxFfuQiWEwCNDdV-CN9nntQtUS8o6G9VWNVQNpZUnsMJLcystKrOJ3ia7J83fqOjFjVLXcrKEmCSxksJpMbyB6gvMI_Ouqf8EKdy3avNOgMReBmWFXteAOPZnbP-3Mb52xAU-e6xTi3ebqnWEMhNPNGNH0HGfi7JqGI1JF_B0IdEy5m68eV60wWOxMpzEtng1GcXxHjeNOlcK_IqLOBMWyEJz-IonHaKK7s6TG3YaprlXOCekd-A8X52xd3neFCgU7lsw.jpg"
+      },
+      "quando": "2026-12-31T11:00:23.447035+00:00"
+    },
     {
       "dados": {
         "nome": "Tênis Puma Flyer Flex Wn's Bdp (34 e 38)",
@@ -370,10 +392,10 @@
     },
     {
       "dados": {
-        "nome": "Mixer 3 em 1 Agratto 700ml 127V",
-        "preco_de": 199.0,
-        "preco_por": 83.44,
-        "desconto": 58,
+        "nome": "Mixer 3 em 1 Agratto 700ml (AMIX01-01) 110v",
+        "preco_de": null,
+        "preco_por": 83.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
@@ -381,12 +403,12 @@
       "loja": "amazon",
       "dado": "B0D4B2W1NF",
       "msg": {
-        "id": 234589,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE CANSOU DE AMASSAR COM GARFO\n🍲\nMixer 3 em 1 Agratto 700ml 127V\n💵\nDe R$ 199 por R$ 83,44 (-58%) à vista\n👉\nhttps://amzlink.to/az0VIEuyhAlrx",
-        "foto": "https://cdn1.telesco.pe/file/TaSxM6Qkti--GqhBEALWXBnMX_eO8gJz5uGvnqlZvNjW12-Ag8yGyjxViu1XA3AFvxVbgCPBeRvA7N5YoXMp3J-CxrkbRvwdI_MLP_89i9ZzEb56P-CsY6DWS09PTPFsgvfbjLykX1R_71y17CIQraxJ1i8nlzkf-_dEMi914u6Y5JHXlDsJqD0QcXFmuY1MVdOEsCWSzz5E24lq_UNEiEkf5SpDevgdNhqxzh6W_F2Ih5JDVs8KPR28Hl9jx1yVxGaB_eE6Bdgi1ehQeFy6O-_Am5F-QRcJ5_Yu5YF28ejiPBVK17p2zKm8UsTe5RE3Da4QQT5Hrxbt_7VgpWkzBg.jpg"
+        "id": 512144,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMixer 3 em 1 Agratto 700ml (AMIX01-01) 110v\n✅\nPor: R$83,00\n[no pix]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0h1NFeu4\n🎯\nAssine o Amazon Prime AGORA, ganhe 1 MÊS GRÁTIS:\nhttps://cupom.cc/jDErhRHh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/aobE_bE2-tiBYUJv5dEPRzzAIcgtjb2Hb7BrPi1SCymetrKffTeJX_m1m3eJ5PYlEGX2ue-Mvb2ctAXbKxEfACP0Cl8cCI0ow8M7xCr_m-8djdg3DZs81qz8duDb6-NFkxPW77DCSqE9b6MtQC0_vpFBSqwTcN0ahsSpntMe1Y8iUFxLUTw6icD0-Yn30RV3lJGRESrACWRp0nhufus7wUP2sEgAnh_ZltqO0uRZSGfB0Byby8_zKsN4K31y4bnTOwJObyEuuvCuz8NzoNM2z-yEu7d_7op9M5TR88lnbDs5EYpx2-mWfPwluXUrGz2RakmY5k37FFsZtUuFggH3qQ.jpg"
       },
-      "quando": "2026-12-31T10:40:16.706462+00:00"
+      "quando": "2026-12-31T11:00:23.447035+00:00"
     },
     {
       "dados": {
@@ -433,6 +455,26 @@
     },
     {
       "dados": {
+        "nome": "Webcam Full HD para Videoconferência WCI1080P 60 FPS Intelbras",
+        "preco_de": 339.0,
+        "preco_por": 189.0,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DZXW5XJ3",
+      "loja": "amazon",
+      "dado": "B0DZXW5XJ3",
+      "msg": {
+        "id": 208343,
+        "canal": "grupodepromocoes1",
+        "texto": "CHEGA DE PARECER UM BORRÃO NAS REUNIÕES.\nWebcam Full HD para Videoconferência WCI1080P 60 FPS Intelbras\nDe R$ 339 Por R$ 189 no pix\n💥\nLoja Oficial Amazon:\nhttps://cacadordelinks.com.br/p/l86zwwtc\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/YXLITiSaTdVjIY2RsCfmFZBGQgZihzP4P3reMnP41tonqN7W77NoOAb9OBdxPv6xTxiMVncw42-U09HB107TgxXwSpv-1sDVRLCvDX5VhmuM7xDuRGDHDWgE37r6JHUdNMI3Sl0LzW78ZAAUISlAwUGbwac-LIj08ykfHTRaw5huRcNAOl-lVfUC_n_F4nlM09yEzvTZ_cW8sJyL7y4_31uEw4raOWeTIZ8NdDJK8aSv6P2DlYoSPRfTu9CmLtuLAz6GKc09YbU-uKJQEFK8ZJnaVAYbKaNABhzvRgpA80jI2tAyi-SzTZ-P-z_j0Ol3ebJAHAQ2ZXvgbxjw6i-dFw.jpg"
+      },
+      "quando": "2026-12-31T11:00:23.447035+00:00"
+    },
+    {
+      "dados": {
         "nome": "Monitor Gamer Samsung Odyssey G5 27 QHD 165Hz 1ms",
         "preco_de": null,
         "preco_por": 971.39,
@@ -450,29 +492,6 @@
         "foto": "https://cdn4.telesco.pe/file/FoxCjFewwZQieQmY6h8IKol3dB-yGJa8pRx3vQM86jiYFS_bFr94nwIziW6LAY5Kfz8JOVFJDP8c7Q7m-0iRb2KAmUbfmbyw3i2TI9e8oLryeMxig6yZq63f2zigWhm-RcI-qZDrpjKjR7eUhWdY5zIMFkExNKLPECwxt8ZUgJoEuZ1nMfvldeUkMkNUixOITY77vCUhNEiaUCYogCoM1-kpd9r1AzQoPYx06da4UFU4UhqUXpVT74bwVGzenNNucKZ0Jxf5kzJ6Y4MVxCdeWvRjpiGpnLUtOYhXu4lRlsdMO3x9rGIWIaDgwJvVEonAU-s3ZnMawb8GgELUCyH-tQ.jpg"
       },
       "quando": "2026-12-31T09:00:20.708430+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Banqueta Puff Redondo Estofado",
-        "preco_de": null,
-        "preco_por": 42.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLBU5192786125",
-      "loja": "mercadolivre",
-      "dado": [
-        "puff-redondo-estofado-banqueta-apoio-dos-pes-decorativo",
-        "MLBU5192786125"
-      ],
-      "msg": {
-        "id": 512142,
-        "canal": "ofertasdodia",
-        "texto": "💥\nBanqueta Puff Redondo Estofado\n✅\nPor: R$42,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/333nASk\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/FFQ0hsJaurfL4LNhPXMjW_ax6M4Hn0M0iYHwnox6JX8veVXQ-GfBvqNe87xT_NOso7gzVV4dq1OJtRw-sv6F-SIX27kq1a-GsYv93cC5TEW4A861MhmedS1rxtD-Xqtlv_ln-7dGGrr75yFeOHfqzlAc0kcz33wgwX9z6XsXMdLMr8KJ3PQjfZlBko0ecZN6RZUc34zWQ8yoYJ0PzLFTTKtZ2NP081HZ68Oa7nbba458v78J4hqdm434ovrq1GAldPbk4e37-dNGDog6Q7S-kaP3qi1hjJXFGDnlc7in1Bau-JwOdMhvj_SpgDH9Npvpv6kxtPfK9FhUB6uJ2DTuNg.jpg"
-      },
-      "quando": "2026-12-31T10:50:19.728686+00:00"
     },
     {
       "dados": {
@@ -536,6 +555,29 @@
     },
     {
       "dados": {
+        "nome": "Banqueta Puff Redondo Estofado",
+        "preco_de": null,
+        "preco_por": 42.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5192786125",
+      "loja": "mercadolivre",
+      "dado": [
+        "puff-redondo-estofado-banqueta-apoio-dos-pes-decorativo",
+        "MLBU5192786125"
+      ],
+      "msg": {
+        "id": 512142,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBanqueta Puff Redondo Estofado\n✅\nPor: R$42,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/333nASk\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/FFQ0hsJaurfL4LNhPXMjW_ax6M4Hn0M0iYHwnox6JX8veVXQ-GfBvqNe87xT_NOso7gzVV4dq1OJtRw-sv6F-SIX27kq1a-GsYv93cC5TEW4A861MhmedS1rxtD-Xqtlv_ln-7dGGrr75yFeOHfqzlAc0kcz33wgwX9z6XsXMdLMr8KJ3PQjfZlBko0ecZN6RZUc34zWQ8yoYJ0PzLFTTKtZ2NP081HZ68Oa7nbba458v78J4hqdm434ovrq1GAldPbk4e37-dNGDog6Q7S-kaP3qi1hjJXFGDnlc7in1Bau-JwOdMhvj_SpgDH9Npvpv6kxtPfK9FhUB6uJ2DTuNg.jpg"
+      },
+      "quando": "2026-12-31T10:50:19.728686+00:00"
+    },
+    {
+      "dados": {
         "nome": "Geladeira 458L Philco Inverter Duplex Inverse Titanium PRF45A 127V",
         "preco_de": 4450.0,
         "preco_por": 2879.0,
@@ -556,6 +598,46 @@
     },
     {
       "dados": {
+        "nome": "Bastão Antioxidante para Olhos Sallve 10g",
+        "preco_de": null,
+        "preco_por": 45.62,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0DG9VSY5X",
+      "loja": "amazon",
+      "dado": "B0DG9VSY5X",
+      "msg": {
+        "id": 512143,
+        "canal": "ofertasdodia",
+        "texto": "💥\nBastão Antioxidante para Olhos Sallve 10g\n✅\nPor: R$45,62\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B01UJCwHH\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/YB-ISJAIqybyDqSVqgWdgAOzzpt4sOherZXD93IIiF8D-MBM2kPSDgJCMW7_kGVr3wbVFxKmXy9vnC1KvOWuNY2s9cS1s_OvdWB8QonfOUiY29Ca6nER3InWFtVUOp5bmgBoEPnzNm8I_3qIOP3x0dQdvpMMYT7QBVW1IOK4NPysDbk32hL0lFQsntvu_J3Sxx6G8Nr4_NfN2UUyeJGSw03611WOi5wYV_Y1n9XNhRJ8SCHhN0UiWqgoWJEw8MGiIP7kKHmExyqgjnb2D3UKsvoxWJzkWvM8XWCrVI2pqtvp6Ei-1110S-fUzk7oUIT3QNFixFOA64QY4AGd1sGsRg.jpg"
+      },
+      "quando": "2026-12-31T11:00:23.447035+00:00"
+    },
+    {
+      "dados": {
+        "nome": "[RECORRÊNCIA] Kit Lenços Umedecidos Bepantol 192 unidades",
+        "preco_de": null,
+        "preco_por": 33.74,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B096KDKNNQ",
+      "loja": "amazon",
+      "dado": "B096KDKNNQ",
+      "msg": {
+        "id": 512146,
+        "canal": "ofertasdodia",
+        "texto": "💥\n[RECORRÊNCIA] Kit Lenços Umedecidos Bepantol 192 unidades\n✅\nPor: R$33,74\n🟢\nBom preço: perto do menor dos últimos 30 dias\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0cefa5Gz\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/MyEHxHgBxpSs_CLszBwHt8LK2nTi1vXFGchVKhKs2A3f7U9Z0nG2pcs5egOQYDifqktJsvomBXo3UI2qLYKPBE1l8BgjC2T1Emx0GDM2edSnjRsbHBldUJrOzaUPXE6JiThQn7hbPEJBGF4owrSZfKVeOt-V6VxwcynRvqORHKNM09S_TyIqHGwRGFjx-9i7kSvqTGCcI3nX42PbDYcqj6IZMivngHy70a_MGlbDKwmYf_kHE6wneQdurjn-cJjHQF4XkHvp_FuKyAmVWwZKhrN93L3ac6SeJi4LV-0bIZ485Ci8Sy9pSECmikBwMnxxR7MQhiKNDYDszpHRbqYkyQ.jpg"
+      },
+      "quando": "2026-12-31T11:00:23.447035+00:00"
+    },
+    {
+      "dados": {
         "nome": "Panela de Pressão Fast Cook Elgin – 110V 900W 4L",
         "preco_de": null,
         "preco_por": 297.0,
@@ -573,6 +655,29 @@
         "foto": "https://cdn1.telesco.pe/file/VMoSkS2NAX9o1lfXfEouQUkv8O1nKXslOvOwA1_n2OfZZMaToJKl3VXjBAKTXo7J4e1WarBv1Uyr4q-pzvyk149ECgLDJooKZNMc-L-XA6uz_bYcn1l0sd5tMVoeYSRZChIvc-3xw-DDwN2NYMW5pWthXFNJ7M0yWnZ8u4MIVexS6MQZry5qsIvgZJw8q7j2Byexej5wcztOX6Tswl0pdwWZQMey7MpWSd_yOUH3LOPetbVJvPEutuVl3KhMBRRCok-ql_PcBE-RanT_md2YiFVNs5UFdjHqRG4YB-NI7FadOqOF-py9OJKqrkUU0BpzVNUsQIokado6iby9CP2yMQ.jpg"
       },
       "quando": "2026-12-31T10:40:16.706462+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Geladeira Midea Duplex Cycle Defrost Inverter 410L MDRT554EVF501 110V",
+        "preco_de": null,
+        "preco_por": 2391.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58214690197",
+      "loja": "shopee",
+      "dado": [
+        "1617519379",
+        "58214690197"
+      ],
+      "msg": {
+        "id": 208345,
+        "canal": "grupodepromocoes1",
+        "texto": "MIDEA INOX COM 410L SAINDO NO PREÇO DA BRANCA\nGeladeira Midea Duplex Cycle Defrost Inverter 410L MDRT554EVF501 110V\nPor: R$ 2.391 no pix\n💥\nLoja Oficial da Shopee:\nhttps://s.shopee.com.br/Lq09Katsv?lp=aff\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/MxtUR9WkyIo-_FxMozDue0aPN6M2tL1juc38KVHZn7Eo5Bvmv_mYQS9ueqRTIH69ZCUIdWCR1x0BboUCFM92eNIKVppdsUMaDZXRAhWJnSconVPYN5d77kbSmeIzSYwd_EH14RKSTDkOeqgO8rcwbjQs0MPJVYyxttyhkppjBxr0M3mzKNlxW1JjM7r7IyuCRHyJld6fGYZ6Krq-YMX7o7cSnGmWSwsp6H8Fs61m-um7IsItSKeb5DmhFl_OpKKMZWYfZaieLQ_ATDQVwpBlDKDF6PikW0R3Pno5c4KEBWjX8nAQh-40g-1qrCaB88n6aOAtpOGZbgcApIv24eSGWg.jpg"
+      },
+      "quando": "2026-12-31T11:00:23.447035+00:00"
     },
     {
       "dados": {
@@ -705,7 +810,6 @@
     "ml:MLB-3937349311": "2026-12-27T14:10:20.617461+00:00",
     "ml:MLB64037971": "2026-12-28T04:50:19.912772+00:00",
     "ml:MLB26020155": "2026-12-30T10:10:28.001020+00:00",
-    "shopee:23397156123": "2026-12-24T11:00:28.214557+00:00",
     "ml:MLBU3780254973": "2026-12-24T11:20:27.664298+00:00",
     "amazon:B002BSJLE0": "2026-12-24T11:40:38.464104+00:00",
     "ml:MLB80304092": "2026-12-24T12:00:24.681007+00:00",
@@ -1094,7 +1198,8 @@
     "ml:MLB61082491": "2026-12-31T09:40:37.116544+00:00",
     "ml:MLB86000130": "2026-12-31T10:00:26.401240+00:00",
     "ml:MLB84128598": "2026-12-31T10:20:21.529009+00:00",
-    "ml:MLB55740999": "2026-12-31T10:40:16.706462+00:00"
+    "ml:MLB55740999": "2026-12-31T10:40:16.706462+00:00",
+    "ml:MLBU3971889508": "2026-12-31T11:00:23.447035+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -1117,11 +1222,11 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-31T10:40:16.706462+00:00",
+  "telegram_ultimo": "2026-12-31T11:00:23.447035+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
     "motivo": "desconectado",
-    "ultimo_teste": "2026-12-31T10:00:26.401240+00:00"
+    "ultimo_teste": "2026-12-31T11:00:23.447035+00:00"
   }
 }
