@@ -5,17 +5,17 @@
     "cuponomia": 13071,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161142,
+    "nerdofertas": 161143,
     "achadinhos": 58483,
     "ninjaofertas": 47005,
     "ofertasrelampago": 62031,
     "ofertasdodia": 512132,
     "cupomorg": 612,
     "tudonapromo": 116987,
-    "promodeal": 76831,
+    "promodeal": 76832,
     "grupotempromo": 242188,
     "grupodepromocoes1": 208328,
-    "lobaopromo": 234574
+    "lobaopromo": 234579
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -29,7 +29,6 @@
     "ml:MLB-4732710425": "2026-12-29T12:20:18.487502+00:00",
     "ml:MLBU3780282879": "2026-12-28T23:40:24.974396+00:00",
     "ml:MLB-4177720415": "2026-12-29T00:40:21.245163+00:00",
-    "amazon:B0B848NLKJ": "2026-12-24T04:00:24.314805+00:00",
     "ml:MLB-4276741825": "2026-12-24T04:50:22.724527+00:00",
     "shopee:58200253216": "2026-12-24T09:00:31.290163+00:00",
     "ml:MLB21425796": "2026-12-24T09:20:26.331163+00:00",
@@ -120,8 +119,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1771,
-      "aprovadas": 901,
+      "lidas": 1772,
+      "aprovadas": 902,
       "postadas": 7
     },
     "achadinhos": {
@@ -156,8 +155,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7095,
-      "aprovadas": 4165,
+      "lidas": 7096,
+      "aprovadas": 4166,
       "postadas": 41
     },
     "grupotempromo": {
@@ -174,8 +173,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10928,
-      "aprovadas": 5756,
+      "lidas": 10933,
+      "aprovadas": 5761,
       "postadas": 324
     }
   },
@@ -195,6 +194,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Mochila Térmica Grande Capacidade Trabalho e Escola",
+        "preco_de": 130.0,
+        "preco_por": 41.0,
+        "desconto": 68,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU4026793776",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-termica-grande-capacidade-para-trabalho-e-escola",
+        "MLBU4026793776"
+      ],
+      "msg": {
+        "id": 234579,
+        "canal": "lobaopromo",
+        "texto": "MOCHILA TÉRMICA PRA LEVAR A MARMITA\n🎒\nMochila Térmica Grande Capacidade Trabalho e Escola\n💵\nDe R$ 130 por R$ 41 (-68%)\n👉\nhttps://meli.la/274APvu",
+        "foto": "https://cdn1.telesco.pe/file/f0c-mzyhb86DCQhHuiwch3UHweTA3AUQHgYZT7VfkY5dV90VIHjeZWu7eP5yv1ezNarZ9gJ4Mu6PEr197E-zSDfA6-ZyTeH5CtEtN6QmSLkbNq1D3oAZlPJ8LOsZyZRIYNaMukgPA8btR49rCMyL4H2IkAypoZSPwPo_cUZ6KTFZC404gX473-3WHBGYOoYoK9tt_t0hX4UqBmcb5orjT77jgmgRJhcpSf5bsU10PCbmuei12BjpUkCvyk1jgLa77oSGkdkPqhGAicLRdWuZW3rZxCCT0VvvnyCEtppLELuko3aN_o_opbEkLufN-G7YqAf1gtN9GMcbcR4lX84Zew.jpg"
+      },
+      "quando": "2026-12-31T04:00:25.738469+00:00"
+    },
     {
       "dados": {
         "nome": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas Completa Reversível Soquetes Maleta",
@@ -355,6 +377,29 @@
         "foto": "https://cdn1.telesco.pe/file/OWtpgs1rAXH2mEH8gHb8twtDujPv203Ow_k-rdvw9a2ucOErzQPBJnLG5zfk57UNmAB1oKFD3TzHSpZmZaNh_rlcwEfagqz6qmzfsDN8iUHzLImNeZl4aKp_1Ka25HlzmFvRPigu9XwynbcVUo9H1OzPP9qDas_ZtF1S7eA-mH9_SZGvw58uLjMnFpInwIQSwG-4bYOI7guSoaRyRDfsepR_qYc04NjkHVbx_8XZjtc-D-WBuZqrpoqtFjYCPSZUuVcPMDDBvd72RxPjPDCoEl3dWTDjPdZrRmjyn2Xv_f9TXpSK3D3F4Qk-3ZCqtNaR-OTxJMdvedOjA5VUnZBj4g.jpg"
       },
       "quando": "2026-12-31T00:40:28.032216+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit Ferramentas Soquetes Multiuso 40 Peças",
+        "preco_de": 50.0,
+        "preco_por": 34.0,
+        "desconto": 32,
+        "cupom": "CHEGOUCUPOM30",
+        "descricao": null
+      },
+      "chave": "ml:MLBU3774404590",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-ferramentas-soquetes-multiuso-40-pecas-maleta-completa",
+        "MLBU3774404590"
+      ],
+      "msg": {
+        "id": 234578,
+        "canal": "lobaopromo",
+        "texto": "PRA NÃO FALTAR QUANDO VOCÊ PRECISAR\n🛠️\nKit Ferramentas Soquetes Multiuso 40 Peças\n💵\nDe R$ 50 por R$ 34 (-32%)\n🎟️\nCupom CHEGOUCUPOM30\n👉\nhttps://meli.la/2qCaAEh",
+        "foto": "https://cdn1.telesco.pe/file/FS49IEsvmy7rjRmvPQJIejoW9oBbmSzk5jY77D49e7d8-tgc_5-zXQ1uYnJoptIqPjJ8_SxJgzlakkm9pOkS3bYoY3zOqbd2DNvPS8qUnrkVhlLFBB0P_5ji23kspDBm1TuI5FtIe8w0SbCJt-p1tnO7ZU0a9SaZAnRMbM8bKJ-g9xkP_bdBcK17MHcGa4j02gZv7fGUv9K2O9Kx0IV6dB5kBNvcK6G_hh37VaikT4_ryWqKJzzbIiSYZnjmSwnCwh_3UEXK1M2v4jZBKjhkkpG3r_hhkXipoXgXADo4-LCl5cnzt2u4BO15JN7WubaCftiCDNR8nBl0KVYD6AbCSA.jpg"
+      },
+      "quando": "2026-12-31T04:00:25.738469+00:00"
     },
     {
       "dados": {
@@ -720,6 +765,29 @@
         "foto": "https://cdn1.telesco.pe/file/ewcCLSQMQlYH0P6UPnqoU48coIIfGwTELElCSBwy1lOnQrE03hNTAM0sxmi2ZXo7JEfQuRBbFXLhIrAE32LRqhKoLm42InKbZxKNghawvnjn-gnPIMrGzqUhv31blovrfXkFM8oEHOFpUo2MZApBN7YZ8mhObf6WWVTkFon6PaMlh4qvCavU42xMqbb9lh6UrfZdVR-sc-QaAC-_cGCZAVg4E7tnSsdRlwlOy-vYksj2ePTO_ihhsa9b3gV0gAyVz1nDt4fad4ts-_87eoljmn_YQ2XX0BNxF-UzGwp2zo5MxLneWFQ-CJBJrQ4QVm41EbQ46YF4g2KLmcfs8iG0aw.jpg"
       },
       "quando": "2026-12-30T22:10:22.027230+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Controle Joystick Sem Fio compatível com Nintendo Switch e Pc Branco",
+        "preco_de": null,
+        "preco_por": 129.9,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB86000130",
+      "loja": "mercadolivre",
+      "dado": [
+        "controle-joystick-sem-fio-compativel-com-nintendo-switch-v1-v2-oled-e-lite-e-conexao-para-pc-branco",
+        "MLB86000130"
+      ],
+      "msg": {
+        "id": 76832,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nControle Joystick Sem Fio compatível com Nintendo Switch e Pc Branco\nR$ 129,90\nhttps://meli.la/2hCarDP\nCONTROLE SEM FIO PRA JOGAR DO SOFÁ DO SEU JEITO\nÚltima quarta-feira do ano! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/F008K4NNpnWLJEasoqSe3i4uacXkJQHTQNY0aQWbh8TqoWSv-Br4La3gOilnGCshFxgZzxnTujOb9nSAkIPr9z7zwVq46yzTtinXINUyJsECYVLMaxXRbXTpyRGNpe__CiT85JpZCWEsY9v9IaOfXAYPuisea1LCFII0yjdeVO2fQScnfUN2-UO2Hqz4sbUfgbppI0onikpXo2Cc1GemkE1YKlWkmOkUCsxl2FTIQf3lzEFSwT2TTlMcYCwTaOv29RY_wYwPIkrt88P3aCI7jY3WyrEsL1netBloT2u52X8dtdB4jAKoGRoRlFpaRFVCEyKlTHnJCN6ou1n-BZYV4w.jpg"
+      },
+      "quando": "2026-12-31T04:00:25.738469+00:00"
     },
     {
       "dados": {
@@ -1367,6 +1435,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Calças Jeans Masculina Com Elastano Super Confortável",
+        "preco_de": 190.0,
+        "preco_por": 111.0,
+        "desconto": 42,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-4190196371",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-calcas-jeans-masculina-com-elastano-super-confortavel",
+        "MLB-4190196371"
+      ],
+      "msg": {
+        "id": 234576,
+        "canal": "lobaopromo",
+        "texto": "BOA PRA DANÇAR FORRÓ AGARRADINHO\n👖\nKit 3 Calças Jeans Masculina Com Elastano Super Confortável\n💵\nDe R$ 190 por R$ 111 (-42%)\n👉\nhttps://meli.la/1JLJQWN",
+        "foto": "https://cdn1.telesco.pe/file/v1EdPHWNmhWtdBMgvx05AbJM8yXYGMuKbOg1fW4Og5HysrIFKQ_nRGd388mXVejorXyOuSuiEdfsUoVK21PTO8VRu-N4kHLlAs7JXvHXqdObBU72VmS8C5pFG9VmDAmi8AM-ipTtoeidmzG0OFfblyq6sS77ecpBxY7YIU2He9nvAFwYUGMcBDjyElikUk9hiVo6cToTjm4lnJv46ealnvw8cM5GGxpWQOZcx8u-syHA0VX6K2gmyOtpSL4j4ZTP-9YqLitpjkTXk1LXu9P4C3sJk5Un9ELotT-XP7HfZm6E9cezuEKglCkBQwAARYIsfu23PCK91HaML6KK8kGWoA.jpg"
+      },
+      "quando": "2026-12-31T04:00:25.738469+00:00"
+    },
+    {
+      "dados": {
         "nome": "Creatina Integralmédica Hardcore 120 Caps",
         "preco_de": null,
         "preco_por": 29.5,
@@ -1783,6 +1874,29 @@
     },
     {
       "dados": {
+        "nome": "Kit 3 Samba Canção",
+        "preco_de": 50.0,
+        "preco_por": 36.0,
+        "desconto": 28,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-3280323716",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-samba-canco-de-liganete-cueca-short-malha-fria-pijama",
+        "MLB-3280323716"
+      ],
+      "msg": {
+        "id": 234575,
+        "canal": "lobaopromo",
+        "texto": "PRA DEIXAR BATER UM VENTINHO\n🩲\nKit 3 Samba Canção\n💵\nDe R$ 50 por R$ 36 (-28%)\n👉\nhttps://meli.la/2hQjG9d",
+        "foto": "https://cdn1.telesco.pe/file/b5rsKpXHpmyShixFyKuvQBY2Lk37Sp7AqUdpUa5t1JLHcSv2qCfHf36sFr1qNa84kkL_nuSKrr73ajG1b9G4tTSxxv1LDmKb4k2zkT2uhTDNfjwIqHtswRssr2N0mLH2deTj7dZiwgtkxc_fcly_CVpnltvOMvz3cEmTsXHNfIzVuUAqusOihsV7Sn19zQsKUSVVOSJEkfk55IXGIPF10SZzxpRlgc3D7_O_iEA39Yakl6ob2KX8C2EJyVY215nWuoiqjuwRlp4C9PPu1HuooqLnkowoUQWTnKgdaV9684-K_EeFmRQnF0noFMoT9ADggpskEy0ZrDo2ZThI8HQxNw.jpg"
+      },
+      "quando": "2026-12-31T04:00:25.738469+00:00"
+    },
+    {
+      "dados": {
         "nome": "Gel De Limpeza Facial Gl-01 Principia",
         "preco_de": 107.0,
         "preco_por": 75.0,
@@ -1980,7 +2094,6 @@
     "ml:MLB-4155152773": "2026-12-28T18:40:26.086492+00:00",
     "ml:MLB-3937349311": "2026-12-27T14:10:20.617461+00:00",
     "ml:MLB64037971": "2026-12-28T04:50:19.912772+00:00",
-    "amazon:B0B848NLKJ": "2026-12-24T04:00:24.314805+00:00",
     "ml:MLB-4276741825": "2026-12-24T04:50:22.724527+00:00",
     "shopee:58200253216": "2026-12-24T09:00:31.290163+00:00",
     "ml:MLB21425796": "2026-12-24T09:20:26.331163+00:00",
