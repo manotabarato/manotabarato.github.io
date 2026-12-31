@@ -5,17 +5,17 @@
     "cuponomia": 13071,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161159,
+    "nerdofertas": 161160,
     "achadinhos": 58483,
     "ninjaofertas": 47014,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 512647,
+    "ofertasdodia": 512653,
     "cupomorg": 612,
     "tudonapromo": 117042,
-    "promodeal": 77009,
+    "promodeal": 77011,
     "grupotempromo": 242243,
     "grupodepromocoes1": 208663,
-    "lobaopromo": 234711
+    "lobaopromo": 234713
   },
   "postados": {
     "ml:MLB-5532075156": "2026-12-29T13:40:20.936736+00:00",
@@ -78,8 +78,8 @@
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1787,
-      "aprovadas": 908,
+      "lidas": 1788,
+      "aprovadas": 909,
       "postadas": 7
     },
     "achadinhos": {
@@ -102,8 +102,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8969,
-      "aprovadas": 5346,
+      "lidas": 8975,
+      "aprovadas": 5351,
       "postadas": 238
     },
     "tudonapromo": {
@@ -114,8 +114,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7272,
-      "aprovadas": 4293,
+      "lidas": 7274,
+      "aprovadas": 4294,
       "postadas": 41
     },
     "grupotempromo": {
@@ -132,8 +132,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 11065,
-      "aprovadas": 5828,
+      "lidas": 11067,
+      "aprovadas": 5830,
       "postadas": 324
     }
   },
@@ -707,29 +707,6 @@
     },
     {
       "dados": {
-        "nome": "Calça Jeans Cargo Masculina Streetwear Preta",
-        "preco_de": null,
-        "preco_por": 66.99,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5307620900",
-      "loja": "mercadolivre",
-      "dado": [
-        "calca-jeans-cargo-masculina-streetwear-preta-mescla-34-ao-44",
-        "MLB-5307620900"
-      ],
-      "msg": {
-        "id": 77009,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nCalça Jeans Cargo Masculina Streetwear Preta\nR$ 66,99\nhttps://meli.la/1C5vNFt\nCALÇA CARGO PARA O DIA A DIA\nBora virar o ano com dinheiro no bolso? Confira cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/qrI6yGqkIq0R0PcJ7qsxiPYtMaLg4z4vQ63T1YiljbPxOO3u_NsTAwZNwaFaYUeNzfaJb6v7faco8qNDctJ7EDt6-gMC67808WyyhBLYwnknYjuOuqj42irtU0pF-dLDLZaPN3a5g4vTJA9huKavK8kLJ7MhKG_Vgk50hdql-Vy2vBWQT0DPndFrDgNZmtHYHlcu_JtyGsZXuF45ZNZ8n7swWwK1j8ijToCkBMpZxnA0qa6lTy5QE2eCHN9fHD6KTyGe9Rp3ddRGJVV1EPlHjbYUxPRXfvtGpvAqw_KJ6COoWOU9kYYf03NAMO-AJ2MZLKsxEhdeRndW0Si7o_9-Zg.jpg"
-      },
-      "quando": "2026-12-31T23:30:23.645840+00:00"
-    },
-    {
-      "dados": {
         "nome": "Câmera Esportiva 4k Wifi Capacete + 32gb + Bastão + Bateria Cor Preto",
         "preco_de": null,
         "preco_por": 199.99,
@@ -1006,26 +983,23 @@
     },
     {
       "dados": {
-        "nome": "Kit 5 Camisetas Térmica Masculina Manga Longa Dry Fit",
-        "preco_de": 250.0,
-        "preco_por": 100.0,
-        "desconto": 60,
+        "nome": "Mouse Pad Gamer Dragão Japones 90x40 mousepad gamer Extra Grande (Vermelho)",
+        "preco_de": null,
+        "preco_por": 42.0,
+        "desconto": null,
         "cupom": null,
         "descricao": null
       },
-      "chave": "ml:MLBU4384936161",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-5-camisetas-termica-masculina-manga-longa-dry-fit",
-        "MLBU4384936161"
-      ],
+      "chave": "amazon:B0CTTXDVKW",
+      "loja": "amazon",
+      "dado": "B0CTTXDVKW",
       "msg": {
-        "id": 512409,
+        "id": 512650,
         "canal": "ofertasdodia",
-        "texto": "💥\nKit 5 Camisetas Térmica Masculina Manga Longa Dry Fit\n❌\nDe: R$250,00\n✅\nPor: R$100,00\n🔻\n60% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2iEjHbd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/KPJyANRR1ARNQY4k-KEBMcMASCa9BwK7N8SIeuk8wCXkbiLEcUnfQCxrxlZMTKYtDmDn4a60KVtlFSHMIwEWRSIwRdU_v9Qg6A7V7tmQh3LMB9lyeukaQNl6RxWsBp7E_VS98vkXDbC-PvObsMPYs8Su2QJRlfdoZlTd-1RHXF42NSNX96ZFQSoGsL8Ohv7OkddF9KVth54tkPcbrksmC1ZUUW1xeO52LF3cYPzEsTht1_K7cmJTii1slErsONY5aWWmndmOkkpzf1eAyXWfFm047X-4WahhDVBEVYQK3BZtUB_YC11zIwEgGhrrhggOwtnpzPVnKebHawaUemxpUg.jpg"
+        "texto": "💥\nMouse Pad Gamer Dragão Japones 90x40 mousepad gamer Extra Grande (Vermelho)\n✅\nPor: R$42,00\n🟡\nPreço comum. Já esteve R$40,64 em dez\n🤏🏽\n[em até 2x sem juros]\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B0dj0x2fh\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/HDx8hA6yhuX-SrOeYjUuxqrGm5Psp67qRs9b1SoOjhBkfFeA8EJ1ZBJ_H_PlZs-YOfheIcp83W8ZDfLJphUyDS7ywwST-dB2il25XXKEwunhKkS-w1H3HF-9u_YzNxYN6ph5H1vIEsKOEMDnYdhBdYW3CVn71GcHdX8RuKU70vsLXLYf4gtcjQR0tmdmSQKCxa-xV81ClMybn_hu5PxZZ7sOKtT_urMl7A1D_57TgFDOUbADm0wZ92_yTpAhw3jYt5ZX3i779bKBKDFGmpn7M75UdxDLm9vpTvdm6OJXpOU7UhipEXgCeOjwBI4f-_xqfDx8Qo5tWNMFBwSxRq0nOg.jpg"
       },
-      "quando": "2026-12-31T17:40:19.453971+00:00"
+      "quando": "2026-12-31T23:40:21.930072+00:00"
     },
     {
       "dados": {
@@ -1649,6 +1623,29 @@
     },
     {
       "dados": {
+        "nome": "Espelho De Banheiro Decorativo Redondo 60cm C/ Alça De Couro",
+        "preco_de": 116.4,
+        "preco_por": 74.9,
+        "desconto": 36,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-1684396349",
+      "loja": "mercadolivre",
+      "dado": [
+        "espelho-de-banheiro-decorativo-redondo-60cm-c-alca-de-couro",
+        "MLB-1684396349"
+      ],
+      "msg": {
+        "id": 512651,
+        "canal": "ofertasdodia",
+        "texto": "💥\nEspelho De Banheiro Decorativo Redondo 60cm C/ Alça De Couro\n❌\nDe: R$116,40\n✅\nPor: R$74,90\n🔻\n36% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2C5Rktk\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/oKBkGqT5ynu-tPnQosnzWvL5n0-VnGpvgbBuGQ6KvJLaERHguRJ5_edCD3wVm414JmcOOFsy0aT2VkpGxZVN5VXcBzDor3BivYTOj44LphhAPZloIFcNfEMG9dYpQ5Mu84sBokacYzRh4JyL6-EmtKQ63-v7jm5UtulsGePL4IYbBl7NXBK30gXUj_Mlj7aakoLV-ihVTEhNCur8bRG755ExB0WZJjC4JGRT1dpQjMrRhtBbFHP2jo-i88GDHLHOhDAFJ8S9_WxE_moEPOSR3R9iT5W8X2rVgFWW5USrSfhDbb53GJCewDVPy1ZX8_fIryq0AOhPsMebOQ5_jrMfGQ.jpg"
+      },
+      "quando": "2026-12-31T23:40:21.930072+00:00"
+    },
+    {
+      "dados": {
         "nome": "Camiseta De Treino Sportstyle Under Armour",
         "preco_de": null,
         "preco_por": 69.0,
@@ -1887,6 +1884,29 @@
     },
     {
       "dados": {
+        "nome": "Calça Jeans Cargo Masculina",
+        "preco_de": 197.79,
+        "preco_por": 66.99,
+        "desconto": 66,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5307620900",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-jeans-cargo-masculina-streetwear-preta-mescla-34-ao-44",
+        "MLB-5307620900"
+      ],
+      "msg": {
+        "id": 234712,
+        "canal": "lobaopromo",
+        "texto": "PRA QUEM VIVE SEM LUGAR PRA GUARDAR O CELULAR\n👖\nCalça Jeans Cargo Masculina\n💵\nDe R$ 197,79 por R$ 66,99 (-66%)\n👉\nhttps://meli.la/1UxDq3t",
+        "foto": "https://cdn1.telesco.pe/file/SYXhpAZEW7uKz3ucoITkQwADSPYORaRM2z1GeJAl8ojSh0FGPeDfRXoCNI5f3FO9EaCxWGTB73A4LCRKGzbRfVFnd4sMHEHF1lt9a2MfAwN6pNu2lP74VHZsUuLunNUiGU9hCdEuWRJLLEnhfrljPv7ClwisBwiucHbSAzaz20XYyiqJrfCzyIs7wopTQX9_YcvzbwVgwV9UFN77ODLHSw_QSrnUoWAzL_qbxCir0cvVtJTWhb1792Vzh8LwzkMZdIQbVitycpKFVUf_WxGYrPSmhqM5bZLjIfy123So190RX5oFQ8j9IQgLtTccs87HFgXtqUhSNfTCI7nNgu_7Zw.jpg"
+      },
+      "quando": "2026-12-31T23:40:21.930072+00:00"
+    },
+    {
+      "dados": {
         "nome": "Caneta 3d Impressora Profissional + Refil + Cabo Usb",
         "preco_de": null,
         "preco_por": 139.9,
@@ -1907,6 +1927,26 @@
         "foto": "https://cdn4.telesco.pe/file/e3D8vM2qI6jeG0DE9Hofx54iMPgZIu7YmocbUeY_plbgqPfVGWxiqBIuN3mG6LnGzQ_8PIG-_P8xJxFaO7UwNwO7t67QBFKtS2CMIz44eyZYG8fzCQZVoOhyUebe1Ekp-j5tKRnpLZhPdeY1T1HOxKGRQt-9rE7Czs8JzEMmT42Rb5ysIaKbl36ZaoSaeVg77amphwM4-_5G6vHtNk302of0UOLb9u3EjnI458zR2EYGyqNbGQqhsiYCYw6mzxyrXx9R_CMgz7oCWfhPDVRd4jqVrWLX7nx3l8LYTvKb0MiTaUGSIj0ZwLlB7Qo1t2gFsc7FGAh46E6Kqy6WgUI3Vg.jpg"
       },
       "quando": "2026-12-31T23:30:23.645840+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Quatree Gourmet Ração para Gatos Castrados Delicias Do Mar 3kg",
+        "preco_de": null,
+        "preco_por": 26.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07SNTBCCK",
+      "loja": "amazon",
+      "dado": "B07SNTBCCK",
+      "msg": {
+        "id": 161160,
+        "canal": "nerdofertas",
+        "texto": "➡️\nQuatree Gourmet Ração para Gatos Castrados Delicias Do Mar 3kg\n✅\nR$ 26\n😱\n😱\n🛒\nhttps://link.amazon/B01enlDaA\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/fYfetObkZQcUhWobzZWHofzBlcWHZIfPosd_ujKOKhEWQv62nChPzPuqpUZpKfxrtZ9jyn8vcM1kfV6KCCrfcDvD1hrNhKQvsffrn6HPmRKiXgmtzgs546q4P_pFzzybRYN_lvomj2Hjp-upHsmADUkY92XmBQRPcCn2O70d7KGAqcx379tmUirEX9xT1WKAo0NveM1Y8GknKmpwRMGIepKyapaFMVuVliPiDkO51ZStRFeJpPtow_Pem-sU0hjvL88u8ntZTLjc_MdVUVqWlWWOeZL3zar72uRZBg00lW03REz0x-rKHQbMZfGg8C4YWJH_HWpGbdZvf3_4R4RCTg.jpg"
+      },
+      "quando": "2026-12-31T23:40:21.930072+00:00"
     }
   ],
   "fila_postados": [
@@ -2387,7 +2427,8 @@
     "shopee:23098130556": "2026-12-31T22:20:30.923013+00:00",
     "ml:MLBU4159226996": "2026-12-31T22:40:16.619432+00:00",
     "shopee:50166029331": "2026-12-31T23:00:19.771955+00:00",
-    "ml:MLB-5720730262": "2026-12-31T23:20:20.695477+00:00"
+    "ml:MLB-5720730262": "2026-12-31T23:20:20.695477+00:00",
+    "ml:MLBU3846640601": "2026-12-31T23:40:21.930072+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2410,7 +2451,7 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-31T23:20:20.695477+00:00",
+  "telegram_ultimo": "2026-12-31T23:40:21.930072+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
