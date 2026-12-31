@@ -1,6 +1,6 @@
 {
   "ultimo_id": {
-    "achadosdotb": 17123,
+    "achadosdotb": 17124,
     "canaltechofertas": 14559,
     "cuponomia": 13071,
     "promocoesamazon": 555,
@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 47014,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 512573,
+    "ofertasdodia": 512579,
     "cupomorg": 612,
     "tudonapromo": 117038,
-    "promodeal": 76991,
+    "promodeal": 76994,
     "grupotempromo": 242243,
-    "grupodepromocoes1": 208643,
-    "lobaopromo": 234706
+    "grupodepromocoes1": 208646,
+    "lobaopromo": 234707
   },
   "postados": {
     "ml:MLB-5532075156": "2026-12-29T13:40:20.936736+00:00",
@@ -74,7 +74,7 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2700,
+      "lidas": 2701,
       "aprovadas": 895,
       "postadas": 11
     },
@@ -104,8 +104,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8899,
-      "aprovadas": 5298,
+      "lidas": 8904,
+      "aprovadas": 5303,
       "postadas": 238
     },
     "tudonapromo": {
@@ -116,8 +116,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7254,
-      "aprovadas": 4280,
+      "lidas": 7257,
+      "aprovadas": 4282,
       "postadas": 41
     },
     "grupotempromo": {
@@ -128,13 +128,13 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 8516,
-      "aprovadas": 4646,
+      "lidas": 8519,
+      "aprovadas": 4649,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 11060,
+      "lidas": 11061,
       "aprovadas": 5826,
       "postadas": 324
     }
@@ -456,6 +456,29 @@
     },
     {
       "dados": {
+        "nome": "Tênis Kappa Zenit (3 cores)",
+        "preco_de": 139.9,
+        "preco_por": 78.9,
+        "desconto": 44,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5408593708",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-casual-kappa-zenit-masculino-unissex-conforto",
+        "MLB-5408593708"
+      ],
+      "msg": {
+        "id": 234705,
+        "canal": "lobaopromo",
+        "texto": "PRA VOCÊ QUE NÃO SABE QUE TÊNIS COMPRAR\n👟\nTênis Kappa Zenit (3 cores)\n💵\nDe R$ 139,90 por R$ 78,90 (-44%)\n👉\nhttps://meli.la/11gUyBJ",
+        "foto": "https://cdn1.telesco.pe/file/ilkIqy7NHIM-RaGohbRFmueiby6SFAHFO-HBksH7hf9jYNdh4C917f6kIJQO4nuLltP9b_U3GkkJ-HpybjdqKjgeV0Q6fkIgv9QhRBkxL64Yr6N9uVF3Zm5pRphydifhuqEaEwckb2-oA6lxs1BGop7CMu9beRqPscFN6EnCDEYfM_jva7ej5Zs41lbcRU9bo-VNzsbe42BtAggff_J5Du1qMadcWCG0ljOeYRJsCs6cyZukddgzK6zQDQuj-BkvUKj1clS_FzWl6H-pqPXv-jXbMLtFDyOzIchd9voTBwO1-yfstrt1YHYLay1MlQgs5WwkdTSzSnyOtNIKWPCwSQ.jpg"
+      },
+      "quando": "2026-12-31T21:40:15.419219+00:00"
+    },
+    {
+      "dados": {
         "nome": "Shorts Linho Masculino",
         "preco_de": 79.99,
         "preco_por": 23.19,
@@ -588,6 +611,29 @@
         "foto": "https://cdn1.telesco.pe/file/fDVb2uNjm7Lz2PpF6qzQFXdxEEJUMDvxvgefUacQGOSifQ3F5DWq1h7dzpeqZp0tm7MJtu4vAjdHjlGRk8ER69TSeY8ju_HLR1feVEaM-vm1Giw0PXEMCxsZPLUv179ejAMLXJhIn0SE2OojVTdD3oihA8Cq8BVD-T59hjyWt3oqWpHV9EOA88DaL1YsUeHp3CGokvf9zywE6YcONWrPB_ajDH9rO4vcHI9S_Acm5gIUgpEyqkwAbmlRkE8PV-nq7wXvHicvWTeHj831prinn9ccHgNYTO6T260x9lGFGnhcGUNHQdRJ1HI842QLvj6m7EuZTaAfics4Mx6rYAYTeQ.jpg"
       },
       "quando": "2026-12-31T20:10:41.475321+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Câmera Esportiva 4k Wifi Capacete + 32gb + Bastão + Bateria Cor Preto",
+        "preco_de": null,
+        "preco_por": 199.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB52959906",
+      "loja": "mercadolivre",
+      "dado": [
+        "camera-esportiva-4k-wifi-capacete-32gb-bastao-bateria-cor-preto",
+        "MLB52959906"
+      ],
+      "msg": {
+        "id": 76994,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nCâmera Esportiva 4k Wifi Capacete + 32gb + Bastão + Bateria Cor Preto\nR$ 199,99\nhttps://meli.la/1Zii5xf\nGRAVA A TRILHA DE CAPACETE NO RITMO DA AÇÃO\nBora virar o ano com dinheiro no bolso? Confira cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/UHOMxkhBhY579UXhvG4I0HJUZvETTfVFe7wO-UGSynFEc0N_3WcoFm8Rx5kr223hViaBT11z3g7WfqqXgmkQeNkYBVGIshWlvdJn6HyKpGHuMZVQJmanWKO5b_c2K2WcWm8mMyCqKHRMkuuiHzd23hEje7kxuX_7ReLlbIcCyrRn6uq7bJUm90UB2eGo54w0oNQ0ZePaSR-oHtE65WMgT3I6x1WKS66aZc_OcmeQSzoa2TOv3qQwSeZhiMHFnRw5bgDN14oDpwUxIGV2hjc1PPtM6dr31_Gj6Ah8U730T7SwvNB8sUdRWatzwOpMAXIUpnqxlBYnA-KlcqszclZS7g.jpg"
+      },
+      "quando": "2026-12-31T21:50:20.442628+00:00"
     },
     {
       "dados": {
@@ -1318,29 +1364,6 @@
     },
     {
       "dados": {
-        "nome": "Rastreador GPS Veicular 4G com App em Tempo Real",
-        "preco_de": 188.0,
-        "preco_por": 62.0,
-        "desconto": 67,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB63990262",
-      "loja": "mercadolivre",
-      "dado": [
-        "rastreador-gps-veicular-4g-com-app-em-tempo-real-ideal-para-frotas-carro-moto-caminhao-e-veiculos-eletricos",
-        "MLB63990262"
-      ],
-      "msg": {
-        "id": 512334,
-        "canal": "ofertasdodia",
-        "texto": "💥\nRastreador GPS Veicular 4G com App em Tempo Real\n❌\nDe: R$188,00\n✅\nPor: R$62,00\n🔻\n67% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2wuCCvU\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/LhyiEFDvTJwpaO2_ACU6hZdR6J1KDgL-ZTeWByXK2Nwv_eHZoTdUE6WudW0LsCGNSuqmKeSrUU3k_vSPft2DECUOl9B512JwFw9cfm8GpHv28X2hBR2PiBgeXVU4cyKCg6hLsxjFvRQIPZchC9Qd1lF_VRx1WC-WKJtXUxyg9ueJHGfA5-1uN8Wuuq25H8GV8Csc3UHjoDBnkB56BFHJsH9bdDUHtmChs3pOdiIN-qRRGSFPyuonQIZmvAglI02gX95QfU10aNUx6ioNu_9sp-aIEle3SlrP58A52FEQdbrDFPHxs6oNuUb-U-b3qNgyMw64ptImuC08PmLVYoUswQ.jpg"
-      },
-      "quando": "2026-12-31T15:40:24.475322+00:00"
-    },
-    {
-      "dados": {
         "nome": "Monitor Gamer Samsung Odyssey G5 27\" QHD 165Hz Curvo",
         "preco_de": 1299.0,
         "preco_por": 978.0,
@@ -1381,29 +1404,6 @@
         "foto": "https://cdn1.telesco.pe/file/QqqmgipjtWdQsmX_6PLTH2YQ128hWfvxU3YMdhxJaD237P-xlgMiBbfFhcVr4X7so_m8gX_vJydjmZb4UaYv27kqF8Ge3psts12LlzszEtU-vxNu52uBZdhq9ET3BgOd1WwRppdWqgH_6batQywAks9jdr7xCjoVcx7SnyUON-zgvkq_2l7juHR92EvL2SEwlbGqqEwCu21mOv__rdsWQkPmVYSJmqXZlBoTbkoRmAGMEBN7dDV3xU2OoCi2xy-ny8ZeQgyr5kd-QGPURw6ZudJjSfy_l8iZ1kry91Pw13rWNB9zIWcu3yIqSrwjbZ0KxL_OJRlexKMgEov-979JkQ.jpg"
       },
       "quando": "2026-12-31T19:30:17.454406+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jaqueta Corta Vento Feminina",
-        "preco_de": 60.0,
-        "preco_por": 29.0,
-        "desconto": 52,
-        "cupom": "MELIOFERTAS35",
-        "descricao": null
-      },
-      "chave": "ml:MLBU4616386329",
-      "loja": "mercadolivre",
-      "dado": [
-        "jaqueta-corta-vento-feminina-fitness-esportiva-ziper-leve",
-        "MLBU4616386329"
-      ],
-      "msg": {
-        "id": 208533,
-        "canal": "grupodepromocoes1",
-        "texto": "TÁ DADO MENINAS\nJaqueta Corta Vento Feminina\nde R$ 60 por R$ 29 À vista\n💥\nUse o cupom:\nMELIOFERTAS35\n⚠️\nLoja oficial no ML:\nhttps://meli.la/2KtdXDV\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/IMzaQ6XH2qJUzpGObvgYVaEGUJvJHCiwxQ6Rm1MulyNt7EOeStvjxR4XEfK81Xq72lBVuXswhH_E6lqvf9HyHgxXJJzBQaKsmtVc1DJaBpweZ4kCQ-NA2o7SGbta-0DHdTh6f82l5NOIhFNu76ppJp5jSm7iEJwMSL_foJa1esJH8QQC1BXH5K4K56YXk8l1ndvbVnsBenKk9fUWKFq6qlQt7bThafzP1DIQfopo9uq1ViWZuWVfHvc_3yTmqctCKiSt8GggZS1GM2HUqtxwSnuL7HZwzyQU1Qmfi_HVnPbZoiDB0YYk0GHLtJjfX0JFkVkCmj3lg0IkqRySoJDw_g.jpg"
-      },
-      "quando": "2026-12-31T15:40:24.475322+00:00"
     },
     {
       "dados": {
@@ -1448,29 +1448,6 @@
         "canal": "ofertasdodia",
         "texto": "💥\nRelógio Casio Masculino Vintage Digital Preto Quadrado F-94WA-8\n✅\nPor: R$103,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/194Hy9n\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/So3Mt7ccMszv33dTzSqDGse5y5K1kGF2-MejTfP70CMd7b3kjebCk9PfusODLa3svRyPLxqkCgeG88vUnmX4ZLR-C_uBJE0DlkUY4POJOMRPXflXaXIbI6ZIGMKHZ2FA9gg_BbcyvT7jaSbSvnfOu83ww0Xk_baGOigkoFom9KrBmSG2V_YCRyxu9OeM7_nuGoxlIZEIoWX-abuCl2-1cAxLzy-AyifyLpi_BgGJNqHf8q5awWlW76Gk07-OjrXDoMQPIj1_rRLNyWeilRlnTR1brLPYhFzmBAm8dTjxZHZZCr57pggdzR3lY9dj3zNXg6SpRMB5yjYgcQzXmiGJPQ.jpg"
-      },
-      "quando": "2026-12-31T21:40:15.419219+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Tênis Kappa Zenit (3 cores)",
-        "preco_de": 139.9,
-        "preco_por": 78.9,
-        "desconto": 44,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB-5408593708",
-      "loja": "mercadolivre",
-      "dado": [
-        "tnis-casual-kappa-zenit-masculino-unissex-conforto",
-        "MLB-5408593708"
-      ],
-      "msg": {
-        "id": 234705,
-        "canal": "lobaopromo",
-        "texto": "PRA VOCÊ QUE NÃO SABE QUE TÊNIS COMPRAR\n👟\nTênis Kappa Zenit (3 cores)\n💵\nDe R$ 139,90 por R$ 78,90 (-44%)\n👉\nhttps://meli.la/11gUyBJ",
-        "foto": "https://cdn1.telesco.pe/file/ilkIqy7NHIM-RaGohbRFmueiby6SFAHFO-HBksH7hf9jYNdh4C917f6kIJQO4nuLltP9b_U3GkkJ-HpybjdqKjgeV0Q6fkIgv9QhRBkxL64Yr6N9uVF3Zm5pRphydifhuqEaEwckb2-oA6lxs1BGop7CMu9beRqPscFN6EnCDEYfM_jva7ej5Zs41lbcRU9bo-VNzsbe42BtAggff_J5Du1qMadcWCG0ljOeYRJsCs6cyZukddgzK6zQDQuj-BkvUKj1clS_FzWl6H-pqPXv-jXbMLtFDyOzIchd9voTBwO1-yfstrt1YHYLay1MlQgs5WwkdTSzSnyOtNIKWPCwSQ.jpg"
       },
       "quando": "2026-12-31T21:40:15.419219+00:00"
     },
@@ -1694,23 +1671,26 @@
     },
     {
       "dados": {
-        "nome": "JBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto",
-        "preco_de": 199.0,
-        "preco_por": 141.0,
-        "desconto": 29,
+        "nome": "Kit 3 Shorts Alfaiataria Feminino Moda Luxo Com Cinto Brinde",
+        "preco_de": 102.0,
+        "preco_por": 61.0,
+        "desconto": 40,
         "cupom": null,
         "descricao": null
       },
-      "chave": "amazon:B0GP36NXCM",
-      "loja": "amazon",
-      "dado": "B0GP36NXCM",
+      "chave": "ml:MLB-6512920592",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-3-shorts-alfaiataria-feminino-moda-luxo-com-cinto-brinde",
+        "MLB-6512920592"
+      ],
       "msg": {
-        "id": 512332,
+        "id": 512576,
         "canal": "ofertasdodia",
-        "texto": "💥\nJBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto\n❌\nDe: R$199,00\n🟡\nPreço comum. Já esteve R$141,00 em nov\n✅\nPor: R$159,83\n🔻\n20% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B02s9BwWd\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/jaR3Jo_j4cWavOkkV426i0jbx500DX6a-JDaNtLndvtU5Q8xL1YwaGjSNVqyr13PSzLeAH7QxS0vSTJa8nQQExncARdx96ivUWPvU5D_nKqJL7sFClc5mcQ9IYA3EV_H9VLVsG3STuziD-lGHTpIi0_fogKJYz9tEIFuzMVB54oRhiQS8U_7RYEI5THsw2InoBiFzR1TfULQmlKZebSWOfIzgzjBwlJ7-tdOxsFTjbMVFtQGHLiCD2Mw4EB-j5hQLcA8nH7lc7BOQQ5Xw0Mng8CU5xRn-6PYuokEeACs1stt-hcxu3JItO8K4S3Cws9jethjl-0VjshzTb76I9ggVw.jpg"
+        "texto": "💥\nKit 3 Shorts Alfaiataria Feminino Moda Luxo Com Cinto Brinde\n❌\nDe: R$102,00\n🟡\nPreço comum. Já esteve R$61,00 em dez\n✅\nPor: R$79,00\n🔻\n23% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1YCADvq\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ReDx9VqQBXEXoQUAKMwKYVDElufkl1YdFuF1ztf96wWTF0Mi_A8BNdHthijBjR6sfv_pAvVG2_OtrK59HUIkxMEv1rvSqJ8Zvtk7NBe_KrehhkYT08qQ1gE6xRi20a5PGKNJxyCnSUjNc1Qy0gza8P6cgWTm6cLrwMcvS-ac9iM3RjSO5TDJIzfCfjSpe77xUsh1wCsiNTxCLi4g1FBxSjH5R7vPRNl8bBNzrD2ocAfyoqJ7uzvnwnAr6cQl4BUxCKGA6rR34C30D6SruznfNTCgxR-SpUEBqT4vJ0CSS0cRnoYMl36avNnoQWfoZYgF_U02EEOP0ZbJHB7G5hDRNw.jpg"
       },
-      "quando": "2026-12-31T15:40:24.475322+00:00"
+      "quando": "2026-12-31T21:50:20.442628+00:00"
     },
     {
       "dados": {
@@ -1757,6 +1737,29 @@
     },
     {
       "dados": {
+        "nome": "Saída De Praia Saia Em Tricô Com Cordão Lateral",
+        "preco_de": 39.0,
+        "preco_por": 24.0,
+        "desconto": 38,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3924740738",
+      "loja": "mercadolivre",
+      "dado": [
+        "saida-de-praia-saia-em-trico-com-cordao-lateral",
+        "MLBU3924740738"
+      ],
+      "msg": {
+        "id": 512577,
+        "canal": "ofertasdodia",
+        "texto": "💥\nSaída De Praia Saia Em Tricô Com Cordão Lateral\n❌\nDe: R$39,00\n✅\nPor: R$24,00\n🔻\n38% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1J4vtMo\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/t_BXV1CWsmiZIAW19d8gXMxV4PU6pJh-I-bF-WK1o2oWpZblTIKiS7m1taQ2ZjAKf9PA7PPBABayLzo5b5pLq4EHzfLLHlvhkuVtX1ktEG81PhOEcquqvMUNeN_6n0IZxpmTIGNUNis-ZfnJ1Sbt6B5m76XVYtNaZ3wXHaizFaqkEegUkv-1EadEQrpunvRGFu18PMOAid_VQfZOCEo6QMrx2-HRUcYnkqFM03APkhEDdy1CKFLN57GRA9X2nmYe01BRdcgDylwBV4JTvlfG8-ApL_juGHH3OSW7BS73rMOLIx9nEvHqIUCjQRSsSmtDZNp7VJ3FE6mm02TkrCxVVQ.jpg"
+      },
+      "quando": "2026-12-31T21:50:20.442628+00:00"
+    },
+    {
+      "dados": {
         "nome": "Papel De Parede Linho Bege Autocolante Adesivo Lavável 5mts",
         "preco_de": 35.0,
         "preco_por": 22.0,
@@ -1771,12 +1774,12 @@
         "MLBU5752361552"
       ],
       "msg": {
-        "id": 512573,
-        "canal": "ofertasdodia",
-        "texto": "💥\nPapel De Parede Linho Bege Autocolante Adesivo Lavável 5mts\n❌\nDe: R$35,00\n✅\nPor: R$22,00\n🔻\n37% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2E4apG9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/SV8KZKZ8X1poPa0oXsUNLiwxi53XzBdtYcWQs-A3SIjbKEdDuOvevlSUGNEPxGc7VC_X0S4euixxGyvJjg2UlkNXjge6PCzvTh6oqWv-zBdJeqrwrQ_NlP7cnqb0yKrjOoh0wl7DMG9XYVQLw3vKz8SWElco9f6rtPf5VUKQfvtjZD72DCh3LJv1lclJrR8p9Kq9tR-JBaXiQ4TkumhJfjcv4mXodFSu657Vx0WmApAjCpZpN8xSiQQjzTeIK0nwm_Ho6xkdTbWxspDwOZy5SkgUikSiURJ6iJZE4y5cSIvUuibfebmF0GQ9OxLbqSvu0YsBpmBz2NdvM-WfJEDsOg.jpg"
+        "id": 208644,
+        "canal": "grupodepromocoes1",
+        "texto": "RENOVE A SALA SEM QUEBRA-QUEBRA\nPapel De Parede Linho Bege Autocolante Adesivo Lavável 5mts\nDe: R$ 35 Por: R$ 22 À vista\n💥\nLoja verificada no ML:\nhttps://meli.la/1QMQpcB\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/N1zg82Prf_JJKOrXcHndbMLrQrOMeBAYmecZvZ0yd0HSL-U7KQML2YTm1qgCU3CTHzUKqSNxce0IIFQZwMYYRDeV5XQMnA3KTp-n77PXFaVMnym7hi0vJDpA30sKU67-0En841Riqy2U_VMezQ8ghbj1BiX7DbX2MeffSUF3K_1Xqavol2gCWUSftsHmwxoEbONdmx_n_5yT50C0VbEO9f16Gn12Xv8Nq_aSQ0JxlrQuKklm_KmIf6FHPcjZT_YUgWlgLaevlGsvW6CJj92b5rO-VyYiO8J0PZT2CPnLoRm6zl0PExnJM4K2UZBZeY5ea1Pdh9evBq0gzPL6Rbft5Q.jpg"
       },
-      "quando": "2026-12-31T21:40:15.419219+00:00"
+      "quando": "2026-12-31T21:50:20.442628+00:00"
     },
     {
       "dados": {
@@ -1817,6 +1820,29 @@
         "foto": "https://cdn1.telesco.pe/file/KETOqUBlFDUylHZ_uquyR9Ur0sBI2YkcY6670uWVQaJKE0HhTJZJABB5YDVyZtWyv4HZ7g_Y5rEXO2Z_Vpd2-oClt9b4jXHgFH76gNuYQEWpL0gEVd6dtXLYvFIubVGLrx-WubtKlCd2WIas3o12cw0NqggWikZQfE0hqoVEnBe776U_3DPKIWjarOvRxHLAYsK_0CZudmsy_7gHMz2gNC-XrGRZaM1Io7F4D2YQvnvCeqh3E8SLtybYf3G9Hl3CTsmskA4fuzAIiNiy4fgRgPVbHsbAIfIRxVfOZN-2ADtl8sXzC0pdPWm4YIjcQs0iM0BN8pMXzX5uYExaEHKzzg.jpg"
       },
       "quando": "2026-12-31T20:50:25.073474+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Conjunto 3 Bowls De Inox Com Tampas Plásticas Cozinha Tigela",
+        "preco_de": 78.0,
+        "preco_por": 54.0,
+        "desconto": 31,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU5374588197",
+      "loja": "mercadolivre",
+      "dado": [
+        "conjunto-3-bowls-de-inox-com-tampas-plasticas-cozinha-tigela",
+        "MLBU5374588197"
+      ],
+      "msg": {
+        "id": 208646,
+        "canal": "grupodepromocoes1",
+        "texto": "COZINHA ORGANIZADA? ESSES BOWLS RESOLVEM\nConjunto 3 Bowls De Inox Com Tampas Plásticas Cozinha Tigela\nde R$ 78 por R$ 54 à vista\n💥\nLoja verificada no ML:\nhttps://meli.la/1moW18G\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/DlMWmJTBZx7wkmptXa_kzaBWvF50xGlaGrib0PWWfPdrd-e3xfnK8D5ee0C9ClbotUbBZ5DMDTrXdMPiaGHuRj8Dm7EP90FaWPUKQRXckWxGe79rCmX0Ilx1FRLZQ_9HHf_cJcVKIvksM3cld11oBM54tHtpMBiXshQCsRbwS4feT7k6a6Y6YuQmoPUnND5dqx3Ra907xK70rOmoUB7Lq88Hva9eQloXKNjh5XZ8EO2TPUN_5dKIGKQW0d9IWz0VtWgSfx3giSqKavfSbfBTFHr01ANAlPjZ3hhe15gPs1xh6PwDZL5HVy8eUJqfL0NTZejDxnGFLGC2HqvOwNmCrg.jpg"
+      },
+      "quando": "2026-12-31T21:50:20.442628+00:00"
     },
     {
       "dados": {
@@ -1918,29 +1944,6 @@
         "canal": "ofertasdodia",
         "texto": "💥\nProtetor Solar Corporal em Loção Neutrogena Sun Fresh, FPS 50, 200ml\n❌\nDe: R$89,99\n✅\nPor: R$54,44\n🔻\n40% de desconto\n🏪\nLoja:\n#Amazon\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://link.amazon/B08eHsCgo\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
         "foto": "https://cdn1.telesco.pe/file/HYnMyr6-8ydntQIDQVHqCLZP89PomlfwwbOJkNE8J2446VN5_Ih6_470Sg6sOBwdnGv2weACaVhreE8dAKT6dgePmvGePiz2GUrAZd4UAb9pqoosG2mxS0gdsbHSmt1T9a47fGQ13qxpAkN1sSEXr10K6JfrjcDLO23wDXTi015VSSeZgX6tsY5fQFNKDfMZeKwLjwr9jyW_9ugA4RzjtApev4Lf9bA30DaUYj9gG_wtlKd96i7OCdshDq7T5LdlPc1Qs4IPc7PynoxTZ0-RNXpp2Gh1DljLOMck9DH0IuboBF_8A097-Lj7hBRG8zwpmE9Zc92JV9wyPK7OX4bThg.jpg"
-      },
-      "quando": "2026-12-31T20:40:24.345950+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit SOS Cachos Kids Hidratação com Gelatina e Creme Multifuncional 5 em 1",
-        "preco_de": 110.77,
-        "preco_por": 78.65,
-        "desconto": 29,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:58204153453",
-      "loja": "shopee",
-      "dado": [
-        "616222685",
-        "58204153453"
-      ],
-      "msg": {
-        "id": 512526,
-        "canal": "ofertasdodia",
-        "texto": "💥\nKit SOS Cachos Kids Hidratação com Gelatina e Creme Multifuncional 5 em 1\n❌\nDe: R$110,77\n✅\nPor: R$78,65\n🔻\n29% de desconto\n🏪\nLoja:\n#Shopee\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://s.shopee.com.br/40jJ99pi9Y?lp=aff\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
-        "foto": "https://cdn1.telesco.pe/file/j1etLbPT-d0T5eMnZ5cA9TYn1vIyzWjL7WMEgVcIP_bMc4xjntQAfwyRKI6rUuHe51InM8X1th1CbXNCe2FiEKjoAqkS9w04-d3Y0OA_flpDrwMgrvEDJD9TBBx7nJC1lP9XE46l2rmdxi9FsnKW0Z7hdCgIMkEXo4ZNErzUpoFFULYoVM3XzIeTQCsiDo9LgEvzGeZ5XLVudyzVTjaJAL7L9duy61miOEtfCmJg_SrwA5UVam8407dGx39wtIqQQhB92hbEMf6UUbNZ6B5ljMLf0bxv4ILNxV9q5Mq5PZU1rbydS8Pi4P-7OhgmfFj5zucifEOpEkZM3mmy-uq02Q.jpg"
       },
       "quando": "2026-12-31T20:40:24.345950+00:00"
     }
