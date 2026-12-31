@@ -9,13 +9,13 @@
     "achadinhos": 58483,
     "ninjaofertas": 46997,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 512109,
+    "ofertasdodia": 512114,
     "cupomorg": 612,
     "tudonapromo": 116987,
-    "promodeal": 76815,
+    "promodeal": 76816,
     "grupotempromo": 242188,
     "grupodepromocoes1": 208327,
-    "lobaopromo": 234507
+    "lobaopromo": 234512
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -30,7 +30,6 @@
     "ml:MLB-4732710425": "2026-12-29T12:20:18.487502+00:00",
     "ml:MLBU3780282879": "2026-12-28T23:40:24.974396+00:00",
     "ml:MLB-4177720415": "2026-12-29T00:40:21.245163+00:00",
-    "ml:MLBU6078652976": "2026-12-24T01:20:24.152298+00:00",
     "ml:MLB-3937349311": "2026-12-24T01:40:21.425440+00:00",
     "ml:MLB-4152617385": "2026-12-24T02:00:21.687531+00:00",
     "ml:MLB64037971": "2026-12-24T02:20:38.436815+00:00",
@@ -152,8 +151,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 8490,
-      "aprovadas": 5036,
+      "lidas": 8493,
+      "aprovadas": 5037,
       "postadas": 238
     },
     "tudonapromo": {
@@ -164,8 +163,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7079,
-      "aprovadas": 4156,
+      "lidas": 7080,
+      "aprovadas": 4157,
       "postadas": 41
     },
     "grupotempromo": {
@@ -182,8 +181,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10861,
-      "aprovadas": 5715,
+      "lidas": 10866,
+      "aprovadas": 5718,
       "postadas": 324
     }
   },
@@ -203,29 +202,6 @@
     }
   ],
   "reserva": [
-    {
-      "dados": {
-        "nome": "Whey Fort 3w Cookies & Cream 900g Vitafor",
-        "preco_de": 373.0,
-        "preco_por": 176.0,
-        "desconto": 53,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB26683686",
-      "loja": "mercadolivre",
-      "dado": [
-        "whey-fort-3w-cookies-cream-900g-vitafor",
-        "MLB26683686"
-      ],
-      "msg": {
-        "id": 234506,
-        "canal": "lobaopromo",
-        "texto": "GOSTOSIN ESSE AQUI\n💪\nWhey Fort 3w Cookies & Cream 900g Vitafor\n💵\nDe R$ 373 por R$ 176 (-53%)\n👉\nhttps://meli.la/1AfYKYE",
-        "foto": "https://cdn1.telesco.pe/file/kOl6S45sPpebfcFxm52PgrXCSEA0pb0R__gcTcsDwfKxnLLlwK_ckI6OHGCcSZF86uR8K-4XC5XU2FigCRjocmSWNluQhxiwZLwFGSWGGLkFuY-GmwsZXbNQfB4XAWuSNW8nNtjjnz3tm86_jvWznN_ZSsMHJH7FFkyjxjYBrRDbyAwSGvnhMwn6y2Ju1GQny8Cfkg1d_0pL607w3EG5dU0rDWOx_GLVvpnEBuce1upvx9w_hF6g2Amx-qFkaDWFCVS8lrus63s5T4ArGItL2c6bZ0N5t4qAM7Evg40PPzXVreTXxy6EuUvdgkwxNUcG_cNI2XIXgX8x_6AH9vpG4w.jpg"
-      },
-      "quando": "2026-12-31T01:00:22.942028+00:00"
-    },
     {
       "dados": {
         "nome": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas Completa Reversível Soquetes Maleta",
@@ -271,6 +247,29 @@
         "foto": "https://cdn1.telesco.pe/file/GOkRpXIfakJW507gbHu1MBkr2a6rP6cRV6CyaH8JhQw74GL89L49MeWuAznnJ0n2FUzb1B2bSBXkDMDxF_y5213AbmR5tX6X3eMhnikiY3Bptu0i2o6wLlt3ahVx9Jfyr89CH2VpUJAKXlR1XlQIsdsm3D7zGH-FA9yNr91O5AD1qQM0zLx1gc-ThNtFvGkczA32bydvbCYUWcVQrLcI0yu2Oc76TgsSuMN9emzS_SMvpdKDic7HCFqRXrx03S1eoB84XMoHK7bM6ikVxKb7zqCMoSYGKxMLiikDWKP4BQqOkXyiu2bqkOFgl9RyuCc7RmSvKWCCVdyJp0w2wN0I-A.jpg"
       },
       "quando": "2026-12-30T22:40:25.058135+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Whey Fort 3w Cookies & Cream 900g Vitafor",
+        "preco_de": 373.0,
+        "preco_por": 176.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB26683686",
+      "loja": "mercadolivre",
+      "dado": [
+        "whey-fort-3w-cookies-cream-900g-vitafor",
+        "MLB26683686"
+      ],
+      "msg": {
+        "id": 234506,
+        "canal": "lobaopromo",
+        "texto": "GOSTOSIN ESSE AQUI\n💪\nWhey Fort 3w Cookies & Cream 900g Vitafor\n💵\nDe R$ 373 por R$ 176 (-53%)\n👉\nhttps://meli.la/1AfYKYE",
+        "foto": "https://cdn1.telesco.pe/file/kOl6S45sPpebfcFxm52PgrXCSEA0pb0R__gcTcsDwfKxnLLlwK_ckI6OHGCcSZF86uR8K-4XC5XU2FigCRjocmSWNluQhxiwZLwFGSWGGLkFuY-GmwsZXbNQfB4XAWuSNW8nNtjjnz3tm86_jvWznN_ZSsMHJH7FFkyjxjYBrRDbyAwSGvnhMwn6y2Ju1GQny8Cfkg1d_0pL607w3EG5dU0rDWOx_GLVvpnEBuce1upvx9w_hF6g2Amx-qFkaDWFCVS8lrus63s5T4ArGItL2c6bZ0N5t4qAM7Evg40PPzXVreTXxy6EuUvdgkwxNUcG_cNI2XIXgX8x_6AH9vpG4w.jpg"
+      },
+      "quando": "2026-12-31T01:00:22.942028+00:00"
     },
     {
       "dados": {
@@ -866,29 +865,6 @@
     },
     {
       "dados": {
-        "nome": "Kit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio",
-        "preco_de": 119.0,
-        "preco_por": 50.0,
-        "desconto": 58,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB62415028",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-2-refletores-led-600w-quantacore-branco-frio-ip67-aluminio",
-        "MLB62415028"
-      ],
-      "msg": {
-        "id": 208321,
-        "canal": "grupodepromocoes1",
-        "texto": "ILUMINAÇÃO PRA GRANDES ÁREAS\nKit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio\n❌\nDe R$ 119\n🔥\nPor R$ 50\nLoja Oficial no ML:\nhttps://meli.la/1GvWNHm\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn1.telesco.pe/file/MKA593jxO3aoal955UV3Rwt-AV0GcZa8412STAFJ0fv9Sk8JnTuFfRFxol4sDvo3OifPkYTZVhs6tYX7GKeDaCPvtrJ3NFqDsBl5LWmlb9r1j3kPbu3QFc3VSuksxxmdG0GryW-7UbG7tbLi708baxo9d9V2Kd2EWAVw4eOJXbeNYzZCnG12VpaNU9iiWyupIK4mfm7fBt637YiYGazHSAzQSZNISkuN1CrEQToPO_jxi6nSGhZ44MOCFvNwKCnx114J7cqM1zT00Y9-IUnQ7jwyeNWQ5yuIlIO1phNqJNOS0rNnHGMzsMei2kDNRRUAwIEnE9C4WPLeyyTIuPaTRA.jpg"
-      },
-      "quando": "2026-12-31T01:00:22.942028+00:00"
-    },
-    {
-      "dados": {
         "nome": "Cadeira gamer e escritório x-ray fit com led rgb",
         "preco_de": 1000.0,
         "preco_por": 588.0,
@@ -909,6 +885,29 @@
         "foto": "https://cdn1.telesco.pe/file/TOlE5G58dzQcfVXx-bltb_O_AwCxncfcYabKwB-vkz-nF25crTs0DhIh7PZ3QbFRvFwpOQi_-Tyxo7epzgmNrFQfoqQd1V7BGQzjiNPNX4RVVUiLFAAmWG3cLVKpHWelemWRNp06vF53XL3DFmEtuIvqqYYg6Z2ung1YuMTBJmA3kw8f_38P2XUknpOhtHbGwUksCgNQxzaBmTqy5NBDw73m7QIl5wqkA_SG0PvOTHAiKTeG42ytn1Y3fAz_ONXxOlBfEX__pOJv88yhKkwq8M5mgcZlWvVazFCBpU2fUndp8CrC9BquykkUszGdbQti8xc7Kfehhi7rtcUHXl9AxA.jpg"
       },
       "quando": "2026-12-30T19:50:25.699369+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Kit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio",
+        "preco_de": 119.0,
+        "preco_por": 50.0,
+        "desconto": 58,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB62415028",
+      "loja": "mercadolivre",
+      "dado": [
+        "kit-2-refletores-led-600w-quantacore-branco-frio-ip67-aluminio",
+        "MLB62415028"
+      ],
+      "msg": {
+        "id": 208321,
+        "canal": "grupodepromocoes1",
+        "texto": "ILUMINAÇÃO PRA GRANDES ÁREAS\nKit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio\n❌\nDe R$ 119\n🔥\nPor R$ 50\nLoja Oficial no ML:\nhttps://meli.la/1GvWNHm\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/MKA593jxO3aoal955UV3Rwt-AV0GcZa8412STAFJ0fv9Sk8JnTuFfRFxol4sDvo3OifPkYTZVhs6tYX7GKeDaCPvtrJ3NFqDsBl5LWmlb9r1j3kPbu3QFc3VSuksxxmdG0GryW-7UbG7tbLi708baxo9d9V2Kd2EWAVw4eOJXbeNYzZCnG12VpaNU9iiWyupIK4mfm7fBt637YiYGazHSAzQSZNISkuN1CrEQToPO_jxi6nSGhZ44MOCFvNwKCnx114J7cqM1zT00Y9-IUnQ7jwyeNWQ5yuIlIO1phNqJNOS0rNnHGMzsMei2kDNRRUAwIEnE9C4WPLeyyTIuPaTRA.jpg"
+      },
+      "quando": "2026-12-31T01:00:22.942028+00:00"
     },
     {
       "dados": {
@@ -1024,6 +1023,29 @@
         "foto": "https://cdn1.telesco.pe/file/f--GdqYaIIPjbgCTDqyaY1gm3zixSFzz-qS-bnurnSTYhGuP9zCDiH8EHbnQzyCtKS0xsSIHkARzaDwGRnkf5m0ygsNIhENEkMCHVxj3PYUzslVs4KYdu6NgsiX-aJw3wV_EMMTXxDidBIgkapvqHJW_AvvHTxAmF_ij8zGxH0jkb_LFLzJ3hwELIYUoYYeF0g95dn9nE-oUMfCyV6hE05lI8ug_hceGyOrZc_g4QQ0HscnbntT9SHE-0AhBVlz1bnIzTLdoroe2CRYx3hEA6EX0Fmdamabc7__hGp7462fX-tJGV6zt0-RNFhsNbAdSeTGNk_fjURMEhz5KFQer0w.jpg"
       },
       "quando": "2026-12-30T20:40:26.816395+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Headset Acer Office Ohw303 Com Microfone Omnidirecional Cabo",
+        "preco_de": null,
+        "preco_por": 49.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB39378085",
+      "loja": "mercadolivre",
+      "dado": [
+        "headset-acer-office-ohw303-com-microfone-omnidirecional-cabo",
+        "MLB39378085"
+      ],
+      "msg": {
+        "id": 512111,
+        "canal": "ofertasdodia",
+        "texto": "💥\nHeadset Acer Office Ohw303 Com Microfone Omnidirecional Cabo\n✅\nPor: R$49,00\n[no pix]\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/1bivEDR\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/OvKthc6KD4OrqdkWssJ4-t6DkLP4Ol5AJERMpRQFvMOe5zNe6fjC819AwKYJucP9GNnby5liVz0t9kb8zv0LcXA57wqxQZrjDmfLS06aI5OzDKp2eET7_6BcjL4EojypMb67gTlWBayjGgaH7wFwYKFLP0hWiUp4668ejvBvg6zvC35B24t8f25F_MPSBg0UwvMTyGasnfisMEvLYaVH5gUDecFGFRTnZ93ZH3XgkoM4tG7mqZ3CHOj8s25HzhY8MJjdTB9S2pK8SM_LSNAVrAtV1-j-zJN3lMi8V4dh3WhSxprJriXUCSQ4XSEwLo61-l5BTcBJj5SDtAJpRzPBCg.jpg"
+      },
+      "quando": "2026-12-31T01:20:21.277372+00:00"
     },
     {
       "dados": {
@@ -1254,26 +1276,6 @@
         "foto": "https://cdn1.telesco.pe/file/gIEBvvIgB-RDp2mVrX_EiE_Dd9Xq83AUQXOFrQVZ3LKCOm8-70SK6m77nGq7XEf-yd5t8cAC_lOsAzKkzSzhK9ZMnVK5_IM7TOZZsAiogCCQnsB1gRrPkQOhH8LMDK8lJxcjKKUKkyaUsBxSK77gNxWF9i-Wd7LcF1miORMkFXWfuSpILFkrN0RPHVQVD5Mut6a9CHoEWwik_FuviDoQ1eL_c_2tEoPOvC6TCt44l180wHeRuWLRxiwZaQvh2hKDOubqgYpOEd_V2gzy_rRpBor4ADbBNZA_9m3U1yKARX278c5mskg3NiHGAzE_6Cgch-vLVvIbFu2BNUGll6ee6g.jpg"
       },
       "quando": "2026-12-30T21:50:21.426460+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml Masculino",
-        "preco_de": 949.99,
-        "preco_por": 463.6,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CP89W9T4",
-      "loja": "amazon",
-      "dado": "B0CP89W9T4",
-      "msg": {
-        "id": 208326,
-        "canal": "grupodepromocoes1",
-        "texto": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml Masculino\n❌\nDe R$ 949,99\n🔥\nPor R$ 463,60 no Pix ou R$ 488 em até 9x\nDisponível na Amazon:\nhttps://cacadordelinks.com.br/p/k759rlua\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn4.telesco.pe/file/PHx__gnO5jy231YLM151m09Peqsv5W1WB--jXTumaEsdVgYp27-KGxXvgZ2MVW9WAInXWspr4YCgbuTLF241h8l2vPFT8kryXA06CTOsdyhkUIxkkBbwOdO9rC8EgW1XN6FDkp55CaCQ_ZnUYKBOOqYczmWVbaDDNn1vwDIWo5pMlPLgWwmSyD4UUJ_grg0JmG1v7q0t7RMY1_761U2C00DXfN1B7st55OyMRZqYdQT6W_Du3QDFiO8UOX_LLpBsbZHmpU8K0_PjRYLULEjcG8EdCZksZGMW2BWZRZbn6Frj_NApXCtwvjK03RPJVCxtHUgJRC_53BFIn9uig-Y4Uw.jpg"
-      },
-      "quando": "2026-12-31T01:10:25.269380+00:00"
     },
     {
       "dados": {
@@ -1883,7 +1885,93 @@
     },
     {
       "dados": {
-        "nome": "Fita Isolante Elétrica PVC Antichamas Foxlux 10m x 19mm 600V Kit 10 unidades",
+        "nome": "Aquario Telefone Celular Fixo de Mesa Wi-Fi Dual SIM 4G",
+        "preco_de": null,
+        "preco_por": 425.6,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0BFX6L8NP",
+      "loja": "amazon",
+      "dado": "B0BFX6L8NP",
+      "msg": {
+        "id": 76816,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nAquario Telefone Celular Fixo de Mesa Wi-Fi Dual SIM 4G\nR$ 425,60\nhttps://link.amazon/B03TTjgb9\nTELEFONE DE MESA QUE CHAMA PELO WI-FI DA SUA CASA\nÚltima quarta-feira do ano! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/a9ONYEmW-7psaTwnw-ZgIjvfSZO-6AwKSkAGmO6rjM-1xk6fakTLvHJzfcFfsquZndIIasF_mU7EmMiKIl5-Pub4paNyEkI7AvB-rYWcgtd1a5fe-Z0Rl_8ZadURXRkxJ2X5x6rxzCl3iKL5vK091kBj25hbKH5ltqhte20Tb-YT2U-DPP6Gofekc1sFz2l0Nk1TimDDTvo-_i5Vd7rJoy5kzIVJ5MWsozYFGamoDhxfpbOMHbyl1mz_1eXTi5zDeVKaZJRPK6Ygc2GPssY4VGs1OoSgdVjVrRvtLXvxW_AbjLlUfJf6a2QzKztVUtsimirInYBqcpEXct_BdIED_Q.jpg"
+      },
+      "quando": "2026-12-31T01:20:21.277372+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml Masculino",
+        "preco_de": 949.99,
+        "preco_por": 463.6,
+        "desconto": 51,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CP89W9T4",
+      "loja": "amazon",
+      "dado": "B0CP89W9T4",
+      "msg": {
+        "id": 208326,
+        "canal": "grupodepromocoes1",
+        "texto": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml Masculino\n❌\nDe R$ 949,99\n🔥\nPor R$ 463,60 no Pix ou R$ 488 em até 9x\nDisponível na Amazon:\nhttps://cacadordelinks.com.br/p/k759rlua\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn4.telesco.pe/file/PHx__gnO5jy231YLM151m09Peqsv5W1WB--jXTumaEsdVgYp27-KGxXvgZ2MVW9WAInXWspr4YCgbuTLF241h8l2vPFT8kryXA06CTOsdyhkUIxkkBbwOdO9rC8EgW1XN6FDkp55CaCQ_ZnUYKBOOqYczmWVbaDDNn1vwDIWo5pMlPLgWwmSyD4UUJ_grg0JmG1v7q0t7RMY1_761U2C00DXfN1B7st55OyMRZqYdQT6W_Du3QDFiO8UOX_LLpBsbZHmpU8K0_PjRYLULEjcG8EdCZksZGMW2BWZRZbn6Frj_NApXCtwvjK03RPJVCxtHUgJRC_53BFIn9uig-Y4Uw.jpg"
+      },
+      "quando": "2026-12-31T01:10:25.269380+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fechadura Digital De Sobrepor Fr 101 V Preta Intelbras",
+        "preco_de": 309.0,
+        "preco_por": 225.0,
+        "desconto": 27,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB63279922",
+      "loja": "mercadolivre",
+      "dado": [
+        "fechadura-digital-de-sobrepor-fr-101-v-preta-intelbras",
+        "MLB63279922"
+      ],
+      "msg": {
+        "id": 234508,
+        "canal": "lobaopromo",
+        "texto": "DEIXA A CASA MAIS SEGURA\n🔐\nFechadura Digital De Sobrepor Fr 101 V Preta Intelbras\n💵\nDe R$ 309 por R$ 225 (-27%)\n👉\nhttps://meli.la/28ACrbU",
+        "foto": "https://cdn1.telesco.pe/file/eb2qoKYg9mcbiNIrJJR7Wq3g82fVd6KqMUsBI-sKChIgYfhyIlCXJwBEj6WszGzew-UJQUYmEejrTvOMH1G7ii-fAwso9AHpUn3Wh1KrhBpBdXiK56zP9pyFD8mg2N2k1zcnYorABxKvd8reFtsUvlLgk_69W6hlWXTw2b16VPbe1Kei5vvB3XJC1tuKzR6-ZGlkZv6gjuCs0vfr5ZQRwnYK5ZNkRgwPwnG3NHEB4SiAWobAtGtyyvffU8aRabIButuyo0DLPBeWZI3mGSEmplcykSBkNuLBLBBJmvej3i4mXArsTCNHE42TB_MZe--HHWebgLgONoiN442a8fgIrA.jpg"
+      },
+      "quando": "2026-12-31T01:20:21.277372+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Cama Box Casal Colchão Espuma D33 Pillow Top New Millenium",
+        "preco_de": 998.0,
+        "preco_por": 728.0,
+        "desconto": 27,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB42814768",
+      "loja": "mercadolivre",
+      "dado": [
+        "cama-box-casal-colchao-espuma-d33-pillow-top-new-millenium",
+        "MLB42814768"
+      ],
+      "msg": {
+        "id": 234512,
+        "canal": "lobaopromo",
+        "texto": "DESCONTÃO QUE VOCÊ TAVA QUERENDO NA CAMA CASAL\n🛏️\nCama Box Casal Colchão Espuma D33 Pillow Top New Millenium\n💵\nDe R$ 998 por R$ 728 (-27%)\n🎟️\nCupom: Resgate R$80 OFF\n👉\nhttps://meli.la/1LgjWEs",
+        "foto": "https://cdn1.telesco.pe/file/eoCO3z6hH4Q_ma4FiPumKBLsrcqIjYOoFpjXSfJBzSXvXHcrs4derjtje5B4gjKMpDY1OM45g_SK4hUwXIiZdeVoZGP-bPRtmXJIPqFAXmIpA-R_TDZOXNhzr5R9uDWDhgPZxplOXUNrAIIp-7tD9JD5nCG_BtHABpnIObbgHM0suZndJTbYOr3SX-aeIUzWda2gHUmGZFdAqY4NawQbt4bGUTRDC1Ntj-R4jJg5jn4M70dR33FB2bdaZ2_1RF5hRSwB9bdRNixrQ57eFDMfX2klZzhmYhtHT0BBF6jkRXhA-P3wI_yHRu8GYXFsmf94G-tLigN1GXEOaMwcHRW2vg.jpg"
+      },
+      "quando": "2026-12-31T01:20:21.277372+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Fita Isolante Elétrica PVC Antichamas Foxlux 10m x 19mm 600V Kit 10",
         "preco_de": null,
         "preco_por": 28.0,
         "desconto": null,
@@ -1894,12 +1982,12 @@
       "loja": "amazon",
       "dado": "B082WYDR4W",
       "msg": {
-        "id": 161125,
-        "canal": "nerdofertas",
-        "texto": "➡️\nFita Isolante Elétrica PVC Antichamas Foxlux 10m x 19mm 600V Kit 10 unidades\n✅\nR$ 28\n😱\n😱\n🛒\nhttps://amzn.to/4kgeXMz\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/PhA-9JiVSJKnGPjX_GEetw3w3SRQ-c_xEUhumOUrDNKsuEiVhE_lKlllVJKw0e_6Mi6u6xJZic8ouMjJKepJKVHw_1Mb674BEnwxuzfnuXAhaw080_cpL8pldxPqGKU51CS3c0GTUY4xjw4Ud0tuWZaJKliwk4BppzXQDsqFdA_31rEtsJg5GuUmcxwrSxS4rHZhT7EVLdaiy2POQo1xdHQS_gBI-_eFW8BSipZsz4XGeOAvRAQ1NYzJjmRbBPTDWYzV-A4oHRwzqONPlG5Wv0HC0UcS66ndjl1Y-QuVbkXCd0-mVHuYEajLWt7E1PiuneYJiK0OAvdw4arV0QaFyQ.jpg"
+        "id": 234511,
+        "canal": "lobaopromo",
+        "texto": "FITA BOA E 10 DE UMA VEZ\n💡\nFita Isolante Elétrica PVC Antichamas Foxlux 10m x 19mm 600V Kit 10\n💵\nR$ 28\n👉\nhttps://amzlink.to/az0A6K28kXxqk",
+        "foto": "https://cdn1.telesco.pe/file/q3guFQd_aEevs_tAcIHMKdIbpMFIdGp2MOd32DXm7Ztj6LKyKMpgMp1jVQ-AtjGbSLbXlMc2fw8HSGXvD1ybrQKSfjb0nCptm32EwBJhJZw0V263-ayTgHKjh9d5Xky9EIAq-EcHMWi-pQ64Dt56mZtwv80oyb-FlcQSLqV0lVhbfAFlc7KQYXbDSd0tK9td5gYbJCXEQMKpU7d_6aoh9b3UoIbiGBg9bT3Hbstw8hCBMNLdo-LzAJ5FUQBJP1vk23ykIVZb2TyA08e675BhNNIevtF7GfcE2sKuTCjQbwyAUTR0ozcFyMZEv9jDVMUzwJ7IozE87BNAfToC4JZ3Nw.jpg"
       },
-      "quando": "2026-12-31T01:10:25.269380+00:00"
+      "quando": "2026-12-31T01:20:21.277372+00:00"
     },
     {
       "dados": {
@@ -2010,7 +2098,6 @@
     "ml:MLB-4177720415": "2026-12-28T21:40:36.411831+00:00",
     "amazon:B09ZLTRJWN": "2026-12-26T10:30:35.538543+00:00",
     "ml:MLB-4155152773": "2026-12-28T18:40:26.086492+00:00",
-    "ml:MLBU6078652976": "2026-12-24T01:20:24.152298+00:00",
     "ml:MLB-3937349311": "2026-12-27T14:10:20.617461+00:00",
     "ml:MLB-4152617385": "2026-12-24T02:00:21.687531+00:00",
     "ml:MLB64037971": "2026-12-28T04:50:19.912772+00:00",
