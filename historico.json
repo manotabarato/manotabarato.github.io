@@ -12,10 +12,10 @@
     "ofertasdodia": 512132,
     "cupomorg": 612,
     "tudonapromo": 116987,
-    "promodeal": 76834,
+    "promodeal": 76835,
     "grupotempromo": 242188,
     "grupodepromocoes1": 208328,
-    "lobaopromo": 234583
+    "lobaopromo": 234585
   },
   "postados": {
     "ml:MLB-5408593708": "2026-12-24T19:00:22.777206+00:00",
@@ -155,8 +155,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7098,
-      "aprovadas": 4168,
+      "lidas": 7099,
+      "aprovadas": 4169,
       "postadas": 41
     },
     "grupotempromo": {
@@ -173,8 +173,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 10937,
-      "aprovadas": 5765,
+      "lidas": 10939,
+      "aprovadas": 5766,
       "postadas": 324
     }
   },
@@ -400,29 +400,6 @@
         "foto": "https://cdn1.telesco.pe/file/OWtpgs1rAXH2mEH8gHb8twtDujPv203Ow_k-rdvw9a2ucOErzQPBJnLG5zfk57UNmAB1oKFD3TzHSpZmZaNh_rlcwEfagqz6qmzfsDN8iUHzLImNeZl4aKp_1Ka25HlzmFvRPigu9XwynbcVUo9H1OzPP9qDas_ZtF1S7eA-mH9_SZGvw58uLjMnFpInwIQSwG-4bYOI7guSoaRyRDfsepR_qYc04NjkHVbx_8XZjtc-D-WBuZqrpoqtFjYCPSZUuVcPMDDBvd72RxPjPDCoEl3dWTDjPdZrRmjyn2Xv_f9TXpSK3D3F4Qk-3ZCqtNaR-OTxJMdvedOjA5VUnZBj4g.jpg"
       },
       "quando": "2026-12-31T00:40:28.032216+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Kit Ferramentas Soquetes Multiuso 40 Peças",
-        "preco_de": 50.0,
-        "preco_por": 34.0,
-        "desconto": 32,
-        "cupom": "CHEGOUCUPOM30",
-        "descricao": null
-      },
-      "chave": "ml:MLBU3774404590",
-      "loja": "mercadolivre",
-      "dado": [
-        "kit-ferramentas-soquetes-multiuso-40-pecas-maleta-completa",
-        "MLBU3774404590"
-      ],
-      "msg": {
-        "id": 234578,
-        "canal": "lobaopromo",
-        "texto": "PRA NÃO FALTAR QUANDO VOCÊ PRECISAR\n🛠️\nKit Ferramentas Soquetes Multiuso 40 Peças\n💵\nDe R$ 50 por R$ 34 (-32%)\n🎟️\nCupom CHEGOUCUPOM30\n👉\nhttps://meli.la/2qCaAEh",
-        "foto": "https://cdn1.telesco.pe/file/FS49IEsvmy7rjRmvPQJIejoW9oBbmSzk5jY77D49e7d8-tgc_5-zXQ1uYnJoptIqPjJ8_SxJgzlakkm9pOkS3bYoY3zOqbd2DNvPS8qUnrkVhlLFBB0P_5ji23kspDBm1TuI5FtIe8w0SbCJt-p1tnO7ZU0a9SaZAnRMbM8bKJ-g9xkP_bdBcK17MHcGa4j02gZv7fGUv9K2O9Kx0IV6dB5kBNvcK6G_hh37VaikT4_ryWqKJzzbIiSYZnjmSwnCwh_3UEXK1M2v4jZBKjhkkpG3r_hhkXipoXgXADo4-LCl5cnzt2u4BO15JN7WubaCftiCDNR8nBl0KVYD6AbCSA.jpg"
-      },
-      "quando": "2026-12-31T04:00:25.738469+00:00"
     },
     {
       "dados": {
@@ -722,6 +699,29 @@
     },
     {
       "dados": {
+        "nome": "Headset Logitech H390 USB-A com Microfone e Controle de Volume",
+        "preco_de": null,
+        "preco_por": 172.56,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB6417063",
+      "loja": "mercadolivre",
+      "dado": [
+        "headset-logitech-h390-usb-a-com-microfone-e-controle-de-volume",
+        "MLB6417063"
+      ],
+      "msg": {
+        "id": 76835,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nHeadset Logitech H390 USB-A com Microfone e Controle de Volume\nR$ 172,56\nhttps://meli.la/1gyBCva\nHEADSET PARA JOGAR E FALAR COM O TIME AO MESMO TEMPO\nÚltima quarta-feira do ano! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/ZE8NiDJC2dH3a4CG9SjdTFTItz8kMGLg54_1QHhivIROyFLgVbD7_ic8_gZq_1CC5a_rXkjIPE9TAcZczYdWFNvxuzXa4vssqtDaTivH1y3xQJvubk08v_oI2pRKxdIg_VMBUoT1et5JIuqmRRnmHx5_AjheaSKYXsDSE_Ocs0lonp3tF29dSNQGhEbPJXLbPC1MGWPfFIuZJwdTjhTAJUkyjZcgTErrT_fkiVOCcyfPzo_JcE5HiRzyZkVuVGAqsjigI_OzSX1gsPpakyZRm7j344aRcciBw02djCEZ1XLv9F1nyGtn7aOj6g55aEy6dvw6AfLiYPHVTv84WJOCkQ.jpg"
+      },
+      "quando": "2026-12-31T04:30:21.980320+00:00"
+    },
+    {
+      "dados": {
         "nome": "Tênis New Balance Fuelcell Rebel V5 Masculino",
         "preco_de": 1099.0,
         "preco_por": 554.96,
@@ -857,6 +857,29 @@
         "foto": "https://cdn1.telesco.pe/file/c0GEGmzqPBxD99wRWXj2StqwMKF1jjtp2OOyjSZf6g3S0bKv0WnfgRlc1By8KVQUWQ4rH9Qw1muw16wO_hnZNkhOhV_MkyXZweRPhkmI_nwc_EVdr9JD65TaxSw705uw6el7PUjo2qlkTurbxcSa0cThJkAIZ8FJvg9B2V4ULrSsRv7xchzyesVticaQGqi01Hk0WUAZqkn8j3GItQ6KB0guKGoZeqQBDBe0qZ8kXduyD_jaViOEYUYN5xmH3PUuERGYcXbnb7_3GMtDyiREQf4sra2fHNd-eGNLL_2XVQrWI5yGML_gGHlVKArp5dbBmoQjZy6WfFQwuHJMTOiOgQ.jpg"
       },
       "quando": "2026-12-31T01:50:41.316089+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Escrivaninha Maxi Para Computador Com Porta e Nicho",
+        "preco_de": 399.0,
+        "preco_por": 189.0,
+        "desconto": 53,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB65007277",
+      "loja": "mercadolivre",
+      "dado": [
+        "escrivaninha-maxi-para-computadornotebook-home-office-com-porta-e-nicho-mesa-de-escritorio-compacta-para-estudo-cor-preto-canela",
+        "MLB65007277"
+      ],
+      "msg": {
+        "id": 234584,
+        "canal": "lobaopromo",
+        "texto": "PARA DE TRABALHAR NO COLO DO SOFÁ\n🪑\nEscrivaninha Maxi Para Computador Com Porta e Nicho\n💵\nDe R$ 399 por R$ 189 (-53%)\n👉\nhttps://meli.la/2cQbqJc",
+        "foto": "https://cdn1.telesco.pe/file/UANt1YM_jMM1KW0ed5gHDkmXlJEV55erGlF6eGZgei5S4U0ScTef-SPUAU_1NTVLj9PiCQt1MRu45CLIcZoe83Ei8hdgnJvS_18Vn9dOyPC7OPBKbOSvMNWOQknKwpg9wka9CdZnNVj2jb47Niwo_4gZiHPTDulODxmrW1Lilr2Pjorwvklz_lx4bem-Xtz36eJOBu8uaGVUlYRIL9fNU0nU0fWLp-ME0ZDBt05T9s0TTyDWF7ZEoE8vxR33smwU6TQ3DdTbfM690aLT5PUbBzRlpfv_vVXuGVPJqCP5fthiQ06kpiDro9zjRFT7ta70RtEBCIkScfH4WxyKDISbmg.jpg"
+      },
+      "quando": "2026-12-31T04:30:21.980320+00:00"
     },
     {
       "dados": {
@@ -1983,26 +2006,6 @@
         "foto": "https://cdn1.telesco.pe/file/nPq1SOX9oPGzuCahnM2weOV7Ona2LYdLa589zki43Toswj7AdrCGxmq2c-S1D3zkAKMMreLXZYYwx8_uZzqQB0EkcZ6WdK_lndOFmC95Om0JGfRDDWoxDlRB0kTbSJAhOIBwFUOJTKjxZjBOGVgogbX0nMmGWJ4Ln-dMAeoP9XW7nPWHjSwEDr5IozUB1Ng5fGoXOQLlLb2gkVyeQCKWDYXbd2UX1A5_SHFn2D5ZHjaoFLJAbHEReXsmkdQYM6E2UCsv9nCBakhggKkxlp-0ZOD_LLg51KAot_XDgOyZc6G8M49pgF_j8vQ-RdbHGt9weXTOWt31co4n-slARnxTCA.jpg"
       },
       "quando": "2026-12-31T04:20:48.324661+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml Masculino",
-        "preco_de": 949.99,
-        "preco_por": 463.6,
-        "desconto": 51,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0CP89W9T4",
-      "loja": "amazon",
-      "dado": "B0CP89W9T4",
-      "msg": {
-        "id": 208326,
-        "canal": "grupodepromocoes1",
-        "texto": "Jean Paul Gaultier Le Male Elixir Parfum 125 ml Masculino\n❌\nDe R$ 949,99\n🔥\nPor R$ 463,60 no Pix ou R$ 488 em até 9x\nDisponível na Amazon:\nhttps://cacadordelinks.com.br/p/k759rlua\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
-        "foto": "https://cdn4.telesco.pe/file/PHx__gnO5jy231YLM151m09Peqsv5W1WB--jXTumaEsdVgYp27-KGxXvgZ2MVW9WAInXWspr4YCgbuTLF241h8l2vPFT8kryXA06CTOsdyhkUIxkkBbwOdO9rC8EgW1XN6FDkp55CaCQ_ZnUYKBOOqYczmWVbaDDNn1vwDIWo5pMlPLgWwmSyD4UUJ_grg0JmG1v7q0t7RMY1_761U2C00DXfN1B7st55OyMRZqYdQT6W_Du3QDFiO8UOX_LLpBsbZHmpU8K0_PjRYLULEjcG8EdCZksZGMW2BWZRZbn6Frj_NApXCtwvjK03RPJVCxtHUgJRC_53BFIn9uig-Y4Uw.jpg"
-      },
-      "quando": "2026-12-31T01:10:25.269380+00:00"
     }
   ],
   "fila_postados": [
@@ -2483,7 +2486,8 @@
     "ml:MLB18725403": "2026-12-31T03:10:24.344806+00:00",
     "ml:MLB61855152": "2026-12-31T03:30:19.884569+00:00",
     "ml:MLB57802650": "2026-12-31T03:50:47.281632+00:00",
-    "ml:MLBU4026793776": "2026-12-31T04:10:23.466945+00:00"
+    "ml:MLBU4026793776": "2026-12-31T04:10:23.466945+00:00",
+    "ml:MLB66055148": "2026-12-31T04:30:21.980320+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -2506,7 +2510,7 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2026-12-31T04:10:23.466945+00:00",
+  "telegram_ultimo": "2026-12-31T04:30:21.980320+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
