@@ -1,21 +1,21 @@
 {
   "ultimo_id": {
-    "achadosdotb": 17155,
+    "achadosdotb": 17156,
     "canaltechofertas": 14559,
     "cuponomia": 13071,
     "promocoesamazon": 555,
     "pechinchou": 245072,
-    "nerdofertas": 161227,
+    "nerdofertas": 161232,
     "achadinhos": 58483,
-    "ninjaofertas": 47040,
+    "ninjaofertas": 47042,
     "ofertasrelampago": 62031,
-    "ofertasdodia": 512697,
+    "ofertasdodia": 512703,
     "cupomorg": 612,
     "tudonapromo": 117044,
-    "promodeal": 77077,
+    "promodeal": 77078,
     "grupotempromo": 242243,
-    "grupodepromocoes1": 208665,
-    "lobaopromo": 234796
+    "grupodepromocoes1": 208666,
+    "lobaopromo": 234797
   },
   "postados": {
     "ml:MLB-5532075156": "2026-12-29T13:40:20.936736+00:00",
@@ -72,14 +72,14 @@
     },
     "achadosdotb": {
       "desde": "2026-12-10",
-      "lidas": 2732,
-      "aprovadas": 897,
+      "lidas": 2733,
+      "aprovadas": 898,
       "postadas": 11
     },
     "nerdofertas": {
       "desde": "2026-12-10",
-      "lidas": 1854,
-      "aprovadas": 943,
+      "lidas": 1859,
+      "aprovadas": 944,
       "postadas": 7
     },
     "achadinhos": {
@@ -90,7 +90,7 @@
     },
     "ninjaofertas": {
       "desde": "2026-12-10",
-      "lidas": 686,
+      "lidas": 688,
       "aprovadas": 217,
       "postadas": 2
     },
@@ -102,8 +102,8 @@
     },
     "ofertasdodia": {
       "desde": "2026-12-10",
-      "lidas": 9012,
-      "aprovadas": 5378,
+      "lidas": 9017,
+      "aprovadas": 5380,
       "postadas": 238
     },
     "tudonapromo": {
@@ -114,8 +114,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7340,
-      "aprovadas": 4319,
+      "lidas": 7341,
+      "aprovadas": 4320,
       "postadas": 41
     },
     "grupotempromo": {
@@ -126,13 +126,13 @@
     },
     "grupodepromocoes1": {
       "desde": "2026-12-10",
-      "lidas": 8538,
-      "aprovadas": 4661,
+      "lidas": 8539,
+      "aprovadas": 4662,
       "postadas": 153
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 11150,
+      "lidas": 11151,
       "aprovadas": 5877,
       "postadas": 324
     }
@@ -155,6 +155,52 @@
   "reserva": [
     {
       "dados": {
+        "nome": "Tênis Kappa Pulse (5 cores)",
+        "preco_de": 289.0,
+        "preco_por": 108.0,
+        "desconto": 63,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB-5325422870",
+      "loja": "mercadolivre",
+      "dado": [
+        "tnis-kappa-pulse-unissex-academia-caminhada",
+        "MLB-5325422870"
+      ],
+      "msg": {
+        "id": 208666,
+        "canal": "grupodepromocoes1",
+        "texto": "BOM PREÇO NESSE KAPPA PRA CORRIDA\nTênis Kappa Pulse (5 cores)\nDe R$ 289 por R$ 108 À vista\n💥\nLoja Oficial Kappa no ML:\nhttps://meli.la/1m9Q2Vw\n💭\nConvide os amigos pro grupo\nhttps://linktr.ee/cacadordepromocoes1",
+        "foto": "https://cdn1.telesco.pe/file/U0ZYV0MoNZOm2K-cqIHsIGW3lulZcX0qGPGLElES3UqeVs5v_IZ5dpFbvV6FtAVtGj0fsZfIJOoI0FU1gN0nmhvx4DAlRUh4jPXGU4I63GSsP4efGT2gEp3JkkBdwvj2qEOal3kX47ctWiGwZvBdkzm7V-l34i__Zzul_TQJqIBJzOEmFTMaiqb6cO_Zt_Y9LrV3ddz9jgAtoUG-ooSkz3OvNm58cmMXSyStrRg0N2QFOALS4LNCz5eUQtxn_HSjSrnF46DVHkkP5oNq8T7xA5Ei7J_-GX7EMnpbIc1Ak63qdnqCBqrNT2TiEFz5n5uKRJ3_CPrptzFpkXv-QRUhJg.jpg"
+      },
+      "quando": "2027-01-01T12:10:17.068548+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Mochila Phase Puma",
+        "preco_de": 229.0,
+        "preco_por": 99.0,
+        "desconto": 57,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB45774796",
+      "loja": "mercadolivre",
+      "dado": [
+        "mochila-phase-puma",
+        "MLB45774796"
+      ],
+      "msg": {
+        "id": 512703,
+        "canal": "ofertasdodia",
+        "texto": "💥\nMochila Phase Puma\n❌\nDe: R$229,00\n✅\nPor: R$99,00\n🔻\n57% de desconto\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/2xQTprA\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/ev-B4If1f17HwkqwN0-t5MC5l-DhKMBVB_khU_3Mc9-pOFiWumOTBYW-deRk2hX7UZM6QRkeUYMX-3oftwi2BgvJbIoj9aege_qXKoKaCGsJLLY0Je_IKnASq-yBg6jagYmvKWfztf15K_ip2y1kX0aJHYNnkA9GB9O8aSCvEZ5GflLHwoBE0T41cnL1w7E_gNnGiLCfjACiSZDXmRXfMqyRtAg6DTtYSveHEz0eBDnTQeDkOZD-nntX9Z40zy51jHKpE00l4kf3ogleVuKxKbYJUfUpfwTaeS82N2GTXYy2ALFZEZ1WGHuirKTuYDPnPgYj5YZxH5XLYlCfGJgBng.jpg"
+      },
+      "quando": "2027-01-01T12:10:17.068548+00:00"
+    },
+    {
+      "dados": {
         "nome": "Calça Pantalona Wide Leg Feminina Com Bolso Cargo",
         "preco_de": 78.99,
         "preco_por": 32.16,
@@ -175,6 +221,29 @@
         "foto": "https://cdn1.telesco.pe/file/Ic9tDXxHiEo2nI8v6gxs7xSpKN0iCbjXUn2Rk0EfmlRp2tPgRHsJgn452UPgeNiNPg1_YwkiiNDLcWEVMKFxoyh5CzrixyX5tL1h3sIJQhb7Hpz9VdsaAL6gj4BE8VUyQUWMB66pipmKiQS5egv5UlQm_KOid1Hb6ZpSKGEgSRochBpm4n_fj-AMd5nRMWHl12kjh6MBxGjW2yXlT-FV3yzqjdegxyOotESZZOx-vAYnuGVeE6d5DdgQqVJldNgmtXNLyZZCmlJBy8fyxI04JYFzc2ySLLj8ppqq3pWXbl_PAvCYnHH8V7D0d9nYuXrOJiQsyKCz6n1uZI0eMYdpvQ.jpg"
       },
       "quando": "2027-01-01T11:00:23.128031+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Placa De Vídeo Soyo Radeon Rx580 8gb 256bit Gddr5 Hdmi Gamer",
+        "preco_de": null,
+        "preco_por": 919.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB76394677",
+      "loja": "mercadolivre",
+      "dado": [
+        "placa-de-video-soyo-radeon-rx580-8gb-256bit-gddr5-hdmi-gamer",
+        "MLB76394677"
+      ],
+      "msg": {
+        "id": 77078,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nPlaca De Vídeo Soyo Radeon Rx580 8gb 256bit Gddr5 Hdmi Gamer\nR$ 919,00\nhttps://meli.la/1CzuqRB\nJOGOS PESADOS RODANDO FLUIDOS NO SEU PC\n2027 começou e o garimpo também! Confira cupom na Shopee, Amazon e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/g2B8LVYbpS6pm1jsa_GXTZtyFBh9m1tOObUxuQD01ZtpjGeqMpSGhgdyXszQpXuYqRrrzzAmytFJVbbk9SNweakyya0leDk7d5XqfNR7s85NoJ1a_TNJBbfbVGmY9_EQpO-7kKUiL1fp59JQV-KurGqtIAHU5YQVxzGSL2escBS0iO-W7NOQRXPaOtY_g6VErL0yOcd_fEe3n6goQwaiFO7udA6SiTYOekseyQv3BUwhkXFaqX6Qk0V8LbJutTiakIY3whw8prUnF0VOwf0W8uRzMINmuHD4tNJK3vhCJG4CbgiPA4WjPw5Ce71G7VmIMxQSesNIQkLCi9DCGJwDAA.jpg"
+      },
+      "quando": "2027-01-01T12:10:17.068548+00:00"
     },
     {
       "dados": {
@@ -244,6 +313,29 @@
         "foto": "https://cdn4.telesco.pe/file/rKfWkCqrwun5tscfpsu0dapuvigR8ajgZ4E2jLvA-qHCN_eSlSYweIzXgt_5YtO6MmcmAllOBUD-qP2n8jdMLQzkqQxuELEa0QW-woSUYD9EJh07Cxz4PpcCgQ3f-bVlflhWgzHSl0CdiwdHmTRI9GpAqhF3F8a7iorAGH3Fe5BRvkTvDqPwjVuAlv1tqOzdzW6vW5OY8mzHxtnFvMGh78MyketoBIczAm3SOj7TD7KJyrRdB6e7G_F598xneXomLcwn-BUDWkiKe2VXvoEj384YLPK398Wxxia72kDUKm6WfSO99wkgt6t7afqCN5ywZPestgulkobgfI-NTsDoGw.jpg"
       },
       "quando": "2027-01-01T11:00:23.128031+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Perfume Masculino Midnight Blue 100 Ml Essencia Arabe",
+        "preco_de": null,
+        "preco_por": 250.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLBU3536077101",
+      "loja": "mercadolivre",
+      "dado": [
+        "perfume-masculino-midnight-blue-100-ml-essencia-arabe",
+        "MLBU3536077101"
+      ],
+      "msg": {
+        "id": 512701,
+        "canal": "ofertasdodia",
+        "texto": "💥\nPerfume Masculino Midnight Blue 100 Ml Essencia Arabe\n✅\nPor: R$250,00\n🏪\nLoja:\n#MercadoLivre\n🔗\nPEGAR OFERTA:\n👇🏼\nhttps://meli.la/18wXGm9\n⚠️\nOfertas por tempo limitado.\n☕\n#publi\n· você me paga um café sem custo extra!",
+        "foto": "https://cdn1.telesco.pe/file/uz7QsEerFb-Adiu7lpwG7DasWBqe299lmIaeZuInfyhQ3iAaeTHEIc3lxP3rd4ae32gVG-rujs7AWSFqPCxVCA140g2adj_d2Mppn0Bnh3xzEbASZwXBxlGzIsFUM8DScnIbXASc_N5Yccx_IRdfJPuw7Zujp81-Tf5VaS8Y0jrqahC-KsO_8P6kSNARv49jTq3motcCCYasZS72Sgv37OpCrp1meu5-MxGGB-8bd90ZffKZXUKG7Up85cCISIiKYDd7j2T9FOvB7KN846ZkF5nf5mtR4t7-OHpwOXP8AHAmDUCOoVWxyLTIQOPQkttmsB-LPfl5aFIujXo4cx46vg.jpg"
+      },
+      "quando": "2027-01-01T12:10:17.068548+00:00"
     },
     {
       "dados": {
@@ -468,6 +560,29 @@
     },
     {
       "dados": {
+        "nome": "Cadeira Ergonômica com Encosto 4D e Coluna S Mesh Respirável, 3 Posições, Ajuste de Altura, Ideal para Home Office",
+        "preco_de": null,
+        "preco_por": 725.0,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58259266231",
+      "loja": "shopee",
+      "dado": [
+        "1782039369",
+        "58259266231"
+      ],
+      "msg": {
+        "id": 161232,
+        "canal": "nerdofertas",
+        "texto": "➡️\nCadeira Ergonômica com Encosto 4D e Coluna S Mesh Respirável, 3 Posições, Ajuste de Altura, Ideal para Home Office\n✅\nR$ 725\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/1qeeaQGOCd\n🛒\nhttps://s.shopee.com.br/8V9fNbYrUo\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
+        "foto": "https://cdn1.telesco.pe/file/K9pA2td9cu_vX1VwAbmN4qOfCVGPpIhyqzPpE3s9InjDMqJu0ebXBPqHT3sfD7UzgvfnHVHpIAnTO4GujLN59hr3Mar6E4voEhnI4KkztqQrLgdbEt_6ZRgjQyiY2Mv0wTWKGeu_I0VvDx73um1cIRWTn7ukixlrLzHSo2bNHwNJPy5kI9ER7S28OiXfhAXYywlZoUADKdru5n2er-vEnMBNuZaV5gOZzrAR75t8nd_dvmvoIlwl1drlorjk9rimuUciFs56XLm0sEozlmQehBR-VPp8WiPHucQI4eDygir247x2WfYBFGT9uBnNYmPxl7Rlw8OYybVSJWvLDeuXGg.jpg"
+      },
+      "quando": "2027-01-01T12:10:17.068548+00:00"
+    },
+    {
+      "dados": {
         "nome": "Cadeira de Escritório Presidente Ergonômica Giratória Modelo Toledo Cor Preta Certificada NR17",
         "preco_de": null,
         "preco_por": 597.0,
@@ -488,6 +603,26 @@
         "foto": "https://cdn1.telesco.pe/file/GAX2vjBgTTfqY5HVwK9qqmGB8hRzpofcpDruM_tuAdUYB8TJsSn43KrGnCHzpyufrQG8UlakT3CK4hn6enLv3zmNJxaD-ygc53ep3V-EtuEum4a7z6tZuW_KYT_kDPTNR0FkBLrQVGLA_O6oE2HKlucTVMz4zEf-TQqeUjvYH4wwdnoRtulxH8h39efxYBu_3VIjbSsfUiq-3jKgj2ZewkIUeBqaG7Zi8nx_FQMVrolupRwqHVe1O0mhiDBBkUOUWAsXj05Q-83FNRhklAD-zn5h--ENb4bbROSZQoqpIFQiAxDA0_GWmB7K81AicC2JbxWe42Z5r3_x3MUqY6SjKA.jpg"
       },
       "quando": "2027-01-01T12:00:23.397396+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Samsung Galaxy Fit3 Grafite 1.6\"",
+        "preco_de": null,
+        "preco_por": 188.5,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0CVCLGV1W",
+      "loja": "amazon",
+      "dado": "B0CVCLGV1W",
+      "msg": {
+        "id": 17156,
+        "canal": "achadosdotb",
+        "texto": "🔊\nSamsung Galaxy Fit3 Grafite 1.6\"\n📉\n59% OFF\nR$ 188,50\nno Pix\n👉\nAproveite a oferta na Amazon:\nhttps://tecno.click/8ff\n✨\nDisplay grande e nítido de 1.6 polegadas\n✨\nPreço acessível por R$ 188,50 na Amazon\n✨\nArmazenamento seguro de dados na Samsung Cloud\n✖️\nRequer conta Samsung para uso inicial\n✖️\nPode não funcionar com bateria zerada sem recarga prévia",
+        "foto": "https://cdn1.telesco.pe/file/I2wfmyP4Grom8U8nNRtoMfaC-bStlMr1Ra3E7xhtSPxWnQHQyf_P5dFNqZU6N50zGp4oTUPkP4tEFrgiQQL5VzRXbs6M4czI_r-W2UYzhKgzTDWzroIwH4YDo_j14WdugIiTx0Rfhpud49niyFL-h53baTWCoN8Yv7ZArB48s_O3tm4Z6zAJVdM6vx_t-CmvDhBWBmvIIpby5wDuoOUyyCrkjjA-oQNT3rtrKlnA20ODbUHvO81mGeaJb32w4wZCsvlE-sLJ-iS6nITjIHmXZWv-wtJxY9N6ZSm68QVhrdeBRYZbyNTy8zg8phcHcO_g9BiV1oBe9KPcz4EH93WIqA.jpg"
+      },
+      "quando": "2027-01-01T12:10:17.068548+00:00"
     },
     {
       "dados": {
@@ -731,10 +866,6 @@
     "ml:MLB26020155": "2026-12-30T10:10:28.001020+00:00",
     "ml:MLBU4046786117": "2026-12-28T19:20:36.218589+00:00",
     "shopee:46360468172": "2026-12-28T22:20:26.596385+00:00",
-    "shopee:23498101067": "2026-12-25T12:10:20.304339+00:00",
-    "ml:MLBU5559522572": "2026-12-25T12:10:20.304339+00:00",
-    "amazon:B0711M3BMC": "2026-12-25T12:10:20.304339+00:00",
-    "ml:MLB50069518": "2026-12-25T12:10:20.304339+00:00",
     "shopee:23093495011": "2026-12-25T12:20:24.145550+00:00",
     "amazon:B0FPNSXKKJ": "2026-12-25T12:20:24.145550+00:00",
     "shopee:22398154478": "2026-12-25T12:30:26.753466+00:00",
