@@ -12,10 +12,10 @@
     "ofertasdodia": 512681,
     "cupomorg": 612,
     "tudonapromo": 117044,
-    "promodeal": 77054,
+    "promodeal": 77055,
     "grupotempromo": 242243,
     "grupodepromocoes1": 208665,
-    "lobaopromo": 234789
+    "lobaopromo": 234791
   },
   "postados": {
     "ml:MLB-5532075156": "2026-12-29T13:40:20.936736+00:00",
@@ -114,8 +114,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7317,
-      "aprovadas": 4315,
+      "lidas": 7318,
+      "aprovadas": 4316,
       "postadas": 41
     },
     "grupotempromo": {
@@ -132,8 +132,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 11143,
-      "aprovadas": 5875,
+      "lidas": 11145,
+      "aprovadas": 5877,
       "postadas": 324
     }
   },
@@ -153,6 +153,29 @@
     }
   ],
   "reserva": [
+    {
+      "dados": {
+        "nome": "Calça Pantalona Wide Leg Feminina Com Bolso Cargo",
+        "preco_de": 78.99,
+        "preco_por": 32.16,
+        "desconto": 59,
+        "cupom": "DESCONTOJUSTO",
+        "descricao": null
+      },
+      "chave": "ml:MLB-5451840072",
+      "loja": "mercadolivre",
+      "dado": [
+        "calca-pantalona-wide-leg-feminina-com-bolso-cargo",
+        "MLB-5451840072"
+      ],
+      "msg": {
+        "id": 234791,
+        "canal": "lobaopromo",
+        "texto": "CALÇA LARGUINHA E O BOLSO AINDA CABE TUDO\n👖\nCalça Pantalona Wide Leg Feminina Com Bolso Cargo\n💵\nDe R$ 78,99 por R$ 32,16 (-59%) à vista\n🎟️\nResgate o cupom:\nDESCONTOJUSTO\n👉\nhttps://meli.la/2XJffkA",
+        "foto": "https://cdn1.telesco.pe/file/Ic9tDXxHiEo2nI8v6gxs7xSpKN0iCbjXUn2Rk0EfmlRp2tPgRHsJgn452UPgeNiNPg1_YwkiiNDLcWEVMKFxoyh5CzrixyX5tL1h3sIJQhb7Hpz9VdsaAL6gj4BE8VUyQUWMB66pipmKiQS5egv5UlQm_KOid1Hb6ZpSKGEgSRochBpm4n_fj-AMd5nRMWHl12kjh6MBxGjW2yXlT-FV3yzqjdegxyOotESZZOx-vAYnuGVeE6d5DdgQqVJldNgmtXNLyZZCmlJBy8fyxI04JYFzc2ySLLj8ppqq3pWXbl_PAvCYnHH8V7D0d9nYuXrOJiQsyKCz6n1uZI0eMYdpvQ.jpg"
+      },
+      "quando": "2027-01-01T11:00:23.128031+00:00"
+    },
     {
       "dados": {
         "nome": "Serra Circular Elétrica 1500W 6000 RPM 185mm Kit 3 Discos",
@@ -175,6 +198,29 @@
         "foto": "https://cdn4.telesco.pe/file/d1BnWQ-YJ2nv_kdnLjM2HxTCS2d29ZHIqKGXGKqBDUd5kBH8ocmshL1PKjhtJuzewm6sCI6dIzWWy0Il15-yNB_QdMQCvk_xsS1AabPjYFQ3DNfEmZB_LxcYMIk9lsNs-6SuFgNd-3wMNqgF0YWZ1CtMBxMkfqCg-UvrHi9KJjkbDV2q89tbxEyf3X2dhWMCJsbLtlkjmBuF1RuHS6-VsxR5jkoXyibTYLnCE1PbkZ_SfUM6EvxhYAxma3CWnJq_a4iGutZt6Fft1_LI-BbO-bQHvOLZo0t64Og9NfkyceXVaAeeQ3jhukHOiLAXdLyak8y21TD1xTWjtrptvslpvA.jpg"
       },
       "quando": "2027-01-01T09:10:19.225142+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Lies Of P Complete Edition Switch 2 Midia Fisica",
+        "preco_de": null,
+        "preco_por": 499.97,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB2104080914",
+      "loja": "mercadolivre",
+      "dado": [
+        "lies-of-p-complete-edition-switch-2-midia-fisica",
+        "MLB2104080914"
+      ],
+      "msg": {
+        "id": 77055,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nLies Of P Complete Edition Switch 2 Midia Fisica\nR$ 499,97\nhttps://meli.la/237iV5x\nA EDIÇÃO COMPLETA DE LIES OF P PARA SEU CONSOLE\nBora virar o ano com dinheiro no bolso? Confira cupom na Shopee, Mercado Livre e Amazon!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/rKfWkCqrwun5tscfpsu0dapuvigR8ajgZ4E2jLvA-qHCN_eSlSYweIzXgt_5YtO6MmcmAllOBUD-qP2n8jdMLQzkqQxuELEa0QW-woSUYD9EJh07Cxz4PpcCgQ3f-bVlflhWgzHSl0CdiwdHmTRI9GpAqhF3F8a7iorAGH3Fe5BRvkTvDqPwjVuAlv1tqOzdzW6vW5OY8mzHxtnFvMGh78MyketoBIczAm3SOj7TD7KJyrRdB6e7G_F598xneXomLcwn-BUDWkiKe2VXvoEj384YLPK398Wxxia72kDUKm6WfSO99wkgt6t7afqCN5ywZPestgulkobgfI-NTsDoGw.jpg"
+      },
+      "quando": "2027-01-01T11:00:23.128031+00:00"
     },
     {
       "dados": {
@@ -287,6 +333,26 @@
         "foto": "https://cdn4.telesco.pe/file/U7p8J71m-66EsaE9XcozZO53QG1nGTvG1eackguSOFhXmqiFpaDMLSCQEhGvw-9C6UBWZKVQOg64t-ctwJ-_r-GxZlh4RL_7ARnAPEqrAvZPe0blv-rlVs6Zu4WPj54WNmFPrVg3Y3QwUUCzX5mA9p2s_5qUjO6hvSMSbO_k37dhJs80hVMnxr94inAr2j_o6gqzjC92dC67acjYBuFMxjV8HyeZuojqf7I8SnkSyOkyWJZtAm9rczxGBQNQHuEHnmPsUpAP9NnMuocWjFJ4RdAt0XpvKWsOY0-DzYAWNMpe-ugXk7Qk6LYQyFcWsYulTRdy5BzzE5xXcL36bnin-w.jpg"
       },
       "quando": "2027-01-01T10:20:32.875621+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Omo Sabão Líquido Lavagem Perfeita 5L",
+        "preco_de": 67.53,
+        "preco_por": 50.85,
+        "desconto": 25,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B07DYHDXX8",
+      "loja": "amazon",
+      "dado": "B07DYHDXX8",
+      "msg": {
+        "id": 234790,
+        "canal": "lobaopromo",
+        "texto": "CAMISA BRANCA NÃO VAI MAIS VIRAR CAMISA CINZA\n🧺\nOmo Sabão Líquido Lavagem Perfeita 5L\n💵\nDe R$ 67,53 por R$ 50,85 (-25%) à vista\n↩️\nSelecione Programe e Poupe (cancele quando quiser)\n👉\nhttps://amzlink.to/az0FwN3ingJVn",
+        "foto": "https://cdn1.telesco.pe/file/gT2BLRHKAyHjX_jIVMUXsEVbJFmpcMs6TPfpJDnaLes7fkTR5sgMCM_n52KTVRCXgx84_MRt2eueDVfiQJfLr1DPhnrzv9ocl8IGZfK9Mgu7OOMbLoBb8bHM4hZXDMRx1YbOaghrDhiKsdiJNuBeJVxioTOMhTlVYStHUZBCxHxIiu_mxhRJgI1LiAP8L3kqamkBn27R-kLNZUiTVXU96b9xHIs5qIFvGPEtLS67gDwTpd1Pwj2RdudFD7rs22Fth55SRdI2PqaLxNluR1laIrxf0GEZY2edUFJC_Jl3nG1c_awaLvPbt34zNSmbFg8_jI2QyrgQO9qjl45gn9yfuw.jpg"
+      },
+      "quando": "2027-01-01T11:00:23.128031+00:00"
     },
     {
       "dados": {
@@ -464,7 +530,6 @@
     "ml:MLB26020155": "2026-12-30T10:10:28.001020+00:00",
     "ml:MLBU4046786117": "2026-12-28T19:20:36.218589+00:00",
     "shopee:46360468172": "2026-12-28T22:20:26.596385+00:00",
-    "ml:MLB81005693": "2026-12-25T11:00:26.174238+00:00",
     "ml:MLB88880651": "2026-12-25T11:10:40.317481+00:00",
     "ml:MLB1066130044": "2026-12-25T11:10:40.317481+00:00",
     "ml:MLB-3792649671": "2026-12-25T11:20:22.230795+00:00",
@@ -854,7 +919,8 @@
     "shopee:28989018404": "2027-01-01T09:40:19.089252+00:00",
     "ml:MLB60390574": "2027-01-01T10:00:25.638390+00:00",
     "ml:MLB53767455": "2027-01-01T10:20:32.875621+00:00",
-    "ml:MLB40116283": "2027-01-01T10:40:21.103246+00:00"
+    "ml:MLB40116283": "2027-01-01T10:40:21.103246+00:00",
+    "ml:MLB-5451840072": "2027-01-01T11:00:23.128031+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -877,11 +943,11 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2027-01-01T10:40:21.103246+00:00",
+  "telegram_ultimo": "2027-01-01T11:00:23.128031+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
     "motivo": "desconectado",
-    "ultimo_teste": "2027-01-01T10:00:25.638390+00:00"
+    "ultimo_teste": "2027-01-01T11:00:23.128031+00:00"
   }
 }
