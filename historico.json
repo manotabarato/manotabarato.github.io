@@ -12,10 +12,10 @@
     "ofertasdodia": 513222,
     "cupomorg": 612,
     "tudonapromo": 117123,
-    "promodeal": 77220,
+    "promodeal": 77221,
     "grupotempromo": 242270,
     "grupodepromocoes1": 208732,
-    "lobaopromo": 235016
+    "lobaopromo": 235020
   },
   "postados": {
     "ml:MLB-5532075156": "2026-12-29T13:40:20.936736+00:00",
@@ -114,8 +114,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7483,
-      "aprovadas": 4392,
+      "lidas": 7484,
+      "aprovadas": 4393,
       "postadas": 41
     },
     "grupotempromo": {
@@ -132,8 +132,8 @@
     },
     "lobaopromo": {
       "desde": "2026-12-10",
-      "lidas": 11370,
-      "aprovadas": 5995,
+      "lidas": 11374,
+      "aprovadas": 5996,
       "postadas": 324
     }
   },
@@ -1060,6 +1060,29 @@
     },
     {
       "dados": {
+        "nome": "e a carteira também",
+        "preco_de": 5538.0,
+        "preco_por": 3882.0,
+        "desconto": 30,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "shopee:58275051709",
+      "loja": "shopee",
+      "dado": [
+        "1293222703",
+        "58275051709"
+      ],
+      "msg": {
+        "id": 235019,
+        "canal": "lobaopromo",
+        "texto": "TROCA ESSA PLACA ANTES QUE O PC PEGUE FOGO\n🖥️\ne a carteira também\nPlaca de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition\n💵\nDe R$ 5538 por R$ 3882 (-30%)\n🎟️\nResgate o cupom no anúncio\nhttps://s.shopee.com.br/3BAECvUKuG\nProduto\n👉\nhttps://s.shopee.com.br/90819e7iUn",
+        "foto": "https://cdn1.telesco.pe/file/bJs7XUmo6_nILepwmcqqHzalCbvO1Pxt9_t4eMZETOKE15muRGfgnjZi3dtPvfIMXRAwim8dCh3DI065HnrBkZEUZMNqK1rLsoR09yu74uP76shs5T7pwBgVo1NPB2vdw37FJzI9hskaM-RcJc0RX-78Q0TTjQwRhnfDPn67WJR93jn-zVzkhF-1VcZeV3sdmlicgxR7kkR-OP5X7sbQAoE8ZA_R4cDKVR4xu7G1I37x4wW96etHFNEc03zxur1xZl_sL2mNW7VgRU2ZXN_eeNO6KPGC-gSIuTOZ5JcJElRvnwqfv83nylVq1mv4nFaKecG9s4x-8XhPTE2KUmw2Pg.jpg"
+      },
+      "quando": "2027-01-02T03:30:18.708902+00:00"
+    },
+    {
+      "dados": {
         "nome": "JBL Encore Essential 2 100W Bluetooth Luzes RGB Bateria 15h",
         "preco_de": null,
         "preco_por": 1102.0,
@@ -1255,6 +1278,26 @@
         "foto": "https://cdn4.telesco.pe/file/THX3aFvuI1WNUzlzBJi4_bBN8frbbNrrqkkCGjtnR6o-WfWwwJoM0R1Sv8QB982PgmCZus_TcYNDv35Y_VnnWuOZPprm7XAzrRVouaz2GNdSJaLuxyDbMrd-M7ethkZzkO9A_54hADFDCqloN-jRMyzYwLj00wWFATDA7JdsKUIJtClWMYo0-ZdF7CdICQwVFFgzMWO1Loe-YcCTlGwliXE4ZTfWXlUPahTNsYHsS4XNHaQuWw2ODszp17bpfBXRmhEcJ_U8LENEvZj08ADn_xoarF4GeVGWZ6Vf8JTiCEYwFIhf9vJKmJF85lURmJz_0b9ZpH9K8qQXcctHxS6izA.jpg"
       },
       "quando": "2027-01-01T23:20:17.382987+00:00"
+    },
+    {
+      "dados": {
+        "nome": "Smartphone Motorola Moto G17 4G 256GB 4GB RAM Azul Claro",
+        "preco_de": null,
+        "preco_por": 1169.11,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "amazon:B0GKPXSZR6",
+      "loja": "amazon",
+      "dado": "B0GKPXSZR6",
+      "msg": {
+        "id": 77221,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nSmartphone Motorola Moto G17 4G 256GB 4GB RAM Azul Claro\nR$ 1.169,11\nhttps://link.amazon/B0ijXIaFc\nFOTO DE CELULAR COM CÂMERA FORTE NO BOLSO\nPrimeira sexta-feira do ano com desconto! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/D9Zk5YbqQIIEvm-PhJNDk1ivPdDaG103tr3PsTzZLUIeIeO5qFpH0iHSdT386Y-p0nZmpQ_Tzep0yrb2Uw09gAUwe8RW_iNpqlIHUhwahk4JMLmUOGkZWlMuSXdq6BWROC5Wb-1rjC1vInZvzml94dakxnRj-F-3UU1l8g7JIt3wCkNst8ABxxe4kzIPgkdJhO-SVWRpDGx3vnm7NW-4OFYLo8iiKuZEnjl4wWHusi_Q9rmW33uqVVjxv3XF54ALGFiNcET72c3g33QXXHIsyMCXxxEjSBzjL2WDart4OcaE7JZg6uo6KfCdGsaDYw0R-NkeiilzAkgvY5BoOtsnxg.jpg"
+      },
+      "quando": "2027-01-02T03:30:18.708902+00:00"
     },
     {
       "dados": {
