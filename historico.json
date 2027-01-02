@@ -12,7 +12,7 @@
     "ofertasdodia": 513222,
     "cupomorg": 612,
     "tudonapromo": 117123,
-    "promodeal": 77234,
+    "promodeal": 77235,
     "grupotempromo": 242270,
     "grupodepromocoes1": 208732,
     "lobaopromo": 235022
@@ -114,8 +114,8 @@
     },
     "promodeal": {
       "desde": "2026-12-10",
-      "lidas": 7497,
-      "aprovadas": 4401,
+      "lidas": 7498,
+      "aprovadas": 4402,
       "postadas": 41
     },
     "grupotempromo": {
@@ -155,6 +155,29 @@
   "reserva": [
     {
       "dados": {
+        "nome": "Furadeira Parafusadeira Impacto GSB 183-LI 2 Baterias Bosch",
+        "preco_de": null,
+        "preco_por": 689.99,
+        "desconto": null,
+        "cupom": null,
+        "descricao": null
+      },
+      "chave": "ml:MLB44906619",
+      "loja": "mercadolivre",
+      "dado": [
+        "furadeira-parafusadeira-impacto-gsb-183-li-2-baterias-bosch-cor-azul-frequencia-5060hz",
+        "MLB44906619"
+      ],
+      "msg": {
+        "id": 77235,
+        "canal": "promodeal",
+        "texto": "-Anúncio\nFuradeira Parafusadeira Impacto GSB 183-LI 2 Baterias Bosch\nR$ 689,99\nhttps://meli.la/2cjfhDa\nFURO E APERTO PARAFUSO NA PAREDE DE CASA\nPrimeira sexta-feira do ano com desconto! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
+        "foto": "https://cdn4.telesco.pe/file/s64SL__Uk9GcntHqlr7fG0vFwhe2MhPmrPRvKTpSrfU3aFZfRYTqVK0dZdyAcsEOgwVh8AvGx0yQXxYdTrS-OHTbd0kE9MzmkJqnuAGuBiMfH5OatMomWEh5R9VN0vZ9M9BmxQoa2CdSRoQk9241JbOeSdDFPf6KfWFv5vAm2lQMymK9m6TgeX61UcTwy-D_2n9n3feeK3GjZTxXAIgjeEqbZhiQ6zlMdGh9uYfbxQ_u_jKIPsy1h5hdVcxYa6RMGjpOUzm906yPTnwpg6YvOMmaAxegNRAG3SDkaL170HSld52PrkQyeZANyh0v4JMnnNATi-Cv_48DQoJ9oEQ9ww.jpg"
+      },
+      "quando": "2027-01-02T09:40:19.124889+00:00"
+    },
+    {
+      "dados": {
         "nome": "Switch Tenda 8 Portas Gigabit Gerenciável Nuvem",
         "preco_de": null,
         "preco_por": 285.0,
@@ -178,29 +201,6 @@
     },
     {
       "dados": {
-        "nome": "Caixa de Som Bluetooth Karaokê Basike 200W RMS Boombox Portátil",
-        "preco_de": null,
-        "preco_por": 482.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "ml:MLB75214377",
-      "loja": "mercadolivre",
-      "dado": [
-        "caixa-de-som-bluetooth-karaoke-basike-200w-rms-boombox-portatil-microfone-usb-tws-bass-boost-ipx6-bateria-18000mah-luzes-rgb-som-potente-grave-pesado-festa-praia-churrasco-piscina-viagem",
-        "MLB75214377"
-      ],
-      "msg": {
-        "id": 235022,
-        "canal": "lobaopromo",
-        "texto": "SEM MÚSICA NÃO TEM KARAOKÊ NEM CHURRASCO\n🔊\nCaixa de Som Bluetooth Karaokê Basike 200W RMS Boombox Portátil\n💵\nR$ 482,00 em até 18x\n👉\nhttps://meli.la/1j5r5iF",
-        "foto": "https://cdn1.telesco.pe/file/KDY7lVcBjHgzcHnXLFD5Kq9tu0RxHmtRQEMSt7lbMqTSZZ5Gjs7ToxjonHB_FhBducrifeaZ-fY2umBuxdBsyNN_D2GnJisc_6MRpqBmklg2WcI8GTv7lzWKT6F9F6GmmD5y34PmztcAq6lucFB2R7aHU29E24PyDeQ6b6onbPVV9xjVPje9BjXOwpscj1mfAwTeop2ijDFQnn1Ovuub3wg5yQEw9ddE4UZnMoiqJ_3ANPzpy3ot9bhNyJSN1VXVj-lk2iiJcUTN5mux_e1V8iWavS1j_LFgW6hpHS_gE5XZgDJStkqOAIzbI4pr_tmYOK40h5MsymxuFiDAV5dHYQ.jpg"
-      },
-      "quando": "2027-01-02T03:40:17.502557+00:00"
-    },
-    {
-      "dados": {
         "nome": "Pro Tork Pneu Moto Dianteiro 2.75-18 STR 4000 Honda/Yamaha/Dafra",
         "preco_de": null,
         "preco_por": 166.0,
@@ -218,98 +218,6 @@
         "foto": "https://cdn1.telesco.pe/file/cBsLQFAfTVs0t4oVIDd8hVhgUR2JlQ6JYALl67aYLTOeXcoWlaC0B-MeN0vSJCvyBoulauGzHiPXNJuepkMbVqO5OPHQcDLmpYdOqurWa1qj32j-tdjM14JqZeL7uCM4DhVjrdap1p0ODNxypZqoZhJZg9mFOWQyQesNeZ7PBC2G6k9QmT5veKkDoW_62ZWs-J6da5hvi4m-g8dj5R6Xa_d6pKEr2Qzkm9Akofj8SOi_ficgB2m5XxLr502QL_92xcp-qgBH92pKp2mcJA31nGoiPPqHQt4fCfEfprFS3IrJbqPvWK6BnBw-iZ7xW57Tsg91Bm7AzyGqsTIicKPQPw.jpg"
       },
       "quando": "2027-01-02T04:20:19.635517+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart Tv Hisense 43\" Full Hd Dled Vidaa Wi-fi Bluetooth Hdr10 43a4nvv Bivolt",
-        "preco_de": null,
-        "preco_por": 1103.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:44522348555",
-      "loja": "shopee",
-      "dado": [
-        "1009975506",
-        "44522348555"
-      ],
-      "msg": {
-        "id": 161371,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmart Tv Hisense 43\" Full Hd Dled Vidaa Wi-fi Bluetooth Hdr10 43a4nvv Bivolt\n✅\nR$ 1.103\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8fUyso4R5U\n🛒\nhttps://s.shopee.com.br/9V3VsdzIwR\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/CaWxQdHsI0JoSjX2eoBOu0A-6D3YaTiO-oc3cbp2lpea8KQ7JonCI6aYp6_YwoczPooW9oxpPaZ3xDoNfQodcMlK21evvR6zE3eUEoF93bYPFikuedrXIAoTMKtZrm_aWyLtHfrAVYRonlfvYDOTZYcKDDSks_5Fv2EqJBHKZWiVxlDECbK4yCNOxWSR8LQLLanDwBsNGSFop5-yt5sieSOE5JYAi5lzd_EiSrYQPI-sJUV-W7gxXzQUEgDaZ30E6Beinhec0NXmPsjvEm3pw_j_XgtM2IQWyvVDqBH3ofoN4ARpOUfBEd3Ns8457Owoye6QWLN-xn1sHlcGrikcEA.jpg"
-      },
-      "quando": "2027-01-02T03:40:17.502557+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV SEMP S62R 55\" LED 4K UHD Roku TV HDR10 Dolby Audio Bivolt",
-        "preco_de": null,
-        "preco_por": 2009.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:51772330145",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "51772330145"
-      ],
-      "msg": {
-        "id": 161372,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmart TV SEMP S62R 55\" LED 4K UHD Roku TV HDR10 Dolby Audio Bivolt\n✅\nR$ 2.009\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8fUyso4R5U\n🛒\nhttps://s.shopee.com.br/6q2j7IkVWj\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/RkpNzSDqtcqfeKMv1oAC9b053OWP5AlGq1Jyd35etFh7F2_uT8FsCrtC5IKZz8yM3q8xpKi5TopoXvLxHBn03eKeYBs2C4xMguUjwOr2L55nYD7Db8PlJGiXh0PFyT-Bq2v4APR2iZNJQ_-07j55qBg530h8QsjY6zh06_v7zW8vS1l54NNcwfRnadJaVAs5Ei4QRC_UI_CORaiU7oPLe3fYuBZTK6Mvn6hm5NiEt4djDaZOiWqe8T1tjLIe-oqRwU9oAlrQoOUunYTsl2oUbmlZZrWRFOmZgg0zuKv8kbtePeX5W5O9HnEWEtC7ak8Z2sjOCleYoLfwbWBOW9viUw.jpg"
-      },
-      "quando": "2027-01-02T03:40:17.502557+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+",
-        "preco_de": null,
-        "preco_por": 2095.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:56659969879",
-      "loja": "shopee",
-      "dado": [
-        "1343318906",
-        "56659969879"
-      ],
-      "msg": {
-        "id": 161373,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+\n✅\nR$ 2.095\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8fUyso4R5U\n🛒\nhttps://s.shopee.com.br/2gD1fsYkSd\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/jT0ugaYIQJllLMQq5ZfsL3VA1FmnJQnrH3a-speHk1UHd0PCcxjlwk8D4yT46gzN6AZf9IY_xh4tUWt8HVHb-sTj9DFFUJK3Cr8x1WH4BZ-bz9goqCLDv2bdK1kwoWbYi5rreR-Vi6ibmscsQ4WWxzLpDFf7BUPoQSCMz-tvuoJ0HRPZBzVwp5hVDI7KYIhw6SKl7RW5quqogpWTNXqdTohYvUM_wnTjyoJ8DOW2Hu5rhL0nj2FRnQ0vDsmJ7_07pVLmb8Nxa2KMFAARuLYyTyaAS8b5evXcbDAFS0LmEsyKddxFtY2POkZ_Lb1KWGIzg3ntXoAvrfZmm8lkhC8cnQ.jpg"
-      },
-      "quando": "2027-01-02T03:40:17.502557+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Smart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt",
-        "preco_de": null,
-        "preco_por": 1571.0,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "shopee:52118993857",
-      "loja": "shopee",
-      "dado": [
-        "1009975506",
-        "52118993857"
-      ],
-      "msg": {
-        "id": 161374,
-        "canal": "nerdofertas",
-        "texto": "➡️\nSmart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt\n✅\nR$ 1.571\n😱\n😱\n🏷\nResgate todos os cupons desta página:\nhttps://s.shopee.com.br/8fUyso4R5U\n🛒\nhttps://s.shopee.com.br/50aFDQBbXS\n🚀\nMais grupos de ofertas e cupons:\nhttps://nerdofertas.com/t",
-        "foto": "https://cdn1.telesco.pe/file/apzEar84xlRGO0JuilXmU9pDielnZ2DL5gxr5NCLzf5tFANEjiCCuH9q5ZpZtglKxBiVWZ3HIuFx1QfO5Trz_2TOlCMRR1MttY5c3gevyNT0pClAndAcRSQUKB8uhaQAdrFPmqdNB6x8zFPPkj_DvZW5jXoWlUEysxqmWZ-76f6oc6FxKkqqBO4jnMw31fvBkQMyCYDnsUp8Kk_94n1hpb5PmyPcVar9UBHBqXOyYyb-hqDl47pqYSOwu3HBeDyr1O8AzRF5qtc6EPQnwF0OxrgYu5l0S-LGLt_DRuw9YqOkyx6IM8POJClKWDksSm5A8E8r65jNmOYtsCIU_k5ojw.jpg"
-      },
-      "quando": "2027-01-02T03:40:17.502557+00:00"
     },
     {
       "dados": {
@@ -396,26 +304,6 @@
         "foto": "https://cdn4.telesco.pe/file/SqtnchVbNwVxw6pvUJXNW_34Ioa0QDwz16_wsI4pc0hBc9D3_cDzlBwP-nNcwXJj8hDf4EmVIzNkzuD_A7sI_UVtLZmhny3kivZu-_J8794sWENSEoOrHPWCh3hGlEquo2gzc7h43CrG516p4tZr3tjbmGQeVjo-9PIXuU0HbCb2nakAa4v6176ghZ14s2sfrSZZEi3f2ZDqgBHgv0Me1k0Sje5a5XRGqbkUBwwr-fB4amE_2m1Kh7tPK_qSxYNtvpmI6PYYV3qLevPwSJTZ3BJ7V3gV_Axe6GNAQSpzjOmRDgyy0ukuL53nOUdwj6rtScDASH4cdVrd7N7dp7TdqA.jpg"
       },
       "quando": "2027-01-02T04:40:18.739709+00:00"
-    },
-    {
-      "dados": {
-        "nome": "Notebook Dell 15 Intel Core i5-1334U 16GB DDR5 1TB SSD Tela 15.6\" Full",
-        "preco_de": null,
-        "preco_por": 5437.96,
-        "desconto": null,
-        "cupom": null,
-        "descricao": null
-      },
-      "chave": "amazon:B0GYFRWG4K",
-      "loja": "amazon",
-      "dado": "B0GYFRWG4K",
-      "msg": {
-        "id": 77222,
-        "canal": "promodeal",
-        "texto": "-Anúncio\nNotebook Dell 15 Intel Core i5-1334U 16GB DDR5 1TB SSD Tela 15.6\" Full\nR$ 5.437,96\nhttps://link.amazon/B06QVVU6P\nLAPTOP COM TELA ANTIRREFLEXO PARA ESTUDAR NO SOL\nPrimeira sexta-feira do ano com desconto! Tem cupom na Amazon, Shopee e Mercado Livre!\n► Clique aqui para comprar",
-        "foto": "https://cdn4.telesco.pe/file/n57xMGnE8VNDTMU0gIhg4GvuvSOpjy-L6WSZmlWQBZQIGz-qqkA7M0R91gSZkg_Y_IVIOYMmHkNfHPLD5OPTccTViqi2FfWhdhiyZD6gHHv7uxiw7ugMP1vhSq9yHxf-1kktG67RoCFY5ZhZUedEmRB-90wLFxEFi-vEpwbtGv1JAsXNqfN_BC5ygliyhjSaxILdp40wBnN05ziTQ2M7GrTPs-ntvB36Q4IxMKpkRUFopRw3jWuFNBicKwwVHxvYpgBJBlODtnTHBYiOU2o4-eZ85NWJDHgPURAT8hrTjoCDgiQFUY3ArPfABszOt78rZ9P7WWVdybbGIl6hcXtmLA.jpg"
-      },
-      "quando": "2027-01-02T03:40:17.502557+00:00"
     },
     {
       "dados": {
@@ -544,8 +432,6 @@
     "ml:MLB26020155": "2026-12-30T10:10:28.001020+00:00",
     "ml:MLBU4046786117": "2026-12-28T19:20:36.218589+00:00",
     "shopee:46360468172": "2026-12-28T22:20:26.596385+00:00",
-    "ml:MLB78380303": "2026-12-26T09:40:22.133884+00:00",
-    "ml:MLB22569962": "2026-12-26T09:40:22.133884+00:00",
     "ml:MLB80263832": "2026-12-26T09:50:26.959559+00:00",
     "amazon:B0FTMTP3VX": "2026-12-26T10:00:37.040536+00:00",
     "ml:MLBU5286560403": "2026-12-26T10:10:24.963900+00:00",
@@ -927,7 +813,8 @@
     "ml:MLBU4691535423": "2027-01-02T04:20:19.635517+00:00",
     "amazon:B0B8SSSQ31": "2027-01-02T04:40:18.739709+00:00",
     "shopee:48819665106": "2027-01-02T09:00:20.971042+00:00",
-    "shopee:44522348555": "2027-01-02T09:20:23.260636+00:00"
+    "shopee:44522348555": "2027-01-02T09:20:23.260636+00:00",
+    "ml:MLB44906619": "2027-01-02T09:40:19.124889+00:00"
   },
   "threads_postadas": [
     "t01",
@@ -950,7 +837,7 @@
       "t14"
     ]
   },
-  "telegram_ultimo": "2027-01-02T09:20:23.260636+00:00",
+  "telegram_ultimo": "2027-01-02T09:40:19.124889+00:00",
   "x_fora": {
     "desde": "2026-12-29T15:00:28.569671+00:00",
     "avisados": [],
